@@ -209,6 +209,158 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Microsoft Foundry Hosted Agents on AKS
+
+??? note "🎬 Foundry Agents on AKS (6:46)"
+    !!! info "Architectural Summary"
+        This 6:46 architectural deep dive unpacks the Microsoft Ignite 2026 announcement of AKS AI Manager and customer-owned AKS hosting for Microsoft Foundry Hosted Agents (limited preview, public preview targeted for early December 2026). It contrasts Microsoft-managed Agent Hosting against Bring-Your-Own-Cluster (BYOC) AKS hosting, explaining how teams keep using Foundry APIs, the Responses API, and the Azure Developer CLI (azd) while running each agent session in its own pod inside a lightweight VM for strict isolation and retaining full control over AKS networking, GPU node pools, container registry, and storage.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="_4cAgqw9BNk" data-video-url="https://www.youtube.com/embed/_4cAgqw9BNk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_4cAgqw9BNk/hqdefault.jpg" alt="Foundry Agents on AKS (6:46)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Securing Foundry Agents (6:07)"
+    !!! info "Architectural Summary"
+        This 6:07 security architecture session examines how enterprises harden Microsoft Foundry Hosted Agents inside Azure AI Landing Zones on customer-owned AKS clusters. It details the Agent Sandbox extension for AKS (running each agent session in an isolated pod backed by a lightweight VM), private VNet ingress and egress controls, private CA trust, Entra Workload Identity, and namespace-scoped RBAC via AKS AI Manager so autonomous agents executing dynamic code never compromise adjacent workloads or cluster infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="tg8ckKTRZ90" data-video-url="https://www.youtube.com/embed/tg8ckKTRZ90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/tg8ckKTRZ90/hqdefault.jpg" alt="Securing Foundry Agents (6:07)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 AI Agent Economics (8:21)"
+    !!! info "Architectural Summary"
+        This 8:21 FinOps and architecture breakdown evaluates the economic trade-offs between Microsoft-managed Foundry Agent Hosting and customer-owned AKS hosting. It models compute utilization, GPU node pool consolidation, and operational ownership boundaries—showing how AKS AI Manager, memory snapshots (eliminating cold-start idle waste), and model/image streaming shift unit economics for high-volume, regulated, or existing Kubernetes platform teams.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="HOj810y8g9g" data-video-url="https://www.youtube.com/embed/HOj810y8g9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HOj810y8g9g/hqdefault.jpg" alt="AI Agent Economics (8:21)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)"
+    !!! info "Architectural Summary"
+        This 9:13 hybrid cloud walkthrough explores how AKS Flex Nodes (announced at Microsoft Ignite 2026) extend a single AKS control plane to customer-managed VMs, on-premises datacenters, and edge environments over an encrypted overlay network. It demonstrates how platform teams pair AKS AI Manager and Foundry Hosted Agents with Flex Nodes to keep sensitive data and agent execution close to on-premises systems while preserving unified Kubernetes scheduling, RBAC, and policy governance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="rwwDHH6CB2I" data-video-url="https://www.youtube.com/embed/rwwDHH6CB2I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rwwDHH6CB2I/hqdefault.jpg" alt="Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Choosing Your Foundry Agent Communication Protocol [Short] (1:16)"
+    !!! info "Architectural Summary"
+        This 1:16 Technical Short clarifies how to choose between the Microsoft Foundry Responses API, Model Context Protocol (MCP), and Agent-to-Agent (A2A) communication patterns when deploying Foundry Hosted Agents on AKS. It explains how the Responses API provides a unified multi-turn model and tool entry point while MCP and A2A standardize tool connectivity and cross-agent orchestration.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="h-lcP1eb_Zg" data-video-url="https://www.youtube.com/embed/h-lcP1eb_Zg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/h-lcP1eb_Zg/hqdefault.jpg" alt="Choosing Your Foundry Agent Communication Protocol [Short] (1:16)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 How Foundry Agents Run on Private AKS [Short] (1:00)"
+    !!! info "Architectural Summary"
+        This 1:00 Technical Short shows how customer-owned AKS hosting brings Microsoft Foundry Hosted Agents inside private, air-gapped or VNet-isolated enterprise landing zones. Platform teams retain full ownership of private networking, egress policies, container registries, and storage while developers keep using standard Foundry APIs and azd workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7w9pz9dwMew" data-video-url="https://www.youtube.com/embed/7w9pz9dwMew" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7w9pz9dwMew/hqdefault.jpg" alt="How Foundry Agents Run on Private AKS [Short] (1:00)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Foundry on AKS Division of Roles [Short] (1:07)"
+    !!! info "Architectural Summary"
+        This 1:07 Technical Short breaks down the shared responsibility model between Microsoft Foundry and the Customer Platform Team on AKS: Microsoft Foundry manages agent lifecycle, service integration, and the developer/azd experience, while the Customer Platform Team owns AKS cluster operations, networking, node pools, container registry, storage, monitoring, and policies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="1aSBN9fFHNg" data-video-url="https://www.youtube.com/embed/1aSBN9fFHNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1aSBN9fFHNg/hqdefault.jpg" alt="Foundry on AKS Division of Roles [Short] (1:07)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)"
+    !!! info "Architectural Summary"
+        This 1:08 Technical Short explains how Memory Snapshots (announced at Microsoft Ignite 2026) solve cold-start latency for sandboxed AI agents and code interpreters on AKS by restoring agent sessions instantly from a pre-initialized memory state instead of booting runtimes from scratch.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="MO4MDktKsXI" data-video-url="https://www.youtube.com/embed/MO4MDktKsXI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 How Foundry Sandboxes AI Agents [Short] (1:11)"
+    !!! info "Architectural Summary"
+        This 1:11 Technical Short details the Agent Sandbox extension for AKS: each Microsoft Foundry agent session runs in its own pod inside a dedicated lightweight VM, providing hardware-level isolation for untrusted or dynamically generated agent code without sacrificing Kubernetes scheduling.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Tt26ToufqpY" data-video-url="https://www.youtube.com/embed/Tt26ToufqpY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents [Short] (1:11)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 How Image Streaming Boots LLMs in Seconds [Short] (1:06)"
+    !!! info "Architectural Summary"
+        This 1:06 Technical Short demonstrates how image streaming and model streaming (such as AKS artifact streaming and Run:ai Model Streamer with Azure Container Storage) eliminate multi-gigabyte download delays so LLM and Foundry agent pods boot in seconds rather than minutes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="sZTs9qEysx8" data-video-url="https://www.youtube.com/embed/sZTs9qEysx8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sZTs9qEysx8/hqdefault.jpg" alt="How Image Streaming Boots LLMs in Seconds [Short] (1:06)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Red Hat OpenShift
 
 ??? note "🎬 Thursday morning general session - May 9 - Red Hat Summit 2019"
