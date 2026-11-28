@@ -763773,3 +763773,59 @@ https://www.youtube.com/shorts/sZTs9qEysx8:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLTnJqweOdjPU:
+  title: '⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid
+    AI'
+  description: 10-part official @nubenetes series (4 architectural deep dives + 6
+    Technical Shorts) exploring Microsoft Foundry Hosted Agents on Azure Kubernetes
+    Service (AKS) and AKS AI Manager, introduced at Microsoft Ignite 2026.
+  year: '2026'
+  stars: 5
+  ai_summary: This 10-part @nubenetes engineering curriculum (4 long-form architectural
+    deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager
+    and customer-owned AKS hosting for Microsoft Foundry Hosted Agents (limited preview,
+    public preview targeted for early December 2026). It contrasts Microsoft-managed
+    Agent Hosting against Bring-Your-Own-Cluster (BYOC) AKS hosting, covering lightweight
+    VM pod sandboxing (Agent Sandbox extension), Memory Snapshots for sub-second cold
+    starts, private VNet/Entra Workload Identity governance, image and model streaming
+    (Run:ai Model Streamer + Azure Container Storage), AKS Flex Nodes for hybrid AI,
+    shared responsibility boundaries, Responses API/MCP/A2A protocols, and FinOps
+    unit economics.
+  language: English
+  resource_type: Video
+  complexity: Advanced
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: 1795896513
+  needs_ai_refresh: false
+  discovered_at: '2026-11-28T21:08:33.679144+01:00'
+  last_ai_eval: '2026-11-28T21:08:33.679144+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - AI Agents and MCP
+  - Microsoft Foundry on AKS
+  - Hosted Agents
+  tags:
+  - '[VIDEO]'
+  - '[YOUTUBE]'
+  - '[NUBENETES]'
+  - '[AI]'
+  - '[MICROSOFT FOUNDRY]'
+  - '[AKS]'
+  - '[KUBERNETES]'
+  v1_locations:
+  - docs/azure.md
+  v2_locations:
+  - videos/index.md
+  - videos/ai-agents.md
+  youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 0
+  technology: Microsoft Foundry Hosted Agents on AKS
+  category: AI and Future Operations
+  source_provenance: Official @nubenetes YouTube Channel
