@@ -352,7 +352,8 @@ def build_devops_big_picture_section(*, heading_level: str = "##", include_ancho
     if include_anchor_note:
         anchor_hint = (
             "\n    Explore every layer across the Nubenetes V2 hubs linked below — "
-            "or jump directly to the [DevOps Architectural Hub](devops.md)."
+            "jump directly to the [DevOps Architectural Hub](devops.md), or see how this substrate powers "
+            "[The AI Engineering Big Picture](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents) right below."
         )
     return (
         f"{heading_level} The DevOps Big Picture: From ls to kubectl\n\n"

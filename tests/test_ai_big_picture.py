@@ -56,7 +56,8 @@ class TestAIBigPicture(unittest.TestCase):
             self.assertIn(layer["name"], section_md)
             self.assertTrue(html_safe)
         self.assertIn("MCP", actual_svg)
-        self.assertIn("Enterprise AI", actual_svg)
+        self.assertIn("AI &amp; K8s Platform", actual_svg)
+        self.assertIn("K8s AI Platforms", actual_svg)
         self.assertIn("The AI Engineering Big Picture", actual_svg)
 
     def test_svg_wcag_contrast_and_geometry_non_overlap(self):
@@ -169,7 +170,7 @@ class TestAIBigPicture(unittest.TestCase):
             self.assertIn("images/ai-big-picture.svg", txt, f"{rel} missing AI Big Picture SVG embed")
             self.assertIn("The AI Engineering Big Picture: From Prompts to MCP Agents", txt, f"{rel} missing heading")
             self.assertIn("AI & MCP Agents", txt, f"{rel} missing AI & MCP Agents layer bullet")
-            self.assertIn("Enterprise AI", txt, f"{rel} missing Enterprise AI layer bullet")
+            self.assertIn("AI & K8s Platform", txt, f"{rel} missing AI & K8s Platform layer bullet")
             for h in re.findall(r"^#{1,6}\s+(.+)$", txt, re.MULTILINE):
                 if "AI Engineering Big Picture" in h or "Layer-by-Layer" in h:
                     self.assertNotIn("&", h)
