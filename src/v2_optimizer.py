@@ -886,7 +886,7 @@ class V2VisionEngine:
 
         for l in links:
             item = l.copy()
-            v1_title = nuclear_strip(l.get("title", ""))
+            v1_title = nuclear_strip(str(l.get("title") or ""))
             norm_url = normalize_url(l["url"])
             orig_file = l.get("original_file", "unknown.md")
             is_special = orig_file in special_files
@@ -1020,21 +1020,21 @@ class V2VisionEngine:
                     "PHASE 5: TECHNICAL SYNTHESIS (FAST-TRACK)\n"
                     "- Use provided metadata, AI summaries, and descriptions to classify maturity.\n"
                     "Respond ONLY JSON: {{\"results\": [{{ \"idx\": int, \"year\": \"YYYY\", \"stars\": 0-5, \"hierarchy\": [\"Area\", \"Topic\", ...], \"tags\": [\"...\"], \"summary\": \"Synthesis...\", \"language\": \"...\", \"type\": \"...\", \"complexity\": \"...\", \"is_microservice\": bool }}, ...]}}\n\n"
-                    "LINKS:\n" + "\n".join([f"{idx}. {l['title']} ({l['url']}) | Stars: {l.get('gh_stars', l.get('stars'))} | Existing Summary: {l.get('ai_summary', l.get('description'))}" for idx, l in enumerate(batch_links)])
+                    "LINKS:\n" + "\n".join([f"{idx}. {l.get('title') or 'Resource'} ({l['url']}) | Stars: {l.get('gh_stars', l.get('stars'))} | Existing Summary: {l.get('ai_summary') or l.get('description') or ''}" for idx, l in enumerate(batch_links)])
                 )
                 try:
                     data = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=False, role="Analyst-Fast")
                     batch_results = []
-                    for res in data.get("results", []):
+                    for res in (data or {}).get("results") or []:
                         idx = int(res["idx"])
                         if idx < len(batch_links):
                             item = batch_links[idx].copy()
                             eval_data = {
-                                "year": str(res.get("year", "N/A")), "stars": min(max(int(res.get("stars") or 0), 0), 5),
-                                "ai_summary": res.get("summary", item.get("ai_summary", "")),
-                                "language": res.get("language", "English"),
-                                "resource_type": res.get("type", "Reference"), "complexity": res.get("complexity", "Intermediate"),
-                                "hierarchy": res.get("hierarchy", ["General"]), "tags": res.get("tags", []),
+                                "year": str(res.get("year") or "N/A"), "stars": min(max(int(res.get("stars") or 0), 0), 5),
+                                "ai_summary": res.get("summary") or item.get("ai_summary") or "",
+                                "language": res.get("language") or "English",
+                                "resource_type": res.get("type") or "Reference", "complexity": res.get("complexity") or "Intermediate",
+                                "hierarchy": res.get("hierarchy") or ["General"], "tags": res.get("tags") or [],
                                 "is_microservice": bool(res.get("is_microservice", False)),
                                 "status": "online", "is_special": item.get("is_special", False),
                                 "last_ai_eval": datetime.now(MADRID_TZ).isoformat()
@@ -1047,9 +1047,8 @@ class V2VisionEngine:
 
                             # Incremental Persistence
                             norm_url = normalize_url(item["url"])
-                            from src.inventory_manager import update_inventory_entry
                             new_data = {k:v for k,v in item.items() if k not in ["url", "title", "original_file", "aliases"]}
-                            new_data["title"] = item["title"]
+                            new_data["title"] = item.get("title") or "Resource"
                             update_inventory_entry(self.inventory, norm_url, new_data)
                     return batch_results
                 except Exception as e:
@@ -1112,19 +1111,19 @@ class V2VisionEngine:
                     "PHASE 5: DOUBLE-EVIDENCE SYNTHESIS & RICH SUMMARY (GROUNDED)\n"
                     "- Cross-reference provided title/desc with search grounding.\n"
                     "Respond ONLY JSON: {{\"results\": [{{ \"idx\": int, \"year\": \"YYYY\", \"stars\": 0-5, \"hierarchy\": [\"Area\", \"Topic\", ...], \"tags\": [\"...\"], \"summary\": \"Synthesis...\", \"language\": \"...\", \"type\": \"...\", \"complexity\": \"...\", \"is_microservice\": bool }}, ...]}}\n\n"
-                    "LINKS:\n" + "\n".join([f"{idx}. {l['title']} ({l['url']}) | Input Context: {l.get('description', 'N/A')}" for idx, l in enumerate(enriched_batch)])
+                    "LINKS:\n" + "\n".join([f"{idx}. {l.get('title') or 'Resource'} ({l['url']}) | Input Context: {l.get('description') or 'N/A'}" for idx, l in enumerate(enriched_batch)])
                 )
                 try:
                     data = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=True, role="Analyst-Grounded")
-                    for res in data.get("results", []):
+                    for res in (data or {}).get("results") or []:
                         idx = int(res["idx"])
                         if idx < len(batch):
                             item = batch[idx].copy()
                             eval_data = {
-                                "year": str(res.get("year", "N/A")), "stars": min(max(int(res.get("stars") or 0), 0), 5),
-                                "ai_summary": res.get("summary", ""), "language": res.get("language", "English"),
-                                "resource_type": res.get("type", "Reference"), "complexity": res.get("complexity", "Intermediate"),
-                                "hierarchy": res.get("hierarchy", ["General"]), "tags": res.get("tags", []),
+                                "year": str(res.get("year") or "N/A"), "stars": min(max(int(res.get("stars") or 0), 0), 5),
+                                "ai_summary": res.get("summary") or "", "language": res.get("language") or "English",
+                                "resource_type": res.get("type") or "Reference", "complexity": res.get("complexity") or "Intermediate",
+                                "hierarchy": res.get("hierarchy") or ["General"], "tags": res.get("tags") or [],
                                 "is_microservice": bool(res.get("is_microservice", False)),
                                 "status": "online", "is_special": item.get("is_special", False),
                                 "last_ai_eval": datetime.now(MADRID_TZ).isoformat()
@@ -1134,7 +1133,8 @@ class V2VisionEngine:
                                 eval_data["discovered_at"] = existing_entry["discovered_at"]
                             item.update(eval_data)
                             analyst_results.append(item)
-                except Exception:
+                except Exception as e:
+                    log_event(f"[WARN] Grounded-Batch {batch_num} failed: {str(e)[:100]}")
                     for l in batch: analyst_results.append(l)
                 await asyncio.sleep(0.01 if os.environ.get("MOCK_DEBATE") == "true" else 4.0)
             # --- AGENT PHASE 2: MULTI-AGENT CONSENSUS & DEBATE PROTOCOL ---
@@ -1142,10 +1142,10 @@ class V2VisionEngine:
             # 1. High-impact candidates (marked as [DE FACTO STANDARD] or [ENTERPRISE-STABLE])
             # 2. Borderline candidates (stars == 3 or stars == 4)
             debate_candidates = [
-                l for l in analyst_results 
-                if "[DE FACTO STANDARD]" in l.get("tags", []) 
-                or "[ENTERPRISE-STABLE]" in l.get("tags", [])
-                or l.get("stars") or 0 in [3, 4]
+                l for l in analyst_results
+                if "[DE FACTO STANDARD]" in (l.get("tags") or [])
+                or "[ENTERPRISE-STABLE]" in (l.get("tags") or [])
+                or (l.get("stars") or 0) in (3, 4)
             ]
             
             if debate_candidates:
@@ -1154,7 +1154,9 @@ class V2VisionEngine:
                 for item in debate_candidates:
                     try:
                         # Map current stars (0-5) to initial score (0-100)
-                        item["impact_score"] = item.get("impact_score", item.get("stars", 3) * 20)
+                        if item.get("impact_score") is None:
+                            stars_val = item.get("stars")
+                            item["impact_score"] = (int(stars_val) if stars_val is not None else 3) * 20
                         final_score, final_tags, refined_summary, debate_data = await run_debate_protocol(item)
                         
                         # Update item with consensus results
@@ -1177,12 +1179,12 @@ class V2VisionEngine:
                 
                 # Persist to inventory
                 new_data = {k:v for k,v in item.items() if k not in ["url", "title", "original_file", "aliases"]}
-                new_data["title"] = item["title"]
+                new_data["title"] = item.get("title") or "Resource"
                 if "addition_method" not in self.inventory.get(norm_url, {}):
                     new_data["addition_method"] = "manual"
                 update_inventory_entry(self.inventory, norm_url, new_data)
                 
-                if p_id not in project_registry or item.get("stars") or 0 > project_registry[p_id].get("stars") or 0:
+                if p_id not in project_registry or (item.get("stars") or 0) > (project_registry[p_id].get("stars") or 0):
                     if p_id in project_registry and project_registry[p_id].get("is_special"): item["is_special"] = True
                     project_registry[p_id] = item
 
@@ -1195,7 +1197,7 @@ class V2VisionEngine:
         Utilizes MCP-style grounding data (GitHub stars, resource types) to override generic defaults.
         """
         # 0. Collect all possible tag sources
-        ai_tags = item.get("tags", [])
+        ai_tags = item.get("tags") or []
         if isinstance(ai_tags, str): ai_tags = [ai_tags] # Resiliency
         
         valid_set = {"[DE FACTO STANDARD]", "[ENTERPRISE-STABLE]", "[EMERGING]", "[GUIDE]", "[CASE STUDY]", "[COMMUNITY-TOOL]", "[LEGACY]"}

@@ -25,11 +25,15 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
         refined_summary: Refined high-density technical summary
         debate_data: Logs and details of the debate
     """
-    url = item.get("url", "")
-    title = item.get("title", "Unknown Resource")
-    desc = item.get("description", item.get("ai_summary", ""))
-    tags = item.get("tags", [])
-    initial_score = item.get("impact_score", item.get("stars", 3) * 20) # Fallback mapping if stars is used
+    url = item.get("url") or ""
+    title = item.get("title") or "Unknown Resource"
+    desc = item.get("description") or item.get("ai_summary") or ""
+    raw_tags = item.get("tags") or []
+    tags = [str(t) for t in raw_tags if t] if isinstance(raw_tags, list) else [str(raw_tags)]
+    initial_score = item.get("impact_score")
+    if initial_score is None:
+        stars_val = item.get("stars")
+        initial_score = (int(stars_val) if stars_val is not None else 3) * 20
     
     # 0. Check cache using content hash (Recommendation #4)
     import hashlib

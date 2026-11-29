@@ -519,6 +519,71 @@ class TestPipelineInvariants(unittest.TestCase):
             res = asyncio.run(engine._evaluate_and_score_resources(sample_links))
         self.assertIsInstance(res, list)
 
+    def test_evaluate_handles_null_gemini_fields_and_debate_precedence(self):
+        import asyncio
+        from unittest.mock import AsyncMock, patch
+        from src.v2_optimizer import V2VisionEngine
+
+        engine = V2VisionEngine.__new__(V2VisionEngine)
+        engine.render_only = False
+        engine.inventory = {
+            "https://example.com/a": {"title": "Five Star", "description": None, "status": "online"},
+            "https://example.com/b": {"title": "Three Star", "description": None, "status": "online"},
+        }
+        engine.dimensions = {"AI": ["ai"]}
+        engine.special_assets_rules = {"special_assets": []}
+        engine.library_criteria = "TEST"
+
+        sample_links = [
+            {"title": "Five Star", "url": "https://example.com/a", "description": None, "original_file": "ai.md"},
+            {"title": "Three Star", "url": "https://example.com/b", "description": None, "original_file": "ai.md"},
+        ]
+
+        gemini_payload = {
+            "results": [
+                {"idx": 0, "stars": 5, "summary": None, "tags": None, "hierarchy": None},
+                {"idx": 1, "stars": 3, "summary": None, "tags": None, "hierarchy": None},
+            ]
+        }
+        debate_mock = AsyncMock(return_value=(65, ["[EMERGING]"], "Debated summary", {}))
+        with (
+            patch("src.v2_optimizer.call_gemini_with_retry", new=AsyncMock(return_value=gemini_payload)),
+            patch("src.inventory_manager.save_inventory"),
+            patch("src.v2_debate.run_debate_protocol", new=debate_mock),
+        ):
+            res = asyncio.run(engine._evaluate_and_score_resources(sample_links))
+
+        self.assertEqual(len(res), 2)
+        # Only stars=3 should trigger debate; stars=5 without special tags must NOT be debated
+        self.assertEqual(debate_mock.await_count, 1)
+        self.assertEqual(debate_mock.await_args.args[0]["url"], "https://example.com/b")
+
+    def test_run_debate_protocol_handles_none_fields(self):
+        import asyncio
+        import tempfile
+        from unittest.mock import patch
+        import src.v2_debate as v2_debate
+
+        item = {
+            "url": "https://example.com/null-debate-item",
+            "title": None,
+            "description": None,
+            "ai_summary": None,
+            "tags": None,
+            "stars": None,
+            "impact_score": None,
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_mem = os.path.join(tmpdir, "health_learning.json")
+            with (
+                patch.object(v2_debate, "DEBATE_MEMORY_FILE", tmp_mem),
+                patch.dict(os.environ, {"MOCK_DEBATE": "true"}),
+            ):
+                score, tags, summary, _ = asyncio.run(v2_debate.run_debate_protocol(item))
+        self.assertIsInstance(score, int)
+        self.assertIsInstance(tags, list)
+        self.assertIsInstance(summary, str)
+
 
 if __name__ == "__main__":
     unittest.main()
