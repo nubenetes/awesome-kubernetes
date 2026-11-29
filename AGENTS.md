@@ -58,7 +58,17 @@ Every Pull Request targeting `master` is governed by a **2-Stage Fork-Safe Pipel
 
 ---
 
-## 5. Verification & Local Commands
+## 5. YouTube Video Hub & Playlist Sync (`nubenetes.com/videos/`)
+
+- **Single Source of Truth (`src/v2_video_portal.py`)**: [`v2-docs/videos/index.md`](v2-docs/videos/index.md) and its sub-pages are regenerated automatically from [`src/v2_video_portal.py`](src/v2_video_portal.py) on every `04.1. V2 Publisher` run (`Execute Video Portal Generator`). **NEVER** edit `v2-docs/videos/index.md` manually without updating [`src/v2_video_portal.py`](src/v2_video_portal.py) (`PLAYLIST_DATES`, `known_playlist_ids`, the domain table, and the `Curated Architectural Tracks` count).
+- **Regenerate After Edits**: Run `PYTHONPATH=. python3 src/v2_video_portal.py` locally before committing both `src/v2_video_portal.py` and `v2-docs/videos/index.md`.
+- **Announcement Banner ([`docs/overrides/main.html`](docs/overrides/main.html))**: Keep the `{% block announce %}` banner concise and single-line linking flagship sections including `/videos/` (no specific newly added playlist names).
+- **Strict NotebookLM Podcast Isolation**: In `@nubenetes` YouTube playlists, `PLBMAtCXWYfZA` (English Podcasts) and `PLB-3xSV3dAoU` (Spanish Podcasts) MUST contain strictly two-host NotebookLM Audio Overviews without slides/images — never explainer slide videos or Shorts. All `@nubenetes` uploads must set `containsSyntheticMedia=True` ("Uso de IA") and cite HTTP-200 verified official documentation per topic.
+- **Repository Video References**: Individual Nubenetes GitHub repositories (e.g., `finops-agentic-ai-architectures`) must list only `@nubenetes` videos and playlists generated directly from that repository (linking `https://nubenetes.com/videos/` for broader channel tracks).
+
+---
+
+## 6. Verification & Local Commands
 
 ```bash
 # Run pipeline, model-selector, and PR Gatekeeper unit tests

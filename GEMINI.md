@@ -410,3 +410,8 @@ This repository uses **Trunk-Based Development**. All agents and automated proce
 
 ## URL Policy: Clean URLs (Mandatory)
 Both V1 (`mkdocs.yml`) and V2 (`v2-mkdocs.yml`) MUST use `use_directory_urls: true` to produce clean URLs like `/kubernetes/` instead of `/kubernetes.html`. **NEVER** enable the MkDocs `offline` plugin — it forces `.html` suffixes on all URLs, breaking SEO authority and thousands of existing deep-links. This is a hard, non-negotiable rule.
+
+## YouTube Video Hub & Channel Sync (Mandatory)
+- **Single Source of Truth (`src/v2_video_portal.py`)**: `04.1. V2 Publisher` regenerates `v2-docs/videos/index.md` via `src/v2_video_portal.py`. Always update `PLAYLIST_DATES`, `known_playlist_ids`, the domain table, and track count inside `src/v2_video_portal.py`, and run `PYTHONPATH=. python3 src/v2_video_portal.py` before pushing.
+- **Podcast Playlist Isolation**: `PLBMAtCXWYfZA` (EN Podcasts) and `PLB-3xSV3dAoU` (ES Podcasts) MUST ONLY contain genuine two-host NotebookLM Audio Overviews without slides/visuals (never explainer slide videos or Shorts).
+- **YouTube Upload Standards**: Set `containsSyntheticMedia: True` ("Uso de IA"), `privacyStatus: "public"`, `embeddable: True`, `publicStatsViewable: True`, `selfDeclaredMadeForKids: False`, and include HTTP-200 verified official documentation URLs per topic in every video description. Sync organizer rules in `~/.gemini/config/skills/nubenetes-youtube-publishing/SKILL.md`.
