@@ -129,7 +129,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **Verified Online Links**: 12,855 / 16,932 (75.9%)
     - **Fresh Ecosystem Signal (2025–2026)**: 4,044 recently published or actively maintained resources.
     - **Deep AI Architectural Summaries**: 11,719 / 16,932 (69.2%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 1,890 / 1,942 (97.3%) repositories tracked (1,445 with verified open-source licenses)
+    - **GitHub Metadata & SPDX Licenses**: 1,941 / 1,942 (99.9%) repositories tracked (1,483 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)
 
@@ -141,6 +141,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Nov 23, 2026</span></div>
 <input type="checkbox" id="trend-expand-now" class="trending-toggle">
 <div class="trending-grid">
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
+  <div class="trending-card__title"><a href="https://github.com/skypilot-org/skypilot">SkyPilot: Cross-Neocloud Compute Broker</a></div>
+  <div class="trending-card__meta">2026-11-28 · 10.9k★</div>
+  <div class="trending-card__why">SkyPilot solves Neocloud fragmentation by providing a declarative YAML broker for automated GPU provisioning and spot recovery across Nebius, Lambda, RunPod, Civo, and hyperscalers.</div>
+</div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">OpenShift / Red Hat</div>
@@ -175,13 +182,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__title"><a href="https://www.ovhcloud.com/en-ie">OVHcloud Public Cloud and Bare Metal</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
   <div class="trending-card__why">Anchors Europe's largest homegrown cloud ecosystem with SecNumCloud-qualified infrastructure, a 3-AZ Paris region, and zero egress fees that eliminate hyperscaler lock-in.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
-  <div class="trending-card__title"><a href="https://github.com/NVIDIA/KAI-Scheduler">NVIDIA KAI Scheduler (Open-Source Run:ai Engine)</a></div>
-  <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Open-sourcing the Run:ai scheduling engine brings production-grade gang scheduling, fractional GPU sharing, and fair-share preemption natively to Kubernetes Neocloud clusters.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -724,7 +724,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#datacenter" title="1 resources">Datacenter<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#day-2-ops" title="1 resources">Day-2-Ops<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#daybreak" title="1 resources">Daybreak<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1384 resources">De Facto Standard<span class="v2-heat-n">1384</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1387 resources">De Facto Standard<span class="v2-heat-n">1387</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#decisions-api" title="1 resources">Decisions-Api<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#defense" title="2 resources">Defense<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#deployment" title="1 resources">Deployment<span class="v2-heat-n">1</span></a>
@@ -790,7 +790,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-architecture" title="1 resources">Enterprise-Architecture<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-context" title="1 resources">Enterprise-Context<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-integration" title="1 resources">Enterprise-Integration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1542 resources">Enterprise-Stable<span class="v2-heat-n">1542</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1545 resources">Enterprise-Stable<span class="v2-heat-n">1545</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#environments" title="1 resources">Environments<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#erlang-content" title="1 resources">Erlang<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>

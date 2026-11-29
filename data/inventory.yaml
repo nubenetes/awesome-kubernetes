@@ -752331,6 +752331,7 @@ https://github.com/rook/rook:
   - Cloud-Native Kubernetes Disaster Recovery and Storage Replication
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/eu-cloud-resilience-sla.md
   v2_locations:
@@ -757623,6 +757624,7 @@ https://github.com/skypilot-org/skypilot:
   - Neocloud IaC Providers and Multi-Cloud Schedulers
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[GPU]'
   - '[NEOCLOUD]'
   - '[SOVEREIGN-EU]'
@@ -757970,6 +757972,7 @@ https://github.com/BerriAI/litellm:
   - Neocloud IaC Maturity, GPU FinOps & SLAs
   - GPU Health Telemetry and Inference AI Gateways
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[LLM]'
   - '[NEOCLOUD]'
@@ -758010,6 +758013,7 @@ https://github.com/sgl-project/sglang:
   - Neocloud IaC Maturity, GPU FinOps & SLAs
   - GPU Health Telemetry and Inference AI Gateways
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[GPU]'
   - '[LLM]'
@@ -762517,6 +762521,7 @@ https://github.com/NVIDIA/nccl:
   - GPU Silicon and Non-Blocking AI Networking Fabrics
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[GPU]'
   - '[NEOCLOUD]'
   v1_locations:
@@ -762592,6 +762597,7 @@ https://github.com/NVIDIA/TensorRT-LLM:
   - GPU Fabrics, InfiniBand, Slurm vs K8s & Storage
   - Slurm vs Kubernetes GPU Schedulers and Distributed Inference
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[GPU]'
   - '[LLM]'

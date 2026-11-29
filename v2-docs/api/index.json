@@ -6676,73 +6676,76 @@
       ],
       "top_resources": [
         {
-          "title": "3DS OUTSCALE Official Terraform Provider",
-          "url": "https://github.com/outscale/terraform-provider-outscale",
+          "title": "Proxmox VE Terraform Provider (bpg/proxmox)",
+          "url": "https://github.com/bpg/terraform-provider-proxmox",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 2333,
+          "gh_license": "MPL-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[HYPERVISOR]"
+          ],
+          "summary": "Actively maintained declarative provider enabling hyperscaler-grade VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data centers."
+        },
+        {
+          "title": "Cluster API Provider Hetzner (CAPH by Syself)",
+          "url": "https://github.com/syself/cluster-api-provider-hetzner",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 1141,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Official IaC provider for SecNumCloud-qualified 3DS OUTSCALE infrastructure covering OKS Kubernetes, Nets/VPCs, security groups, and volumes."
+          "summary": "CNCF Cluster API provider managing full self-healing Kubernetes lifecycle across Hetzner Cloud VMs and Dedicated bare-metal Robot servers."
         },
         {
-          "title": "Anexia Engine (ANXCloud) Official Terraform Provider",
-          "url": "https://github.com/anexia-it/terraform-provider-anxcloud",
+          "title": "Hetzner Cloud Official Terraform Provider",
+          "url": "https://github.com/hetznercloud/terraform-provider-hcloud",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 751,
+          "gh_license": "MPL-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Official Austrian/DACH IaC provider automating Anexia VMs, Managed Kubernetes clusters, VLANs, DNS, and Load Balancers."
+          "summary": "Fast, ultra-reliable OpenTofu/Terraform provider for Hetzner Cloud servers, private networks, firewalls, volumes, load balancers, and autoscaling node pools."
         },
         {
-          "title": "Brightbox Official Terraform Provider",
-          "url": "https://github.com/brightbox/terraform-provider-brightbox",
+          "title": "Cluster API Provider Proxmox (CAPMOX by IONOS)",
+          "url": "https://github.com/ionos-cloud/cluster-api-provider-proxmox",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 500,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
+            "[HYPERVISOR]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Official British IaaS provider automating UK cloud servers, cloud IPs, load balancers, firewall policies, and Orbit storage."
+          "summary": "Enterprise Cluster API provider built by IONOS Cloud for declarative multi-cluster Kubernetes orchestration directly on Proxmox VE clusters."
         },
         {
-          "title": "Civo Official Terraform Provider",
-          "url": "https://github.com/civo/terraform-provider-civo",
+          "title": "OpenStack Standard Terraform Provider",
+          "url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 479,
+          "gh_license": "MPL-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
+            "[HYPERVISOR]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Lightweight IaC provider for Civo K3s/Talos Managed Kubernetes clusters, firewalls, networks, and UK Sovereign workloads."
-        },
-        {
-          "title": "Clever Cloud Official Terraform Provider",
-          "url": "https://github.com/CleverCloud/terraform-provider-clevercloud",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Official French PaaS Terraform provider managing zero-ops runtimes, PostgreSQL/Redis/Materia databases, and Keycloak add-ons."
+          "summary": "Universal open-source IaC provider enabling write-once infrastructure modules across European OpenStack sovereign clouds (Cleura, Elastx, Stackscale, City Cloud, OVH/STACKIT OpenStack layers)."
         }
       ]
     },
@@ -6938,10 +6941,25 @@
       "top_tags": [
         "[EMERGING]",
         "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]",
         "[SOVEREIGN-EU]"
       ],
       "top_resources": [
+        {
+          "title": "Rook Ceph Cloud-Native Storage Operator",
+          "url": "https://github.com/rook/rook",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 13723,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]"
+          ],
+          "summary": "Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers."
+        },
         {
           "title": "CloudNativePG PostgreSQL Operator",
           "url": "https://cloudnative-pg.io",
@@ -6969,19 +6987,6 @@
             "[HYPERVISOR]"
           ],
           "summary": "Enterprise deduplicating backup server with client-side encryption, Zstandard compression, and offsite pull/sync replication for zero-license sovereign Proxmox VE estates."
-        },
-        {
-          "title": "Rook Ceph Cloud-Native Storage Operator",
-          "url": "https://github.com/rook/rook",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers."
         },
         {
           "title": "Veeam Data Platform and CDP Replication",
@@ -7578,9 +7583,9 @@
         "[EMERGING]",
         "[GPU]",
         "[NEOCLOUD]",
-        "[LLM]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
+        "[LLM]",
         "[GUIDE]",
         "[MLOPS]"
       ],
@@ -7780,8 +7785,9 @@
         "[NEOCLOUD]",
         "[SOVEREIGN-EU]",
         "[LLM]",
+        "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]"
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -7798,61 +7804,70 @@
           "summary": "The official repository for OpenCost, the CNCF sandbox standard defining vendor-neutral APIs for cloud-native cost allocation. Operates as an open-source real-time metrics exporter for Prometheus, serving as the..."
         },
         {
-          "title": "Civo Official Terraform Provider",
-          "url": "https://github.com/civo/terraform-provider-civo",
+          "title": "LiteLLM Open-Source AI Gateway and Failover Proxy",
+          "url": "https://github.com/BerriAI/litellm",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
+          "gh_stars": 64125,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
+            "[DE FACTO STANDARD]",
             "[EMERGING]",
+            "[LLM]",
+            "[NEOCLOUD]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Lightweight IaC provider for Civo K3s/Talos Managed Kubernetes clusters, firewalls, networks, and UK Sovereign workloads."
+          "summary": "Unified OpenAI-format proxy routing inference traffic seamlessly across Neocloud vLLM endpoints (Nebius, Scaleway, Together, Fireworks, Regolo) and hyperscalers with latency/cost fallbacks."
         },
         {
-          "title": "CoreWeave NCCL Multi-Node Health Tests",
-          "url": "https://github.com/coreweave/nccl-tests",
+          "title": "SGLang: High-Performance Structured LLM Serving",
+          "url": "https://github.com/sgl-project/sglang",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 39182,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[GPU]",
+            "[LLM]",
+            "[NEOCLOUD]"
+          ],
+          "summary": "Fast open-source LLM runtime leveraging RadixAttention prefix caching to slash Neocloud GPU compute requirements on agentic and multi-turn RAG workloads."
+        },
+        {
+          "title": "SkyPilot: Cross-Neocloud Compute Broker",
+          "url": "https://github.com/skypilot-org/skypilot",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 10903,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]",
+            "[GPU]",
+            "[NEOCLOUD]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Single YAML abstraction automatically hunting cheapest available GPUs across Nebius, Lambda, RunPod, Fluidstack, Civo, AWS, Azure, and GCP with automatic spot recovery."
+        },
+        {
+          "title": "NVIDIA DCGM Exporter for Prometheus",
+          "url": "https://github.com/NVIDIA/dcgm-exporter",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 1945,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
             "[GPU]",
             "[NEOCLOUD]"
           ],
-          "summary": "Reference distributed GPU fabric burn-in tests measuring AllReduce bus bandwidth and catching degraded InfiniBand/NVLink links before paying for long training epochs."
-        },
-        {
-          "title": "Crusoe Official Terraform Provider (`crusoecloud/crusoe`)",
-          "url": "https://github.com/crusoecloud/terraform-provider-crusoe",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[NEOCLOUD]"
-          ],
-          "summary": "Terraform provider provisioning clean-energy Crusoe H100/H200/Blackwell VMs, InfiniBand partition networks, Kubernetes clusters, and NVMe disks."
-        },
-        {
-          "title": "DigitalOcean Official Terraform Provider (`digitalocean/digitalocean`)",
-          "url": "https://github.com/digitalocean/terraform-provider-digitalocean",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]"
-          ],
-          "summary": "Mature Terraform/OpenTofu provider automating DigitalOcean GPU Droplets (H100/H200/MI300X), DOKS Kubernetes GPU node pools, VPCs, and Spaces S3 storage."
+          "summary": "Essential Kubernetes DaemonSet exporting per-GPU SM occupancy, NVLink errors, XID fault codes, memory bandwidth, and power telemetry for goodput SLA enforcement."
         }
       ]
     },
