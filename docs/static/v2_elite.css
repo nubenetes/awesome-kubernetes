@@ -2172,3 +2172,58 @@ input[type="text"] {
   .eu-hub-link:hover .eu-hub-card,
   .eu-hub-link:focus-visible .eu-hub-card { transform: none; }
 }
+
+/* ---------------------------------------------------- */
+/* DEVOPS BIG PICTURE (FROM LS TO KUBECTL) SHOWCASE     */
+/* ---------------------------------------------------- */
+.devops-stack-showcase {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.25rem;
+  margin: 1.25rem 0 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(38, 50, 56, 0.14);
+  background: rgba(38, 50, 56, 0.025);
+}
+[data-md-color-scheme="slate"] .devops-stack-showcase {
+  border-color: rgba(34, 211, 238, 0.16);
+  background: rgba(255, 255, 255, 0.02);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 980px) {
+  .devops-stack-showcase {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    padding: 1.5rem;
+    gap: 1.75rem;
+  }
+}
+.devops-stack-visual {
+  display: flex;
+  justify-content: center;
+}
+.devops-stack-image {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+.devops-stack-guide h3 {
+  margin-top: 0 !important;
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
+}
+.devops-stack-guide ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.15rem;
+}
+.devops-stack-guide li {
+  margin-bottom: 0.75rem;
+  line-height: 1.55;
+  font-size: 0.85rem;
+}
+.devops-stack-guide li:last-child {
+  margin-bottom: 0;
+}

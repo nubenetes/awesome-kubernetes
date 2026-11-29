@@ -354,6 +354,31 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 
 
+## The DevOps Big Picture: From ls to kubectl
+
+!!! info "Provider-Agnostic Cloud-Native Stack"
+    Every DevOps journey starts with `ls` — and before you know it, you are debugging pod events with `kubectl` at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production **every layer builds on the one before it**.
+    Explore every layer across the Nubenetes V2 hubs linked below — or jump directly to the [DevOps Architectural Hub](devops.md).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
+
+![From ls to kubectl: The DevOps Big Picture — five concentric provider-agnostic layers covering Linux, Containers, Kubernetes, Platform Layer, and Day 2 Operations](images/devops-big-picture.svg){: .devops-stack-image loading="lazy" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+### Layer-by-Layer Production Breakdown
+
+- 🐧 **Linux** ([Linux and SSH](linux.md)): Users and groups, file permissions, `systemd`, networking, storage, and kernel security (`SELinux` / `AppArmor`) — *“It’s probably permissions.”*
+- 📦 **Containers** ([Docker](docker.md) · [Container Managers](container-managers.md) · [Registries](registries.md)): OCI runtimes (`containerd`, `CRI-O`, Docker, Podman), `Dockerfile` / `Containerfile` builds, rootless containers, image tags, volumes, and registries — *“It works in my container.”*
+- ☸️ **Kubernetes** ([Kubernetes](kubernetes.md) · [kubectl](kubectl-commands.md) · [Storage](kubernetes-storage.md)): `kubectl` CLI, Pods, Deployments, Services, readiness and liveness probes, ConfigMaps and Secrets, and Persistent Volumes — *“The pod is Running. Why is READY 0/1?”*
+- 🧩 **Platform Layer** ([Networking and Gateway API](kubernetes-networking.md) · [Operators](kubernetes-operators-controllers.md) · [Security](kubernetes-security.md) · [Developer Portals](developerportals.md)): Namespaces and quotas, Ingress and Gateway API, `Helm` and `Kustomize`, Operators and CRDs, RBAC and policy engines (`OPA` / `Kyverno`), and service meshes / Internal Developer Portals — *“I came to deploy one app. Now I’m reading pod events.”*
+- 🛠️ **Day 2 Operations** ([GitOps](gitops.md) · [IaC](iac.md) · [Monitoring](monitoring.md) · [SRE](sre.md) · [Backup](kubernetes-backup-migrations.md) · [FinOps](finops.md)): Infrastructure as Code (`OpenTofu` / `Terraform` / `Ansible`), GitOps (`Argo CD` / `Flux`), observability and alerting, backups (`Velero`), cluster upgrades, app rollbacks, incident response, and capacity / FinOps — *“Who’s on call this weekend?”*
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">

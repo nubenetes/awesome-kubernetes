@@ -31,6 +31,10 @@ from src.eu_sovereign_blueprints import EU_SOVEREIGN_BLUEPRINTS
 from src.neoclouds_blueprints import NEOCLOUDS_BLUEPRINTS
 from src.ai_engineering_blueprint import get_ai_engineering_blueprints
 from src.ai_engineering_generator import generate_ai_engineering_chart
+from src.devops_big_picture_generator import (
+    build_devops_big_picture_section,
+    generate_devops_big_picture_svg,
+)
 
 
 def nuclear_strip(text: str) -> str:
@@ -1721,7 +1725,11 @@ class V2VisionEngine:
                 with open(index_path, "r", encoding="utf-8") as f:
                     idx_content = f.read()
                 start_marker = "## Trending Now\n\n"
-                end_marker = "\n## The Cloud Native Universe We Track"
+                end_marker = (
+                    "\n## The DevOps Big Picture: From ls to kubectl"
+                    if "\n## The DevOps Big Picture: From ls to kubectl" in idx_content
+                    else "\n## The Cloud Native Universe We Track"
+                )
                 if start_marker in idx_content and end_marker in idx_content:
                     before, rest = idx_content.split(start_marker, 1)
                     _, after = rest.split(end_marker, 1)
@@ -2154,6 +2162,7 @@ class V2VisionEngine:
             # signature YouTube mosaic (which now closes the page as a brand showcase).
             "## Trending Now\n\n"
             f"{pulse_md}\n\n"
+            f"{build_devops_big_picture_section(heading_level='##', include_anchor_note=True)}"
             "## The Cloud Native Universe We Track\n\n"
             f"<center markdown=\"1\">\n{mosaic_html}\n</center>\n\n"
             # Label Heatmap: full tag cloud sized by resource count, deep-linking
@@ -2299,6 +2308,7 @@ class V2VisionEngine:
         )
         
         generate_ai_engineering_chart()
+        generate_devops_big_picture_svg()
         _ai_eng_blueprints = get_ai_engineering_blueprints()
 
         with open(os.path.join(V2_DIR, "methodology.md"), "w") as f: f.write(methodology_md)
@@ -2930,6 +2940,13 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
 """
                 _body = f"{elearning_blueprint}\n\n" + _body
                 assert "AI Courses and NVIDIA 2026 Certification Guide" in _body, "Safety assertion failed: E-Learning blueprint injection skipped!"
+
+            if f_name == "devops.md":
+                devops_blueprint = build_devops_big_picture_section(
+                    heading_level="##", include_anchor_note=False
+                )
+                _body = f"{devops_blueprint}\n" + _body
+                assert "The DevOps Big Picture: From ls to kubectl" in _body, "Safety assertion failed: DevOps Big Picture blueprint injection skipped!"
 
 
             # The flagship "Awesome Lists" page gets a high-impact hero + a grid
