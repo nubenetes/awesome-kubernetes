@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.17.2]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.2) - 2026-11-29
+
+### Changed
+- **4-Mode AI Platform Continuum SVG & Nested Provider Breakdown (`src/ai_big_picture_generator.py`, `docs/images/ai-big-picture.svg`, `docs/static/v2_elite.css`, `tests/test_ai_big_picture.py`)**:
+  - Expanded Ring 4 of *The AI Engineering Big Picture* (`AI Platform Layer`) to 8 sectors and added a 4-card visual Execution Continuum legend directly inside `docs/images/ai-big-picture.svg` (`1164x1428` viewBox) covering **Mode 1: Pure Serverless & Edge** (`Cloudflare Agents`, `Modal`, `Baseten`, `Together`, `Fireworks`, `Groq`, `Vercel AI`, `Supabase`), **Mode 2: Managed Cloud & Lakehouse Serverless** (`Azure AI Foundry`, `AWS Bedrock AgentCore`, `Vertex AI Agent Engine`, `IBM watsonx` SaaS, `Databricks Mosaic AI`, `Snowflake Cortex`), **Mode 3: Hybrid Managed Control Plane + Optional Kubernetes Compute** (`Foundry + AKS/Arc/KAITO`, `Bedrock/Strands + SageMaker HyperPod on EKS`, `Vertex AI + GKE Inference Gateway`, `watsonx + OpenShift`, `Snowflake SPCS`, `Cohere North`), and **Mode 4: Full Self-Hosted Sovereign Kubernetes** (`OpenShift AI`, `Kubeflow`, `KubeRay`, `vLLM`, `llm-d`, `KServe`, `DRA`/`Kueue`).
+  - Replaced flat ring paragraphs with structured multi-level nested bullet lists across all 5 rings plus a collapsible **Mode 2 vs Mode 3 Hybrid vs Mode 4 Decision Guide** explaining why and when enterprises attach Kubernetes execution targets to managed AI control planes.
+
 ## [[2.17.1]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.1) - 2026-11-29
 
 ### Changed
