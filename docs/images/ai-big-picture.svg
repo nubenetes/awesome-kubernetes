@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 1216" width="100%" role="img" aria-labelledby="ai-bp-title ai-bp-desc">
+  <title id="ai-bp-title">From Prompts to MCP Agents: The AI Engineering Big Picture</title>
+  <desc id="ai-bp-desc">Five concentric layers of the Enterprise AI, RAG, and Agentic Stack: LLM Core, RAG and Memory, AI and MCP Agents, Enterprise AI, and LLMOps and Evals.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="1160" height="1212" rx="22" fill="#F6F8FC" stroke="#CBD5E1" stroke-width="2" />
+  <text x="582.0" y="48" text-anchor="middle" class="font-sans" font-size="23" font-weight="700" fill="#1E293B">From <tspan class="font-mono" fill="#4338CA" font-weight="700">prompt</tspan> to <tspan class="font-mono" fill="#4338CA" font-weight="700">MCP</tspan> Agents:</text>
+  <text x="582.0" y="94" text-anchor="middle" class="font-sans" font-size="42" font-weight="800" fill="#0F172A">The AI Engineering Big Picture</text>
+  <text x="582.0" y="124" text-anchor="middle" class="font-sans" font-size="14.5" font-weight="500" fill="#334155">Enterprise AI, RAG &amp; Agentic Stack: every production layer builds on the one before it</text>
+  <circle cx="582.0" cy="656.0" r="512.0" fill="#F9E3EE" stroke="#C97BA3" stroke-width="2.2" />
+  <circle cx="495.0" cy="656.0" r="411.0" fill="#DFECFA" stroke="#659AD2" stroke-width="2.2" />
+  <circle cx="411.0" cy="656.0" r="313.0" fill="#DDF4E8" stroke="#5CB68B" stroke-width="2.2" />
+  <circle cx="331.0" cy="656.0" r="219.0" fill="#DDF3F5" stroke="#56B3BE" stroke-width="2.2" />
+  <circle cx="254.0" cy="656.0" r="128.0" fill="#E8E5FA" stroke="#8B7FD6" stroke-width="2.2" />
+  <line x1="263.1" y1="528.3" x2="228.2" y2="462.6" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="340.9" y1="562.0" x2="353.9" y2="438.2" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="372.2" y1="606.9" x2="471.8" y2="488.2" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="381.0" y1="639.8" x2="539.3" y2="588.3" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="380.4" y1="676.0" x2="534.1" y2="738.0" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="370.1" y1="709.8" x2="459.7" y2="833.2" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="337.8" y1="752.8" x2="346.3" y2="874.5" stroke="#86CBD3" stroke-width="1.3" />
+  <line x1="263.1" y1="783.7" x2="228.2" y2="849.4" stroke="#86CBD3" stroke-width="1.3" />
+  <text x="298.8" y="490.6" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="298.8" dy="-9.0">Chunking &amp;</tspan><tspan x="298.8" dy="18.0">Ingestion</tspan></text>
+  <text x="388.7" y="520.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="388.7" dy="-9.0">Hybrid Search</tspan><tspan x="388.7" dy="18.0">(BM25 + Vec)</tspan></text>
+  <text x="445.3" y="578.9" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="445.3" dy="-9.0">Vector DBs</tspan><tspan x="445.3" dy="18.0">&amp; pgvector</tspan></text>
+  <text x="440.2" y="741.3" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="440.2" dy="-0.0">Reranking</tspan></text>
+  <text x="382.0" y="796.1" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="382.0" dy="-9.0">GraphRAG &amp;</tspan><tspan x="382.0" dy="18.0">PageIndex</tspan></text>
+  <text x="295.8" y="821.6" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="rag_memory"><tspan x="295.8" dy="-9.0">Agent</tspan><tspan x="295.8" dy="18.0">Memory</tspan></text>
+  <line x1="287.1" y1="441.4" x2="254.5" y2="384.9" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="396.4" y1="447.0" x2="389.2" y2="343.8" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="477.0" y1="492.7" x2="528.3" y2="365.8" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="524.6" y1="553.7" x2="643.6" y2="446.6" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="546.5" y1="617.1" x2="711.9" y2="569.7" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="544.5" y1="704.6" x2="705.1" y2="763.1" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="513.1" y1="777.7" x2="612.2" y2="895.8" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="431.5" y1="850.6" x2="443.7" y2="967.3" stroke="#8BD0AE" stroke-width="1.3" />
+  <line x1="296.0" y1="872.2" x2="264.1" y2="932.4" stroke="#8BD0AE" stroke-width="1.3" />
+  <text x="331.8" y="397.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="331.8" dy="-9.0">MCP Servers</tspan><tspan x="331.8" dy="18.0">&amp; Clients</tspan></text>
+  <text x="450.5" y="406.7" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="450.5" dy="-9.0">Tool Use &amp;</tspan><tspan x="450.5" dy="18.0">Schemas</tspan></text>
+  <text x="547.5" y="461.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="547.5" dy="-9.0">Stateful</tspan><tspan x="547.5" dy="18.0">Graphs</tspan></text>
+  <text x="611.5" y="544.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="611.5" dy="-9.0">A2A Multi-</tspan><tspan x="611.5" dy="18.0">Agent</tspan></text>
+  <text x="600.1" y="788.4" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="600.1" dy="-9.0">Code</tspan><tspan x="600.1" dy="18.0">Sandboxes</tspan></text>
+  <text x="506.3" y="880.6" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="506.3" dy="-9.0">Human-in-</tspan><tspan x="506.3" dy="18.0">the-Loop</tspan></text>
+  <text x="360.2" y="917.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="mcp_agents"><tspan x="360.2" dy="-9.0">Durable</tspan><tspan x="360.2" dy="18.0">Workflows</tspan></text>
+  <line x1="333.7" y1="352.7" x2="302.0" y2="293.1" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="535.4" y1="368.8" x2="552.2" y2="249.0" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="662.6" y1="469.8" x2="770.0" y2="350.6" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="718.2" y1="596.2" x2="892.0" y2="549.6" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="711.5" y1="743.5" x2="876.1" y2="810.0" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="642.5" y1="866.7" x2="730.7" y2="992.7" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="505.4" y1="954.4" x2="509.3" y2="1066.7" stroke="#93BAE3" stroke-width="1.3" />
+  <line x1="321.8" y1="956.0" x2="289.5" y2="1011.9" stroke="#93BAE3" stroke-width="1.3" />
+  <text x="431.8" y="297.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="431.8" dy="-9.0">AI Gateways</tspan><tspan x="431.8" dy="18.0">&amp; Routing</tspan></text>
+  <text x="638.5" y="348.3" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="638.5" dy="-9.0">vLLM, llm-d</tspan><tspan x="638.5" dy="18.0">&amp; KServe</tspan></text>
+  <text x="771.8" y="486.4" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="771.8" dy="-9.0">Cloud AI</tspan><tspan x="771.8" dy="18.0">Foundries</tspan></text>
+  <text x="750.9" y="859.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="750.9" dy="-9.0">GPU Scheduling</tspan><tspan x="750.9" dy="18.0">(DRA / Kueue)</tspan></text>
+  <text x="604.0" y="981.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="604.0" dy="-9.0">Agent IAM</tspan><tspan x="604.0" dy="18.0">&amp; Doc RBAC</tspan></text>
+  <text x="406.3" y="1011.9" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="406.3" dy="-9.0">Sovereign &amp;</tspan><tspan x="406.3" dy="18.0">Hybrid K8s</tspan></text>
+  <line x1="358.2" y1="268.4" x2="326.0" y2="212.6" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="567.9" y1="251.5" x2="564.1" y2="144.3" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="736.9" y1="323.7" x2="798.4" y2="192.0" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="849.1" y1="447.3" x2="985.5" y2="340.8" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="900.4" y1="588.3" x2="1082.8" y2="549.5" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="893.4" y1="757.2" x2="1068.9" y2="814.2" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="829.4" y1="894.9" x2="950.3" y2="1011.7" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="709.6" y1="1006.5" x2="757.1" y2="1137.1" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="539.1" y1="1064.6" x2="528.5" y2="1165.2" stroke="#DDA0BF" stroke-width="1.3" />
+  <line x1="343.3" y1="1038.0" x2="310.7" y2="1090.2" stroke="#DDA0BF" stroke-width="1.3" />
+  <text x="452.7" y="205.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="452.7" dy="-9.0">Eval Harnesses</tspan><tspan x="452.7" dy="18.0">&amp; CI Gates</tspan></text>
+  <text x="671.4" y="216.6" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="671.4" dy="-9.0">OTel GenAI</tspan><tspan x="671.4" dy="18.0">Tracing</tspan></text>
+  <text x="850.7" y="318.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="850.7" dy="-9.0">Guardrails &amp;</tspan><tspan x="850.7" dy="18.0">PII Shields</tspan></text>
+  <text x="963.8" y="478.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="963.8" dy="-9.0">Red Teaming</tspan><tspan x="963.8" dy="18.0">&amp; Safety</tspan></text>
+  <text x="944.6" y="873.9" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="944.6" dy="-9.0">Model Drift</tspan><tspan x="944.6" dy="18.0">&amp; Fallbacks</tspan></text>
+  <text x="818.7" y="1020.4" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="818.7" dy="-9.0">Semantic</tspan><tspan x="818.7" dy="18.0">Caching</tspan></text>
+  <text x="637.0" y="1104.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="637.0" dy="-9.0">EU AI Act</tspan><tspan x="637.0" dy="18.0">&amp; Audit Logs</tspan></text>
+  <text x="428.5" y="1101.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llmops_evals"><tspan x="428.5" dy="-9.0">Token</tspan><tspan x="428.5" dy="18.0">FinOps</tspan></text>
+  <line x1="254.0" y1="528.0" x2="254.0" y2="632.0" stroke="#ADA4E5" stroke-width="1.2" />
+  <line x1="142.0" y1="594.0" x2="366.0" y2="594.0" stroke="#ADA4E5" stroke-width="1.2" />
+  <line x1="254.0" y1="720.0" x2="254.0" y2="784.0" stroke="#ADA4E5" stroke-width="1.2" />
+  <line x1="143.1" y1="720.0" x2="364.9" y2="720.0" stroke="#ADA4E5" stroke-width="1.2" />
+  <text x="212.0" y="572.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="212.0" dy="-7.6">Tokens &amp;</tspan><tspan x="212.0" dy="15.2">Context</tspan></text>
+  <text x="296.0" y="572.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="296.0" dy="-7.6">Structured</tspan><tspan x="296.0" dy="15.2">Outputs</tspan></text>
+  <text x="202.0" y="614.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="202.0" dy="-0.0">Embeddings</tspan></text>
+  <text x="306.0" y="614.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="306.0" dy="-0.0">Streaming</tspan></text>
+  <text x="214.0" y="742.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="214.0" dy="-0.0">Prompting</tspan></text>
+  <text x="294.0" y="742.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="llm_core"><tspan x="294.0" dy="-7.6">Tool</tspan><tspan x="294.0" dy="15.2">Calling</tspan></text>
+  <rect x="180.0" y="639.0" width="148.0" height="34.0" rx="8" fill="#4338CA" data-role="layer-pill" data-layer="llm_core" />
+  <text x="254.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="llm_core">LLM Core</text>
+  <text x="254.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="llm_core"><tspan x="254.0" dy="-7.2">“It worked in</tspan><tspan x="254.0" dy="14.5">the playground.”</tspan></text>
+  <rect x="398.0" y="639.0" width="136.0" height="34.0" rx="8" fill="#0E6470" data-role="layer-pill" data-layer="rag_memory" />
+  <text x="466.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="rag_memory">RAG &amp; Memory</text>
+  <text x="466.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="rag_memory"><tspan x="466.0" dy="-7.2">“Why did RAG retrieve</tspan><tspan x="466.0" dy="14.5">the 2021 policy?”</tspan></text>
+  <rect x="564.0" y="639.0" width="148.0" height="34.0" rx="8" fill="#116142" data-role="layer-pill" data-layer="mcp_agents" />
+  <text x="638.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="mcp_agents">AI &amp; MCP Agents</text>
+  <text x="638.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="mcp_agents"><tspan x="638.0" dy="-7.2">“The agent called</tspan><tspan x="638.0" dy="14.5">the tool 47 times.”</tspan></text>
+  <rect x="746.0" y="639.0" width="138.0" height="34.0" rx="8" fill="#1B4F8C" data-role="layer-pill" data-layer="enterprise_ai" />
+  <text x="815.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="enterprise_ai">Enterprise AI</text>
+  <text x="815.0" y="701.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="enterprise_ai"><tspan x="815.0" dy="-14.5">“I shipped one copilot.</tspan><tspan x="815.0" dy="14.5">Now I’m tuning</tspan><tspan x="815.0" dy="14.5">KV cache.”</tspan></text>
+  <rect x="924.0" y="639.0" width="152.0" height="34.0" rx="8" fill="#881D55" data-role="layer-pill" data-layer="llmops_evals" />
+  <text x="1000.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="llmops_evals">LLMOps &amp; Evals</text>
+  <text x="1000.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="llmops_evals"><tspan x="1000.0" dy="-7.2">“Who burned €40k</tspan><tspan x="1000.0" dy="14.5">in tokens overnight?”</tspan></text>
+  <line x1="333.0" y1="656.0" x2="387.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <polygon points="393.0,656.0 386.0,652.0 386.0,660.0" fill="#475569" />
+  <line x1="539.0" y1="656.0" x2="553.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <polygon points="559.0,656.0 552.0,652.0 552.0,660.0" fill="#475569" />
+  <line x1="717.0" y1="656.0" x2="735.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <polygon points="741.0,656.0 734.0,652.0 734.0,660.0" fill="#475569" />
+  <line x1="889.0" y1="656.0" x2="913.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <polygon points="919.0,656.0 912.0,652.0 912.0,660.0" fill="#475569" />
+  <text x="582.0" y="1198" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="600" fill="#475569">Nubenetes V2 · Enterprise AI, RAG &amp; MCP Agentic Architecture Stack</text>
+</svg>

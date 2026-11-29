@@ -1441,6 +1441,7 @@ To maintain transparency and ease of navigation, all key configuration, database
 - **Orchestration Core:** [`src/main.py`](src/main.py) - Master coordinator for discovery and evaluation.
 - **Curator Logic:** [`src/agentic_curator.py`](src/agentic_curator.py) - Primary classification and description engine.
 - **V2 Vision Engine:** [`src/v2_optimizer.py`](src/v2_optimizer.py) - Elite portal generation and maturity scoring.
+- **V2 Architecture Showcases:** [`src/devops_big_picture_generator.py`](src/devops_big_picture_generator.py) | [`src/ai_big_picture_generator.py`](src/ai_big_picture_generator.py) - Deterministic concentric SVG diagrams and production layer blueprints for Cloud-Native DevOps and Enterprise AI / MCP Agents.
 - **Video Hub Enrichment:** [`src/enrich_videos.py`](src/enrich_videos.py) - High-fidelity synthesis using **yt-dlp** and transcripts.
 - **Video Portal Logic:** [`src/v2_video_portal.py`](src/v2_video_portal.py) - Categorized layout with **O'Reilly Journey Builder**, automated watch-to-embed YouTube conversion, and markdownlint-safe bullet formatting.
 - **V2 Specialized Agents:**

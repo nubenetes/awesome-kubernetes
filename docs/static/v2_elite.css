@@ -2265,7 +2265,8 @@ input[type="text"] {
   color: #09090b !important;
   transform: translateY(-1px);
 }
-.devops-stack-guide h3 {
+.devops-stack-guide h3,
+.devops-stack-guide h4 {
   margin-top: 0 !important;
   font-size: 1.05rem;
   letter-spacing: -0.01em;

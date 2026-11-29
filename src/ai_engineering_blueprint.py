@@ -1,19 +1,22 @@
 """V2 Elite blueprints for the AI Engineering Hub and its 4 specialized pillar child pages."""
 
+from src.ai_big_picture_generator import build_ai_big_picture_section
 from src.ai_engineering_generator import generate_skills_table_md, load_skills_data
 
 
 def _build_parent_blueprint() -> str:
     skills_table = generate_skills_table_md(load_skills_data())
+    ai_big_picture = build_ai_big_picture_section(heading_level="###", include_anchor_note=False)
     return f"""## Executive Summary: Why Python Alone Is Not Enough in 2026
 
 1. [Specialized Deep-Dive Pillar Hubs](#specialized-deep-dive-pillar-hubs)
-2. [Top Skills Mentioned in AI Engineer Job Postings (2026 Benchmark)](#top-skills-mentioned-in-ai-engineer-job-postings-2026-benchmark)
-3. [2026 Industry Market Data and Macro Trends](#2026-industry-market-data-and-macro-trends)
-4. [The 2026 AI Engineering Skill Stack (4 Pillars and 20 Core Competencies)](#the-2026-ai-engineering-skill-stack-4-pillars-and-20-core-competencies)
-5. [AI Engineer vs ML Engineer vs Cloud-Native Platform Engineer](#ai-engineer-vs-ml-engineer-vs-cloud-native-platform-engineer)
-6. [7-Step AI Engineering Learning Roadmap (Learn, Build, Ship)](#7-step-ai-engineering-learning-roadmap-learn-build-ship)
-7. [Principal Tools, Model Providers and Foundation Models](#principal-tools-model-providers-and-foundation-models)
+2. [The AI Engineering Big Picture: From Prompts to MCP Agents](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents)
+3. [Top Skills Mentioned in AI Engineer Job Postings (2026 Benchmark)](#top-skills-mentioned-in-ai-engineer-job-postings-2026-benchmark)
+4. [2026 Industry Market Data and Macro Trends](#2026-industry-market-data-and-macro-trends)
+5. [The 2026 AI Engineering Skill Stack (4 Pillars and 20 Core Competencies)](#the-2026-ai-engineering-skill-stack-4-pillars-and-20-core-competencies)
+6. [AI Engineer vs ML Engineer vs Cloud-Native Platform Engineer](#ai-engineer-vs-ml-engineer-vs-cloud-native-platform-engineer)
+7. [7-Step AI Engineering Learning Roadmap (Learn, Build, Ship)](#7-step-ai-engineering-learning-roadmap-learn-build-ship)
+8. [Principal Tools, Model Providers and Foundation Models](#principal-tools-model-providers-and-foundation-models)
 
 !!! info "The 2026 Production Shift: From Prompting to Full-Stack AI Systems"
     AI Engineering has solidified as one of the fastest-growing technical career paths in 2026. However, **knowing Python or experimenting with chat interfaces alone no longer qualifies an engineer for production AI roles**. Organizations hiring AI Engineers expect software engineering rigor: integrating Large Language Models (LLMs), grounding outputs with enterprise data (RAG and vector databases), orchestrating stateful tools and agents, containerizing services, and operating reliable, observable workloads in cloud and Kubernetes environments.
@@ -118,7 +121,7 @@ Explore each of the four focused **AI Engineering Pillar Guides** and cross-doma
   </a>
 </div>
 
-### Top Skills Mentioned in AI Engineer Job Postings (2026 Benchmark)
+{ai_big_picture}### Top Skills Mentioned in AI Engineer Job Postings (2026 Benchmark)
 
 Based on 2026 AI Engineer job-posting skill frequency analysis (*"Top Skills Mentioned in AI Engineer Job Postings — 2026: Skills powering production AI applications"*, credited to [Artificial Intelligence](https://www.linkedin.com/company/artificial-intelligence2026/) and [Claude AI](https://www.linkedin.com/company/claude-ai1/)), employer demand spans programming, foundation models, retrieval, cloud infrastructure, and Day-2 operations. Both the chart and table below are generated dynamically from [`data/ai_engineering_skills.yaml`](https://github.com/nubenetes/awesome-kubernetes/blob/master/data/ai_engineering_skills.yaml):
 

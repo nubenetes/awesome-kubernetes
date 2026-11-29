@@ -21,6 +21,38 @@ description: "Top AI Agents & MCP resources for 2026, AI-ranked: Claude Academy 
 !!! abstract "Deep-Dive Topic Pages"
     [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
 
+## The AI Engineering Big Picture: From Prompts to MCP Agents
+
+!!! info "Enterprise AI, RAG and Agentic Production Stack"
+    Every AI Engineering journey starts with a single `prompt` — and before you know it, you are orchestrating stateful `MCP` and `A2A` agent fleets with hybrid RAG, GPU KV-caches, and evaluation gates in production. Most teams rush straight into autonomous agents without hardening grounding, identity, or observability underneath, yet in production **every layer builds on the one before it**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
+
+[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+  </div>
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Enterprise AI · RAG · MCP Agents · 5 Production Layers</span>
+
+[🔍 Open Full-Page Diagram ↗](images/ai-big-picture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+### Layer-by-Layer AI Production Breakdown
+
+- 🧠 **LLM Core** ([Core AI and Models](ai-eng-core-stack.md) · [Artificial Intelligence](ai.md) · [LLMs and Assistants](chatgpt.md)): Frontier and open-weight foundation models, tokenization and context windows, system prompting, `Pydantic` / JSON structured outputs, embeddings, SSE streaming, prompt caching, and native tool calling — *“It worked in the playground.”*
+- 📚 **RAG & Memory** ([RAG, OKF and GraphRAG](ai-rag-okf.md) · [App Frameworks and Vector DBs](ai-eng-app-frameworks.md)): Document chunking and ingestion, hybrid search (`BM25` + dense vectors), vector databases (`Qdrant`, `Weaviate`, `pgvector`), cross-encoder reranking, `GraphRAG` / `LightRAG` / vectorless `PageIndex`, and persistent agent memory (`Mem0`, `Graphiti`, `Letta`) — *“Why did RAG retrieve the 2021 policy?”*
+- 🤖 **AI & MCP Agents** ([AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering Hub](ai-engineering.md)): **Model Context Protocol (`MCP`)** servers and clients, typed tool schemas, stateful agent graphs (`LangGraph`, `PydanticAI`, `Google ADK`, `Strands`, `Microsoft Agent Framework`), cross-agent `A2A` interoperability, isolated MicroVM code sandboxes, human-in-the-loop approvals, and durable execution — *“The agent called the tool 47 times.”*
+- 🏢 **Enterprise AI** ([Enterprise AI Platforms](enterprise-ai-platforms.md) · [Cloud, Docker and K8s AI](ai-eng-infra-cloud.md) · [MLOps and GPU Scheduling](mlops.md) · [Neoclouds Stack](neoclouds-architecture-stack.md)): Multi-model AI gateways (`LiteLLM`, Envoy AI Gateway), disaggregated GPU serving (`vLLM`, `llm-d`, `SGLang`, `KServe`), managed agentic control planes (`Azure AI Foundry`, `Bedrock AgentCore`, `Vertex AI`, `OpenShift AI`), Kubernetes GPU scheduling (`DRA`, `Kueue`, `KAITO`), zero-trust agent IAM / document-level RBAC, and sovereign hybrid clouds — *“I shipped one copilot. Now I’m tuning KV cache.”*
+- 🛡️ **LLMOps & Evals** ([Production Evals and Observability](ai-eng-prod-evals.md) · [Monitoring and OpenTelemetry](monitoring.md) · [FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md)): Automated evaluation harnesses and CI regression gates (`Promptfoo`, `DeepEval`, `Ragas`), `OpenTelemetry` GenAI distributed tracing (`Arize Phoenix`, `LangSmith`), PII and prompt-injection guardrails, red teaming, model drift and provider fallbacks, semantic caching, `EU AI Act` auditability, and token / GPU FinOps — *“Who burned €40k in tokens overnight?”*
+
+  </div>
+</div>
+
+
 ## AI and Agents
 
 ### Environments
