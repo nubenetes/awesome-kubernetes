@@ -761348,11 +761348,9 @@ https://nubenetes.com/elearning:
   v1_locations:
   - docs/ai.md
   - docs/mlops.md
-  - docs/ai-engineering.md
   v2_locations:
   - ai.md
   - mlops.md
-  - ai-engineering.md
   youtube_mosaic: {}
 https://www.dutchdatacenters.nl:
   title: Dutch Data Center Association (DDA)
@@ -763775,231 +763773,59 @@ https://www.youtube.com/shorts/sZTs9qEysx8:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
-https://roadmap.sh/ai-engineer:
-  title: 'Roadmap.sh: AI Engineer Roadmap'
-  description: "\U0001F31F - Interactive community standard roadmap covering foundation
-    model APIs, RAG, vector databases, prompt engineering, and production AI application
-    architecture."
-  ai_summary: Interactive community standard roadmap covering foundation model APIs,
-    RAG, vector databases, prompt engineering, and production AI application architecture.
+https://www.youtube.com/playlist?list=PLTnJqweOdjPU:
+  title: '⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid
+    AI'
+  description: 10-part official @nubenetes series (4 architectural deep dives + 6
+    Technical Shorts) exploring Microsoft Foundry Hosted Agents on Azure Kubernetes
+    Service (AKS) and AKS AI Manager, introduced at Microsoft Ignite 2026.
   year: '2026'
-  stars: 3
-  status: online
+  stars: 5
+  ai_summary: This 10-part @nubenetes engineering curriculum (4 long-form architectural
+    deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager
+    and customer-owned AKS hosting for Microsoft Foundry Hosted Agents (limited preview,
+    public preview targeted for early December 2026). It contrasts Microsoft-managed
+    Agent Hosting against Bring-Your-Own-Cluster (BYOC) AKS hosting, covering lightweight
+    VM pod sandboxing (Agent Sandbox extension), Memory Snapshots for sub-second cold
+    starts, private VNet/Entra Workload Identity governance, image and model streaming
+    (Run:ai Model Streamer + Azure Container Storage), AKS Flex Nodes for hybrid AI,
+    shared responsibility boundaries, Responses API/MCP/A2A protocols, and FinOps
+    unit economics.
   language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.748978+01:00'
-  tags:
-  - '[EMERGING]'
-https://www.oreilly.com/library/view/ai-engineering/9781098166298:
-  title: 'AI Engineering: Building Applications with Foundation Models (Chip Huyen,
-    O''Reilly)'
-  description: "\U0001F31F - Definitive engineering blueprint covering the modern
-    AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost
-    optimization."
-  ai_summary: Definitive engineering blueprint covering the modern AI stack, RAG,
-    fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization.
-  year: '2026'
-  stars: 3
+  resource_type: Video
+  complexity: Advanced
+  is_microservice: false
   status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
   addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749036+01:00'
-  tags:
-  - '[EMERGING]'
-https://www.latent.space/p/ai-engineer:
-  title: 'Latent Space: The Rise of the AI Engineer (swyx and Alessio Fanelli)'
-  description: "\U0001F31F - Seminal industry essay defining the AI Engineer discipline
-    as software engineers building production products on top of foundation models."
-  ai_summary: Seminal industry essay defining the AI Engineer discipline as software
-    engineers building production products on top of foundation models.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
+  content_hash: null
+  health_score: 100.0
+  last_checked: 1795896513
+  needs_ai_refresh: false
+  discovered_at: '2026-11-28T21:08:33.679144+01:00'
+  last_ai_eval: '2026-11-28T21:08:33.679144+01:00'
+  company: Nubenetes
+  geo_region: spain
   hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749060+01:00'
+  - AI Agents and MCP
+  - Microsoft Foundry on AKS
+  - Hosted Agents
   tags:
-  - '[EMERGING]'
-https://www.anthropic.com/engineering/building-effective-agents:
-  title: 'Anthropic: Building Effective Agents'
-  description: "\U0001F31F - Essential architectural guide distinguishing deterministic
-    workflows (prompt chaining, routing, parallelization) from autonomous tool-using
-    agents in production."
-  ai_summary: Essential architectural guide distinguishing deterministic workflows
-    (prompt chaining, routing, parallelization) from autonomous tool-using agents
-    in production.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
+  - '[VIDEO]'
+  - '[YOUTUBE]'
+  - '[NUBENETES]'
+  - '[AI]'
+  - '[MICROSOFT FOUNDRY]'
+  - '[AKS]'
+  - '[KUBERNETES]'
   v1_locations:
-  - docs/ai-engineering.md
+  - docs/azure.md
   v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749081+01:00'
-  tags:
-  - '[EMERGING]'
-https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer.html:
-  title: PwC Global AI Jobs Barometer
-  description: "\U0001F31F - Global labor-market study analyzing millions of job postings,
-    demonstrating AI skill wage premiums and productivity acceleration."
-  ai_summary: Global labor-market study analyzing millions of job postings, demonstrating
-    AI skill wage premiums and productivity acceleration.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749101+01:00'
-  tags:
-  - '[EMERGING]'
-https://hai.stanford.edu/ai-index:
-  title: 'Stanford HAI: AI Index Report'
-  description: "\U0001F31F - Annual empirical benchmark tracking AI research, enterprise
-    investment, technical performance, and global labor-market trends."
-  ai_summary: Annual empirical benchmark tracking AI research, enterprise investment,
-    technical performance, and global labor-market trends.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749121+01:00'
-  tags:
-  - '[EMERGING]'
-https://github.blog/news-insights/octoverse:
-  title: GitHub Octoverse
-  description: "\U0001F31F - Annual developer ecosystem report documenting the rapid
-    rise of AI-assisted pull requests, agent workflows, and typed language adoption."
-  ai_summary: Annual developer ecosystem report documenting the rapid rise of AI-assisted
-    pull requests, agent workflows, and typed language adoption.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749142+01:00'
-  tags:
-  - '[EMERGING]'
-https://nubenetes.com/enterprise-ai-platforms:
-  title: 'Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes'
-  description: "\U0001F31F - Nubenetes architectural guide comparing Azure AI Foundry,
-    Amazon Bedrock AgentCore, Google Vertex AI, and Red Hat OpenShift AI."
-  ai_summary: Nubenetes architectural guide comparing Azure AI Foundry, Amazon Bedrock
-    AgentCore, Google Vertex AI, and Red Hat OpenShift AI.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI Engineering Roadmap
-  - Curated References Benchmarks and Learning Resources
-  v1_locations:
-  - docs/ai-engineering.md
-  v2_locations:
-  - ai-engineering.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.749188+01:00'
-  tags:
-  - '[CLOUD-AI]'
-  - '[EMERGING]'
-https://nubenetes.com/ai-engineering:
-  title: 'AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap'
-  description: "\U0001F31F - 2026 job-posting skill benchmarks (Python 68.4%, LLMs
-    52.8%, RAG 34.7%), 4-pillar technical stack, role comparisons (AI Engineer vs
-    ML Engineer vs Platform Engineer), 7-step production learning roadmap, and industry
-    market data."
-  ai_summary: 2026 job-posting skill benchmarks (Python 68.4%, LLMs 52.8%, RAG 34.7%),
-    4-pillar technical stack, role comparisons (AI Engineer vs ML Engineer vs Platform
-    Engineer), 7-step production learning roadmap, and industry market data.
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - AI
-  - Introduction
-  v1_locations:
-  - docs/ai.md
-  - docs/elearning.md
-  v2_locations:
-  - ai.md
-  - elearning.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:42:39.750037+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  - videos/index.md
+  - videos/ai-agents.md
+  youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 0
+  technology: Microsoft Foundry Hosted Agents on AKS
+  category: AI and Future Operations
+  source_provenance: Official @nubenetes YouTube Channel
