@@ -320,5 +320,5 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Argo](./argo.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

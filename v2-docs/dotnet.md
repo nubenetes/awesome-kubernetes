@@ -123,5 +123,5 @@ description: "Top .NET resources for 2026, AI-ranked: Lamar, Oakton and more —
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 

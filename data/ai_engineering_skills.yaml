@@ -1,0 +1,116 @@
+# Single Source of Truth for AI Engineering 2026 Skill Benchmarks & Milestones
+# Modifying this file automatically updates docs/images/ai-engineering-skills-2026.svg
+# via src/ai_engineering_generator.py (invoked by src/v2_optimizer.py and verified by tests/test_ai_engineering.py).
+
+metadata:
+  title: "Top Skills Mentioned in AI Engineer Job Postings — 2026"
+  subtitle: "Skills powering production AI applications (% share across 2026 job postings)"
+  y_axis_max: 75
+  credit_text: "Source: 2026 AI Engineer Job Postings Analysis · Nubenetes AI Engineering Hub (nubenetes.com/ai-engineering/)"
+
+pillars:
+  core:
+    label: "Core AI & Programming"
+    short: "CORE"
+    color: "#38bdf8"
+    slug: "ai-eng-core-stack"
+  app:
+    label: "AI Application Dev"
+    short: "APP"
+    color: "#a78bfa"
+    slug: "ai-eng-app-frameworks"
+  cloud:
+    label: "Cloud & Infrastructure"
+    short: "CLOUD"
+    color: "#34d399"
+    slug: "ai-eng-infra-cloud"
+  prod:
+    label: "Production & Deployment"
+    short: "PROD"
+    color: "#fbbf24"
+    slug: "ai-eng-prod-evals"
+
+skills:
+  - rank: 1
+    name: "Python"
+    share: 68.4
+    pillar: "core"
+  - rank: 2
+    name: "Large Language Models (LLMs)"
+    share: 52.8
+    pillar: "core"
+  - rank: 3
+    name: "RAG"
+    share: 34.7
+    pillar: "core"
+  - rank: 4
+    name: "Machine Learning"
+    share: 32.0
+    pillar: "core"
+  - rank: 5
+    name: "AWS"
+    share: 27.2
+    pillar: "cloud"
+  - rank: 6
+    name: "Prompt Engineering"
+    share: 19.7
+    pillar: "core"
+  - rank: 7
+    name: "PyTorch"
+    share: 18.6
+    pillar: "core"
+  - rank: 8
+    name: "CI/CD"
+    share: 16.7
+    pillar: "prod"
+  - rank: 9
+    name: "REST APIs"
+    share: 16.7
+    pillar: "app"
+  - rank: 10
+    name: "Google Cloud Platform (GCP)"
+    share: 16.6
+    pillar: "cloud"
+  - rank: 11
+    name: "TypeScript"
+    share: 16.6
+    pillar: "app"
+  - rank: 12
+    name: "Microsoft Azure"
+    share: 15.9
+    pillar: "cloud"
+  - rank: 13
+    name: "Kubernetes"
+    share: 14.9
+    pillar: "cloud"
+  - rank: 14
+    name: "Observability"
+    share: 13.3
+    pillar: "prod"
+  - rank: 15
+    name: "LangChain"
+    share: 13.0
+    pillar: "app"
+  - rank: 16
+    name: "Vector Databases"
+    share: 12.7
+    pillar: "app"
+  - rank: 17
+    name: "Docker"
+    share: 11.5
+    pillar: "cloud"
+  - rank: 18
+    name: "SQL"
+    share: 10.8
+    pillar: "app"
+
+milestones:
+  - stage: "1. Learn Core Skills"
+    detail: "Python, ML, LLMs, RAG, Prompting"
+    accent: "#38bdf8"
+  - stage: "2. Build Real Systems"
+    detail: "Frameworks, Vector DBs, APIs, Cloud"
+    accent: "#a78bfa"
+  - stage: "3. Ship to Production"
+    detail: "Docker, Kubernetes, CI/CD, Evals & Obs"
+    accent: "#34d399"

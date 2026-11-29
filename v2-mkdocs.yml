@@ -190,6 +190,10 @@ nav:
     - "Industry & Geo Digest": industry-digest.md
   - "AI":
     - "AI Engineering Roadmap": ai-engineering.md
+    - "AI Engineering: Core AI and Models": ai-eng-core-stack.md
+    - "AI Engineering: App Frameworks": ai-eng-app-frameworks.md
+    - "AI Engineering: Cloud and Kubernetes": ai-eng-infra-cloud.md
+    - "AI Engineering: Evals and Observability": ai-eng-prod-evals.md
     - "Enterprise AI Platforms": enterprise-ai-platforms.md
     - "AI Agents & MCP": ai-agents-mcp.md
     - "AI RAG & OKF": ai-rag-okf.md

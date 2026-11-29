@@ -599,5 +599,5 @@ description: "Top Visual Studio resources for 2026, AI-ranked: Awesome Visual St
 ---
 💡 **Explore Related:** [JavaScript](./javascript.md) | [Golang](./golang.md) | [Python](./python.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

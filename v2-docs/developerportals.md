@@ -291,5 +291,5 @@ description: "Top Developer Portals resources for 2026, AI-ranked: apisix, Backs
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Scaffolding](./scaffolding.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

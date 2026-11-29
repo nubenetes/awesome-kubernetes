@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 900" width="100%" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Top Skills Mentioned in AI Engineer Job Postings — 2026</title>
+  <desc id="chart-desc">Skills powering production AI applications (% share across 2026 job postings)</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="980" height="900" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2" />
+  <text x="28" y="42" class="font-sans" font-size="22" font-weight="700" fill="#f8fafc">Top Skills Mentioned in AI Engineer Job Postings — 2026</text>
+  <text x="28" y="66" class="font-sans" font-size="13" font-weight="500" fill="#cbd5e1">Skills powering production AI applications (% share across 2026 job postings)</text>
+  <rect x="28" y="84" width="12" height="12" rx="3" fill="#38bdf8" />
+  <text x="46" y="94" class="font-sans" font-size="12" font-weight="600" fill="#e2e8f0">Core AI &amp; Programming</text>
+  <rect x="253" y="84" width="12" height="12" rx="3" fill="#a78bfa" />
+  <text x="271" y="94" class="font-sans" font-size="12" font-weight="600" fill="#e2e8f0">AI Application Dev</text>
+  <rect x="478" y="84" width="12" height="12" rx="3" fill="#34d399" />
+  <text x="496" y="94" class="font-sans" font-size="12" font-weight="600" fill="#e2e8f0">Cloud &amp; Infrastructure</text>
+  <rect x="703" y="84" width="12" height="12" rx="3" fill="#fbbf24" />
+  <text x="721" y="94" class="font-sans" font-size="12" font-weight="600" fill="#e2e8f0">Production &amp; Deployment</text>
+  <line x1="28" y1="112" x2="952" y2="112" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="290.0" y1="122" x2="290.0" y2="742" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="290.0" y="760" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#cbd5e1" data-role="axis-tick">0%</text>
+  <line x1="428.7" y1="122" x2="428.7" y2="742" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="428.7" y="760" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#cbd5e1" data-role="axis-tick">20%</text>
+  <line x1="567.3" y1="122" x2="567.3" y2="742" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="567.3" y="760" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#cbd5e1" data-role="axis-tick">40%</text>
+  <line x1="706.0" y1="122" x2="706.0" y2="742" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="706.0" y="760" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#cbd5e1" data-role="axis-tick">60%</text>
+  <rect x="20" y="127" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="147" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#1</text>
+  <text x="56" y="147" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Python</text>
+  <rect x="290" y="133" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="133" width="474.2" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="68.4" />
+  <text x="776.2" y="147" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">68.4%</text>
+  <rect x="894" y="133" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="146" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <text x="36" y="181" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#2</text>
+  <text x="56" y="181" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Large Language Models (LLMs)</text>
+  <rect x="290" y="167" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="167" width="366.1" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="52.8" />
+  <text x="668.1" y="181" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">52.8%</text>
+  <rect x="894" y="167" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="180" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <rect x="20" y="195" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="215" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#3</text>
+  <text x="56" y="215" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">RAG</text>
+  <rect x="290" y="201" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="201" width="240.6" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="34.7" />
+  <text x="542.6" y="215" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">34.7%</text>
+  <rect x="894" y="201" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="214" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <text x="36" y="249" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#4</text>
+  <text x="56" y="249" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Machine Learning</text>
+  <rect x="290" y="235" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="235" width="221.9" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="32.0" />
+  <text x="523.9" y="249" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">32.0%</text>
+  <rect x="894" y="235" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="248" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <rect x="20" y="263" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="283" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#5</text>
+  <text x="56" y="283" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">AWS</text>
+  <rect x="290" y="269" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="269" width="188.6" height="20" rx="5" fill="#34d399" data-role="skill-bar" data-share="27.2" />
+  <text x="490.6" y="283" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">27.2%</text>
+  <rect x="894" y="269" width="62" height="20" rx="5" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="925.0" y="282" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#34d399">CLOUD</text>
+  <text x="36" y="317" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#6</text>
+  <text x="56" y="317" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Prompt Engineering</text>
+  <rect x="290" y="303" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="303" width="136.6" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="19.7" />
+  <text x="438.6" y="317" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">19.7%</text>
+  <rect x="894" y="303" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="316" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <rect x="20" y="331" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="351" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#7</text>
+  <text x="56" y="351" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">PyTorch</text>
+  <rect x="290" y="337" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="337" width="129.0" height="20" rx="5" fill="#38bdf8" data-role="skill-bar" data-share="18.6" />
+  <text x="431.0" y="351" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">18.6%</text>
+  <rect x="894" y="337" width="62" height="20" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="925.0" y="350" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38bdf8">CORE</text>
+  <text x="36" y="385" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#8</text>
+  <text x="56" y="385" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">CI/CD</text>
+  <rect x="290" y="371" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="371" width="115.8" height="20" rx="5" fill="#fbbf24" data-role="skill-bar" data-share="16.7" />
+  <text x="417.8" y="385" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">16.7%</text>
+  <rect x="894" y="371" width="62" height="20" rx="5" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="925.0" y="384" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#fbbf24">PROD</text>
+  <rect x="20" y="399" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="419" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#9</text>
+  <text x="56" y="419" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">REST APIs</text>
+  <rect x="290" y="405" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="405" width="115.8" height="20" rx="5" fill="#a78bfa" data-role="skill-bar" data-share="16.7" />
+  <text x="417.8" y="419" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">16.7%</text>
+  <rect x="894" y="405" width="62" height="20" rx="5" fill="#1e293b" stroke="#a78bfa" stroke-width="1" />
+  <text x="925.0" y="418" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#a78bfa">APP</text>
+  <text x="36" y="453" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#10</text>
+  <text x="56" y="453" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Google Cloud Platform (GCP)</text>
+  <rect x="290" y="439" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="439" width="115.1" height="20" rx="5" fill="#34d399" data-role="skill-bar" data-share="16.6" />
+  <text x="417.1" y="453" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">16.6%</text>
+  <rect x="894" y="439" width="62" height="20" rx="5" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="925.0" y="452" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#34d399">CLOUD</text>
+  <rect x="20" y="467" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="487" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#11</text>
+  <text x="56" y="487" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">TypeScript</text>
+  <rect x="290" y="473" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="473" width="115.1" height="20" rx="5" fill="#a78bfa" data-role="skill-bar" data-share="16.6" />
+  <text x="417.1" y="487" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">16.6%</text>
+  <rect x="894" y="473" width="62" height="20" rx="5" fill="#1e293b" stroke="#a78bfa" stroke-width="1" />
+  <text x="925.0" y="486" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#a78bfa">APP</text>
+  <text x="36" y="521" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#12</text>
+  <text x="56" y="521" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Microsoft Azure</text>
+  <rect x="290" y="507" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="507" width="110.2" height="20" rx="5" fill="#34d399" data-role="skill-bar" data-share="15.9" />
+  <text x="412.2" y="521" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">15.9%</text>
+  <rect x="894" y="507" width="62" height="20" rx="5" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="925.0" y="520" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#34d399">CLOUD</text>
+  <rect x="20" y="535" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="555" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#13</text>
+  <text x="56" y="555" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Kubernetes</text>
+  <rect x="290" y="541" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="541" width="103.3" height="20" rx="5" fill="#34d399" data-role="skill-bar" data-share="14.9" />
+  <text x="405.3" y="555" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">14.9%</text>
+  <rect x="894" y="541" width="62" height="20" rx="5" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="925.0" y="554" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#34d399">CLOUD</text>
+  <text x="36" y="589" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#14</text>
+  <text x="56" y="589" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Observability</text>
+  <rect x="290" y="575" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="575" width="92.2" height="20" rx="5" fill="#fbbf24" data-role="skill-bar" data-share="13.3" />
+  <text x="394.2" y="589" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">13.3%</text>
+  <rect x="894" y="575" width="62" height="20" rx="5" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="925.0" y="588" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#fbbf24">PROD</text>
+  <rect x="20" y="603" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="623" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#15</text>
+  <text x="56" y="623" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">LangChain</text>
+  <rect x="290" y="609" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="609" width="90.1" height="20" rx="5" fill="#a78bfa" data-role="skill-bar" data-share="13.0" />
+  <text x="392.1" y="623" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">13.0%</text>
+  <rect x="894" y="609" width="62" height="20" rx="5" fill="#1e293b" stroke="#a78bfa" stroke-width="1" />
+  <text x="925.0" y="622" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#a78bfa">APP</text>
+  <text x="36" y="657" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#16</text>
+  <text x="56" y="657" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Vector Databases</text>
+  <rect x="290" y="643" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="643" width="88.1" height="20" rx="5" fill="#a78bfa" data-role="skill-bar" data-share="12.7" />
+  <text x="390.1" y="657" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">12.7%</text>
+  <rect x="894" y="643" width="62" height="20" rx="5" fill="#1e293b" stroke="#a78bfa" stroke-width="1" />
+  <text x="925.0" y="656" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#a78bfa">APP</text>
+  <rect x="20" y="671" width="940" height="32" rx="6" fill="#131c31" />
+  <text x="36" y="691" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#17</text>
+  <text x="56" y="691" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">Docker</text>
+  <rect x="290" y="677" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="677" width="79.7" height="20" rx="5" fill="#34d399" data-role="skill-bar" data-share="11.5" />
+  <text x="381.7" y="691" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">11.5%</text>
+  <rect x="894" y="677" width="62" height="20" rx="5" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="925.0" y="690" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#34d399">CLOUD</text>
+  <text x="36" y="725" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#94a3b8">#18</text>
+  <text x="56" y="725" class="font-sans" font-size="13" font-weight="600" fill="#f8fafc" data-role="skill-label">SQL</text>
+  <rect x="290" y="711" width="520" height="20" rx="5" fill="#1e293b" />
+  <rect x="290" y="711" width="74.9" height="20" rx="5" fill="#a78bfa" data-role="skill-bar" data-share="10.8" />
+  <text x="376.9" y="725" class="font-mono" font-size="12.5" font-weight="700" fill="#f8fafc" data-role="skill-pct">10.8%</text>
+  <rect x="894" y="711" width="62" height="20" rx="5" fill="#1e293b" stroke="#a78bfa" stroke-width="1" />
+  <text x="925.0" y="724" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#a78bfa">APP</text>
+  <rect x="28" y="776" width="294" height="68" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="44" y="803" class="font-sans" font-size="14" font-weight="700" fill="#38bdf8">1. Learn Core Skills</text>
+  <text x="44" y="825" class="font-sans" font-size="12" font-weight="500" fill="#e2e8f0">Python, ML, LLMs, RAG, Prompting</text>
+  <rect x="343" y="776" width="294" height="68" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5" />
+  <text x="359" y="803" class="font-sans" font-size="14" font-weight="700" fill="#a78bfa">2. Build Real Systems</text>
+  <text x="359" y="825" class="font-sans" font-size="12" font-weight="500" fill="#e2e8f0">Frameworks, Vector DBs, APIs, Cloud</text>
+  <rect x="658" y="776" width="294" height="68" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5" />
+  <text x="674" y="803" class="font-sans" font-size="14" font-weight="700" fill="#34d399">3. Ship to Production</text>
+  <text x="674" y="825" class="font-sans" font-size="12" font-weight="500" fill="#e2e8f0">Docker, Kubernetes, CI/CD, Evals &amp; Obs</text>
+  <text x="28" y="888" class="font-sans" font-size="11" font-weight="500" fill="#cbd5e1">Source: 2026 AI Engineer Job Postings Analysis · Nubenetes AI Engineering Hub (nubenetes.com/ai-engineering/)</text>
+</svg>

@@ -1673,7 +1673,7 @@ Core technical aims:
 *   **Technical Significance**: Redefines open-source collaboration, demonstrating a paradigm where human and AI agents securely build and maintain a massive public codebase.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [AI RAG & OKF](./ai-rag-okf.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
 
 🔗 **See Also:** [Uncategorized](./uncategorized.md) | [AWS](./aws.md)
 

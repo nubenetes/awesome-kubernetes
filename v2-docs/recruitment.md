@@ -275,5 +275,5 @@ description: "Top Recruitment resources for 2026, AI-ranked: recruit crm, reloca
 ---
 💡 **Explore Related:** [HR](./hr.md) | [FinOps](./finops.md) | [Freelancing](./freelancing.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 
