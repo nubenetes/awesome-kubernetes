@@ -117,11 +117,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,015 total resources indexed since 2018.
-    - **V2 Elite Selection**: 16,912 curated references (80.5% density ratio).
-    - **Verified Online Links**: 12,835 / 16,912 (75.9%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,024 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 11,699 / 16,912 (69.2%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 21,016 total resources indexed since 2018.
+    - **V2 Elite Selection**: 16,913 curated references (80.5% density ratio).
+    - **Verified Online Links**: 12,836 / 16,913 (75.9%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,025 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 11,700 / 16,913 (69.2%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 1,890 / 1,942 (97.3%) repositories tracked (1,445 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)
