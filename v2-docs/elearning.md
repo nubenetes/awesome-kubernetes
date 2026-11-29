@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "E-learning"
 dimension: "Career & Industry"
-resource_count: 71
-fresh_2025_2026_count: 58
+resource_count: 72
+fresh_2025_2026_count: 59
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/elearning.md"
@@ -64,6 +64,11 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
     - **Top Announcement Banner Preserved**: Vendor courses remain out of the permanent site-wide announcement strip (reserved for core architectural pillars: EU Sovereign Cloud, Neoclouds, OpenShift 5, RAG & OKF, Digest, and Video Hub) and are surfaced directly in Quick-Nav dropdowns plus domain pages ([AI](ai.md), [AI Agents & MCP](ai-agents-mcp.md), [RAG & OKF](ai-rag-okf.md), [MLOps](mlops.md), and [Neoclouds Architecture Stack](neoclouds-architecture-stack.md)).
 
 
+## AI
+
+### Introduction
+
+  - **(2026)** [AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap](https://nubenetes.com/ai-engineering) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — 2026 job-posting skill benchmarks (Python 68.4%, LLMs 52.8%, RAG 34.7%), 4-pillar technical stack, role comparisons (AI Engineer vs ML Engineer vs Platform Engineer), 7-step production learning roadmap, and industry market data.
 ## AI And Machine Learning  Education Technology  Prototypes
 
   - **(2026)** [**Students prototype learning tools with AI at University of Waterloo**](https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Curator Insight: This academic collaboration highlights how early-stage engineers can leverage standardized, cloud-hosted API models to tackle accessibility and learning barriers.

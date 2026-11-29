@@ -78,6 +78,7 @@
 
   - **(2026)** [Introducing OpenAI Academy Courses](https://openai.com/index/academy-courses-applying-ai-at-work) 🌟 - Structured learning pathways designed to help organizations build practical, repeatable AI skills at work.
   - **(2026)** [==NVIDIA Open Source Courses Hub (DLI GitHub Portal)==](https://www.nvidia.com/en-us/training/open-source) 🌟 - Official NVIDIA Deep Learning Institute portal hosting free (`$0` / `€0.00`), Apache-2.0 and CC BY 4.0 open-source hands-on technical curricula covering deep learning, diffusion models, prompt engineering, and sandboxed AI agents.
+  - **(2026)** [AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap](ai-engineering.md) 🌟 - Full 2026 AI Engineer job-posting skill demand analysis, 4-pillar skill stack, 7-step learning path, and industry benchmark links.
 
 !!! info "Canonical AI, NVIDIA DLI/Academy and Cloud-Native Courses Hub (EUR and USD Pricing — `1 USD ≈ 0.92 EUR`)"
     This section serves as Nubenetes.com's verified 2026 AI training directory. Every URL, enrollment state, duration, and price in both **US Dollars (`$`)** and **Euros (`€`)** has been verified directly against NVIDIA DLI (`learn.nvidia.com`), NVIDIA Academy, GitHub (`NVDLI`), Coursera, Hugging Face, Anthropic Academy, Google, Microsoft, OpenAI, fast.ai, and DeepLearning.AI. EUR conversions use `1 USD ≈ 0.92 EUR` (excl. local VAT where applicable).

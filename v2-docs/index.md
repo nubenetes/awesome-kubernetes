@@ -117,11 +117,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 20,996 total resources indexed since 2018.
-    - **V2 Elite Selection**: 16,893 curated references (80.5% density ratio).
-    - **Verified Online Links**: 12,816 / 16,893 (75.9%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,005 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 11,680 / 16,893 (69.1%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 21,016 total resources indexed since 2018.
+    - **V2 Elite Selection**: 16,913 curated references (80.5% density ratio).
+    - **Verified Online Links**: 12,836 / 16,913 (75.9%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,025 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 11,700 / 16,913 (69.2%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 1,890 / 1,942 (97.3%) repositories tracked (1,445 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)
@@ -541,7 +541,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#claude" title="1 resources">Claude<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cli" title="1 resources">Cli<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#clojure-content" title="1 resources">Clojure<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="52 resources">CLOUD-AI<span class="v2-heat-n">52</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="53 resources">CLOUD-AI<span class="v2-heat-n">53</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-native" title="1 resources">Cloud-Native<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-platform" title="1 resources">Cloud-Platform<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-posture" title="1 resources">Cloud-Posture<span class="v2-heat-n">1</span></a>
@@ -653,7 +653,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#elixir-content" title="1 resources">Elixir<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embodied-ai" title="1 resources">Embodied-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1272 resources">Emerging<span class="v2-heat-n">1272</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1281 resources">Emerging<span class="v2-heat-n">1281</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#emerging-architecture" title="1 resources">Emerging-Architecture<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#encoder" title="1 resources">Encoder<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#energy-efficiency" title="2 resources">Energy-Efficiency<span class="v2-heat-n">2</span></a>
@@ -822,7 +822,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#linux" title="2 resources">Linux<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#live-streaming" title="1 resources">Live-Streaming<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llama-cpp" title="1 resources">Llama-Cpp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="231 resources">LLM<span class="v2-heat-n">231</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="232 resources">LLM<span class="v2-heat-n">232</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-agents" title="2 resources">Llm-Agents<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-benchmarks" title="1 resources">Llm-Benchmarks<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-compression" title="1 resources">Llm-Compression<span class="v2-heat-n">1</span></a>

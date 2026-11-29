@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Artificial Intelligence"
 dimension: "AI"
-resource_count: 92
-fresh_2025_2026_count: 50
+resource_count: 93
+fresh_2025_2026_count: 51
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md"
@@ -353,6 +353,7 @@ description: "Top AI resources for 2026, AI-ranked: Claude Academy (Anthropic), 
 ## Introduction
 
   - **(2026)** [AI Courses, NVIDIA DLI/Academy and Alternatives Hub](https://nubenetes.com/elearning/#ai-courses) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Full verified 2026 course matrix with EUR/USD pricing, retired course warnings, and comparisons against Hugging Face, Anthropic Academy, Microsoft, Google, and DeepLearning.AI.
+  - **(2026)** [AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap](https://nubenetes.com/ai-engineering) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — 2026 job-posting skill benchmarks (Python 68.4%, LLMs 52.8%, RAG 34.7%), 4-pillar technical stack, role comparisons (AI Engineer vs ML Engineer vs Platform Engineer), 7-step production learning roadmap, and industry market data.
   - [guru99.com: Artificial Intelligence Tutorial for Beginners: Learn Basics' of AI 🌟🌟🌟](https://www.guru99.com/ai-tutorial.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for guru99.com: Artificial Intelligence Tutorial for Beginners: Learn Basics' of AI 🌟🌟🌟 covering Introduction in AI (guru99.com).
 ## Kubernetes
 
@@ -425,7 +426,7 @@ description: "Top AI resources for 2026, AI-ranked: Claude Academy (Anthropic), 
   - **(2026)** [Amazon ECS introduces new high-resolution metrics for faster service auto scaling](https://aws.amazon.com/blogs/aws/amazon-ecs-introduces-new-high-resolution-metrics-for-faster-service-auto-scaling) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon ECS introduces new high-resolution metrics for faster service auto scaling covering Videos in AI (aws.amazon.com).
 
 ---
-💡 **Explore Related:** [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 
 🔗 **See Also:** [Azure](./azure.md) | [E-Learning](./elearning.md)
 
