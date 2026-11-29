@@ -232,10 +232,10 @@ def render_devops_big_picture_svg() -> str:
                     tx,
                     ty,
                     sec["lines"],
-                    font_size=14.0,
+                    font_size=15.0,
                     font_weight="600",
                     fill="#111827",
-                    line_height=17.0,
+                    line_height=18.0,
                     extra_attrs=f'data-role="sector-label" data-layer="{outer["id"]}"',
                 )
             )
@@ -278,10 +278,10 @@ def render_devops_big_picture_svg() -> str:
                 ix,
                 iy,
                 lbl_lines,
-                font_size=12.2,
+                font_size=13.0,
                 font_weight="600",
                 fill="#111827",
-                line_height=14.5,
+                line_height=15.2,
                 extra_attrs='data-role="sector-label" data-layer="linux"',
             )
         )
@@ -301,19 +301,19 @@ def render_devops_big_picture_svg() -> str:
         )
         lines.append(
             f'  <text x="{px:.1f}" y="{pill_y + ph / 2.0:.1f}" text-anchor="middle" dominant-baseline="central" '
-            f'class="font-sans" font-size="14.5" font-weight="700" fill="#FFFFFF" '
+            f'class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" '
             f'data-role="layer-title" data-layer="{layer["id"]}">{html.escape(layer["name"])}</text>'
         )
         # Quote top-aligned right below pill so line 1 starts identically across all 5 rings
         quote_lines = layer["quote"]
-        q_line_h = 14.0
+        q_line_h = 14.5
         q_first_y = pill_y + ph + 14.0 + 0.5 * (len(quote_lines) - 1) * q_line_h
         lines.append(
             _render_multiline_text(
                 px,
                 q_first_y,
                 quote_lines,
-                font_size=11.4,
+                font_size=11.8,
                 font_weight="600",
                 fill="#1F2937",
                 line_height=q_line_h,
@@ -362,8 +362,13 @@ def build_devops_big_picture_section(*, heading_level: str = "##", include_ancho
         f"{anchor_hint}\n\n"
         '<div class="devops-stack-showcase" markdown="1">\n'
         '  <div class="devops-stack-visual" markdown="1">\n\n'
-        "![From ls to kubectl: The DevOps Big Picture — five concentric provider-agnostic layers covering Linux, Containers, Kubernetes, Platform Layer, and Day 2 Operations]"
-        '(images/devops-big-picture.svg){: .devops-stack-image loading="lazy" }\n\n'
+        "[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram]"
+        "(images/devops-big-picture.svg){: .devops-stack-image }]"
+        '(images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }\n\n'
+        "  </div>\n"
+        '  <div class="devops-stack-toolbar" markdown="1">\n\n'
+        '<span class="devops-stack-badge">Provider-Agnostic · 5 Production Layers</span>\n\n'
+        "[🔍 Open Full-Page Diagram ↗](images/devops-big-picture.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
         "  </div>\n"
         '  <div class="devops-stack-guide" markdown="1">\n\n'
         "### Layer-by-Layer Production Breakdown\n\n"

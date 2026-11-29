@@ -139,7 +139,22 @@ class TestDevOpsBigPicture(unittest.TestCase):
         self.assertIn("<ul", rendered_html)
         self.assertIn("<li", rendered_html)
         self.assertIn('class="devops-stack-image"', rendered_html)
+        self.assertIn('class="devops-stack-link"', rendered_html)
+        self.assertIn('target="_blank"', rendered_html)
         self.assertIn("Layer-by-Layer Production Breakdown", rendered_html)
+        self.assertLess(
+            rendered_html.index("devops-stack-visual"),
+            rendered_html.index("devops-stack-guide"),
+            "Image must render above the bullet-point breakdown",
+        )
+        toolbar_html = rendered_html.split("devops-stack-toolbar", 1)[1].split("devops-stack-guide", 1)[0]
+        self.assertIn('<span class="devops-stack-badge">', toolbar_html)
+        self.assertNotIn("<pre>", toolbar_html, "Toolbar badge must not render as an indented code block")
+
+        with open(os.path.join(REPO_ROOT, "docs/static/v2_elite.css"), "r", encoding="utf-8") as f:
+            css_txt = f.read()
+        self.assertIn("width: 100% !important;", css_txt)
+        self.assertIn("aspect-ratio: 1164 / 1216;", css_txt)
 
         # Verify every referenced .md target and SVG image actually exists in v2-docs/
         for target in re.findall(r"\]\(([^)]+\.(?:md|svg))\)", md_snippet):
