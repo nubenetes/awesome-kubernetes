@@ -501,7 +501,8 @@ def build_ai_big_picture_section(*, heading_level: str = "##", include_anchor_no
         "[🔍 Open Full-Page Diagram ↗](images/ai-big-picture.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
         "  </div>\n"
         '  <div class="devops-stack-guide" markdown="1">\n\n'
-        f"{sub_heading} Layer-by-Layer AI Production Breakdown\n\n"
+        '<details class="devops-stack-details" markdown="1">\n'
+        '<summary class="devops-stack-summary">📋 Layer-by-Layer AI Production Breakdown (Click to expand all 5 layers)</summary>\n\n'
         "- 🧠 **Ring 1 — LLM Core** ([Core AI and Models](ai-eng-core-stack.md) · [Artificial Intelligence](ai.md) · [LLMs and Assistants](chatgpt.md)) — *“It worked in the playground.”*\n"
         "    - **Frontier API Models**: `OpenAI` (`GPT` / `o-series`), `Anthropic` (`Claude`), `Google DeepMind` (`Gemini`), `Mistral AI`, and `xAI` (`Grok`).\n"
         "    - **Open-Weight & Local Models**: `Meta Llama`, `DeepSeek`, `Qwen`, `Google Gemma`, `Mistral / Mixtral`, `IBM Granite`, `Microsoft Phi`, and local runtimes (`Ollama`, `llama.cpp`).\n"
@@ -538,6 +539,7 @@ def build_ai_big_picture_section(*, heading_level: str = "##", include_anchor_no
         "        4. **Custom Hardware, Fine-Tuning & Distributed GPU Fault Recovery (`SageMaker HyperPod on EKS`, `DRA`, `Kueue`)**: Multi-node training/RLHF, MIG/time-sliced GPUs, custom CUDA kernels, or KV-cache-aware prefix routing.\n"
         "        5. **Long-Running Stateful Sandboxes & Custom Runtimes**: Agentic coding, browser automation, or container workloads exceeding serverless memory, network, or session-timeout limits.\n"
         "    - **Choose Mode 4 (100% Self-Hosted Sovereign K8s)** for disconnected/air-gapped defense and sovereign clouds (`OpenShift AI`, Euro/Neocloud bare-metal K8s) requiring zero public cloud control-plane dependency.\n\n"
+        "</details>\n\n"
         "  </div>\n"
         "</div>\n\n"
     )

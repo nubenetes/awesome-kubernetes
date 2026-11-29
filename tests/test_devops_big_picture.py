@@ -142,6 +142,9 @@ class TestDevOpsBigPicture(unittest.TestCase):
         self.assertIn('class="devops-stack-link"', rendered_html)
         self.assertIn('target="_blank"', rendered_html)
         self.assertIn("Layer-by-Layer Production Breakdown", rendered_html)
+        self.assertIn('<details class="devops-stack-details"', rendered_html)
+        self.assertNotIn('<details class="devops-stack-details" open', rendered_html)
+        self.assertIn('<summary class="devops-stack-summary">', rendered_html)
         self.assertLess(
             rendered_html.index("devops-stack-visual"),
             rendered_html.index("devops-stack-guide"),

@@ -375,13 +375,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
   <div class="devops-stack-guide" markdown="1">
 
-### Layer-by-Layer Production Breakdown
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📋 Layer-by-Layer Production Breakdown (Click to expand all 5 layers)</summary>
 
 - 🐧 **Linux** ([Linux and SSH](linux.md)): Users and groups, file permissions, `systemd`, networking, storage, and kernel security (`SELinux` / `AppArmor`) — *“It’s probably permissions.”*
 - 📦 **Containers** ([Docker](docker.md) · [Container Managers](container-managers.md) · [Registries](registries.md)): OCI runtimes (`containerd`, `CRI-O`, Docker, Podman), `Dockerfile` / `Containerfile` builds, rootless containers, image tags, volumes, and registries — *“It works in my container.”*
 - ☸️ **Kubernetes** ([Kubernetes](kubernetes.md) · [kubectl](kubectl-commands.md) · [Storage](kubernetes-storage.md)): `kubectl` CLI, Pods, Deployments, Services, readiness and liveness probes, ConfigMaps and Secrets, and Persistent Volumes — *“The pod is Running. Why is READY 0/1?”*
 - 🧩 **Platform Layer** ([Networking and Gateway API](kubernetes-networking.md) · [Operators](kubernetes-operators-controllers.md) · [Security](kubernetes-security.md) · [Developer Portals](developerportals.md)): Namespaces and quotas, Ingress and Gateway API, `Helm` and `Kustomize`, Operators and CRDs, RBAC and policy engines (`OPA` / `Kyverno`), and service meshes / Internal Developer Portals — *“I came to deploy one app. Now I’m reading pod events.”*
 - 🛠️ **Day 2 Operations** ([GitOps](gitops.md) · [IaC](iac.md) · [Monitoring](monitoring.md) · [SRE](sre.md) · [Backup](kubernetes-backup-migrations.md) · [FinOps](finops.md)): Infrastructure as Code (`OpenTofu` / `Terraform` / `Ansible`), GitOps (`Argo CD` / `Flux`), observability and alerting, backups (`Velero`), cluster upgrades, app rollbacks, incident response, and capacity / FinOps — *“Who’s on call this weekend?”*
+
+</details>
 
   </div>
 </div>
@@ -407,7 +410,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
   <div class="devops-stack-guide" markdown="1">
 
-### Layer-by-Layer AI Production Breakdown
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📋 Layer-by-Layer AI Production Breakdown (Click to expand all 5 layers)</summary>
 
 - 🧠 **Ring 1 — LLM Core** ([Core AI and Models](ai-eng-core-stack.md) · [Artificial Intelligence](ai.md) · [LLMs and Assistants](chatgpt.md)) — *“It worked in the playground.”*
     - **Frontier API Models**: `OpenAI` (`GPT` / `o-series`), `Anthropic` (`Claude`), `Google DeepMind` (`Gemini`), `Mistral AI`, and `xAI` (`Grok`).
@@ -447,6 +451,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
         4. **Custom Hardware, Fine-Tuning & Distributed GPU Fault Recovery (`SageMaker HyperPod on EKS`, `DRA`, `Kueue`)**: Multi-node training/RLHF, MIG/time-sliced GPUs, custom CUDA kernels, or KV-cache-aware prefix routing.
         5. **Long-Running Stateful Sandboxes & Custom Runtimes**: Agentic coding, browser automation, or container workloads exceeding serverless memory, network, or session-timeout limits.
     - **Choose Mode 4 (100% Self-Hosted Sovereign K8s)** for disconnected/air-gapped defense and sovereign clouds (`OpenShift AI`, Euro/Neocloud bare-metal K8s) requiring zero public cloud control-plane dependency.
+
+</details>
 
   </div>
 </div>
