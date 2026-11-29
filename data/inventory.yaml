@@ -764156,468 +764156,639 @@ https://python.langchain.com:
   title: LangChain and LangGraph Documentation
   description: "\U0001F31F - Industry-wide Python/TypeScript framework for stateful
     agent graphs, tool orchestration, and RAG pipelines."
-  ai_summary: Industry-wide Python/TypeScript framework for stateful agent graphs,
-    tool orchestration, and RAG pipelines.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Industry-wide Python/TypeScript framework for stateful agent graphs,
+    tool orchestration, and RAG pipelines.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130503+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130503+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://ai.pydantic.dev:
   title: PydanticAI Official Documentation
   description: "\U0001F31F - Model-agnostic Python agent framework built by the Pydantic
     team with type-safe outputs and native OTel tracing."
-  ai_summary: Model-agnostic Python agent framework built by the Pydantic team with
-    type-safe outputs and native OTel tracing.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Model-agnostic Python agent framework built by the Pydantic team with
+    type-safe outputs and native OTel tracing.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130574+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130574+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://docs.llamaindex.ai:
   title: LlamaIndex Documentation
   description: "\U0001F31F - Data-framework specializing in document ingestion, agentic
     RAG workflows, and structured knowledge indexing."
-  ai_summary: Data-framework specializing in document ingestion, agentic RAG workflows,
-    and structured knowledge indexing.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Data-framework specializing in document ingestion, agentic RAG workflows,
+    and structured knowledge indexing.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130609+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
+  - '[RAG]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130609+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[RAG]'
+  youtube_mosaic: {}
 https://haystack.deepset.ai:
   title: Haystack by deepset
   description: "\U0001F31F - Modular open-source orchestration framework for production
     hybrid search and customizable RAG pipelines."
-  ai_summary: Modular open-source orchestration framework for production hybrid search
-    and customizable RAG pipelines.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Modular open-source orchestration framework for production hybrid search
+    and customizable RAG pipelines.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130639+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130639+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://qdrant.tech/documentation:
   title: Qdrant Vector Database Documentation
   description: "\U0001F31F - High-performance Rust vector search engine supporting
     hybrid dense/sparse queries and payload filtering."
-  ai_summary: High-performance Rust vector search engine supporting hybrid dense/sparse
-    queries and payload filtering.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: High-performance Rust vector search engine supporting hybrid dense/sparse
+    queries and payload filtering.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130668+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
+  - '[RAG]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130668+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[RAG]'
+  youtube_mosaic: {}
 https://modelcontextprotocol.io:
   title: Model Context Protocol (MCP) Specification
   description: "\U0001F31F - Open standard connecting AI applications and agents to
     external tools, APIs, and data sources."
-  ai_summary: Open standard connecting AI applications and agents to external tools,
-    APIs, and data sources.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open standard connecting AI applications and agents to external tools,
+    APIs, and data sources.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130701+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
   v2_locations:
   - ai-eng-app-frameworks.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130701+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[MCP]'
+  youtube_mosaic: {}
 https://docs.pydantic.dev:
   title: Pydantic Documentation and Validation Guide
   description: "\U0001F31F - Industry-standard Python type validation and JSON schema
     generation library powering modern LLM structured outputs."
-  ai_summary: Industry-standard Python type validation and JSON schema generation
-    library powering modern LLM structured outputs.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Industry-standard Python type validation and JSON schema generation
+    library powering modern LLM structured outputs.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130729+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Core AI & Models'
   - Curated References and Learning Resources
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-core-stack.md
   v2_locations:
   - ai-eng-core-stack.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130729+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview:
   title: Anthropic Prompt Engineering Overview
   description: "\U0001F31F - Official technical guide covering XML structuring, chain-of-thought,
     tool schemas, and evaluation-driven prompting."
-  ai_summary: Official technical guide covering XML structuring, chain-of-thought,
-    tool schemas, and evaluation-driven prompting.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Official technical guide covering XML structuring, chain-of-thought,
+    tool schemas, and evaluation-driven prompting.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130860+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Core AI & Models'
   - Curated References and Learning Resources
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-core-stack.md
   v2_locations:
   - ai-eng-core-stack.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130860+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://pytorch.org/tutorials:
   title: PyTorch Official Tutorials
   description: "\U0001F31F - Foundational tensor, autograd, distributed training,
     and model optimization tutorials."
-  ai_summary: Foundational tensor, autograd, distributed training, and model optimization
-    tutorials.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Foundational tensor, autograd, distributed training, and model optimization
+    tutorials.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130918+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Core AI & Models'
   - Curated References and Learning Resources
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-core-stack.md
   v2_locations:
   - ai-eng-core-stack.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130918+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://docs.vllm.ai:
   title: vLLM Official Documentation
   description: "\U0001F31F - High-throughput, memory-efficient LLM inference and serving
     engine for Kubernetes and GPU clusters."
-  ai_summary: High-throughput, memory-efficient LLM inference and serving engine for
-    Kubernetes and GPU clusters.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: High-throughput, memory-efficient LLM inference and serving engine for
+    Kubernetes and GPU clusters.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130948+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Cloud & Kubernetes'
   - Curated References and Deployment Guides
-  v1_locations:
-  - docs/ai-eng-infra-cloud.md
-  v2_locations:
-  - ai-eng-infra-cloud.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130948+01:00'
   tags:
   - '[EMERGING]'
   - '[GPU]'
   - '[LLM]'
+  v1_locations:
+  - docs/ai-eng-infra-cloud.md
+  v2_locations:
+  - ai-eng-infra-cloud.md
+  youtube_mosaic: {}
 https://docs.litellm.ai:
   title: LiteLLM Proxy Documentation
   description: "\U0001F31F - Unified OpenAI-compatible AI gateway supporting 100+
     providers, budget limits, and fallbacks."
-  ai_summary: Unified OpenAI-compatible AI gateway supporting 100+ providers, budget
-    limits, and fallbacks.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Unified OpenAI-compatible AI gateway supporting 100+ providers, budget
+    limits, and fallbacks.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.130991+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Cloud & Kubernetes'
   - Curated References and Deployment Guides
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-infra-cloud.md
   v2_locations:
   - ai-eng-infra-cloud.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.130991+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://gateway-api-inference-extension.sigs.k8s.io:
   title: Kubernetes Gateway API Inference Extension
   description: "\U0001F31F - Official Kubernetes SIGs standard for LLM-aware routing,
     LoRA adapter selection, and KV-cache load balancing."
-  ai_summary: Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter
-    selection, and KV-cache load balancing.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter
+    selection, and KV-cache load balancing.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131020+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Cloud & Kubernetes'
   - Curated References and Deployment Guides
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-infra-cloud.md
   v2_locations:
   - ai-eng-infra-cloud.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131020+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://www.docker.com/solutions/docker-for-ai:
   title: Docker GenAI and LLM Guides
   description: "\U0001F31F - Official Docker patterns for containerizing LLM stacks,
     local Model Runner workflows, and Compose agent templates."
-  ai_summary: Official Docker patterns for containerizing LLM stacks, local Model
-    Runner workflows, and Compose agent templates.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Official Docker patterns for containerizing LLM stacks, local Model
+    Runner workflows, and Compose agent templates.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131051+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Cloud & Kubernetes'
   - Curated References and Deployment Guides
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-infra-cloud.md
   v2_locations:
   - ai-eng-infra-cloud.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131051+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://www.promptfoo.dev/docs/intro:
   title: Promptfoo Official Documentation
   description: "\U0001F31F - Open-source LLM evaluation and automated red-teaming
     harness built for CI/CD pipelines."
-  ai_summary: Open-source LLM evaluation and automated red-teaming harness built for
-    CI/CD pipelines.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open-source LLM evaluation and automated red-teaming harness built for
+    CI/CD pipelines.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131151+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131151+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://docs.confident-ai.com:
   title: DeepEval Documentation
   description: "\U0001F31F - Pytest-compatible evaluation framework for unit-testing
     RAG and agentic LLM outputs."
-  ai_summary: Pytest-compatible evaluation framework for unit-testing RAG and agentic
-    LLM outputs.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Pytest-compatible evaluation framework for unit-testing RAG and agentic
+    LLM outputs.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131180+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131180+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://docs.arize.com/phoenix:
   title: Arize Phoenix Documentation
   description: "\U0001F31F - Open-source AI observability, OpenTelemetry tracing,
     and evaluation platform."
-  ai_summary: Open-source AI observability, OpenTelemetry tracing, and evaluation
-    platform.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open-source AI observability, OpenTelemetry tracing, and evaluation
+    platform.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131209+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131209+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://opentelemetry.io/docs/specs/semconv/gen-ai:
   title: OpenTelemetry GenAI Semantic Conventions
   description: "\U0001F31F - Vendor-neutral telemetry standard for LLM spans, token
     metrics, and agent traces."
-  ai_summary: Vendor-neutral telemetry standard for LLM spans, token metrics, and
-    agent traces.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Vendor-neutral telemetry standard for LLM spans, token metrics, and
+    agent traces.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131237+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131237+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[LLM]'
+  youtube_mosaic: {}
 https://docs.ragas.io:
   title: Ragas Documentation
   description: "\U0001F31F - Open-source evaluation toolkit specifically targeting
     RAG retrieval and generation quality."
-  ai_summary: Open-source evaluation toolkit specifically targeting RAG retrieval
-    and generation quality.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open-source evaluation toolkit specifically targeting RAG retrieval
+    and generation quality.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131265+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
+  - '[RAG]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131265+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[RAG]'
+  youtube_mosaic: {}
 https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents:
   title: 'Anthropic: Demystifying Evals for AI Agents'
   description: "\U0001F31F - Engineering patterns for designing deterministic graders,
     model-based judges, and agent test suites."
-  ai_summary: Engineering patterns for designing deterministic graders, model-based
-    judges, and agent test suites.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Engineering patterns for designing deterministic graders, model-based
+    judges, and agent test suites.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T11:59:41.131294+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
   - ai-eng-prod-evals.md
-  addition_method: manual
-  discovered_at: '2026-11-29T11:59:41.131294+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}

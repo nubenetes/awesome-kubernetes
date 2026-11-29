@@ -49,6 +49,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
       <div class="hero-badge-subtitle">Foundry · Bedrock · Vertex</div>
     </div>
   </a>
+  <a href="/ai-engineering/" style="text-decoration: none; color: inherit; display: block;">
+    <div class="hero-badge-card hero-badge-card--purple">
+      <div class="hero-badge-icon">🧭</div>
+      <div class="hero-badge-title">AI Engineering</div>
+      <div class="hero-badge-subtitle">2026 Skills · Roadmap · Evals</div>
+    </div>
+  </a>
   <a href="/eu-sovereign-cloud/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--indigo">
       <div class="hero-badge-icon">🇪🇺</div>

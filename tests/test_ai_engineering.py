@@ -193,6 +193,10 @@ class TestAIEngineeringHub(unittest.TestCase):
         for child_slug in slugs[1:]:
             self.assertIn(f'href="/{child_slug}/"', parent_v2)
 
+        with open(os.path.join(REPO_ROOT, "v2-docs/index.md"), "r", encoding="utf-8") as f:
+            index_v2 = f.read()
+        self.assertIn('href="/ai-engineering/"', index_v2, "Explore the Ecosystem on V2 index must include /ai-engineering/")
+
         # Ensure V1 and V2 tables mirror all percentages from data/ai_engineering_skills.yaml
         with open(os.path.join(REPO_ROOT, "docs/ai-engineering.md"), "r", encoding="utf-8") as f:
             parent_v1 = f.read()
