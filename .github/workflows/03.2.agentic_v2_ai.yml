@@ -69,7 +69,16 @@ jobs:
           FORCE_EVAL: ${{ github.event.inputs.force_reevaluate || 'false' }}
           PYTHONPATH: ${{ github.workspace }}
           PYTHONUNBUFFERED: "1"
-        run: python -u -m src.v2_ai
+        run: |
+          set +e
+          python -u -m src.v2_ai
+          EXIT_CODE=$?
+          set -e
+          if [ $EXIT_CODE -eq 42 ]; then
+            echo "::warning::Gemini circuit breaker tripped (Exit 42). Keeping incrementally persisted inventory; next scheduled run resumes the remaining evaluations."
+          elif [ $EXIT_CODE -ne 0 ]; then
+            exit $EXIT_CODE
+          fi
 
       - name: Commit and Push AI Analysis Updates
         run: |
