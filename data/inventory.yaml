@@ -764792,3 +764792,74 @@ https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+https://www.youtube.com/watch?v=AtB588q1j2g:
+  title: Así monté una Software Factory con GitHub Copilot
+  description: Recorrido práctico sobre cómo construir una Software Factory automatizada
+    con GitHub Copilot y agentes de IA.
+  year: '2026'
+  stars: 5
+  ai_summary: Technical walkthrough of building an automated Software Factory powered
+    by GitHub Copilot and AI agents, covering workflow orchestration, code generation,
+    and developer productivity patterns. [SPANISH CONTENT]
+  language: Spanish
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: 1795966397
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T16:33:17.455523+01:00'
+  last_ai_eval: null
+  company: return(GiS);
+  geo_region: Global
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  spotlight_label: GitHub Copilot Software Factory
+  category: AI and Future Operations
+  technology: GitHub Copilot and AI Agents
+  is_featured_video: true
+  is_enriched: true
+  highlight_on_index: true
+  video_order: 2
+https://www.youtube.com/watch?v=Duvy6xS8R0k:
+  title: 'El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred,
+    explicado'
+  description: Análisis del mercado laboral tecnológico en España basado en el Tech
+    Career Report 2026 de Manfred.
+  year: '2026'
+  stars: 5
+  ai_summary: Analysis of the Spanish tech job market based on Manfred's Tech Career
+    Report 2026, examining salary trends, hiring dynamics, and career progression
+    in software engineering. [SPANISH CONTENT]
+  language: Spanish
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: 1795966397
+  needs_ai_refresh: false
+  discovered_at: '2026-11-29T16:33:17.455523+01:00'
+  last_ai_eval: null
+  company: Articulator ES / Manfred
+  geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  spotlight_label: Manfred Tech Career Report 2026
+  category: Fundamentals
+  technology: Tech Career and Industry
+  is_featured_video: true
+  is_enriched: true
+  highlight_on_index: true
+  video_order: 1

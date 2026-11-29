@@ -463,12 +463,41 @@
         });
     }
 
+    // Deep-link support for #video-<id>: auto-expand the collapsed ??? note card
+    // and scroll it smoothly into view so Video Spotlight links open ready to play.
+    function openTargetVideoFromHash() {
+        const hash = window.location.hash || "";
+        if (!hash.startsWith("#video-")) return;
+        const anchorId = decodeURIComponent(hash.slice(1));
+        const anchor = document.getElementById(anchorId);
+        if (!anchor) return;
+
+        let details = anchor.nextElementSibling;
+        while (details && details.tagName !== "DETAILS") {
+            details = details.nextElementSibling;
+        }
+        if (details && details.tagName === "DETAILS") {
+            details.open = true;
+            requestAnimationFrame(() => {
+                details.scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+        }
+    }
+
+    function bindVideoHashOnce() {
+        if (window.__v2VideoHashBound) return;
+        window.__v2VideoHashBound = true;
+        window.addEventListener("hashchange", openTargetVideoFromHash);
+    }
+
     function init() {
         initFilterWidget();
         initLazyVideos();
+        openTargetVideoFromHash();
     }
 
     bindTagClicksOnce();
+    bindVideoHashOnce();
 
     if (typeof window.document$ !== "undefined" && typeof window.document$.subscribe === "function") {
         window.document$.subscribe(init);
