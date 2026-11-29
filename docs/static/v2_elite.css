@@ -2222,6 +2222,9 @@ input[type="text"] {
   margin: 0 auto;
   border-radius: 12px;
 }
+.devops-stack-image--ai {
+  aspect-ratio: 1164 / 1428;
+}
 .devops-stack-toolbar {
   display: flex;
   align-items: center;
@@ -2276,9 +2279,18 @@ input[type="text"] {
   padding-left: 1.2rem;
 }
 .devops-stack-guide li {
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
   line-height: 1.55;
   font-size: 0.9rem;
+}
+.devops-stack-guide ul ul {
+  margin: 0.45rem 0 0.25rem;
+  padding-left: 1.35rem;
+}
+.devops-stack-guide ul ul li {
+  margin-bottom: 0.42rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
 }
 .devops-stack-guide li:last-child {
   margin-bottom: 0;
