@@ -10,6 +10,7 @@ VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
 
 PLAYLIST_DATES = {
+    "PLIft90MRSSsI": "Nov 2026",
     "PLTnJqweOdjPU": "Nov 2026",
     "PLTWdjaOFYLCg": "Nov 2026",
     "PLU_tovQ-veEc": "Nov 2026",
@@ -594,7 +595,7 @@ def generate_v2_videos():
         "",
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
-        '!!! info "57 Curated Architectural Tracks · Verified through November 2026"',
+        '!!! info "58 Curated Architectural Tracks · Verified through November 2026"',
         '    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across nine focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.',
         "",
         "### 🤖 Enterprise AI, Agents & Agentic SRE",
@@ -647,6 +648,7 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
+        "| **Microsoft Entra Resource Policy & Terraform** | [Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform](https://www.youtube.com/playlist?list=PLIft90MRSSsI) | `Nov 2026` | 5-part engineering series (2 deep dives + 3 Shorts) on Microsoft Entra Resource Policy and Policies as Code with Terraform (`azuread`, `msgraph`, `azapi`): preventative identity guardrails, stopping misconfigurations and rogue admins, declarative CI/CD workflows, and safe policy rollouts. |",
         "| **NVIDIA NVKR: Supply Chain, SBOM & Release Factory** | [Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide](https://www.youtube.com/playlist?list=PLc06IRjYpC80) | `Nov 2026` | Architectural deep dive and Shorts on NVIDIA Kubernetes Recipes (`dsx-ai-factory/nvkr`): Go 1.27.4 `Definition → Run → Release` pipeline for NVKE and AICR, dependency DAG Plan inspection (`bin/nvkr run plan`/`graph`), Packer KVM QCOW2 node images, catalog-pinned Syft CycloneDX 1.5 offline SBOMs, Sigstore Cosign attestations, and `bin/nvkr release verify` policy enforcement. |",
         "| **Storage Compliance and IaC** | [Nubenetes Azure Storage WORM and ERP Compliance (Spain Central)](https://www.youtube.com/playlist?list=PLc2WtEw1pojo) | `Oct 2026` | Immutable WORM storage architecture on Azure Blob Storage (Terraform, Bicep, Ansible) in Spain Central for Commercial Code Art. 30, Anti-Fraud Law 11/2021, and VeriFactu compliance with 75%+ FinOps lifecycle savings. [SPANISH CONTENT] |",
         "| **Zero-Trust IAM and OIDC** | [Nubenetes OAuth2, OIDC and Entra ID Identity on Azure](https://www.youtube.com/playlist?list=PLcCUAwooFb6s) | `Sep 2026` | OAuth 2.0, OpenID Connect (OIDC), Microsoft Entra ID App Registrations, On-Behalf-Of (OBO) token exchange, Workload Identity Federation, and secretless zero-trust governance with Terraform. |",
@@ -702,6 +704,7 @@ def generate_v2_videos():
 
     # Dynamically append any newly discovered @nubenetes playlists from inventory
     known_playlist_ids = {
+        "PLIft90MRSSsI",
         "PLTnJqweOdjPU",
         "PLTWdjaOFYLCg",
         "PLU_tovQ-veEc",
