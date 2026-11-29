@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.17.0]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.0) - 2026-11-29
+
+### Added
+- **The AI Engineering Big Picture: From Prompts to MCP Agents (`src/ai_big_picture_generator.py`, `docs/images/ai-big-picture.svg`, `src/v2_optimizer.py`, `src/ai_engineering_blueprint.py`, `tests/test_ai_big_picture.py`)**:
+  - Created a deterministic concentric 5-layer SVG architectural diagram and interactive showcase positioned immediately after *The DevOps Big Picture: From ls to kubectl* on the V2 homepage (`v2-docs/index.md`) and across the core AI hubs (`v2-docs/ai-agents-mcp.md`, `v2-docs/ai.md`, `v2-docs/ai-engineering.md`).
+  - Mapped the complete 2026 production AI stack across **LLM Core**, **RAG & Memory**, **AI & MCP Agents** (`MCP` + `A2A`), **Enterprise AI** (`vLLM`, `llm-d`, `KServe`, `Azure AI Foundry`, `Bedrock AgentCore`, `Vertex AI`, `OpenShift AI`, `DRA`/`Kueue`), and **LLMOps & Evals** (`Promptfoo`, `DeepEval`, `Ragas`, `OpenTelemetry` GenAI, `EU AI Act`, Token FinOps), deep-linked to 15 specialized Nubenetes V2 hubs.
+  - Added automated WCAG AA (`>= 4.5:1`) contrast, pill/sector non-overlap geometry, Markdown rendering, and V2 homepage ordering invariants in `tests/test_ai_big_picture.py`.
+- **The DevOps Big Picture & AI Engineering Hub (`src/devops_big_picture_generator.py`, `src/ai_engineering_generator.py`, `src/ai_engineering_blueprint.py`)**:
+  - Added provider-agnostic *From ls to kubectl: The DevOps Big Picture* full-width interactive showcase ([PR #656](https://github.com/nubenetes/awesome-kubernetes/pull/656), [PR #657](https://github.com/nubenetes/awesome-kubernetes/pull/657)) and the 5-page *AI Engineering 2026 Skill Stack* pillar with dynamic YAML-driven SVG benchmark charts ([PR #653](https://github.com/nubenetes/awesome-kubernetes/pull/653), [PR #654](https://github.com/nubenetes/awesome-kubernetes/pull/654), [PR #655](https://github.com/nubenetes/awesome-kubernetes/pull/655)).
+
 ## [[2.16.5]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.16.5) - 2026-11-28
 
 ### Fixed
