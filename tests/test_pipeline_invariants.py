@@ -483,6 +483,42 @@ class TestPipelineInvariants(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, doc_name)), f"Missing {doc_name}")
         self.assertTrue(check_readme(), "README.md failed 15-section integrity check")
 
+    def test_evaluate_and_score_resources_handles_none_description_and_summary(self):
+        import asyncio
+        from unittest.mock import AsyncMock, patch
+        from src.v2_optimizer import V2VisionEngine
+
+        engine = V2VisionEngine.__new__(V2VisionEngine)
+        engine.render_only = False
+        engine.inventory = {
+            "https://example.com/tool": {
+                "title": "Example Tool",
+                "description": None,
+                "ai_summary": None,
+                "status": "online",
+            }
+        }
+        engine.dimensions = {"AI": ["ai"]}
+        engine.special_assets_rules = {"special_assets": []}
+        engine.library_criteria = "TEST"
+
+        sample_links = [
+            {
+                "title": "Example Tool",
+                "url": "https://example.com/tool",
+                "description": None,
+                "ai_summary": None,
+                "original_file": "ai.md",
+            }
+        ]
+
+        with (
+            patch("src.v2_optimizer.call_gemini_with_retry", new=AsyncMock(return_value={"results": []})),
+            patch("src.inventory_manager.save_inventory"),
+        ):
+            res = asyncio.run(engine._evaluate_and_score_resources(sample_links))
+        self.assertIsInstance(res, list)
+
 
 if __name__ == "__main__":
     unittest.main()

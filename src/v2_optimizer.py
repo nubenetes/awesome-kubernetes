@@ -943,13 +943,14 @@ class V2VisionEngine:
                     continue
             elif self.render_only and not force_eval:
                 # Auto-ingest newly merged V1 links so render-only V2 publishes never drop contributor PRs
-                clean_desc = re.sub(r'^[\s\-–—:🌟]+', '', l.get("description", "")).strip()
-                star_count = max(3, min(5, l.get("description", "").count("🌟") + 2)) if "🌟" in l.get("description", "") else 3
+                raw_desc = str(l.get("description") or "")
+                clean_desc = re.sub(r'^[\s\-–—:🌟]+', '', raw_desc).strip()
+                star_count = max(3, min(5, raw_desc.count("🌟") + 2)) if "🌟" in raw_desc else 3
                 dim = file_to_dim.get(orig_file, "Architectural Foundations")
                 page_title = get_readable_category(orig_file)
                 fallback_entry = {
                     "title": v1_title or item.get("title", "Resource"),
-                    "description": l.get("description", ""),
+                    "description": raw_desc,
                     "ai_summary": clean_desc if len(clean_desc) >= 20 else f"{v1_title}: Curated technical resource in {page_title}.",
                     "year": "2026",
                     "stars": star_count,
@@ -986,9 +987,11 @@ class V2VisionEngine:
                 # 2. Is GitHub and has stars (metadata present)
                 # 3. Has decent manual description (> 40 chars)
                 # 4. Is already in inventory (we have title/category context)
-                has_ai_summary = l.get("ai_summary") is not None and len(l.get("ai_summary")) > 50
+                ai_summary_text = str(l.get("ai_summary") or "")
+                desc_text = str(l.get("description") or "")
+                has_ai_summary = len(ai_summary_text) > 50
                 has_stars = l.get("gh_stars") is not None
-                has_desc = len(l.get("description", "")) > 40
+                has_desc = len(desc_text) > 40
                 is_known = nu in self.inventory
 
                 if has_ai_summary or has_stars or has_desc or is_known:
