@@ -10,13 +10,13 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 20996,
-    "v2_total_resources": 16893,
-    "v2_verified_online": 12816,
-    "v2_fresh_2025_2026": 4005,
-    "v2_deep_ai_summaries": 11680,
+    "v1_total_inventory": 21015,
+    "v2_total_resources": 16912,
+    "v2_verified_online": 12835,
+    "v2_fresh_2025_2026": 4024,
+    "v2_deep_ai_summaries": 11699,
     "v2_cncf_projects": 64,
-    "v2_categories": 159
+    "v2_categories": 160
   },
   "dimensions": [
     "AI",
@@ -133,6 +133,92 @@
       ]
     },
     {
+      "slug": "ai-engineering",
+      "title": "AI Engineering Roadmap",
+      "long_title": "AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap",
+      "dimension": "AI",
+      "url": "https://nubenetes.com/ai-engineering/",
+      "v1_url": "https://nubenetes.com/v1/ai-engineering/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md",
+      "resource_count": 9,
+      "fresh_2025_2026_count": 9,
+      "freshness": "active",
+      "top_tags": [
+        "[EMERGING]",
+        "[CLOUD-AI]",
+        "[GPU]"
+      ],
+      "top_resources": [
+        {
+          "title": "AI Courses, NVIDIA DLI/Academy and Alternatives Hub",
+          "url": "https://nubenetes.com/elearning/#ai-courses",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[GPU]"
+          ],
+          "summary": "Full verified 2026 course matrix with EUR/USD pricing, retired course warnings, and comparisons against Hugging Face, Anthropic Academy, Microsoft, Google, and DeepLearning.AI."
+        },
+        {
+          "title": "AI Engineering: Building Applications with Foundation Models (Chip Huyen, O'Reilly)",
+          "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Definitive engineering blueprint covering the modern AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization."
+        },
+        {
+          "title": "Anthropic: Building Effective Agents",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Essential architectural guide distinguishing deterministic workflows (prompt chaining, routing, parallelization) from autonomous tool-using agents in production."
+        },
+        {
+          "title": "Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes",
+          "url": "https://nubenetes.com/enterprise-ai-platforms",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[EMERGING]"
+          ],
+          "summary": "Nubenetes architectural guide comparing Azure AI Foundry, Amazon Bedrock AgentCore, Google Vertex AI, and Red Hat OpenShift AI."
+        },
+        {
+          "title": "GitHub Octoverse",
+          "url": "https://github.blog/news-insights/octoverse",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Annual developer ecosystem report documenting the rapid rise of AI-assisted pull requests, agent workflows, and typed language adoption."
+        }
+      ]
+    },
+    {
       "slug": "ai-rag-okf",
       "title": "AI RAG & OKF",
       "long_title": "AI Knowledge and Retrieval: RAG, OKF, GraphRAG and Agent Memory",
@@ -244,8 +330,8 @@
       "url": "https://nubenetes.com/ai/",
       "v1_url": "https://nubenetes.com/v1/ai/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 92,
-      "fresh_2025_2026_count": 50,
+      "resource_count": 93,
+      "fresh_2025_2026_count": 51,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13610,8 +13696,8 @@
       "url": "https://nubenetes.com/elearning/",
       "v1_url": "https://nubenetes.com/v1/elearning/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/elearning.md",
-      "resource_count": 71,
-      "fresh_2025_2026_count": 58,
+      "resource_count": 72,
+      "fresh_2025_2026_count": 59,
       "freshness": "active",
       "top_tags": [
         "[GUIDE]",

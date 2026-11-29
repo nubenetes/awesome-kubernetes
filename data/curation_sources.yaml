@@ -403,6 +403,46 @@ sources:
       - "pgvector/pgvector"               # PostgreSQL Vector Similarity Extension
       - "explodinggradients/ragas"        # RAG & Retrieval Evaluation Framework
 
+  - topic: "AI Engineering, Evals & Career"
+    accounts:
+      - "huyenchip"        # Chip Huyen (AI Engineering, O'Reilly)
+      - "ArizeAI"          # Arize Phoenix (LLM Observability & Evals)
+      - "pydantic"         # Pydantic & PydanticAI (Type-Safe Python AI)
+      - "tiangolo"         # FastAPI Creator (Python AI APIs)
+      - "kamranahmedse"    # roadmap.sh Creator (AI Engineer Roadmap)
+      - "promptfoo"        # Promptfoo (LLM Evals & Red-Teaming)
+      - "rasbt"            # Sebastian Raschka (Build an LLM from Scratch / PyTorch)
+      - "simonw"           # Simon Willison (LLM Engineering & Tooling)
+    feeds:
+      - "https://www.latent.space/feed"                                    # Latent Space (AI Engineering & Industry Analysis)
+      - "https://huyenchip.com/feed.xml"                                   # Chip Huyen Engineering Blog
+      - "https://blog.langchain.com/rss/"                                  # LangChain & LangGraph Official Blog
+      - "https://simonwillison.net/atom/everything/"                       # Simon Willison LLM Engineering Log
+      - "https://pytorch.org/blog/feed/"                                   # PyTorch Official Blog
+      - "https://stackoverflow.blog/feed/"                                 # Stack Overflow Blog & Developer Survey
+      - "https://hai.stanford.edu/news/rss.xml"                            # Stanford HAI (AI Index & Policy/Market Research)
+      - "https://github.com/langchain-ai/langchain/releases.atom"          # LangChain Releases
+      - "https://github.com/langchain-ai/langgraph/releases.atom"          # LangGraph Releases
+      - "https://github.com/pydantic/pydantic-ai/releases.atom"            # PydanticAI Releases
+      - "https://github.com/fastapi/fastapi/releases.atom"                 # FastAPI Releases
+      - "https://github.com/pytorch/pytorch/releases.atom"                 # PyTorch Releases
+      - "https://github.com/Arize-ai/phoenix/releases.atom"                # Arize Phoenix LLM Observability & Evals Releases
+      - "https://github.com/promptfoo/promptfoo/releases.atom"             # Promptfoo LLM Eval & Red-Teaming Releases
+      - "https://github.com/confident-ai/deepeval/releases.atom"           # DeepEval LLM Evaluation Framework Releases
+      - "https://github.com/kamranahmedse/developer-roadmap/releases.atom" # roadmap.sh Updates
+      - "https://github.com/rasbt/LLMs-from-scratch/commits/main.atom"     # LLMs from Scratch (PyTorch) Updates
+    github_repos_watch:
+      - "langchain-ai/langchain"
+      - "langchain-ai/langgraph"
+      - "pydantic/pydantic-ai"
+      - "fastapi/fastapi"
+      - "pytorch/pytorch"
+      - "Arize-ai/phoenix"
+      - "promptfoo/promptfoo"
+      - "confident-ai/deepeval"
+      - "kamranahmedse/developer-roadmap"
+      - "rasbt/LLMs-from-scratch"
+
   - topic: "Developer Productivity & AI Agents"
     accounts:
       - "GitHub"           # Copilot / Copilot CLI

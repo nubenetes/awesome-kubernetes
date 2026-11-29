@@ -17,6 +17,7 @@
 
 ### AI
 - [AI Agents & MCP](https://nubenetes.com/ai-agents-mcp/)
+- [AI Engineering Roadmap](https://nubenetes.com/ai-engineering/)
 - [AI RAG & OKF](https://nubenetes.com/ai-rag-okf/)
 - [AI](https://nubenetes.com/ai/)
 - [ChatGPT](https://nubenetes.com/chatgpt/)

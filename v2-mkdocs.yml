@@ -189,6 +189,7 @@ nav:
     - "Tech & Cloud Digest": tech-digest.md
     - "Industry & Geo Digest": industry-digest.md
   - "AI":
+    - "AI Engineering Roadmap": ai-engineering.md
     - "Enterprise AI Platforms": enterprise-ai-platforms.md
     - "AI Agents & MCP": ai-agents-mcp.md
     - "AI RAG & OKF": ai-rag-okf.md

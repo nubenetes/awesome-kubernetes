@@ -97,7 +97,7 @@ description: "Curated, AI-ranked AI RAG & OKF resources for the 2026 Cloud Nativ
   - **(2026)** [**Evaluating RAG and Semantic Search Systems (NVIDIA DLI S-FX-32)**](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-32+V1) <span class='md-tag md-tag--info'>⏱️ 03:00</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — $30 (~€27.60), 3h focused lab on building domain-aware RAG benchmarks, synthetic test datasets, retrieval precision/recall checks, and LLM-as-a-Judge evaluation pipelines.
 
 ---
-💡 **Explore Related:** [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 
 🔗 **See Also:** [AWS](./aws.md) | [E-Learning](./elearning.md)
 

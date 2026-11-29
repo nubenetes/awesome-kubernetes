@@ -117,6 +117,7 @@ async def master_orchestrator():
         "Neoclouds & GPU AI Clouds": os.getenv("INCLUDE_NEOCLOUDS", "true").lower() == "true",
         "AI & Agentic Systems": os.getenv("INCLUDE_AI", "true").lower() == "true",
         "AI Knowledge, RAG & OKF": os.getenv("INCLUDE_RAG_OKF", "true").lower() == "true",
+        "AI Engineering, Evals & Career": os.getenv("INCLUDE_AI_ENGINEERING", "true").lower() == "true",
         "Developer Productivity & AI Agents": os.getenv("INCLUDE_DEV", "true").lower() == "true",
         "Data & Big Data": os.getenv("INCLUDE_DATA", "true").lower() == "true",
         "Infrastructure as Code & GitOps": os.getenv("INCLUDE_IAC", "true").lower() == "true"

@@ -17,10 +17,11 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/ai-agents-mcp/" title="AI Agents & MCP — 488 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">488</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" title="MLOps — 134 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">134</span></a>
-<a class="topic-heatcell th-4" href="/ai/" title="AI — 92 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">92</span></a>
+<a class="topic-heatcell th-4" href="/ai/" title="AI — 93 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">93</span></a>
 <a class="topic-heatcell th-4" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
 <a class="topic-heatcell th-4" href="/enterprise-ai-platforms/" title="Enterprise AI Platforms — 31 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">31</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" title="AI RAG & OKF — 30 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">30</span></a>
+<a class="topic-heatcell th-3" href="/ai-engineering/" title="AI Engineering Roadmap — 9 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">9</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row">
@@ -247,7 +248,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row">
 <div class="topic-heatmap__dim">Career & Industry</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-4" href="/elearning/" title="E-Learning — 71 resources"><span class="topic-heatcell__name">E-Learning</span><span class="topic-heatcell__n">71</span></a>
+<a class="topic-heatcell th-4" href="/elearning/" title="E-Learning — 72 resources"><span class="topic-heatcell__name">E-Learning</span><span class="topic-heatcell__n">72</span></a>
 <a class="topic-heatcell th-4" href="/recruitment/" title="Recruitment — 65 resources"><span class="topic-heatcell__name">Recruitment</span><span class="topic-heatcell__n">65</span></a>
 <a class="topic-heatcell th-4" href="/finops/" title="FinOps — 63 resources"><span class="topic-heatcell__name">FinOps</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/interview-questions/" title="Interview Questions — 53 resources"><span class="topic-heatcell__name">Interview Questions</span><span class="topic-heatcell__n">53</span></a>
@@ -270,8 +271,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## AI
 
 - **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">488</span>
+- **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">9</span>
 - **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">30</span>
-- **[AI](./ai.md)** <span class="topic-count">92</span>
+- **[AI](./ai.md)** <span class="topic-count">93</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">34</span>
 - **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">31</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">134</span>
@@ -526,7 +528,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## Career & Industry
 
 - **[Appointment Scheduling](./appointment-scheduling.md)** <span class="topic-count">11</span>
-- **[E-Learning](./elearning.md)** <span class="topic-count">71</span>
+- **[E-Learning](./elearning.md)** <span class="topic-count">72</span>
 - **[FinOps](./finops.md)** <span class="topic-count">63</span>
 - **[Freelancing](./freelancing.md)** <span class="topic-count">38</span>
 - **[HR](./hr.md)** <span class="topic-count">3</span>

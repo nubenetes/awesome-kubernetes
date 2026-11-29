@@ -29,6 +29,7 @@ from src.enrichment import compute_momentum_score
 from src.fast_enrich import get_readable_category, is_boilerplate_summary
 from src.eu_sovereign_blueprints import EU_SOVEREIGN_BLUEPRINTS
 from src.neoclouds_blueprints import NEOCLOUDS_BLUEPRINTS
+from src.ai_engineering_blueprint import AI_ENGINEERING_BLUEPRINT
 
 
 def nuclear_strip(text: str) -> str:
@@ -128,7 +129,7 @@ class V2VisionEngine:
         
         # 100% Comprehensive 2026 Taxonomy
         self.dimensions = {
-            "AI": ["enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
+            "AI": ["ai-engineering", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
             "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
             "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
             "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "devsecops", "kustomize", "liquibase"],
@@ -191,6 +192,7 @@ class V2VisionEngine:
         # (slug, display label) — labels kept short and human-readable.
         self.subpage_hubs = {
             "enterprise-ai-platforms": [
+                ("ai-engineering", "AI Engineering Roadmap"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("mlops", "MLOps & GPU Scheduling"),
@@ -2733,6 +2735,9 @@ class V2VisionEngine:
 
 """
                 _body = ocp5_blueprint + _body
+
+            if f_name == "ai-engineering.md":
+                _body = AI_ENGINEERING_BLUEPRINT + _body
 
             if f_name == "enterprise-ai-platforms.md":
                 enterprise_blueprint = """
