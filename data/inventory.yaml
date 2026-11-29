@@ -750271,6 +750271,9 @@ https://github.com/scaleway:
   v2_locations:
   - eu-cloud-france.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://www.scaleway.com/en/blog/rss.xml:
   title: Scaleway Engineering Blog
   description: "\U0001F31F - Official engineering feed covering Scaleway's sovereign
@@ -750862,6 +750865,9 @@ https://github.com/ovh/terraform-provider-ovh:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 329
+  gh_pushed: '2026-11-27T16:04:45Z'
+  gh_license: MPL-2.0
 https://github.com/scaleway/terraform-provider-scaleway:
   title: Scaleway Official Terraform Provider
   description: "\U0001F31F - High-coverage IaC provider automating Scaleway Instances,
@@ -750900,6 +750906,9 @@ https://github.com/scaleway/terraform-provider-scaleway:
   - eu-cloud-iac-maturity.md
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 264
+  gh_pushed: '2026-11-27T18:00:27Z'
+  gh_license: MPL-2.0
 https://github.com/ionos-cloud/terraform-provider-ionoscloud:
   title: IONOS Cloud Official Terraform Provider
   description: "\U0001F31F - Comprehensive provider for IONOS Virtual Data Centers
@@ -750935,6 +750944,9 @@ https://github.com/ionos-cloud/terraform-provider-ionoscloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 45
+  gh_pushed: '2026-11-27T07:19:32Z'
+  gh_license: MPL-2.0
 https://github.com/stackitcloud/terraform-provider-stackit:
   title: STACKIT Official Terraform Provider
   description: "\U0001F31F - Official Schwarz Digits IaC provider managing STACKIT
@@ -750971,6 +750983,9 @@ https://github.com/stackitcloud/terraform-provider-stackit:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 201
+  gh_pushed: '2026-11-27T16:26:47Z'
+  gh_license: Apache-2.0
 https://github.com/hetznercloud/terraform-provider-hcloud:
   title: Hetzner Cloud Official Terraform Provider
   description: "\U0001F31F - Fast, ultra-reliable OpenTofu/Terraform provider for
@@ -751006,6 +751021,9 @@ https://github.com/hetznercloud/terraform-provider-hcloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 751
+  gh_pushed: '2026-11-26T13:49:15Z'
+  gh_license: MPL-2.0
 https://github.com/outscale/terraform-provider-outscale:
   title: 3DS OUTSCALE Official Terraform Provider
   description: "\U0001F31F - Official IaC provider for SecNumCloud-qualified 3DS OUTSCALE
@@ -751040,6 +751058,9 @@ https://github.com/outscale/terraform-provider-outscale:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 42
+  gh_pushed: '2026-11-28T23:30:01Z'
+  gh_license: MPL-2.0
 https://github.com/exoscale/terraform-provider-exoscale:
   title: Exoscale Official Terraform Provider
   description: "\U0001F31F - Official provider for Swiss/EU Exoscale Compute, SKS
@@ -751074,6 +751095,9 @@ https://github.com/exoscale/terraform-provider-exoscale:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 39
+  gh_pushed: '2026-11-27T16:12:27Z'
+  gh_license: MPL-2.0
 https://github.com/UpCloudLtd/terraform-provider-upcloud:
   title: UpCloud Official Terraform Provider
   description: "\U0001F31F - Official provider supporting UpCloud Managed Kubernetes,
@@ -751109,6 +751133,9 @@ https://github.com/UpCloudLtd/terraform-provider-upcloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 89
+  gh_pushed: '2026-11-27T02:38:02Z'
+  gh_license: MIT
 https://github.com/civo/terraform-provider-civo:
   title: Civo Official Terraform Provider
   description: "\U0001F31F - Lightweight IaC provider for Civo K3s/Talos Managed Kubernetes
@@ -751145,6 +751172,9 @@ https://github.com/civo/terraform-provider-civo:
   - eu-cloud-iac-maturity.md
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 74
+  gh_pushed: '2026-11-25T14:03:24Z'
+  gh_license: MPL-2.0
 https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud:
   title: Open Telekom Cloud Terraform Provider
   description: "\U0001F31F - Mature enterprise IaC provider covering Open Telekom
@@ -751178,6 +751208,9 @@ https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 112
+  gh_pushed: '2026-11-27T19:12:38Z'
+  gh_license: MPL-2.0
 https://github.com/nebius/terraform-provider-nebius:
   title: Nebius Official Terraform Provider
   description: "\U0001F31F - Official OpenTofu/Terraform provider for Nebius AI GPU
@@ -751216,6 +751249,9 @@ https://github.com/nebius/terraform-provider-nebius:
   - eu-cloud-iac-maturity.md
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 5
+  gh_pushed: '2026-11-25T10:30:56Z'
+  gh_license: NOASSERTION
 https://github.com/terraform-provider-openstack/terraform-provider-openstack:
   title: OpenStack Standard Terraform Provider
   description: "\U0001F31F - Universal open-source IaC provider enabling write-once
@@ -751253,6 +751289,9 @@ https://github.com/terraform-provider-openstack/terraform-provider-openstack:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 479
+  gh_pushed: '2026-11-27T12:25:17Z'
+  gh_license: MPL-2.0
 https://github.com/vmware/terraform-provider-vcd:
   title: VMware Cloud Director (VCD) Terraform Provider
   description: "\U0001F31F - Standardized IaC provider widely compatible with Spanish
@@ -751289,6 +751328,9 @@ https://github.com/vmware/terraform-provider-vcd:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 159
+  gh_pushed: '2026-10-18T18:13:56Z'
+  gh_license: MPL-2.0
 https://github.com/bpg/terraform-provider-proxmox:
   title: Proxmox VE Terraform Provider (bpg/proxmox)
   description: "\U0001F31F - Actively maintained declarative provider enabling hyperscaler-grade
@@ -751325,6 +751367,9 @@ https://github.com/bpg/terraform-provider-proxmox:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 2333
+  gh_pushed: '2026-11-29T12:16:01Z'
+  gh_license: MPL-2.0
 https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner:
   title: 'Kube-Hetzner: Production Talos/K3s Terraform Module'
   description: "\U0001F31F - Battle-tested OpenTofu/Terraform module deploying HA
@@ -751361,6 +751406,9 @@ https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://github.com/ionos-cloud/crossplane-provider-ionoscloud:
   title: IONOS Cloud Official Crossplane Provider
   description: "\U0001F31F - Native Kubernetes control plane allowing GitOps teams
@@ -751396,6 +751444,9 @@ https://github.com/ionos-cloud/crossplane-provider-ionoscloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 22
+  gh_pushed: '2026-11-26T15:53:15Z'
+  gh_license: Apache-2.0
 https://github.com/scaleway/crossplane-provider-scaleway:
   title: Scaleway Official Crossplane Provider
   description: "\U0001F31F - Official Upjet-based Crossplane provider exposing Scaleway
@@ -751430,6 +751481,9 @@ https://github.com/scaleway/crossplane-provider-scaleway:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 30
+  gh_pushed: '2026-11-29T16:33:16Z'
+  gh_license: Apache-2.0
 https://github.com/syself/cluster-api-provider-hetzner:
   title: Cluster API Provider Hetzner (CAPH by Syself)
   description: "\U0001F31F - CNCF Cluster API provider managing full self-healing
@@ -751464,6 +751518,9 @@ https://github.com/syself/cluster-api-provider-hetzner:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 1141
+  gh_pushed: '2026-11-29T11:04:59Z'
+  gh_license: Apache-2.0
 https://github.com/ionos-cloud/cluster-api-provider-proxmox:
   title: Cluster API Provider Proxmox (CAPMOX by IONOS)
   description: "\U0001F31F - Enterprise Cluster API provider built by IONOS Cloud
@@ -751500,6 +751557,9 @@ https://github.com/ionos-cloud/cluster-api-provider-proxmox:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 500
+  gh_pushed: '2026-11-23T00:34:51Z'
+  gh_license: Apache-2.0
 https://github.com/kubernetes-sigs/cluster-api-provider-openstack:
   title: Cluster API Provider OpenStack (CAPO)
   description: "\U0001F31F - Official Kubernetes SIGs CAPI provider delivering standardized
@@ -751535,6 +751595,9 @@ https://github.com/kubernetes-sigs/cluster-api-provider-openstack:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 374
+  gh_pushed: '2026-11-25T11:42:40Z'
+  gh_license: Apache-2.0
 https://github.com/kubernetes-sigs/cluster-api-provider-cloudstack:
   title: Cluster API Provider CloudStack (CAPC)
   description: "\U0001F31F - Official Kubernetes SIGs provider turning Apache CloudStack
@@ -751603,6 +751666,9 @@ https://github.com/vmware/cluster-api-provider-cloud-director:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://www.arubacloud.com:
   title: Aruba Cloud (Global Cloud Data Centers)
   description: "\U0001F31F - Italy's flagship cloud and trust-services provider operating
@@ -752270,6 +752336,9 @@ https://github.com/rook/rook:
   v2_locations:
   - eu-cloud-resilience-sla.md
   youtube_mosaic: {}
+  gh_stars: 13723
+  gh_pushed: '2026-11-27T12:46:06Z'
+  gh_license: Apache-2.0
 https://www.arsys.es/cloud:
   title: Arsys Enterprise Cloud and Private Cloud
   description: "\U0001F31F - Spanish cloud pioneer (IONOS Group) operating ISO 27001
@@ -754542,6 +754611,9 @@ https://github.com/SovereignCloudStack:
   v2_locations:
   - eu-cloud-germany.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://www.wiit.cloud/en:
   title: WIIT Premium Enterprise Cloud
   description: "\U0001F31F - Italian Stock Exchange listed managed sovereign cloud
@@ -756709,6 +756781,9 @@ https://github.com/coreweave/sunk-anywhere:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 14
+  gh_pushed: '2026-09-24T16:09:52Z'
+  gh_license: Apache-2.0
 https://slurm.schedmd.com:
   title: Slurm Workload Manager Documentation
   description: "\U0001F31F - De facto bare-metal HPC batch scheduler still preferred
@@ -756782,6 +756857,9 @@ https://github.com/NVIDIA/KAI-Scheduler:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://docs.weka.io:
   title: WEKA AI-Native Parallel Data Platform Documentation
   description: "\U0001F31F - Sub-millisecond POSIX and S3 NVMe-over-Fabrics parallel
@@ -757553,6 +757631,9 @@ https://github.com/skypilot-org/skypilot:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 10903
+  gh_pushed: '2026-11-28T14:42:09Z'
+  gh_license: Apache-2.0
 https://github.com/nscaledev/terraform-provider-nscale:
   title: Nscale Official Terraform Provider (`nscaledev/nscale`)
   description: "\U0001F31F - Declarative IaC provider managing Nscale sovereign UK/European
@@ -757587,6 +757668,9 @@ https://github.com/nscaledev/terraform-provider-nscale:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 2
+  gh_pushed: '2026-11-26T13:08:39Z'
+  gh_license: Apache-2.0
 https://github.com/crusoecloud/terraform-provider-crusoe:
   title: Crusoe Official Terraform Provider (`crusoecloud/crusoe`)
   description: "\U0001F31F - Terraform provider provisioning clean-energy Crusoe H100/H200/Blackwell
@@ -757621,6 +757705,9 @@ https://github.com/crusoecloud/terraform-provider-crusoe:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 29
+  gh_pushed: '2026-11-25T21:44:25Z'
+  gh_license: N/A
 https://github.com/vultr/terraform-provider-vultr:
   title: Vultr Official Terraform Provider (`vultr/vultr`)
   description: "\U0001F31F - Full-lifecycle Terraform/OpenTofu automation covering
@@ -757656,6 +757743,9 @@ https://github.com/vultr/terraform-provider-vultr:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 225
+  gh_pushed: '2026-11-25T15:03:48Z'
+  gh_license: MPL-2.0
 https://github.com/runpod/terraform-provider-runpod:
   title: RunPod Official Terraform Provider (`runpod/runpod`)
   description: "\U0001F31F - Declarative IaC provider automating RunPod Secure Cloud
@@ -757692,6 +757782,9 @@ https://github.com/runpod/terraform-provider-runpod:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 6
+  gh_pushed: '2026-11-25T12:26:20Z'
+  gh_license: N/A
 https://github.com/coreweave/nccl-tests:
   title: CoreWeave NCCL Multi-Node Health Tests
   description: "\U0001F31F - Reference distributed GPU fabric burn-in tests measuring
@@ -757729,6 +757822,9 @@ https://github.com/coreweave/nccl-tests:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 164
+  gh_pushed: '2026-11-23T22:42:40Z'
+  gh_license: N/A
 https://github.com/NVIDIA/dcgm-exporter:
   title: NVIDIA DCGM Exporter for Prometheus
   description: "\U0001F31F - Essential Kubernetes DaemonSet exporting per-GPU SM occupancy,
@@ -757766,6 +757862,9 @@ https://github.com/NVIDIA/dcgm-exporter:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 1945
+  gh_pushed: '2026-11-06T18:51:30Z'
+  gh_license: Apache-2.0
 https://docs.nvidia.com/datacenter/dcgm/latest/user-guide:
   title: NVIDIA DCGM User Guide (Proactive Health Checks)
   description: "\U0001F31F - Official reference for automated active diagnostics,
@@ -757839,6 +757938,9 @@ https://github.com/kubernetes-sigs/gateway-api-inference-extension:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 808
+  gh_pushed: '2026-11-24T08:21:05Z'
+  gh_license: Apache-2.0
 https://github.com/BerriAI/litellm:
   title: LiteLLM Open-Source AI Gateway and Failover Proxy
   description: "\U0001F31F - Unified OpenAI-format proxy routing inference traffic
@@ -757877,6 +757979,9 @@ https://github.com/BerriAI/litellm:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 64125
+  gh_pushed: '2026-11-29T18:19:07Z'
+  gh_license: NOASSERTION
 https://github.com/sgl-project/sglang:
   title: 'SGLang: High-Performance Structured LLM Serving'
   description: "\U0001F31F - Fast open-source LLM runtime leveraging RadixAttention
@@ -757914,6 +758019,9 @@ https://github.com/sgl-project/sglang:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 39182
+  gh_pushed: '2026-11-29T17:59:04Z'
+  gh_license: Apache-2.0
 https://github.com/kubernetes-sigs/lws:
   title: Kubernetes LeaderWorkerSet (`lws`) for Multi-Node AI
   description: "\U0001F31F - SIG-Apps Kubernetes API modeling multi-host distributed
@@ -757950,6 +758058,9 @@ https://github.com/kubernetes-sigs/lws:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 915
+  gh_pushed: '2026-11-28T15:54:52Z'
+  gh_license: Apache-2.0
 https://odatadc.com:
   title: ODATA (Aligned Data Centers LatAm)
   description: "\U0001F31F - Pan-Latin American hyperscale operator delivering Delta
@@ -758487,6 +758598,9 @@ https://github.com/tiiuae:
   v2_locations:
   - neoclouds-mena.md
   youtube_mosaic: {}
+  gh_stars: 0
+  gh_pushed: null
+  gh_license: N/A
 https://sdaia.gov.sa/en:
   title: 'SDAIA: Saudi Data and AI Authority'
   description: "\U0001F31F - National regulatory authority and sovereign compute orchestrator
@@ -759684,6 +759798,9 @@ https://github.com/iLLeniumStudios/protem:
   v2_locations:
   - kubernetes-security.md
   youtube_mosaic: {}
+  gh_stars: 4
+  gh_pushed: '2026-11-26T10:41:46Z'
+  gh_license: Apache-2.0
 https://github.com/mohanedmoh/treebind:
   title: github.com/mohanedmoh/treebind
   description: Alpha Kubernetes operator that syncs a Git repository and an application's
@@ -759725,6 +759842,9 @@ https://github.com/mohanedmoh/treebind:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  gh_stars: 3
+  gh_pushed: '2026-11-29T17:35:30Z'
+  gh_license: Apache-2.0
 https://www.nvidia.com/en-us/training/open-source:
   title: NVIDIA Open Source Courses Hub (DLI GitHub Portal)
   description: Official NVIDIA Deep Learning Institute portal hosting free ($0 / €0.00),
@@ -761723,6 +761843,9 @@ https://github.com/cloudscale-ch/terraform-provider-cloudscale:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 14
+  gh_pushed: '2026-11-26T16:07:42Z'
+  gh_license: MIT
 https://github.com/anexia-it/terraform-provider-anxcloud:
   title: Anexia Engine (ANXCloud) Official Terraform Provider
   description: "\U0001F31F - Official Austrian/DACH IaC provider automating Anexia
@@ -761757,6 +761880,9 @@ https://github.com/anexia-it/terraform-provider-anxcloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 10
+  gh_pushed: '2026-11-23T19:42:49Z'
+  gh_license: Apache-2.0
 https://github.com/leaseweb/terraform-provider-leaseweb:
   title: Leaseweb Official Terraform Provider
   description: "\U0001F31F - Official Dutch bare-metal and public-cloud Terraform
@@ -761791,6 +761917,9 @@ https://github.com/leaseweb/terraform-provider-leaseweb:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 18
+  gh_pushed: '2026-11-23T10:06:55Z'
+  gh_license: Apache-2.0
 https://github.com/G-Core/terraform-provider-gcore:
   title: Gcore Official Terraform Provider
   description: "\U0001F31F - Official Luxembourg-HQ cloud and Edge AI provider managing
@@ -761825,6 +761954,9 @@ https://github.com/G-Core/terraform-provider-gcore:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 23
+  gh_pushed: '2026-11-23T09:41:27Z'
+  gh_license: MPL-2.0
 https://github.com/CleverCloud/terraform-provider-clevercloud:
   title: Clever Cloud Official Terraform Provider
   description: "\U0001F31F - Official French PaaS Terraform provider managing zero-ops
@@ -761858,6 +761990,9 @@ https://github.com/CleverCloud/terraform-provider-clevercloud:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 19
+  gh_pushed: '2026-11-26T18:59:36Z'
+  gh_license: Apache-2.0
 https://github.com/brightbox/terraform-provider-brightbox:
   title: Brightbox Official Terraform Provider
   description: "\U0001F31F - Official British IaaS provider automating UK cloud servers,
@@ -761892,6 +762027,9 @@ https://github.com/brightbox/terraform-provider-brightbox:
   v2_locations:
   - eu-cloud-iac-maturity.md
   youtube_mosaic: {}
+  gh_stars: 7
+  gh_pushed: '2026-09-09T06:03:44Z'
+  gh_license: MPL-2.0
 https://bahnhof.se:
   title: Bahnhof Swedish Sovereign Cloud and Bunker Data Centers
   description: "\U0001F31F - Iconic independent Swedish ISP and cloud operator running
@@ -762386,6 +762524,9 @@ https://github.com/NVIDIA/nccl:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 5267
+  gh_pushed: '2026-11-24T16:46:32Z'
+  gh_license: NOASSERTION
 https://www.nvidia.com/en-us/networking/products/data-processing-unit:
   title: NVIDIA BlueField Networking Platform (DPUs and SuperNICs)
   description: "\U0001F31F - Hardware-accelerated Data Processing Units isolating
@@ -762459,6 +762600,9 @@ https://github.com/NVIDIA/TensorRT-LLM:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 15156
+  gh_pushed: '2026-11-29T18:25:15Z'
+  gh_license: NOASSERTION
 https://volcano.sh:
   title: Volcano CNCF Batch and AI Gang Scheduler
   description: "\U0001F31F - CNCF Kubernetes batch scheduling system providing gang
@@ -762532,6 +762676,9 @@ https://github.com/coreweave/tensorizer:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 329
+  gh_pushed: '2026-11-17T20:40:35Z'
+  gh_license: MIT
 https://github.com/dsx-ai-factory/model-streamer:
   title: Run:ai / DSX Model Streamer
   description: "\U0001F31F - High-concurrency safetensors weight streamer accelerating
@@ -762567,6 +762714,9 @@ https://github.com/dsx-ai-factory/model-streamer:
   v2_locations:
   - neoclouds-architecture-stack.md
   youtube_mosaic: {}
+  gh_stars: 415
+  gh_pushed: '2026-11-29T16:54:11Z'
+  gh_license: Apache-2.0
 https://www.scaleway.com/en/generative-apis:
   title: Scaleway Serverless Generative APIs
   description: "\U0001F31F - European-hosted OpenAI-compatible serverless inference
@@ -762677,6 +762827,9 @@ https://github.com/digitalocean/terraform-provider-digitalocean:
   v2_locations:
   - neoclouds-iac-finops-sla.md
   youtube_mosaic: {}
+  gh_stars: 569
+  gh_pushed: '2026-11-25T13:50:47Z'
+  gh_license: MPL-2.0
 https://scaladatacenters.com:
   title: 'Scala Data Centers: Hyperscale Sustainable AI Campuses (LatAm)'
   description: "\U0001F31F - Latin American hyperscale data center platform anchored
