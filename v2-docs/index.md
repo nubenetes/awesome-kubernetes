@@ -124,7 +124,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,035 total resources indexed since 2018.
+    - **V1 Base Archive**: 21,037 total resources indexed since 2018.
     - **V2 Elite Selection**: 16,932 curated references (80.5% density ratio).
     - **Verified Online Links**: 12,855 / 16,932 (75.9%)
     - **Fresh Ecosystem Signal (2025–2026)**: 4,044 recently published or actively maintained resources.
@@ -353,6 +353,22 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 
+
+<!-- VIDEO_SPOTLIGHT_START -->
+
+??? tip "🎥 Featured and Recent Videos — Manfred Tech Career Report 2026 · GitHub Copilot Software Factory (+6 recent talks)"
+    - 📌 **[El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado](/videos/fundamentals/#video-Duvy6xS8R0k)** (`Fundamentals` · 2026) `[SPANISH CONTENT]` — Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering. · [YouTube](https://www.youtube.com/watch?v=Duvy6xS8R0k)
+    - 📌 **[Así monté una Software Factory con GitHub Copilot](/videos/ai-agents/#video-AtB588q1j2g)** (`AI Agents and MCP` · 2026) `[SPANISH CONTENT]` — Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer… · [YouTube](https://www.youtube.com/watch?v=AtB588q1j2g)
+    - 🆕 **[⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI](/videos/ai-agents/#microsoft-foundry-hosted-agents-on-aks)** (`AI Agents and MCP` · 2026) — This 10-part @nubenetes engineering curriculum (4 long-form architectural deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager and customer-owned… · [YouTube](https://www.youtube.com/playlist?list=PLTnJqweOdjPU)
+    - 🆕 **[⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS](/videos/cloud-native/#modern-web-built-in-ai-webauthn)** (`Cloud Native Core` · 2026) — This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code… · [YouTube](https://www.youtube.com/playlist?list=PLGAd0E0sFnHo)
+    - 🆕 **[⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security](/videos/ai-agents/#azure-ai-gateway-mcp-ai-agents)** (`AI Agents and MCP` · 2026) — This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. · [YouTube](https://www.youtube.com/playlist?list=PLTWdjaOFYLCg)
+    - 🆕 **[How Hosted Control Planes Slash ARO Costs (Short)](/videos/cloud-native/#video-88YYYSQ4pLo)** (`Cloud Native Core` · 2026) — This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines… · [YouTube](https://www.youtube.com/watch?v=88YYYSQ4pLo)
+    - 🆕 **[How WebAuthn Passkeys Kill Passwords (Short)](/videos/devops-iac/#video-EdvpdCUaxqc)** (`DevOps, IaC, and SRE` · 2026) — This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. · [YouTube](https://www.youtube.com/watch?v=EdvpdCUaxqc)
+    - 🆕 **[How CSS Anchor Positioning Replaces JavaScript (Short)](/videos/fundamentals/#video-Nha_7ErdGTI)** (`Fundamentals` · 2026) — Demonstrates how native CSS Anchor Positioning enables tooltips, popovers, and floating UI elements without relying on heavy JavaScript positioning libraries. · [YouTube](https://www.youtube.com/watch?v=Nha_7ErdGTI)
+
+    🎬 [**Explore all 316 curated architectural talks in the Agentic Video Hub →**](/videos/)
+
+<!-- VIDEO_SPOTLIGHT_END -->
 
 ## The DevOps Big Picture: From ls to kubectl
 

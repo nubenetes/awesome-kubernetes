@@ -7,6 +7,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Kubernetes
 
+<div id="video-HlAXp0-M6SY" class="v2-video-anchor"></div>
+
 ??? note "🎬 Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo"
     !!! info "Architectural Summary"
         This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by redefining the operating contract between applications and underlying systems. Viewed from a 2026 cloud-native perspective, Kelsey Hightower's early demonstrations of self-healing workloads, automated bin-packing, and custom controllers for automated TLS provisioning serve as the foundational blueprint for modern platform engineering. The architectural concepts covered—specifically decoupling stateful storage and leveraging native service discovery—remain highly relevant for engineers transitioning from static sysadmin practices to dynamic API-driven control loops.
@@ -21,6 +23,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </div>
 
     </center>
+
+<div id="video-UmbjwSK9b3I" class="v2-video-anchor"></div>
 
 ??? note "🎬 Keynote: 7 Years of Running Kubernetes for Mercedes-Benz"
     !!! info "Architectural Summary"
@@ -37,14 +41,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform"
+<div id="video-hhxW4azWSRY" class="v2-video-anchor"></div>
+
+??? note "🎬 The Real Differences Between ARO and AKS [Short]"
     !!! info "Architectural Summary"
-        This architectural comparison evaluates enterprise Kubernetes deployment models across managed public cloud (AKS Cloud), hybrid edge data centers (AKS Local via Azure Arc), and fully integrated enterprise distributions (Red Hat OpenShift). It establishes decision boundaries based on Day-2 operational maintenance capacity, automated node scaling, strict data sovereignty requirements, and out-of-the-box regulatory compliance guardrails.
+        This short breaks down the key architectural and operational trade-offs between Azure Red Hat OpenShift (ARO) and Azure Kubernetes Service (AKS), contextualized by the general availability of ARO with Hosted Control Planes. For 2026 Cloud Native platform teams, this comparison clarifies when to favor AKS's flexible, Azure-native Kubernetes foundation versus ARO's integrated enterprise OpenShift ecosystem, turnkey developer tooling, and decoupled control plane management.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gbXCFGCR1-Q" data-video-url="https://www.youtube.com/embed/gbXCFGCR1-Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gbXCFGCR1-Q/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="hhxW4azWSRY" data-video-url="https://www.youtube.com/embed/hhxW4azWSRY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -52,14 +58,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes"
+<div id="video-pJ2njiTF5xA" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy"
     !!! info "Architectural Summary"
-        This architectural comparison evaluates SUSE Rancher versus VMware Tanzu for enterprise Kubernetes fleet governance across hybrid and distributed environments. While SUSE Rancher delivers a vendor-neutral, multi-cloud control plane capable of managing any CNCF-certified cluster across hyperscalers and bare-metal edge deployments, VMware Tanzu provides deep hypervisor-level integration with vSphere and ESXi to transform traditional private data centers into cloud-native platforms.
+        This video presents an architectural comparison of Azure Red Hat OpenShift (ARO) with Hosted Control Planes, Azure Kubernetes Service (AKS), and Azure Container Apps (ACA) for enterprise platform engineering. It evaluates critical trade-offs across control plane isolation, operational overhead, and serverless abstraction to align compute tiers with organizational governance. For 2026 Cloud Native strategies, leveraging ARO's decoupled Hosted Control Planes alongside AKS and ACA enables platform teams to optimize cluster economics, accelerate developer self-service, and standardize hybrid-ready Kubernetes operations.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jGvJ4tCzH90" data-video-url="https://www.youtube.com/embed/jGvJ4tCzH90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jGvJ4tCzH90/hqdefault.jpg" alt="SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="pJ2njiTF5xA" data-video-url="https://www.youtube.com/embed/pJ2njiTF5xA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pJ2njiTF5xA/hqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -67,180 +75,7 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]"
-    !!! info "Architectural Summary"
-        This architectural breakdown analyzes how vSphere Kubernetes Service (VKS) and VMware Tanzu bridge enterprise virtualization and cloud-native container runtimes. While VKS embeds native Kubernetes compute directly into the ESXi hypervisor layer, Tanzu delivers centralized multi-cluster fleet governance, developer self-service abstractions, and policy enforcement across hybrid environments. In a 2026 enterprise strategy, this decoupled paradigm enables organizations to modernize legacy virtualization footprints into scalable Kubernetes platforms while preserving mature operational tooling.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="RyxKRdYWnuE" data-video-url="https://www.youtube.com/embed/RyxKRdYWnuE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RyxKRdYWnuE/hqdefault.jpg" alt="VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard"
-    !!! info "Architectural Summary"
-        This architectural decision framework maps Azure's container compute continuum, evaluating trade-offs between operational abstraction and infrastructure control. It contrasts serverless task execution via Azure Container Instances (ACI) and event-driven microservices on Azure Container Apps (ACA) against Kubernetes-native options, highlighting AKS Automatic with Karpenter-driven node autoprovisioning alongside AKS Standard for deep networking and daemonset governance. This guide equips cloud architects to right-size orchestration complexity, optimize operational overhead, and enforce cloud-native workload isolation.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="R8JUMZPpXA8" data-video-url="https://www.youtube.com/embed/R8JUMZPpXA8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/R8JUMZPpXA8/hqdefault.jpg" alt="How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps"
-    !!! info "Architectural Summary"
-        This architectural comparison analyzes the FinOps trade-offs between hosting variable retail workloads on Azure Kubernetes Service (AKS) versus Azure Container Apps (ACA). It highlights the costly 'idle tax' inherent to running baseline 24/7 AKS worker node pools compared to ACA's event-driven, scale-to-zero model powered by KEDA during zero-traffic windows. For modern cloud platforms, this distinction establishes crucial decision criteria for balancing deep infrastructure control against serverless, consumption-based cost efficiency.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="NHeyQpW6i5s" data-video-url="https://www.youtube.com/embed/NHeyQpW6i5s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NHeyQpW6i5s/hqdefault.jpg" alt="AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Azure Containers Explained: Developer Velocity vs Infrastructure Governance"
-    !!! info "Architectural Summary"
-        This architectural comparison evaluates the strategic trade-offs between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) for enterprise container deployments. ACA maximizes developer velocity through serverless abstraction and simplified operational overhead, whereas AKS delivers granular control over node topology, fine-grained network isolation, and strict enterprise security governance.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="rzSGdZlZXOg" data-video-url="https://www.youtube.com/embed/rzSGdZlZXOg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rzSGdZlZXOg/hqdefault.jpg" alt="Azure Containers Explained: Developer Velocity vs Infrastructure Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud"
-    !!! info "Architectural Summary"
-        This architectural guide navigates the enterprise container orchestration spectrum across Azure Container Apps, AKS Automatic, AKS Standard, AKS Local, and Azure Red Hat OpenShift (ARO). It evaluates the trade-offs between granular control-plane access and managed operational simplicity, spotlighting Karpenter-driven Node Autoprovisioning, Arc-enabled hybrid edge consistency, and opinionated DevSecOps platforms. The framework equips cloud architects with a structured decision matrix to optimize Day-2 operational overhead, compliance, and FinOps across hybrid and multicloud topologies.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="AdKSA50W4P4" data-video-url="https://www.youtube.com/embed/AdKSA50W4P4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/AdKSA50W4P4/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix"
-    !!! info "Architectural Summary"
-        This architectural breakdown navigates enterprise container adoption by evaluating the spectrum between developer-focused serverless platforms (Azure Container Apps with KEDA and Dapr) and granular infrastructure engines like AKS, OpenShift, VMware Tanzu, and SUSE Rancher. It frames the selection process as an operational contract, analyzing trade-offs across Day-2 operations, custom CNI/service mesh governance, and automated node provisioning. For cloud architects designing multi-cloud fleets, it provides a structured decision framework balancing developer velocity against infrastructure isolation and platform engineering overhead.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="kSlp-I6WvqE" data-video-url="https://www.youtube.com/embed/kSlp-I6WvqE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kSlp-I6WvqE/hqdefault.jpg" alt="Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher"
-    !!! info "Architectural Summary"
-        This architectural comparison evaluates enterprise Kubernetes distributions—including AKS (Standard/Automatic), AKS Local via Azure Arc, Red Hat OpenShift (ARO), VMware Tanzu (VKS), and SUSE Rancher (RKE2)—across hybrid, sovereign, and public cloud environments. It analyzes the critical trade-offs between managed API abstraction and bare-metal control, focusing on Day-2 operations, multi-cluster fleet GitOps synchronization, and hardware hypervisor integration. Designed for modern multi-cloud architectures, it provides decision frameworks for balancing regulatory sovereignty, platform operational overhead, and unified enterprise DevSecOps governance.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLAs2nHm8nh2A" title="Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-??? note "🎬 Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive"
-    !!! info "Architectural Summary"
-        This architectural breakdown examines the operational decoupling between Layer 1 workload scaling (HPA, VPA, KEDA) and Layer 2 infrastructure provisioning (Cluster Autoscaler, Karpenter). It details how node bin-packing decisions drive cloud spend based strictly on pod resource requests rather than real-time utilization, leading to artificial capacity scale-outs. For modern cloud-native architectures, mastering this interaction pipeline—from Metrics Server polling loops to scheduler predicates—is essential for eliminating stranded capacity and ensuring resilient cluster scaling.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="ZNMJVmmo6IA" data-video-url="https://www.youtube.com/embed/ZNMJVmmo6IA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ZNMJVmmo6IA/hqdefault.jpg" alt="Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]"
-    !!! info "Architectural Summary"
-        This architectural guide establishes a practical workload autoscaling decision matrix for Kubernetes microservices by evaluating HPA, VPA, and KEDA against distinct traffic profiles. It highlights HPA for steady-state CPU/memory-based scaling, KEDA for reactive event-driven patterns with true scale-to-zero capabilities (such as Kafka lag and SQS queues), and VPA for rightsizing baseline pod allocations in batch or monolithic workloads. In modern cloud native platform engineering, correctly pairing these mechanisms optimizes compute unit economics while mitigating pod evictions and latency spikes.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="odCadu7u5c4" data-video-url="https://www.youtube.com/embed/odCadu7u5c4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/odCadu7u5c4/hqdefault.jpg" alt="How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]"
-    !!! info "Architectural Summary"
-        Karpenter fundamentally improves Kubernetes node provisioning by bypassing rigid cloud provider Auto Scaling Groups (ASGs/VMSS) and directly calling cloud APIs to provision right-sized compute in 45–90 seconds based on pending pod requirements. Its group-less architecture enables dynamic selection of heterogeneous CPU, memory, and accelerator instances while continuously executing multi-node consolidation to minimize cluster fragmentation. For modern platform engineering and FinOps strategies, this dynamic consolidation ensures optimal resource utilization, fast burst handling, and immediate infrastructure cost reduction.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="KbRcPBzgnk8" data-video-url="https://www.youtube.com/embed/KbRcPBzgnk8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KbRcPBzgnk8/hqdefault.jpg" alt="Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]"
-    !!! info "Architectural Summary"
-        This architectural breakdown explores Kubernetes in-place pod resizing, demonstrating how mutating CPU and memory allocations via the /resize subresource eliminates workload evictions and restarts traditionally required by Vertical Pod Autoscalers. By enabling non-disruptive, telemetry-driven container adjustments, platform teams can safely eradicate speculative buffer overprovisioning and reclaim up to 40% of stranded node memory. For modern cloud-native FinOps strategies, this mechanism bridges the divide between real-time resource rightsizing and high-availability workload SLAs.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="VPu2Rmt2sBs" data-video-url="https://www.youtube.com/embed/VPu2Rmt2sBs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VPu2Rmt2sBs/hqdefault.jpg" alt="How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation"
-    !!! info "Architectural Summary"
-        This architectural analysis contrasts traditional Auto Scaling Group-bound Cluster Autoscalers with the group-less, API-driven provisioning engine of Karpenter. It demonstrates how bypassing node pool abstractions cuts scale-up latency to under 90 seconds while dynamically matching pod compute requests across diverse instance types and Spot-to-On-Demand fallbacks. Additionally, it highlights continuous bin-packing consolidation mechanics governed by PodDisruptionBudgets to drive cloud infrastructure optimization and FinOps efficiency.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="D_twmWLrBbI" data-video-url="https://www.youtube.com/embed/D_twmWLrBbI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/D_twmWLrBbI/hqdefault.jpg" alt="Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
+<div id="video--cwXdqYqZgc" class="v2-video-anchor"></div>
 
 ??? note "🎬 Production Guardrails for Kubernetes Autoscaling: Anti-Conflict Rules & FinOps"
     !!! info "Architectural Summary"
@@ -257,6 +92,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+<div id="video-7TaMSrY2LME" class="v2-video-anchor"></div>
+
 ??? note "🎬 Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter"
     !!! info "Architectural Summary"
         This architectural guide details a complete multi-tier Kubernetes autoscaling framework, contrasting Layer 1 workload mechanics (HPA, VPA with in-place pod resizing, KEDA event triggers, and Knative request-concurrency panic loops) against Layer 2 infrastructure provisioning with Cluster Autoscaler and group-less Karpenter. It highlights critical trade-offs in reaction speeds, proactive ML-based forecasting, and anti-conflict guardrails such as PodDisruptionBudgets and resource quotas. In modern cloud-native architectures, this synthesis provides platform teams with an essential blueprint to eliminate cold starts and align workload responsiveness directly with FinOps cost optimization.
@@ -265,6 +102,91 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="7TaMSrY2LME" data-video-url="https://www.youtube.com/embed/7TaMSrY2LME" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/7TaMSrY2LME/hqdefault.jpg" alt="Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-D_twmWLrBbI" class="v2-video-anchor"></div>
+
+??? note "🎬 Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation"
+    !!! info "Architectural Summary"
+        This architectural analysis contrasts traditional Auto Scaling Group-bound Cluster Autoscalers with the group-less, API-driven provisioning engine of Karpenter. It demonstrates how bypassing node pool abstractions cuts scale-up latency to under 90 seconds while dynamically matching pod compute requests across diverse instance types and Spot-to-On-Demand fallbacks. Additionally, it highlights continuous bin-packing consolidation mechanics governed by PodDisruptionBudgets to drive cloud infrastructure optimization and FinOps efficiency.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="D_twmWLrBbI" data-video-url="https://www.youtube.com/embed/D_twmWLrBbI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D_twmWLrBbI/hqdefault.jpg" alt="Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-KbRcPBzgnk8" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]"
+    !!! info "Architectural Summary"
+        Karpenter fundamentally improves Kubernetes node provisioning by bypassing rigid cloud provider Auto Scaling Groups (ASGs/VMSS) and directly calling cloud APIs to provision right-sized compute in 45–90 seconds based on pending pod requirements. Its group-less architecture enables dynamic selection of heterogeneous CPU, memory, and accelerator instances while continuously executing multi-node consolidation to minimize cluster fragmentation. For modern platform engineering and FinOps strategies, this dynamic consolidation ensures optimal resource utilization, fast burst handling, and immediate infrastructure cost reduction.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="KbRcPBzgnk8" data-video-url="https://www.youtube.com/embed/KbRcPBzgnk8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KbRcPBzgnk8/hqdefault.jpg" alt="Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-VPu2Rmt2sBs" class="v2-video-anchor"></div>
+
+??? note "🎬 How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown explores Kubernetes in-place pod resizing, demonstrating how mutating CPU and memory allocations via the /resize subresource eliminates workload evictions and restarts traditionally required by Vertical Pod Autoscalers. By enabling non-disruptive, telemetry-driven container adjustments, platform teams can safely eradicate speculative buffer overprovisioning and reclaim up to 40% of stranded node memory. For modern cloud-native FinOps strategies, this mechanism bridges the divide between real-time resource rightsizing and high-availability workload SLAs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="VPu2Rmt2sBs" data-video-url="https://www.youtube.com/embed/VPu2Rmt2sBs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VPu2Rmt2sBs/hqdefault.jpg" alt="How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ZNMJVmmo6IA" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive"
+    !!! info "Architectural Summary"
+        This architectural breakdown examines the operational decoupling between Layer 1 workload scaling (HPA, VPA, KEDA) and Layer 2 infrastructure provisioning (Cluster Autoscaler, Karpenter). It details how node bin-packing decisions drive cloud spend based strictly on pod resource requests rather than real-time utilization, leading to artificial capacity scale-outs. For modern cloud-native architectures, mastering this interaction pipeline—from Metrics Server polling loops to scheduler predicates—is essential for eliminating stranded capacity and ensuring resilient cluster scaling.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ZNMJVmmo6IA" data-video-url="https://www.youtube.com/embed/ZNMJVmmo6IA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ZNMJVmmo6IA/hqdefault.jpg" alt="Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-odCadu7u5c4" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]"
+    !!! info "Architectural Summary"
+        This architectural guide establishes a practical workload autoscaling decision matrix for Kubernetes microservices by evaluating HPA, VPA, and KEDA against distinct traffic profiles. It highlights HPA for steady-state CPU/memory-based scaling, KEDA for reactive event-driven patterns with true scale-to-zero capabilities (such as Kafka lag and SQS queues), and VPA for rightsizing baseline pod allocations in batch or monolithic workloads. In modern cloud native platform engineering, correctly pairing these mechanisms optimizes compute unit economics while mitigating pod evictions and latency spikes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="odCadu7u5c4" data-video-url="https://www.youtube.com/embed/odCadu7u5c4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/odCadu7u5c4/hqdefault.jpg" alt="How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -282,14 +204,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 The Real Differences Between ARO and AKS [Short]"
+<div id="video-AdKSA50W4P4" class="v2-video-anchor"></div>
+
+??? note "🎬 AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud"
     !!! info "Architectural Summary"
-        This short breaks down the key architectural and operational trade-offs between Azure Red Hat OpenShift (ARO) and Azure Kubernetes Service (AKS), contextualized by the general availability of ARO with Hosted Control Planes. For 2026 Cloud Native platform teams, this comparison clarifies when to favor AKS's flexible, Azure-native Kubernetes foundation versus ARO's integrated enterprise OpenShift ecosystem, turnkey developer tooling, and decoupled control plane management.
+        This architectural guide navigates the enterprise container orchestration spectrum across Azure Container Apps, AKS Automatic, AKS Standard, AKS Local, and Azure Red Hat OpenShift (ARO). It evaluates the trade-offs between granular control-plane access and managed operational simplicity, spotlighting Karpenter-driven Node Autoprovisioning, Arc-enabled hybrid edge consistency, and opinionated DevSecOps platforms. The framework equips cloud architects with a structured decision matrix to optimize Day-2 operational overhead, compliance, and FinOps across hybrid and multicloud topologies.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hhxW4azWSRY" data-video-url="https://www.youtube.com/embed/hhxW4azWSRY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="AdKSA50W4P4" data-video-url="https://www.youtube.com/embed/AdKSA50W4P4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AdKSA50W4P4/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -297,22 +221,138 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy"
+<div id="video-NHeyQpW6i5s" class="v2-video-anchor"></div>
+
+??? note "🎬 AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps"
     !!! info "Architectural Summary"
-        This video presents an architectural comparison of Azure Red Hat OpenShift (ARO) with Hosted Control Planes, Azure Kubernetes Service (AKS), and Azure Container Apps (ACA) for enterprise platform engineering. It evaluates critical trade-offs across control plane isolation, operational overhead, and serverless abstraction to align compute tiers with organizational governance. For 2026 Cloud Native strategies, leveraging ARO's decoupled Hosted Control Planes alongside AKS and ACA enables platform teams to optimize cluster economics, accelerate developer self-service, and standardize hybrid-ready Kubernetes operations.
+        This architectural comparison analyzes the FinOps trade-offs between hosting variable retail workloads on Azure Kubernetes Service (AKS) versus Azure Container Apps (ACA). It highlights the costly 'idle tax' inherent to running baseline 24/7 AKS worker node pools compared to ACA's event-driven, scale-to-zero model powered by KEDA during zero-traffic windows. For modern cloud platforms, this distinction establishes crucial decision criteria for balancing deep infrastructure control against serverless, consumption-based cost efficiency.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="pJ2njiTF5xA" data-video-url="https://www.youtube.com/embed/pJ2njiTF5xA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pJ2njiTF5xA/hqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="NHeyQpW6i5s" data-video-url="https://www.youtube.com/embed/NHeyQpW6i5s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NHeyQpW6i5s/hqdefault.jpg" alt="AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
     </div>
+
+    </center>
+
+<div id="video-R8JUMZPpXA8" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard"
+    !!! info "Architectural Summary"
+        This architectural decision framework maps Azure's container compute continuum, evaluating trade-offs between operational abstraction and infrastructure control. It contrasts serverless task execution via Azure Container Instances (ACI) and event-driven microservices on Azure Container Apps (ACA) against Kubernetes-native options, highlighting AKS Automatic with Karpenter-driven node autoprovisioning alongside AKS Standard for deep networking and daemonset governance. This guide equips cloud architects to right-size orchestration complexity, optimize operational overhead, and enforce cloud-native workload isolation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="R8JUMZPpXA8" data-video-url="https://www.youtube.com/embed/R8JUMZPpXA8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/R8JUMZPpXA8/hqdefault.jpg" alt="How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-RyxKRdYWnuE" class="v2-video-anchor"></div>
+
+??? note "🎬 VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes how vSphere Kubernetes Service (VKS) and VMware Tanzu bridge enterprise virtualization and cloud-native container runtimes. While VKS embeds native Kubernetes compute directly into the ESXi hypervisor layer, Tanzu delivers centralized multi-cluster fleet governance, developer self-service abstractions, and policy enforcement across hybrid environments. In a 2026 enterprise strategy, this decoupled paradigm enables organizations to modernize legacy virtualization footprints into scalable Kubernetes platforms while preserving mature operational tooling.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="RyxKRdYWnuE" data-video-url="https://www.youtube.com/embed/RyxKRdYWnuE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RyxKRdYWnuE/hqdefault.jpg" alt="VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gbXCFGCR1-Q" class="v2-video-anchor"></div>
+
+??? note "🎬 AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates enterprise Kubernetes deployment models across managed public cloud (AKS Cloud), hybrid edge data centers (AKS Local via Azure Arc), and fully integrated enterprise distributions (Red Hat OpenShift). It establishes decision boundaries based on Day-2 operational maintenance capacity, automated node scaling, strict data sovereignty requirements, and out-of-the-box regulatory compliance guardrails.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gbXCFGCR1-Q" data-video-url="https://www.youtube.com/embed/gbXCFGCR1-Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gbXCFGCR1-Q/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-jGvJ4tCzH90" class="v2-video-anchor"></div>
+
+??? note "🎬 SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates SUSE Rancher versus VMware Tanzu for enterprise Kubernetes fleet governance across hybrid and distributed environments. While SUSE Rancher delivers a vendor-neutral, multi-cloud control plane capable of managing any CNCF-certified cluster across hyperscalers and bare-metal edge deployments, VMware Tanzu provides deep hypervisor-level integration with vSphere and ESXi to transform traditional private data centers into cloud-native platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="jGvJ4tCzH90" data-video-url="https://www.youtube.com/embed/jGvJ4tCzH90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jGvJ4tCzH90/hqdefault.jpg" alt="SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-kSlp-I6WvqE" class="v2-video-anchor"></div>
+
+??? note "🎬 Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix"
+    !!! info "Architectural Summary"
+        This architectural breakdown navigates enterprise container adoption by evaluating the spectrum between developer-focused serverless platforms (Azure Container Apps with KEDA and Dapr) and granular infrastructure engines like AKS, OpenShift, VMware Tanzu, and SUSE Rancher. It frames the selection process as an operational contract, analyzing trade-offs across Day-2 operations, custom CNI/service mesh governance, and automated node provisioning. For cloud architects designing multi-cloud fleets, it provides a structured decision framework balancing developer velocity against infrastructure isolation and platform engineering overhead.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="kSlp-I6WvqE" data-video-url="https://www.youtube.com/embed/kSlp-I6WvqE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kSlp-I6WvqE/hqdefault.jpg" alt="Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-rzSGdZlZXOg" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Containers Explained: Developer Velocity vs Infrastructure Governance"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates the strategic trade-offs between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) for enterprise container deployments. ACA maximizes developer velocity through serverless abstraction and simplified operational overhead, whereas AKS delivers granular control over node topology, fine-grained network isolation, and strict enterprise security governance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="rzSGdZlZXOg" data-video-url="https://www.youtube.com/embed/rzSGdZlZXOg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rzSGdZlZXOg/hqdefault.jpg" alt="Azure Containers Explained: Developer Velocity vs Infrastructure Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates enterprise Kubernetes distributions—including AKS (Standard/Automatic), AKS Local via Azure Arc, Red Hat OpenShift (ARO), VMware Tanzu (VKS), and SUSE Rancher (RKE2)—across hybrid, sovereign, and public cloud environments. It analyzes the critical trade-offs between managed API abstraction and bare-metal control, focusing on Day-2 operations, multi-cluster fleet GitOps synchronization, and hardware hypervisor integration. Designed for modern multi-cloud architectures, it provides decision frameworks for balancing regulatory sovereignty, platform operational overhead, and unified enterprise DevSecOps governance.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLAs2nHm8nh2A" title="Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
 ## Red Hat OpenShift
+
+<div id="video-FUu4kMc0PL8" class="v2-video-anchor"></div>
 
 ??? note "🎬 Thursday morning general session - May 9 - Red Hat Summit 2019"
     !!! info "Architectural Summary"
@@ -328,6 +368,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </div>
 
     </center>
+
+<div id="video-V7PSnH8YnTk" class="v2-video-anchor"></div>
 
 ??? note "🎬 Red Hat OpenShift Platform Plus - Overview"
     !!! info "Architectural Summary"
@@ -366,6 +408,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Platform Engineering
 
+<div id="video-ghzsBm8vOms" class="v2-video-anchor"></div>
+
 ??? note "🎬 What is Platform Engineering and how it fits into DevOps and Cloud world"
     !!! info "Architectural Summary"
         This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to mitigate developer cognitive load. By establishing standardized 'golden paths' through Infrastructure as Code (IaC) and self-service APIs, organizations can balance developer autonomy with rigorous governance, security, and compliance. This paradigm shift optimizes resource provisioning and modernizes DevOps workflows for highly scalable, cloud-native environments.
@@ -383,6 +427,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Ruby on Rails
 
+<div id="video-rkXGSLf-rVQ" class="v2-video-anchor"></div>
+
 ??? note "🎬 David Heinemeier Hansson: Microservices vs. Monolith"
     !!! info "Architectural Summary"
         In this discussion, David Heinemeier Hansson critiques the dogmatic adoption of microservices, highlighting how they introduce substantial operational complexity, network latency, and cognitive load compared to a well-structured monolith. He champions the 'Majestic Monolith' as a pattern that maximizes developer velocity and reduces organizational overhead by keeping the deployment domain unified. For modern cloud-native architectures, this perspective serves as a crucial counterweight to microservice fatigue, driving the industry toward highly-optimized modular monoliths that simplify infrastructure and cut cloud spend.
@@ -398,24 +444,9 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Ruby on Rails Hotwire
-
-??? note "🎬 The creator of Rails on JavaScript FE vs. Classic Server-side Rendering"
-    !!! info "Architectural Summary"
-        David Heinemeier Hansson critiques the complexity of modern Single Page Application (SPA) architectures, advocating instead for the 'Majestic Monolith' and HTML-over-the-wire (Hotwire) to keep application logic unified on the server. In a 2026 cloud-native context, this paradigm challenges the overhead of decoupled micro-frontends by proving that server-side rendering (SSR) combined with lightweight HTML streaming dramatically simplifies deployment pipelines, reduces client-side resource consumption, and lowers data egress costs. This architectural approach optimizes for operational efficiency, enabling smaller engineering teams to build highly responsive, production-grade applications without managing complex API contract synchronizations.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="IFUPG9KCJ4E" data-video-url="https://www.youtube.com/embed/IFUPG9KCJ4E?si=KMEXeVlcKTp87-Ja" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IFUPG9KCJ4E/hqdefault.jpg" alt="The creator of Rails on JavaScript FE vs. Classic Server-side Rendering" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 ## OpenShift
+
+<div id="video-TcE56uuB1Qc" class="v2-video-anchor"></div>
 
 ??? note "🎬 Kubernetes vs. OpenShift: Choosing DevOps and CI/CD Workflows"
     !!! info "Architectural Summary"
@@ -432,6 +463,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+<div id="video-ioMFzCbMfz8" class="v2-video-anchor"></div>
+
 ??? note "🎬 How OpenShift 5 Modernizes Cloud Native Development: Dev Spaces & Tooling"
     !!! info "Architectural Summary"
         This architectural overview examines how Red Hat OpenShift 5 accelerates developer inner-loop workflows through native integration with Kubernetes 1.36 and CRI-O 1.36 primitives. It showcases how cloud-native developer workspaces in OpenShift Dev Spaces eliminate environment parity issues while maintaining continuous compliance and platform-level security guardrails.
@@ -446,6 +479,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </div>
 
     </center>
+
+<div id="video-Tr4onEST70I" class="v2-video-anchor"></div>
 
 ??? note "🎬 Fran Heeran, Red Hat | Red Hat Summit 2026"
     !!! info "Architectural Summary"
@@ -462,7 +497,28 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Ruby on Rails Hotwire
+
+<div id="video-IFUPG9KCJ4E" class="v2-video-anchor"></div>
+
+??? note "🎬 The creator of Rails on JavaScript FE vs. Classic Server-side Rendering"
+    !!! info "Architectural Summary"
+        David Heinemeier Hansson critiques the complexity of modern Single Page Application (SPA) architectures, advocating instead for the 'Majestic Monolith' and HTML-over-the-wire (Hotwire) to keep application logic unified on the server. In a 2026 cloud-native context, this paradigm challenges the overhead of decoupled micro-frontends by proving that server-side rendering (SSR) combined with lightweight HTML streaming dramatically simplifies deployment pipelines, reduces client-side resource consumption, and lowers data egress costs. This architectural approach optimizes for operational efficiency, enabling smaller engineering teams to build highly responsive, production-grade applications without managing complex API contract synchronizations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="IFUPG9KCJ4E" data-video-url="https://www.youtube.com/embed/IFUPG9KCJ4E?si=KMEXeVlcKTp87-Ja" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IFUPG9KCJ4E/hqdefault.jpg" alt="The creator of Rails on JavaScript FE vs. Classic Server-side Rendering" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Portworx
+
+<div id="video-I8Qh-TafMvQ" class="v2-video-anchor"></div>
 
 ??? note "🎬 Murli Thirumale | KubeCon CloudNativeCon EU 2023"
     !!! info "Architectural Summary"
@@ -472,23 +528,6 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="I8Qh-TafMvQ" data-video-url="https://www.youtube.com/embed/I8Qh-TafMvQ?si=1A2-kmq6mV-S-03c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/I8Qh-TafMvQ/hqdefault.jpg" alt="Murli Thirumale | KubeCon CloudNativeCon EU 2023" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Modular Monoliths
-
-??? note "🎬 ¿De verdad son necesarios los microservicios? [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        This video critically evaluates the over-engineering of distributed systems, examining whether the operational overhead, network latency, and complexity of microservices are justified for most projects. In a 2026 cloud-native landscape focusing heavily on cost optimization and developer velocity, it advocates for a pragmatic, domain-driven approach, highlighting modular monoliths as a powerful alternative before prematurely adopting microservices.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="L8eJh1sfc1U" data-video-url="https://www.youtube.com/embed/L8eJh1sfc1U?si=y546MyZpRe-thoad" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/L8eJh1sfc1U/hqdefault.jpg" alt="¿De verdad son necesarios los microservicios?" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -508,7 +547,28 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Modular Monoliths
+
+<div id="video-L8eJh1sfc1U" class="v2-video-anchor"></div>
+
+??? note "🎬 ¿De verdad son necesarios los microservicios? [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This video critically evaluates the over-engineering of distributed systems, examining whether the operational overhead, network latency, and complexity of microservices are justified for most projects. In a 2026 cloud-native landscape focusing heavily on cost optimization and developer velocity, it advocates for a pragmatic, domain-driven approach, highlighting modular monoliths as a powerful alternative before prematurely adopting microservices.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="L8eJh1sfc1U" data-video-url="https://www.youtube.com/embed/L8eJh1sfc1U?si=y546MyZpRe-thoad" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/L8eJh1sfc1U/hqdefault.jpg" alt="¿De verdad son necesarios los microservicios?" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Git
+
+<div id="video-U_IFGpJDbeU" class="v2-video-anchor"></div>
 
 ??? note "🎬 Branching Strategies Explained"
     !!! info "Architectural Summary"
@@ -527,6 +587,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Distributed Systems Strategy
 
+<div id="video-cdZZpaB2kDM" class="v2-video-anchor"></div>
+
 ??? note "🎬 Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022"
     !!! info "Architectural Summary"
         This systemic interview highlights architectural principles around open-sourcing core algorithms to enforce platform transparency and trust, directly paralleling modern GitOps, policy-as-code, and zero-trust verification frameworks in Cloud Native environments. Additionally, the insights on extreme manufacturing automation offer critical design lessons for 2026 edge computing, emphasizing the necessity of closed-loop automation, event-driven orchestration, and radical simplification of complex distributed infrastructures.
@@ -544,6 +606,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Hosted Control Planes
 
+<div id="video-LiSb82Lug7M" class="v2-video-anchor"></div>
+
 ??? note "🎬 GitOps Guide to the Galaxy: Hosted Control Planes (HyperShift)"
     !!! info "Architectural Summary"
         This session from the GitOps Guide to the Galaxy deconstructs the architecture of Hosted Control Planes (HCP), also known as HyperShift. It explores how HCP decouples the Kubernetes control plane from worker nodes, hosting it as a scalable workload on a management cluster to drastically reduce operational overhead, improve provisioning speed, and optimize resource utilization. For 2026 platform engineering, mastering this pattern is essential for managing large-scale, multi-tenant Kubernetes fleets with high-density efficiency and strong isolation.
@@ -559,43 +623,592 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## eBPF and Service Mesh
+## Modern Web Built-in AI WebAuthn
 
-??? note "🎬 Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)"
+??? note "🎬 ⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS"
     !!! info "Architectural Summary"
-        Architectural comparison, trade-offs, and production synergies between Service Meshes (Istio Ambient, Envoy, Cilium Mesh) and Kernel-level eBPF Instrumentation (OpenTelemetry OBI). Examines why network perimeters fail at local application log correlation and how kernel syscall interception bridges distributed traces and stdout logs with zero code changes.
+        This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code anti-patterns and optimizing Interaction to Next Paint (INP) via scheduler.yield(). In a 2026 cloud-native context, adopting Browser Built-in AI offloads inference workloads from centralized cloud infrastructure to the client edge, while WebAuthn Passkeys enforce phishing-resistant, passwordless authentication across distributed applications. Combined with native capabilities like CSS Anchor Positioning, these patterns reduce bundle complexity and backend compute overhead while elevating frontend reliability and user experience.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLI0K_-6LrXgM" title="Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLGAd0E0sFnHo" title="⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
-## Multi-Distribution Kubernetes
+## Azure Red Hat OpenShift
 
-??? note "🎬 Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)"
+<div id="video-88YYYSQ4pLo" class="v2-video-anchor"></div>
+
+??? note "🎬 How Hosted Control Planes Slash ARO Costs [Short]"
     !!! info "Architectural Summary"
-        Portable Helm architecture, multi-distribution Kubernetes (OpenShift, RKE2, K3s, kubeadm, Tanzu), air-gapped ingress, MetalLB/Cilium networking, and HashiCorp Vault External Secrets.
+        This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines, running them instead as managed, containerized workloads on a shared service infrastructure. For 2026 Cloud Native architectures, this shift delivers immediate FinOps optimization by eliminating idle control plane compute overhead, lowering per-cluster TCO, and accelerating provisioning times for high-density multi-cluster enterprise deployments.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcgcGU_pGpv8" title="Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" data-video-id="88YYYSQ4pLo" data-video-url="https://www.youtube.com/embed/88YYYSQ4pLo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
-## Google Cloud and GKE
+## Web Performance scheduler yield
 
-??? note "🎬 Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)"
+<div id="video-KTCzZvJ5U04" class="v2-video-anchor"></div>
+
+??? note "🎬 How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]"
     !!! info "Architectural Summary"
-        Enterprise Google Cloud Platform (GCP) and Google Kubernetes Engine (GKE) architecture, Golden Path blueprints, Workload Identity Federation, and automated deployments.
+        This technical short demonstrates how to prevent browser main-thread blocking and improve Interaction to Next Paint (INP) by using the `scheduler.yield()` API to cleanly yield long-running tasks back to the browser. In a 2026 cloud-native context, prioritizing main-thread responsiveness is critical for modern distributed web applications and micro-frontends handling heavy client-side hydration, state synchronization, and observability workloads without degrading user-facing latency.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLNtKxnT9mK7g" title="Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" data-video-id="KTCzZvJ5U04" data-video-url="https://www.youtube.com/embed/KTCzZvJ5U04" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KTCzZvJ5U04/hqdefault.jpg" alt="How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Red Hat OpenShift ARO Kubernetes
+
+<div id="video-PlwC6Iwo-BU" class="v2-video-anchor"></div>
+
+??? note "🎬 ARO Hosted Control Planes: Deployment, Scaling & Operations"
+    !!! info "Architectural Summary"
+        This session provides an operational deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), demonstrating how decoupling the Kubernetes control plane from dedicated worker VMs reduces infrastructure overhead and accelerates cluster provisioning. In a 2026 cloud-native enterprise context, adopting ARO HCP enables platform teams to achieve denser multi-cluster economies of scale, streamline lifecycle upgrades, and isolate control plane management on Azure while maintaining production-grade OpenShift SLAs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="PlwC6Iwo-BU" data-video-url="https://www.youtube.com/embed/PlwC6Iwo-BU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PlwC6Iwo-BU/hqdefault.jpg" alt="ARO Hosted Control Planes: Deployment, Scaling & Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Red Hat OpenShift Kubernetes
+
+<div id="video-ctuygjjVHkM" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Hosted Control Planes Change OpenShift on Azure [Short]"
+    !!! info "Architectural Summary"
+        This technical short explores how Hosted Control Planes (HCP) on Azure Red Hat OpenShift (ARO) transform enterprise Kubernetes architecture by decoupling the control plane from dedicated per-cluster infrastructure. By consolidating control-plane management and eliminating standalone control-plane VM overhead, platform engineering teams gain markedly faster cluster provisioning and improved cluster economics. In a 2026 Cloud Native landscape focused on FinOps and fleet scalability, ARO with HCP provides a streamlined path to operating high-density, multi-cluster OpenShift environments on Azure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ctuygjjVHkM" data-video-url="https://www.youtube.com/embed/ctuygjjVHkM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ctuygjjVHkM/hqdefault.jpg" alt="Why Hosted Control Planes Change OpenShift on Azure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Container Apps Kubernetes Azure Red Hat OpenShift
+
+<div id="video-oc8u0axlLUU" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Choose Azure Container Apps vs ARO & AKS [Short]"
+    !!! info "Architectural Summary"
+        This concise architectural guide outlines the decision criteria for selecting Azure Container Apps (ACA) over Azure Kubernetes Service (AKS) or Azure Red Hat OpenShift (ARO). For modern 2026 cloud-native teams, it highlights when to prioritize serverless, KEDA-driven container abstraction and zero-control-plane overhead over full Kubernetes API flexibility or enterprise-grade OpenShift platforms with hosted control planes. Architects gain clear guidance on matching operational complexity and governance requirements to the right Azure container runtime.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="oc8u0axlLUU" data-video-url="https://www.youtube.com/embed/oc8u0axlLUU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oc8u0axlLUU/hqdefault.jpg" alt="Why Choose Azure Container Apps vs ARO & AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kubernetes Cilium eBPF
+
+<div id="video-p_LnIoUPDiI" class="v2-video-anchor"></div>
+
+??? note "🎬 How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]"
+    !!! info "Architectural Summary"
+        This video highlights how Isovalent leverages an eBPF-powered Cilium dataplane to secure network traffic and enforce identity-aware, zero-trust policies across Azure and Red Hat OpenShift (ARO) environments, including hosted control plane architectures. By operating directly in the Linux kernel, Cilium bypasses legacy iptables bottlenecks to deliver high-performance packet processing alongside deep L3–L7 observability for enterprise workloads. For 2026 cloud-native architectures, adopting this unified eBPF networking and security plane is essential for scaling resilient, compliant multi-cluster Kubernetes platforms with minimal operational overhead.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="p_LnIoUPDiI" data-video-url="https://www.youtube.com/embed/p_LnIoUPDiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/p_LnIoUPDiI/hqdefault.jpg" alt="How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Gateway API and Traefik Ingress
+
+??? note "🎬 Nubenetes Gateway API & Traefik Ingress Mesh"
+    !!! info "Architectural Summary"
+        Comprehensive track covering Kubernetes Gateway API and Traefik Ingress Mesh on Red Hat OpenShift: migrating from legacy Ingress/Routes and sidecars, split-horizon DNS and unified east-west FQDN management on AWS, L7 traffic interception, and Keycloak SSO integration.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMgCx_Yg_x48" title="Nubenetes Gateway API & Traefik Ingress Mesh" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Apache Kafka
+
+<div id="video-BZvGKb855cs" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]"
+    !!! info "Architectural Summary"
+        Colocating Apache Kafka KRaft metadata controllers with data-intensive brokers frequently induces JVM memory starvation, GC pauses, and false split-brain election alarms under heavy storage churn. By leveraging Strimzi's KafkaNodePool custom resource in Kubernetes, architects can cleanly decouple quorum controllers onto dedicated, lightweight compute instances separate from high-throughput broker storage pools. This architectural isolation guarantees quorum stability and deterministic Raft consensus performance essential for mission-critical event streaming architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="BZvGKb855cs" data-video-url="https://www.youtube.com/embed/BZvGKb855cs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BZvGKb855cs/hqdefault.jpg" alt="How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JDLt0Vt83Ec" class="v2-video-anchor"></div>
+
+??? note "🎬 Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups"
+    !!! info "Architectural Summary"
+        This architectural deep dive analyzes Apache Kafka 4.0's transformative protocols, detailing how KIP-848 eradicates stop-the-world client rebalances by offloading group coordination incrementally to the broker via ConsumerGroupHeartbeat RPCs. It also examines KIP-932 Share Groups, which decouple consumer concurrency from partition counts to provide native point-to-point queue semantics, record-level locks, and broker-managed dead-letter queues. For 2026 cloud-native architectures, these capabilities eliminate the need to run parallel message brokers like RabbitMQ alongside Kafka, vastly simplifying scalable, event-driven microservices.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JDLt0Vt83Ec" data-video-url="https://www.youtube.com/embed/JDLt0Vt83Ec" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JDLt0Vt83Ec/hqdefault.jpg" alt="Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Off52robJwE" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]"
+    !!! info "Architectural Summary"
+        Apache Kafka 4.0 modernizes cloud-native event streaming architectures by shifting consumer group reconciliation to the broker via KIP-848, eliminating legacy stop-the-world rebalance pauses. In addition, KIP-932 introduces Share Groups with per-record acknowledgements, enabling point-to-point message queuing concurrency across multiple consumers on a single partition without compromising scalability.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Off52robJwE" data-video-url="https://www.youtube.com/embed/Off52robJwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Off52robJwE/hqdefault.jpg" alt="How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Rb0NCefXOk0" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka Schema Registry Prevents Pipeline Crashes"
+    !!! info "Architectural Summary"
+        Kafka Schema Registry enforces strict schema governance across event-driven architectures by pairing a compact 4-byte schema ID with configurable backward, forward, or full compatibility checks. This mechanism intercepts breaking contract modifications—such as uncoordinated field deletions or schema mutations—at publish time before poison-pill records can crash downstream consumers. In cloud-native microservices and real-time streaming architectures, it provides a resilient data contract layer that ensures safe, decoupled continuous delivery without pipeline degradation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Rb0NCefXOk0" data-video-url="https://www.youtube.com/embed/Rb0NCefXOk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Rb0NCefXOk0/hqdefault.jpg" alt="How Kafka Schema Registry Prevents Pipeline Crashes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Y4ctPuDIXhY" class="v2-video-anchor"></div>
+
+??? note "🎬 Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks"
+    !!! info "Architectural Summary"
+        This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous replication topologies based on tiered RPO and RTO profiles. It examines the operational mechanics of MirrorMaker 2 connectors, offset translation, and loop prevention versus native broker Cluster Linking. Furthermore, it outlines concrete failover and failback runbooks, highlighting partition health verification, idempotent consumer design, and bidirectional sync reversal essential for cloud-native event-driven resilience.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Y4ctPuDIXhY" data-video-url="https://www.youtube.com/embed/Y4ctPuDIXhY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Y4ctPuDIXhY/hqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gOcDUB-jiLI" class="v2-video-anchor"></div>
+
+??? note "🎬 Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)"
+    !!! info "Architectural Summary"
+        This architectural breakdown traces Apache Kafka's storage evolution from tightly coupled local NVMe storage to KIP-405 Tiered Storage and emerging diskless paradigms like KIP-1150, AutoMQ, and WarpStream. It demonstrates how decoupling compute from persistent storage slashes cross-AZ replication egress costs and log-compaction S3 API expenses while transforming brokers into stateless event proxies. For 2026 cloud-native platforms, these patterns provide a resilient blueprint for operating high-throughput, horizontally elastic streaming infrastructure at a fraction of traditional enterprise TCO.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gOcDUB-jiLI" data-video-url="https://www.youtube.com/embed/gOcDUB-jiLI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gOcDUB-jiLI/hqdefault.jpg" alt="Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-hacr-JaxbZk" class="v2-video-anchor"></div>
+
+??? note "🎬 Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops"
+    !!! info "Architectural Summary"
+        This architectural breakdown examines the production operationalization of Apache Kafka 4.0 in a purely post-ZooKeeper cloud-native ecosystem. It highlights running KRaft consensus on Kubernetes via the Strimzi operator, enforcing resource isolation between data brokers and controller quorums using KafkaNodePools to eliminate GC-induced split-brain elections. Additionally, it evaluates storage trade-offs between local NVMe persistent volumes and cloud block storage alongside zero-downtime Day-2 upgrade and migration strategies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="hacr-JaxbZk" data-video-url="https://www.youtube.com/embed/hacr-JaxbZk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hacr-JaxbZk/hqdefault.jpg" alt="Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-qK-LHFBmadE" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka Consumers Survive Data Center Disasters (MM2) [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown addresses multi-region disaster recovery for Apache Kafka, highlighting why standby clusters inherently diverge in log offsets during cross-cluster replication. It details how MirrorMaker 2 (MM2) emits continuous offset translation checkpoints to map consumer positions accurately across regions, enabling seamless consumer failover without message duplication or skipping. For modern cloud-native architectures, mastering automated offset translation is vital for maintaining fault-tolerant, active-passive streaming topologies across distinct cloud regions.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="qK-LHFBmadE" data-video-url="https://www.youtube.com/embed/qK-LHFBmadE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qK-LHFBmadE/hqdefault.jpg" alt="How Kafka Consumers Survive Data Center Disasters (MM2) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-tzKK4hHuQms" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka Decouples Compute & Storage (Tiered to Diskless)"
+    !!! info "Architectural Summary"
+        This architectural breakdown traces the evolution of Apache Kafka from traditional local-disk brokers to Tiered Storage and emerging diskless architectures. By decoupling compute from storage and writing directly to cloud object storage, brokers become stateless compute proxies, enabling rapid elastic scaling on Kubernetes and dramatically cutting multi-AZ data replication egress costs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="tzKK4hHuQms" data-video-url="https://www.youtube.com/embed/tzKK4hHuQms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/tzKK4hHuQms/hqdefault.jpg" alt="How Kafka Decouples Compute & Storage (Tiered to Diskless)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kafka on Kubernetes
+
+<div id="video-DTnPk1CgSO8" class="v2-video-anchor"></div>
+
+??? note "🎬 How Kafka Partitions Fail on Kubernetes (URP & MinISR)"
+    !!! info "Architectural Summary"
+        This architectural breakdown traces the JMX metric failure cascade (UnderReplicatedPartitions to UnderMinIsrPartitions and OfflinePartitionsCount) caused by uncoordinated Kubernetes node drains terminating Kafka broker pods faster than replication can recover. It highlights how integrating the Strimzi Drain Cleaner with eviction admission webhooks ensures deterministic broker rolling restarts, safeguarding partition quorum and preventing data-plane write outages in high-throughput cloud-native environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="DTnPk1CgSO8" data-video-url="https://www.youtube.com/embed/DTnPk1CgSO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DTnPk1CgSO8/hqdefault.jpg" alt="How Kafka Partitions Fail on Kubernetes (URP & MinISR)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kafka and Distributed Event Brokers
+
+<div id="video-YP5R5RkED_Y" class="v2-video-anchor"></div>
+
+??? note "🎬 Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS"
+    !!! info "Architectural Summary"
+        This architectural breakdown delivers an empirical SRE comparison between modern distributed messaging systems, contrasting JVM-based runtimes like Apache Kafka against C++ Seastar thread-per-core architectures like Redpanda, smart-broker routing in RabbitMQ, and tiered storage in Apache Pulsar. It benchmarks critical production failure modes including multi-topic degradation, backlog drain contention, and consumer catch-up IOPS starvation. Cloud architects gain a concrete decision framework for deploying streaming infrastructure based on throughput resilience, latency envelopes, and workload isolation requirements.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="YP5R5RkED_Y" data-video-url="https://www.youtube.com/embed/YP5R5RkED_Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YP5R5RkED_Y/hqdefault.jpg" alt="Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kafka Pulsar RabbitMQ NATS
+
+<div id="video-sWWfqvnXsCE" class="v2-video-anchor"></div>
+
+??? note "🎬 Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]"
+    !!! info "Architectural Summary"
+        Provides a workload-driven architectural decision framework matching distributed messaging platforms to cloud-native requirements: Apache Kafka and Redpanda for high-throughput immutable event streaming, Apache Pulsar for decoupled tiered storage and vast multi-tenant topic counts, RabbitMQ for complex AMQP task routing, and NATS JetStream for lightweight, sub-millisecond edge and microservices communication. This taxonomy enables architects to optimize throughput, latency, and operational storage costs across heterogeneous event-driven topologies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="sWWfqvnXsCE" data-video-url="https://www.youtube.com/embed/sWWfqvnXsCE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sWWfqvnXsCE/hqdefault.jpg" alt="Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Apache Kafka 4 x and Event Streaming
+
+??? note "🎬 Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide"
+    !!! info "Architectural Summary"
+        Comprehensive 14-video Apache Kafka 4.x architectural series (7 deep dives and 7 Shorts). Covers post-ZooKeeper KRaft @metadata consensus, Strimzi CNCF operator CRDs and KafkaNodePool controller/broker isolation, NVMe vs AWS gp3 storage and Strimzi Drain Cleaner, KIP-848 incremental broker-side rebalancing, KIP-932 Share Groups (Queues for Kafka) with KIP-1222 lease RENEW locks and KIP-1191 DLQs, Tiered Storage (KIP-405, KIP-1023, KIP-1241 delayed S3 offload) through Diskless Kafka (KIP-1150, KIP-1163, AutoMQ, WarpStream, Redpanda Cloud Topics, Aiven Inkless), 5-byte Schema Registry wire contracts across Confluent/Karapace/Apicurio/AxonOps (Go + MCP), MirrorMaker 2 offset translation and loop prevention vs Cluster Linking DR, JMX P1 alerting (KIP-1291 kernel I/O, KIP-714 client telemetry, 80% PVC threshold), and SRE broker benchmarks (Kafka vs Redpanda vs Apache Pulsar vs RabbitMQ vs NATS JetStream).
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLNGug_lQ4z8" title="Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Azure Architecture and Cloud Governance
+
+<div id="video-SQ7e-AyqsSA" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage"
+    !!! info "Architectural Summary"
+        This architectural teardown of Azure Naming Tool v5 explores the implementation of .NET 10, Blazor Server SignalR circuits, and a dual storage abstraction layer comparing legacy JSON persistence against EF Core 10 SQLite for ACID compliance and 10–100x query performance gains. It analyzes key platform tradeoffs, including SQLite file-locking pitfalls on Azure Container Apps with Azure Files network mounts versus dedicated local storage. For modern cloud platforms, this provides an actionable blueprint for architecting performant, API-versioned enterprise governance tools integrated into automated IaC and resource provisioning pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="SQ7e-AyqsSA" data-video-url="https://www.youtube.com/embed/SQ7e-AyqsSA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SQ7e-AyqsSA/hqdefault.jpg" alt="Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure CAF Governance
+
+<div id="video-gTggR2USsEs" class="v2-video-anchor"></div>
+
+??? note "🎬 How the Azure Naming Tool Enforces Cloud Standards [Short]"
+    !!! info "Architectural Summary"
+        The Azure Naming Tool operationalizes Microsoft Cloud Adoption Framework (CAF) naming conventions into automated, repeatable governance guardrails across enterprise environments. By configuring standardized resource types, environments, locations, and custom delimiters into a unified generator, platform engineering teams prevent governance drift and ensure schema consistency across IaC templates. In modern cloud-native architectures, this central enforcement layer enables programmatic policy compliance and seamless integration into automated provisioning pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gTggR2USsEs" data-video-url="https://www.youtube.com/embed/gTggR2USsEs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gTggR2USsEs/hqdefault.jpg" alt="How the Azure Naming Tool Enforces Cloud Standards [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Naming Tool Azure Resource Graph
+
+<div id="video-jzIrxX-73nc" class="v2-video-anchor"></div>
+
+??? note "🎬 How the Azure Naming Tool Validates Resources"
+    !!! info "Architectural Summary"
+        Azure Naming Tool v5 enforces Cloud Adoption Framework (CAF) standards by verifying syntax, length, and character constraints before querying live tenant state via Azure Resource Graph. Backed by Managed Identity and SQLite, the tool proactively detects resource name collisions across subscriptions and handles conflicts using configurable policies such as AutoIncrement, SuffixRandom, NotifyOnly, or Fail. This mechanism provides essential pre-flight governance and determinism for enterprise Infrastructure as Code (IaC) pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="jzIrxX-73nc" data-video-url="https://www.youtube.com/embed/jzIrxX-73nc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jzIrxX-73nc/hqdefault.jpg" alt="How the Azure Naming Tool Validates Resources" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Naming Tool
+
+<div id="video-keltNNs66Zk" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Naming Tool Stores Data [Short]"
+    !!! info "Architectural Summary"
+        Azure Naming Tool v5 introduces an abstracted dual storage layer via the IStorageProvider interface, retaining portable JSON files while introducing an Entity Framework Core SQLite backend for 10-100x faster queries and ACID transactions. This architectural shift enables high-performance resource generation and live Azure Tenant Validation, essential for enterprise-scale governance within Cloud Adoption Framework (CAF) implementations. In modern cloud-native environments, this ensures programmatic, consistent resource naming and tagging enforcement across automated Bicep and Terraform IaC pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="keltNNs66Zk" data-video-url="https://www.youtube.com/embed/keltNNs66Zk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/keltNNs66Zk/hqdefault.jpg" alt="How Azure Naming Tool Stores Data [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AWS Rust Cloud Emulation
+
+<div id="video-2MNcmkj9PMk" class="v2-video-anchor"></div>
+
+??? note "🎬 How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]"
+    !!! info "Architectural Summary"
+        The open-source AWS Emulator simulates hundreds of AWS services in milliseconds by compiling wire protocols directly from official AWS Smithy models into modular Rust service crates mounted on a single HTTP router. State is managed via a high-performance in-memory engine alongside native SigV4 signature validation, returning deterministic 501 Not Implemented codes for unsupported API endpoints. For 2026 cloud-native architectures, this enables hyper-fast local integration testing, reproducible CI/CD pipelines, and cost-free validation of distributed cloud topologies without live sandbox dependencies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="2MNcmkj9PMk" data-video-url="https://www.youtube.com/embed/2MNcmkj9PMk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2MNcmkj9PMk/hqdefault.jpg" alt="How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Rust
+
+<div id="video-DAH5vQMVQDI" class="v2-video-anchor"></div>
+
+??? note "🎬 How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]"
+    !!! info "Architectural Summary"
+        The `aws-emulator-embedded` Rust crate eliminates network sockets, localhost port contention, and TLS certificate overhead by executing an isolated in-memory engine directly within the test process. By injecting native in-memory HTTP clients and credentials providers directly into AWS SDK client instances, it enables blazing-fast, hermetic, and parallel unit testing of cloud-dependent code paths. This approach sets a critical benchmark for high-velocity 2026 CI/CD pipelines by removing external container dependencies and flaky network emulation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="DAH5vQMVQDI" data-video-url="https://www.youtube.com/embed/DAH5vQMVQDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DAH5vQMVQDI/hqdefault.jpg" alt="How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AWS CLI
+
+<div id="video-Uzosrqiq4I8" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)"
+    !!! info "Architectural Summary"
+        This architectural tip demonstrates how to cleanly isolate local development and testing from production by rerouting AWS CLI and SDK traffic to a local AWS Emulator. By exporting standard environment variables—including AWS_ENDPOINT_URL, custom CA certificates via AWS_CA_BUNDLE, and disabling EC2 metadata resolution—developers can achieve zero-cost, hermetic shift-left integration testing without cloud provider egress.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Uzosrqiq4I8" data-video-url="https://www.youtube.com/embed/Uzosrqiq4I8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Uzosrqiq4I8/hqdefault.jpg" alt="How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Bare-Metal GPU Kubernetes NVIDIA DSX OS
+
+??? note "🎬 Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide"
+    !!! info "Architectural Summary"
+        Architectural deep dives and production engineering guide on NVIDIA Kubernetes Engine (NVKE) for building self-hosted bare-metal GPU cloud infrastructure. Covers the nvkectl kind-to-management-to-tenant cluster factory lifecycle on Kubernetes 1.36.3 and Ubuntu 26.04/24.04 LTS, the 13-module Go 1.27.4 workspace, PostgreSQL workflow_outbox with Temporal orchestration, CAPI v1.13.6 and CAPNICo v0.1.0 bare-metal provisioning, nvke-agent gRPC port 15005, TPM and SPIFFE/SPIRE 1.14.1 workload identity, OVN-Kubernetes 2.4.2 networking, and the NVKR/AICR/CRE/NVSentinel DSX OS stack.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVDu1Q58BQM" title="Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## OpenShift Kubernetes
+
+<div id="video--YbJ4TgLUg4" class="v2-video-anchor"></div>
+
+??? note "🎬 Three OpenShift 5 Breaking Changes to Address Before Upgrading"
+    !!! info "Architectural Summary"
+        This video details the critical architectural pre-requisites and breaking changes to audit when preparing OpenShift 4.22 clusters for the OpenShift 5 upgrade path. It covers upstream Kubernetes 1.36 API removals, Operator Lifecycle Manager CRD schema migrations, and automated pre-upgrade payload validation to minimize blast radius.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="-YbJ4TgLUg4" data-video-url="https://www.youtube.com/embed/-YbJ4TgLUg4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-YbJ4TgLUg4/hqdefault.jpg" alt="Three OpenShift 5 Breaking Changes to Address Before Upgrading" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenShift and Telco Edge
+
+<div id="video-H4U7khZdAoI" class="v2-video-anchor"></div>
+
+??? note "🎬 How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]"
+    !!! info "Architectural Summary"
+        Red Hat O-Cloud Manager on OpenShift 5 delivers centralized orchestration and Zero-Touch Provisioning (ZTP) for carrier-grade O-RAN infrastructure across thousands of distributed far-edge nodes. By integrating O-RAN compliant Infrastructure Management Services (IMS) and Deployment Management Services (DMS), the platform guarantees autonomous operation and local survivability during backhaul disconnections. This approach establishes a resilient, scalable architecture for executing mission-critical telecommunication workloads at the cloud edge.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="H4U7khZdAoI" data-video-url="https://www.youtube.com/embed/H4U7khZdAoI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H4U7khZdAoI/hqdefault.jpg" alt="How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenShift Virtualization
+
+<div id="video-N3u6VpDj6Bw" class="v2-video-anchor"></div>
+
+??? note "🎬 How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]"
+    !!! info "Architectural Summary"
+        Change Block Tracking (QEMU CBT) in OpenShift Virtualization 5 introduces storage-agnostic differential backups that track and ingest only modified disk sectors between snapshot intervals. By removing the requirement to scan entire virtual disk images, this architectural enhancement drastically slashes backup windows, minimizes storage I/O, and prevents VM performance degradation across enterprise Kubernetes virtualization workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="N3u6VpDj6Bw" data-video-url="https://www.youtube.com/embed/N3u6VpDj6Bw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/N3u6VpDj6Bw/hqdefault.jpg" alt="How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Knative
+
+<div id="video-rMlEo2dowJg" class="v2-video-anchor"></div>
+
+??? note "🎬 How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown explores how the Knative Pod Autoscaler (KPA) defends p95/p99 tail latencies during traffic spikes by leveraging real-time in-flight request concurrency rather than lagging CPU or memory metrics. When sudden surges breach stable evaluation thresholds, Knative shifts from its standard 60-second averaging window into sub-second Panic Mode to rapidly scale workloads. In modern cloud native serverless platforms, this dual-mode autoscaling combined with scale-to-zero activator proxies provides critical cost efficiency alongside instantaneous resiliency against bursty microservice traffic.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="rMlEo2dowJg" data-video-url="https://www.youtube.com/embed/rMlEo2dowJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rMlEo2dowJg/hqdefault.jpg" alt="How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
 ## Azure Container Apps vs AKS
+
+<div id="video-27qa8ycKKqQ" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions"
     !!! info "Architectural Summary"
@@ -612,58 +1225,9 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Azure Container Apps AKS
-
-??? note "🎬 Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation"
-    !!! info "Architectural Summary"
-        This architectural comparison evaluates enterprise network isolation patterns between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS). It analyzes how ACA simplifies operational overhead through dedicated subnet delegation, automated mTLS, and managed internal Envoy ingress, contrasted against AKS's granular, high-control model using Azure CNI Overlay and Cilium or Calico network security policies for complex microsegmentation.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="fiDX1UQEJGk" data-video-url="https://www.youtube.com/embed/fiDX1UQEJGk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/fiDX1UQEJGk/hqdefault.jpg" alt="Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Containers ACI ACA AKS
-
-??? note "🎬 Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum"
-    !!! info "Architectural Summary"
-        This architectural decision guide maps the control and operational overhead trade-offs across Azure Container Instances (ACI), Azure Container Apps (ACA), and Azure Kubernetes Service (AKS). It delineates optimal workload placement by recommending ACI for isolated, bursty batch tasks, ACA for serverless microservices powered by built-in Dapr and KEDA autoscaling, and AKS for complex platforms demanding custom daemonsets, operators, and granular cluster configuration.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="cFEVTanz10Q" data-video-url="https://www.youtube.com/embed/cFEVTanz10Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cFEVTanz10Q/hqdefault.jpg" alt="Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Kubernetes Service and Azure Container Apps
-
-??? note "🎬 The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]"
-    !!! info "Architectural Summary"
-        This architectural brief outlines a hybrid Azure container strategy that replaces the binary trade-off between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS). By decoupling customer-facing, event-driven microservices onto ACA for serverless elasticity while reserving AKS for high-throughput stateful data services and specialized workloads, platform teams maximize developer velocity without sacrificing infrastructure control. In a 2026 cloud-native context, this pattern establishes an optimal tiering model that balances operational simplicity with deep Kubernetes cluster customization.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="OAS-Ptba1Ls" data-video-url="https://www.youtube.com/embed/OAS-Ptba1Ls" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/OAS-Ptba1Ls/hqdefault.jpg" alt="The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 ## Azure Container Apps KEDA
+
+<div id="video-KHuhkhgc2Ck" class="v2-video-anchor"></div>
 
 ??? note "🎬 How Azure Container Autoscaling Works: KEDA Queue Scaling vs Cluster Autoscaler"
     !!! info "Architectural Summary"
@@ -680,16 +1244,56 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Azure Container Apps
+## Azure Kubernetes Service and Azure Container Apps
 
-??? note "🎬 Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls"
+<div id="video-OAS-Ptba1Ls" class="v2-video-anchor"></div>
+
+??? note "🎬 The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]"
     !!! info "Architectural Summary"
-        This architectural breakdown examines the deliberate Kubernetes API abstraction boundary within Azure Container Apps (ACA), explaining why access to the kube-apiserver is restricted to block Custom Resource Definitions (CRDs) and custom operators. It highlights that stateful workloads dependent on specialized storage controllers, custom CSI drivers, and automated database failover operators fundamentally require the control-plane access provided by Azure Kubernetes Service (AKS). Consequently, platform engineers must weigh ACA's simplified operational overhead against AKS's extensibility when designing cloud-native application runtimes.
+        This architectural brief outlines a hybrid Azure container strategy that replaces the binary trade-off between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS). By decoupling customer-facing, event-driven microservices onto ACA for serverless elasticity while reserving AKS for high-throughput stateful data services and specialized workloads, platform teams maximize developer velocity without sacrificing infrastructure control. In a 2026 cloud-native context, this pattern establishes an optimal tiering model that balances operational simplicity with deep Kubernetes cluster customization.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="u9TLuO1wNPw" data-video-url="https://www.youtube.com/embed/u9TLuO1wNPw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u9TLuO1wNPw/hqdefault.jpg" alt="Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="OAS-Ptba1Ls" data-video-url="https://www.youtube.com/embed/OAS-Ptba1Ls" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OAS-Ptba1Ls/hqdefault.jpg" alt="The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Containers ACI ACA AKS
+
+<div id="video-cFEVTanz10Q" class="v2-video-anchor"></div>
+
+??? note "🎬 Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum"
+    !!! info "Architectural Summary"
+        This architectural decision guide maps the control and operational overhead trade-offs across Azure Container Instances (ACI), Azure Container Apps (ACA), and Azure Kubernetes Service (AKS). It delineates optimal workload placement by recommending ACI for isolated, bursty batch tasks, ACA for serverless microservices powered by built-in Dapr and KEDA autoscaling, and AKS for complex platforms demanding custom daemonsets, operators, and granular cluster configuration.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cFEVTanz10Q" data-video-url="https://www.youtube.com/embed/cFEVTanz10Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cFEVTanz10Q/hqdefault.jpg" alt="Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Container Apps AKS
+
+<div id="video-fiDX1UQEJGk" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates enterprise network isolation patterns between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS). It analyzes how ACA simplifies operational overhead through dedicated subnet delegation, automated mTLS, and managed internal Envoy ingress, contrasted against AKS's granular, high-control model using Azure CNI Overlay and Cilium or Calico network security policies for complex microsegmentation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="fiDX1UQEJGk" data-video-url="https://www.youtube.com/embed/fiDX1UQEJGk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/fiDX1UQEJGk/hqdefault.jpg" alt="Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -698,6 +1302,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </center>
 
 ## Azure Containers AKS ACA ACI
+
+<div id="video-gIBnUR1CHNY" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide"
     !!! info "Architectural Summary"
@@ -724,16 +1330,18 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Knative
+## Azure Container Apps
 
-??? note "🎬 How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]"
+<div id="video-u9TLuO1wNPw" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls"
     !!! info "Architectural Summary"
-        This architectural breakdown explores how the Knative Pod Autoscaler (KPA) defends p95/p99 tail latencies during traffic spikes by leveraging real-time in-flight request concurrency rather than lagging CPU or memory metrics. When sudden surges breach stable evaluation thresholds, Knative shifts from its standard 60-second averaging window into sub-second Panic Mode to rapidly scale workloads. In modern cloud native serverless platforms, this dual-mode autoscaling combined with scale-to-zero activator proxies provides critical cost efficiency alongside instantaneous resiliency against bursty microservice traffic.
+        This architectural breakdown examines the deliberate Kubernetes API abstraction boundary within Azure Container Apps (ACA), explaining why access to the kube-apiserver is restricted to block Custom Resource Definitions (CRDs) and custom operators. It highlights that stateful workloads dependent on specialized storage controllers, custom CSI drivers, and automated database failover operators fundamentally require the control-plane access provided by Azure Kubernetes Service (AKS). Consequently, platform engineers must weigh ACA's simplified operational overhead against AKS's extensibility when designing cloud-native application runtimes.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rMlEo2dowJg" data-video-url="https://www.youtube.com/embed/rMlEo2dowJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rMlEo2dowJg/hqdefault.jpg" alt="How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="u9TLuO1wNPw" data-video-url="https://www.youtube.com/embed/u9TLuO1wNPw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u9TLuO1wNPw/hqdefault.jpg" alt="Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -741,515 +1349,45 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## OpenShift Virtualization
+## eBPF and Service Mesh
 
-??? note "🎬 How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]"
+??? note "🎬 Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)"
     !!! info "Architectural Summary"
-        Change Block Tracking (QEMU CBT) in OpenShift Virtualization 5 introduces storage-agnostic differential backups that track and ingest only modified disk sectors between snapshot intervals. By removing the requirement to scan entire virtual disk images, this architectural enhancement drastically slashes backup windows, minimizes storage I/O, and prevents VM performance degradation across enterprise Kubernetes virtualization workloads.
+        Architectural comparison, trade-offs, and production synergies between Service Meshes (Istio Ambient, Envoy, Cilium Mesh) and Kernel-level eBPF Instrumentation (OpenTelemetry OBI). Examines why network perimeters fail at local application log correlation and how kernel syscall interception bridges distributed traces and stdout logs with zero code changes.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="N3u6VpDj6Bw" data-video-url="https://www.youtube.com/embed/N3u6VpDj6Bw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/N3u6VpDj6Bw/hqdefault.jpg" alt="How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLI0K_-6LrXgM" title="Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
-## OpenShift Kubernetes
+## Google Cloud and GKE
 
-??? note "🎬 Three OpenShift 5 Breaking Changes to Address Before Upgrading"
+??? note "🎬 Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)"
     !!! info "Architectural Summary"
-        This video details the critical architectural pre-requisites and breaking changes to audit when preparing OpenShift 4.22 clusters for the OpenShift 5 upgrade path. It covers upstream Kubernetes 1.36 API removals, Operator Lifecycle Manager CRD schema migrations, and automated pre-upgrade payload validation to minimize blast radius.
+        Enterprise Google Cloud Platform (GCP) and Google Kubernetes Engine (GKE) architecture, Golden Path blueprints, Workload Identity Federation, and automated deployments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-YbJ4TgLUg4" data-video-url="https://www.youtube.com/embed/-YbJ4TgLUg4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-YbJ4TgLUg4/hqdefault.jpg" alt="Three OpenShift 5 Breaking Changes to Address Before Upgrading" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLNtKxnT9mK7g" title="Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
-## OpenShift and Telco Edge
+## Multi-Distribution Kubernetes
 
-??? note "🎬 How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]"
+??? note "🎬 Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)"
     !!! info "Architectural Summary"
-        Red Hat O-Cloud Manager on OpenShift 5 delivers centralized orchestration and Zero-Touch Provisioning (ZTP) for carrier-grade O-RAN infrastructure across thousands of distributed far-edge nodes. By integrating O-RAN compliant Infrastructure Management Services (IMS) and Deployment Management Services (DMS), the platform guarantees autonomous operation and local survivability during backhaul disconnections. This approach establishes a resilient, scalable architecture for executing mission-critical telecommunication workloads at the cloud edge.
+        Portable Helm architecture, multi-distribution Kubernetes (OpenShift, RKE2, K3s, kubeadm, Tanzu), air-gapped ingress, MetalLB/Cilium networking, and HashiCorp Vault External Secrets.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="H4U7khZdAoI" data-video-url="https://www.youtube.com/embed/H4U7khZdAoI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/H4U7khZdAoI/hqdefault.jpg" alt="How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Bare-Metal GPU Kubernetes NVIDIA DSX OS
-
-??? note "🎬 Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide"
-    !!! info "Architectural Summary"
-        Architectural deep dives and production engineering guide on NVIDIA Kubernetes Engine (NVKE) for building self-hosted bare-metal GPU cloud infrastructure. Covers the nvkectl kind-to-management-to-tenant cluster factory lifecycle on Kubernetes 1.36.3 and Ubuntu 26.04/24.04 LTS, the 13-module Go 1.27.4 workspace, PostgreSQL workflow_outbox with Temporal orchestration, CAPI v1.13.6 and CAPNICo v0.1.0 bare-metal provisioning, nvke-agent gRPC port 15005, TPM and SPIFFE/SPIRE 1.14.1 workload identity, OVN-Kubernetes 2.4.2 networking, and the NVKR/AICR/CRE/NVSentinel DSX OS stack.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVDu1Q58BQM" title="Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Rust
-
-??? note "🎬 How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]"
-    !!! info "Architectural Summary"
-        The `aws-emulator-embedded` Rust crate eliminates network sockets, localhost port contention, and TLS certificate overhead by executing an isolated in-memory engine directly within the test process. By injecting native in-memory HTTP clients and credentials providers directly into AWS SDK client instances, it enables blazing-fast, hermetic, and parallel unit testing of cloud-dependent code paths. This approach sets a critical benchmark for high-velocity 2026 CI/CD pipelines by removing external container dependencies and flaky network emulation.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="DAH5vQMVQDI" data-video-url="https://www.youtube.com/embed/DAH5vQMVQDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DAH5vQMVQDI/hqdefault.jpg" alt="How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## AWS Rust Cloud Emulation
-
-??? note "🎬 How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]"
-    !!! info "Architectural Summary"
-        The open-source AWS Emulator simulates hundreds of AWS services in milliseconds by compiling wire protocols directly from official AWS Smithy models into modular Rust service crates mounted on a single HTTP router. State is managed via a high-performance in-memory engine alongside native SigV4 signature validation, returning deterministic 501 Not Implemented codes for unsupported API endpoints. For 2026 cloud-native architectures, this enables hyper-fast local integration testing, reproducible CI/CD pipelines, and cost-free validation of distributed cloud topologies without live sandbox dependencies.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="2MNcmkj9PMk" data-video-url="https://www.youtube.com/embed/2MNcmkj9PMk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2MNcmkj9PMk/hqdefault.jpg" alt="How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## AWS CLI
-
-??? note "🎬 How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)"
-    !!! info "Architectural Summary"
-        This architectural tip demonstrates how to cleanly isolate local development and testing from production by rerouting AWS CLI and SDK traffic to a local AWS Emulator. By exporting standard environment variables—including AWS_ENDPOINT_URL, custom CA certificates via AWS_CA_BUNDLE, and disabling EC2 metadata resolution—developers can achieve zero-cost, hermetic shift-left integration testing without cloud provider egress.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Uzosrqiq4I8" data-video-url="https://www.youtube.com/embed/Uzosrqiq4I8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Uzosrqiq4I8/hqdefault.jpg" alt="How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Naming Tool
-
-??? note "🎬 How Azure Naming Tool Stores Data [Short]"
-    !!! info "Architectural Summary"
-        Azure Naming Tool v5 introduces an abstracted dual storage layer via the IStorageProvider interface, retaining portable JSON files while introducing an Entity Framework Core SQLite backend for 10-100x faster queries and ACID transactions. This architectural shift enables high-performance resource generation and live Azure Tenant Validation, essential for enterprise-scale governance within Cloud Adoption Framework (CAF) implementations. In modern cloud-native environments, this ensures programmatic, consistent resource naming and tagging enforcement across automated Bicep and Terraform IaC pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="keltNNs66Zk" data-video-url="https://www.youtube.com/embed/keltNNs66Zk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/keltNNs66Zk/hqdefault.jpg" alt="How Azure Naming Tool Stores Data [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Naming Tool Azure Resource Graph
-
-??? note "🎬 How the Azure Naming Tool Validates Resources"
-    !!! info "Architectural Summary"
-        Azure Naming Tool v5 enforces Cloud Adoption Framework (CAF) standards by verifying syntax, length, and character constraints before querying live tenant state via Azure Resource Graph. Backed by Managed Identity and SQLite, the tool proactively detects resource name collisions across subscriptions and handles conflicts using configurable policies such as AutoIncrement, SuffixRandom, NotifyOnly, or Fail. This mechanism provides essential pre-flight governance and determinism for enterprise Infrastructure as Code (IaC) pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="jzIrxX-73nc" data-video-url="https://www.youtube.com/embed/jzIrxX-73nc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jzIrxX-73nc/hqdefault.jpg" alt="How the Azure Naming Tool Validates Resources" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure CAF Governance
-
-??? note "🎬 How the Azure Naming Tool Enforces Cloud Standards [Short]"
-    !!! info "Architectural Summary"
-        The Azure Naming Tool operationalizes Microsoft Cloud Adoption Framework (CAF) naming conventions into automated, repeatable governance guardrails across enterprise environments. By configuring standardized resource types, environments, locations, and custom delimiters into a unified generator, platform engineering teams prevent governance drift and ensure schema consistency across IaC templates. In modern cloud-native architectures, this central enforcement layer enables programmatic policy compliance and seamless integration into automated provisioning pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="gTggR2USsEs" data-video-url="https://www.youtube.com/embed/gTggR2USsEs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gTggR2USsEs/hqdefault.jpg" alt="How the Azure Naming Tool Enforces Cloud Standards [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Architecture and Cloud Governance
-
-??? note "🎬 Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage"
-    !!! info "Architectural Summary"
-        This architectural teardown of Azure Naming Tool v5 explores the implementation of .NET 10, Blazor Server SignalR circuits, and a dual storage abstraction layer comparing legacy JSON persistence against EF Core 10 SQLite for ACID compliance and 10–100x query performance gains. It analyzes key platform tradeoffs, including SQLite file-locking pitfalls on Azure Container Apps with Azure Files network mounts versus dedicated local storage. For modern cloud platforms, this provides an actionable blueprint for architecting performant, API-versioned enterprise governance tools integrated into automated IaC and resource provisioning pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="SQ7e-AyqsSA" data-video-url="https://www.youtube.com/embed/SQ7e-AyqsSA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SQ7e-AyqsSA/hqdefault.jpg" alt="Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Apache Kafka 4 x and Event Streaming
-
-??? note "🎬 Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide"
-    !!! info "Architectural Summary"
-        Comprehensive 14-video Apache Kafka 4.x architectural series (7 deep dives and 7 Shorts). Covers post-ZooKeeper KRaft @metadata consensus, Strimzi CNCF operator CRDs and KafkaNodePool controller/broker isolation, NVMe vs AWS gp3 storage and Strimzi Drain Cleaner, KIP-848 incremental broker-side rebalancing, KIP-932 Share Groups (Queues for Kafka) with KIP-1222 lease RENEW locks and KIP-1191 DLQs, Tiered Storage (KIP-405, KIP-1023, KIP-1241 delayed S3 offload) through Diskless Kafka (KIP-1150, KIP-1163, AutoMQ, WarpStream, Redpanda Cloud Topics, Aiven Inkless), 5-byte Schema Registry wire contracts across Confluent/Karapace/Apicurio/AxonOps (Go + MCP), MirrorMaker 2 offset translation and loop prevention vs Cluster Linking DR, JMX P1 alerting (KIP-1291 kernel I/O, KIP-714 client telemetry, 80% PVC threshold), and SRE broker benchmarks (Kafka vs Redpanda vs Apache Pulsar vs RabbitMQ vs NATS JetStream).
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLNGug_lQ4z8" title="Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Kafka Pulsar RabbitMQ NATS
-
-??? note "🎬 Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]"
-    !!! info "Architectural Summary"
-        Provides a workload-driven architectural decision framework matching distributed messaging platforms to cloud-native requirements: Apache Kafka and Redpanda for high-throughput immutable event streaming, Apache Pulsar for decoupled tiered storage and vast multi-tenant topic counts, RabbitMQ for complex AMQP task routing, and NATS JetStream for lightweight, sub-millisecond edge and microservices communication. This taxonomy enables architects to optimize throughput, latency, and operational storage costs across heterogeneous event-driven topologies.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="sWWfqvnXsCE" data-video-url="https://www.youtube.com/embed/sWWfqvnXsCE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sWWfqvnXsCE/hqdefault.jpg" alt="Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Kafka on Kubernetes
-
-??? note "🎬 How Kafka Partitions Fail on Kubernetes (URP & MinISR)"
-    !!! info "Architectural Summary"
-        This architectural breakdown traces the JMX metric failure cascade (UnderReplicatedPartitions to UnderMinIsrPartitions and OfflinePartitionsCount) caused by uncoordinated Kubernetes node drains terminating Kafka broker pods faster than replication can recover. It highlights how integrating the Strimzi Drain Cleaner with eviction admission webhooks ensures deterministic broker rolling restarts, safeguarding partition quorum and preventing data-plane write outages in high-throughput cloud-native environments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="DTnPk1CgSO8" data-video-url="https://www.youtube.com/embed/DTnPk1CgSO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DTnPk1CgSO8/hqdefault.jpg" alt="How Kafka Partitions Fail on Kubernetes (URP & MinISR)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Apache Kafka
-
-??? note "🎬 How Kafka Consumers Survive Data Center Disasters (MM2) [Short]"
-    !!! info "Architectural Summary"
-        This architectural breakdown addresses multi-region disaster recovery for Apache Kafka, highlighting why standby clusters inherently diverge in log offsets during cross-cluster replication. It details how MirrorMaker 2 (MM2) emits continuous offset translation checkpoints to map consumer positions accurately across regions, enabling seamless consumer failover without message duplication or skipping. For modern cloud-native architectures, mastering automated offset translation is vital for maintaining fault-tolerant, active-passive streaming topologies across distinct cloud regions.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="qK-LHFBmadE" data-video-url="https://www.youtube.com/embed/qK-LHFBmadE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qK-LHFBmadE/hqdefault.jpg" alt="How Kafka Consumers Survive Data Center Disasters (MM2) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How Kafka Schema Registry Prevents Pipeline Crashes"
-    !!! info "Architectural Summary"
-        Kafka Schema Registry enforces strict schema governance across event-driven architectures by pairing a compact 4-byte schema ID with configurable backward, forward, or full compatibility checks. This mechanism intercepts breaking contract modifications—such as uncoordinated field deletions or schema mutations—at publish time before poison-pill records can crash downstream consumers. In cloud-native microservices and real-time streaming architectures, it provides a resilient data contract layer that ensures safe, decoupled continuous delivery without pipeline degradation.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Rb0NCefXOk0" data-video-url="https://www.youtube.com/embed/Rb0NCefXOk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Rb0NCefXOk0/hqdefault.jpg" alt="How Kafka Schema Registry Prevents Pipeline Crashes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How Kafka Decouples Compute & Storage (Tiered to Diskless)"
-    !!! info "Architectural Summary"
-        This architectural breakdown traces the evolution of Apache Kafka from traditional local-disk brokers to Tiered Storage and emerging diskless architectures. By decoupling compute from storage and writing directly to cloud object storage, brokers become stateless compute proxies, enabling rapid elastic scaling on Kubernetes and dramatically cutting multi-AZ data replication egress costs.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="tzKK4hHuQms" data-video-url="https://www.youtube.com/embed/tzKK4hHuQms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/tzKK4hHuQms/hqdefault.jpg" alt="How Kafka Decouples Compute & Storage (Tiered to Diskless)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]"
-    !!! info "Architectural Summary"
-        Apache Kafka 4.0 modernizes cloud-native event streaming architectures by shifting consumer group reconciliation to the broker via KIP-848, eliminating legacy stop-the-world rebalance pauses. In addition, KIP-932 introduces Share Groups with per-record acknowledgements, enabling point-to-point message queuing concurrency across multiple consumers on a single partition without compromising scalability.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Off52robJwE" data-video-url="https://www.youtube.com/embed/Off52robJwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Off52robJwE/hqdefault.jpg" alt="How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]"
-    !!! info "Architectural Summary"
-        Colocating Apache Kafka KRaft metadata controllers with data-intensive brokers frequently induces JVM memory starvation, GC pauses, and false split-brain election alarms under heavy storage churn. By leveraging Strimzi's KafkaNodePool custom resource in Kubernetes, architects can cleanly decouple quorum controllers onto dedicated, lightweight compute instances separate from high-throughput broker storage pools. This architectural isolation guarantees quorum stability and deterministic Raft consensus performance essential for mission-critical event streaming architectures.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="BZvGKb855cs" data-video-url="https://www.youtube.com/embed/BZvGKb855cs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BZvGKb855cs/hqdefault.jpg" alt="How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks"
-    !!! info "Architectural Summary"
-        This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous replication topologies based on tiered RPO and RTO profiles. It examines the operational mechanics of MirrorMaker 2 connectors, offset translation, and loop prevention versus native broker Cluster Linking. Furthermore, it outlines concrete failover and failback runbooks, highlighting partition health verification, idempotent consumer design, and bidirectional sync reversal essential for cloud-native event-driven resilience.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Y4ctPuDIXhY" data-video-url="https://www.youtube.com/embed/Y4ctPuDIXhY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Y4ctPuDIXhY/hqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)"
-    !!! info "Architectural Summary"
-        This architectural breakdown traces Apache Kafka's storage evolution from tightly coupled local NVMe storage to KIP-405 Tiered Storage and emerging diskless paradigms like KIP-1150, AutoMQ, and WarpStream. It demonstrates how decoupling compute from persistent storage slashes cross-AZ replication egress costs and log-compaction S3 API expenses while transforming brokers into stateless event proxies. For 2026 cloud-native platforms, these patterns provide a resilient blueprint for operating high-throughput, horizontally elastic streaming infrastructure at a fraction of traditional enterprise TCO.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="gOcDUB-jiLI" data-video-url="https://www.youtube.com/embed/gOcDUB-jiLI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gOcDUB-jiLI/hqdefault.jpg" alt="Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups"
-    !!! info "Architectural Summary"
-        This architectural deep dive analyzes Apache Kafka 4.0's transformative protocols, detailing how KIP-848 eradicates stop-the-world client rebalances by offloading group coordination incrementally to the broker via ConsumerGroupHeartbeat RPCs. It also examines KIP-932 Share Groups, which decouple consumer concurrency from partition counts to provide native point-to-point queue semantics, record-level locks, and broker-managed dead-letter queues. For 2026 cloud-native architectures, these capabilities eliminate the need to run parallel message brokers like RabbitMQ alongside Kafka, vastly simplifying scalable, event-driven microservices.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="JDLt0Vt83Ec" data-video-url="https://www.youtube.com/embed/JDLt0Vt83Ec" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JDLt0Vt83Ec/hqdefault.jpg" alt="Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops"
-    !!! info "Architectural Summary"
-        This architectural breakdown examines the production operationalization of Apache Kafka 4.0 in a purely post-ZooKeeper cloud-native ecosystem. It highlights running KRaft consensus on Kubernetes via the Strimzi operator, enforcing resource isolation between data brokers and controller quorums using KafkaNodePools to eliminate GC-induced split-brain elections. Additionally, it evaluates storage trade-offs between local NVMe persistent volumes and cloud block storage alongside zero-downtime Day-2 upgrade and migration strategies.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="hacr-JaxbZk" data-video-url="https://www.youtube.com/embed/hacr-JaxbZk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hacr-JaxbZk/hqdefault.jpg" alt="Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Kafka and Distributed Event Brokers
-
-??? note "🎬 Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS"
-    !!! info "Architectural Summary"
-        This architectural breakdown delivers an empirical SRE comparison between modern distributed messaging systems, contrasting JVM-based runtimes like Apache Kafka against C++ Seastar thread-per-core architectures like Redpanda, smart-broker routing in RabbitMQ, and tiered storage in Apache Pulsar. It benchmarks critical production failure modes including multi-topic degradation, backlog drain contention, and consumer catch-up IOPS starvation. Cloud architects gain a concrete decision framework for deploying streaming infrastructure based on throughput resilience, latency envelopes, and workload isolation requirements.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="YP5R5RkED_Y" data-video-url="https://www.youtube.com/embed/YP5R5RkED_Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YP5R5RkED_Y/hqdefault.jpg" alt="Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Gateway API and Traefik Ingress
-
-??? note "🎬 Nubenetes Gateway API & Traefik Ingress Mesh"
-    !!! info "Architectural Summary"
-        Comprehensive track covering Kubernetes Gateway API and Traefik Ingress Mesh on Red Hat OpenShift: migrating from legacy Ingress/Routes and sidecars, split-horizon DNS and unified east-west FQDN management on AWS, L7 traffic interception, and Keycloak SSO integration.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMgCx_Yg_x48" title="Nubenetes Gateway API & Traefik Ingress Mesh" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Web Performance scheduler yield
-
-??? note "🎬 How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]"
-    !!! info "Architectural Summary"
-        This technical short demonstrates how to prevent browser main-thread blocking and improve Interaction to Next Paint (INP) by using the `scheduler.yield()` API to cleanly yield long-running tasks back to the browser. In a 2026 cloud-native context, prioritizing main-thread responsiveness is critical for modern distributed web applications and micro-frontends handling heavy client-side hydration, state synchronization, and observability workloads without degrading user-facing latency.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="KTCzZvJ5U04" data-video-url="https://www.youtube.com/embed/KTCzZvJ5U04" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KTCzZvJ5U04/hqdefault.jpg" alt="How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Kubernetes Cilium eBPF
-
-??? note "🎬 How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]"
-    !!! info "Architectural Summary"
-        This video highlights how Isovalent leverages an eBPF-powered Cilium dataplane to secure network traffic and enforce identity-aware, zero-trust policies across Azure and Red Hat OpenShift (ARO) environments, including hosted control plane architectures. By operating directly in the Linux kernel, Cilium bypasses legacy iptables bottlenecks to deliver high-performance packet processing alongside deep L3–L7 observability for enterprise workloads. For 2026 cloud-native architectures, adopting this unified eBPF networking and security plane is essential for scaling resilient, compliant multi-cluster Kubernetes platforms with minimal operational overhead.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="p_LnIoUPDiI" data-video-url="https://www.youtube.com/embed/p_LnIoUPDiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/p_LnIoUPDiI/hqdefault.jpg" alt="How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Container Apps Kubernetes Azure Red Hat OpenShift
-
-??? note "🎬 Why Choose Azure Container Apps vs ARO & AKS [Short]"
-    !!! info "Architectural Summary"
-        This concise architectural guide outlines the decision criteria for selecting Azure Container Apps (ACA) over Azure Kubernetes Service (AKS) or Azure Red Hat OpenShift (ARO). For modern 2026 cloud-native teams, it highlights when to prioritize serverless, KEDA-driven container abstraction and zero-control-plane overhead over full Kubernetes API flexibility or enterprise-grade OpenShift platforms with hosted control planes. Architects gain clear guidance on matching operational complexity and governance requirements to the right Azure container runtime.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="oc8u0axlLUU" data-video-url="https://www.youtube.com/embed/oc8u0axlLUU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/oc8u0axlLUU/hqdefault.jpg" alt="Why Choose Azure Container Apps vs ARO & AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Red Hat OpenShift
-
-??? note "🎬 How Hosted Control Planes Slash ARO Costs [Short]"
-    !!! info "Architectural Summary"
-        This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines, running them instead as managed, containerized workloads on a shared service infrastructure. For 2026 Cloud Native architectures, this shift delivers immediate FinOps optimization by eliminating idle control plane compute overhead, lowering per-cluster TCO, and accelerating provisioning times for high-density multi-cluster enterprise deployments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="88YYYSQ4pLo" data-video-url="https://www.youtube.com/embed/88YYYSQ4pLo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Red Hat OpenShift Kubernetes
-
-??? note "🎬 Why Hosted Control Planes Change OpenShift on Azure [Short]"
-    !!! info "Architectural Summary"
-        This technical short explores how Hosted Control Planes (HCP) on Azure Red Hat OpenShift (ARO) transform enterprise Kubernetes architecture by decoupling the control plane from dedicated per-cluster infrastructure. By consolidating control-plane management and eliminating standalone control-plane VM overhead, platform engineering teams gain markedly faster cluster provisioning and improved cluster economics. In a 2026 Cloud Native landscape focused on FinOps and fleet scalability, ARO with HCP provides a streamlined path to operating high-density, multi-cluster OpenShift environments on Azure.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="ctuygjjVHkM" data-video-url="https://www.youtube.com/embed/ctuygjjVHkM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ctuygjjVHkM/hqdefault.jpg" alt="Why Hosted Control Planes Change OpenShift on Azure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Red Hat OpenShift ARO Kubernetes
-
-??? note "🎬 ARO Hosted Control Planes: Deployment, Scaling & Operations"
-    !!! info "Architectural Summary"
-        This session provides an operational deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), demonstrating how decoupling the Kubernetes control plane from dedicated worker VMs reduces infrastructure overhead and accelerates cluster provisioning. In a 2026 cloud-native enterprise context, adopting ARO HCP enables platform teams to achieve denser multi-cluster economies of scale, streamline lifecycle upgrades, and isolate control plane management on Azure while maintaining production-grade OpenShift SLAs.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="PlwC6Iwo-BU" data-video-url="https://www.youtube.com/embed/PlwC6Iwo-BU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PlwC6Iwo-BU/hqdefault.jpg" alt="ARO Hosted Control Planes: Deployment, Scaling & Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Modern Web Built-in AI WebAuthn
-
-??? note "🎬 ⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS"
-    !!! info "Architectural Summary"
-        This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code anti-patterns and optimizing Interaction to Next Paint (INP) via scheduler.yield(). In a 2026 cloud-native context, adopting Browser Built-in AI offloads inference workloads from centralized cloud infrastructure to the client edge, while WebAuthn Passkeys enforce phishing-resistant, passwordless authentication across distributed applications. Combined with native capabilities like CSS Anchor Positioning, these patterns reduce bundle complexity and backend compute overhead while elevating frontend reliability and user experience.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLGAd0E0sFnHo" title="⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcgcGU_pGpv8" title="Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
 ## Azure Verified Modules AVM
+
+<div id="video-QBqRAMVTmwE" class="v2-video-anchor"></div>
 
 ??? note "🎬 Building Secure, Well‑Architected Azure Workloads with Azure Verified Modules and GitHub Copilot"
     !!! info "Architectural Summary"
@@ -1267,6 +1405,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </center>
 
 ## VS Code
+
+<div id="video-niuJpAKyb7c" class="v2-video-anchor"></div>
 
 ??? note "🎬 Remote VS Code with Dev Tunnels: access the editor from your browser [SPANISH CONTENT]"
     !!! info "Architectural Summary"

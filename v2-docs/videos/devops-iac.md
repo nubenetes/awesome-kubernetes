@@ -7,6 +7,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
 ## Prometheus
 
+<div id="video-rT4fJNbfe14" class="v2-video-anchor"></div>
+
 ??? note "🎬 Prometheus: The Documentary"
     !!! info "Architectural Summary"
         This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based monitoring to a pull-based, multi-dimensional metric data model. In a 2026 cloud-native context, understanding these foundational design decisions—specifically the trade-offs of localized TSDB storage, HTTP pull mechanics, and PromQL—is vital for architecting self-healing, high-cardinality observability pipelines across distributed, edge, and hybrid-cloud environments.
@@ -44,6 +46,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+<div id="video-I4s0A1uXEUg" class="v2-video-anchor"></div>
+
 ??? note "🎬 Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough"
     !!! info "Architectural Summary"
         Hands-on technical walkthrough demonstrating how to compose and deploy production Azure infrastructure using Terraform Azure Verified Modules (AVM), enforcing RBAC, private endpoints, and diagnostic telemetry out of the box.
@@ -58,6 +62,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </div>
 
     </center>
+
+<div id="video-BNEGxzQgDB8" class="v2-video-anchor"></div>
 
 ??? note "🎬 Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library 2026"
     !!! info "Architectural Summary"
@@ -74,6 +80,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+<div id="video-HjLte2SGCk0" class="v2-video-anchor"></div>
+
 ??? note "🎬 ALZ 2026 Masterclass: Modular Architecture and AVM Rebuild"
     !!! info "Architectural Summary"
         Comprehensive architectural masterclass analyzing the modular rebuild of Azure Landing Zones (ALZ) for 2026 using Terraform Azure Verified Modules (AVM) and policy-as-code guardrails.
@@ -89,35 +97,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 How Azure Key Vault Secures Infrastructure | AVM Secret Management"
-    !!! info "Architectural Summary"
-        Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual machine credentials during Terraform deployments without exposing plaintext secrets on developer workstations.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="-JlLcd-4CIs" data-video-url="https://www.youtube.com/embed/-JlLcd-4CIs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-JlLcd-4CIs/hqdefault.jpg" alt="How Azure Key Vault Secures Infrastructure | AVM Secret Management" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain"
-    !!! info "Architectural Summary"
-        Explains how platform engineers combine Visual Studio Code (with official Terraform schema validation), the Azure CLI (for authenticated Entra ID control-plane sessions), and the Terraform CLI to orchestrate deterministic Azure Verified Modules (AVM) deployments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="BnkctVGCD8A" data-video-url="https://www.youtube.com/embed/BnkctVGCD8A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BnkctVGCD8A/hqdefault.jpg" alt="How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
+<div id="video--Bo6tLrseDo" class="v2-video-anchor"></div>
 
 ??? note "🎬 How Azure Verified Modules Automate CMK Encryption | Storage and Key Vault"
     !!! info "Architectural Summary"
@@ -134,7 +114,43 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+<div id="video--JlLcd-4CIs" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Key Vault Secures Infrastructure | AVM Secret Management"
+    !!! info "Architectural Summary"
+        Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual machine credentials during Terraform deployments without exposing plaintext secrets on developer workstations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="-JlLcd-4CIs" data-video-url="https://www.youtube.com/embed/-JlLcd-4CIs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-JlLcd-4CIs/hqdefault.jpg" alt="How Azure Key Vault Secures Infrastructure | AVM Secret Management" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-BnkctVGCD8A" class="v2-video-anchor"></div>
+
+??? note "🎬 How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain"
+    !!! info "Architectural Summary"
+        Explains how platform engineers combine Visual Studio Code (with official Terraform schema validation), the Azure CLI (for authenticated Entra ID control-plane sessions), and the Terraform CLI to orchestrate deterministic Azure Verified Modules (AVM) deployments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="BnkctVGCD8A" data-video-url="https://www.youtube.com/embed/BnkctVGCD8A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BnkctVGCD8A/hqdefault.jpg" alt="How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Terraform CI CD and GitOps
+
+<div id="video-IcH7LalL5cc" class="v2-video-anchor"></div>
 
 ??? note "🎬 Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC"
     !!! info "Architectural Summary"
@@ -150,6 +166,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </div>
 
     </center>
+
+<div id="video-mZ944GFanYc" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD"
     !!! info "Architectural Summary"
@@ -168,6 +186,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
 ## Terraform Enterprise
 
+<div id="video-PxyyY7TsCqs" class="v2-video-anchor"></div>
+
 ??? note "🎬 Standardizing infrastructure automation with Terraform Enterprise"
     !!! info "Architectural Summary"
         This presentation details AXA Group's cloud migration strategy (ATLAS) utilizing Terraform Enterprise as the cornerstone of their multi-cloud and private IaaS migration factory. It highlights how a highly regulated financial enterprise standardizes infrastructure-as-code (IaC) practices across multiple global subsidiaries to accelerate cloud adoption while maintaining governance. For a 2026 cloud-native landscape, this case study provides key insights into scaling self-service provisioning, implementing policy-as-code, and automating multi-tenant enterprise architectures at massive scale.
@@ -184,6 +204,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </center>
 
 ## Terraform Testing and Validation
+
+<div id="video-N6PMQzmBwwE" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure Landing Zones Testing Strategies: Canary, Sandboxes and Non-Prod"
     !!! info "Architectural Summary"
@@ -222,23 +244,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## HashiCorp Stack Terraform Vault Consul Boundary
-
-??? note "🎬 Building a developer platform? Ask these questions."
-    !!! info "Architectural Summary"
-        This session details how to build secure, scalable developer platforms by defining 'golden paths' using HashiCorp's suite of automation tools, including Terraform, Vault, Consul, and Boundary. It provides a strategic framework for resolving key platform engineering challenges such as Day 2 operations, infrastructure dependency mapping, secure access control, and seamless local-to-remote environment transitions. By abstracting cloud complexity, the session demonstrates how to deliver high-velocity self-service capabilities to development teams while ensuring governance and security compliance.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="1Fl25dR01pw" data-video-url="https://www.youtube.com/embed/1Fl25dR01pw?si=bJlQozIfT3J4rhN3" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/1Fl25dR01pw/hqdefault.jpg" alt="Building a developer platform? Ask these questions." class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 ## eBPF and OpenTelemetry
 
 ??? note "🎬 Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)"
@@ -248,16 +253,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     <center markdown="1">
 
     <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLRTV86SuuRbk" title="Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-??? note "🎬 Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)"
-    !!! info "Architectural Summary"
-        Zero-code application RED metrics (Golden Signals), Linux kernel socket probes (sockops/tcp_recvmsg), self-monitoring eBPF map capacity, and Prometheus/Mimir Exemplars using OpenTelemetry eBPF (OBI). Covers multi-backend Collector pipelines, GitOps PrometheusRule alerting, multi-cloud architectures (OpenShift, AKS, EKS, GKE, SigNoz), and architectural boundaries.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZhOsH66dFmw" title="Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
 
@@ -281,6 +276,35 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+??? note "🎬 Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)"
+    !!! info "Architectural Summary"
+        Zero-code application RED metrics (Golden Signals), Linux kernel socket probes (sockops/tcp_recvmsg), self-monitoring eBPF map capacity, and Prometheus/Mimir Exemplars using OpenTelemetry eBPF (OBI). Covers multi-backend Collector pipelines, GitOps PrometheusRule alerting, multi-cloud architectures (OpenShift, AKS, EKS, GKE, SigNoz), and architectural boundaries.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZhOsH66dFmw" title="Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## HashiCorp Stack Terraform Vault Consul Boundary
+
+<div id="video-1Fl25dR01pw" class="v2-video-anchor"></div>
+
+??? note "🎬 Building a developer platform? Ask these questions."
+    !!! info "Architectural Summary"
+        This session details how to build secure, scalable developer platforms by defining 'golden paths' using HashiCorp's suite of automation tools, including Terraform, Vault, Consul, and Boundary. It provides a strategic framework for resolving key platform engineering challenges such as Day 2 operations, infrastructure dependency mapping, secure access control, and seamless local-to-remote environment transitions. By abstracting cloud complexity, the session demonstrates how to deliver high-velocity self-service capabilities to development teams while ensuring governance and security compliance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="1Fl25dR01pw" data-video-url="https://www.youtube.com/embed/1Fl25dR01pw?si=bJlQozIfT3J4rhN3" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1Fl25dR01pw/hqdefault.jpg" alt="Building a developer platform? Ask these questions." class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## ArgoCD and GitOps
 
 ??? note "🎬 Nubenetes ArgoCD and GitOps Automation (Playlist)"
@@ -294,6 +318,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </center>
 
 ## Azure DevOps and GitHub Actions
+
+<div id="video-8g4qLzkpjeE" class="v2-video-anchor"></div>
 
 ??? note "🎬 Panel: Azure DevOps vs. GitHub Actions"
     !!! info "Architectural Summary"
@@ -312,6 +338,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
 ## DevSecOps
 
+<div id="video-nrhxNNH5lt0" class="v2-video-anchor"></div>
+
 ??? note "🎬 What is DevSecOps? DevSecOps explained in 8 Mins"
     !!! info "Architectural Summary"
         This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in fast-paced delivery pipelines. It covers the automation of static analysis (SAST), software composition analysis (SCA), and container scanning directly within CI/CD workflows. In a 2026 cloud-native context, this paradigm is critical for securing ephemeral microservices and maintaining continuous compliance without sacrificing deployment velocity.
@@ -328,6 +356,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </center>
 
 ## FinOps
+
+<div id="video-hAwtrJlBVJY" class="v2-video-anchor"></div>
 
 ??? note "🎬 The Brutal Truth Behind Tech Layoffs"
     !!! info "Architectural Summary"
@@ -368,16 +398,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Terraform Azure Verified Modules AVM
+## WebAuthn Passkeys
 
-??? note "🎬 How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short"
+<div id="video-EdvpdCUaxqc" class="v2-video-anchor"></div>
+
+??? note "🎬 How WebAuthn Passkeys Kill Passwords [Short]"
     !!! info "Architectural Summary"
-        This technical overview examines the four-phase Terraform provisioning lifecycle (init, plan, apply, destroy) utilizing Azure Verified Modules (AVM) to manage complex infrastructure dependencies like private VNet-integrated storage accounts. By mapping architectural relationships into a deterministic state file, it ensures predictable deployment ordering and complete teardown execution. In a 2026 Cloud Native context, adopting standardized modules with strict lifecycle management is essential for preventing configuration drift, eliminating orphaned cloud resources, and enforcing FinOps cost governance.
+        This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. In a 2026 Cloud Native architecture, adopting cryptographic, passwordless credentials establishes a stronger Zero Trust identity perimeter across distributed web frontends and Identity Providers (IdPs). It eliminates credential-stuffing and phishing attack vectors while reducing authentication friction and secret-management overhead.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EsIyH6PSGrE" data-video-url="https://www.youtube.com/embed/EsIyH6PSGrE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EsIyH6PSGrE/hqdefault.jpg" alt="How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="EdvpdCUaxqc" data-video-url="https://www.youtube.com/embed/EdvpdCUaxqc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EdvpdCUaxqc/hqdefault.jpg" alt="How WebAuthn Passkeys Kill Passwords [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -385,14 +417,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 Deploying Secure Azure Architecture with Verified Modules | AVM Labs"
+## Azure Red Hat OpenShift ARO Kubernetes
+
+<div id="video-YMkrUNCirwM" class="v2-video-anchor"></div>
+
+??? note "🎬 ARO Hosted Control Planes: Security, Governance & Compliance"
     !!! info "Architectural Summary"
-        This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of maintaining thousands of lines of custom IaC. It showcases composable patterns that integrate Virtual Networks, automated SSH key vaulting in Azure Key Vault, zero-public-IP compute access via Azure Bastion, and passwordless Storage Account interactions through System-Assigned Managed Identities. In a 2026 Cloud Native context, adopting standardized, vendor-backed IaC modules accelerates deterministic infrastructure delivery while enforcing enterprise-grade security, private endpoints, and RBAC compliance by default.
+        This technical deep dive examines the security and governance architecture of Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), focusing on decoupling the control plane from worker nodes to strengthen tenant isolation. It details how enterprise platform teams can enforce strict network boundaries, integrate Azure RBAC for unified identity management, and streamline regulatory compliance across multi-tenant OpenShift clusters. For 2026 Cloud Native architectures, this hosted model reduces operational blast radius and management overhead while maintaining enterprise-grade security postures at scale.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="xIkzOaSfB1c" data-video-url="https://www.youtube.com/embed/xIkzOaSfB1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xIkzOaSfB1c/hqdefault.jpg" alt="Deploying Secure Azure Architecture with Verified Modules | AVM Labs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="YMkrUNCirwM" data-video-url="https://www.youtube.com/embed/YMkrUNCirwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YMkrUNCirwM/hqdefault.jpg" alt="ARO Hosted Control Planes: Security, Governance & Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -400,16 +436,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Private Link Terraform
+## Azure Red Hat OpenShift
 
-??? note "🎬 How Azure Private Endpoints Lock Down Data | Private PaaS Security"
+<div id="video-y-AilodlV0U" class="v2-video-anchor"></div>
+
+??? note "🎬 How ARO HCP Isolates and Secures Workloads [Short]"
     !!! info "Architectural Summary"
-        This video illustrates how Azure Private Endpoints secure cloud PaaS services like Azure Storage and Key Vault by projecting them directly into virtual network subnets using dedicated RFC 1918 private IP addresses. By integrating Private DNS Zones and eliminating public internet egress, this architecture ensures all sensitive data traffic remains locked within the internal cloud backbone. In a 2026 Cloud Native context, automating this zero-trust network isolation via Terraform and Azure Verified Modules (AVM) is critical for enforcing strict data perimeter compliance.
+        This video explores how Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) decouples the Kubernetes control plane from tenant worker nodes to establish stronger security boundaries. For 2026 Cloud Native architectures, this hosted control plane model minimizes the blast radius, prevents tenant workloads from accessing sensitive control plane components, and streamlines multi-cluster governance and compliance at scale.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="xf5UNTUjYjY" data-video-url="https://www.youtube.com/embed/xf5UNTUjYjY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xf5UNTUjYjY/hqdefault.jpg" alt="How Azure Private Endpoints Lock Down Data | Private PaaS Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="y-AilodlV0U" data-video-url="https://www.youtube.com/embed/y-AilodlV0U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/y-AilodlV0U/hqdefault.jpg" alt="How ARO HCP Isolates and Secures Workloads [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -417,16 +455,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Managed Identities Terraform
+## DevOps Supply Chain Security
 
-??? note "🎬 How Managed Identities Kill Passwords | Azure Zero-Secret Security"
+<div id="video-BZq7h1Xnomg" class="v2-video-anchor"></div>
+
+??? note "🎬 How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]"
     !!! info "Architectural Summary"
-        This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to Microsoft Entra ID. Rather than embedding vulnerable access keys in configuration files, resources dynamically obtain short-lived, automatically rotated tokens governed by granular RBAC permissions. Implementing this zero-secret pattern with Azure Verified Modules (AVM) in Terraform ensures automated credential lifecycle management and enforces strict least-privilege security postures across cloud environments.
+        This architectural breakdown walks through NVKR's end-to-end Definition → Run → Release workflow for constructing verifiable cloud-native infrastructure. It details how pinned Go toolchains and component catalogs compile into inspectable execution plan graphs anchored by immutable, digest-pinned OCI release artifacts. This pattern establishes cryptographically verifiable supply-chain integrity and reproducible environment state across modern cloud and AI infrastructure deployments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2YlxRtiYll4" data-video-url="https://www.youtube.com/embed/2YlxRtiYll4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2YlxRtiYll4/hqdefault.jpg" alt="How Managed Identities Kill Passwords | Azure Zero-Secret Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="BZq7h1Xnomg" data-video-url="https://www.youtube.com/embed/BZq7h1Xnomg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BZq7h1Xnomg/hqdefault.jpg" alt="How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -434,16 +474,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Bastion
+## Kubernetes DevSecOps
 
-??? note "🎬 How Azure Bastion Secures Virtual Machines | Zero Public IP Access"
+<div id="video-DVzzQofoHLc" class="v2-video-anchor"></div>
+
+??? note "🎬 Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases"
     !!! info "Architectural Summary"
-        This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through the Azure portal over TLS, completely eliminating the need for public IP addresses. In a 2026 Cloud Native and Infrastructure as Code (IaC) context—particularly when deployed via Terraform and Azure Verified Modules (AVM)—this pattern mitigates port scanning and brute-force attack vectors while standardizing hardened perimeter security across enterprise cloud environments.
+        NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR) artifacts via inspectable dependency DAGs. It enforces strict software supply chain security across heterogeneous GPU node architectures (GB200, GB300, VR200) through digest-verified artifact staging, offline CycloneDX 1.5 SBOM generation, and Sigstore attestation pipelines. In a 2026 cloud-native landscape, this framework establishes a reference model for verifiable, zero-trust infrastructure delivery across mission-critical enterprise AI clusters.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="QeVoCsTMBOQ" data-video-url="https://www.youtube.com/embed/QeVoCsTMBOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/QeVoCsTMBOQ/hqdefault.jpg" alt="How Azure Bastion Secures Virtual Machines | Zero Public IP Access" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="DVzzQofoHLc" data-video-url="https://www.youtube.com/embed/DVzzQofoHLc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DVzzQofoHLc/hqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -451,16 +493,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Managed Identities and Terraform
+## Supply Chain Security Sigstore and Syft
 
-??? note "🎬 How Azure VMs Access Storage Without Passwords | Managed Identity RBAC"
+<div id="video-Lxc_rzsuhm8" class="v2-video-anchor"></div>
+
+??? note "🎬 How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]"
     !!! info "Architectural Summary"
-        Shows how an Azure Virtual Machine provisioned with Azure Verified Modules authenticates via its System-Assigned Managed Identity (az login --identity) against the Azure Instance Metadata Service (IMDS) to access encrypted Blob Storage using RBAC without storing static keys or connection strings.
+        NVKR implements zero-trust software supply chain security by pairing catalog-pinned Syft offline scanning across Go binaries, OCI images, Helm locks, and Debian packages with deterministic CycloneDX 1.5 SBOM attestations. Leveraging Sigstore inside signed OCI release roots, this architecture guarantees provenance and cryptographic verifiability for cloud-native and AI infrastructure running in air-gapped and enterprise Kubernetes environments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jwASueLUzhI" data-video-url="https://www.youtube.com/embed/jwASueLUzhI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="How Azure VMs Access Storage Without Passwords | Managed Identity RBAC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="Lxc_rzsuhm8" data-video-url="https://www.youtube.com/embed/Lxc_rzsuhm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Lxc_rzsuhm8/hqdefault.jpg" alt="How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -468,16 +512,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Terraform and Azure Verified Modules AVM
+## Kubernetes
 
-??? note "🎬 How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace"
+<div id="video-Ob40Zpmhtkc" class="v2-video-anchor"></div>
+
+??? note "🎬 How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]"
     !!! info "Architectural Summary"
-        This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics Workspace prior to compute or networking resources. By leveraging AVM's native shared diagnostic parameters, downstream components such as Virtual Machines, Key Vaults, and Storage Accounts automatically inherit telemetry bindings without repetitive custom diagnostic code. In a 2026 Cloud Native landscape, this standardized observability-as-code approach ensures zero-day visibility, instant cross-system correlation, and automated compliance auditing from the exact moment infrastructure goes live.
+        NVKR enforces strict software supply chain integrity by locking both root and transitive dependencies—such as CNI plugins, SPIRE agents, kubeadm binaries, and patched OS ISOs—into digest-checked, read-only staging environments for Packer KVM QCOW2 builds. This hermetic image fabrication pattern eliminates dependency drift and prevents supply chain poisoning across node provisioning pipelines. In a 2026 cloud-native context, this deterministic baseline is critical for establishing immutable, zero-trust infrastructure within sovereign AI factories and high-security Kubernetes environments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="oBkA9k32ECQ" data-video-url="https://www.youtube.com/embed/oBkA9k32ECQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/oBkA9k32ECQ/hqdefault.jpg" alt="How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="Ob40Zpmhtkc" data-video-url="https://www.youtube.com/embed/Ob40Zpmhtkc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ob40Zpmhtkc/hqdefault.jpg" alt="How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -485,16 +531,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Terraform AzAPI and AzureRM
+## Cosign Sigstore Supply Chain Security
 
-??? note "🎬 Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture"
+<div id="video-fO9NgQ2wwJA" class="v2-video-anchor"></div>
+
+??? note "🎬 How NVKR Verifies Software Releases (Cosign & Policies) [Short]"
     !!! info "Architectural Summary"
-        This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the Azure Resource Manager (ARM) REST control plane. In a 2026 Cloud Native context, this dual-provider strategy eliminates upstream provider lag for day-zero security and compliance guardrails while leveraging plan-time OpenAPI schema validation. Central platform teams absorb the raw JSON complexity within Azure Verified Modules (AVM), empowering application teams with clean, composable abstractions for rapid deployment.
+        This video details why immutable image digests alone only validate byte integrity rather than cryptographic trust, presenting NVKR's release verification architecture built on Cosign and Sigstore policies. It demonstrates how `bin/nvkr release verify` enforces strict signer identity, OIDC issuer validation, pinned Cosign tooling digests, and distinct verification scopes (`--scope authenticity` vs. `--scope artifact-publication`). For modern cloud-native pipelines, this framework establishes a hardened, policy-driven software supply chain standard that prevents supply-chain tampering and unauthorized artifact deployment.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ptetbW0C0P8" data-video-url="https://www.youtube.com/embed/ptetbW0C0P8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ptetbW0C0P8/hqdefault.jpg" alt="Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="fO9NgQ2wwJA" data-video-url="https://www.youtube.com/embed/fO9NgQ2wwJA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/fO9NgQ2wwJA/hqdefault.jpg" alt="How NVKR Verifies Software Releases (Cosign & Policies) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -502,14 +550,66 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway"
+## Grafana Alloy and OpenTelemetry
+
+??? note "🎬 Nubenetes Grafana & Alloy Observability on OpenShift"
     !!! info "Architectural Summary"
-        Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month waiting periods for third-party provider updates while maintaining Microsoft-backed module interfaces.
+        Enterprise observability series covering Grafana Operator and Grafana Alloy telemetry collectors on Red Hat OpenShift: configuring Security Context Constraints (SCCs), resolving Thanos 403/RBAC permission issues, and building OpenTelemetry and eBPF socket-tracing pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Q2fhHPqJnKk" data-video-url="https://www.youtube.com/embed/Q2fhHPqJnKk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Q2fhHPqJnKk/hqdefault.jpg" alt="How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLKhyB4rhIIjw" title="Nubenetes Grafana & Alloy Observability on OpenShift" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## GitOps CI CD Jenkins and ArgoCD
+
+??? note "🎬 Nubenetes GitOps CI/CD (Jenkins & ArgoCD)"
+    !!! info "Architectural Summary"
+        Comprehensive GitOps CI/CD track combining Jenkins, ArgoCD, Backstage Internal Developer Portals, GKE and OpenShift Golden Path blueprints, observability integration, and automated parameterized k6 performance testing across the Day 0 to decommissioning lifecycle.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVp_aWNumcM" title="Nubenetes GitOps CI/CD (Jenkins & ArgoCD)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Terraform and Azure DevOps
+
+??? note "🎬 Nubenetes Terraform & Azure DevOps Automation"
+    !!! info "Architectural Summary"
+        Bilingual (English and Spanish) Infrastructure as Code series covering Vision 2026 core Azure Terraform blueprints, modular IaC architectures, automated validation workflows, and enterprise CI/CD delivery pipelines with Azure DevOps.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLVaF5eQPP4Uc" title="Nubenetes Terraform & Azure DevOps Automation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Software Supply Chain and SBOM Security NVKR
+
+??? note "🎬 Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide"
+    !!! info "Architectural Summary"
+        Architectural deep dive and Shorts series covering NVIDIA Kubernetes Recipes (github.com/dsx-ai-factory/nvkr), the Go 1.27.4 declarative build, packaging, offline SBOM, and verified release factory for NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR). Covers Definition to Run to Release workflows, DAG Plan inspection (bin/nvkr run plan & run graph), KVM QCOW2 node images, catalog-pinned Syft CycloneDX 1.5 SBOMs, Sigstore Cosign attestations, and bin/nvkr release verify policy checks.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc06IRjYpC80" title="Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Apache Kafka Kubernetes
+
+<div id="video-uwMZIxgAEZI" class="v2-video-anchor"></div>
+
+??? note "🎬 Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation"
+    !!! info "Architectural Summary"
+        This operational guide details production SRE practices for running Apache Kafka clusters on Kubernetes with the Strimzi operator, establishing critical P1 JMX alerting thresholds across KRaft quorums, min.insync.replicas, GC pauses, and PVC storage limits. It outlines modern telemetry pipelines leveraging KIP-1291 for host I/O contention metrics and KIP-714 for client observability, paired with Strimzi Drain Cleaner and Cruise Control safeguards to prevent rolling restart failures and multi-broker outages.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube.com/embed/uwMZIxgAEZI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uwMZIxgAEZI/hqdefault.jpg" alt="Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -517,14 +617,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway"
+## Bicep
+
+<div id="video-23IcESr73UI" class="v2-video-anchor"></div>
+
+??? note "🎬 How Bicep Deploys the Azure Naming Tool [Short]"
     !!! info "Architectural Summary"
-        Illustrates how the Terraform AzAPI provider enables Day-Zero deployments on Microsoft Azure by communicating directly with the Azure Resource Manager (ARM) REST control plane, allowing enterprise platform teams to adopt newly released Azure Landing Zone capabilities immediately.
+        This architectural overview demonstrates deploying the Microsoft Cloud Adoption Framework (CAF) compliant Azure Naming Tool using a subscription-scoped Bicep template (`solution.bicep`). It provisions an Azure App Service plan, target Resource Group, and Azure Files storage mounted via System-Assigned Managed Identity for secure, passwordless persistent configuration storage. Establishing standardized, API-driven naming conventions through native IaC is foundational for automated platform engineering and multi-environment governance workflows.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="O_Mfirh5xqM" data-video-url="https://www.youtube.com/embed/O_Mfirh5xqM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/O_Mfirh5xqM/hqdefault.jpg" alt="How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="23IcESr73UI" data-video-url="https://www.youtube.com/embed/23IcESr73UI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/23IcESr73UI/hqdefault.jpg" alt="How Bicep Deploys the Azure Naming Tool [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -532,276 +636,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway"
+## IaC
+
+<div id="video-81NwX6YGoJg" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Naming Tool Automates IaC Compliance [Short]"
     !!! info "Architectural Summary"
-        Details how platform engineers using Azure Verified Modules (AVM) and the AzAPI provider can pass raw ARM JSON payloads directly inside Terraform manifests to unlock preview and newly GA networking or security flags without provider bottlenecks.
+        Integrating the Azure Naming Tool into CI/CD workflows via its REST API allows platforms like GitHub Actions and Azure DevOps to programmatically request and validate Cloud Adoption Framework (CAF) compliant resource names. Automating collision checks and standardizing naming conventions within Terraform or Bicep pipelines eliminates configuration drift and manual governance overhead across enterprise cloud deployments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YWNUZfYelIM" data-video-url="https://www.youtube.com/embed/YWNUZfYelIM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YWNUZfYelIM/hqdefault.jpg" alt="How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Storage Compliance and IaC
-
-??? note "🎬 Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist) [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Reference architecture and Infrastructure as Code (Terraform, Bicep, and Ansible) for immutable WORM storage on Azure Blob Storage (StorageV2) in the Spain Central (Madrid) region. Covers regulatory compliance with Article 30 of the Spanish Commercial Code (6-year legal retention), Anti-Fraud Law 11/2021, and VeriFactu Regulation (RD 1007/2023), achieving over 75% FinOps cost optimization via automated lifecycle tiering (Hot, Cool, Cold, Archive) and AEAT audit rehydration strategies. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc2WtEw1pojo" title="Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## SRE and Observability
-
-??? note "🎬 Nubenetes SLAs and SLOs Observability (Playlist)"
-    !!! info "Architectural Summary"
-        Comprehensive engineering guide to Service Level Agreements (SLAs), Service Level Objectives (SLOs), Service Level Indicators (SLIs), Error Budgets, and tail latency (P99) observability. Covers why averages lie in distributed microservices, Linux CFS CPU quota throttling, PromQL percentile math, canary deployment SLO gates, tail-based distributed tracing, and enterprise observability platforms.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLBUzSeBwfM7M" title="Nubenetes SLAs and SLOs Observability (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-??? note "🎬 Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)"
-    !!! info "Architectural Summary"
-        Comparative architecture, high-load stress testing, TCO modeling, and air-gapped monitoring strategies across 12 enterprise observability platforms.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcUy0RRCT9fg" title="Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-??? note "🎬 Nubenetes Datadog on OpenShift (Playlist)"
-    !!! info "Architectural Summary"
-        Deploying, tuning, and scaling the Datadog Agent and Operator on Red Hat OpenShift with Security Context Constraints (SCCs), edge log filtering, and FinOps ingestion cost control.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLR6nHneHUvqU" title="Nubenetes Datadog on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Zero-Trust IAM and OIDC
-
-??? note "🎬 Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)"
-    !!! info "Architectural Summary"
-        Architectural masterclasses, deep-dive podcasts, and technical walkthroughs on OAuth 2.0, OpenID Connect (OIDC), Microsoft Entra ID App Registrations, On-Behalf-Of (OBO) token exchange, Workload Identity Federation, and secretless zero-trust governance on Microsoft Azure with Terraform.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcCUAwooFb6s" title="Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Jenkins and GitOps
-
-??? note "🎬 Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)"
-    !!! info "Architectural Summary"
-        Declarative pull-based GitOps architectures, multi-cluster delivery with ArgoCD, and automated canary rollouts eliminating manual Jenkins UI Git Parameter dropdowns.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMiMCcgzkPpw" title="Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Jenkins CI CD Automation
-
-??? note "🎬 Nubenetes Jenkins Git Parameter Automation (Playlist)"
-    !!! info "Architectural Summary"
-        Enterprise immutable promotion, SCM tagging, release validation, and CI/CD pipelines using the Jenkins Git Parameter plugin and GitOps delivery patterns.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaqfcvWjZHso" title="Nubenetes Jenkins Git Parameter Automation (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## SRE and Decision Architecture
-
-??? note "🎬 Nubenetes JevOps and System 1 Decision Models (Playlist)"
-    !!! info "Architectural Summary"
-        Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, and production deployment patterns on Kubernetes and OpenShift.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLWwVdOapXzDc" title="Nubenetes JevOps and System 1 Decision Models (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Keycloak and Enterprise IAM
-
-??? note "🎬 Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)"
-    !!! info "Architectural Summary"
-        Enterprise identity architecture, Red Hat Build of Keycloak (RHBK), OAuth 2.1, OIDC federation, and multi-region high-availability replication on OpenShift.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLUt4PJvFTysY" title="Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Enterprise Modernization and GitOps
-
-??? note "🎬 Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)"
-    !!! info "Architectural Summary"
-        Enterprise containerization, canary rollouts, Linux CFS CPU throttling tuning, and GitOps delivery pipelines for TIBCO BusinessWorks Container Edition (BWCE) on Kubernetes.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLRz_DgUi73hc" title="Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Azure AI Foundry
-
-??? note "🎬 Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines"
-    !!! info "Architectural Summary"
-        This architectural overview details enterprise governance and perimeter defense for Microsoft Azure AI Foundry workloads, emphasizing zero-trust network isolation via Azure Private Endpoints, disabled public ingress, and managed VNet outbound routing. It highlights robust data protection through Customer-Managed Keys (CMK) and Azure Managed Identities alongside operational lifecycle strategies to manage LLM deprecation via automated canary deployments. For 2026 enterprise cloud-native environments, these patterns provide a hardened blueprint for securely deploying generative AI and agentic systems while strictly complying with corporate security boundaries.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="i72ZvGizCEE" data-video-url="https://www.youtube.com/embed/i72ZvGizCEE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/i72ZvGizCEE/hqdefault.jpg" alt="Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Red Hat OpenShift
-
-??? note "🎬 How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance"
-    !!! info "Architectural Summary"
-        This architectural brief outlines how Red Hat OpenShift 5 provides robust sovereign cloud governance through automated air-gapped installation profiles, image mirroring, and zero-trust security boundaries. In a 2026 cloud-native landscape shaped by strict geopolitical data residency and regulatory mandates, it demonstrates how organizations can enforce crypto-compliant operating system controls and strict operational isolation without sacrificing modern container orchestration workflows.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="u07rBU5fYTE" data-video-url="https://www.youtube.com/embed/u07rBU5fYTE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u07rBU5fYTE/hqdefault.jpg" alt="How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Confidential Containers CoCo OpenShift
-
-??? note "🎬 How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]"
-    !!! info "Architectural Summary"
-        This architecture short examines how Confidential Containers (CoCo) in Red Hat OpenShift leverage hardware-enforced Trusted Execution Environments (TEEs) to protect proprietary LLM weights, training data, and inference prompts from memory dumps and hypervisor-level compromises. In a modern cloud-native paradigm, this enables zero-trust multi-tenant AI deployments on untrusted public cloud and shared bare-metal infrastructure, ensuring full data confidentiality even against privileged cluster administrators.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="MX505_pRGD0" data-video-url="https://www.youtube.com/embed/MX505_pRGD0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MX505_pRGD0/hqdefault.jpg" alt="How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Kubernetes SPIFFE SPIRE TPM
-
-??? note "🎬 How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]"
-    !!! info "Architectural Summary"
-        NVIDIA Kubernetes Engine (NVKE) establishes a hardware-rooted zero-trust architecture for bare-metal GPU clusters by combining TPM-based node attestation via SPIFFE/SPIRE with encrypted mTLS transport before granting cluster join credentials. It enforces multi-tenant cluster isolation using dedicated control planes, per-cluster etcd encryption at rest, fleet OIDC integration, and verifiable NVKR SBOMs. This design serves as a essential blueprint for securing high-performance AI/ML infrastructure and bare-metal GPU fleets in modern cloud-native environments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="SO6i_-fUero" data-video-url="https://www.youtube.com/embed/SO6i_-fUero" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SO6i_-fUero/hqdefault.jpg" alt="How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## AWS Emulator Terraform CI CD
-
-??? note "🎬 Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide"
-    !!! info "Architectural Summary"
-        Complete technical reference and survival guide for Amazon's open-source AWS Emulator (github.com/aws/aws-emulator, CC0-1.0), spanning 436 Smithy-generated Rust service crates backed by a shared InMemoryEngine. Covers standalone local execution (Linux RPM/DEB packages and Docker serving HTTPS on 127.0.0.1:9297 with GET /__admin/health), CLI and SDK endpoint routing (AWS_ENDPOINT_URL, AWS_CA_BUNDLE, ca.pem), Terraform and Atmos IaC validation workflows (provider endpoint wiring, skip_credentials_validation, handling 501 Not Implemented control-plane gaps vs. LocalStack), ephemeral per-job CI/CD sandboxing in GitHub Actions and GitLab CI, aws-emulator-embedded in-process Rust unit testing, AI coding agent setup (aws agent-toolkit add-skill), automated release fidelity tracking (v1.0.345), managing the 100+ GB Rust workspace build cost (CARGO_TARGET_DIR and sccache), and disabling default telemetry.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZOsodxc3GIM" title="Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## AWS Emulator
-
-??? note "🎬 Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)"
-    !!! info "Architectural Summary"
-        This architectural guide details four mechanisms to disable default telemetry within AWS Emulator, spanning CLI flags, environment variables, persistent configuration files, and embedded SDK primitives. Managing telemetry egress is vital for enterprise environments adhering to zero-trust, air-gapped, or strict regulatory compliance baselines during local offline cloud emulation and CI/CD testing. Establishing these declarative controls ensures total isolation and eliminates metadata leakage across local-first development workflows.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="VUzdShlAC1I" data-video-url="https://www.youtube.com/embed/VUzdShlAC1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VUzdShlAC1I/hqdefault.jpg" alt="Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## DevOps
-
-??? note "🎬 Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]"
-    !!! info "Architectural Summary"
-        Compiling the open-source AWS Emulator from source creates an immense disk footprint exceeding 100GB in the cargo target directory due to 400+ distinct per-service Rust crates generating redundant intermediate artifacts. Platform engineers can mitigate this developer workstation and CI/CD disk bottleneck by consuming prebuilt RPM/DEB/Docker binaries, compiling targeted crates via `cargo build -p`, sharing target directories, or leveraging distributed compiler caching with `sccache`. This optimization is essential for streamlining offline cloud emulation and integration testing pipelines without exhausting local compute resources.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="DG0yCOvNWSQ" data-video-url="https://www.youtube.com/embed/DG0yCOvNWSQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DG0yCOvNWSQ/hqdefault.jpg" alt="Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]"
-    !!! info "Architectural Summary"
-        Amazon's official AWS Emulator enables local multi-service cloud emulation on Linux, macOS, and Windows using native packages and Docker containers without requiring active AWS accounts or incurring cloud spend. By exposing local administrative health checks on port 9297 (`https://127.0.0.1:9297/__admin/health`), it streamlines offline testing and integration verification. This shifts cloud infrastructure testing left, providing high-fidelity, deterministic environments for CI pipelines and local cloud-native development.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="u9rUEuuzXMI" data-video-url="https://www.youtube.com/embed/u9rUEuuzXMI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u9rUEuuzXMI/hqdefault.jpg" alt="How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## CI CD Infrastructure as Code
-
-??? note "🎬 How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]"
-    !!! info "Architectural Summary"
-        This architectural guide demonstrates how to sandbox local AWS emulation inside CI/CD pipelines such as GitHub Actions, GitLab CI, and Atmos using dynamic per-job port allocation and admin health check polling. By caching Rust build targets with sccache and disabling telemetry, platform teams achieve deterministic, sub-second integration test runs with zero cloud credential exposure or AWS billing overhead.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="g-D2sB1gXS8" data-video-url="https://www.youtube.com/embed/g-D2sB1gXS8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/g-D2sB1gXS8/hqdefault.jpg" alt="How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="81NwX6YGoJg" data-video-url="https://www.youtube.com/embed/81NwX6YGoJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/81NwX6YGoJg/hqdefault.jpg" alt="How Azure Naming Tool Automates IaC Compliance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -810,6 +656,25 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </center>
 
 ## IaC Terraform
+
+<div id="video-Eym7PPULwCQ" class="v2-video-anchor"></div>
+
+??? note "🎬 How Terraform Automates Azure Naming [Short]"
+    !!! info "Architectural Summary"
+        This architectural pattern replaces brittle local HCL string interpolation with API-driven governance by using Terraform's data "http" provider to query the Azure Naming Tool v2 API. By submitting resource metadata via POST requests and receiving Cloud Adoption Framework (CAF)-compliant names directly into azurerm resource blocks, teams centralize naming standards across modular infrastructure pipelines. This decoupled approach eliminates syntax drift, enforces enterprise naming policies at plan time, and streamlines governance across multi-tenant environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Eym7PPULwCQ" data-video-url="https://www.youtube.com/embed/Eym7PPULwCQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Eym7PPULwCQ/hqdefault.jpg" alt="How Terraform Automates Azure Naming [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-WqL87cECloU" class="v2-video-anchor"></div>
 
 ??? note "🎬 Validating Terraform with AWS Emulator (Endpoints & Limits) [Short]"
     !!! info "Architectural Summary"
@@ -826,14 +691,75 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-??? note "🎬 How Terraform Automates Azure Naming [Short]"
+## Azure Naming Tool
+
+<div id="video-YMzMpjE_li4" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Enforce Azure Naming Compliance"
     !!! info "Architectural Summary"
-        This architectural pattern replaces brittle local HCL string interpolation with API-driven governance by using Terraform's data "http" provider to query the Azure Naming Tool v2 API. By submitting resource metadata via POST requests and receiving Cloud Adoption Framework (CAF)-compliant names directly into azurerm resource blocks, teams centralize naming standards across modular infrastructure pipelines. This decoupled approach eliminates syntax drift, enforces enterprise naming policies at plan time, and streamlines governance across multi-tenant environments.
+        This architectural brief demonstrates how to automate and enforce Microsoft Cloud Adoption Framework (CAF) naming conventions prior to resource provisioning using the Azure Naming Tool. It outlines strategies for locking down naming policies with admin authentication, running automated collision and syntax validation, and integrating API-keyed compliance gates with audit trails directly into CI/CD delivery pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Eym7PPULwCQ" data-video-url="https://www.youtube.com/embed/Eym7PPULwCQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Eym7PPULwCQ/hqdefault.jpg" alt="How Terraform Automates Azure Naming [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="YMzMpjE_li4" data-video-url="https://www.youtube.com/embed/YMzMpjE_li4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YMzMpjE_li4/hqdefault.jpg" alt="How to Enforce Azure Naming Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Terraform Bicep Azure Resource Manager
+
+<div id="video-jkxueb9fcRE" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep"
+    !!! info "Architectural Summary"
+        This architectural walkthrough details operationalizing Azure Naming Tool v5 within enterprise Azure Landing Zones and CI/CD pipelines. It demonstrates how to integrate automated naming conventions and real-time Azure Resource Graph tenant validation into Terraform and Bicep workflows via REST API v2 endpoints, preventing deployment drift and naming collisions. The implementation covers containerized and App Service hosting patterns secured by Managed Identity with customizable duplicate resolution strategies.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="jkxueb9fcRE" data-video-url="https://www.youtube.com/embed/jkxueb9fcRE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jkxueb9fcRE/hqdefault.jpg" alt="Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Governance Infrastructure as Code
+
+<div id="video-uBH7GzQplok" class="v2-video-anchor"></div>
+
+??? note "🎬 How the Azure Naming Tool Automates Governance [Short]"
+    !!! info "Architectural Summary"
+        The Azure Naming Tool v5 transitions cloud governance from brittle spreadsheets to programmable API-driven standards aligned with Microsoft's Cloud Adoption Framework (CAF). By exposing versioned REST endpoints, correlation tracking, and programmatic JSON configuration import/export, it enables enterprise platform teams to embed automated, deterministic resource naming directly into CI/CD pipelines and Infrastructure as Code workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="uBH7GzQplok" data-video-url="https://www.youtube.com/embed/uBH7GzQplok" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uBH7GzQplok/hqdefault.jpg" alt="How the Azure Naming Tool Automates Governance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure CAF and IaC
+
+<div id="video-yRBGAES2Jb8" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Naming Tool v5: Cloud Adoption Framework Naming Governance"
+    !!! info "Architectural Summary"
+        A comprehensive deep dive into Microsoft's open-source Azure Naming Tool v5, demonstrating how platform teams enforce Cloud Adoption Framework (CAF) naming standards across enterprise landing zones. The walkthrough details the updated architecture—including .NET and SQLite backends, role-separated administrative access, and API v2.0 endpoints—enabling seamless automation with Terraform and Bicep pipelines. In modern cloud-native architectures, programmatic naming governance eliminates drift across distributed multi-tenant environments before infrastructure deployment occurs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yRBGAES2Jb8" data-video-url="https://www.youtube.com/embed/yRBGAES2Jb8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yRBGAES2Jb8/hqdefault.jpg" alt="Azure Naming Tool v5: Cloud Adoption Framework Naming Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -853,16 +779,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Bicep
+## DevOps
 
-??? note "🎬 How Bicep Deploys the Azure Naming Tool [Short]"
+<div id="video-DG0yCOvNWSQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]"
     !!! info "Architectural Summary"
-        This architectural overview demonstrates deploying the Microsoft Cloud Adoption Framework (CAF) compliant Azure Naming Tool using a subscription-scoped Bicep template (`solution.bicep`). It provisions an Azure App Service plan, target Resource Group, and Azure Files storage mounted via System-Assigned Managed Identity for secure, passwordless persistent configuration storage. Establishing standardized, API-driven naming conventions through native IaC is foundational for automated platform engineering and multi-environment governance workflows.
+        Compiling the open-source AWS Emulator from source creates an immense disk footprint exceeding 100GB in the cargo target directory due to 400+ distinct per-service Rust crates generating redundant intermediate artifacts. Platform engineers can mitigate this developer workstation and CI/CD disk bottleneck by consuming prebuilt RPM/DEB/Docker binaries, compiling targeted crates via `cargo build -p`, sharing target directories, or leveraging distributed compiler caching with `sccache`. This optimization is essential for streamlining offline cloud emulation and integration testing pipelines without exhausting local compute resources.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="23IcESr73UI" data-video-url="https://www.youtube.com/embed/23IcESr73UI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/23IcESr73UI/hqdefault.jpg" alt="How Bicep Deploys the Azure Naming Tool [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="DG0yCOvNWSQ" data-video-url="https://www.youtube.com/embed/DG0yCOvNWSQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DG0yCOvNWSQ/hqdefault.jpg" alt="Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -870,16 +798,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## IaC
+<div id="video-u9rUEuuzXMI" class="v2-video-anchor"></div>
 
-??? note "🎬 How Azure Naming Tool Automates IaC Compliance [Short]"
+??? note "🎬 How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]"
     !!! info "Architectural Summary"
-        Integrating the Azure Naming Tool into CI/CD workflows via its REST API allows platforms like GitHub Actions and Azure DevOps to programmatically request and validate Cloud Adoption Framework (CAF) compliant resource names. Automating collision checks and standardizing naming conventions within Terraform or Bicep pipelines eliminates configuration drift and manual governance overhead across enterprise cloud deployments.
+        Amazon's official AWS Emulator enables local multi-service cloud emulation on Linux, macOS, and Windows using native packages and Docker containers without requiring active AWS accounts or incurring cloud spend. By exposing local administrative health checks on port 9297 (`https://127.0.0.1:9297/__admin/health`), it streamlines offline testing and integration verification. This shifts cloud infrastructure testing left, providing high-fidelity, deterministic environments for CI pipelines and local cloud-native development.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="81NwX6YGoJg" data-video-url="https://www.youtube.com/embed/81NwX6YGoJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/81NwX6YGoJg/hqdefault.jpg" alt="How Azure Naming Tool Automates IaC Compliance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="u9rUEuuzXMI" data-video-url="https://www.youtube.com/embed/u9rUEuuzXMI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u9rUEuuzXMI/hqdefault.jpg" alt="How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -887,16 +815,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Governance Infrastructure as Code
+## AWS Emulator
 
-??? note "🎬 How the Azure Naming Tool Automates Governance [Short]"
+<div id="video-VUzdShlAC1I" class="v2-video-anchor"></div>
+
+??? note "🎬 Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)"
     !!! info "Architectural Summary"
-        The Azure Naming Tool v5 transitions cloud governance from brittle spreadsheets to programmable API-driven standards aligned with Microsoft's Cloud Adoption Framework (CAF). By exposing versioned REST endpoints, correlation tracking, and programmatic JSON configuration import/export, it enables enterprise platform teams to embed automated, deterministic resource naming directly into CI/CD pipelines and Infrastructure as Code workflows.
+        This architectural guide details four mechanisms to disable default telemetry within AWS Emulator, spanning CLI flags, environment variables, persistent configuration files, and embedded SDK primitives. Managing telemetry egress is vital for enterprise environments adhering to zero-trust, air-gapped, or strict regulatory compliance baselines during local offline cloud emulation and CI/CD testing. Establishing these declarative controls ensures total isolation and eliminates metadata leakage across local-first development workflows.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="uBH7GzQplok" data-video-url="https://www.youtube.com/embed/uBH7GzQplok" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uBH7GzQplok/hqdefault.jpg" alt="How the Azure Naming Tool Automates Governance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="VUzdShlAC1I" data-video-url="https://www.youtube.com/embed/VUzdShlAC1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VUzdShlAC1I/hqdefault.jpg" alt="Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -904,16 +834,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Naming Tool
+## CI CD Infrastructure as Code
 
-??? note "🎬 How to Enforce Azure Naming Compliance"
+<div id="video-g-D2sB1gXS8" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]"
     !!! info "Architectural Summary"
-        This architectural brief demonstrates how to automate and enforce Microsoft Cloud Adoption Framework (CAF) naming conventions prior to resource provisioning using the Azure Naming Tool. It outlines strategies for locking down naming policies with admin authentication, running automated collision and syntax validation, and integrating API-keyed compliance gates with audit trails directly into CI/CD delivery pipelines.
+        This architectural guide demonstrates how to sandbox local AWS emulation inside CI/CD pipelines such as GitHub Actions, GitLab CI, and Atmos using dynamic per-job port allocation and admin health check polling. By caching Rust build targets with sccache and disabling telemetry, platform teams achieve deterministic, sub-second integration test runs with zero cloud credential exposure or AWS billing overhead.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YMzMpjE_li4" data-video-url="https://www.youtube.com/embed/YMzMpjE_li4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YMzMpjE_li4/hqdefault.jpg" alt="How to Enforce Azure Naming Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="g-D2sB1gXS8" data-video-url="https://www.youtube.com/embed/g-D2sB1gXS8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/g-D2sB1gXS8/hqdefault.jpg" alt="How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -921,16 +853,30 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Terraform Bicep Azure Resource Manager
+## AWS Emulator Terraform CI CD
 
-??? note "🎬 Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep"
+??? note "🎬 Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide"
     !!! info "Architectural Summary"
-        This architectural walkthrough details operationalizing Azure Naming Tool v5 within enterprise Azure Landing Zones and CI/CD pipelines. It demonstrates how to integrate automated naming conventions and real-time Azure Resource Graph tenant validation into Terraform and Bicep workflows via REST API v2 endpoints, preventing deployment drift and naming collisions. The implementation covers containerized and App Service hosting patterns secured by Managed Identity with customizable duplicate resolution strategies.
+        Complete technical reference and survival guide for Amazon's open-source AWS Emulator (github.com/aws/aws-emulator, CC0-1.0), spanning 436 Smithy-generated Rust service crates backed by a shared InMemoryEngine. Covers standalone local execution (Linux RPM/DEB packages and Docker serving HTTPS on 127.0.0.1:9297 with GET /__admin/health), CLI and SDK endpoint routing (AWS_ENDPOINT_URL, AWS_CA_BUNDLE, ca.pem), Terraform and Atmos IaC validation workflows (provider endpoint wiring, skip_credentials_validation, handling 501 Not Implemented control-plane gaps vs. LocalStack), ephemeral per-job CI/CD sandboxing in GitHub Actions and GitLab CI, aws-emulator-embedded in-process Rust unit testing, AI coding agent setup (aws agent-toolkit add-skill), automated release fidelity tracking (v1.0.345), managing the 100+ GB Rust workspace build cost (CARGO_TARGET_DIR and sccache), and disabling default telemetry.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jkxueb9fcRE" data-video-url="https://www.youtube.com/embed/jkxueb9fcRE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jkxueb9fcRE/hqdefault.jpg" alt="Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZOsodxc3GIM" title="Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Kubernetes SPIFFE SPIRE TPM
+
+<div id="video-SO6i_-fUero" class="v2-video-anchor"></div>
+
+??? note "🎬 How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]"
+    !!! info "Architectural Summary"
+        NVIDIA Kubernetes Engine (NVKE) establishes a hardware-rooted zero-trust architecture for bare-metal GPU clusters by combining TPM-based node attestation via SPIFFE/SPIRE with encrypted mTLS transport before granting cluster join credentials. It enforces multi-tenant cluster isolation using dedicated control planes, per-cluster etcd encryption at rest, fleet OIDC integration, and verifiable NVKR SBOMs. This design serves as a essential blueprint for securing high-performance AI/ML infrastructure and bare-metal GPU fleets in modern cloud-native environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="SO6i_-fUero" data-video-url="https://www.youtube.com/embed/SO6i_-fUero" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SO6i_-fUero/hqdefault.jpg" alt="How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -938,16 +884,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure CAF and IaC
+## Confidential Containers CoCo OpenShift
 
-??? note "🎬 Azure Naming Tool v5: Cloud Adoption Framework Naming Governance"
+<div id="video-MX505_pRGD0" class="v2-video-anchor"></div>
+
+??? note "🎬 How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]"
     !!! info "Architectural Summary"
-        A comprehensive deep dive into Microsoft's open-source Azure Naming Tool v5, demonstrating how platform teams enforce Cloud Adoption Framework (CAF) naming standards across enterprise landing zones. The walkthrough details the updated architecture—including .NET and SQLite backends, role-separated administrative access, and API v2.0 endpoints—enabling seamless automation with Terraform and Bicep pipelines. In modern cloud-native architectures, programmatic naming governance eliminates drift across distributed multi-tenant environments before infrastructure deployment occurs.
+        This architecture short examines how Confidential Containers (CoCo) in Red Hat OpenShift leverage hardware-enforced Trusted Execution Environments (TEEs) to protect proprietary LLM weights, training data, and inference prompts from memory dumps and hypervisor-level compromises. In a modern cloud-native paradigm, this enables zero-trust multi-tenant AI deployments on untrusted public cloud and shared bare-metal infrastructure, ensuring full data confidentiality even against privileged cluster administrators.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yRBGAES2Jb8" data-video-url="https://www.youtube.com/embed/yRBGAES2Jb8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yRBGAES2Jb8/hqdefault.jpg" alt="Azure Naming Tool v5: Cloud Adoption Framework Naming Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="MX505_pRGD0" data-video-url="https://www.youtube.com/embed/MX505_pRGD0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MX505_pRGD0/hqdefault.jpg" alt="How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -955,16 +903,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Apache Kafka Kubernetes
+## Red Hat OpenShift
 
-??? note "🎬 Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation"
+<div id="video-u07rBU5fYTE" class="v2-video-anchor"></div>
+
+??? note "🎬 How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance"
     !!! info "Architectural Summary"
-        This operational guide details production SRE practices for running Apache Kafka clusters on Kubernetes with the Strimzi operator, establishing critical P1 JMX alerting thresholds across KRaft quorums, min.insync.replicas, GC pauses, and PVC storage limits. It outlines modern telemetry pipelines leveraging KIP-1291 for host I/O contention metrics and KIP-714 for client observability, paired with Strimzi Drain Cleaner and Cruise Control safeguards to prevent rolling restart failures and multi-broker outages.
+        This architectural brief outlines how Red Hat OpenShift 5 provides robust sovereign cloud governance through automated air-gapped installation profiles, image mirroring, and zero-trust security boundaries. In a 2026 cloud-native landscape shaped by strict geopolitical data residency and regulatory mandates, it demonstrates how organizations can enforce crypto-compliant operating system controls and strict operational isolation without sacrificing modern container orchestration workflows.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube.com/embed/uwMZIxgAEZI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uwMZIxgAEZI/hqdefault.jpg" alt="Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="u07rBU5fYTE" data-video-url="https://www.youtube.com/embed/u07rBU5fYTE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u07rBU5fYTE/hqdefault.jpg" alt="How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -972,64 +922,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Software Supply Chain and SBOM Security NVKR
+## Azure AI Foundry
 
-??? note "🎬 Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide"
+<div id="video-i72ZvGizCEE" class="v2-video-anchor"></div>
+
+??? note "🎬 Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines"
     !!! info "Architectural Summary"
-        Architectural deep dive and Shorts series covering NVIDIA Kubernetes Recipes (github.com/dsx-ai-factory/nvkr), the Go 1.27.4 declarative build, packaging, offline SBOM, and verified release factory for NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR). Covers Definition to Run to Release workflows, DAG Plan inspection (bin/nvkr run plan & run graph), KVM QCOW2 node images, catalog-pinned Syft CycloneDX 1.5 SBOMs, Sigstore Cosign attestations, and bin/nvkr release verify policy checks.
+        This architectural overview details enterprise governance and perimeter defense for Microsoft Azure AI Foundry workloads, emphasizing zero-trust network isolation via Azure Private Endpoints, disabled public ingress, and managed VNet outbound routing. It highlights robust data protection through Customer-Managed Keys (CMK) and Azure Managed Identities alongside operational lifecycle strategies to manage LLM deprecation via automated canary deployments. For 2026 enterprise cloud-native environments, these patterns provide a hardened blueprint for securely deploying generative AI and agentic systems while strictly complying with corporate security boundaries.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc06IRjYpC80" title="Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Grafana Alloy and OpenTelemetry
-
-??? note "🎬 Nubenetes Grafana & Alloy Observability on OpenShift"
-    !!! info "Architectural Summary"
-        Enterprise observability series covering Grafana Operator and Grafana Alloy telemetry collectors on Red Hat OpenShift: configuring Security Context Constraints (SCCs), resolving Thanos 403/RBAC permission issues, and building OpenTelemetry and eBPF socket-tracing pipelines.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLKhyB4rhIIjw" title="Nubenetes Grafana & Alloy Observability on OpenShift" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Terraform and Azure DevOps
-
-??? note "🎬 Nubenetes Terraform & Azure DevOps Automation"
-    !!! info "Architectural Summary"
-        Bilingual (English and Spanish) Infrastructure as Code series covering Vision 2026 core Azure Terraform blueprints, modular IaC architectures, automated validation workflows, and enterprise CI/CD delivery pipelines with Azure DevOps.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLVaF5eQPP4Uc" title="Nubenetes Terraform & Azure DevOps Automation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## GitOps CI CD Jenkins and ArgoCD
-
-??? note "🎬 Nubenetes GitOps CI/CD (Jenkins & ArgoCD)"
-    !!! info "Architectural Summary"
-        Comprehensive GitOps CI/CD track combining Jenkins, ArgoCD, Backstage Internal Developer Portals, GKE and OpenShift Golden Path blueprints, observability integration, and automated parameterized k6 performance testing across the Day 0 to decommissioning lifecycle.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVp_aWNumcM" title="Nubenetes GitOps CI/CD (Jenkins & ArgoCD)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## DevOps Supply Chain Security
-
-??? note "🎬 How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]"
-    !!! info "Architectural Summary"
-        This architectural breakdown walks through NVKR's end-to-end Definition → Run → Release workflow for constructing verifiable cloud-native infrastructure. It details how pinned Go toolchains and component catalogs compile into inspectable execution plan graphs anchored by immutable, digest-pinned OCI release artifacts. This pattern establishes cryptographically verifiable supply-chain integrity and reproducible environment state across modern cloud and AI infrastructure deployments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="BZq7h1Xnomg" data-video-url="https://www.youtube.com/embed/BZq7h1Xnomg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BZq7h1Xnomg/hqdefault.jpg" alt="How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="i72ZvGizCEE" data-video-url="https://www.youtube.com/embed/i72ZvGizCEE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/i72ZvGizCEE/hqdefault.jpg" alt="Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1037,16 +941,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Supply Chain Security Sigstore and Syft
+## Azure Managed Identities Terraform
 
-??? note "🎬 How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]"
+<div id="video-2YlxRtiYll4" class="v2-video-anchor"></div>
+
+??? note "🎬 How Managed Identities Kill Passwords | Azure Zero-Secret Security"
     !!! info "Architectural Summary"
-        NVKR implements zero-trust software supply chain security by pairing catalog-pinned Syft offline scanning across Go binaries, OCI images, Helm locks, and Debian packages with deterministic CycloneDX 1.5 SBOM attestations. Leveraging Sigstore inside signed OCI release roots, this architecture guarantees provenance and cryptographic verifiability for cloud-native and AI infrastructure running in air-gapped and enterprise Kubernetes environments.
+        This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to Microsoft Entra ID. Rather than embedding vulnerable access keys in configuration files, resources dynamically obtain short-lived, automatically rotated tokens governed by granular RBAC permissions. Implementing this zero-secret pattern with Azure Verified Modules (AVM) in Terraform ensures automated credential lifecycle management and enforces strict least-privilege security postures across cloud environments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Lxc_rzsuhm8" data-video-url="https://www.youtube.com/embed/Lxc_rzsuhm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Lxc_rzsuhm8/hqdefault.jpg" alt="How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="2YlxRtiYll4" data-video-url="https://www.youtube.com/embed/2YlxRtiYll4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2YlxRtiYll4/hqdefault.jpg" alt="How Managed Identities Kill Passwords | Azure Zero-Secret Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1054,16 +960,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Kubernetes
+## Terraform Azure Verified Modules AVM
 
-??? note "🎬 How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]"
+<div id="video-EsIyH6PSGrE" class="v2-video-anchor"></div>
+
+??? note "🎬 How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short"
     !!! info "Architectural Summary"
-        NVKR enforces strict software supply chain integrity by locking both root and transitive dependencies—such as CNI plugins, SPIRE agents, kubeadm binaries, and patched OS ISOs—into digest-checked, read-only staging environments for Packer KVM QCOW2 builds. This hermetic image fabrication pattern eliminates dependency drift and prevents supply chain poisoning across node provisioning pipelines. In a 2026 cloud-native context, this deterministic baseline is critical for establishing immutable, zero-trust infrastructure within sovereign AI factories and high-security Kubernetes environments.
+        This technical overview examines the four-phase Terraform provisioning lifecycle (init, plan, apply, destroy) utilizing Azure Verified Modules (AVM) to manage complex infrastructure dependencies like private VNet-integrated storage accounts. By mapping architectural relationships into a deterministic state file, it ensures predictable deployment ordering and complete teardown execution. In a 2026 Cloud Native context, adopting standardized modules with strict lifecycle management is essential for preventing configuration drift, eliminating orphaned cloud resources, and enforcing FinOps cost governance.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Ob40Zpmhtkc" data-video-url="https://www.youtube.com/embed/Ob40Zpmhtkc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Ob40Zpmhtkc/hqdefault.jpg" alt="How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="EsIyH6PSGrE" data-video-url="https://www.youtube.com/embed/EsIyH6PSGrE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EsIyH6PSGrE/hqdefault.jpg" alt="How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1071,16 +979,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Cosign Sigstore Supply Chain Security
+<div id="video-xIkzOaSfB1c" class="v2-video-anchor"></div>
 
-??? note "🎬 How NVKR Verifies Software Releases (Cosign & Policies) [Short]"
+??? note "🎬 Deploying Secure Azure Architecture with Verified Modules | AVM Labs"
     !!! info "Architectural Summary"
-        This video details why immutable image digests alone only validate byte integrity rather than cryptographic trust, presenting NVKR's release verification architecture built on Cosign and Sigstore policies. It demonstrates how `bin/nvkr release verify` enforces strict signer identity, OIDC issuer validation, pinned Cosign tooling digests, and distinct verification scopes (`--scope authenticity` vs. `--scope artifact-publication`). For modern cloud-native pipelines, this framework establishes a hardened, policy-driven software supply chain standard that prevents supply-chain tampering and unauthorized artifact deployment.
+        This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of maintaining thousands of lines of custom IaC. It showcases composable patterns that integrate Virtual Networks, automated SSH key vaulting in Azure Key Vault, zero-public-IP compute access via Azure Bastion, and passwordless Storage Account interactions through System-Assigned Managed Identities. In a 2026 Cloud Native context, adopting standardized, vendor-backed IaC modules accelerates deterministic infrastructure delivery while enforcing enterprise-grade security, private endpoints, and RBAC compliance by default.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="fO9NgQ2wwJA" data-video-url="https://www.youtube.com/embed/fO9NgQ2wwJA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/fO9NgQ2wwJA/hqdefault.jpg" alt="How NVKR Verifies Software Releases (Cosign & Policies) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="xIkzOaSfB1c" data-video-url="https://www.youtube.com/embed/xIkzOaSfB1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xIkzOaSfB1c/hqdefault.jpg" alt="Deploying Secure Azure Architecture with Verified Modules | AVM Labs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1088,16 +996,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Kubernetes DevSecOps
+## Terraform AzAPI and AzureRM
 
-??? note "🎬 Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases"
+<div id="video-O_Mfirh5xqM" class="v2-video-anchor"></div>
+
+??? note "🎬 How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway"
     !!! info "Architectural Summary"
-        NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR) artifacts via inspectable dependency DAGs. It enforces strict software supply chain security across heterogeneous GPU node architectures (GB200, GB300, VR200) through digest-verified artifact staging, offline CycloneDX 1.5 SBOM generation, and Sigstore attestation pipelines. In a 2026 cloud-native landscape, this framework establishes a reference model for verifiable, zero-trust infrastructure delivery across mission-critical enterprise AI clusters.
+        Illustrates how the Terraform AzAPI provider enables Day-Zero deployments on Microsoft Azure by communicating directly with the Azure Resource Manager (ARM) REST control plane, allowing enterprise platform teams to adopt newly released Azure Landing Zone capabilities immediately.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DVzzQofoHLc" data-video-url="https://www.youtube.com/embed/DVzzQofoHLc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DVzzQofoHLc/hqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="O_Mfirh5xqM" data-video-url="https://www.youtube.com/embed/O_Mfirh5xqM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/O_Mfirh5xqM/hqdefault.jpg" alt="How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1105,16 +1015,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## WebAuthn Passkeys
+<div id="video-Q2fhHPqJnKk" class="v2-video-anchor"></div>
 
-??? note "🎬 How WebAuthn Passkeys Kill Passwords [Short]"
+??? note "🎬 How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway"
     !!! info "Architectural Summary"
-        This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. In a 2026 Cloud Native architecture, adopting cryptographic, passwordless credentials establishes a stronger Zero Trust identity perimeter across distributed web frontends and Identity Providers (IdPs). It eliminates credential-stuffing and phishing attack vectors while reducing authentication friction and secret-management overhead.
+        Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month waiting periods for third-party provider updates while maintaining Microsoft-backed module interfaces.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EdvpdCUaxqc" data-video-url="https://www.youtube.com/embed/EdvpdCUaxqc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EdvpdCUaxqc/hqdefault.jpg" alt="How WebAuthn Passkeys Kill Passwords [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="Q2fhHPqJnKk" data-video-url="https://www.youtube.com/embed/Q2fhHPqJnKk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Q2fhHPqJnKk/hqdefault.jpg" alt="How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1122,16 +1032,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Red Hat OpenShift
+<div id="video-YWNUZfYelIM" class="v2-video-anchor"></div>
 
-??? note "🎬 How ARO HCP Isolates and Secures Workloads [Short]"
+??? note "🎬 How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway"
     !!! info "Architectural Summary"
-        This video explores how Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) decouples the Kubernetes control plane from tenant worker nodes to establish stronger security boundaries. For 2026 Cloud Native architectures, this hosted control plane model minimizes the blast radius, prevents tenant workloads from accessing sensitive control plane components, and streamlines multi-cluster governance and compliance at scale.
+        Details how platform engineers using Azure Verified Modules (AVM) and the AzAPI provider can pass raw ARM JSON payloads directly inside Terraform manifests to unlock preview and newly GA networking or security flags without provider bottlenecks.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="y-AilodlV0U" data-video-url="https://www.youtube.com/embed/y-AilodlV0U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/y-AilodlV0U/hqdefault.jpg" alt="How ARO HCP Isolates and Secures Workloads [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="YWNUZfYelIM" data-video-url="https://www.youtube.com/embed/YWNUZfYelIM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YWNUZfYelIM/hqdefault.jpg" alt="How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1139,16 +1049,208 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Azure Red Hat OpenShift ARO Kubernetes
+<div id="video-ptetbW0C0P8" class="v2-video-anchor"></div>
 
-??? note "🎬 ARO Hosted Control Planes: Security, Governance & Compliance"
+??? note "🎬 Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture"
     !!! info "Architectural Summary"
-        This technical deep dive examines the security and governance architecture of Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), focusing on decoupling the control plane from worker nodes to strengthen tenant isolation. It details how enterprise platform teams can enforce strict network boundaries, integrate Azure RBAC for unified identity management, and streamline regulatory compliance across multi-tenant OpenShift clusters. For 2026 Cloud Native architectures, this hosted model reduces operational blast radius and management overhead while maintaining enterprise-grade security postures at scale.
+        This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the Azure Resource Manager (ARM) REST control plane. In a 2026 Cloud Native context, this dual-provider strategy eliminates upstream provider lag for day-zero security and compliance guardrails while leveraging plan-time OpenAPI schema validation. Central platform teams absorb the raw JSON complexity within Azure Verified Modules (AVM), empowering application teams with clean, composable abstractions for rapid deployment.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YMkrUNCirwM" data-video-url="https://www.youtube.com/embed/YMkrUNCirwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YMkrUNCirwM/hqdefault.jpg" alt="ARO Hosted Control Planes: Security, Governance & Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="ptetbW0C0P8" data-video-url="https://www.youtube.com/embed/ptetbW0C0P8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ptetbW0C0P8/hqdefault.jpg" alt="Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Bastion
+
+<div id="video-QeVoCsTMBOQ" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Bastion Secures Virtual Machines | Zero Public IP Access"
+    !!! info "Architectural Summary"
+        This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through the Azure portal over TLS, completely eliminating the need for public IP addresses. In a 2026 Cloud Native and Infrastructure as Code (IaC) context—particularly when deployed via Terraform and Azure Verified Modules (AVM)—this pattern mitigates port scanning and brute-force attack vectors while standardizing hardened perimeter security across enterprise cloud environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="QeVoCsTMBOQ" data-video-url="https://www.youtube.com/embed/QeVoCsTMBOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/QeVoCsTMBOQ/hqdefault.jpg" alt="How Azure Bastion Secures Virtual Machines | Zero Public IP Access" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Managed Identities and Terraform
+
+<div id="video-jwASueLUzhI" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure VMs Access Storage Without Passwords | Managed Identity RBAC"
+    !!! info "Architectural Summary"
+        Shows how an Azure Virtual Machine provisioned with Azure Verified Modules authenticates via its System-Assigned Managed Identity (az login --identity) against the Azure Instance Metadata Service (IMDS) to access encrypted Blob Storage using RBAC without storing static keys or connection strings.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="jwASueLUzhI" data-video-url="https://www.youtube.com/embed/jwASueLUzhI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="How Azure VMs Access Storage Without Passwords | Managed Identity RBAC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Terraform and Azure Verified Modules AVM
+
+<div id="video-oBkA9k32ECQ" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace"
+    !!! info "Architectural Summary"
+        This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics Workspace prior to compute or networking resources. By leveraging AVM's native shared diagnostic parameters, downstream components such as Virtual Machines, Key Vaults, and Storage Accounts automatically inherit telemetry bindings without repetitive custom diagnostic code. In a 2026 Cloud Native landscape, this standardized observability-as-code approach ensures zero-day visibility, instant cross-system correlation, and automated compliance auditing from the exact moment infrastructure goes live.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="oBkA9k32ECQ" data-video-url="https://www.youtube.com/embed/oBkA9k32ECQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oBkA9k32ECQ/hqdefault.jpg" alt="How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## SRE and Observability
+
+??? note "🎬 Nubenetes SLAs and SLOs Observability (Playlist)"
+    !!! info "Architectural Summary"
+        Comprehensive engineering guide to Service Level Agreements (SLAs), Service Level Objectives (SLOs), Service Level Indicators (SLIs), Error Budgets, and tail latency (P99) observability. Covers why averages lie in distributed microservices, Linux CFS CPU quota throttling, PromQL percentile math, canary deployment SLO gates, tail-based distributed tracing, and enterprise observability platforms.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLBUzSeBwfM7M" title="Nubenetes SLAs and SLOs Observability (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+??? note "🎬 Nubenetes Datadog on OpenShift (Playlist)"
+    !!! info "Architectural Summary"
+        Deploying, tuning, and scaling the Datadog Agent and Operator on Red Hat OpenShift with Security Context Constraints (SCCs), edge log filtering, and FinOps ingestion cost control.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLR6nHneHUvqU" title="Nubenetes Datadog on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+??? note "🎬 Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)"
+    !!! info "Architectural Summary"
+        Comparative architecture, high-load stress testing, TCO modeling, and air-gapped monitoring strategies across 12 enterprise observability platforms.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcUy0RRCT9fg" title="Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Jenkins and GitOps
+
+??? note "🎬 Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)"
+    !!! info "Architectural Summary"
+        Declarative pull-based GitOps architectures, multi-cluster delivery with ArgoCD, and automated canary rollouts eliminating manual Jenkins UI Git Parameter dropdowns.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMiMCcgzkPpw" title="Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Enterprise Modernization and GitOps
+
+??? note "🎬 Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)"
+    !!! info "Architectural Summary"
+        Enterprise containerization, canary rollouts, Linux CFS CPU throttling tuning, and GitOps delivery pipelines for TIBCO BusinessWorks Container Edition (BWCE) on Kubernetes.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLRz_DgUi73hc" title="Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Keycloak and Enterprise IAM
+
+??? note "🎬 Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)"
+    !!! info "Architectural Summary"
+        Enterprise identity architecture, Red Hat Build of Keycloak (RHBK), OAuth 2.1, OIDC federation, and multi-region high-availability replication on OpenShift.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLUt4PJvFTysY" title="Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## SRE and Decision Architecture
+
+??? note "🎬 Nubenetes JevOps and System 1 Decision Models (Playlist)"
+    !!! info "Architectural Summary"
+        Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, and production deployment patterns on Kubernetes and OpenShift.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLWwVdOapXzDc" title="Nubenetes JevOps and System 1 Decision Models (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Jenkins CI CD Automation
+
+??? note "🎬 Nubenetes Jenkins Git Parameter Automation (Playlist)"
+    !!! info "Architectural Summary"
+        Enterprise immutable promotion, SCM tagging, release validation, and CI/CD pipelines using the Jenkins Git Parameter plugin and GitOps delivery patterns.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaqfcvWjZHso" title="Nubenetes Jenkins Git Parameter Automation (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Azure Storage Compliance and IaC
+
+??? note "🎬 Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist) [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Reference architecture and Infrastructure as Code (Terraform, Bicep, and Ansible) for immutable WORM storage on Azure Blob Storage (StorageV2) in the Spain Central (Madrid) region. Covers regulatory compliance with Article 30 of the Spanish Commercial Code (6-year legal retention), Anti-Fraud Law 11/2021, and VeriFactu Regulation (RD 1007/2023), achieving over 75% FinOps cost optimization via automated lifecycle tiering (Hot, Cool, Cold, Archive) and AEAT audit rehydration strategies. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc2WtEw1pojo" title="Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Zero-Trust IAM and OIDC
+
+??? note "🎬 Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)"
+    !!! info "Architectural Summary"
+        Architectural masterclasses, deep-dive podcasts, and technical walkthroughs on OAuth 2.0, OpenID Connect (OIDC), Microsoft Entra ID App Registrations, On-Behalf-Of (OBO) token exchange, Workload Identity Federation, and secretless zero-trust governance on Microsoft Azure with Terraform.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcCUAwooFb6s" title="Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Azure Private Link Terraform
+
+<div id="video-xf5UNTUjYjY" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Private Endpoints Lock Down Data | Private PaaS Security"
+    !!! info "Architectural Summary"
+        This video illustrates how Azure Private Endpoints secure cloud PaaS services like Azure Storage and Key Vault by projecting them directly into virtual network subnets using dedicated RFC 1918 private IP addresses. By integrating Private DNS Zones and eliminating public internet egress, this architecture ensures all sensitive data traffic remains locked within the internal cloud backbone. In a 2026 Cloud Native context, automating this zero-trust network isolation via Terraform and Azure Verified Modules (AVM) is critical for enforcing strict data perimeter compliance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="xf5UNTUjYjY" data-video-url="https://www.youtube.com/embed/xf5UNTUjYjY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xf5UNTUjYjY/hqdefault.jpg" alt="How Azure Private Endpoints Lock Down Data | Private PaaS Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

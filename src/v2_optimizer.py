@@ -1732,11 +1732,12 @@ class V2VisionEngine:
                 with open(index_path, "r", encoding="utf-8") as f:
                     idx_content = f.read()
                 start_marker = "## Trending Now\n\n"
-                end_marker = (
-                    "\n## The DevOps Big Picture: From ls to kubectl"
-                    if "\n## The DevOps Big Picture: From ls to kubectl" in idx_content
-                    else "\n## The Cloud Native Universe We Track"
-                )
+                if "\n<!-- VIDEO_SPOTLIGHT_START -->" in idx_content:
+                    end_marker = "\n<!-- VIDEO_SPOTLIGHT_START -->"
+                elif "\n## The DevOps Big Picture: From ls to kubectl" in idx_content:
+                    end_marker = "\n## The DevOps Big Picture: From ls to kubectl"
+                else:
+                    end_marker = "\n## The Cloud Native Universe We Track"
                 if start_marker in idx_content and end_marker in idx_content:
                     before, rest = idx_content.split(start_marker, 1)
                     _, after = rest.split(end_marker, 1)
@@ -1994,6 +1995,9 @@ class V2VisionEngine:
 
     async def _write_premium_files(self, data: Dict[str, Dict], mosaic_html: str, videos_html: str):
         pulse_md = self._build_trending_now_md()
+        from src.v2_video_portal import build_video_spotlight_md
+        video_spotlight_md = build_video_spotlight_md(self.inventory)
+        video_spotlight_section = f"{video_spotlight_md}\n\n" if video_spotlight_md else ""
         
         # Calculate honest trust & coverage metrics for the index
         total_v1 = len([u for u, m in self.inventory.items() if not u.startswith("INTRO:") and isinstance(m, dict)])
@@ -2169,6 +2173,7 @@ class V2VisionEngine:
             # signature YouTube mosaic (which now closes the page as a brand showcase).
             "## Trending Now\n\n"
             f"{pulse_md}\n\n"
+            f"{video_spotlight_section}"
             f"{build_devops_big_picture_section(heading_level='##', include_anchor_note=True)}"
             f"{build_ai_big_picture_section(heading_level='##', include_anchor_note=True)}"
             "## The Cloud Native Universe We Track\n\n"

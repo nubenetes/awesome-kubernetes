@@ -5,7 +5,28 @@
 
 Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated high-density videos with architectural summaries.
 
+## Tech Career and Industry
+
+<div id="video-Duvy6xS8R0k" class="v2-video-anchor"></div>
+
+??? note "🎬 El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Duvy6xS8R0k" data-video-url="https://www.youtube.com/embed/Duvy6xS8R0k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Duvy6xS8R0k/hqdefault.jpg" alt="El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Kubernetes
+
+<div id="video-BE77h7dmoQU" class="v2-video-anchor"></div>
 
 ??? note "🎬 Kubernetes: The Documentary [PART 1]"
     !!! info "Architectural Summary"
@@ -22,6 +43,8 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
+<div id="video-318elIq37PE" class="v2-video-anchor"></div>
+
 ??? note "🎬 Kubernetes: The Documentary [PART 2]"
     !!! info "Architectural Summary"
         This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker Swarm and Mesos. For a 2026 Cloud Native context, it underscores the enduring value of design principles like declarative APIs, reconciliation control loops, and pluggable interfaces (CNI, CRI, CSI) that define modern platform engineering. Understanding these foundational decisions allows architects to better design scalable, vendor-neutral control planes for complex multi-cloud environments.
@@ -37,65 +60,7 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
-??? note "🎬 Kubernetes New Contributor Orientation"
-    !!! info "Architectural Summary"
-        This onboarding session details the essential governance, codebase organization, and automated release mechanics of the Kubernetes project, guiding new engineers through Special Interest Groups (SIGs) and the Prow-based ChatOps CI/CD workflow. It delivers a structured pathway for landing code and documentation contributions, establishing the foundational open-source engineering practices required to maintain and scale modern cloud-native infrastructure.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="36aGHlsxlow" data-video-url="https://www.youtube.com/embed/36aGHlsxlow" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/36aGHlsxlow/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kubernetes New Contributor Orientation"
-    !!! info "Architectural Summary"
-        This orientation provides a comprehensive guide to navigating the Kubernetes contributor ecosystem, detailing the organizational structure of Special Interest Groups (SIGs), community workflows, and the automation tools like Prow and Tide that govern the PR lifecycle. Understanding these foundational processes is essential for platform architects and engineers aiming to successfully upstream patches, custom controllers, or performance optimizations to the core Kubernetes codebase in 2026.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="3B41u33BS2E" data-video-url="https://www.youtube.com/embed/3B41u33BS2E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/3B41u33BS2E/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kubernetes New Contributor Orientation"
-    !!! info "Architectural Summary"
-        This orientation session provides an essential entry point for developers looking to contribute to the Kubernetes ecosystem, detailing the organizational dynamics of Special Interest Groups (SIGs) and the architectural workflow of the project. It covers the technical mechanics of the Kubernetes contribution pipeline, including Git workflows, Prow-based automated testing, and the lifecycle of Kubernetes Enhancement Proposals (KEPs) to ensure high-quality, scalable code contributions.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="B_8vYxurU4k" data-video-url="https://www.youtube.com/embed/B_8vYxurU4k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/B_8vYxurU4k/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kubernetes New Contributor Orientation for 2026-02-17"
-    !!! info "Architectural Summary"
-        This orientation session provides an architectural overview of the Kubernetes upstream community, detailing the organizational hierarchy of Special Interest Groups (SIGs) and Working Groups. It guides new contributors through the technical contribution pipeline, highlighting Git workflows, Prow-based automation for PR testing and labeling, and the governance frameworks that sustain the core platform. Understanding these mechanisms is crucial for cloud-native engineers aiming to effectively drive features and maintenance within the ecosystem's foundational orchestrator.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="F3al0HP0MNo" data-video-url="https://www.youtube.com/embed/F3al0HP0MNo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/F3al0HP0MNo/hqdefault.jpg" alt="Kubernetes New Contributor Orientation for 2026-02-17" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
+<div id="video-Frje5KfNrxE" class="v2-video-anchor"></div>
 
 ??? note "🎬 Kubernetes New Contributor Orientation"
     !!! info "Architectural Summary"
@@ -112,14 +77,16 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
+<div id="video-B_8vYxurU4k" class="v2-video-anchor"></div>
+
 ??? note "🎬 Kubernetes New Contributor Orientation"
     !!! info "Architectural Summary"
-        This orientation outlines the governance, SIG (Special Interest Group) structure, and contribution pipelines crucial for participating in the development of the Kubernetes ecosystem. It details the technical workflow of submitting contributions, including navigating the repository layout, adhering to OWNERS files guidelines, and leveraging Prow-based automated testing. Mastering these processes empowers cloud native architects in 2026 to successfully upstream optimizations, maintain enterprise forks, and directly influence upstream API standards.
+        This orientation session provides an essential entry point for developers looking to contribute to the Kubernetes ecosystem, detailing the organizational dynamics of Special Interest Groups (SIGs) and the architectural workflow of the project. It covers the technical mechanics of the Kubernetes contribution pipeline, including Git workflows, Prow-based automated testing, and the lifecycle of Kubernetes Enhancement Proposals (KEPs) to ensure high-quality, scalable code contributions.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="J7R-T9Y1x3Y" data-video-url="https://www.youtube.com/embed/J7R-T9Y1x3Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/J7R-T9Y1x3Y/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="B_8vYxurU4k" data-video-url="https://www.youtube.com/embed/B_8vYxurU4k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/B_8vYxurU4k/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -127,35 +94,7 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
-??? note "🎬 Kubernetes New Contributor Orientation"
-    !!! info "Architectural Summary"
-        This orientation session provides a comprehensive guide for aspiring Kubernetes contributors, detailing the community's organizational structure across Special Interest Groups (SIGs) and Working Groups. It covers essential technical workflows, including GitHub PR submission pipelines, Prow-based automation testing, and the critical role of OWNERS files in codebase governance, establishing a clear pathway for developers to participate in cloud-native open-source development.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="V3Sq0Fgy3ds" data-video-url="https://www.youtube.com/embed/V3Sq0Fgy3ds" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/V3Sq0Fgy3ds/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Kubernetes New Contributor Orientation"
-    !!! info "Architectural Summary"
-        This session details the technical governance, repository structure, and automated testing workflows required for contributing to the Kubernetes ecosystem. It covers the SIG (Special Interest Group) organizational framework, the Prow-driven automation pipeline for pull requests, and the mechanics of OWNERS files, enabling contributors to effectively navigate the code review and release processes critical to maintaining cloud-native infrastructure.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="XAOqUU5Xh1c" data-video-url="https://www.youtube.com/embed/XAOqUU5Xh1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/XAOqUU5Xh1c/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
+<div id="video-gkcZEXqkmZM" class="v2-video-anchor"></div>
 
 ??? note "🎬 Kubernetes New Contributor Orientation for 2026-03-17"
     !!! info "Architectural Summary"
@@ -172,6 +111,76 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
+<div id="video-F3al0HP0MNo" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation for 2026-02-17"
+    !!! info "Architectural Summary"
+        This orientation session provides an architectural overview of the Kubernetes upstream community, detailing the organizational hierarchy of Special Interest Groups (SIGs) and Working Groups. It guides new contributors through the technical contribution pipeline, highlighting Git workflows, Prow-based automation for PR testing and labeling, and the governance frameworks that sustain the core platform. Understanding these mechanisms is crucial for cloud-native engineers aiming to effectively drive features and maintenance within the ecosystem's foundational orchestrator.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="F3al0HP0MNo" data-video-url="https://www.youtube.com/embed/F3al0HP0MNo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/F3al0HP0MNo/hqdefault.jpg" alt="Kubernetes New Contributor Orientation for 2026-02-17" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-J7R-T9Y1x3Y" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation"
+    !!! info "Architectural Summary"
+        This orientation outlines the governance, SIG (Special Interest Group) structure, and contribution pipelines crucial for participating in the development of the Kubernetes ecosystem. It details the technical workflow of submitting contributions, including navigating the repository layout, adhering to OWNERS files guidelines, and leveraging Prow-based automated testing. Mastering these processes empowers cloud native architects in 2026 to successfully upstream optimizations, maintain enterprise forks, and directly influence upstream API standards.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="J7R-T9Y1x3Y" data-video-url="https://www.youtube.com/embed/J7R-T9Y1x3Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/J7R-T9Y1x3Y/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-XAOqUU5Xh1c" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation"
+    !!! info "Architectural Summary"
+        This session details the technical governance, repository structure, and automated testing workflows required for contributing to the Kubernetes ecosystem. It covers the SIG (Special Interest Group) organizational framework, the Prow-driven automation pipeline for pull requests, and the mechanics of OWNERS files, enabling contributors to effectively navigate the code review and release processes critical to maintaining cloud-native infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="XAOqUU5Xh1c" data-video-url="https://www.youtube.com/embed/XAOqUU5Xh1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/XAOqUU5Xh1c/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-36aGHlsxlow" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation"
+    !!! info "Architectural Summary"
+        This onboarding session details the essential governance, codebase organization, and automated release mechanics of the Kubernetes project, guiding new engineers through Special Interest Groups (SIGs) and the Prow-based ChatOps CI/CD workflow. It delivers a structured pathway for landing code and documentation contributions, establishing the foundational open-source engineering practices required to maintain and scale modern cloud-native infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="36aGHlsxlow" data-video-url="https://www.youtube.com/embed/36aGHlsxlow" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/36aGHlsxlow/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-l2HpdgRFtN0" class="v2-video-anchor"></div>
+
 ??? note "🎬 Kubernetes New Contributor Orientation"
     !!! info "Architectural Summary"
         This onboarding session guides developers through the foundational governance, structure, and technical workflows required to contribute to the Kubernetes ecosystem. It details the organizational architecture of Special Interest Groups (SIGs) and demystifies the GitHub-based development flow, highlighting automated CI/CD tooling like Prow for PR testing and triage. It provides a strategic entry point for engineers looking to influence and maintain core cloud-native orchestration systems.
@@ -180,6 +189,40 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     <div class="video-lazy-container" data-video-id="l2HpdgRFtN0" data-video-url="https://www.youtube.com/embed/l2HpdgRFtN0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/l2HpdgRFtN0/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-3B41u33BS2E" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation"
+    !!! info "Architectural Summary"
+        This orientation provides a comprehensive guide to navigating the Kubernetes contributor ecosystem, detailing the organizational structure of Special Interest Groups (SIGs), community workflows, and the automation tools like Prow and Tide that govern the PR lifecycle. Understanding these foundational processes is essential for platform architects and engineers aiming to successfully upstream patches, custom controllers, or performance optimizations to the core Kubernetes codebase in 2026.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="3B41u33BS2E" data-video-url="https://www.youtube.com/embed/3B41u33BS2E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/3B41u33BS2E/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-V3Sq0Fgy3ds" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes New Contributor Orientation"
+    !!! info "Architectural Summary"
+        This orientation session provides a comprehensive guide for aspiring Kubernetes contributors, detailing the community's organizational structure across Special Interest Groups (SIGs) and Working Groups. It covers essential technical workflows, including GitHub PR submission pipelines, Prow-based automation testing, and the critical role of OWNERS files in codebase governance, establishing a clear pathway for developers to participate in cloud-native open-source development.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="V3Sq0Fgy3ds" data-video-url="https://www.youtube.com/embed/V3Sq0Fgy3ds" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/V3Sq0Fgy3ds/hqdefault.jpg" alt="Kubernetes New Contributor Orientation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -219,19 +262,9 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
-## Engineering Leadership and Global Teams
-
-??? note "🎬 Nubenetes Employer of Record (EOR) and Native Teams (Playlist)"
-    !!! info "Architectural Summary"
-        Global remote employment, Employer of Record (EOR) architectures, Native Teams guides, payroll compliance, and international engineering hiring without freelance bureaucracy.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLY9afYE9hx70" title="Nubenetes Employer of Record (EOR) and Native Teams (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
 ## CSS Web Platform
+
+<div id="video-Nha_7ErdGTI" class="v2-video-anchor"></div>
 
 ??? note "🎬 How CSS Anchor Positioning Replaces JavaScript [Short]"
     !!! info "Architectural Summary"
@@ -248,7 +281,21 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
+## Engineering Leadership and Global Teams
+
+??? note "🎬 Nubenetes Employer of Record (EOR) and Native Teams (Playlist)"
+    !!! info "Architectural Summary"
+        Global remote employment, Employer of Record (EOR) architectures, Native Teams guides, payroll compliance, and international engineering hiring without freelance bureaucracy.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLY9afYE9hx70" title="Nubenetes Employer of Record (EOR) and Native Teams (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
 ## Spring Framework
+
+<div id="video-0Gb1z-2SjHY" class="v2-video-anchor"></div>
 
 ??? note "🎬 How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary"
     !!! info "Architectural Summary"

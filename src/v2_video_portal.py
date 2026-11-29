@@ -1,9 +1,13 @@
 import yaml
 import os
 import re
+from datetime import datetime
+from src.logger import log_event
 
 INVENTORY_PATH = "data/inventory.yaml"
 VIDEOS_DIR = "v2-docs/videos"
+VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
+VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
 
 PLAYLIST_DATES = {
     "PLTnJqweOdjPU": "Nov 2026",
@@ -180,6 +184,246 @@ def get_target_file(category, technology):
     else:
         return "cloud-native.md", "Cloud Native Core"
 
+
+def clean_header(text):
+    t = re.sub(r'^\d+\.\s*', '', str(text or ""))
+    t = t.replace("&", "and")
+    t = re.sub(r'[^a-zA-Z0-9\s-]', ' ', t)
+    t = re.sub(r'\s+', ' ', t)
+    return t.strip()
+
+
+def get_slug(text):
+    t = clean_header(text).lower()
+    t = re.sub(r'[^a-z0-9\s-]', '', t)
+    t = re.sub(r'[\s-]+', '-', t)
+    return t.strip('-')
+
+
+def is_spanish(title, summary, language=""):
+    if str(language or "").strip().lower() == "spanish":
+        return True
+    if "[SPANISH CONTENT]" in str(summary or "") or "[SPANISH CONTENT]" in str(title or ""):
+        return True
+    if str(title or "").strip().startswith("¿"):
+        return True
+    return False
+
+
+def _parse_year_int(val) -> int:
+    s = str(val or "").strip()
+    return int(s) if s.isdigit() else 0
+
+
+def _parse_discovered_ts(val) -> float:
+    s = str(val or "").strip()
+    if not s:
+        return 0.0
+    try:
+        return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return 0.0
+
+
+def _sanitize_link_title(title: str) -> str:
+    t = re.sub(r'\[SPANISH CONTENT\]', '', str(title or ""), flags=re.I)
+    t = t.replace("[", "(").replace("]", ")")
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t or "Curated Video"
+
+
+def _shorten_spotlight_label(entry: dict) -> str:
+    explicit = str(entry.get("spotlight_label") or "").strip()
+    if explicit:
+        return explicit.replace('"', "'")
+    t = re.sub(r'^[⭐🌟🎬\s]+', '', str(entry.get("title") or "")).strip()
+    t = re.sub(r'\[SPANISH CONTENT\]', '', t, flags=re.I).strip()
+    t = re.sub(r'\s*\(\d{1,2}:\d{2}\)\s*$', '', t).strip()
+    if " | " in t:
+        t = t.split(" | ", 1)[0].strip()
+    if t.startswith("Nubenetes ") and len(t) > 46:
+        t = t[len("Nubenetes "):].strip()
+    if len(t) > 44:
+        cut = t[:43].rsplit(" ", 1)[0]
+        t = (cut if len(cut) >= 24 else t[:43]).rstrip(":,- ") + "…"
+    return t.replace('"', "'")
+
+
+def _one_line_takeaway(summary: str, max_len: int = 175) -> str:
+    s = re.sub(r'\[SPANISH CONTENT\]', '', str(summary or ""), flags=re.I)
+    s = re.sub(r'^\s*(Curator Insight|Live Grounding)\s*:\s*', '', s, flags=re.I)
+    s = re.sub(r'\s+', ' ', s).strip()
+    if not s:
+        return ""
+    first_sentence = re.split(r'(?<=[.!?])\s+', s, maxsplit=1)[0].strip()
+    if len(first_sentence) <= max_len:
+        return first_sentence
+    cut = first_sentence[: max_len - 1].rsplit(" ", 1)[0]
+    return (cut if len(cut) >= 60 else first_sentence[: max_len - 1]).rstrip(",;:- ") + "…"
+
+
+def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
+    """
+    Build a deterministic, zero-AI-token foldable Video Spotlight block for v2-docs/index.md.
+    Uses links only (zero iframes/thumbnails) so the V2 homepage remains lightweight, while
+    surfacing top highlighted titles directly in the folded admonition summary bar.
+    """
+    if not isinstance(inventory, dict):
+        return ""
+
+    raw_videos = []
+    for url, entry in inventory.items():
+        if not isinstance(entry, dict) or not entry.get("is_featured_video"):
+            continue
+        if str(entry.get("status") or "online").lower() == "dead":
+            continue
+        raw_videos.append((url, entry))
+
+    if not raw_videos:
+        return ""
+
+    total_videos = len(raw_videos)
+    pinned = [
+        (u, e) for u, e in raw_videos if bool(e.get("highlight_on_index"))
+    ]
+    unpinned = [
+        (u, e) for u, e in raw_videos if not bool(e.get("highlight_on_index"))
+    ]
+
+    pinned.sort(
+        key=lambda item: (
+            item[1].get("video_order", 999),
+            -_parse_discovered_ts(item[1].get("discovered_at")),
+            -_parse_year_int(item[1].get("year")),
+            -(item[1].get("stars") or 0),
+            item[0],
+        )
+    )
+    unpinned.sort(
+        key=lambda item: (
+            -_parse_discovered_ts(item[1].get("discovered_at")),
+            -_parse_year_int(item[1].get("year")),
+            -(item[1].get("stars") or 0),
+            item[1].get("video_order", 999),
+            item[0],
+        )
+    )
+
+    selected = []
+    seen_video_ids = set()
+    seen_subtopics = set()
+    unpinned_per_track = {}
+
+    for url, entry in pinned:
+        if len(selected) >= max_items:
+            break
+        vid = extract_youtube_id(to_embed_url(url)) or url
+        if vid in seen_video_ids:
+            continue
+        filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+        clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+        seen_video_ids.add(vid)
+        seen_subtopics.add((filename, clean_tech))
+        selected.append((url, entry, True))
+
+    for url, entry in unpinned:
+        if len(selected) >= max_items:
+            break
+        vid = extract_youtube_id(to_embed_url(url)) or url
+        if vid in seen_video_ids:
+            continue
+        filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+        clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+        subtopic_key = (filename, clean_tech)
+        if subtopic_key in seen_subtopics:
+            continue
+        if unpinned_per_track.get(filename, 0) >= 2:
+            continue
+        seen_video_ids.add(vid)
+        seen_subtopics.add(subtopic_key)
+        unpinned_per_track[filename] = unpinned_per_track.get(filename, 0) + 1
+        selected.append((url, entry, False))
+
+    if not selected:
+        return ""
+
+    preview_labels = [_shorten_spotlight_label(e) for _, e, _ in selected[:2]]
+    preview_str = " · ".join(lbl for lbl in preview_labels if lbl)
+    remaining = max(len(selected) - len(preview_labels), 0)
+    more_suffix = f" (+{remaining} recent talks)" if remaining > 0 else ""
+    header_title = (
+        f"🎥 Featured and Recent Videos — {preview_str}{more_suffix}"
+        if preview_str
+        else "🎥 Featured and Recent Videos"
+    )
+
+    lines = [
+        VIDEO_SPOTLIGHT_START,
+        "",
+        f'??? tip "{header_title}"',
+    ]
+
+    for url, entry, is_pinned in selected:
+        embed_url = to_embed_url(url)
+        video_id = extract_youtube_id(embed_url)
+        filename, theme_title = get_target_file(
+            entry.get("category", "General"),
+            entry.get("technology", "Cloud Native"),
+        )
+        hub_slug = filename[:-3] if filename.endswith(".md") else filename
+        clean_tech = clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native"
+        if video_id:
+            hub_href = f"/videos/{hub_slug}/#video-{video_id}"
+            watch_href = f"https://www.youtube.com/watch?v={video_id}"
+        else:
+            hub_href = f"/videos/{hub_slug}/#{get_slug(clean_tech)}"
+            watch_href = url
+
+        safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+        raw_summary = entry.get("ai_summary") or entry.get("description") or ""
+        is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
+        year = str(entry.get("year") or "").strip()
+        year_part = f" · {year}" if year and year != "N/A" else ""
+        lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
+        lead_icon = "📌 " if is_pinned else "🆕 "
+        takeaway = _one_line_takeaway(raw_summary)
+        takeaway_part = f" — {takeaway}" if takeaway else ""
+
+        lines.append(
+            f"    - {lead_icon}**[{safe_title}]({hub_href})** (`{theme_title}`{year_part}){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+        )
+
+    lines.append("")
+    lines.append(
+        f"    🎬 [**Explore all {total_videos} curated architectural talks in the Agentic Video Hub →**](/videos/)"
+    )
+    lines.append("")
+    lines.append(VIDEO_SPOTLIGHT_END)
+    return "\n".join(lines)
+
+
+def refresh_index_video_spotlight(inventory: dict, index_path: str = "v2-docs/index.md") -> bool:
+    if not os.path.exists(index_path):
+        return False
+    spotlight_md = build_video_spotlight_md(inventory)
+    if not spotlight_md:
+        return False
+    try:
+        with open(index_path, "r", encoding="utf-8") as f:
+            content = f.read()
+        if VIDEO_SPOTLIGHT_START in content and VIDEO_SPOTLIGHT_END in content:
+            before, rest = content.split(VIDEO_SPOTLIGHT_START, 1)
+            _, after = rest.split(VIDEO_SPOTLIGHT_END, 1)
+            updated = f"{before}{spotlight_md}{after}"
+            if updated != content:
+                with open(index_path, "w", encoding="utf-8") as f:
+                    f.write(updated)
+            return True
+    except Exception as e:
+        log_event(f"[WARN] refresh video spotlight in {index_path}: {str(e)[:100]}")
+    return False
+
+
 def generate_v2_videos():
     from src.inventory_manager import load_inventory
     inventory = load_inventory()
@@ -189,12 +433,17 @@ def generate_v2_videos():
         if entry.get("is_featured_video"):
             featured_videos.append({
                 "url": to_embed_url(url),
+                "raw_url": url,
                 "title": entry.get("title", "YouTube Video"),
                 "category": entry.get("category", "General"),
                 "technology": entry.get("technology", "Cloud Native"),
                 "summary": entry.get("ai_summary", entry.get("description", "")),
                 "video_order": entry.get("video_order", 999),
-                "year": entry.get("year", "N/A")
+                "year": entry.get("year", "N/A"),
+                "highlight_on_index": bool(entry.get("highlight_on_index")),
+                "discovered_at": entry.get("discovered_at", ""),
+                "stars": entry.get("stars") or 0,
+                "language": entry.get("language", ""),
             })
 
     if not featured_videos:
@@ -209,27 +458,6 @@ def generate_v2_videos():
 
     os.makedirs(VIDEOS_DIR, exist_ok=True)
 
-    # Helper functions
-    def clean_header(text):
-        t = re.sub(r'^\d+\.\s*', '', text)
-        t = t.replace("&", "and")
-        t = re.sub(r'[^a-zA-Z0-9\s-]', ' ', t)
-        t = re.sub(r'\s+', ' ', t)
-        return t.strip()
-
-    def get_slug(text):
-        t = clean_header(text).lower()
-        t = re.sub(r'[^a-z0-9\s-]', '', t)
-        t = re.sub(r'[\s-]+', '-', t)
-        return t.strip('-')
-
-    def is_spanish(title, summary):
-        if "[SPANISH CONTENT]" in summary or "[SPANISH CONTENT]" in title:
-            return True
-        if title.strip().startswith("¿"):
-            return True
-        return False
-
     # Group videos by target file
     themed_videos = {}
     for v in featured_videos:
@@ -242,7 +470,16 @@ def generate_v2_videos():
     for filename, theme_info in themed_videos.items():
         theme_title = theme_info["title"]
         videos = theme_info["videos"]
-        videos.sort(key=lambda x: x.get("video_order", 999))
+        videos.sort(
+            key=lambda x: (
+                0 if x.get("highlight_on_index") else 1,
+                x.get("video_order", 999),
+                -_parse_year_int(x.get("year")),
+                -_parse_discovered_ts(x.get("discovered_at")),
+                -(x.get("stars") or 0),
+                x.get("url", ""),
+            )
+        )
 
         content = [
             f"# 🎥 {theme_title}",
@@ -281,8 +518,13 @@ def generate_v2_videos():
                     lines_sum.append(line)
                 summary = "\n".join(lines_sum)
                 indented_summary = summary.replace("\n", "\n        ")
-                is_sp = is_spanish(v['title'], summary)
+                is_sp = is_spanish(v['title'], summary, v.get("language", ""))
                 lang_suffix = " [SPANISH CONTENT]" if is_sp else ""
+                video_id = extract_youtube_id(v["url"])
+
+                if video_id:
+                    content.append(f'<div id="video-{video_id}" class="v2-video-anchor"></div>')
+                    content.append("")
 
                 content.append(f"??? note \"🎬 {v['title']}{lang_suffix}\"")
                 content.append(f"    !!! info \"Architectural Summary\"")
@@ -290,7 +532,6 @@ def generate_v2_videos():
                 content.append("")
                 content.append('    <center markdown="1">')
                 content.append('')
-                video_id = extract_youtube_id(v["url"])
                 if video_id:
                     content.append(f'    <div class="video-lazy-container" data-video-id="{video_id}" data-video-url="{v["url"]}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
                     content.append(f'      <img src="https://img.youtube.com/vi/{video_id}/hqdefault.jpg" alt="{v["title"]}" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">')
@@ -521,6 +762,7 @@ def generate_v2_videos():
 
     # Update MkDocs Nav
     update_mkdocs_nav()
+    refresh_index_video_spotlight(inventory)
 
 def update_mkdocs_nav():
     mkdocs_path = "v2-mkdocs.yml"

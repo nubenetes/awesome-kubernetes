@@ -138,7 +138,7 @@ jobs:
         run: |
           git config --global user.name "Nubenetes Bot"
           git config --global user.email "bot@nubenetes.com"
-          git add data/inventory.yaml data/inventory.sql src/memory/ v2-docs/videos/
+          git add data/inventory.yaml data/inventory.sql src/memory/ v2-docs/videos/ v2-docs/index.md
           if git diff --staged --quiet; then
             echo "No automated changes to commit."
           else
