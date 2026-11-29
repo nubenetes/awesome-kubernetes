@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.17.1]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.1) - 2026-11-29
+
+### Changed
+- **DevOps ↔ AI Big Picture Kubernetes Platform Convergence (`src/ai_big_picture_generator.py`, `src/devops_big_picture_generator.py`, `docs/images/ai-big-picture.svg`, `tests/test_ai_big_picture.py`)**:
+  - Upgraded Ring 4 of *The AI Engineering Big Picture* to **`AI & K8s Platform`** (`Gateway API & AI Routing`, `K8s AI Platforms (RHOAI / KAITO)`, `Cloud AI Foundries`, `vLLM, llm-d & KServe`, `GPU Scheduling (DRA / Kueue)`, `Agent IAM & Zero-Trust RBAC`) so its six sectors directly mirror *The DevOps Big Picture* Ring 4 (`Platform Layer`).
+  - Added bidirectional architectural cross-links between *The DevOps Big Picture* and *The AI Engineering Big Picture* on `v2-docs/index.md` and across the AI hubs (`v2-docs/ai-agents-mcp.md`, `v2-docs/ai.md`, `v2-docs/ai-engineering.md`), deep-linking `kubernetes.md` and `ocp5.md`.
+
+### Fixed
+- **V2 AI Curator `NoneType` Description Guard (`src/v2_optimizer.py`, `tests/test_pipeline_invariants.py`, [PR #659](https://github.com/nubenetes/awesome-kubernetes/pull/659))**:
+  - Normalized `description` and `ai_summary` with `str(... or "")` in `_evaluate_and_score_resources` so inventory entries with explicit `null`/`None` descriptions never raise `TypeError` during `03.2. V2 AI Curator` runs.
+
 ## [[2.17.0]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.0) - 2026-11-29
 
 ### Added

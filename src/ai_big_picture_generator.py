@@ -80,24 +80,24 @@ LAYERS: list[dict[str, Any]] = [
     },
     {
         "id": "enterprise_ai",
-        "name": "Enterprise AI",
-        "quote": ["\u201cI shipped one copilot.", "Now I\u2019m tuning", "KV cache.\u201d"],
+        "name": "AI & K8s Platform",
+        "quote": ["\u201cI shipped one copilot.", "Now I\u2019m tuning", "KV cache on K8s.\u201d"],
         "cx": 495.0,
         "r": 411.0,
         "fill": "#DFECFA",
         "stroke": "#659AD2",
         "divider": "#93BAE3",
         "pill_bg": "#1B4F8C",
-        "pill_w": 138.0,
+        "pill_w": 158.0,
         "pill_h": 34.0,
         "pill_cx": 815.0,
         "sectors": [
-            {"lines": ["AI Gateways", "& Routing"], "angle_start": -118.0, "angle_end": -82.0},
-            {"lines": ["vLLM, llm-d", "& KServe"], "angle_start": -82.0, "angle_end": -48.0},
+            {"lines": ["Gateway API", "& AI Routing"], "angle_start": -118.0, "angle_end": -82.0},
+            {"lines": ["K8s AI Platforms", "(RHOAI / KAITO)"], "angle_start": -82.0, "angle_end": -48.0},
             {"lines": ["Cloud AI", "Foundries"], "angle_start": -48.0, "angle_end": -15.0},
-            {"lines": ["GPU Scheduling", "(DRA / Kueue)"], "angle_start": 22.0, "angle_end": 55.0},
-            {"lines": ["Agent IAM", "& Doc RBAC"], "angle_start": 55.0, "angle_end": 88.0},
-            {"lines": ["Sovereign &", "Hybrid K8s"], "angle_start": 88.0, "angle_end": 120.0},
+            {"lines": ["vLLM, llm-d", "& KServe"], "angle_start": 22.0, "angle_end": 55.0},
+            {"lines": ["GPU Scheduling", "(DRA / Kueue)"], "angle_start": 55.0, "angle_end": 88.0},
+            {"lines": ["Agent IAM &", "Zero-Trust RBAC"], "angle_start": 88.0, "angle_end": 120.0},
         ],
     },
     {
@@ -173,8 +173,8 @@ def render_ai_big_picture_svg() -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CANVAS_WIDTH} {CANVAS_HEIGHT}" width="100%" '
         f'role="img" aria-labelledby="ai-bp-title ai-bp-desc">',
         '  <title id="ai-bp-title">From Prompts to MCP Agents: The AI Engineering Big Picture</title>',
-        '  <desc id="ai-bp-desc">Five concentric layers of the Enterprise AI, RAG, and Agentic Stack: '
-        'LLM Core, RAG and Memory, AI and MCP Agents, Enterprise AI, and LLMOps and Evals.</desc>',
+        '  <desc id="ai-bp-desc">Five concentric layers of the Enterprise AI, Kubernetes, RAG, and Agentic Stack: '
+        'LLM Core, RAG and Memory, AI and MCP Agents, AI and K8s Platform, and LLMOps and Evals.</desc>',
         "  <defs>",
         "    <style>",
         '      .font-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }',
@@ -192,7 +192,7 @@ def render_ai_big_picture_svg() -> str:
         f'  <text x="{CANVAS_WIDTH / 2:.1f}" y="94" text-anchor="middle" class="font-sans" font-size="42" '
         f'font-weight="800" fill="#0F172A">The AI Engineering Big Picture</text>',
         f'  <text x="{CANVAS_WIDTH / 2:.1f}" y="124" text-anchor="middle" class="font-sans" font-size="14.5" '
-        f'font-weight="500" fill="#334155">Enterprise AI, RAG &amp; Agentic Stack: every production layer builds on the one before it</text>',
+        f'font-weight="500" fill="#334155">Enterprise AI, Kubernetes &amp; MCP Agentic Stack: every production layer builds on the one before it</text>',
     ]
 
     # 1. Draw concentric circle fills & borders from outermost to innermost
@@ -340,7 +340,7 @@ def render_ai_big_picture_svg() -> str:
     lines.append(
         f'  <text x="{CANVAS_WIDTH / 2:.1f}" y="{CANVAS_HEIGHT - 18}" text-anchor="middle" '
         f'class="font-sans" font-size="11.5" font-weight="600" fill="#475569">'
-        f'Nubenetes V2 · Enterprise AI, RAG &amp; MCP Agentic Architecture Stack</text>'
+        f'Nubenetes V2 · Enterprise AI, Kubernetes &amp; MCP Agentic Architecture Stack</text>'
     )
 
     lines.append("</svg>")
@@ -350,6 +350,11 @@ def render_ai_big_picture_svg() -> str:
 def build_ai_big_picture_section(*, heading_level: str = "##", include_anchor_note: bool = False) -> str:
     """Return the Markdown/HTML section embedding the AI Big Picture SVG and 5-layer breakdown."""
     sub_heading = "#" * min(len(heading_level) + 1, 6)
+    devops_ref = (
+        "[The DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)"
+        if include_anchor_note
+        else "[The DevOps Big Picture](devops.md)"
+    )
     anchor_hint = ""
     if include_anchor_note:
         anchor_hint = (
@@ -360,9 +365,9 @@ def build_ai_big_picture_section(*, heading_level: str = "##", include_anchor_no
         )
     return (
         f"{heading_level} The AI Engineering Big Picture: From Prompts to MCP Agents\n\n"
-        '!!! info "Enterprise AI, RAG and Agentic Production Stack"\n'
-        "    Every AI Engineering journey starts with a single `prompt` — and before you know it, you are orchestrating stateful `MCP` and `A2A` agent fleets with hybrid RAG, GPU KV-caches, and evaluation gates in production. "
-        "Most teams rush straight into autonomous agents without hardening grounding, identity, or observability underneath, yet in production **every layer builds on the one before it**."
+        '!!! info "Enterprise AI, Kubernetes and Agentic Production Stack"\n'
+        "    Every AI Engineering journey starts with a single `prompt` — and before you know it, you are orchestrating stateful `MCP` and `A2A` agent fleets with hybrid RAG, Kubernetes GPU KV-caches, and evaluation gates in production. "
+        f"Where {devops_ref} builds the Cloud-Native runtime from `Linux` to `Kubernetes` and `Day 2 Operations`, this stack shows how **AI Engineering converges onto that exact same Kubernetes platform and SRE foundation at Rings 4 and 5**."
         f"{anchor_hint}\n\n"
         '<div class="devops-stack-showcase" markdown="1">\n'
         '  <div class="devops-stack-visual" markdown="1">\n\n'
@@ -371,16 +376,16 @@ def build_ai_big_picture_section(*, heading_level: str = "##", include_anchor_no
         '(images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }\n\n'
         "  </div>\n"
         '  <div class="devops-stack-toolbar" markdown="1">\n\n'
-        '<span class="devops-stack-badge">Enterprise AI · RAG · MCP Agents · 5 Production Layers</span>\n\n'
+        '<span class="devops-stack-badge">Enterprise AI · Kubernetes · MCP Agents · 5 Production Layers</span>\n\n'
         "[🔍 Open Full-Page Diagram ↗](images/ai-big-picture.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
         "  </div>\n"
         '  <div class="devops-stack-guide" markdown="1">\n\n'
         f"{sub_heading} Layer-by-Layer AI Production Breakdown\n\n"
         "- 🧠 **LLM Core** ([Core AI and Models](ai-eng-core-stack.md) · [Artificial Intelligence](ai.md) · [LLMs and Assistants](chatgpt.md)): Frontier and open-weight foundation models, tokenization and context windows, system prompting, `Pydantic` / JSON structured outputs, embeddings, SSE streaming, prompt caching, and native tool calling — *“It worked in the playground.”*\n"
         "- 📚 **RAG & Memory** ([RAG, OKF and GraphRAG](ai-rag-okf.md) · [App Frameworks and Vector DBs](ai-eng-app-frameworks.md)): Document chunking and ingestion, hybrid search (`BM25` + dense vectors), vector databases (`Qdrant`, `Weaviate`, `pgvector`), cross-encoder reranking, `GraphRAG` / `LightRAG` / vectorless `PageIndex`, and persistent agent memory (`Mem0`, `Graphiti`, `Letta`) — *“Why did RAG retrieve the 2021 policy?”*\n"
-        "- 🤖 **AI & MCP Agents** ([AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering Hub](ai-engineering.md)): **Model Context Protocol (`MCP`)** servers and clients, typed tool schemas, stateful agent graphs (`LangGraph`, `PydanticAI`, `Google ADK`, `Strands`, `Microsoft Agent Framework`), cross-agent `A2A` interoperability, isolated MicroVM code sandboxes, human-in-the-loop approvals, and durable execution — *“The agent called the tool 47 times.”*\n"
-        "- 🏢 **Enterprise AI** ([Enterprise AI Platforms](enterprise-ai-platforms.md) · [Cloud, Docker and K8s AI](ai-eng-infra-cloud.md) · [MLOps and GPU Scheduling](mlops.md) · [Neoclouds Stack](neoclouds-architecture-stack.md)): Multi-model AI gateways (`LiteLLM`, Envoy AI Gateway), disaggregated GPU serving (`vLLM`, `llm-d`, `SGLang`, `KServe`), managed agentic control planes (`Azure AI Foundry`, `Bedrock AgentCore`, `Vertex AI`, `OpenShift AI`), Kubernetes GPU scheduling (`DRA`, `Kueue`, `KAITO`), zero-trust agent IAM / document-level RBAC, and sovereign hybrid clouds — *“I shipped one copilot. Now I’m tuning KV cache.”*\n"
-        "- 🛡️ **LLMOps & Evals** ([Production Evals and Observability](ai-eng-prod-evals.md) · [Monitoring and OpenTelemetry](monitoring.md) · [FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md)): Automated evaluation harnesses and CI regression gates (`Promptfoo`, `DeepEval`, `Ragas`), `OpenTelemetry` GenAI distributed tracing (`Arize Phoenix`, `LangSmith`), PII and prompt-injection guardrails, red teaming, model drift and provider fallbacks, semantic caching, `EU AI Act` auditability, and token / GPU FinOps — *“Who burned €40k in tokens overnight?”*\n\n"
+        "- 🤖 **AI & MCP Agents** ([AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering Hub](ai-engineering.md)): **Model Context Protocol (`MCP`)** servers and clients (deployed as containerized microservices), typed tool schemas, stateful agent graphs (`LangGraph`, `PydanticAI`, `Google ADK`, `Strands`, `Microsoft Agent Framework`), cross-agent `A2A` interoperability, isolated MicroVM/Pod code sandboxes, human-in-the-loop approvals, and durable execution — *“The agent called the tool 47 times.”*\n"
+        f"- ☸️ **AI & K8s Platform** ([Enterprise AI Platforms](enterprise-ai-platforms.md) · [Kubernetes](kubernetes.md) · [OpenShift 5 and RHOAI](ocp5.md) · [Cloud, Docker and K8s AI](ai-eng-infra-cloud.md) · [MLOps and GPU Scheduling](mlops.md) · [Neoclouds Stack](neoclouds-architecture-stack.md)): **The DevOps ↔ AI Convergence Layer** — uniting **Kubernetes AI Platforms** (`Red Hat OpenShift AI`, `KAITO`, `Kubeflow`, `KubeRay`), **Gateway API Inference Extension** and multi-model AI routing (`LiteLLM`, Envoy AI Gateway), disaggregated GPU serving (`vLLM`, `llm-d`, `SGLang`, `KServe`), Kubernetes GPU scheduling (`DRA`, `Kueue`), and zero-trust agent IAM / RBAC with managed **Cloud AI Foundries** (`Azure AI Foundry`, `Bedrock AgentCore`, `Vertex AI`) — *“I shipped one copilot. Now I’m tuning KV cache on K8s.”*\n"
+        f"- 🛡️ **LLMOps & Evals** ([Production Evals and Observability](ai-eng-prod-evals.md) · [Monitoring and OpenTelemetry](monitoring.md) · [FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md)): Extends {devops_ref} **Day 2 Operations** to non-deterministic AI — automated eval harnesses and GitOps/CI regression gates (`Promptfoo`, `DeepEval`, `Ragas`), `OpenTelemetry` GenAI distributed tracing (`Arize Phoenix`, `LangSmith`), PII and prompt-injection guardrails, red teaming, model drift and fallbacks, semantic caching, `EU AI Act` auditability, and token / GPU FinOps — *“Who burned €40k in tokens overnight?”*\n\n"
         "  </div>\n"
         "</div>\n\n"
     )

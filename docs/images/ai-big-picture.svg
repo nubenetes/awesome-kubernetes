@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 1216" width="100%" role="img" aria-labelledby="ai-bp-title ai-bp-desc">
   <title id="ai-bp-title">From Prompts to MCP Agents: The AI Engineering Big Picture</title>
-  <desc id="ai-bp-desc">Five concentric layers of the Enterprise AI, RAG, and Agentic Stack: LLM Core, RAG and Memory, AI and MCP Agents, Enterprise AI, and LLMOps and Evals.</desc>
+  <desc id="ai-bp-desc">Five concentric layers of the Enterprise AI, Kubernetes, RAG, and Agentic Stack: LLM Core, RAG and Memory, AI and MCP Agents, AI and K8s Platform, and LLMOps and Evals.</desc>
   <defs>
     <style>
       .font-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -10,7 +10,7 @@
   <rect x="2" y="2" width="1160" height="1212" rx="22" fill="#F6F8FC" stroke="#CBD5E1" stroke-width="2" />
   <text x="582.0" y="48" text-anchor="middle" class="font-sans" font-size="23" font-weight="700" fill="#1E293B">From <tspan class="font-mono" fill="#4338CA" font-weight="700">prompt</tspan> to <tspan class="font-mono" fill="#4338CA" font-weight="700">MCP</tspan> Agents:</text>
   <text x="582.0" y="94" text-anchor="middle" class="font-sans" font-size="42" font-weight="800" fill="#0F172A">The AI Engineering Big Picture</text>
-  <text x="582.0" y="124" text-anchor="middle" class="font-sans" font-size="14.5" font-weight="500" fill="#334155">Enterprise AI, RAG &amp; Agentic Stack: every production layer builds on the one before it</text>
+  <text x="582.0" y="124" text-anchor="middle" class="font-sans" font-size="14.5" font-weight="500" fill="#334155">Enterprise AI, Kubernetes &amp; MCP Agentic Stack: every production layer builds on the one before it</text>
   <circle cx="582.0" cy="656.0" r="512.0" fill="#F9E3EE" stroke="#C97BA3" stroke-width="2.2" />
   <circle cx="495.0" cy="656.0" r="411.0" fill="#DFECFA" stroke="#659AD2" stroke-width="2.2" />
   <circle cx="411.0" cy="656.0" r="313.0" fill="#DDF4E8" stroke="#5CB68B" stroke-width="2.2" />
@@ -54,12 +54,12 @@
   <line x1="642.5" y1="866.7" x2="730.7" y2="992.7" stroke="#93BAE3" stroke-width="1.3" />
   <line x1="505.4" y1="954.4" x2="509.3" y2="1066.7" stroke="#93BAE3" stroke-width="1.3" />
   <line x1="321.8" y1="956.0" x2="289.5" y2="1011.9" stroke="#93BAE3" stroke-width="1.3" />
-  <text x="431.8" y="297.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="431.8" dy="-9.0">AI Gateways</tspan><tspan x="431.8" dy="18.0">&amp; Routing</tspan></text>
-  <text x="638.5" y="348.3" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="638.5" dy="-9.0">vLLM, llm-d</tspan><tspan x="638.5" dy="18.0">&amp; KServe</tspan></text>
+  <text x="431.8" y="297.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="431.8" dy="-9.0">Gateway API</tspan><tspan x="431.8" dy="18.0">&amp; AI Routing</tspan></text>
+  <text x="638.5" y="348.3" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="638.5" dy="-9.0">K8s AI Platforms</tspan><tspan x="638.5" dy="18.0">(RHOAI / KAITO)</tspan></text>
   <text x="771.8" y="486.4" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="771.8" dy="-9.0">Cloud AI</tspan><tspan x="771.8" dy="18.0">Foundries</tspan></text>
-  <text x="750.9" y="859.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="750.9" dy="-9.0">GPU Scheduling</tspan><tspan x="750.9" dy="18.0">(DRA / Kueue)</tspan></text>
-  <text x="604.0" y="981.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="604.0" dy="-9.0">Agent IAM</tspan><tspan x="604.0" dy="18.0">&amp; Doc RBAC</tspan></text>
-  <text x="406.3" y="1011.9" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="406.3" dy="-9.0">Sovereign &amp;</tspan><tspan x="406.3" dy="18.0">Hybrid K8s</tspan></text>
+  <text x="750.9" y="859.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="750.9" dy="-9.0">vLLM, llm-d</tspan><tspan x="750.9" dy="18.0">&amp; KServe</tspan></text>
+  <text x="604.0" y="981.8" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="604.0" dy="-9.0">GPU Scheduling</tspan><tspan x="604.0" dy="18.0">(DRA / Kueue)</tspan></text>
+  <text x="406.3" y="1011.9" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="600" fill="#111827" data-role="sector-label" data-layer="enterprise_ai"><tspan x="406.3" dy="-9.0">Agent IAM &amp;</tspan><tspan x="406.3" dy="18.0">Zero-Trust RBAC</tspan></text>
   <line x1="358.2" y1="268.4" x2="326.0" y2="212.6" stroke="#DDA0BF" stroke-width="1.3" />
   <line x1="567.9" y1="251.5" x2="564.1" y2="144.3" stroke="#DDA0BF" stroke-width="1.3" />
   <line x1="736.9" y1="323.7" x2="798.4" y2="192.0" stroke="#DDA0BF" stroke-width="1.3" />
@@ -97,9 +97,9 @@
   <rect x="564.0" y="639.0" width="148.0" height="34.0" rx="8" fill="#116142" data-role="layer-pill" data-layer="mcp_agents" />
   <text x="638.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="mcp_agents">AI &amp; MCP Agents</text>
   <text x="638.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="mcp_agents"><tspan x="638.0" dy="-7.2">“The agent called</tspan><tspan x="638.0" dy="14.5">the tool 47 times.”</tspan></text>
-  <rect x="746.0" y="639.0" width="138.0" height="34.0" rx="8" fill="#1B4F8C" data-role="layer-pill" data-layer="enterprise_ai" />
-  <text x="815.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="enterprise_ai">Enterprise AI</text>
-  <text x="815.0" y="701.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="enterprise_ai"><tspan x="815.0" dy="-14.5">“I shipped one copilot.</tspan><tspan x="815.0" dy="14.5">Now I’m tuning</tspan><tspan x="815.0" dy="14.5">KV cache.”</tspan></text>
+  <rect x="736.0" y="639.0" width="158.0" height="34.0" rx="8" fill="#1B4F8C" data-role="layer-pill" data-layer="enterprise_ai" />
+  <text x="815.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="enterprise_ai">AI &amp; K8s Platform</text>
+  <text x="815.0" y="701.5" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="enterprise_ai"><tspan x="815.0" dy="-14.5">“I shipped one copilot.</tspan><tspan x="815.0" dy="14.5">Now I’m tuning</tspan><tspan x="815.0" dy="14.5">KV cache on K8s.”</tspan></text>
   <rect x="924.0" y="639.0" width="152.0" height="34.0" rx="8" fill="#881D55" data-role="layer-pill" data-layer="llmops_evals" />
   <text x="1000.0" y="656.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.0" font-weight="700" fill="#FFFFFF" data-role="layer-title" data-layer="llmops_evals">LLMOps &amp; Evals</text>
   <text x="1000.0" y="694.2" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="600" fill="#1F2937" data-role="layer-quote" data-layer="llmops_evals"><tspan x="1000.0" dy="-7.2">“Who burned €40k</tspan><tspan x="1000.0" dy="14.5">in tokens overnight?”</tspan></text>
@@ -107,9 +107,9 @@
   <polygon points="393.0,656.0 386.0,652.0 386.0,660.0" fill="#475569" />
   <line x1="539.0" y1="656.0" x2="553.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
   <polygon points="559.0,656.0 552.0,652.0 552.0,660.0" fill="#475569" />
-  <line x1="717.0" y1="656.0" x2="735.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
-  <polygon points="741.0,656.0 734.0,652.0 734.0,660.0" fill="#475569" />
-  <line x1="889.0" y1="656.0" x2="913.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <line x1="717.0" y1="656.0" x2="725.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+  <polygon points="731.0,656.0 724.0,652.0 724.0,660.0" fill="#475569" />
+  <line x1="899.0" y1="656.0" x2="913.0" y2="656.0" stroke="#475569" stroke-width="2" stroke-linecap="round" />
   <polygon points="919.0,656.0 912.0,652.0 912.0,660.0" fill="#475569" />
-  <text x="582.0" y="1198" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="600" fill="#475569">Nubenetes V2 · Enterprise AI, RAG &amp; MCP Agentic Architecture Stack</text>
+  <text x="582.0" y="1198" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="600" fill="#475569">Nubenetes V2 · Enterprise AI, Kubernetes &amp; MCP Agentic Architecture Stack</text>
 </svg>
