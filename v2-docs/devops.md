@@ -26,7 +26,14 @@ description: "Top DevOps resources for 2026, AI-ranked: IaC Infrastructure as Co
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-![From ls to kubectl: The DevOps Big Picture — five concentric provider-agnostic layers covering Linux, Containers, Kubernetes, Platform Layer, and Day 2 Operations](images/devops-big-picture.svg){: .devops-stack-image loading="lazy" }
+[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram](images/devops-big-picture.svg){: .devops-stack-image }](images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+  </div>
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Provider-Agnostic · 5 Production Layers</span>
+
+[🔍 Open Full-Page Diagram ↗](images/devops-big-picture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
   </div>
   <div class="devops-stack-guide" markdown="1">
