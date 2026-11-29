@@ -36,5 +36,5 @@ description: "Top Digital Money resources for 2026, AI-ranked: Highlights from G
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 

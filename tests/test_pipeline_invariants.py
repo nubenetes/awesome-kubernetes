@@ -339,6 +339,7 @@ class TestPipelineInvariants(unittest.TestCase):
 
     def test_v2_mermaid_blocks_have_bounded_line_lengths(self):
         for rel in (
+            "v2-docs/ai-engineering.md",
             "v2-docs/eu-sovereign-cloud.md",
             "v2-docs/introduction.md",
             "v2-docs/neoclouds.md",

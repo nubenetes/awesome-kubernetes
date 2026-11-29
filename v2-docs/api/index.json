@@ -10,13 +10,13 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21016,
-    "v2_total_resources": 16913,
-    "v2_verified_online": 12836,
-    "v2_fresh_2025_2026": 4025,
-    "v2_deep_ai_summaries": 11700,
+    "v1_total_inventory": 21035,
+    "v2_total_resources": 16932,
+    "v2_verified_online": 12855,
+    "v2_fresh_2025_2026": 4044,
+    "v2_deep_ai_summaries": 11719,
     "v2_cncf_projects": 64,
-    "v2_categories": 160
+    "v2_categories": 164
   },
   "dimensions": [
     "AI",
@@ -129,6 +129,374 @@
             "[GUIDE]"
           ],
           "summary": "Curator Insight: Curated collection of best practices, system prompts, and architecture layouts for Claude Code. Live Grounding: Explores advanced CLI-driven agent workflows, highlighting configuration optimizations,..."
+        }
+      ]
+    },
+    {
+      "slug": "ai-eng-app-frameworks",
+      "title": "AI Engineering: App Frameworks",
+      "long_title": "AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)",
+      "dimension": "AI",
+      "url": "https://nubenetes.com/ai-eng-app-frameworks/",
+      "v1_url": "https://nubenetes.com/v1/ai-eng-app-frameworks/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md",
+      "resource_count": 6,
+      "fresh_2025_2026_count": 6,
+      "freshness": "active",
+      "top_tags": [
+        "[EMERGING]",
+        "[RAG]",
+        "[MCP]"
+      ],
+      "top_resources": [
+        {
+          "title": "Haystack by deepset",
+          "url": "https://haystack.deepset.ai",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines."
+        },
+        {
+          "title": "LangChain and LangGraph Documentation",
+          "url": "https://python.langchain.com",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines."
+        },
+        {
+          "title": "LlamaIndex Documentation",
+          "url": "https://docs.llamaindex.ai",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[RAG]"
+          ],
+          "summary": "Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing."
+        },
+        {
+          "title": "Model Context Protocol (MCP) Specification",
+          "url": "https://modelcontextprotocol.io",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[MCP]"
+          ],
+          "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
+        },
+        {
+          "title": "PydanticAI Official Documentation",
+          "url": "https://ai.pydantic.dev",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing."
+        }
+      ]
+    },
+    {
+      "slug": "ai-eng-core-stack",
+      "title": "AI Engineering: Core AI & Models",
+      "long_title": "Core AI, Python and Foundation Models Stack (AI Engineering Pillar 1)",
+      "dimension": "AI",
+      "url": "https://nubenetes.com/ai-eng-core-stack/",
+      "v1_url": "https://nubenetes.com/v1/ai-eng-core-stack/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-core-stack.md",
+      "resource_count": 7,
+      "fresh_2025_2026_count": 7,
+      "freshness": "active",
+      "top_tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LLM]",
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "top_resources": [
+        {
+          "title": "LLMs-from-scratch",
+          "url": "https://github.com/rasbt/LLMs-from-scratch",
+          "year": "2024",
+          "stars": 5,
+          "gh_stars": 107277,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[LLM]"
+          ],
+          "summary": "Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization,..."
+        },
+        {
+          "title": "github.com/openai/openai-cookbook: OpenAI Cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": 74150,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the definitive reference for engineering structured JSON model outputs,..."
+        },
+        {
+          "title": "Hugging Face LLM Course",
+          "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]",
+            "[LLM]"
+          ],
+          "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
+        },
+        {
+          "title": "Anthropic Prompt Engineering Overview",
+          "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
+        },
+        {
+          "title": "Pydantic Documentation and Validation Guide",
+          "url": "https://docs.pydantic.dev",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs."
+        }
+      ]
+    },
+    {
+      "slug": "ai-eng-infra-cloud",
+      "title": "AI Engineering: Cloud & Kubernetes",
+      "long_title": "Cloud AI, Containers and Kubernetes Deployment (AI Engineering Pillar 3)",
+      "dimension": "AI",
+      "url": "https://nubenetes.com/ai-eng-infra-cloud/",
+      "v1_url": "https://nubenetes.com/v1/ai-eng-infra-cloud/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-infra-cloud.md",
+      "resource_count": 6,
+      "fresh_2025_2026_count": 6,
+      "freshness": "active",
+      "top_tags": [
+        "[LLM]",
+        "[EMERGING]",
+        "[GPU]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MLOPS]",
+        "[DRP-RESILIENCE]"
+      ],
+      "top_resources": [
+        {
+          "title": "KAITO (Kubernetes AI Toolchain Operator)",
+          "url": "https://github.com/kaito-project/kaito",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 1037,
+          "gh_license": "Apache-2.0",
+          "cncf_status": "sandbox",
+          "tags": [
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]",
+            "[GPU]",
+            "[LLM]",
+            "[MLOPS]"
+          ],
+          "summary": "Curator Insight: CNCF Sandbox operator originally created by Microsoft Azure that automates open-weight LLM/SLM inference and fine-tuning on Kubernetes. Live Grounding: Provisions right-sized GPU nodes automatically..."
+        },
+        {
+          "title": "AI on EKS (AWS Labs)",
+          "url": "https://github.com/awslabs/ai-on-eks",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 228,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[DRP-RESILIENCE]",
+            "[ENTERPRISE-STABLE]",
+            "[GPU]",
+            "[IAC]",
+            "[LLM]",
+            "[MLOPS]"
+          ],
+          "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM,..."
+        },
+        {
+          "title": "Docker GenAI and LLM Guides",
+          "url": "https://www.docker.com/solutions/docker-for-ai",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Official Docker patterns for containerizing LLM stacks, local Model Runner workflows, and Compose agent templates."
+        },
+        {
+          "title": "Kubernetes Gateway API Inference Extension",
+          "url": "https://gateway-api-inference-extension.sigs.k8s.io",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter selection, and KV-cache load balancing."
+        },
+        {
+          "title": "LiteLLM Proxy Documentation",
+          "url": "https://docs.litellm.ai",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks."
+        }
+      ]
+    },
+    {
+      "slug": "ai-eng-prod-evals",
+      "title": "AI Engineering: Evals & Observability",
+      "long_title": "Production Evals, LLMOps and Observability (AI Engineering Pillar 4)",
+      "dimension": "AI",
+      "url": "https://nubenetes.com/ai-eng-prod-evals/",
+      "v1_url": "https://nubenetes.com/v1/ai-eng-prod-evals/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md",
+      "resource_count": 6,
+      "fresh_2025_2026_count": 6,
+      "freshness": "active",
+      "top_tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[RAG]"
+      ],
+      "top_resources": [
+        {
+          "title": "Anthropic: Demystifying Evals for AI Agents",
+          "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
+        },
+        {
+          "title": "Arize Phoenix Documentation",
+          "url": "https://docs.arize.com/phoenix",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform."
+        },
+        {
+          "title": "DeepEval Documentation",
+          "url": "https://docs.confident-ai.com",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Pytest-compatible evaluation framework for unit-testing RAG and agentic LLM outputs."
+        },
+        {
+          "title": "OpenTelemetry GenAI Semantic Conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Vendor-neutral telemetry standard for LLM spans, token metrics, and agent traces."
+        },
+        {
+          "title": "Promptfoo Official Documentation",
+          "url": "https://www.promptfoo.dev/docs/intro",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
         }
       ]
     },

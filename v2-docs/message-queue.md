@@ -809,5 +809,5 @@ description: "Top Message Queue resources for 2026, AI-ranked: **Debezium**, Apa
 ---
 💡 **Explore Related:** [Databases](./databases.md) | [NoSQL](./nosql.md) | [Crunchy Data](./crunchydata.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AWS](./aws.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

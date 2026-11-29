@@ -301,7 +301,12 @@ nav:
     - TestOps and Continuous Testing: testops.md
     - Test Automation Frameworks and BDD: test-automation-frameworks.md
   - AI:
-    - AI Engineering Roadmap and 2026 Skill Stack: ai-engineering.md
+    - AI Engineering Roadmap and 2026 Skill Stack:
+      - Overview and 2026 Skill Benchmarks: ai-engineering.md
+      - Core AI, Python and Models Stack: ai-eng-core-stack.md
+      - AI App Development and Frameworks: ai-eng-app-frameworks.md
+      - Production Evals and Observability: ai-eng-prod-evals.md
+      - Cloud AI, Containers and Kubernetes: ai-eng-infra-cloud.md
     - Enterprise AI Platforms: enterprise-ai-platforms.md
     - Model Context Protocol (MCP) & AI Agents: ai-agents-mcp.md
     - AI Knowledge & Retrieval (RAG, OKF, GraphRAG): ai-rag-okf.md

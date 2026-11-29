@@ -176,7 +176,15 @@ async def discover_trending_assets() -> list[dict]:
             category = "enterprise-ai-platforms"
         elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("open-knowledge-format", "okf", "graphrag", "lightrag", "ragflow", "pageindex", "ragas", "mem0", "graphiti", "letta", "cognee", "qdrant", "weaviate", "milvus", "pgvector", "chroma", "llama_index", "llamaindex", "haystack", "agent-memory", "vector-database", "cache-augmented", "contextual-retrieval")) or "rag" in topics_set:
             category = "ai-rag-okf"
-        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("ai-engineer", "ai-engineering", "pydantic-ai", "promptfoo", "deepeval", "arize-phoenix", "langsmith", "langgraph", "langchain", "llm-eval", "llms-from-scratch", "developer-roadmap")):
+        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("promptfoo", "deepeval", "arize-phoenix", "langsmith", "llm-eval", "openinference")):
+            category = "ai-eng-prod-evals"
+        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("pydantic-ai", "langgraph", "langchain", "vercel-ai", "ai-sdk")):
+            category = "ai-eng-app-frameworks"
+        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("litellm", "sglang", "vllm", "gateway-api-inference")):
+            category = "ai-eng-infra-cloud"
+        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("llms-from-scratch", "pytorch", "peft", "lora", "fastapi")):
+            category = "ai-eng-core-stack"
+        elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("ai-engineer", "ai-engineering", "developer-roadmap")):
             category = "ai-engineering"
         elif any(k in desc_lower or k in name_lower or k in topics_set for k in ("ocp5", "openshift-5", "openshift 5", "hypershift", "lightspeed", "microshift", "okd", "operator-controller", "openshift", "kubevirt")):
             category = "ocp5"

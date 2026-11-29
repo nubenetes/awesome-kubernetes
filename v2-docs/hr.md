@@ -39,5 +39,5 @@ description: "Curated, AI-ranked HR resources for the 2026 Cloud Native architec
 ---
 💡 **Explore Related:** [Recruitment](./recruitment.md) | [FinOps](./finops.md) | [Freelancing](./freelancing.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

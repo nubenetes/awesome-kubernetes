@@ -44,7 +44,7 @@ INVENTORY_DIR = "data/inventory"
 INVENTORY_PATH = "data/inventory.yaml"
 
 NUBENETES_CATEGORIES = [
-    'ChromeDevTools', 'GoogleCloudPlatform', 'about', 'ai-agents-mcp', 'ai-engineering', 'ai-rag-okf', 'ai', 'angular', 
+    'ChromeDevTools', 'GoogleCloudPlatform', 'about', 'ai-agents-mcp', 'ai-eng-app-frameworks', 'ai-eng-core-stack', 'ai-eng-infra-cloud', 'ai-eng-prod-evals', 'ai-engineering', 'ai-rag-okf', 'ai', 'angular', 
     'ansible', 'api', 'appointment-scheduling', 'argo', 'aws-architecture', 'aws-backup', 
     'aws-containers', 'aws-data', 'aws-databases', 'aws-devops', 'aws-iac', 'aws-messaging', 
     'aws-miscellaneous', 'aws-monitoring', 'aws-networking', 'aws-newfeatures', 'aws-pricing', 

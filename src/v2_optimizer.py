@@ -29,7 +29,8 @@ from src.enrichment import compute_momentum_score
 from src.fast_enrich import get_readable_category, is_boilerplate_summary
 from src.eu_sovereign_blueprints import EU_SOVEREIGN_BLUEPRINTS
 from src.neoclouds_blueprints import NEOCLOUDS_BLUEPRINTS
-from src.ai_engineering_blueprint import AI_ENGINEERING_BLUEPRINT
+from src.ai_engineering_blueprint import get_ai_engineering_blueprints
+from src.ai_engineering_generator import generate_ai_engineering_chart
 
 
 def nuclear_strip(text: str) -> str:
@@ -129,7 +130,7 @@ class V2VisionEngine:
         
         # 100% Comprehensive 2026 Taxonomy
         self.dimensions = {
-            "AI": ["ai-engineering", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
+            "AI": ["ai-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
             "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
             "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
             "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "devsecops", "kustomize", "liquibase"],
@@ -481,6 +482,45 @@ class V2VisionEngine:
                 ("eu-cloud-resilience-sla", "EU Sovereign RPO, RTO & SLAs"),
                 ("terraform", "Terraform & OpenTofu"),
                 ("finops", "Cloud FinOps"),
+            ],
+            "ai-engineering": [
+                ("ai-eng-core-stack", "1. Core AI & Models"),
+                ("ai-eng-app-frameworks", "2. App Frameworks"),
+                ("ai-eng-infra-cloud", "3. Cloud, Docker & K8s"),
+                ("ai-eng-prod-evals", "4. Evals & Observability"),
+                ("ai-rag-okf", "RAG, OKF & Knowledge"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+                ("elearning", "AI Courses Hub"),
+            ],
+            "ai-eng-core-stack": [
+                ("ai-engineering", "AI Engineering Roadmap"),
+                ("ai-eng-app-frameworks", "2. App Frameworks"),
+                ("ai-eng-infra-cloud", "3. Cloud, Docker & K8s"),
+                ("ai-eng-prod-evals", "4. Evals & Observability"),
+                ("elearning", "AI Courses Hub"),
+            ],
+            "ai-eng-app-frameworks": [
+                ("ai-engineering", "AI Engineering Roadmap"),
+                ("ai-eng-core-stack", "1. Core AI & Models"),
+                ("ai-eng-infra-cloud", "3. Cloud, Docker & K8s"),
+                ("ai-eng-prod-evals", "4. Evals & Observability"),
+                ("ai-rag-okf", "RAG, OKF & Knowledge"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+            ],
+            "ai-eng-infra-cloud": [
+                ("ai-engineering", "AI Engineering Roadmap"),
+                ("ai-eng-core-stack", "1. Core AI & Models"),
+                ("ai-eng-app-frameworks", "2. App Frameworks"),
+                ("ai-eng-prod-evals", "4. Evals & Observability"),
+                ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+                ("mlops", "MLOps & GPU Scheduling"),
+            ],
+            "ai-eng-prod-evals": [
+                ("ai-engineering", "AI Engineering Roadmap"),
+                ("ai-eng-core-stack", "1. Core AI & Models"),
+                ("ai-eng-app-frameworks", "2. App Frameworks"),
+                ("ai-eng-infra-cloud", "3. Cloud, Docker & K8s"),
             ],
             "elearning": [
                 ("ai", "Core AI & LLMs"),
@@ -2251,6 +2291,9 @@ class V2VisionEngine:
             "| 🌟 | **Reference Only** | Basic documentation or historical reference without major current impact. | Standard Link |\n"
         )
         
+        generate_ai_engineering_chart()
+        _ai_eng_blueprints = get_ai_engineering_blueprints()
+
         with open(os.path.join(V2_DIR, "methodology.md"), "w") as f: f.write(methodology_md)
 
         special_file_set = {sa["file"] for sa in self.special_assets_rules.get("special_assets", [])}
@@ -2736,8 +2779,10 @@ class V2VisionEngine:
 """
                 _body = ocp5_blueprint + _body
 
-            if f_name == "ai-engineering.md":
-                _body = AI_ENGINEERING_BLUEPRINT + _body
+            if f_name in _ai_eng_blueprints:
+                _ai_bp = _ai_eng_blueprints[f_name].lstrip()
+                _body = f"{_ai_bp}\n\n" + _body
+                assert _ai_bp.splitlines()[0] in _body, f"Safety assertion failed: AI Engineering blueprint injection skipped for {f_name}!"
 
             if f_name == "enterprise-ai-platforms.md":
                 enterprise_blueprint = """

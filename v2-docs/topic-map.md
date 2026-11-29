@@ -22,6 +22,10 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/enterprise-ai-platforms/" title="Enterprise AI Platforms — 31 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">31</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" title="AI RAG & OKF — 30 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">30</span></a>
 <a class="topic-heatcell th-3" href="/ai-engineering/" title="AI Engineering Roadmap — 9 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">9</span></a>
+<a class="topic-heatcell th-2" href="/ai-eng-core-stack/" title="AI Engineering: Core AI & Models — 7 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">7</span></a>
+<a class="topic-heatcell th-2" href="/ai-eng-app-frameworks/" title="AI Engineering: App Frameworks — 6 resources"><span class="topic-heatcell__name">AI Engineering: App Frameworks</span><span class="topic-heatcell__n">6</span></a>
+<a class="topic-heatcell th-2" href="/ai-eng-infra-cloud/" title="AI Engineering: Cloud & Kubernetes — 6 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">6</span></a>
+<a class="topic-heatcell th-2" href="/ai-eng-prod-evals/" title="AI Engineering: Evals & Observability — 6 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">6</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row">
@@ -271,6 +275,10 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## AI
 
 - **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">488</span>
+- **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">6</span>
+- **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">7</span>
+- **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">6</span>
+- **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">6</span>
 - **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">9</span>
 - **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">30</span>
 - **[AI](./ai.md)** <span class="topic-count">93</span>

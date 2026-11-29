@@ -17,6 +17,10 @@
 
 ### AI
 - [AI Agents & MCP](https://nubenetes.com/ai-agents-mcp/)
+- [AI Engineering: App Frameworks](https://nubenetes.com/ai-eng-app-frameworks/)
+- [AI Engineering: Core AI & Models](https://nubenetes.com/ai-eng-core-stack/)
+- [AI Engineering: Cloud & Kubernetes](https://nubenetes.com/ai-eng-infra-cloud/)
+- [AI Engineering: Evals & Observability](https://nubenetes.com/ai-eng-prod-evals/)
 - [AI Engineering Roadmap](https://nubenetes.com/ai-engineering/)
 - [AI RAG & OKF](https://nubenetes.com/ai-rag-okf/)
 - [AI](https://nubenetes.com/ai/)

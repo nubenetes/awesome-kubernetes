@@ -217,7 +217,16 @@
     <span class="nb-quicknav__group">
       <button class="nb-quicknav__link nb-quicknav__btn" popovertarget="nb-pop-aidata" type="button">🤖 AI &amp; Data <span class="nb-quicknav__caret" aria-hidden="true">▾</span></button>
       <div class="nb-quicknav__menu" id="nb-pop-aidata" popover>
-        <a href="/ai-engineering/">🧭 AI Engineering Roadmap</a>
+        <span class="nb-quicknav__subwrap">
+          <button class="nb-quicknav__subtrigger" popovertarget="nb-pop-ai-eng" type="button"><span>🧭 AI Engineering</span><span class="nb-quicknav__caret" aria-hidden="true">▸</span></button>
+          <div class="nb-quicknav__menu nb-quicknav__submenu" id="nb-pop-ai-eng" popover>
+            <a href="/ai-engineering/">🧭 Overview &amp; 2026 Chart</a>
+            <a href="/ai-eng-core-stack/">🧠 1. Core AI &amp; Models</a>
+            <a href="/ai-eng-app-frameworks/">⚙️ 2. App Frameworks</a>
+            <a href="/ai-eng-infra-cloud/">☁️ 3. Cloud, Docker &amp; K8s</a>
+            <a href="/ai-eng-prod-evals/">🚀 4. Evals &amp; Observability</a>
+          </div>
+        </span>
         <a href="/enterprise-ai-platforms/">🏢 Enterprise AI Platforms</a>
         <a href="/neoclouds/">⚡ Neoclouds &amp; GPU AI</a>
         <a href="/ai-agents-mcp/">🤖 AI &amp; MCP</a>
