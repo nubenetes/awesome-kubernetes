@@ -2340,8 +2340,8 @@ input[type="text"] {
 .video-spotlight-section {
   display: block;
   width: 100%;
-  padding: 1.25rem;
-  margin: 1rem 0 2rem;
+  padding: 1.15rem;
+  margin: 0.85rem 0 0.9rem;
   border-radius: 16px;
   border: 1px solid rgba(38, 50, 56, 0.14);
   background: rgba(38, 50, 56, 0.025);
@@ -2353,9 +2353,9 @@ input[type="text"] {
 }
 .video-spotlight-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.15rem;
-  margin-bottom: 1.1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.05rem;
+  margin-bottom: 0;
 }
 .video-spotlight-card {
   display: flex;
@@ -2529,7 +2529,8 @@ input[type="text"] {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.75rem;
-  padding-top: 0.85rem;
+  margin: 0.65rem 0 1.85rem;
+  padding-top: 0.75rem;
   border-top: 1px solid rgba(148, 163, 184, 0.22);
 }
 .video-spotlight-note {

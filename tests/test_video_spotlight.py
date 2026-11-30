@@ -1,6 +1,7 @@
 import os
 import tempfile
 import unittest
+from html.parser import HTMLParser
 
 import markdown
 
@@ -12,6 +13,27 @@ from src.v2_video_portal import (
     load_pinned_videos,
     refresh_index_video_spotlight,
 )
+
+
+class _StrictTagBalanceParser(HTMLParser):
+    VOID_TAGS = {"img", "br", "hr", "input", "meta", "link"}
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.stack: list[str] = []
+        self.errors: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs):
+        if tag not in self.VOID_TAGS:
+            self.stack.append(tag)
+
+    def handle_endtag(self, tag: str):
+        if tag in self.VOID_TAGS:
+            return
+        if not self.stack or self.stack[-1] != tag:
+            self.errors.append(f"Mismatched </{tag}>; stack={self.stack}")
+        else:
+            self.stack.pop()
 
 
 class TestVideoSpotlight(unittest.TestCase):
@@ -93,10 +115,16 @@ class TestVideoSpotlight(unittest.TestCase):
         # Playlist deduplicated to 1 episode (Episode 0) inside the folded drawer
         self.assertIn("Foundry Agents Series Episode 0", md)
         self.assertNotIn("Foundry Agents Series Episode 1", md)
-        # Markdown inside <details> renders cleanly into <ul><li>
-        rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list"])
+        # Markdown inside <details> renders cleanly into <ul><li> with ZERO broken <pre><code> blocks or DOM leaks
+        rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list", "admonition", "pymdownx.details"])
         self.assertIn("<ul", rendered_html)
         self.assertIn("<li", rendered_html)
+        self.assertNotIn("<pre>", rendered_html, "4-space-indented HTML must never leak into <pre><code> blocks")
+        self.assertNotIn("<article", rendered_html, "Must not emit <article> tags that interfere with MkDocs .md-content__inner")
+        parser = _StrictTagBalanceParser()
+        parser.feed(rendered_html)
+        self.assertEqual(parser.errors, [], f"Unbalanced HTML tags: {parser.errors}")
+        self.assertEqual(parser.stack, [], f"Unclosed HTML tags: {parser.stack}")
 
     def test_declarative_pinned_videos_yaml_survives_stripped_inventory(self):
         pinned = load_pinned_videos(PINNED_VIDEOS_PATH)

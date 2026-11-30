@@ -358,42 +358,43 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Featured and Recent Videos
 
-<div class="video-spotlight-section" markdown="1">
+<div class="video-spotlight-section">
 <div class="video-spotlight-grid">
-<article class="video-spotlight-card">
-  <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__media" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">
-    <img src="https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg" alt="El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-    <span class="video-spotlight-card__badge">📌 PINNED · CAREER DATA</span>
-    <span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>
-    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
-  </a>
-  <div class="video-spotlight-card__body">
-    <div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026</div>
-    <div class="video-spotlight-card__title"><a href="/videos/fundamentals/#video-Duvy6xS8R0k">El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado</a></div>
-    <p class="video-spotlight-card__summary">Analysis of the Spanish tech job market based on Manfred&#x27;s Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software…</p>
-    <div class="video-spotlight-card__actions">
-      <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
-      <a href="https://www.youtube.com/watch?v=Duvy6xS8R0k" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-    </div>
-  </div>
-</article>
-<article class="video-spotlight-card">
-  <a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__media" title="Open Así monté una Software Factory con GitHub Copilot in Video Hub">
-    <img src="https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg" alt="Así monté una Software Factory con GitHub Copilot" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-    <span class="video-spotlight-card__badge">📌 PINNED · AI AGENTS</span>
-    <span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>
-    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
-  </a>
-  <div class="video-spotlight-card__body">
-    <div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory</div>
-    <div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
-    <p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
-    <div class="video-spotlight-card__actions">
-      <a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
-      <a href="https://www.youtube.com/watch?v=AtB588q1j2g" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-    </div>
-  </div>
-</article>
+<div class="video-spotlight-card">
+<a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__media" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">
+<img src="https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg" alt="El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 PINNED · CAREER DATA</span>
+<span class="video-spotlight-card__lang">ES</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
+</a>
+<div class="video-spotlight-card__body">
+<div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026 · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__title"><a href="/videos/fundamentals/#video-Duvy6xS8R0k">El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado</a></div>
+<p class="video-spotlight-card__summary">Analysis of the Spanish tech job market based on Manfred&#x27;s Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software…</p>
+<div class="video-spotlight-card__actions">
+<a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="https://www.youtube.com/watch?v=Duvy6xS8R0k" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+</div>
+</div>
+</div>
+<div class="video-spotlight-card">
+<a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__media" title="Open Así monté una Software Factory con GitHub Copilot in Video Hub">
+<img src="https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg" alt="Así monté una Software Factory con GitHub Copilot" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 PINNED · AI AGENTS</span>
+<span class="video-spotlight-card__lang">ES</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
+</a>
+<div class="video-spotlight-card__body">
+<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
+<p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
+<div class="video-spotlight-card__actions">
+<a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="https://www.youtube.com/watch?v=AtB588q1j2g" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+</div>
+</div>
+</div>
+</div>
 </div>
 
 <details class="devops-stack-details video-recent-details" markdown="1">
@@ -409,9 +410,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </details>
 
 <div class="video-spotlight-footer">
-  <span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>
-  <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 316 Curated Talks in Video Hub →</a>
-</div>
+<span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>
+<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 316 Curated Talks in Video Hub →</a>
 </div>
 
 <!-- VIDEO_SPOTLIGHT_END -->
