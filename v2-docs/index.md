@@ -138,50 +138,57 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="trending-section">
 <div class="trending-lane">
-<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Nov 23, 2026</span></div>
+<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Nov 30, 2026</span></div>
 <input type="checkbox" id="trend-expand-now" class="trending-toggle">
 <div class="trending-grid">
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
-  <div class="trending-card__title"><a href="https://github.com/skypilot-org/skypilot">SkyPilot: Cross-Neocloud Compute Broker</a></div>
-  <div class="trending-card__meta">2026-11-28 · 10.9k★</div>
-  <div class="trending-card__why">SkyPilot solves Neocloud fragmentation by providing a declarative YAML broker for automated GPU provisioning and spot recovery across Nebius, Lambda, RunPod, Civo, and hyperscalers.</div>
+  <div class="trending-card__category">Europe</div>
+  <div class="trending-card__title"><a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">EU NIS2 Directive Official Policy Portal</a></div>
+  <div class="trending-card__meta">2026-11-28 · 🌟🌟🌟</div>
+  <div class="trending-card__why">Establishes stringent supply-chain security, backup resilience, and 24-hour incident reporting requirements for critical European infrastructure and cloud service providers.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
+  <div class="trending-card__title"><a href="https://github.com/kubernetes-sigs/lws">Kubernetes LeaderWorkerSet (`lws`) for Multi-Node AI</a></div>
+  <div class="trending-card__meta">2026-11-28 · 915★</div>
+  <div class="trending-card__why">Provides the essential Kubernetes SIG-Apps API to manage multi-node gang-scheduled distributed model inference and training on GPU clusters.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Certification & Training</div>
+  <div class="trending-card__title"><a href="https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020">NVIDIA AI Enterprise Deployment on BareMetal Kubernetes</a></div>
+  <div class="trending-card__meta">2026-11-25 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Provides hands-on, production-oriented training for deploying bare-metal Kubernetes clusters integrated with NVIDIA GPU Operators and drivers.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">OpenShift / Red Hat</div>
   <div class="trending-card__title"><a href="https://www.redhat.com/en/blog/announcing-red-hat-openshift-5">Announcing Red Hat OpenShift 5</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
   <div class="trending-card__why">OpenShift 5 marks a generational platform release built on Kubernetes 1.36, RHCOS 10, OLM v1, post-quantum security, and agentic operations.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Europe</div>
-  <div class="trending-card__title"><a href="https://eur-lex.europa.eu/eli/reg/2023/2854/oj">Regulation (EU) 2023/2854: The EU Data Act</a></div>
-  <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">The EU Data Act directly transforms multi-cloud architecture by mandating open switching APIs, workload portability, and the elimination of cloud egress fees.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Spain</div>
   <div class="trending-card__title"><a href="https://www.youtube.com/playlist?list=PLU_tovQ-veEc">Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Covers the General Availability of Azure Red Hat OpenShift with Hosted Control Planes, transforming enterprise Kubernetes isolation, compliance, and control-plane economics.</div>
+  <div class="trending-card__why">Hosted Control Planes decouple master nodes from worker clusters, fundamentally slashing infrastructure costs and improving isolation in enterprise Kubernetes.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Asia-Pacific</div>
   <div class="trending-card__title"><a href="https://www.softbank.jp/en">SoftBank Sovereign AI Data Center Initiative</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
   <div class="trending-card__why">SoftBank's deployment of Blackwell/GB200 AI factories and distributed AI-RAN compute nodes fundamentally reshapes sovereign telco-cloud infrastructure across Japan.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">European Sovereign Cloud</div>
-  <div class="trending-card__title"><a href="https://www.ovhcloud.com/en-ie">OVHcloud Public Cloud and Bare Metal</a></div>
+  <div class="trending-card__title"><a href="https://www.ovhcloud.com/en-ie/public-cloud/kubernetes">OVHcloud Managed Kubernetes Service (MKS)</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Anchors Europe's largest homegrown cloud ecosystem with SecNumCloud-qualified infrastructure, a 3-AZ Paris region, and zero egress fees that eliminate hyperscaler lock-in.</div>
+  <div class="trending-card__why">Delivers CNCF-certified sovereign managed Kubernetes backed by European data centers with zero egress fees and multi-AZ resilience.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -195,28 +202,28 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">AI & Agents</div>
   <div class="trending-card__title"><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai">Red Hat OpenShift AI (RHOAI)</a></div>
   <div class="trending-card__meta">2026-11-05 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Unifies KServe, vLLM, Kubeflow Pipelines, and KubeRay into a production-ready Kubernetes-native enterprise AI platform.</div>
+  <div class="trending-card__why">Unifies Kubernetes-native AI infrastructure including KServe, vLLM, Kubeflow, and KubeRay into an enterprise hybrid-cloud MLOps and agent platform.</div>
 </div>
-<div class="trending-card">
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Python, Java & Developer Ecosystem</div>
   <div class="trending-card__title"><a href="https://github.com/metalbear-co/mirrord">metalbear-co/mirrord</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
-  <div class="trending-card__why">Eliminates slow container build-and-deploy loops by letting developers run local processes directly against remote Kubernetes namespaces with mirrored traffic and DNS.</div>
+  <div class="trending-card__why">Mirrord transforms cloud-native inner-loop development by letting engineers run local processes directly against remote Kubernetes namespaces without rebuilding images or redeploying.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Azure</div>
   <div class="trending-card__title"><a href="https://github.com/kaito-project/kaito">KAITO (Kubernetes AI Toolchain Operator)</a></div>
   <div class="trending-card__meta">2026-11-05 · 1k★</div>
-  <div class="trending-card__why">KAITO is a CNCF Sandbox operator that automates GPU node provisioning and open-weight LLM/SLM inference directly on Kubernetes.</div>
+  <div class="trending-card__why">CNCF Sandbox operator born on Azure that automates GPU node provisioning and open-weight LLM/SLM inference and fine-tuning natively on Kubernetes.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Kubernetes & Orchestration</div>
   <div class="trending-card__title"><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue: Kubernetes-native Job Queueing</a></div>
   <div class="trending-card__meta">2026-11-05 · 3.1k★</div>
-  <div class="trending-card__why">Kueue establishes the standard Kubernetes-native batch and AI/ML job queueing engine for multi-tenant quota management and GPU scheduling.</div>
+  <div class="trending-card__why">Kueue brings Kubernetes-native batch queueing and quota management to enterprise AI/ML and high-throughput compute workloads.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -246,13 +253,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__meta">2026-11-05 · 18.8k★</div>
   <div class="trending-card__why">Kubespray is the industry-standard Ansible automation framework for deploying production-grade, customizable Kubernetes clusters across private clouds and bare-metal infrastructure.</div>
 </div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Infrastructure as Code</div>
-  <div class="trending-card__title"><a href="https://github.com/opentofu/opentofu">OpenTofu Official GitHub Repository</a></div>
-  <div class="trending-card__meta">2026-11-02 · 30.7k★</div>
-  <div class="trending-card__why">As the Linux Foundation and CNCF-governed open-source fork of Terraform, OpenTofu introduces native client-side state encryption and reshapes enterprise IaC governance.</div>
-</div>
 </div>
 <label for="trend-expand-now" class="trending-showmore"><span class="trending-showmore__more">▼ Show 7 more</span><span class="trending-showmore__less">▲ Show less</span></label>
 </div>
@@ -265,7 +265,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">AI & Agents</div>
   <div class="trending-card__title"><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></div>
   <div class="trending-card__meta">2026-11-05 · 14.5k★</div>
-  <div class="trending-card__why">Consolidates Semantic Kernel and AutoGen into a unified, enterprise-grade multi-agent SDK for Python and .NET.</div>
+  <div class="trending-card__why">Consolidates Semantic Kernel and AutoGen into a single enterprise-grade, multi-language SDK and runtime for orchestrating multi-agent workflows.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category">Infrastructure as Code</div>
+  <div class="trending-card__title"><a href="https://github.com/opentofu/opentofu">OpenTofu Official GitHub Repository</a></div>
+  <div class="trending-card__meta">2026-11-02 · 30.7k★</div>
+  <div class="trending-card__why">As the Linux Foundation and CNCF-governed open-source fork of Terraform, OpenTofu introduces native client-side state encryption and reshapes enterprise IaC governance.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -273,13 +280,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__title"><a href="https://github.com/istio/istio">Istio</a></div>
   <div class="trending-card__meta">2026-11-01 · 38.5k★</div>
   <div class="trending-card__why">Istio remains the flagship cloud-native service mesh, unifying Envoy sidecar and sidecarless ambient orchestration for zero-trust traffic management.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Security & Compliance</div>
-  <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
-  <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
-  <div class="trending-card__why">Vault remains the enterprise backbone for Zero Trust secret management and dynamic credential brokering across multi-cloud and Kubernetes environments.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -297,6 +297,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category">Observability, SRE & Testing</div>
+  <div class="trending-card__title"><a href="https://github.com/prometheus/prometheus">prometheus</a></div>
+  <div class="trending-card__meta">2026-10-25 · 66.8k★</div>
+  <div class="trending-card__why">Prometheus remains the industry-standard cloud-native metric TSDB and alerting baseline powering virtually all Kubernetes monitoring ecosystems.</div>
+</div>
+<div class="trending-card trending-card--extra">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">CI/CD & GitOps</div>
   <div class="trending-card__title"><a href="https://github.com/dagger/dagger">dagger/dagger: Dagger is a portable devkit for CICD</a></div>
   <div class="trending-card__meta">2026-11-01 · 16.6k★</div>
@@ -304,24 +311,17 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Observability, SRE & Testing</div>
-  <div class="trending-card__title"><a href="https://github.com/prometheus/prometheus">prometheus</a></div>
-  <div class="trending-card__meta">2026-10-25 · 66.8k★</div>
-  <div class="trending-card__why">Prometheus remains the foundational cloud-native telemetry engine and time-series database powering Kubernetes monitoring and alerting at scale.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Kubernetes & Orchestration</div>
   <div class="trending-card__title"><a href="https://github.com/karmada-io/karmada">Karmada</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.8k★</div>
-  <div class="trending-card__why">Karmada provides CNCF-backed multi-cluster orchestration and intelligent workload scheduling across hybrid clouds and regions.</div>
+  <div class="trending-card__why">Karmada enables production-grade multi-cluster and multi-cloud workload orchestration with native Kubernetes API compatibility.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Python, Java & Developer Ecosystem</div>
   <div class="trending-card__title"><a href="https://github.com/pydantic/pydantic">pydantic/pydantic</a></div>
   <div class="trending-card__meta">2026-10-23 · 29.2k★</div>
-  <div class="trending-card__why">Serves as the Rust-compiled data validation standard for enterprise Python microservices, APIs, and AI agent pipelines.</div>
+  <div class="trending-card__why">Pydantic's Rust-compiled V2 engine serves as the production standard for high-throughput Python data validation and type enforcement across APIs and AI pipelines.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -335,14 +335,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">Azure</div>
   <div class="trending-card__title"><a href="https://github.com/microsoft/azurelinux">CBL-Mariner</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
-  <div class="trending-card__why">Azure Linux serves as the hardened, lightweight container-optimized host OS underpinning secure and minimal-footprint AKS deployments.</div>
+  <div class="trending-card__why">Official lightweight, container-optimized Azure Linux OS powering AKS nodes with a minimal attack surface and production-grade cloud-native security.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">DevOps & Culture</div>
-  <div class="trending-card__title"><a href="https://github.com/devtron-labs/devtron">Devtron</a></div>
-  <div class="trending-card__meta">2026-10-30 · 5.6k★</div>
-  <div class="trending-card__why">Unifies Kubernetes AppOps, GitOps, and observability into a single interface, significantly streamlining enterprise cloud native delivery workflows.</div>
+  <div class="trending-card__title"><a href="https://github.com/microsoft/azure-devops-mcp">Azure DevOps MCP Server</a></div>
+  <div class="trending-card__meta">2026-10-30 · 2.1k★</div>
+  <div class="trending-card__why">As an official Microsoft Model Context Protocol server, it pioneers agentic DevOps workflows by enabling AI assistants to directly manage work items, repositories, and orchestration in enterprise Azure DevOps environments.</div>
 </div>
 </div>
 <label for="trend-expand-rising" class="trending-showmore"><span class="trending-showmore__more">▼ Show 6 more</span><span class="trending-showmore__less">▲ Show less</span></label>
