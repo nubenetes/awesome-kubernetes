@@ -1415,6 +1415,7 @@ To maintain transparency and ease of navigation, all key configuration, database
 - **Link Rules:** [`data/link_rules.yaml`](data/link_rules.yaml) - Defines strictness for URL transformations and deep-link preservation.
 - **Curation Sources:** [`data/curation_sources.yaml`](data/curation_sources.yaml) - Defines monitored X.com accounts and technical topics.
 - **Special Assets:** [`data/special_assets.yaml`](data/special_assets.yaml) - VIP logic orchestration.
+- **Pinned Homepage Videos:** [`data/pinned_videos.yaml`](data/pinned_videos.yaml) - Declarative registry of permanently pinned V2 homepage Spotlight cards and Video Hub priority entries.
 - **Site Config:** [V1 (mkdocs.yml)](mkdocs.yml), [V2 (v2-mkdocs.yml)](v2-mkdocs.yml). Uses `favicon-ultra.png` for visibility and `hero-car.png` for branding.
 
 ### 13.2. Centralized Metadata Databases

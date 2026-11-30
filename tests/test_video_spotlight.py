@@ -2,16 +2,20 @@ import os
 import tempfile
 import unittest
 
+import markdown
+
 from src.v2_video_portal import (
+    PINNED_VIDEOS_PATH,
     VIDEO_SPOTLIGHT_END,
     VIDEO_SPOTLIGHT_START,
     build_video_spotlight_md,
+    load_pinned_videos,
     refresh_index_video_spotlight,
 )
 
 
 class TestVideoSpotlight(unittest.TestCase):
-    def test_spotlight_pins_highlighted_and_deduplicates_playlists(self):
+    def test_spotlight_renders_visible_pinned_cards_and_folded_dynamic_recent_drawer(self):
         inv = {
             "https://www.youtube.com/watch?v=Duvy6xS8R0k": {
                 "title": "El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado",
@@ -68,25 +72,43 @@ class TestVideoSpotlight(unittest.TestCase):
             "ai_summary": "Deep dive into kernel-level eBPF tracing.",
         }
 
-        md = build_video_spotlight_md(inv, max_items=8)
+        md = build_video_spotlight_md(inv, max_items=8, pinned_videos_path=None)
         self.assertTrue(md.startswith(VIDEO_SPOTLIGHT_START))
         self.assertTrue(md.endswith(VIDEO_SPOTLIGHT_END))
-        self.assertIn(
-            '??? tip "🎥 Featured and Recent Videos — Manfred Tech Career Report 2026 · GitHub Copilot Software Factory (+2 recent talks)"',
-            md,
-        )
-        # Links only: zero embeds or thumbnails on homepage
+        self.assertIn("## Featured and Recent Videos", md)
+        # Zero iframes on homepage (lazy-loaded ytimg thumbnails only)
         self.assertNotIn("<iframe", md)
-        self.assertNotIn("<img", md)
+        self.assertIn('loading="lazy"', md)
+        self.assertIn("https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg", md)
+        self.assertIn("https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg", md)
         # Deep links to exact video anchors
-        self.assertIn("](/videos/fundamentals/#video-Duvy6xS8R0k)", md)
-        self.assertIn("](/videos/ai-agents/#video-AtB588q1j2g)", md)
-        # Playlist deduplicated to 1 episode (Episode 0)
+        self.assertIn('href="/videos/fundamentals/#video-Duvy6xS8R0k"', md)
+        self.assertIn('href="/videos/ai-agents/#video-AtB588q1j2g"', md)
+        # Pinned cards appear BEFORE the folded recent drawer
+        self.assertLess(md.index("video-spotlight-grid"), md.index("video-recent-details"))
+        # Recent drawer is folded by default (no `open` attribute)
+        self.assertIn('<details class="devops-stack-details video-recent-details" markdown="1">', md)
+        self.assertNotIn('<details class="devops-stack-details video-recent-details" open', md)
+        self.assertIn("+2 Recent Curated Talks and Playlists", md)
+        # Playlist deduplicated to 1 episode (Episode 0) inside the folded drawer
         self.assertIn("Foundry Agents Series Episode 0", md)
         self.assertNotIn("Foundry Agents Series Episode 1", md)
-        # [SPANISH CONTENT] appears once per Spanish row (not duplicated in takeaway)
-        manfred_line = [ln for ln in md.splitlines() if "Duvy6xS8R0k" in ln][0]
-        self.assertEqual(manfred_line.count("[SPANISH CONTENT]"), 1)
+        # Markdown inside <details> renders cleanly into <ul><li>
+        rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list"])
+        self.assertIn("<ul", rendered_html)
+        self.assertIn("<li", rendered_html)
+
+    def test_declarative_pinned_videos_yaml_survives_stripped_inventory(self):
+        pinned = load_pinned_videos(PINNED_VIDEOS_PATH)
+        self.assertGreaterEqual(len(pinned), 2, "data/pinned_videos.yaml must define pinned spotlight videos")
+        # Even if inventory is completely empty (e.g., flags reset), all pinned YAML entries render in order
+        md = build_video_spotlight_md({}, max_items=8, pinned_videos_path=PINNED_VIDEOS_PATH)
+        positions = []
+        for spec in pinned:
+            self.assertIn(spec["id"], md, f"Pinned video {spec['id']} missing from spotlight")
+            self.assertIn(spec["spotlight_label"], md)
+            positions.append(md.index(spec["id"]))
+        self.assertEqual(positions, sorted(positions), "Pinned videos must render in exact YAML order")
 
     def test_refresh_index_video_spotlight_updates_markers_idempotently(self):
         inv = {
@@ -113,31 +135,43 @@ class TestVideoSpotlight(unittest.TestCase):
             tmp_path = tmp.name
 
         try:
-            ok = refresh_index_video_spotlight(inv, index_path=tmp_path)
+            ok = refresh_index_video_spotlight(inv, index_path=tmp_path, pinned_videos_path=None)
             self.assertTrue(ok)
             with open(tmp_path, "r", encoding="utf-8") as f:
                 updated = f.read()
             self.assertNotIn("\nold\n", updated)
+            self.assertIn("## Featured and Recent Videos", updated)
             self.assertIn("Manfred Tech Career Report 2026", updated)
             self.assertIn("## The DevOps Big Picture: From ls to kubectl", updated)
         finally:
             if os.path.exists(tmp_path):
                 os.remove(tmp_path)
 
-    def test_rendered_v2_portal_has_spotlight_and_deep_link_hooks(self):
+    def test_rendered_v2_portal_has_spotlight_section_and_all_pinned_videos(self):
         with open("v2-docs/index.md", "r", encoding="utf-8") as f:
             index_md = f.read()
         self.assertIn(VIDEO_SPOTLIGHT_START, index_md)
         self.assertIn(VIDEO_SPOTLIGHT_END, index_md)
-        self.assertIn("Manfred Tech Career Report 2026", index_md)
-        self.assertIn("GitHub Copilot Software Factory", index_md)
-        self.assertIn("/videos/fundamentals/#video-Duvy6xS8R0k", index_md)
-        self.assertIn("/videos/ai-agents/#video-AtB588q1j2g", index_md)
+        self.assertIn("## Featured and Recent Videos", index_md)
+        self.assertIn('class="video-spotlight-grid"', index_md)
+        self.assertIn('<details class="devops-stack-details video-recent-details" markdown="1">', index_md)
+        self.assertNotIn('<details class="devops-stack-details video-recent-details" open', index_md)
+
+        # Every video in data/pinned_videos.yaml must be permanently displayed on the homepage
+        for spec in load_pinned_videos(PINNED_VIDEOS_PATH):
+            self.assertIn(spec["id"], index_md, f"Pinned video {spec['id']} missing from v2-docs/index.md")
+            self.assertIn(spec["spotlight_label"], index_md)
+
+        # Section order: Trending Now -> Featured and Recent Videos -> The DevOps Big Picture
+        trending_pos = index_md.index("## Trending Now")
+        videos_pos = index_md.index("## Featured and Recent Videos")
+        devops_pos = index_md.index("## The DevOps Big Picture: From ls to kubectl")
+        self.assertLess(trending_pos, videos_pos)
+        self.assertLess(videos_pos, devops_pos)
 
         with open("v2-docs/videos/fundamentals.md", "r", encoding="utf-8") as f:
             fund_md = f.read()
         self.assertIn('<div id="video-Duvy6xS8R0k" class="v2-video-anchor"></div>', fund_md)
-        # Highlighted section should appear first in fundamentals.md
         first_h2 = [ln for ln in fund_md.splitlines() if ln.startswith("## ")][0]
         self.assertEqual(first_h2, "## Tech Career and Industry")
 

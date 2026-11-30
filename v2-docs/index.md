@@ -356,17 +356,63 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_START -->
 
-??? tip "🎥 Featured and Recent Videos — Manfred Tech Career Report 2026 · GitHub Copilot Software Factory (+6 recent talks)"
-    - 📌 **[El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado](/videos/fundamentals/#video-Duvy6xS8R0k)** (`Fundamentals` · 2026) `[SPANISH CONTENT]` — Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering. · [YouTube](https://www.youtube.com/watch?v=Duvy6xS8R0k)
-    - 📌 **[Así monté una Software Factory con GitHub Copilot](/videos/ai-agents/#video-AtB588q1j2g)** (`AI Agents and MCP` · 2026) `[SPANISH CONTENT]` — Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer… · [YouTube](https://www.youtube.com/watch?v=AtB588q1j2g)
-    - 🆕 **[⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI](/videos/ai-agents/#microsoft-foundry-hosted-agents-on-aks)** (`AI Agents and MCP` · 2026) — This 10-part @nubenetes engineering curriculum (4 long-form architectural deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager and customer-owned… · [YouTube](https://www.youtube.com/playlist?list=PLTnJqweOdjPU)
-    - 🆕 **[⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS](/videos/cloud-native/#modern-web-built-in-ai-webauthn)** (`Cloud Native Core` · 2026) — This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code… · [YouTube](https://www.youtube.com/playlist?list=PLGAd0E0sFnHo)
-    - 🆕 **[⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security](/videos/ai-agents/#azure-ai-gateway-mcp-ai-agents)** (`AI Agents and MCP` · 2026) — This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. · [YouTube](https://www.youtube.com/playlist?list=PLTWdjaOFYLCg)
-    - 🆕 **[How Hosted Control Planes Slash ARO Costs (Short)](/videos/cloud-native/#video-88YYYSQ4pLo)** (`Cloud Native Core` · 2026) — This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines… · [YouTube](https://www.youtube.com/watch?v=88YYYSQ4pLo)
-    - 🆕 **[How WebAuthn Passkeys Kill Passwords (Short)](/videos/devops-iac/#video-EdvpdCUaxqc)** (`DevOps, IaC, and SRE` · 2026) — This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. · [YouTube](https://www.youtube.com/watch?v=EdvpdCUaxqc)
-    - 🆕 **[How CSS Anchor Positioning Replaces JavaScript (Short)](/videos/fundamentals/#video-Nha_7ErdGTI)** (`Fundamentals` · 2026) — Demonstrates how native CSS Anchor Positioning enables tooltips, popovers, and floating UI elements without relying on heavy JavaScript positioning libraries. · [YouTube](https://www.youtube.com/watch?v=Nha_7ErdGTI)
+## Featured and Recent Videos
 
-    🎬 [**Explore all 316 curated architectural talks in the Agentic Video Hub →**](/videos/)
+<div class="video-spotlight-section" markdown="1">
+<div class="video-spotlight-grid">
+<article class="video-spotlight-card">
+  <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__media" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">
+    <img src="https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg" alt="El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+    <span class="video-spotlight-card__badge">📌 PINNED · CAREER DATA</span>
+    <span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>
+    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
+  </a>
+  <div class="video-spotlight-card__body">
+    <div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026</div>
+    <div class="video-spotlight-card__title"><a href="/videos/fundamentals/#video-Duvy6xS8R0k">El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado</a></div>
+    <p class="video-spotlight-card__summary">Analysis of the Spanish tech job market based on Manfred&#x27;s Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software…</p>
+    <div class="video-spotlight-card__actions">
+      <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+      <a href="https://www.youtube.com/watch?v=Duvy6xS8R0k" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+    </div>
+  </div>
+</article>
+<article class="video-spotlight-card">
+  <a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__media" title="Open Así monté una Software Factory con GitHub Copilot in Video Hub">
+    <img src="https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg" alt="Así monté una Software Factory con GitHub Copilot" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+    <span class="video-spotlight-card__badge">📌 PINNED · AI AGENTS</span>
+    <span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>
+    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
+  </a>
+  <div class="video-spotlight-card__body">
+    <div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory</div>
+    <div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
+    <p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
+    <div class="video-spotlight-card__actions">
+      <a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+      <a href="https://www.youtube.com/watch?v=AtB588q1j2g" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+    </div>
+  </div>
+</article>
+</div>
+
+<details class="devops-stack-details video-recent-details" markdown="1">
+<summary class="devops-stack-summary video-recent-summary">🎬 +6 Recent Curated Talks and Playlists (Auto-Updated · Click to expand)</summary>
+
+- 🆕 **[⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI](/videos/ai-agents/#microsoft-foundry-hosted-agents-on-aks)** (`AI Agents and MCP` · 2026) — This 10-part @nubenetes engineering curriculum (4 long-form architectural deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager and customer-owned… · [YouTube](https://www.youtube.com/playlist?list=PLTnJqweOdjPU)
+- 🆕 **[⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS](/videos/cloud-native/#modern-web-built-in-ai-webauthn)** (`Cloud Native Core` · 2026) — This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code… · [YouTube](https://www.youtube.com/playlist?list=PLGAd0E0sFnHo)
+- 🆕 **[⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security](/videos/ai-agents/#azure-ai-gateway-mcp-ai-agents)** (`AI Agents and MCP` · 2026) — This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. · [YouTube](https://www.youtube.com/playlist?list=PLTWdjaOFYLCg)
+- 🆕 **[How Hosted Control Planes Slash ARO Costs (Short)](/videos/cloud-native/#video-88YYYSQ4pLo)** (`Cloud Native Core` · 2026) — This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines… · [YouTube](https://www.youtube.com/watch?v=88YYYSQ4pLo)
+- 🆕 **[How WebAuthn Passkeys Kill Passwords (Short)](/videos/devops-iac/#video-EdvpdCUaxqc)** (`DevOps, IaC, and SRE` · 2026) — This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. · [YouTube](https://www.youtube.com/watch?v=EdvpdCUaxqc)
+- 🆕 **[How CSS Anchor Positioning Replaces JavaScript (Short)](/videos/fundamentals/#video-Nha_7ErdGTI)** (`Fundamentals` · 2026) — Demonstrates how native CSS Anchor Positioning enables tooltips, popovers, and floating UI elements without relying on heavy JavaScript positioning libraries. · [YouTube](https://www.youtube.com/watch?v=Nha_7ErdGTI)
+
+</details>
+
+<div class="video-spotlight-footer">
+  <span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>
+  <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 316 Curated Talks in Video Hub →</a>
+</div>
+</div>
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
