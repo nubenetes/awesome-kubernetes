@@ -101,8 +101,8 @@ jobs:
                 "$GITHUB_EVENT_PATH" 2>/dev/null || echo "[]")
             fi
 
-            # 1. If video scripts changed, 03.3 will run and chain into 04.1.
-            VIDEO_MATCH=$(echo "$FILES_JSON" | jq 'any(. == "src/v2_video_portal.py" or . == "src/enrich_videos.py")')
+            # 1. If video scripts or pinned videos changed, 03.3 will run and chain into 04.1.
+            VIDEO_MATCH=$(echo "$FILES_JSON" | jq 'any(. == "src/v2_video_portal.py" or . == "src/enrich_videos.py" or . == "data/pinned_videos.yaml")')
             if [[ "$VIDEO_MATCH" == "true" ]]; then
               echo "Skipping duplicate push trigger: upstream 03.3 video pipeline will trigger 04.1."
               echo "should_run=false" >> "$GITHUB_OUTPUT"

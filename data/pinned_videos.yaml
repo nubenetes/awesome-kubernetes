@@ -1,0 +1,36 @@
+# Declarative registry of permanently pinned videos for the V2 homepage
+# ("## Featured and Recent Videos") and top placement in their Video Hub tracks.
+#
+# Governance:
+# - Every entry listed here is ALWAYS rendered as an always-visible Spotlight Card
+#   on v2-docs/index.md in the exact `order` specified below.
+# - Dynamic recent talks and playlists from data/inventory.yaml automatically fill
+#   the 1-click foldable "Recent Curated Talks and Playlists" drawer directly below.
+# - Fallback metadata ensures pinned entries can NEVER disappear even if inventory
+#   flags are overwritten during enrichment runs.
+# - To pin or unpin a video, edit this file and run `PYTHONPATH=. python3 src/v2_video_portal.py`.
+pinned_videos:
+  - id: Duvy6xS8R0k
+    url: https://www.youtube.com/watch?v=Duvy6xS8R0k
+    order: 1
+    spotlight_label: "Manfred Tech Career Report 2026"
+    badge: "PINNED · CAREER DATA"
+    category: "Fundamentals"
+    technology: "Tech Career and Industry"
+    title: "El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado"
+    year: "2026"
+    language: "Spanish"
+    stars: 5
+    ai_summary: "Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering. [SPANISH CONTENT]"
+  - id: AtB588q1j2g
+    url: https://www.youtube.com/watch?v=AtB588q1j2g
+    order: 2
+    spotlight_label: "GitHub Copilot Software Factory"
+    badge: "PINNED · AI AGENTS"
+    category: "AI and Future Operations"
+    technology: "GitHub Copilot and AI Agents"
+    title: "Así monté una Software Factory con GitHub Copilot"
+    year: "2026"
+    language: "Spanish"
+    stars: 5
+    ai_summary: "Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns. [SPANISH CONTENT]"

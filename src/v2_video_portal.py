@@ -1,3 +1,4 @@
+import html
 import yaml
 import os
 import re
@@ -5,6 +6,7 @@ from datetime import datetime
 from src.logger import log_event
 
 INVENTORY_PATH = "data/inventory.yaml"
+PINNED_VIDEOS_PATH = "data/pinned_videos.yaml"
 VIDEOS_DIR = "v2-docs/videos"
 VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
@@ -263,17 +265,107 @@ def _one_line_takeaway(summary: str, max_len: int = 175) -> str:
     return (cut if len(cut) >= 60 else first_sentence[: max_len - 1]).rstrip(",;:- ") + "…"
 
 
-def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
+def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
+    """Load declarative permanently pinned homepage videos from data/pinned_videos.yaml."""
+    if not path or not os.path.exists(path):
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            payload = yaml.safe_load(f) or {}
+        items = payload.get("pinned_videos") if isinstance(payload, dict) else payload
+        if not isinstance(items, list):
+            return []
+        valid = []
+        for idx, raw in enumerate(items, start=1):
+            if not isinstance(raw, dict):
+                continue
+            url = str(raw.get("url") or "").strip()
+            vid = str(raw.get("id") or "").strip()
+            if not url and vid:
+                url = f"https://www.youtube.com/watch?v={vid}"
+            if not url:
+                continue
+            item = dict(raw)
+            item["url"] = url
+            item["id"] = vid or extract_youtube_id(to_embed_url(url)) or ""
+            item["order"] = int(raw.get("order", idx))
+            valid.append(item)
+        valid.sort(key=lambda x: (x["order"], x["url"]))
+        return valid
+    except Exception as e:
+        log_event(f"[WARN] Failed to load pinned videos from {path}: {str(e)[:100]}")
+        return []
+
+
+def merge_pinned_videos_into_inventory(
+    inventory: dict,
+    pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
+) -> dict:
     """
-    Build a deterministic, zero-AI-token foldable Video Spotlight block for v2-docs/index.md.
-    Uses links only (zero iframes/thumbnails) so the V2 homepage remains lightweight, while
-    surfacing top highlighted titles directly in the folded admonition summary bar.
+    Return a shallow-merged inventory copy ensuring every entry declared in
+    data/pinned_videos.yaml is permanently present, marked featured/highlighted,
+    and ordered deterministically even if inventory flags were reset.
+    """
+    merged = dict(inventory) if isinstance(inventory, dict) else {}
+    pinned_specs = load_pinned_videos(pinned_videos_path)
+    if not pinned_specs:
+        return merged
+
+    id_to_url = {}
+    for url, entry in merged.items():
+        if not isinstance(entry, dict):
+            continue
+        vid = extract_youtube_id(to_embed_url(url))
+        if vid and vid not in id_to_url:
+            id_to_url[vid] = url
+
+    for spec in pinned_specs:
+        spec_url = spec["url"]
+        spec_vid = spec.get("id") or extract_youtube_id(to_embed_url(spec_url))
+        target_url = spec_url if spec_url in merged else id_to_url.get(spec_vid, spec_url)
+        existing = dict(merged.get(target_url) or {})
+
+        # Fill missing fields from declarative fallback while keeping rich inventory metadata
+        for key in ("title", "category", "technology", "year", "language", "stars", "ai_summary", "description"):
+            if not existing.get(key) and spec.get(key) is not None:
+                existing[key] = spec[key]
+
+        existing["is_featured_video"] = True
+        existing["highlight_on_index"] = True
+        existing["pinned_from_registry"] = True
+        existing["video_order"] = spec["order"]
+        if spec.get("spotlight_label"):
+            existing["spotlight_label"] = spec["spotlight_label"]
+        if spec.get("badge"):
+            existing["pin_badge"] = spec["badge"]
+        if str(existing.get("status") or "").lower() == "dead":
+            existing["status"] = "online"
+
+        merged[target_url] = existing
+        if spec_vid:
+            id_to_url[spec_vid] = target_url
+
+    return merged
+
+
+def build_video_spotlight_md(
+    inventory: dict,
+    max_items: int = 8,
+    pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
+) -> str:
+    """
+    Build a deterministic, zero-AI-token '## Featured and Recent Videos' section for v2-docs/index.md.
+    - Permanently pinned videos (from data/pinned_videos.yaml + highlight_on_index entries) render
+      as always-visible spotlight cards with lazy-loaded YouTube thumbnails and zero iframes.
+    - Dynamic recent talks and playlists auto-populate a 1-click foldable drawer collapsed by default.
     """
     if not isinstance(inventory, dict):
         return ""
 
+    effective_inv = merge_pinned_videos_into_inventory(inventory, pinned_videos_path=pinned_videos_path)
+
     raw_videos = []
-    for url, entry in inventory.items():
+    for url, entry in effective_inv.items():
         if not isinstance(entry, dict) or not entry.get("is_featured_video"):
             continue
         if str(entry.get("status") or "online").lower() == "dead":
@@ -293,6 +385,7 @@ def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
 
     pinned.sort(
         key=lambda item: (
+            0 if item[1].get("pinned_from_registry") else 1,
             item[1].get("video_order", 999),
             -_parse_discovered_ts(item[1].get("discovered_at")),
             -_parse_year_int(item[1].get("year")),
@@ -310,13 +403,14 @@ def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
         )
     )
 
-    selected = []
+    pinned_selected = []
+    recent_selected = []
     seen_video_ids = set()
     seen_subtopics = set()
     unpinned_per_track = {}
 
     for url, entry in pinned:
-        if len(selected) >= max_items:
+        if len(pinned_selected) >= max_items:
             break
         vid = extract_youtube_id(to_embed_url(url)) or url
         if vid in seen_video_ids:
@@ -325,10 +419,11 @@ def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
         clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
         seen_video_ids.add(vid)
         seen_subtopics.add((filename, clean_tech))
-        selected.append((url, entry, True))
+        pinned_selected.append((url, entry))
 
+    remaining_slots = max(max_items - len(pinned_selected), 0)
     for url, entry in unpinned:
-        if len(selected) >= max_items:
+        if len(recent_selected) >= remaining_slots:
             break
         vid = extract_youtube_id(to_embed_url(url)) or url
         if vid in seen_video_ids:
@@ -343,28 +438,17 @@ def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
         seen_video_ids.add(vid)
         seen_subtopics.add(subtopic_key)
         unpinned_per_track[filename] = unpinned_per_track.get(filename, 0) + 1
-        selected.append((url, entry, False))
+        recent_selected.append((url, entry))
 
-    if not selected:
+    if not pinned_selected and not recent_selected:
         return ""
 
-    preview_labels = [_shorten_spotlight_label(e) for _, e, _ in selected[:2]]
-    preview_str = " · ".join(lbl for lbl in preview_labels if lbl)
-    remaining = max(len(selected) - len(preview_labels), 0)
-    more_suffix = f" (+{remaining} recent talks)" if remaining > 0 else ""
-    header_title = (
-        f"🎥 Featured and Recent Videos — {preview_str}{more_suffix}"
-        if preview_str
-        else "🎥 Featured and Recent Videos"
-    )
+    # If no videos are explicitly pinned, promote up to 2 newest items into the visible spotlight row
+    if not pinned_selected and recent_selected:
+        pinned_selected = recent_selected[:2]
+        recent_selected = recent_selected[2:]
 
-    lines = [
-        VIDEO_SPOTLIGHT_START,
-        "",
-        f'??? tip "{header_title}"',
-    ]
-
-    for url, entry, is_pinned in selected:
+    def _resolve_video_links(url: str, entry: dict) -> tuple[str, str, str, str]:
         embed_url = to_embed_url(url)
         video_id = extract_youtube_id(embed_url)
         filename, theme_title = get_target_file(
@@ -379,34 +463,117 @@ def build_video_spotlight_md(inventory: dict, max_items: int = 8) -> str:
         else:
             hub_href = f"/videos/{hub_slug}/#{get_slug(clean_tech)}"
             watch_href = url
+        return video_id or "", theme_title, hub_href, watch_href
 
+    lines = [
+        VIDEO_SPOTLIGHT_START,
+        "",
+        "## Featured and Recent Videos",
+        "",
+        '<div class="video-spotlight-section" markdown="1">',
+        '<div class="video-spotlight-grid">',
+    ]
+
+    for url, entry in pinned_selected:
+        video_id, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
         safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+        html_title = html.escape(safe_title)
         raw_summary = entry.get("ai_summary") or entry.get("description") or ""
         is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
         year = str(entry.get("year") or "").strip()
         year_part = f" · {year}" if year and year != "N/A" else ""
-        lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
-        lead_icon = "📌 " if is_pinned else "🆕 "
-        takeaway = _one_line_takeaway(raw_summary)
-        takeaway_part = f" — {takeaway}" if takeaway else ""
+        label_str = _shorten_spotlight_label(entry)
+        meta_parts = [theme_title + year_part]
+        if label_str and label_str.lower() != theme_title.lower():
+            meta_parts.append(label_str)
+        meta_html = html.escape(" · ".join(meta_parts))
+        takeaway_html = html.escape(_one_line_takeaway(raw_summary, max_len=165))
+        badge_text = html.escape(str(entry.get("pin_badge") or "PINNED SPOTLIGHT"))
+        lang_badge = '<span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>' if is_sp else '<span class="video-spotlight-card__lang">EN</span>'
 
-        lines.append(
-            f"    - {lead_icon}**[{safe_title}]({hub_href})** (`{theme_title}`{year_part}){lang_part}{takeaway_part} · [YouTube]({watch_href})"
-        )
+        if video_id:
+            media_block = (
+                f'  <a href="{hub_href}" class="video-spotlight-card__media" title="Open {html_title} in Video Hub">\n'
+                f'    <img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />\n'
+                f'    <span class="video-spotlight-card__badge">📌 {badge_text}</span>\n'
+                f'    {lang_badge}\n'
+                f'    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>\n'
+                f'  </a>'
+            )
+        else:
+            media_block = (
+                f'  <a href="{hub_href}" class="video-spotlight-card__media video-spotlight-card__media--playlist" title="Open {html_title} in Video Hub">\n'
+                f'    <span class="video-spotlight-card__badge">📌 {badge_text}</span>\n'
+                f'    {lang_badge}\n'
+                f'    <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>\n'
+                f'  </a>'
+            )
 
+        lines.extend([
+            '<article class="video-spotlight-card">',
+            media_block,
+            '  <div class="video-spotlight-card__body">',
+            f'    <div class="video-spotlight-card__meta">{meta_html}</div>',
+            f'    <div class="video-spotlight-card__title"><a href="{hub_href}">{html_title}</a></div>',
+            f'    <p class="video-spotlight-card__summary">{takeaway_html}</p>',
+            '    <div class="video-spotlight-card__actions">',
+            f'      <a href="{hub_href}" class="video-spotlight-card__cta">▶ Open in Video Hub</a>',
+            f'      <a href="{watch_href}" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>',
+            '    </div>',
+            '  </div>',
+            '</article>',
+        ])
+
+    lines.append("</div>")
     lines.append("")
+
+    if recent_selected:
+        recent_count = len(recent_selected)
+        noun = "Talk" if recent_count == 1 else "Talks and Playlists"
+        lines.append('<details class="devops-stack-details video-recent-details" markdown="1">')
+        lines.append(
+            f'<summary class="devops-stack-summary video-recent-summary">🎬 +{recent_count} Recent Curated {noun} (Auto-Updated · Click to expand)</summary>'
+        )
+        lines.append("")
+        for url, entry in recent_selected:
+            _, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
+            safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+            raw_summary = entry.get("ai_summary") or entry.get("description") or ""
+            is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
+            year = str(entry.get("year") or "").strip()
+            year_part = f" · {year}" if year and year != "N/A" else ""
+            lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
+            takeaway = _one_line_takeaway(raw_summary)
+            takeaway_part = f" — {takeaway}" if takeaway else ""
+            lines.append(
+                f"- 🆕 **[{safe_title}]({hub_href})** (`{theme_title}`{year_part}){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+            )
+        lines.append("")
+        lines.append("</details>")
+        lines.append("")
+
+    lines.append('<div class="video-spotlight-footer">')
     lines.append(
-        f"    🎬 [**Explore all {total_videos} curated architectural talks in the Agentic Video Hub →**](/videos/)"
+        '  <span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>'
     )
+    lines.append(
+        f'  <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all {total_videos} Curated Talks in Video Hub →</a>'
+    )
+    lines.append("</div>")
+    lines.append("</div>")
     lines.append("")
     lines.append(VIDEO_SPOTLIGHT_END)
     return "\n".join(lines)
 
 
-def refresh_index_video_spotlight(inventory: dict, index_path: str = "v2-docs/index.md") -> bool:
+def refresh_index_video_spotlight(
+    inventory: dict,
+    index_path: str = "v2-docs/index.md",
+    pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
+) -> bool:
     if not os.path.exists(index_path):
         return False
-    spotlight_md = build_video_spotlight_md(inventory)
+    spotlight_md = build_video_spotlight_md(inventory, pinned_videos_path=pinned_videos_path)
     if not spotlight_md:
         return False
     try:
@@ -427,7 +594,7 @@ def refresh_index_video_spotlight(inventory: dict, index_path: str = "v2-docs/in
 
 def generate_v2_videos():
     from src.inventory_manager import load_inventory
-    inventory = load_inventory()
+    inventory = merge_pinned_videos_into_inventory(load_inventory())
 
     featured_videos = []
     for url, entry in inventory.items():

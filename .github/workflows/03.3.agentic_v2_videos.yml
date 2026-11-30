@@ -7,6 +7,7 @@ on:
     paths:
       - 'src/v2_video_portal.py'
       - 'src/enrich_videos.py'
+      - 'data/pinned_videos.yaml'
   schedule:
     - cron: '0 6 1 * *'  # Runs on the 1st of every month at 06:00 UTC (every ~30 days)
   workflow_dispatch:

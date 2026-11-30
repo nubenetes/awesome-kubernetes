@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.17.3]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.3) - 2026-11-30
+
+### Added
+- **Declarative Pinned Videos Registry (`data/pinned_videos.yaml`, `src/v2_video_portal.py`, `tests/test_video_spotlight.py`)**:
+  - Introduced `data/pinned_videos.yaml` as the authoritative, human-editable registry for permanently pinned V2 homepage videos with fallback metadata, ensuring pinned entries never drop out during automated enrichment runs and automatically triggering zero-token V2 Video Hub rebuilds via `03.3.agentic_v2_videos.yml`.
+
+### Changed
+- **V2 Homepage `## Featured and Recent Videos` Section Redesign (`src/v2_video_portal.py`, `docs/static/v2_elite.css`, `v2-docs/index.md`)**:
+  - Promoted the homepage video showcase to a dedicated `## Featured and Recent Videos` section (visible in the right-hand TOC) with always-visible responsive pinned spotlight cards (lazy-loaded `i.ytimg.com` thumbnails, zero iframes, Video Hub deep-links + YouTube links) above a 1-click foldable `<details>` drawer for auto-updated dynamic recent talks and playlists.
+- **Foldable Big Picture Breakdowns ([PR #662](https://github.com/nubenetes/awesome-kubernetes/pull/662))**:
+  - Wrapped *Layer-by-Layer Production Breakdown* and *Layer-by-Layer AI Production Breakdown* in collapsed-by-default 1-click `<details class="devops-stack-details">` blocks.
+
 ## [[2.17.2]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.2) - 2026-11-29
 
 ### Changed
