@@ -470,7 +470,7 @@ def build_video_spotlight_md(
         "",
         "## Featured and Recent Videos",
         "",
-        '<div class="video-spotlight-section" markdown="1">',
+        '<div class="video-spotlight-section">',
         '<div class="video-spotlight-grid">',
     ]
 
@@ -486,44 +486,48 @@ def build_video_spotlight_md(
         meta_parts = [theme_title + year_part]
         if label_str and label_str.lower() != theme_title.lower():
             meta_parts.append(label_str)
+        if is_sp:
+            meta_parts.append("[SPANISH CONTENT]")
         meta_html = html.escape(" · ".join(meta_parts))
         takeaway_html = html.escape(_one_line_takeaway(raw_summary, max_len=165))
-        badge_text = html.escape(str(entry.get("pin_badge") or "PINNED SPOTLIGHT"))
-        lang_badge = '<span class="video-spotlight-card__lang">ES · [SPANISH CONTENT]</span>' if is_sp else '<span class="video-spotlight-card__lang">EN</span>'
+        badge_text = html.escape(str(entry.get("pin_badge") or "PINNED"))
+        lang_code = "ES" if is_sp else "EN"
+        lang_badge = f'<span class="video-spotlight-card__lang">{lang_code}</span>'
 
         if video_id:
-            media_block = (
-                f'  <a href="{hub_href}" class="video-spotlight-card__media" title="Open {html_title} in Video Hub">\n'
-                f'    <img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />\n'
-                f'    <span class="video-spotlight-card__badge">📌 {badge_text}</span>\n'
-                f'    {lang_badge}\n'
-                f'    <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>\n'
-                f'  </a>'
-            )
+            media_lines = [
+                f'<a href="{hub_href}" class="video-spotlight-card__media" title="Open {html_title} in Video Hub">',
+                f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />',
+                f'<span class="video-spotlight-card__badge">📌 {badge_text}</span>',
+                lang_badge,
+                '<span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>',
+                '</a>',
+            ]
         else:
-            media_block = (
-                f'  <a href="{hub_href}" class="video-spotlight-card__media video-spotlight-card__media--playlist" title="Open {html_title} in Video Hub">\n'
-                f'    <span class="video-spotlight-card__badge">📌 {badge_text}</span>\n'
-                f'    {lang_badge}\n'
-                f'    <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>\n'
-                f'  </a>'
-            )
+            media_lines = [
+                f'<a href="{hub_href}" class="video-spotlight-card__media video-spotlight-card__media--playlist" title="Open {html_title} in Video Hub">',
+                f'<span class="video-spotlight-card__badge">📌 {badge_text}</span>',
+                lang_badge,
+                '<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>',
+                '</a>',
+            ]
 
+        lines.append('<div class="video-spotlight-card">')
+        lines.extend(media_lines)
         lines.extend([
-            '<article class="video-spotlight-card">',
-            media_block,
-            '  <div class="video-spotlight-card__body">',
-            f'    <div class="video-spotlight-card__meta">{meta_html}</div>',
-            f'    <div class="video-spotlight-card__title"><a href="{hub_href}">{html_title}</a></div>',
-            f'    <p class="video-spotlight-card__summary">{takeaway_html}</p>',
-            '    <div class="video-spotlight-card__actions">',
-            f'      <a href="{hub_href}" class="video-spotlight-card__cta">▶ Open in Video Hub</a>',
-            f'      <a href="{watch_href}" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>',
-            '    </div>',
-            '  </div>',
-            '</article>',
+            '<div class="video-spotlight-card__body">',
+            f'<div class="video-spotlight-card__meta">{meta_html}</div>',
+            f'<div class="video-spotlight-card__title"><a href="{hub_href}">{html_title}</a></div>',
+            f'<p class="video-spotlight-card__summary">{takeaway_html}</p>',
+            '<div class="video-spotlight-card__actions">',
+            f'<a href="{hub_href}" class="video-spotlight-card__cta">▶ Open in Video Hub</a>',
+            f'<a href="{watch_href}" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>',
+            '</div>',
+            '</div>',
+            '</div>',
         ])
 
+    lines.append("</div>")
     lines.append("</div>")
     lines.append("")
 
@@ -554,12 +558,11 @@ def build_video_spotlight_md(
 
     lines.append('<div class="video-spotlight-footer">')
     lines.append(
-        '  <span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>'
+        '<span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>'
     )
     lines.append(
-        f'  <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all {total_videos} Curated Talks in Video Hub →</a>'
+        f'<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all {total_videos} Curated Talks in Video Hub →</a>'
     )
-    lines.append("</div>")
     lines.append("</div>")
     lines.append("")
     lines.append(VIDEO_SPOTLIGHT_END)
