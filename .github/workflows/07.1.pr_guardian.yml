@@ -97,8 +97,7 @@ jobs:
           GH_TOKEN: ${{ secrets.AUTOMERGE_PAT || secrets.GITHUB_TOKEN }}
           GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
-          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          PR_GUARDIAN_ALLOW_PAID_FALLBACK: "false"
           PR_NUMBER: ${{ github.event.inputs.pr_number || (github.event_name == 'schedule' && 'all_open') || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           WORKFLOW_HEAD_SHA: ${{ github.event.workflow_run.head_sha || '' }}

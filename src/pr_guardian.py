@@ -1276,8 +1276,9 @@ async def verify_semantic_placement(
         if evaluations is not None:
             provider_used = "Gemini Free Tier (€0.00)"
 
-    # Cascade 3: Existing Gemini Flash/Lite selector (~350 tokens ≈ €0.00004)
-    if evaluations is None:
+    # Cascade 3 (Opt-in only): Existing Gemini Flash/Lite selector (disabled by default so external PRs stay strictly €0.00)
+    allow_paid_fallback = os.getenv("PR_GUARDIAN_ALLOW_PAID_FALLBACK", "false").strip().lower() == "true"
+    if evaluations is None and allow_paid_fallback:
         try:
             raw = await call_gemini_with_retry(
                 prompt,
