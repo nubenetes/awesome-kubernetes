@@ -210,9 +210,27 @@ def is_spanish(title, summary, language=""):
         return True
     if "[SPANISH CONTENT]" in str(summary or "") or "[SPANISH CONTENT]" in str(title or ""):
         return True
-    if str(title or "").strip().startswith("¿"):
+    t = str(title or "").strip()
+    if t.startswith("¿") or t.startswith("¡"):
+        return True
+    if re.search(r"[ñ¿¡áéíóúÁÉÍÓÚ]", t):
         return True
     return False
+
+
+def is_nubenetes_video(url: str, entry: dict) -> bool:
+    """Return True if the video belongs to the official @nubenetes channel (NotebookLM series)."""
+    if not isinstance(entry, dict):
+        return False
+    comp = str(entry.get("company") or "").strip().lower()
+    prov = str(entry.get("source_provenance") or "").strip().lower()
+    title = str(entry.get("title") or "").strip().lower()
+    return (
+        "nubenetes" in comp
+        or "nubenetes" in prov
+        or title.startswith("nubenetes ")
+        or title.startswith("⭐ nubenetes ")
+    )
 
 
 def _parse_year_int(val) -> int:
@@ -710,48 +728,99 @@ def build_video_spotlight_md(
                 seen_short_subtopics.add((filename, clean_tech))
                 shorts_selected.append((url, entry, False))
 
-    # Build folded Top Curated Talks drawer ranked numerically by (views + likes + comments)
-    drawer_candidates = [
-        (u, e) for u, e in unpinned if not bool(e.get("highlight_short"))
-    ]
-    has_any_stats = any(_engagement_total(e) > 0 for _, e in drawer_candidates)
-    drawer_candidates.sort(
-        key=lambda item: (
-            1 if is_short_video(item[0], item[1]) else 0,
-            -_engagement_total(item[1]),
-            -int(item[1].get("yt_views") or 0),
-            -int(item[1].get("yt_likes") or 0),
-            -int(item[1].get("yt_comments") or 0),
-            -compute_video_impact_score(item[1], ref_ts),
-            -_parse_discovered_ts(item[1].get("discovered_at")),
-            item[1].get("video_order", 999),
-            item[0],
+    # Build 5 Top-15 engagement-ranked buckets (individual YouTube videos only):
+    # 1. Nubenetes EN Shorts | 2. Nubenetes EN Long | 3. Nubenetes ES Shorts
+    # 4. Nubenetes ES Long   | 5. External Community Videos (non-NotebookLM)
+    def _rank_bucket(candidates: list[tuple[str, dict]], limit: int = 15) -> list[tuple[str, dict]]:
+        candidates.sort(
+            key=lambda item: (
+                -_engagement_total(item[1]),
+                -int(item[1].get("yt_views") or 0),
+                -int(item[1].get("yt_likes") or 0),
+                -int(item[1].get("yt_comments") or 0),
+                -compute_video_impact_score(item[1], ref_ts),
+                -_parse_discovered_ts(item[1].get("discovered_at")),
+                item[1].get("video_order", 999),
+                item[0],
+            )
         )
-    )
+        picked = []
+        local_seen = set()
+        for u, e in candidates:
+            if len(picked) >= limit:
+                break
+            vid = extract_youtube_id(to_embed_url(u))
+            if not vid or vid in local_seen:
+                continue
+            local_seen.add(vid)
+            picked.append((u, e))
+        return picked
 
-    remaining_slots = max(max_items - len(pinned_selected), 0)
-    for url, entry in drawer_candidates:
-        if len(recent_selected) >= remaining_slots:
-            break
-        vid = extract_youtube_id(to_embed_url(url)) or url
-        if vid in seen_video_ids:
-            continue
-        filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
-        clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
-        subtopic_key = (filename, clean_tech)
-        if not has_any_stats and subtopic_key in seen_subtopics:
-            continue
-        seen_video_ids.add(vid)
-        seen_subtopics.add(subtopic_key)
-        recent_selected.append((url, entry))
+    nub_en_shorts_raw = []
+    nub_en_long_raw = []
+    nub_es_shorts_raw = []
+    nub_es_long_raw = []
+    external_raw = []
 
-    if not pinned_selected and not shorts_selected and not recent_selected:
+    for u, e in raw_videos:
+        vid = extract_youtube_id(to_embed_url(u))
+        if not vid:
+            continue
+        raw_sum = e.get("ai_summary") or e.get("description") or ""
+        sp = is_spanish(e.get("title", ""), raw_sum, e.get("language", ""))
+        sh = is_short_video(u, e)
+        if not is_nubenetes_video(u, e):
+            external_raw.append((u, e))
+        elif sp and sh:
+            nub_es_shorts_raw.append((u, e))
+        elif sp and not sh:
+            nub_es_long_raw.append((u, e))
+        elif not sp and sh:
+            nub_en_shorts_raw.append((u, e))
+        else:
+            nub_en_long_raw.append((u, e))
+
+    drawer_limit = max(min(max_items, 15), 1)
+    ranked_drawers = [
+        (
+            "nubenetes-en-shorts",
+            "⚡ Top {n} Nubenetes Shorts (English · Views + Likes + Comments)",
+            _rank_bucket(nub_en_shorts_raw, limit=drawer_limit),
+            "No English Nubenetes Shorts indexed yet.",
+        ),
+        (
+            "nubenetes-en-long",
+            "🎬 Top {n} Nubenetes Deep Dives (English · Views + Likes + Comments)",
+            _rank_bucket(nub_en_long_raw, limit=drawer_limit),
+            "No English Nubenetes long-form talks indexed yet.",
+        ),
+        (
+            "nubenetes-es-shorts",
+            "⚡ Top {n} Nubenetes Shorts (Español · Views + Likes + Comments)",
+            _rank_bucket(nub_es_shorts_raw, limit=drawer_limit),
+            "Todavía no hay Shorts en español indexados en `@nubenetes` — esta lista se rellenará automáticamente en cuanto se publiquen.",
+        ),
+        (
+            "nubenetes-es-long",
+            "🎬 Top {n} Nubenetes Deep Dives (Español · Views + Likes + Comments)",
+            _rank_bucket(nub_es_long_raw, limit=drawer_limit),
+            "Todavía no hay vídeos largos en español indexados en `@nubenetes`.",
+        ),
+        (
+            "external-curated",
+            "🌍 Top {n} Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments)",
+            _rank_bucket(external_raw, limit=drawer_limit),
+            "No external curated videos indexed yet.",
+        ),
+    ]
+
+    if not pinned_selected and not shorts_selected and not any(items for _, _, items, _ in ranked_drawers):
         return ""
 
-    # If no videos are explicitly pinned, promote up to 2 newest items into the visible spotlight row
-    if not pinned_selected and recent_selected:
-        pinned_selected = recent_selected[:2]
-        recent_selected = recent_selected[2:]
+    # If no videos are explicitly pinned, promote up to 2 top external/long videos into the spotlight row
+    if not pinned_selected:
+        fallback_pool = ranked_drawers[4][2] or ranked_drawers[1][2] or ranked_drawers[0][2]
+        pinned_selected = fallback_pool[:2]
 
     def _resolve_video_links(url: str, entry: dict) -> tuple[str, str, str, str]:
         embed_url = to_embed_url(url)
@@ -903,47 +972,56 @@ def build_video_spotlight_md(
     lines.append("</div>")
     lines.append("")
 
-    if recent_selected:
-        recent_count = len(recent_selected)
-        noun = "Talk" if recent_count == 1 else "Talks and Playlists"
-        lines.append('<details class="devops-stack-details video-recent-details" markdown="1">')
+    lines.append('<div class="video-ranked-drawers" markdown="1">')
+    lines.append("")
+    for drawer_key, title_tpl, drawer_items, empty_msg in ranked_drawers:
+        count = len(drawer_items)
+        summary_label = title_tpl.format(n=count) if count > 0 else title_tpl.replace("Top {n} ", "")
         lines.append(
-            f'<summary class="devops-stack-summary video-recent-summary">🎬 Top {recent_count} Curated {noun} (Ranked by Views + Likes + Comments · Click to expand)</summary>'
+            f'<details class="devops-stack-details video-recent-details" data-video-drawer="{drawer_key}" markdown="1">'
+        )
+        lines.append(
+            f'<summary class="devops-stack-summary video-recent-summary">{summary_label} · Click to expand</summary>'
         )
         lines.append("")
-        for rank, (url, entry) in enumerate(recent_selected, start=1):
-            _, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
-            safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
-            raw_summary = entry.get("ai_summary") or entry.get("description") or ""
-            is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
-            date_str = _format_video_date(entry)
-            dur_str = _format_video_duration(entry)
-            fresh_tag = "🆕 " if _is_fresh_video(entry, ref_ts) else ""
-            meta_tokens = [theme_title]
-            if date_str:
-                meta_tokens.append(date_str)
-            if dur_str:
-                meta_tokens.append(dur_str)
-            v_cnt = max(int(entry.get("yt_views") or 0), 0)
-            l_cnt = max(int(entry.get("yt_likes") or 0), 0)
-            c_cnt = max(int(entry.get("yt_comments") or 0), 0)
-            if v_cnt + l_cnt + c_cnt > 0:
-                stats_bits = [f"{_format_compact_count(v_cnt)} views"]
-                if l_cnt > 0:
-                    stats_bits.append(f"{_format_compact_count(l_cnt)} likes")
-                if c_cnt > 0:
-                    stats_bits.append(f"{_format_compact_count(c_cnt)} comments")
-                meta_tokens.append(" · ".join(stats_bits))
-            meta_block = " · ".join(meta_tokens)
-            lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
-            takeaway = _one_line_takeaway(raw_summary)
-            takeaway_part = f" — {takeaway}" if takeaway else ""
-            lines.append(
-                f"{rank}. {fresh_tag}**[{safe_title}]({hub_href})** (`{meta_block}`){lang_part}{takeaway_part} · [YouTube]({watch_href})"
-            )
+        if not drawer_items:
+            lines.append(f"*{empty_msg}*")
+        else:
+            for rank, (url, entry) in enumerate(drawer_items, start=1):
+                _, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
+                safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+                raw_summary = entry.get("ai_summary") or entry.get("description") or ""
+                is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
+                date_str = _format_video_date(entry)
+                dur_str = _format_video_duration(entry)
+                fresh_tag = "🆕 " if _is_fresh_video(entry, ref_ts) else ""
+                meta_tokens = [theme_title]
+                if date_str:
+                    meta_tokens.append(date_str)
+                if dur_str:
+                    meta_tokens.append(dur_str)
+                v_cnt = max(int(entry.get("yt_views") or 0), 0)
+                l_cnt = max(int(entry.get("yt_likes") or 0), 0)
+                c_cnt = max(int(entry.get("yt_comments") or 0), 0)
+                if v_cnt + l_cnt + c_cnt > 0:
+                    stats_bits = [f"{_format_compact_count(v_cnt)} views"]
+                    if l_cnt > 0:
+                        stats_bits.append(f"{_format_compact_count(l_cnt)} likes")
+                    if c_cnt > 0:
+                        stats_bits.append(f"{_format_compact_count(c_cnt)} comments")
+                    meta_tokens.append(" · ".join(stats_bits))
+                meta_block = " · ".join(meta_tokens)
+                lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
+                takeaway = _one_line_takeaway(raw_summary)
+                takeaway_part = f" — {takeaway}" if takeaway else ""
+                lines.append(
+                    f"{rank}. {fresh_tag}**[{safe_title}]({hub_href})** (`{meta_block}`){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+                )
         lines.append("")
         lines.append("</details>")
         lines.append("")
+    lines.append("</div>")
+    lines.append("")
 
     lines.append('<div class="video-spotlight-footer">')
     lines.append(

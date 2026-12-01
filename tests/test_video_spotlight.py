@@ -111,13 +111,13 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('href="/videos/ai-agents/#video-AtB588q1j2g"', md)
         # Pinned cards appear BEFORE the folded recent drawer
         self.assertLess(md.index("video-spotlight-grid"), md.index("video-recent-details"))
-        # Recent drawer is folded by default (no `open` attribute) and renders an ordered list
-        self.assertIn('<details class="devops-stack-details video-recent-details" markdown="1">', md)
-        self.assertNotIn('<details class="devops-stack-details video-recent-details" open', md)
-        self.assertIn("Top 2 Curated Talks and Playlists", md)
-        # Playlist deduplicated to 1 episode (Episode 0) inside the folded drawer
-        self.assertIn("Foundry Agents Series Episode 0", md)
-        self.assertNotIn("Foundry Agents Series Episode 1", md)
+        # All 5 folded drawers are present and closed by default (no `open` attribute)
+        self.assertIn('data-video-drawer="nubenetes-en-shorts"', md)
+        self.assertIn('data-video-drawer="nubenetes-en-long"', md)
+        self.assertIn('data-video-drawer="nubenetes-es-shorts"', md)
+        self.assertIn('data-video-drawer="nubenetes-es-long"', md)
+        self.assertIn('data-video-drawer="external-curated"', md)
+        self.assertNotIn('video-recent-details" open', md)
         # Markdown inside <details> renders cleanly into <ol><li> with ZERO broken <pre><code> blocks or DOM leaks
         rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list", "admonition", "pymdownx.details"])
         self.assertIn("<ol", rendered_html)
@@ -185,8 +185,8 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn(VIDEO_SPOTLIGHT_END, index_md)
         self.assertIn("## Featured and Recent Videos", index_md)
         self.assertIn('class="video-spotlight-grid"', index_md)
-        self.assertIn('<details class="devops-stack-details video-recent-details" markdown="1">', index_md)
-        self.assertNotIn('<details class="devops-stack-details video-recent-details" open', index_md)
+        self.assertIn('class="video-ranked-drawers" markdown="1"', index_md)
+        self.assertNotIn('video-recent-details" open', index_md)
 
         # Every video in data/pinned_videos.yaml must be permanently displayed on the homepage
         for spec in load_pinned_videos(PINNED_VIDEOS_PATH):
@@ -217,13 +217,17 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("openTargetVideoFromHash", js)
         self.assertIn("#video-", js)
 
-        # Shorts strip rendered on homepage with expandable 2nd row and all declarative pinned_shorts
+        # Shorts strip rendered on homepage with expandable 2nd row and all 5 Top-15 drawers
         self.assertIn('class="video-shorts-strip"', index_md)
         self.assertIn('class="video-shorts-grid"', index_md)
         self.assertIn('id="shorts-expand-more"', index_md)
         self.assertIn('video-short-card--extra', index_md)
         self.assertIn("Show 5 more Shorts", index_md)
-        self.assertIn("Top 15 Curated Talks and Playlists", index_md)
+        for key in ("nubenetes-en-shorts", "nubenetes-en-long", "nubenetes-es-shorts", "nubenetes-es-long", "external-curated"):
+            self.assertIn(f'data-video-drawer="{key}"', index_md)
+        self.assertIn("Top 15 Nubenetes Shorts (English", index_md)
+        self.assertIn("Top 15 Nubenetes Deep Dives (English", index_md)
+        self.assertIn("Top 15 Community & External Videos in Nubenetes", index_md)
         for spec in load_pinned_shorts(PINNED_VIDEOS_PATH):
             self.assertIn(spec["id"], index_md, f"Pinned Short {spec['id']} missing from v2-docs/index.md")
 

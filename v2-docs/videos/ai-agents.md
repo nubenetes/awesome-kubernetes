@@ -1407,7 +1407,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
 <div id="video-Tvz-CxJr9nM" class="v2-video-anchor"></div>
 
-??? note "🎬 Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema"
+??? note "🎬 Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema [SPANISH CONTENT]"
     !!! info "Architectural Summary"
         Analiza la transición estratégica de la IA en imagen médica desde algoritmos aislados hacia plataformas de orquestación integradas en flujos clínicos reales e interoperables con sistemas hospitalarios (PACS/RIS). En el contexto Cloud Native de 2026, subraya la urgencia de implementar arquitecturas de MLOps robustas con observabilidad continua para prevenir el deterioro silencioso ('algoritmos zombi') y garantizar el cumplimiento estricto del EU AI Act y certificaciones sanitarias.
 
@@ -1424,7 +1424,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
 <div id="video-ykrlQKFAhgI" class="v2-video-anchor"></div>
 
-??? note "🎬 La Corrección Clínica en IA Médica: Estrategia e Imagen en España"
+??? note "🎬 La Corrección Clínica en IA Médica: Estrategia e Imagen en España [SPANISH CONTENT]"
     !!! info "Architectural Summary"
         Analiza la transición arquitectónica y operativa desde prototipos aislados de IA médica hacia plataformas integradas de orquestación clínica en flujos PACS/RIS para 2026. Detalla cómo combatir la deriva de modelos ('algoritmos zombis') mediante canalizaciones de MLOps y observabilidad continua tras variaciones de escáneres o poblaciones. Establece los requisitos técnicos para cumplir con el marco regulatorio europeo (EU AI Act, MDR) y asegurar la trazabilidad poscomercialización a nivel hospitalario.
 
@@ -1528,7 +1528,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
 <div id="video-Y5g-xEnYMYw" class="v2-video-anchor"></div>
 
-??? note "🎬 Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción"
+??? note "🎬 Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción [SPANISH CONTENT]"
     !!! info "Architectural Summary"
         Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. It details the transition to the unified `azure-ai-projects` SDK and `AIProjectClient` to orchestrate models, agents, and continuous automated evaluation pipelines (including groundedness metrics and Azure AI Content Safety guardrails). This guidance is vital for enterprise MLOps teams standardizing model lifecycle management and safe AI agent deployments in modern cloud environments.
 
@@ -2030,7 +2030,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 Nubenetes Microsoft Foundry: Arquitectura y Migración Empresarial de IA"
+??? note "🎬 Nubenetes Microsoft Foundry: Arquitectura y Migración Empresarial de IA [SPANISH CONTENT]"
     !!! info "Architectural Summary"
         This architectural guide details the enterprise migration and consolidation of Azure AI services into Microsoft Azure AI Foundry under a unified control plane with Microsoft.CognitiveServices/accounts. It demonstrates multi-tenant project compartmentalization using the azure-ai-projects SDK and AIProjectClient, establishing rigorous automated LLM evaluations for groundedness, coherence, and safety. Designed for resilient cloud-native AI workloads, it emphasizes zero-trust enterprise isolation via Azure Private Link and streamlined model lifecycle management.
 
