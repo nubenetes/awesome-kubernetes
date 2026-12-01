@@ -1,4 +1,5 @@
 import html
+import json
 import math
 import yaml
 import os
@@ -1033,8 +1034,220 @@ def build_video_spotlight_md(
     )
     lines.append("</div>")
     lines.append("")
+    jsonld_entries = list(pinned_selected) + [(u, e) for u, e, _ in shorts_selected]
+    jsonld_tag = build_video_jsonld_script(jsonld_entries, list_name="Nubenetes Featured Cloud Native and AI Videos")
+    if jsonld_tag:
+        lines.append(jsonld_tag)
+        lines.append("")
     lines.append(VIDEO_SPOTLIGHT_END)
     return "\n".join(lines)
+
+
+def _duration_to_iso8601(dur_str: str) -> str:
+    s = str(dur_str or "").strip()
+    if not s:
+        return ""
+    if s.upper().startswith("PT"):
+        return s.upper()
+    parts = s.split(":")
+    if not all(p.isdigit() for p in parts):
+        return ""
+    if len(parts) == 2:
+        m, sec = int(parts[0]), int(parts[1])
+        return f"PT{m}M{sec}S" if m > 0 else f"PT{sec}S"
+    if len(parts) == 3:
+        h, m, sec = int(parts[0]), int(parts[1]), int(parts[2])
+        return f"PT{h}H{m}M{sec}S"
+    return ""
+
+
+def build_video_jsonld_script(
+    video_entries: list[tuple[str, dict]],
+    list_name: str = "Nubenetes Featured Cloud Native and AI Videos",
+) -> str:
+    """Emit a compact Schema.org ItemList of VideoObject JSON-LD entries for SEO."""
+    items = []
+    seen_ids = set()
+    for url, entry in video_entries:
+        if not isinstance(entry, dict):
+            continue
+        vid = extract_youtube_id(to_embed_url(url))
+        if not vid or vid in seen_ids:
+            continue
+        seen_ids.add(vid)
+        title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+        desc = _one_line_takeaway(entry.get("ai_summary") or entry.get("description") or title, max_len=240)
+        date_str = _format_video_date(entry)
+        upload_date = (
+            str(entry.get("yt_published_at") or "").strip()
+            or (f"{date_str}T00:00:00Z" if len(date_str) == 10 else "")
+        )
+        content_url = (
+            f"https://www.youtube.com/shorts/{vid}"
+            if is_short_video(url, entry)
+            else f"https://www.youtube.com/watch?v={vid}"
+        )
+        video_obj = {
+            "@type": "VideoObject",
+            "name": title,
+            "description": desc,
+            "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"],
+            "embedUrl": f"https://www.youtube.com/embed/{vid}",
+            "contentUrl": content_url,
+        }
+        if upload_date:
+            video_obj["uploadDate"] = upload_date
+        iso_dur = _duration_to_iso8601(_format_video_duration(entry))
+        if iso_dur:
+            video_obj["duration"] = iso_dur
+        views = max(int(entry.get("yt_views") or 0), 0)
+        if views > 0:
+            video_obj["interactionStatistic"] = {
+                "@type": "InteractionCounter",
+                "interactionType": {"@type": "WatchAction"},
+                "userInteractionCount": views,
+            }
+        items.append({
+            "@type": "ListItem",
+            "position": len(items) + 1,
+            "item": video_obj,
+        })
+    if not items:
+        return ""
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": list_name,
+        "numberOfItems": len(items),
+        "itemListElement": items,
+    }
+    safe_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{safe_json}</script>'
+
+
+def build_ranked_video_drawers_md(
+    inventory: dict,
+    max_items: int = 15,
+    pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
+) -> tuple[str, list[tuple[str, dict]]]:
+    """Build the 5 folded engagement-ranked Top-15 drawers (reusable on homepage & /videos/)."""
+    if not isinstance(inventory, dict):
+        return "", []
+    effective_inv = merge_pinned_videos_into_inventory(inventory, pinned_videos_path=pinned_videos_path)
+    raw_videos = [
+        (u, e)
+        for u, e in effective_inv.items()
+        if isinstance(e, dict)
+        and e.get("is_featured_video")
+        and str(e.get("status") or "online").lower() != "dead"
+    ]
+    if not raw_videos:
+        return "", []
+
+    ref_ts = max((_parse_discovered_ts(e.get("discovered_at")) for _, e in raw_videos), default=0.0)
+
+    def _rank(candidates: list[tuple[str, dict]], limit: int) -> list[tuple[str, dict]]:
+        candidates.sort(
+            key=lambda item: (
+                -_engagement_total(item[1]),
+                -int(item[1].get("yt_views") or 0),
+                -int(item[1].get("yt_likes") or 0),
+                -int(item[1].get("yt_comments") or 0),
+                -compute_video_impact_score(item[1], ref_ts),
+                -_parse_discovered_ts(item[1].get("discovered_at")),
+                item[1].get("video_order", 999),
+                item[0],
+            )
+        )
+        picked, local_seen = [], set()
+        for u, e in candidates:
+            if len(picked) >= limit:
+                break
+            vid = extract_youtube_id(to_embed_url(u))
+            if not vid or vid in local_seen:
+                continue
+            local_seen.add(vid)
+            picked.append((u, e))
+        return picked
+
+    nub_en_sh, nub_en_lg, nub_es_sh, nub_es_lg, ext_all = [], [], [], [], []
+    for u, e in raw_videos:
+        if not extract_youtube_id(to_embed_url(u)):
+            continue
+        raw_sum = e.get("ai_summary") or e.get("description") or ""
+        sp = is_spanish(e.get("title", ""), raw_sum, e.get("language", ""))
+        sh = is_short_video(u, e)
+        if not is_nubenetes_video(u, e):
+            ext_all.append((u, e))
+        elif sp and sh:
+            nub_es_sh.append((u, e))
+        elif sp and not sh:
+            nub_es_lg.append((u, e))
+        elif not sp and sh:
+            nub_en_sh.append((u, e))
+        else:
+            nub_en_lg.append((u, e))
+
+    limit = max(min(max_items, 15), 1)
+    drawers = [
+        ("nubenetes-en-shorts", "⚡ Top {n} Nubenetes Shorts (English · Views + Likes + Comments)", _rank(nub_en_sh, limit), "No English Nubenetes Shorts indexed yet."),
+        ("nubenetes-en-long", "🎬 Top {n} Nubenetes Deep Dives (English · Views + Likes + Comments)", _rank(nub_en_lg, limit), "No English Nubenetes long-form talks indexed yet."),
+        ("nubenetes-es-shorts", "⚡ Top {n} Nubenetes Shorts (Español · Views + Likes + Comments)", _rank(nub_es_sh, limit), "Todavía no hay Shorts en español indexados en `@nubenetes` — esta lista se rellenará automáticamente en cuanto se publiquen."),
+        ("nubenetes-es-long", "🎬 Top {n} Nubenetes Deep Dives (Español · Views + Likes + Comments)", _rank(nub_es_lg, limit), "Todavía no hay vídeos largos en español indexados en `@nubenetes`."),
+        ("external-curated", "🌍 Top {n} Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments)", _rank(ext_all, limit), "No external curated videos indexed yet."),
+    ]
+
+    out = ['<div class="video-ranked-drawers" markdown="1">', ""]
+    top_sample = []
+    for drawer_key, title_tpl, drawer_items, empty_msg in drawers:
+        top_sample.extend(drawer_items[:3])
+        count = len(drawer_items)
+        summary_label = title_tpl.format(n=count) if count > 0 else title_tpl.replace("Top {n} ", "")
+        out.append(f'<details class="devops-stack-details video-recent-details" data-video-drawer="{drawer_key}" markdown="1">')
+        out.append(f'<summary class="devops-stack-summary video-recent-summary">{summary_label} · Click to expand</summary>')
+        out.append("")
+        if not drawer_items:
+            out.append(f"*{empty_msg}*")
+        else:
+            for rank, (url, entry) in enumerate(drawer_items, start=1):
+                vid = extract_youtube_id(to_embed_url(url)) or ""
+                filename, theme_title = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+                hub_slug = filename[:-3] if filename.endswith(".md") else filename
+                hub_href = f"/videos/{hub_slug}/#video-{vid}"
+                watch_href = f"https://www.youtube.com/watch?v={vid}" if vid else url
+                safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
+                raw_summary = entry.get("ai_summary") or entry.get("description") or ""
+                is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
+                date_str = _format_video_date(entry)
+                dur_str = _format_video_duration(entry)
+                fresh_tag = "🆕 " if _is_fresh_video(entry, ref_ts) else ""
+                meta_tokens = [theme_title]
+                if date_str:
+                    meta_tokens.append(date_str)
+                if dur_str:
+                    meta_tokens.append(dur_str)
+                v_cnt = max(int(entry.get("yt_views") or 0), 0)
+                l_cnt = max(int(entry.get("yt_likes") or 0), 0)
+                c_cnt = max(int(entry.get("yt_comments") or 0), 0)
+                if v_cnt + l_cnt + c_cnt > 0:
+                    stats_bits = [f"{_format_compact_count(v_cnt)} views"]
+                    if l_cnt > 0:
+                        stats_bits.append(f"{_format_compact_count(l_cnt)} likes")
+                    if c_cnt > 0:
+                        stats_bits.append(f"{_format_compact_count(c_cnt)} comments")
+                    meta_tokens.append(" · ".join(stats_bits))
+                meta_block = " · ".join(meta_tokens)
+                lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
+                takeaway = _one_line_takeaway(raw_summary)
+                takeaway_part = f" — {takeaway}" if takeaway else ""
+                out.append(
+                    f"{rank}. {fresh_tag}**[{safe_title}]({hub_href})** (`{meta_block}`){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+                )
+        out.append("")
+        out.append("</details>")
+        out.append("")
+    out.append("</div>")
+    return "\n".join(out), top_sample
 
 
 def refresh_index_video_spotlight(
@@ -1231,6 +1444,14 @@ def generate_v2_videos():
         '  </a>',
         '</div>',
         "",
+        "## Top Ranked Videos by Format and Language",
+        "",
+    ]
+    hub_drawers_md, hub_jsonld_sample = build_ranked_video_drawers_md(inventory, max_items=15)
+    if hub_drawers_md:
+        overview_content.append(hub_drawers_md)
+        overview_content.append("")
+    overview_content.extend([
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
         '!!! info "58 Curated Architectural Tracks · Verified through November 2026"',
@@ -1338,7 +1559,7 @@ def generate_v2_videos():
         "| **Cloud Native Tutorials** | [Nubenetes Cloud Native Architecture and Tutorials](https://www.youtube.com/playlist?list=PLQAXmE_Qq4bU) | `Sep 2026` | Foundational cloud-native architectures, split-brain DNS & FQDN routing, Jenkins/Traefik modernization tutorials, and platform engineering blueprints. |",
         "| **SRE Decision Architecture** | [Nubenetes JevOps and System 1 Decision Models](https://www.youtube.com/playlist?list=PLWwVdOapXzDc) | `Sep 2026` | Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, John Rood's Law for safe AI failure modes, and production deployment patterns. |",
         "| **Global Engineering Teams** | [Nubenetes Employer of Record (EOR) and Native Teams](https://www.youtube.com/playlist?list=PLY9afYE9hx70) | `Sep 2026` | Global remote employment, Employer of Record (EOR) architectures, Native Teams guides, payroll compliance, and international engineering hiring without freelance bureaucracy. |",
-    ]
+    ])
 
     # Dynamically append any newly discovered @nubenetes playlists from inventory
     known_playlist_ids = {
@@ -1394,6 +1615,12 @@ def generate_v2_videos():
         overview_content.append("| Dimension | Curated Playlist | Updated | Focus Area |")
         overview_content.append("| :--- | :--- | :---: | :--- |")
         overview_content.extend(discovered_rows)
+        overview_content.append("")
+
+    hub_jsonld_tag = build_video_jsonld_script(hub_jsonld_sample, list_name="Nubenetes Agentic Video Hub Top Ranked Videos")
+    if hub_jsonld_tag:
+        overview_content.append("")
+        overview_content.append(hub_jsonld_tag)
         overview_content.append("")
 
     overview_content.append("")

@@ -85,6 +85,47 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
         except Exception as e:
             log_event(f"    [WARN] @nubenetes playlists check failed: {str(e)[:80]}")
 
+        # 3. Channel /shorts tab (discovers newly published Shorts beyond the 15-item Atom feed)
+        try:
+            resp_sh = await client.get("https://www.youtube.com/@nubenetes/shorts")
+            if resp_sh.status_code == 200:
+                m_sh = re.search(r"var ytInitialData = (\{.*?\});</script>", resp_sh.text)
+                if m_sh:
+                    sh_data = json.loads(m_sh.group(1))
+                    seen_sh = set()
+                    def _walk_sh(obj):
+                        if isinstance(obj, dict):
+                            if "shortsLockupViewModel" in obj:
+                                s = obj["shortsLockupViewModel"]
+                                vid = (
+                                    s.get("onTap", {})
+                                    .get("innertubeCommand", {})
+                                    .get("reelWatchEndpoint", {})
+                                    .get("videoId", "")
+                                )
+                                title = (
+                                    s.get("overlayMetadata", {})
+                                    .get("primaryText", {})
+                                    .get("content", "")
+                                ).strip()
+                                if vid and title and vid not in seen_sh:
+                                    seen_sh.add(vid)
+                                    discovered.append({
+                                        "url": f"https://www.youtube.com/shorts/{vid}",
+                                        "title": title,
+                                        "raw_desc": f"Official @nubenetes architectural Short: {title}",
+                                        "is_playlist": False,
+                                        "is_short": True,
+                                    })
+                            for v in obj.values():
+                                _walk_sh(v)
+                        elif isinstance(obj, list):
+                            for it in obj:
+                                _walk_sh(it)
+                    _walk_sh(sh_data)
+        except Exception as e:
+            log_event(f"    [WARN] @nubenetes shorts check failed: {str(e)[:80]}")
+
         # For any newly discovered playlist not yet in inventory, fetch its full playlistMetadataRenderer description
         for item in discovered:
             if item.get("is_playlist") and item["url"] not in inventory:
@@ -118,18 +159,28 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
     now_ts = int(time.time())
     added_count = 0
 
+    from src.v2_video_portal import extract_youtube_id, is_spanish, to_embed_url
+
     for item in discovered:
         url = item["url"]
-        vid_id_match = re.search(r"[?&]v=([^&#]+)", url)
-        embed_alt = f"https://www.youtube.com/embed/{vid_id_match.group(1)}" if vid_id_match else None
+        vid = extract_youtube_id(to_embed_url(url))
+        alt_keys = [url]
+        if vid:
+            alt_keys.extend([
+                f"https://www.youtube.com/watch?v={vid}",
+                f"https://www.youtube.com/embed/{vid}",
+                f"https://www.youtube.com/shorts/{vid}",
+            ])
+        target_key = next((k for k in alt_keys if k in inventory), None)
 
-        if url in inventory or (embed_alt and embed_alt in inventory):
-            target_key = url if url in inventory else embed_alt
+        if target_key:
             if not inventory[target_key].get("is_featured_video"):
                 inventory[target_key]["is_featured_video"] = True
                 inventory[target_key]["company"] = "Nubenetes"
                 inventory[target_key]["source_provenance"] = "Official @nubenetes YouTube Channel"
                 added_count += 1
+            if item.get("is_short") and not inventory[target_key].get("is_short"):
+                inventory[target_key]["is_short"] = True
             continue
 
         inventory[url] = {
@@ -138,11 +189,12 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
             "year": str(datetime.now(MADRID_TZ).year),
             "stars": 5,
             "ai_summary": item["raw_desc"],
-            "language": "Spanish" if any(w in item["title"].lower() for w in ("español", "ahorra", "economía", "almacenamiento", "finops en azure", "arquitectura de")) else "English",
+            "language": "Spanish" if is_spanish(item["title"], item["raw_desc"]) else "English",
             "resource_type": "Video",
             "complexity": "Intermediate",
             "is_microservice": False,
             "is_featured_video": True,
+            "is_short": bool(item.get("is_short")),
             "is_enriched": False,
             "video_order": 25,
             "technology": "Cloud Native",
@@ -301,6 +353,7 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                     log_event(f"[WARN] YouTube stats batch failed (HTTP {resp.status_code}): {resp.text[:100]}")
                     continue
                 payload = resp.json()
+                returned_ids = set()
                 for item in payload.get("items", []):
                     vid = item.get("id")
                     stats = item.get("statistics") or {}
@@ -308,6 +361,7 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                     content_details = item.get("contentDetails") or {}
                     if not vid or vid not in id_to_urls:
                         continue
+                    returned_ids.add(vid)
                     views = int(stats.get("viewCount") or 0)
                     likes = int(stats.get("likeCount") or 0)
                     comments = int(stats.get("commentCount") or 0)
@@ -319,6 +373,9 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                         entry["yt_likes"] = likes
                         entry["yt_comments"] = comments
                         entry["yt_stats_updated_at"] = now_iso
+                        if str(entry.get("status") or "").lower() == "dead":
+                            entry["status"] = "online"
+                            entry.pop("yt_unavailable_at", None)
                         if published_at:
                             entry["yt_published_at"] = published_at
                             if not str(entry.get("year") or "").isdigit() and len(published_at) >= 4:
@@ -326,6 +383,18 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                         if duration_fmt:
                             entry["yt_duration"] = duration_fmt
                         updated_count += 1
+
+                # Videos absent from a successful YouTube Data API v3 batch were deleted or made private
+                for missing_vid in chunk:
+                    if missing_vid in returned_ids:
+                        continue
+                    for target_url in id_to_urls.get(missing_vid, []):
+                        entry = inventory[target_url]
+                        if str(entry.get("status") or "").lower() != "dead":
+                            entry["status"] = "dead"
+                            entry["yt_unavailable_at"] = now_iso
+                            updated_count += 1
+                            log_event(f"    [!] Marked unavailable/private YouTube video as dead: {target_url}")
             except Exception as e:
                 log_event(f"[WARN] YouTube stats batch exception: {str(e)[:100]}")
 

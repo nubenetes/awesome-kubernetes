@@ -380,6 +380,32 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("cron: '0 6 * * 0'", wf)
         self.assertIn("--stats-only", wf)
 
+    def test_video_hub_drawers_jsonld_and_shorts_discovery_hooks(self):
+        import json as _json
+        import re as _re
+
+        with open("v2-docs/index.md", "r", encoding="utf-8") as f:
+            idx_md = f.read()
+        with open("v2-docs/videos/index.md", "r", encoding="utf-8") as f:
+            hub_md = f.read()
+
+        for label, doc in (("v2-docs/index.md", idx_md), ("v2-docs/videos/index.md", hub_md)):
+            m = _re.search(r'<script type="application/ld\+json">(.*?)</script>', doc)
+            self.assertIsNotNone(m, f"Missing VideoObject JSON-LD in {label}")
+            payload = _json.loads(m.group(1))
+            self.assertEqual(payload.get("@type"), "ItemList")
+            self.assertGreater(payload.get("numberOfItems", 0), 0)
+            self.assertEqual(payload["itemListElement"][0]["item"]["@type"], "VideoObject")
+
+        self.assertIn("## Top Ranked Videos by Format and Language", hub_md)
+        for key in ("nubenetes-en-shorts", "nubenetes-en-long", "nubenetes-es-shorts", "nubenetes-es-long", "external-curated"):
+            self.assertIn(f'data-video-drawer="{key}"', hub_md)
+
+        with open("src/enrich_videos.py", "r", encoding="utf-8") as f:
+            enrich_src = f.read()
+        self.assertIn("https://www.youtube.com/@nubenetes/shorts", enrich_src)
+        self.assertIn("yt_unavailable_at", enrich_src)
+
 
 if __name__ == "__main__":
     unittest.main()
