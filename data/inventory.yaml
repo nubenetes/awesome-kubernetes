@@ -765056,8 +765056,10 @@ https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide:
   - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-tools.md
+  - docs/kubernetes-based-devel.md
   v2_locations:
   - kubernetes-tools.md
+  - kubernetes-based-devel.md
   youtube_mosaic: {}
 https://alexandre-vazquez.com/kubernetes-desktop-clients-2026:
   title: 'Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens'
@@ -765096,8 +765098,10 @@ https://alexandre-vazquez.com/kubernetes-desktop-clients-2026:
   - '[MCP]'
   v1_locations:
   - docs/kubernetes-tools.md
+  - docs/kubernetes-based-devel.md
   v2_locations:
   - kubernetes-tools.md
+  - kubernetes-based-devel.md
   youtube_mosaic: {}
 https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026:
   title: 'Kubernetes Dashboard Is Archived: 9 Alternatives (2026)'
@@ -765134,8 +765138,10 @@ https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026:
   - '[LEGACY]'
   v1_locations:
   - docs/kubernetes-tools.md
+  - docs/kubernetes-based-devel.md
   v2_locations:
   - kubernetes-tools.md
+  - kubernetes-based-devel.md
   youtube_mosaic: {}
 https://github.com/ammar-hassoun/envmap:
   title: EnvMap
@@ -765143,25 +765149,34 @@ https://github.com/ammar-hassoun/envmap:
     Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values
     edited and sealed through Git, certificate expiry tracking, and a PAM that records
     SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Open-source (Apache-2.0) self-hosted DevOps control plane: multi-cluster
     Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values
     edited and sealed through Git, certificate expiry tracking, and a PAM that records
     SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.'
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T11:15:45.546334+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Kubernetes Tools
   - CICD Tools
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
   - kubernetes-tools.md
-  addition_method: manual
-  discovered_at: '2026-12-01T11:15:45.546334+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Based Development. Kubernetes Distributions for local environments. Kubernetes Development Tools and Dashboards"
 dimension: "The Container Stack"
-resource_count: 78
-fresh_2025_2026_count: 25
+resource_count: 81
+fresh_2025_2026_count: 28
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-based-devel.md"
@@ -87,6 +87,10 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
   - [faun.pub: Finally, (successfully…) setup docker registry inside kind Kubernetes cluster](https://faun.pub/finally-successfully-setup-docker-registry-inside-kind-kubernetes-cluster-5b0381dbb2ec?gi=67d6e06c8bfc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [==blog.kubesimplify.com: Yours Kindly Drone==](https://blog.kubesimplify.com/yours-kindly-drone) **Kubernetes Native Continuous Integration (CI) on your laptops. A hands-on tutorial on how to use KinD and Drone to set up CI with Kubernetes on your local machine. At the end of these steps, you will have a completely functional Kubernetes & CI to build and deploy cloud-native apps on K8s** [medyagh/setup-minikube](https://github.com/medyagh/setup-minikube) setup-minikube is a Github action that creates a temporary minikube cluster for testing [dev.to: How to run Minikube on Apple M1 chip without Docker Desktop using Colima](https://dev.to/everythingdevops/how-to-run-minikube-on-apple-m1-chip-without-docker-desktop-h76)
   - [itnext.io: Kubernetes local playground alternatives](https://itnext.io/kubernetes-local-playground-alternatives-e1a590632b9f?gi=0955fbd1ac42) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes local playground alternatives covering Non-production Kubernetes Local Installers. Kubernetes distributions for local environments. Desktop K8s in Kubernetes Based Devel (itnext.io).
   - [itnext.io: Run Kubernetes On Your Machine](https://itnext.io/run-kubernetes-on-your-machine-7ee463af21a2?gi=10244542445b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Run Kubernetes On Your Machine covering Non-production Kubernetes Local Installers. Kubernetes distributions for local environments. Desktop K8s in Kubernetes Based Devel (itnext.io).
+## Kubernetes Clients And Dashboards (1)
+
+  - **(2026)** [Kubernetes Dashboard Is Archived: 9 Alternatives (2026)](https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Why the legacy Kubernetes Dashboard was retired and how the replacements compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron, KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team type and migration considerations.
+  - **(2026)** [Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens](https://alexandre-vazquez.com/kubernetes-desktop-clients-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers stack, licence, price and MCP/AI support, and measures memory (PSS of the whole process tree): the Tauri, Wails and webview clients land around 300-350 MB, while Radar and FreeLens use about 600 MB.
 ## Kubernetes Developer Experience
 
 ### Cloud Development Environments
@@ -158,6 +162,9 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 #### UI Comparisons
 
   - **(2020)** [PDF](https://static.sched.com/hosted_files/kccncna20/02/A%20Walk%20Through%20the%20Kubernetes%20UI%20Landscape%20%28KubeCon%20Talk%202020%29.pdf)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A complete comparison slide deck detailing the Kubernetes UI landscape, including Lens, Kubevious, and Octant. Analyzes how different dashboards display live cluster topologies and validation failures.
+## Lens And Openlens Kubernetes IDE (1)
+
+  - **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
 ## Local Kubernetes Environments
 
 ### Containerized Clusters

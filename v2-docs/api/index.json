@@ -9454,18 +9454,18 @@
       "url": "https://nubenetes.com/kubernetes-based-devel/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-based-devel/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-based-devel.md",
-      "resource_count": 78,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 81,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
-        "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[KUBERNETES]",
-        "[MCP]"
+        "[MCP]",
+        "[KUBERNETES]"
       ],
       "top_resources": [
         {

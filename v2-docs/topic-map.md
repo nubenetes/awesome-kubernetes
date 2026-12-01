@@ -178,8 +178,8 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/docker/" title="Docker — 179 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">179</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" title="Kubernetes Operators & Controllers — 132 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">132</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" title="Kubernetes Storage — 85 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">85</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-based-devel/" title="Kubernetes Local Dev — 81 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">81</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-troubleshooting/" title="Kubernetes Troubleshooting — 79 resources"><span class="topic-heatcell__name">Kubernetes Troubleshooting</span><span class="topic-heatcell__n">79</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-based-devel/" title="Kubernetes Local Dev — 78 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">78</span></a>
 <a class="topic-heatcell th-4" href="/container-managers/" title="Container Managers — 78 resources"><span class="topic-heatcell__name">Container Managers</span><span class="topic-heatcell__n">78</span></a>
 <a class="topic-heatcell th-4" href="/openshift/" title="OpenShift — 75 resources"><span class="topic-heatcell__name">OpenShift</span><span class="topic-heatcell__n">75</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-on-premise/" title="Kubernetes On Premise — 74 resources"><span class="topic-heatcell__name">Kubernetes On Premise</span><span class="topic-heatcell__n">74</span></a>
@@ -455,7 +455,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Alternatives](./kubernetes-alternatives.md)** <span class="topic-count">39</span>
 - **[Kubernetes Autoscaling](./kubernetes-autoscaling.md)** <span class="topic-count">65</span>
 - **[Kubernetes Backup & Migrations](./kubernetes-backup-migrations.md)** <span class="topic-count">41</span>
-- **[Kubernetes Local Dev](./kubernetes-based-devel.md)** <span class="topic-count">78</span>
+- **[Kubernetes Local Dev](./kubernetes-based-devel.md)** <span class="topic-count">81</span>
 - **[Kubernetes Big Data](./kubernetes-bigdata.md)** <span class="topic-count">11</span>
 - **[Kubernetes Client Libraries](./kubernetes-client-libraries.md)** <span class="topic-count">35</span>
 - **[Kubernetes Monitoring](./kubernetes-monitoring.md)** <span class="topic-count">73</span>
