@@ -564,7 +564,7 @@ def _engagement_total(entry: dict) -> int:
 def build_video_spotlight_md(
     inventory: dict,
     max_items: int = 17,
-    max_shorts: int = 10,
+    max_shorts: int = 15,
     visible_shorts: int = 5,
     pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
 ) -> str:
@@ -686,11 +686,17 @@ def build_video_spotlight_md(
             shorts_selected.append((url, entry, True))
 
         row1_dynamic_tracks = set()
+        spanish_dynamic_selected = 0
+        max_spanish_dynamic = 3
+        # Row 1 dynamic slots prefer English majority Shorts first
         for url, entry in dynamic_shorts_pool:
             if len(shorts_selected) >= row1_cap:
                 break
             vid = extract_youtube_id(to_embed_url(url))
             if not vid or vid in seen_video_ids:
+                continue
+            is_sp_sh = is_spanish(entry.get("title", ""), entry.get("ai_summary") or entry.get("description") or "", entry.get("language", ""))
+            if is_sp_sh:
                 continue
             filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
             clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
@@ -701,7 +707,8 @@ def build_video_spotlight_md(
             row1_dynamic_tracks.add(filename)
             shorts_selected.append((url, entry, False))
 
-        # Fill Row 2 (slots visible_shorts .. max_shorts-1)
+        # Fill Rows 2 & 3 (slots visible_shorts .. max_shorts-1):
+        # pinned row>=2 first, then balanced mix (majority English + up to 3 top Spanish Shorts)
         if max_shorts > len(shorts_selected):
             for url, entry in row2_pinned:
                 if len(shorts_selected) >= max_shorts:
@@ -715,18 +722,57 @@ def build_video_spotlight_md(
                 seen_short_subtopics.add((filename, clean_tech))
                 shorts_selected.append((url, entry, True))
 
-            for url, entry in dynamic_shorts_pool:
+            en_dynamic = [
+                (u, e) for u, e in dynamic_shorts_pool
+                if not is_spanish(e.get("title", ""), e.get("ai_summary") or e.get("description") or "", e.get("language", ""))
+            ]
+            es_dynamic = [
+                (u, e) for u, e in dynamic_shorts_pool
+                if is_spanish(e.get("title", ""), e.get("ai_summary") or e.get("description") or "", e.get("language", ""))
+            ]
+            # Reserve up to max_spanish_dynamic slots for top Spanish Shorts (when available)
+            es_quota = min(max_spanish_dynamic, len(es_dynamic), max(max_shorts - len(shorts_selected) - 1, 0))
+            en_target = max_shorts - es_quota
+
+            for pass_strict in (True, False):
+                for url, entry in en_dynamic:
+                    if len(shorts_selected) >= en_target:
+                        break
+                    vid = extract_youtube_id(to_embed_url(url))
+                    if not vid or vid in seen_video_ids:
+                        continue
+                    filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+                    clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+                    if pass_strict and (filename, clean_tech) in seen_short_subtopics:
+                        continue
+                    seen_video_ids.add(vid)
+                    seen_short_subtopics.add((filename, clean_tech))
+                    shorts_selected.append((url, entry, False))
+
+            for pass_strict in (True, False):
+                for url, entry in es_dynamic:
+                    if len(shorts_selected) >= max_shorts or spanish_dynamic_selected >= max_spanish_dynamic:
+                        break
+                    vid = extract_youtube_id(to_embed_url(url))
+                    if not vid or vid in seen_video_ids:
+                        continue
+                    filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+                    clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+                    if pass_strict and (filename, clean_tech) in seen_short_subtopics:
+                        continue
+                    seen_video_ids.add(vid)
+                    seen_short_subtopics.add((filename, clean_tech))
+                    spanish_dynamic_selected += 1
+                    shorts_selected.append((url, entry, False))
+
+            # If still below max_shorts, backfill with remaining English Shorts
+            for url, entry in en_dynamic:
                 if len(shorts_selected) >= max_shorts:
                     break
                 vid = extract_youtube_id(to_embed_url(url))
                 if not vid or vid in seen_video_ids:
                     continue
-                filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
-                clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
-                if (filename, clean_tech) in seen_short_subtopics:
-                    continue
                 seen_video_ids.add(vid)
-                seen_short_subtopics.add((filename, clean_tech))
                 shorts_selected.append((url, entry, False))
 
     # Build 5 Top-15 engagement-ranked buckets (individual YouTube videos only):
@@ -935,6 +981,8 @@ def build_video_spotlight_md(
             raw_badge = str(entry.get("short_badge") or ("PINNED SHORT" if is_pinned_short else "SHORT"))
             badge_prefix = "📌 " if is_pinned_short else ("🆕 " if _is_fresh_video(entry, ref_ts) else "⚡ ")
             badge_html = html.escape(raw_badge)
+            is_sp_card = is_spanish(entry.get("title", ""), entry.get("ai_summary") or entry.get("description") or "", entry.get("language", ""))
+            lang_pill = '<span class="video-short-card__lang">ES</span>' if is_sp_card else ""
             dur_str = _format_video_duration(entry)
             dur_html = f'<span class="video-short-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
             views_label = format_compact_views(entry.get("yt_views", 0))
@@ -949,6 +997,8 @@ def build_video_spotlight_md(
                 f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-short-card__thumb" />',
                 f'<span class="video-short-card__badge">{badge_prefix}{badge_html}</span>',
             ]
+            if lang_pill:
+                card_lines.append(lang_pill)
             if dur_html:
                 card_lines.append(dur_html)
             card_lines.extend([
