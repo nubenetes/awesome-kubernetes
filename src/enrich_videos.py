@@ -253,7 +253,73 @@ async def enrich_video_entry(url: str, entry: dict):
     
     return entry
 
-async def main():
+async def sync_youtube_video_stats(inventory: dict) -> int:
+    """
+    Batch-sync YouTube view/like/comment statistics for all featured videos
+    using YouTube Data API v3 (`videos.list?part=statistics`, 50 IDs/request,
+    0 AI tokens). Gracefully skips if YOUTUBE_API_KEY is not configured.
+    """
+    api_key = (os.getenv("YOUTUBE_API_KEY") or "").strip()
+    if not api_key:
+        log_event("[INFO] YOUTUBE_API_KEY not set — skipping YouTube statistics sync.")
+        return 0
+
+    from src.v2_video_portal import extract_youtube_id, to_embed_url
+
+    id_to_urls: dict[str, list[str]] = {}
+    for url, entry in inventory.items():
+        if not isinstance(entry, dict) or not entry.get("is_featured_video"):
+            continue
+        vid = extract_youtube_id(to_embed_url(url))
+        if vid:
+            id_to_urls.setdefault(vid, []).append(url)
+
+    video_ids = sorted(id_to_urls.keys())
+    if not video_ids:
+        return 0
+
+    now_iso = datetime.now(MADRID_TZ).isoformat()
+    updated_count = 0
+
+    async with httpx.AsyncClient(timeout=20.0) as client:
+        for i in range(0, len(video_ids), 50):
+            chunk = video_ids[i : i + 50]
+            try:
+                resp = await client.get(
+                    "https://www.googleapis.com/youtube/v3/videos",
+                    params={
+                        "part": "statistics",
+                        "id": ",".join(chunk),
+                        "key": api_key,
+                    },
+                )
+                if resp.status_code != 200:
+                    log_event(f"[WARN] YouTube stats batch failed (HTTP {resp.status_code}): {resp.text[:100]}")
+                    continue
+                payload = resp.json()
+                for item in payload.get("items", []):
+                    vid = item.get("id")
+                    stats = item.get("statistics") or {}
+                    if not vid or vid not in id_to_urls:
+                        continue
+                    views = int(stats.get("viewCount") or 0)
+                    likes = int(stats.get("likeCount") or 0)
+                    comments = int(stats.get("commentCount") or 0)
+                    for target_url in id_to_urls[vid]:
+                        entry = inventory[target_url]
+                        entry["yt_views"] = views
+                        entry["yt_likes"] = likes
+                        entry["yt_comments"] = comments
+                        entry["yt_stats_updated_at"] = now_iso
+                        updated_count += 1
+            except Exception as e:
+                log_event(f"[WARN] YouTube stats batch exception: {str(e)[:100]}")
+
+    log_event(f"[+] Synced YouTube statistics for {updated_count} featured video entries (0 AI tokens).")
+    return updated_count
+
+
+async def main(stats_only: bool = False):
     if not os.path.exists(INVENTORY_PATH):
         return
 
@@ -261,8 +327,17 @@ async def main():
 
     inventory = load_inventory()
 
+    if stats_only:
+        stats_updated = await sync_youtube_video_stats(inventory)
+        if stats_updated > 0:
+            save_inventory(inventory)
+        return
+
     # Auto-discover any new videos or playlists uploaded to https://www.youtube.com/@nubenetes
     await discover_nubenetes_channel_assets(inventory)
+
+    # Refresh YouTube view/like/comment metrics in batch (0 AI tokens)
+    stats_updated = await sync_youtube_video_stats(inventory)
 
     video_urls = [u for u, e in inventory.items() if isinstance(e, dict) and e.get("is_featured_video")]
     
@@ -278,6 +353,8 @@ async def main():
         log_event(f"[*] Skipped {skipped} already enriched videos. Use FORCE_ENRICH=true to re-process.")
 
     if not tasks:
+        if stats_updated > 0:
+            save_inventory(inventory)
         log_event("[*] No videos need enrichment.")
         return
 
@@ -297,4 +374,8 @@ async def main():
     log_event("✅ Video Hub Enrichment Complete.")
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--stats-only", action="store_true", help="Only sync YouTube view/like/comment statistics (0 AI tokens)")
+    cli_args = parser.parse_args()
+    asyncio.run(main(stats_only=cli_args.stats_only))

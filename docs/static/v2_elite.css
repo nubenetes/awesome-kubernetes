@@ -2556,3 +2556,156 @@ input[type="text"] {
   color: #09090b !important;
   transform: translateY(-1px);
 }
+
+/* ---------------------------------------------------- */
+/* QUICK-HIT ARCHITECTURAL SHORTS STRIP (VERTICAL 9:16) */
+/* ---------------------------------------------------- */
+.video-shorts-strip {
+  margin-top: 1.05rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+}
+.video-shorts-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.video-shorts-header__title {
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--md-typeset-color);
+}
+.video-shorts-header__sub {
+  font-size: 0.74rem;
+  opacity: 0.75;
+}
+.video-shorts-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.video-short-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(38, 50, 56, 0.14);
+  background: var(--md-default-bg-color);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+[data-md-color-scheme="slate"] .video-short-card {
+  border-color: rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.74);
+}
+.video-short-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 10px 22px rgba(236, 72, 153, 0.16);
+}
+.video-short-card__media {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 15;
+  overflow: hidden;
+  background: #0f172a;
+  text-decoration: none !important;
+}
+.video-short-card__thumb {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin: 0 !important;
+  transform: scale(1.06);
+  transition: transform 0.28s ease, filter 0.28s ease;
+}
+.video-short-card:hover .video-short-card__thumb {
+  transform: scale(1.11);
+  filter: brightness(1.06);
+}
+.video-short-card__badge {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  max-width: calc(100% - 14px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(236, 72, 153, 0.55);
+  backdrop-filter: blur(5px);
+}
+.video-short-card__play {
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  color: #09090b;
+  background: rgba(34, 211, 238, 0.94);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+.video-short-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0.58rem 0.62rem 0.65rem;
+  gap: 0.28rem;
+}
+.video-short-card__title {
+  font-size: 0.77rem;
+  font-weight: 700;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.video-short-card__title a {
+  color: var(--md-typeset-color) !important;
+  text-decoration: none !important;
+}
+.video-short-card__title a:hover {
+  color: var(--md-accent-fg-color) !important;
+}
+.video-short-card__meta {
+  margin-top: auto;
+  font-size: 0.66rem;
+  font-weight: 600;
+  opacity: 0.76;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 960px) {
+  .video-shorts-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.35rem;
+    gap: 0.65rem;
+  }
+  .video-short-card {
+    flex: 0 0 152px;
+    scroll-snap-align: start;
+  }
+}

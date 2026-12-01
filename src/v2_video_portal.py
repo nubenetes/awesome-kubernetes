@@ -1,4 +1,5 @@
 import html
+import math
 import yaml
 import os
 import re
@@ -265,14 +266,75 @@ def _one_line_takeaway(summary: str, max_len: int = 175) -> str:
     return (cut if len(cut) >= 60 else first_sentence[: max_len - 1]).rstrip(",;:- ") + "…"
 
 
-def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
-    """Load declarative permanently pinned homepage videos from data/pinned_videos.yaml."""
+def is_short_video(url: str, entry: dict) -> bool:
+    """Detect whether a featured video entry is a vertical YouTube Short."""
+    if not isinstance(entry, dict):
+        return False
+    if bool(entry.get("is_short")) or bool(entry.get("highlight_short")):
+        return True
+    u = str(url or "").lower()
+    if "/shorts/" in u:
+        return True
+    t = str(entry.get("title") or "").lower()
+    return "[short]" in t or "(short)" in t
+
+
+def format_compact_views(views: int) -> str:
+    """Format YouTube view counts compactly (e.g., 12.4k, 1.5M); hide tiny counts <100."""
+    try:
+        n = int(views or 0)
+    except (TypeError, ValueError):
+        return ""
+    if n < 100:
+        return ""
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.1f}M".replace(".0M", "M")
+    if n >= 1_000:
+        return f"{n / 1_000:.1f}k".replace(".0k", "k")
+    return str(n)
+
+
+def compute_video_impact_score(entry: dict, ref_ts: float) -> float:
+    """
+    Deterministic hybrid Impact + Recency score (0 AI tokens):
+    Combines YouTube engagement (views + 2x likes + 3x comments on a log10 scale)
+    and editorial stars with a 45-day half-life recency decay anchored to `ref_ts`.
+    """
+    if not isinstance(entry, dict):
+        return 0.0
+    views = max(int(entry.get("yt_views") or 0), 0)
+    likes = max(int(entry.get("yt_likes") or 0), 0)
+    comments = max(int(entry.get("yt_comments") or 0), 0)
+    stars = max(int(entry.get("stars") or 3), 1)
+    disc_ts = _parse_discovered_ts(entry.get("discovered_at"))
+    if ref_ts > 0 and disc_ts > 0:
+        age_days = max((ref_ts - disc_ts) / 86400.0, 0.0)
+    else:
+        year_int = _parse_year_int(entry.get("year"))
+        age_days = 90.0 if year_int >= 2026 else (270.0 if year_int == 2025 else 730.0)
+    recency_decay = 1.0 / (1.0 + age_days / 45.0)
+    if views + likes + comments > 0:
+        engagement = (
+            math.log10(views + 1)
+            + 2.0 * math.log10(likes + 1)
+            + 3.0 * math.log10(comments + 1)
+        )
+        base_quality = 1.0 + engagement * 0.45 + (stars / 5.0)
+    else:
+        base_quality = 1.0 + (stars / 5.0)
+    return round(base_quality * recency_decay, 6)
+
+
+def _load_registry_list(path: str | None, key: str, default_url_prefix: str) -> list[dict]:
     if not path or not os.path.exists(path):
         return []
     try:
         with open(path, "r", encoding="utf-8") as f:
             payload = yaml.safe_load(f) or {}
-        items = payload.get("pinned_videos") if isinstance(payload, dict) else payload
+        if isinstance(payload, dict):
+            items = payload.get(key)
+        else:
+            items = payload if key == "pinned_videos" else []
         if not isinstance(items, list):
             return []
         valid = []
@@ -282,7 +344,7 @@ def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
             url = str(raw.get("url") or "").strip()
             vid = str(raw.get("id") or "").strip()
             if not url and vid:
-                url = f"https://www.youtube.com/watch?v={vid}"
+                url = f"{default_url_prefix}{vid}"
             if not url:
                 continue
             item = dict(raw)
@@ -293,8 +355,18 @@ def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
         valid.sort(key=lambda x: (x["order"], x["url"]))
         return valid
     except Exception as e:
-        log_event(f"[WARN] Failed to load pinned videos from {path}: {str(e)[:100]}")
+        log_event(f"[WARN] Failed to load {key} from {path}: {str(e)[:100]}")
         return []
+
+
+def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
+    """Load declarative permanently pinned homepage videos from data/pinned_videos.yaml."""
+    return _load_registry_list(path, "pinned_videos", "https://www.youtube.com/watch?v=")
+
+
+def load_pinned_shorts(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
+    """Load declarative pinned Shorts for the homepage Quick-Hit Shorts strip."""
+    return _load_registry_list(path, "pinned_shorts", "https://www.youtube.com/shorts/")
 
 
 def merge_pinned_videos_into_inventory(
@@ -303,12 +375,14 @@ def merge_pinned_videos_into_inventory(
 ) -> dict:
     """
     Return a shallow-merged inventory copy ensuring every entry declared in
-    data/pinned_videos.yaml is permanently present, marked featured/highlighted,
-    and ordered deterministically even if inventory flags were reset.
+    data/pinned_videos.yaml (`pinned_videos` and `pinned_shorts`) is permanently
+    present, marked featured/highlighted, and ordered deterministically even if
+    inventory flags were reset.
     """
     merged = dict(inventory) if isinstance(inventory, dict) else {}
     pinned_specs = load_pinned_videos(pinned_videos_path)
-    if not pinned_specs:
+    pinned_short_specs = load_pinned_shorts(pinned_videos_path)
+    if not pinned_specs and not pinned_short_specs:
         return merged
 
     id_to_url = {}
@@ -325,7 +399,6 @@ def merge_pinned_videos_into_inventory(
         target_url = spec_url if spec_url in merged else id_to_url.get(spec_vid, spec_url)
         existing = dict(merged.get(target_url) or {})
 
-        # Fill missing fields from declarative fallback while keeping rich inventory metadata
         for key in ("title", "category", "technology", "year", "language", "stars", "ai_summary", "description"):
             if not existing.get(key) and spec.get(key) is not None:
                 existing[key] = spec[key]
@@ -345,19 +418,48 @@ def merge_pinned_videos_into_inventory(
         if spec_vid:
             id_to_url[spec_vid] = target_url
 
+    for spec in pinned_short_specs:
+        spec_url = spec["url"]
+        spec_vid = spec.get("id") or extract_youtube_id(to_embed_url(spec_url))
+        target_url = spec_url if spec_url in merged else id_to_url.get(spec_vid, spec_url)
+        existing = dict(merged.get(target_url) or {})
+
+        for key in ("title", "category", "technology", "year", "language", "stars", "ai_summary", "description"):
+            if not existing.get(key) and spec.get(key) is not None:
+                existing[key] = spec[key]
+
+        existing["is_featured_video"] = True
+        existing["is_short"] = True
+        existing["highlight_short"] = True
+        existing["pinned_short_from_registry"] = True
+        existing["short_order"] = spec["order"]
+        if spec.get("spotlight_label"):
+            existing["spotlight_label"] = spec["spotlight_label"]
+        if spec.get("badge"):
+            existing["short_badge"] = spec["badge"]
+        if str(existing.get("status") or "").lower() == "dead":
+            existing["status"] = "online"
+
+        merged[target_url] = existing
+        if spec_vid:
+            id_to_url[spec_vid] = target_url
+
     return merged
 
 
 def build_video_spotlight_md(
     inventory: dict,
     max_items: int = 8,
+    max_shorts: int = 5,
     pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
 ) -> str:
     """
     Build a deterministic, zero-AI-token '## Featured and Recent Videos' section for v2-docs/index.md.
     - Permanently pinned videos (from data/pinned_videos.yaml + highlight_on_index entries) render
-      as always-visible spotlight cards with lazy-loaded YouTube thumbnails and zero iframes.
-    - Dynamic recent talks and playlists auto-populate a 1-click foldable drawer collapsed by default.
+      as always-visible 16:9 spotlight cards with lazy-loaded YouTube thumbnails and zero iframes.
+    - A compact single-row vertical Shorts strip (pinned_shorts + top impact/recency Shorts)
+      surfaces 60-second architectural signals without overloading the homepage.
+    - Dynamic high-impact & recent talks/playlists auto-populate a 1-click foldable drawer.
     """
     if not isinstance(inventory, dict):
         return ""
@@ -376,6 +478,8 @@ def build_video_spotlight_md(
         return ""
 
     total_videos = len(raw_videos)
+    ref_ts = max((_parse_discovered_ts(e.get("discovered_at")) for _, e in raw_videos), default=0.0)
+
     pinned = [
         (u, e) for u, e in raw_videos if bool(e.get("highlight_on_index"))
     ]
@@ -393,20 +497,13 @@ def build_video_spotlight_md(
             item[0],
         )
     )
-    unpinned.sort(
-        key=lambda item: (
-            -_parse_discovered_ts(item[1].get("discovered_at")),
-            -_parse_year_int(item[1].get("year")),
-            -(item[1].get("stars") or 0),
-            item[1].get("video_order", 999),
-            item[0],
-        )
-    )
 
     pinned_selected = []
+    shorts_selected = []
     recent_selected = []
     seen_video_ids = set()
     seen_subtopics = set()
+    seen_short_subtopics = set()
     unpinned_per_track = {}
 
     for url, entry in pinned:
@@ -421,8 +518,79 @@ def build_video_spotlight_md(
         seen_subtopics.add((filename, clean_tech))
         pinned_selected.append((url, entry))
 
+    # Build Quick-Hit Shorts strip (pinned_shorts first, then top impact+recency Shorts)
+    if max_shorts > 0:
+        pinned_shorts_pool = [
+            (u, e) for u, e in unpinned if bool(e.get("highlight_short"))
+        ]
+        dynamic_shorts_pool = [
+            (u, e) for u, e in unpinned
+            if not bool(e.get("highlight_short")) and is_short_video(u, e)
+        ]
+
+        pinned_shorts_pool.sort(
+            key=lambda item: (
+                0 if item[1].get("pinned_short_from_registry") else 1,
+                item[1].get("short_order", item[1].get("video_order", 999)),
+                -compute_video_impact_score(item[1], ref_ts),
+                item[0],
+            )
+        )
+        dynamic_shorts_pool.sort(
+            key=lambda item: (
+                -compute_video_impact_score(item[1], ref_ts),
+                -_parse_discovered_ts(item[1].get("discovered_at")),
+                -_parse_year_int(item[1].get("year")),
+                -(item[1].get("stars") or 0),
+                item[1].get("video_order", 999),
+                item[0],
+            )
+        )
+
+        for url, entry in pinned_shorts_pool:
+            if len(shorts_selected) >= max_shorts:
+                break
+            vid = extract_youtube_id(to_embed_url(url))
+            if not vid or vid in seen_video_ids:
+                continue
+            filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+            clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+            seen_video_ids.add(vid)
+            seen_short_subtopics.add((filename, clean_tech))
+            shorts_selected.append((url, entry, True))
+
+        for url, entry in dynamic_shorts_pool:
+            if len(shorts_selected) >= max_shorts:
+                break
+            vid = extract_youtube_id(to_embed_url(url))
+            if not vid or vid in seen_video_ids:
+                continue
+            filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+            clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+            if (filename, clean_tech) in seen_short_subtopics:
+                continue
+            seen_video_ids.add(vid)
+            seen_short_subtopics.add((filename, clean_tech))
+            shorts_selected.append((url, entry, False))
+
+    # Build folded Impact + Recency drawer (preferring long-form talks/playlists, zero overlap with above)
+    drawer_candidates = [
+        (u, e) for u, e in unpinned if not bool(e.get("highlight_short"))
+    ]
+    drawer_candidates.sort(
+        key=lambda item: (
+            1 if is_short_video(item[0], item[1]) else 0,
+            -compute_video_impact_score(item[1], ref_ts),
+            -_parse_discovered_ts(item[1].get("discovered_at")),
+            -_parse_year_int(item[1].get("year")),
+            -(item[1].get("stars") or 0),
+            item[1].get("video_order", 999),
+            item[0],
+        )
+    )
+
     remaining_slots = max(max_items - len(pinned_selected), 0)
-    for url, entry in unpinned:
+    for url, entry in drawer_candidates:
         if len(recent_selected) >= remaining_slots:
             break
         vid = extract_youtube_id(to_embed_url(url)) or url
@@ -440,7 +608,7 @@ def build_video_spotlight_md(
         unpinned_per_track[filename] = unpinned_per_track.get(filename, 0) + 1
         recent_selected.append((url, entry))
 
-    if not pinned_selected and not recent_selected:
+    if not pinned_selected and not shorts_selected and not recent_selected:
         return ""
 
     # If no videos are explicitly pinned, promote up to 2 newest items into the visible spotlight row
@@ -486,6 +654,9 @@ def build_video_spotlight_md(
         meta_parts = [theme_title + year_part]
         if label_str and label_str.lower() != theme_title.lower():
             meta_parts.append(label_str)
+        views_label = format_compact_views(entry.get("yt_views", 0))
+        if views_label:
+            meta_parts.append(f"{views_label} views")
         if is_sp:
             meta_parts.append("[SPANISH CONTENT]")
         meta_html = html.escape(" · ".join(meta_parts))
@@ -528,6 +699,46 @@ def build_video_spotlight_md(
         ])
 
     lines.append("</div>")
+
+    if shorts_selected:
+        lines.extend([
+            '<div class="video-shorts-strip">',
+            '<div class="video-shorts-header">',
+            '<span class="video-shorts-header__title">⚡ Quick-Hit Architectural Shorts</span>',
+            '<span class="video-shorts-header__sub">60-second signals · Pinned + Top Impact</span>',
+            '</div>',
+            '<div class="video-shorts-grid">',
+        ])
+        for url, entry, is_pinned_short in shorts_selected:
+            video_id, theme_title, hub_href, _ = _resolve_video_links(url, entry)
+            safe_title = _sanitize_link_title(entry.get("title", "YouTube Short"))
+            short_title = re.sub(r'\s*\((Short|\d{1,2}:\d{2})\)\s*', ' ', safe_title, flags=re.I).strip()
+            short_title = re.sub(r'\s+', ' ', short_title)
+            html_title = html.escape(short_title)
+            raw_badge = str(entry.get("short_badge") or ("PINNED SHORT" if is_pinned_short else "SHORT"))
+            badge_prefix = "📌 " if is_pinned_short else "⚡ "
+            badge_html = html.escape(raw_badge)
+            views_label = format_compact_views(entry.get("yt_views", 0))
+            meta_parts = [theme_title]
+            if views_label:
+                meta_parts.append(f"{views_label} views")
+            meta_html = html.escape(" · ".join(meta_parts))
+            lines.extend([
+                '<div class="video-short-card">',
+                f'<a href="{hub_href}" class="video-short-card__media" title="Open {html_title} in Video Hub">',
+                f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-short-card__thumb" />',
+                f'<span class="video-short-card__badge">{badge_prefix}{badge_html}</span>',
+                '<span class="video-short-card__play" aria-hidden="true">▶</span>',
+                '</a>',
+                '<div class="video-short-card__body">',
+                f'<div class="video-short-card__title"><a href="{hub_href}">{html_title}</a></div>',
+                f'<div class="video-short-card__meta">{meta_html}</div>',
+                '</div>',
+                '</div>',
+            ])
+        lines.append("</div>")
+        lines.append("</div>")
+
     lines.append("</div>")
     lines.append("")
 
@@ -536,7 +747,7 @@ def build_video_spotlight_md(
         noun = "Talk" if recent_count == 1 else "Talks and Playlists"
         lines.append('<details class="devops-stack-details video-recent-details" markdown="1">')
         lines.append(
-            f'<summary class="devops-stack-summary video-recent-summary">🎬 +{recent_count} Recent Curated {noun} (Auto-Updated · Click to expand)</summary>'
+            f'<summary class="devops-stack-summary video-recent-summary">🎬 +{recent_count} Recent Curated {noun} (Impact-Ranked · Click to expand)</summary>'
         )
         lines.append("")
         for url, entry in recent_selected:
@@ -546,11 +757,13 @@ def build_video_spotlight_md(
             is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
             year = str(entry.get("year") or "").strip()
             year_part = f" · {year}" if year and year != "N/A" else ""
+            views_label = format_compact_views(entry.get("yt_views", 0))
+            views_part = f" · {views_label} views" if views_label else ""
             lang_part = " `[SPANISH CONTENT]`" if is_sp else ""
             takeaway = _one_line_takeaway(raw_summary)
             takeaway_part = f" — {takeaway}" if takeaway else ""
             lines.append(
-                f"- 🆕 **[{safe_title}]({hub_href})** (`{theme_title}`{year_part}){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+                f"- 🆕 **[{safe_title}]({hub_href})** (`{theme_title}`{year_part}{views_part}){lang_part}{takeaway_part} · [YouTube]({watch_href})"
             )
         lines.append("")
         lines.append("</details>")
@@ -558,7 +771,7 @@ def build_video_spotlight_md(
 
     lines.append('<div class="video-spotlight-footer">')
     lines.append(
-        '<span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>'
+        '<span class="video-spotlight-note">📌 Pinned talks &amp; Shorts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>'
     )
     lines.append(
         f'<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all {total_videos} Curated Talks in Video Hub →</a>'

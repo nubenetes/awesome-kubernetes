@@ -34,3 +34,35 @@ pinned_videos:
     language: "Spanish"
     stars: 5
     ai_summary: "Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns. [SPANISH CONTENT]"
+
+# Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
+# directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill
+# dynamically from data/inventory.yaml by recency + YouTube engagement score).
+pinned_shorts:
+  - id: MO4MDktKsXI
+    url: https://www.youtube.com/shorts/MO4MDktKsXI
+    order: 1
+    badge: "FOUNDRY · AKS"
+    category: "AI and Future Operations"
+    technology: "Microsoft Foundry Hosted Agents on AKS"
+    title: "How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)"
+    year: "2026"
+    stars: 5
+  - id: cn_lMyaAWk4
+    url: https://www.youtube.com/shorts/cn_lMyaAWk4
+    order: 2
+    badge: "OPENSHIFT 5"
+    category: "Architecture and Cloud Strategy"
+    technology: "Kubernetes + AI Agents"
+    title: "The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features"
+    year: "2026"
+    stars: 5
+  - id: PPpSLpXL1HA
+    url: https://www.youtube.com/shorts/PPpSLpXL1HA
+    order: 3
+    badge: "MCP · GATEWAY"
+    category: "AI and Future Operations"
+    technology: "AI Agents + MCP"
+    title: "How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways"
+    year: "2026"
+    stars: 5
