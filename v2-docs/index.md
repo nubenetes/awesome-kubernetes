@@ -124,7 +124,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,047 total resources indexed since 2018.
+    - **V1 Base Archive**: 21,053 total resources indexed since 2018.
     - **V2 Elite Selection**: 16,942 curated references (80.5% density ratio).
     - **Verified Online Links**: 12,865 / 16,942 (75.9%)
     - **Fresh Ecosystem Signal (2025–2026)**: 4,054 recently published or actively maintained resources.
