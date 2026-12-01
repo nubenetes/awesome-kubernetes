@@ -765028,28 +765028,37 @@ https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide:
     which projects are still maintained, extension and kubeconfig compatibility when
     switching, licensing considerations for company use, and what to migrate to now
     that OpenLens is abandoned.'
+  year: '2026'
+  stars: 3
   ai_summary: How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens),
     which projects are still maintained, extension and kubeconfig compatibility when
     switching, licensing considerations for company use, and what to migrate to now
     that OpenLens is abandoned.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T09:09:59.199766+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Kubernetes Tools
   - K8s Tools
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
   - kubernetes-tools.md
-  addition_method: manual
-  discovered_at: '2026-12-01T09:09:59.199766+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://alexandre-vazquez.com/kubernetes-desktop-clients-2026:
   title: 'Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens'
   description: '- Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade
@@ -765057,56 +765066,102 @@ https://alexandre-vazquez.com/kubernetes-desktop-clients-2026:
     stack, licence, price and MCP/AI support, and measures memory (PSS of the whole
     process tree): the Tauri, Wails and webview clients land around 300-350 MB, while
     Radar and FreeLens use about 600 MB.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade
     and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers
     stack, licence, price and MCP/AI support, and measures memory (PSS of the whole
     process tree): the Tauri, Wails and webview clients land around 300-350 MB, while
     Radar and FreeLens use about 600 MB.'
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T09:09:59.199814+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Kubernetes Tools
   - K8s Tools
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
   - kubernetes-tools.md
-  addition_method: manual
-  discovered_at: '2026-12-01T09:09:59.199814+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[MCP]'
+  youtube_mosaic: {}
 https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026:
   title: 'Kubernetes Dashboard Is Archived: 9 Alternatives (2026)'
   description: '- Why the legacy Kubernetes Dashboard was retired and how the replacements
     compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron,
     KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team
     type and migration considerations.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Why the legacy Kubernetes Dashboard was retired and how the replacements
     compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron,
     KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team
     type and migration considerations.'
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T09:09:59.206404+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Kubernetes Tools
   - Headlamp
+  tags:
+  - '[EMERGING]'
+  - '[LEGACY]'
+  v1_locations:
+  - docs/kubernetes-tools.md
+  v2_locations:
+  - kubernetes-tools.md
+  youtube_mosaic: {}
+https://github.com/ammar-hassoun/envmap:
+  title: EnvMap
+  description: 'Open-source (Apache-2.0) self-hosted DevOps control plane: multi-cluster
+    Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values
+    edited and sealed through Git, certificate expiry tracking, and a PAM that records
+    SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.'
+  ai_summary: 'Open-source (Apache-2.0) self-hosted DevOps control plane: multi-cluster
+    Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values
+    edited and sealed through Git, certificate expiry tracking, and a PAM that records
+    SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Architectural Foundations
+  - Kubernetes Tools
+  - CICD Tools
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
   - kubernetes-tools.md
   addition_method: manual
-  discovered_at: '2026-12-01T09:09:59.206404+01:00'
+  discovered_at: '2026-12-01T11:15:45.546334+01:00'
   tags:
   - '[EMERGING]'
-  - '[LEGACY]'

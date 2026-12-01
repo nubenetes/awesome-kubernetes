@@ -10,11 +10,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21040,
-    "v2_total_resources": 16935,
-    "v2_verified_online": 12858,
-    "v2_fresh_2025_2026": 4047,
-    "v2_deep_ai_summaries": 11722,
+    "v1_total_inventory": 21041,
+    "v2_total_resources": 16936,
+    "v2_verified_online": 12859,
+    "v2_fresh_2025_2026": 4048,
+    "v2_deep_ai_summaries": 11723,
     "v2_cncf_projects": 64,
     "v2_categories": 164
   },
@@ -2161,8 +2161,8 @@
       "url": "https://nubenetes.com/kubernetes-tools/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-tools/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md",
-      "resource_count": 648,
-      "fresh_2025_2026_count": 342,
+      "resource_count": 649,
+      "fresh_2025_2026_count": 343,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
