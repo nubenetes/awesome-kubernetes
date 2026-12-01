@@ -313,5 +313,5 @@ description: "Top IaC resources for 2026, AI-ranked: Awesome Sysadmin, DevOps Ro
 ---
 💡 **Explore Related:** [Terraform](./terraform.md) | [Pulumi](./pulumi.md) | [Crossplane](./crossplane.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [AWS](./aws.md)
+🔗 **See Also:** [Azure](./azure.md) | [Kubernetes Tools](./kubernetes-tools.md)
 

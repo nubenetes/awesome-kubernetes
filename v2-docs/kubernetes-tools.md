@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Plugins, Tools, Extensions and Projects"
 dimension: "Architectural Foundations"
-resource_count: 645
-fresh_2025_2026_count: 339
+resource_count: 648
+fresh_2025_2026_count: 342
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md"
@@ -1015,6 +1015,9 @@ description: "Top Kubernetes Tools resources for 2026, AI-ranked: Authelia, cdk8
 #### Tools (1)
 
   - [The Maester - Terraform Module](https://cloudtips.nl/the-maester-terraform-module-8c68b2b68c51?gi=4475c993bd52) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for The Maester - Terraform Module covering Tools in IaC (cloudtips.nl).
+## Headlamp
+
+  - **(2026)** [Kubernetes Dashboard Is Archived: 9 Alternatives (2026)](https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Why the legacy Kubernetes Dashboard was retired and how the replacements compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron, KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team type and migration considerations.
 ## Image Building (2)
 
 ### In-cluster Builds
@@ -1379,6 +1382,10 @@ description: "Top Kubernetes Tools resources for 2026, AI-ranked: Authelia, cdk8
 
   - **(2026)** [**Inspect Volcano workloads faster with Headlamp**](https://kubernetes.io/blog/2026/06/25/visual-context-volcano-headlamp-plugin) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[BATCH-SCHEDULER]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HEADLAMP]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[VOLCANO]</span> — Volcano is a premier cloud-native batch scheduler tailored for AI/ML and HPC workloads, and its new Headlamp plugin provides essential visual context for batch operations. Live grounding confirms the plugin enables operators to directly inspect pending pods, scaling events, and queue status without resorting to fragmented command-line interactions. From a curator's viewpoint, visualizing these advanced scheduling decisions is crucial for tuning autoscaling behaviors in hardware-accelerated clusters.
   - **(2026)** [**Introducing the Cluster API plugin for Headlamp**](https://kubernetes.io/blog/2026/06/25/headlamp-cluster-api-plugin) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CAPI]</span> <span class='md-tag md-tag--primary'>[CLUSTER-MANAGEMENT]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HEADLAMP]</span> <span class='md-tag md-tag--primary'>[UI]</span> — This release introduces the official Cluster API (CAPI) plugin for Headlamp, transforming how platform teams visualize and manage declarative cluster lifecycles. Grounded community feedback highlights that managing CAPI previously required complex kubectl hierarchies, whereas this plugin delivers intuitive visual clarity and faster debugging inside a unified console. Architecturally, it abstracts multi-cluster complexity, allowing operators to monitor node pools and control planes with seamless UI integration.
+## Kubernetes Tools
+
+  - **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
+  - **(2026)** [Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens](https://alexandre-vazquez.com/kubernetes-desktop-clients-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers stack, licence, price and MCP/AI support, and measures memory (PSS of the whole process tree): the Tauri, Wails and webview clients land around 300-350 MB, while Radar and FreeLens use about 600 MB.
 ## Kubernetes-tools
 
   - [Grafana OnCall OSS](https://grafana.com/products/cloud/irm) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Grafana OnCall OSS covering kubernetes-tools in Kubernetes Tools (grafana.com).

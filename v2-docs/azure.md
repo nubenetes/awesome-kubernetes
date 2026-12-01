@@ -1727,5 +1727,5 @@ description: "Top Azure resources for 2026, AI-ranked: Bicep, Microsoft Agent Fr
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md) | [IBM Cloud](./ibm_cloud.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Kubernetes Tools](./kubernetes-tools.md)
+🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

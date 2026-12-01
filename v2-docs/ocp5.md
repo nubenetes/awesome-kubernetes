@@ -103,5 +103,5 @@ description: "Top OCP 5 resources for 2026, AI-ranked: kubevirt, OKD Official Bl
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Kubernetes](./kubernetes.md) | [Ansible](./ansible.md)
+🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [Kubernetes](./kubernetes.md)
 
