@@ -288,7 +288,7 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                 resp = await client.get(
                     "https://www.googleapis.com/youtube/v3/videos",
                     params={
-                        "part": "statistics",
+                        "part": "snippet,statistics",
                         "id": ",".join(chunk),
                         "key": api_key,
                     },
@@ -300,17 +300,23 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                 for item in payload.get("items", []):
                     vid = item.get("id")
                     stats = item.get("statistics") or {}
+                    snippet = item.get("snippet") or {}
                     if not vid or vid not in id_to_urls:
                         continue
                     views = int(stats.get("viewCount") or 0)
                     likes = int(stats.get("likeCount") or 0)
                     comments = int(stats.get("commentCount") or 0)
+                    published_at = str(snippet.get("publishedAt") or "").strip()
                     for target_url in id_to_urls[vid]:
                         entry = inventory[target_url]
                         entry["yt_views"] = views
                         entry["yt_likes"] = likes
                         entry["yt_comments"] = comments
                         entry["yt_stats_updated_at"] = now_iso
+                        if published_at:
+                            entry["yt_published_at"] = published_at
+                            if not str(entry.get("year") or "").isdigit() and len(published_at) >= 4:
+                                entry["year"] = published_at[:4]
                         updated_count += 1
             except Exception as e:
                 log_event(f"[WARN] YouTube stats batch exception: {str(e)[:100]}")

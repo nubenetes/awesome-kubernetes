@@ -400,6 +400,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-shorts-header__title">⚡ Quick-Hit Architectural Shorts</span>
 <span class="video-shorts-header__sub">60-second signals · Pinned + Top Impact</span>
 </div>
+<input type="checkbox" id="shorts-expand-more" class="video-shorts-toggle" />
 <div class="video-shorts-grid">
 <div class="video-short-card">
 <a href="/videos/ai-agents/#video-MO4MDktKsXI" class="video-short-card__media" title="Open How Memory Snapshots Eliminate Agent Cold Starts in Video Hub">
@@ -456,19 +457,84 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-short-card__meta">Cloud Native Core · 181 views</div>
 </div>
 </div>
+<div class="video-short-card video-short-card--extra">
+<a href="/videos/ai-agents/#video-Tt26ToufqpY" class="video-short-card__media" title="Open How Foundry Sandboxes AI Agents in Video Hub">
+<img src="https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-Tt26ToufqpY">How Foundry Sandboxes AI Agents</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
+<img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/devops-iac/#video-7ysQYvgPIDE">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="/videos/devops-iac/#video-yvX1LUrc0yk" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Misconfigurations in Video Hub">
+<img src="https://i.ytimg.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/devops-iac/#video-yvX1LUrc0yk">How Microsoft Entra Resource Policy Stops Misconfigurations</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="/videos/cloud-native/#video-hhxW4azWSRY" class="video-short-card__media" title="Open The Real Differences Between ARO and AKS in Video Hub">
+<img src="https://i.ytimg.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/cloud-native/#video-hhxW4azWSRY">The Real Differences Between ARO and AKS</a></div>
+<div class="video-short-card__meta">Cloud Native Core</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
+<a href="/videos/ai-agents/#video-pPeNvrZUnV8" class="video-short-card__media" title="Open Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration in Video Hub">
+<img src="https://i.ytimg.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-pPeNvrZUnV8">Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration</a></div>
+<div class="video-short-card__meta">AI Agents and MCP · 117 views</div>
+</div>
+</div>
+</div>
+<label for="shorts-expand-more" class="video-shorts-showmore"><span class="video-shorts-showmore__more">▼ Show 5 more Shorts</span><span class="video-shorts-showmore__less">▲ Show fewer Shorts</span></label>
 </div>
 </div>
 
 <details class="devops-stack-details video-recent-details" markdown="1">
-<summary class="devops-stack-summary video-recent-summary">🎬 +6 Recent Curated Talks and Playlists (Impact-Ranked · Click to expand)</summary>
+<summary class="devops-stack-summary video-recent-summary">🎬 Top 15 Curated Talks and Playlists (Ranked by Views + Likes + Comments · Click to expand)</summary>
 
-- 🆕 **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP` · 2026 · 369.3k views) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
-- 🆕 **[Kubernetes vs. OpenShift: Choosing DevOps and CI/CD Workflows](/videos/cloud-native/#video-TcE56uuB1Qc)** (`Cloud Native Core` · 2026 · 12.4k views) — This panel discussion features Ray Abaid detailing the core operational and architectural differences between running vanilla Kubernetes and Red Hat OpenShift. · [YouTube](https://www.youtube.com/watch?v=TcE56uuB1Qc)
-- 🆕 **[Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance](/videos/devops-iac/#video-qj9KBFSyJRk)** (`DevOps, IaC, and SRE` · 2026) — This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers… · [YouTube](https://www.youtube.com/watch?v=qj9KBFSyJRk)
-- 🆕 **[Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)](/videos/ai-agents/#video-rwwDHH6CB2I)** (`AI Agents and MCP` · 2026) — This 9:13 hybrid cloud walkthrough explores how AKS Flex Nodes (announced at Microsoft Ignite 2026) extend a single AKS control plane to customer-managed VMs, on-premises… · [YouTube](https://www.youtube.com/watch?v=rwwDHH6CB2I)
-- 🆕 **[Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture](/videos/devops-iac/#video-UI1V9EB7vm4)** (`DevOps, IaC, and SRE` · 2026) — This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft… · [YouTube](https://www.youtube.com/watch?v=UI1V9EB7vm4)
-- 🆕 **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core` · 2026) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
+1. **[Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022](/videos/cloud-native/#video-cdZZpaB2kDM)** (`Cloud Native Core · 2024-01-01 · 14.1M views · 239.8k likes · 18k comments`) — This systemic interview highlights architectural principles around open-sourcing core algorithms to enforce platform transparency and trust, directly paralleling modern… · [YouTube](https://www.youtube.com/watch?v=cdZZpaB2kDM)
+2. **[Artificial Intelligence | 60 Minutes Full Episodes](/videos/ai-agents/#video-aZ5EsdnpLMI)** (`AI Agents and MCP · 2024-01-01 · 9.7M views · 97.2k likes · 8.1k comments`) — This documentary anthology traces the rapid evolution of artificial intelligence from early deep learning implementations to advanced generative AI systems like Google's… · [YouTube](https://www.youtube.com/watch?v=aZ5EsdnpLMI)
+3. **[Stanford CS229: Building Large Language Models (LLMs)](/videos/ai-agents/#video-9vM4p9NN0Ts)** (`AI Agents and MCP · 2024-01-01 · 3.3M views · 80.7k likes · 1.1k comments`) — This Stanford CS229 technical deep-dive deconstructs the transition from raw autoregressive language models to instruction-tuned assistants, focusing on the systems… · [YouTube](https://www.youtube.com/watch?v=9vM4p9NN0Ts)
+4. **[Mastering Claude Code in 30 minutes](/videos/ai-agents/#video-6eBSHbLKuN0)** (`AI Agents and MCP · 2024-01-01 · 1.9M views · 39.2k likes`) — This technical session explores the architecture and implementation of Claude Code, Anthropic's agentic CLI designed for autonomous, multi-step engineering tasks. · [YouTube](https://www.youtube.com/watch?v=6eBSHbLKuN0)
+5. **[¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV](/videos/ai-agents/#video-MRIv2IwFTPg)** (`AI Agents and MCP · 2024-01-01 · 879.4k views · 31k likes · 534 comments`) `[SPANISH CONTENT]` — This video deconstructs the foundational mathematical and algorithmic mechanics of a single artificial neuron, illustrating its direct relationship with linear regression… · [YouTube](https://www.youtube.com/watch?v=MRIv2IwFTPg)
+6. **[Kubernetes: The Documentary (PART 1)](/videos/fundamentals/#video-BE77h7dmoQU)** (`Fundamentals · 2024-01-01 · 528.8k views · 12.8k likes · 345 comments`) — This documentary chronicles the origin of Kubernetes from Google's internal cluster managers Borg and Omega, highlighting the pivotal architectural transition from virtual… · [YouTube](https://www.youtube.com/watch?v=BE77h7dmoQU)
+7. **[The Brutal Truth Behind Tech Layoffs](/videos/devops-iac/#video-hAwtrJlBVJY)** (`DevOps, IaC, and SRE · 2024-01-01 · 414.5k views · 15k likes · 3.4k comments`) — This analysis dissects the macroeconomic shift from hyper-growth talent hoarding to hyper-efficiency, highlighting the systemic collapse of bloated engineering teams in… · [YouTube](https://www.youtube.com/watch?v=hAwtrJlBVJY)
+8. **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP · 2026-11-15 · 369.3k views · 5.3k likes · 291 comments`) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
+9. **[What is DevSecOps? DevSecOps explained in 8 Mins](/videos/devops-iac/#video-nrhxNNH5lt0)** (`DevOps, IaC, and SRE · 2024-01-01 · 314.5k views · 7.6k likes · 213 comments`) — This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in… · [YouTube](https://www.youtube.com/watch?v=nrhxNNH5lt0)
+10. **[What is Platform Engineering and how it fits into DevOps and Cloud world](/videos/cloud-native/#video-ghzsBm8vOms)** (`Cloud Native Core · 2024-01-01 · 271.5k views · 5k likes · 212 comments`) — This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to… · [YouTube](https://www.youtube.com/watch?v=ghzsBm8vOms)
+11. **[Kubernetes: The Documentary (PART 2)](/videos/fundamentals/#video-318elIq37PE)** (`Fundamentals · 2024-01-01 · 232.8k views · 6.1k likes · 164 comments`) — This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker… · [YouTube](https://www.youtube.com/watch?v=318elIq37PE)
+12. **[Branching Strategies Explained](/videos/cloud-native/#video-U_IFGpJDbeU)** (`Cloud Native Core · 2024-01-01 · 191.3k views · 5k likes · 314 comments`) — This guide provides a comprehensive architectural evaluation of various Git branching strategies, including Trunk-Based Development, Feature Branches, Git Flow, and… · [YouTube](https://www.youtube.com/watch?v=U_IFGpJDbeU)
+13. **[Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo](/videos/cloud-native/#video-HlAXp0-M6SY)** (`Cloud Native Core · 2024-01-01 · 153.1k views · 2.5k likes · 59 comments`) — This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by… · [YouTube](https://www.youtube.com/watch?v=HlAXp0-M6SY)
+14. **[How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary](/videos/fundamentals/#video-0Gb1z-2SjHY)** (`Fundamentals · 2024-01-01 · 150.6k views · 2.6k likes · 138 comments`) — This documentary traces the architectural transition from heavyweight, monolithic Java EE application servers to the lightweight, dependency-injection paradigm of the Spring… · [YouTube](https://www.youtube.com/watch?v=0Gb1z-2SjHY)
+15. **[Prometheus: The Documentary](/videos/devops-iac/#video-rT4fJNbfe14)** (`DevOps, IaC, and SRE · 2024-01-01 · 148.1k views · 3.6k likes · 91 comments`) — This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based… · [YouTube](https://www.youtube.com/watch?v=rT4fJNbfe14)
 
 </details>
 

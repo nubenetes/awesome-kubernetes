@@ -111,16 +111,16 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('href="/videos/ai-agents/#video-AtB588q1j2g"', md)
         # Pinned cards appear BEFORE the folded recent drawer
         self.assertLess(md.index("video-spotlight-grid"), md.index("video-recent-details"))
-        # Recent drawer is folded by default (no `open` attribute)
+        # Recent drawer is folded by default (no `open` attribute) and renders an ordered list
         self.assertIn('<details class="devops-stack-details video-recent-details" markdown="1">', md)
         self.assertNotIn('<details class="devops-stack-details video-recent-details" open', md)
-        self.assertIn("+2 Recent Curated Talks and Playlists", md)
+        self.assertIn("Top 2 Curated Talks and Playlists", md)
         # Playlist deduplicated to 1 episode (Episode 0) inside the folded drawer
         self.assertIn("Foundry Agents Series Episode 0", md)
         self.assertNotIn("Foundry Agents Series Episode 1", md)
-        # Markdown inside <details> renders cleanly into <ul><li> with ZERO broken <pre><code> blocks or DOM leaks
+        # Markdown inside <details> renders cleanly into <ol><li> with ZERO broken <pre><code> blocks or DOM leaks
         rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list", "admonition", "pymdownx.details"])
-        self.assertIn("<ul", rendered_html)
+        self.assertIn("<ol", rendered_html)
         self.assertIn("<li", rendered_html)
         self.assertNotIn("<pre>", rendered_html, "4-space-indented HTML must never leak into <pre><code> blocks")
         self.assertNotIn("<article", rendered_html, "Must not emit <article> tags that interfere with MkDocs .md-content__inner")
@@ -217,9 +217,13 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("openTargetVideoFromHash", js)
         self.assertIn("#video-", js)
 
-        # Shorts strip rendered on homepage with all declarative pinned_shorts
+        # Shorts strip rendered on homepage with expandable 2nd row and all declarative pinned_shorts
         self.assertIn('class="video-shorts-strip"', index_md)
         self.assertIn('class="video-shorts-grid"', index_md)
+        self.assertIn('id="shorts-expand-more"', index_md)
+        self.assertIn('video-short-card--extra', index_md)
+        self.assertIn("Show 5 more Shorts", index_md)
+        self.assertIn("Top 15 Curated Talks and Playlists", index_md)
         for spec in load_pinned_shorts(PINNED_VIDEOS_PATH):
             self.assertIn(spec["id"], index_md, f"Pinned Short {spec['id']} missing from v2-docs/index.md")
 
