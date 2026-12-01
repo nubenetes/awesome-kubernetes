@@ -66,3 +66,13 @@ pinned_shorts:
     title: "How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways"
     year: "2026"
     stars: 5
+  - id: Tt26ToufqpY
+    url: https://www.youtube.com/shorts/Tt26ToufqpY
+    row: 2
+    order: 1
+    badge: "FOUNDRY · AKS"
+    category: "AI and Future Operations"
+    technology: "Microsoft Foundry Hosted Agents on AKS"
+    title: "How Foundry Sandboxes AI Agents [Short] (1:11)"
+    year: "2026"
+    stars: 5
