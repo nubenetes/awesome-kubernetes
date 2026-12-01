@@ -1279,11 +1279,13 @@ graph TD
     S2 --> T0{"Actor Tier Check"}
     T0 -->|"Maintainer (inafev)<br/>or Safe Bot"| MGUARD["README + Clean URL<br/>Guardrails (€0.00)"]
     MGUARD -->|"Pass"| MERGE["Approve + Merge<br/>into master"]
-    T0 -->|"External Contributor"| G1["Gate 1: V1 Structure<br/>and Path Lock (€0.00)"]
-    G1 -->|"Touches v2-docs, src,<br/>headings, TOC, deletes"| HOLD["Leave PR Open + Explain<br/>Label: needs-maintainer"]
+    T0 -->|"External Contributor"| G0["Anti-Abuse and Domain<br/>Balance Policy (€0.00)"]
+    G0 -->|"Quota or Domain<br/>Cap Exceeded"| DECLINE["Auto-Close + Explain<br/>auto-declined-policy"]
+    G0 -->|"Within Policy"| G1["Gate 1: V1 Structure<br/>and Prominence (€0.00)"]
+    G1 -->|"Touches v2-docs, src,<br/>headings, stars, top-post"| HOLD["Leave PR Open + Explain<br/>needs-maintainer-review"]
     G1 -->|"Pure docs/*.md bullets"| G2["Gate 2: Live HTTP 200<br/>+ GitHub MVQ (€0.00)"]
     G2 -->|"404, Parked, Redirect,<br/>Stale >4y, BSL License"| HOLD
-    G2 -->|"Verified Ground Truth"| G3["Gate 3: Category Fit<br/>350-Token Audit (€0.00)"]
+    G2 -->|"Verified Ground Truth"| G3["Gate 3: Category Fit<br/>Semantic Audit (€0.00)"]
     G3 -->|"Mismatch or < 0.85"| HOLD
     G3 -->|"Fit >= 0.85"| MERGE
     MERGE -->|"workflow_run signal"| V2PUB["04.1 V2 Publisher<br/>Render-Only (0 Tokens)"]
@@ -1302,16 +1304,14 @@ graph TD
 | :--- | :--- | :--- | :--- |
 | **Tier A: Maintainer** | `author == inafev` | Full repository (`docs/`, `v2-docs/`, `src/`, `data/`, `.github/`, `mkdocs.yml`, `README.md`) | Stage 1 lint + 15-section [`safety_readme.py`](src/safety_readme.py) + Clean URL config guard (**€0.00 / 0 AI tokens**) |
 | **Tier B: Trusted Bots** | Same-repo `dependabot[bot]` or `bot/*` curation branches | Minor/patch dependency manifests & curation PRs passing [`SafetyGuard`](src/safety_guard.py) | Major SemVer jumps or workflow/code edits held open (**€0.00 / 0 AI tokens**) |
-| **Tier C: External Authors** | All other GitHub users & forks | Pure bullet-link additions inside existing `docs/<category>.md` files (max 5 files, 10 links) | 4-Gate Zero-to-Micro Token Funnel (**€0.00 Free Tier** -> `< €0.01` fallback) |
+| **Tier C: External Authors** | All other GitHub users & forks | Focused bullet-link additions inside existing `docs/<category>.md` files (subject to anti-abuse & editorial balance caps) | 4-Gate Zero-to-Micro Token Funnel (**€0.00 Free Tier** -> `< €0.01` fallback) |
 
 #### 3. The 4-Gate Funnel for External Contributors
-1. **Gate 1 — Deterministic Structural & Syntax Lock (€0.00 / 0 tokens)**: Blocks auto-approval on any PR touching `v2-docs/**` (since V2 is rendered automatically post-merge), `mkdocs.yml`, `v2-mkdocs.yml`, `src/**`, `data/**`, `.github/**`, `README.md`, `docs/index.md`, or `docs/about.md`, creating/renaming/deleting files, modifying `#`–`######` headings or TOC entries, deleting/editing existing curated lines or `🌟` stars, injecting raw HTML, using URL shorteners (`bit.ly`, `t.co`), including tracking parameters (`utm_*`, `fbclid`), or duplicating an existing URL. Non-compliant PRs are **left open** with label `needs-maintainer-review` and a polite explanation comment for `@inafev`.
-2. **Gate 2 — Live URL & Repository MVQ Grounding (€0.00 / 0 tokens)**: Probes every added URL across 3 browser User-Agent profiles to verify HTTP `200 OK`, reject parked domains, login walls, and generic-homepage redirects ([`is_invalid_or_generic_redirect`](src/gemini_utils.py)), scrape ground-truth `<title>` and `<meta description>`, and verify `github.com` repositories via `GH_TOKEN` (`archived == false`, commit activity `<= 4` years per Mandate 3, permissive FOSS license per Mandate 37).
-3. **Gate 3 — Prompt-Injection-Hardened Category Fit (€0.00 Free Tier)**: Compares the submitted entry against Gate 2's live-scraped metadata, the target `docs/<category>.md` heading hierarchy (`## / ###`), and up to 3 existing sibling links in that exact subsection (~350 tokens total). Execution cascades automatically:
-    *   *Tier 0 (€0.00)*: Native **GitHub Models** (`permissions: models: read` via `GITHUB_TOKEN`).
-    *   *Tier 1a (€0.00)*: Dedicated Google AI Studio Free-Tier key (`GEMINI_FREE_PR_KEY`, optional).
-    *   *Tier 1b (~€0.00004/PR)*: Existing `GEMINI_API_KEY_1` using Tier-1 Gemini Flash-Lite / Hydrogen.
-    *   *Fail-Closed Safety*: Requires `confidence >= 0.85`; any category mismatch or API outage leaves the PR open with a suggested target file.
+1. **Anti-Abuse Quotas and Gate 1 — Structural & Prominence Lock (€0.00 / 0 tokens)**:
+    *   **Editorial Balance & Anti-Spam Guardrails (Auto-Decline)**: To keep [nubenetes.com](https://nubenetes.com) focused on top industry references rather than bulk blog or commercial link indexing, external PRs are checked deterministically against rolling contributor rate limits and per-domain caps (major open-source forges and official Cloud Native / cloud vendor documentation hubs are exempt). PRs that exceed these limits are **automatically closed** with label `auto-declined-policy` and a clear explanation (0 AI tokens consumed; maintainers may still reopen manually when an exception is warranted).
+    *   **Structural & Prominence Lock (Hold for Review)**: Blocks auto-approval on any PR touching `v2-docs/**` (since V2 is rendered automatically post-merge), `mkdocs.yml`, `v2-mkdocs.yml`, `src/**`, `data/**`, `.github/**`, `README.md`, `docs/index.md`, or `docs/about.md`, creating/renaming/deleting files, modifying `#`–`######` headings or TOC entries, deleting/editing existing curated lines, adding visual prominence markers (`🌟`, `==highlight==`, or `**bold**` link wrappers), top-posting above existing entries in a section, injecting raw HTML, using URL shorteners (`bit.ly`, `t.co`), including tracking parameters (`utm_*`, `fbclid`), or duplicating an existing URL. Non-compliant PRs are **left open** with label `needs-maintainer-review` and a polite explanation comment for `@inafev`.
+2. **Gate 2 — Live URL & Repository MVQ Grounding (€0.00 / 0 tokens)**: Probes every added URL across 3 browser User-Agent profiles to verify HTTP `200 OK`, reject parked domains, login walls, and generic-homepage redirects ([`is_invalid_or_generic_redirect`](src/gemini_utils.py)), scrape ground-truth `<title>` and `<meta description>`, and verify `github.com` repositories (`archived == false`, commit activity `<= 4` years per Mandate 3, permissive FOSS license per Mandate 37).
+3. **Gate 3 — Prompt-Injection-Hardened Category Fit (€0.00 Free Tier)**: Compares the submitted entry against Gate 2's live-scraped metadata, the full catalog of Nubenetes categories, the target `docs/<category>.md` heading hierarchy (`## / ###`), and existing sibling links in that exact subsection. Execution prioritizes €0.00 free-tier inference (native **GitHub Models** with automatic fallback to low-cost Flash-Lite only if needed) and operates **fail-closed** (`confidence >= 0.85`): any category mismatch, promotional/low-signal page, or API outage leaves the PR open with a suggested target file.
 4. **Gate 4 — Auto-Approve, Merge & Zero-Token V2 Sync**: Posts a verification audit table, submits `APPROVE` (requires **Settings -> Actions -> General -> Allow GitHub Actions to create and approve pull requests**), merges into `master`, and emits `post-merge-signal` so [`04.1. V2 Publisher`](.github/workflows/04.1.agentic_v2_publish.yml) (`--render-only`, 0 AI tokens) and [`06.deploy_final.yml`](.github/workflows/06.deploy_final.yml) chain via `workflow_run` even when merged with the default `GITHUB_TOKEN`.
 
 
@@ -1351,10 +1351,22 @@ Nubenetes thrives on a **Hybrid Human-AI Collaboration** model. Community contri
 ### How to Contribute
 1.  **Target Branch**: Always create your Pull Requests against the `master` trunk branch.
 2.  **Source of Truth (V1)**: Only add or edit files in the `docs/` directory. **Do not manually edit [`v2-docs/`](v2-docs/)**.
-3.  **Manual Link Format**: Use the standard format: `  - [Title](URL) - Your descriptive summary.`
+3.  **Manual Link Format**: Append your entry at the **end** of the most specific existing section using plain Markdown: `  - [Title](URL) - Your concise, technical summary.`
 4.  **Automatic Adoption**: Once merged, the **Agentic Curator** and **V2 Builder** will validate health, extract metadata, assign a recursive hierarchy, and generate an English summary.
-5.  **Preservation Guarantee**: Agents MUST NOT overwrite your manual 🌟 stars or descriptive comments.
-6.  **Fast-Track Safe Auto-Merge (< 60s)**: Pull Requests that purely add verified, reachable (`HTTP 200`), non-duplicate technical links with clean URLs (no `utm_*` trackers or URL shorteners) and a descriptive summary inside the matching `docs/<category>.md` section are **automatically approved, merged, and synced to V2** by the [Safe PR Gatekeeper](#96-automated-mandate-auditing-and-safe-pr-auto-merge). PRs that propose new sections, structural reorganizations, or multi-layer edits are kept open with a clear explanation comment for maintainer review (`@inafev`).
+5.  **Preservation Guarantee**: Existing curated descriptions and maintainer-awarded `🌟` stars are immutable — do not delete or alter existing entries.
+6.  **Fast-Track Safe Auto-Merge (< 60s)**: Small, focused Pull Requests that purely add verified, reachable (`HTTP 200`), non-duplicate technical links with clean URLs (no `utm_*` trackers or URL shorteners) and a descriptive summary inside the most specific matching `docs/<category>.md` section are **automatically approved, merged, and synced to V2** by the [Safe PR Gatekeeper](#96-automated-mandate-auditing-and-safe-pr-auto-merge).
+
+### Editorial Policy and Anti-Abuse Guardrails
+
+To keep [nubenetes.com](https://nubenetes.com) trustworthy, unbiased, and centered on **top industry references, official documentation, and active open-source projects**, all external Pull Requests are governed by the following editorial standards:
+
+*   **No Bulk Self-Promotion or SEO Link-Farming**: Keep each PR focused on high-signal technical value. Submitting multiple links from the same personal blog or commercial site in a single PR, or attempting to index an entire personal blog across the archive, is not permitted. Major open-source forges and official Cloud Native / cloud vendor documentation hubs are exempt from personal-domain caps.
+*   **Fair Placement and Plain Formatting**: Always append new entries at the **bottom** of the target section (top-posting above existing curated resources is rejected for auto-merge). Visual prominence markup — including `🌟` stars, `==highlights==`, and `**bold**` link titles — is reserved strictly for maintainer curation.
+*   **Most Specific Category First**: Place resources in their most specific category and subsection (for example, Kubernetes desktop clients and dashboards belong in `docs/kubernetes-based-devel.md` rather than broad catch-all sections). Disclose authorship in the PR description when submitting your own work.
+*   **Automated Review Outcomes**:
+    *   `automerge-verified`: Clean, high-signal additions passing all automated checks are approved, merged, and published to V2 automatically.
+    *   `needs-maintainer-review`: Structural proposals (new headings/files), formatting adjustments, or borderline category fits remain **open** for maintainer review (`@inafev`).
+    *   `auto-declined-policy`: PRs that exceed contributor rate limits or per-domain editorial balance caps are **automatically closed** with a clear explanation of the policy triggered. Maintainers may still reopen manually if an exception is warranted.
 
 ---
 
