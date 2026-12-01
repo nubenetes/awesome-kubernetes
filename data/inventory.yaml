@@ -767291,28 +767291,35 @@ https://www.youtube.com/shorts/7ZerGBHznr8:
   title: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte
   description: 'Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas
     Seis Años en Azure sin Arruinarte. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas
-    Seis Años en Azure sin Arruinarte. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas
+    Seis Años en Azure sin Arruinarte. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 382
   yt_likes: 0
@@ -767321,28 +767328,35 @@ https://www.youtube.com/shorts/QdUdLTSOyZE:
   title: 'Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux'
   description: 'Official @nubenetes Spanish architectural Short: Cómo Conectar el
     Frontend con eBPF: Del Navegador al Kernel en Linux. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Conectar el Frontend
-    con eBPF: Del Navegador al Kernel en Linux. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Conectar el Frontend
+    con eBPF: Del Navegador al Kernel en Linux. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 212
   yt_likes: 0
@@ -767351,28 +767365,35 @@ https://www.youtube.com/shorts/NqVcTV7XuuQ:
   title: Cómo OBI Inyecta Trazas en los Logs sin Modificar Código
   description: 'Official @nubenetes Spanish architectural Short: Cómo OBI Inyecta
     Trazas en los Logs sin Modificar Código. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo OBI Inyecta Trazas
-    en los Logs sin Modificar Código. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo OBI Inyecta Trazas
+    en los Logs sin Modificar Código. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 203
   yt_likes: 0
@@ -767381,28 +767402,35 @@ https://www.youtube.com/shorts/g8YGDj7FrEI:
   title: 'El Fin de los Agentes de Monitorización: Observabilidad con eBPF'
   description: 'Official @nubenetes Spanish architectural Short: El Fin de los Agentes
     de Monitorización: Observabilidad con eBPF. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: El Fin de los Agentes
-    de Monitorización: Observabilidad con eBPF. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: El Fin de los Agentes
+    de Monitorización: Observabilidad con eBPF. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 121
   yt_likes: 0
@@ -767412,28 +767440,35 @@ https://www.youtube.com/shorts/3SfLjZ0hHno:
     Ciegos'
   description: 'Official @nubenetes Spanish architectural Short: Por Qué Combinar
     Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Por Qué Combinar Service
-    Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Por Qué Combinar Service
+    Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 174
   yt_likes: 0
@@ -767443,28 +767478,35 @@ https://www.youtube.com/shorts/2XFYvmGmaS0:
     y CPU CFS'
   description: 'Official @nubenetes Spanish architectural Short: Por Qué las Medias
     Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Por Qué las Medias
-    Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Por Qué las Medias
+    Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 191
   yt_likes: 0
@@ -767474,28 +767516,35 @@ https://www.youtube.com/shorts/T9Xv91o_awE:
     Ambient'
   description: 'Official @nubenetes Spanish architectural Short: La Evolución de las
     Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: La Evolución de las
-    Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: La Evolución de las
+    Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 110
   yt_likes: 0
@@ -767504,28 +767553,35 @@ https://www.youtube.com/shorts/PN98rBaf0vM:
   title: 'Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento'
   description: 'Official @nubenetes Spanish architectural Short: Cuándo Usar Istio
     Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cuándo Usar Istio
-    Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cuándo Usar Istio
+    Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 69
   yt_likes: 0
@@ -767535,28 +767591,35 @@ https://www.youtube.com/shorts/EnJgbDC2bDI:
     4.20
   description: 'Official @nubenetes Spanish architectural Short: Cómo ztunnel en Istio
     Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo ztunnel en Istio
-    Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo ztunnel en Istio
+    Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 41
   yt_likes: 0
@@ -767565,28 +767628,35 @@ https://www.youtube.com/shorts/ZnUcxt7ADN8:
   title: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies
   description: 'Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE
     y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE
-    y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE
+    y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 248
   yt_likes: 0
@@ -767595,28 +767665,35 @@ https://www.youtube.com/shorts/n0WsRakBpZQ:
   title: Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure
   description: 'Official @nubenetes Spanish architectural Short: Cómo Entra ID y el
     Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Entra ID y el
-    Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Entra ID y el
+    Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 73
   yt_likes: 0
@@ -767625,28 +767702,35 @@ https://www.youtube.com/shorts/vOAP50bVGRk:
   title: Cómo ArgoCD orquesta dependencias complejas
   description: 'Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta
     dependencias complejas. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta
-    dependencias complejas. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta
+    dependencias complejas. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 261
   yt_likes: 0
@@ -767655,28 +767739,35 @@ https://www.youtube.com/shorts/TBkAAdcwoOQ:
   title: Cómo Traefik Redirige Hacia Keycloak
   description: 'Official @nubenetes Spanish architectural Short: Cómo Traefik Redirige
     Hacia Keycloak. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Traefik Redirige
-    Hacia Keycloak. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Traefik Redirige
+    Hacia Keycloak. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 93
   yt_likes: 0
@@ -767685,28 +767776,35 @@ https://www.youtube.com/shorts/_SWMWEVFAtg:
   title: Cómo un clúster aislado engaña a la nube
   description: 'Official @nubenetes Spanish architectural Short: Cómo un clúster aislado
     engaña a la nube. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo un clúster aislado
-    engaña a la nube. [SPANISH CONTENT]'
-  category: Architecture and Cloud Strategy
-  technology: Red Hat OpenShift and Kubernetes
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo un clúster aislado
+    engaña a la nube. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Architecture and Cloud Strategy
+  technology: Red Hat OpenShift and Kubernetes
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 85
   yt_likes: 0
@@ -767715,28 +767813,35 @@ https://www.youtube.com/shorts/DgkKpSksmjQ:
   title: Cómo funciona un despliegue Canary automatizado (Tibco BWCE)
   description: 'Official @nubenetes Spanish architectural Short: Cómo funciona un
     despliegue Canary automatizado (Tibco BWCE). [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo funciona un despliegue
-    Canary automatizado (Tibco BWCE). [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo funciona un despliegue
+    Canary automatizado (Tibco BWCE). [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 31
   yt_likes: 0
@@ -767745,28 +767850,35 @@ https://www.youtube.com/shorts/edros1m5Aoo:
   title: Cómo Datadog inyecta librerías en OpenShift
   description: 'Official @nubenetes Spanish architectural Short: Cómo Datadog inyecta
     librerías en OpenShift. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Datadog inyecta
-    librerías en OpenShift. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo Datadog inyecta
+    librerías en OpenShift. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 41
   yt_likes: 0
@@ -767775,28 +767887,35 @@ https://www.youtube.com/shorts/L8RF5shI_v4:
   title: Cómo dominar Datadog en OpenShift
   description: 'Official @nubenetes Spanish architectural Short: Cómo dominar Datadog
     en OpenShift. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo dominar Datadog
-    en OpenShift. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo dominar Datadog
+    en OpenShift. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 68
   yt_likes: 0
@@ -767805,28 +767924,35 @@ https://www.youtube.com/shorts/RmZzaj9eT8U:
   title: Cómo reducir costes en Datadog
   description: 'Official @nubenetes Spanish architectural Short: Cómo reducir costes
     en Datadog. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo reducir costes
-    en Datadog. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural Short: Cómo reducir costes
+    en Datadog. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 22
   yt_likes: 0
@@ -767835,28 +767961,35 @@ https://www.youtube.com/watch?v=BKkvEATTGfo:
   title: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast
   description: 'Official @nubenetes Spanish architectural deep dive: La nueva arquitectura
     de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: La nueva arquitectura
-    de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: La nueva arquitectura
+    de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 20
   yt_likes: 0
@@ -767868,29 +768001,36 @@ https://www.youtube.com/watch?v=b4QUPOKc_ng:
   description: 'Official @nubenetes Spanish architectural deep dive: Rightsizing en
     Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo. [SPANISH
     CONTENT]'
+  year: '2026'
+  stars: 5
   ai_summary: 'Official @nubenetes Spanish architectural deep dive: Rightsizing en
     Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo. [SPANISH
     CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
-  year: '2026'
-  stars: 5
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -767901,28 +768041,35 @@ https://www.youtube.com/watch?v=vxBSeN1c3os:
     Discos'
   description: 'Official @nubenetes Spanish architectural deep dive: Almacenamiento
     FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Almacenamiento
-    FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Almacenamiento
+    FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -767934,28 +768081,35 @@ https://www.youtube.com/watch?v=RIiM9thkq2U:
   description: 'Official @nubenetes Spanish architectural deep dive: Azure FinOps
     Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS. [SPANISH
     CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure FinOps Hub-and-Spoke:
-    Blueprint de Arquitectura y Reducción del 77% en IaaS. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure FinOps Hub-and-Spoke:
+    Blueprint de Arquitectura y Reducción del 77% en IaaS. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 21
   yt_likes: 0
@@ -767965,28 +768119,35 @@ https://www.youtube.com/watch?v=JSudzAtZr9g:
   title: 'Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server'
   description: 'Official @nubenetes Spanish architectural deep dive: Enmascaramiento
     de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Enmascaramiento
-    de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Enmascaramiento
+    de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 2
   yt_likes: 0
@@ -767996,28 +768157,35 @@ https://www.youtube.com/watch?v=jXgyXSNmXwM:
   title: 'FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización'
   description: 'Official @nubenetes Spanish architectural deep dive: FinOps en Azure:
     Control de Costes en Telemetría, Logs y Monitorización. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps en Azure:
-    Control de Costes en Telemetría, Logs y Monitorización. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps en Azure:
+    Control de Costes en Telemetría, Logs y Monitorización. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 10
   yt_likes: 0
@@ -768027,28 +768195,35 @@ https://www.youtube.com/watch?v=yAm1-z2ZpfA:
   title: 'FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización'
   description: 'Official @nubenetes Spanish architectural deep dive: FinOps Azure
     Híbrido: Gobernanza Coercitiva, Políticas y Automatización. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps Azure Híbrido:
-    Gobernanza Coercitiva, Políticas y Automatización. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps Azure Híbrido:
+    Gobernanza Coercitiva, Políticas y Automatización. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -768058,28 +768233,35 @@ https://www.youtube.com/watch?v=j9HNF-73zDQ:
   title: 'Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints'
   description: 'Official @nubenetes Spanish architectural deep dive: Economía de Redes
     Híbridas en Azure: ExpressRoute, Firewall y Endpoints. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Economía de Redes
-    Híbridas en Azure: ExpressRoute, Firewall y Endpoints. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Economía de Redes
+    Híbridas en Azure: ExpressRoute, Firewall y Endpoints. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 10
   yt_likes: 0
@@ -768089,28 +768271,35 @@ https://www.youtube.com/watch?v=RoGpL_4YGkA:
   title: 'Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría'
   description: 'Official @nubenetes Spanish architectural deep dive: Coste y Estrategia
     de Rehidratación en Azure WORM: De Archive a Auditoría. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Coste y Estrategia
-    de Rehidratación en Azure WORM: De Archive a Auditoría. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Coste y Estrategia
+    de Rehidratación en Azure WORM: De Archive a Auditoría. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 2
   yt_likes: 0
@@ -768120,28 +768309,35 @@ https://www.youtube.com/watch?v=A28ztMSJuPc:
   title: 'FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud'
   description: 'Official @nubenetes Spanish architectural deep dive: FinOps y WORM
     en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps y WORM
-    en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: FinOps y WORM
+    en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -768151,28 +768347,35 @@ https://www.youtube.com/watch?v=Ck36Qyz0QJs:
   title: 'Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM'
   description: 'Official @nubenetes Spanish architectural deep dive: Azure ERP: Más
     del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure ERP: Más
-    del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure ERP: Más
+    del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 6
   yt_likes: 0
@@ -768184,29 +768387,36 @@ https://www.youtube.com/watch?v=IZBAQg3kP7c:
   description: 'Official @nubenetes Spanish architectural deep dive: Azure Storage
     WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central. [SPANISH
     CONTENT]'
+  year: '2026'
+  stars: 5
   ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure Storage
     WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central. [SPANISH
     CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
-  year: '2026'
-  stars: 5
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 5
   yt_likes: 0
@@ -768217,28 +768427,35 @@ https://www.youtube.com/watch?v=I3iPK1lsINw:
     y Alertas 2 AM'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
     SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
-    SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
+    SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 15
   yt_likes: 0
@@ -768249,28 +768466,35 @@ https://www.youtube.com/watch?v=6Yvs6DSSUdI:
     OBI'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
     del Navegador al Kernel con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
-    del Navegador al Kernel con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
+    del Navegador al Kernel con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 11
   yt_likes: 0
@@ -768280,28 +768504,35 @@ https://www.youtube.com/watch?v=eHCTIUg4GmY:
   title: Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF
   description: 'Official @nubenetes Spanish architectural deep dive: Conecta la Telemetría
     Frontend al Backend con OpenTelemetry y eBPF. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Conecta la Telemetría
-    Frontend al Backend con OpenTelemetry y eBPF. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Conecta la Telemetría
+    Frontend al Backend con OpenTelemetry y eBPF. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 19
   yt_likes: 0
@@ -768311,28 +768542,35 @@ https://www.youtube.com/watch?v=ulOScXmXit8:
   title: 'Telemetría Full Stack OBI: Conectando el Navegador con el Kernel'
   description: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
     Stack OBI: Conectando el Navegador con el Kernel. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
-    Stack OBI: Conectando el Navegador con el Kernel. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
+    Stack OBI: Conectando el Navegador con el Kernel. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -768342,28 +768580,35 @@ https://www.youtube.com/watch?v=aRfPpFjYiFM:
   title: 'Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux'
   description: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
     Stack con eBPF: De SPAs y SSR al Kernel en Linux. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
-    Stack con eBPF: De SPAs y SSR al Kernel en Linux. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Telemetría Full
+    Stack con eBPF: De SPAs y SSR al Kernel en Linux. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 26
   yt_likes: 0
@@ -768373,28 +768618,35 @@ https://www.youtube.com/watch?v=n-Ha2MPAoi0:
   title: 'Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción'
   description: 'Official @nubenetes Spanish architectural deep dive: Análisis de OBI
     eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Análisis de OBI
-    eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Análisis de OBI
+    eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -768404,28 +768656,35 @@ https://www.youtube.com/watch?v=5XYbAeKnSLs:
   title: 'Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
     de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
-    de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
+    de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 6
   yt_likes: 0
@@ -768436,28 +768695,35 @@ https://www.youtube.com/watch?v=kP_FrCcn_jE:
     eBPF (OBI)'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
     Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
-    Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
+    Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 3
   yt_likes: 0
@@ -768468,28 +768734,35 @@ https://www.youtube.com/watch?v=mpSVsUIpaMc:
     OBI'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
     Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
-    Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
-  category: Observability and Monitoring
-  technology: OpenTelemetry and eBPF Observability
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
+    Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Observability and Monitoring
+  technology: OpenTelemetry and eBPF Observability
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 7
   yt_likes: 0
@@ -768499,28 +768772,35 @@ https://www.youtube.com/watch?v=PACqEYWuRQ8:
   title: 'OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas'
   description: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
     Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
-    Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
+    Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -768531,28 +768811,35 @@ https://www.youtube.com/watch?v=sgjOcxaWlOI:
     OIDC'
   description: 'Official @nubenetes Spanish architectural deep dive: Arquitectura
     Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Arquitectura Zero-Trust
-    en Azure: Identidad como Perímetro con OAuth2 y OIDC. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Arquitectura Zero-Trust
+    en Azure: Identidad como Perímetro con OAuth2 y OIDC. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 6
   yt_likes: 0
@@ -768563,28 +768850,35 @@ https://www.youtube.com/watch?v=MoXkLow-asc:
     Trust'
   description: 'Official @nubenetes Spanish architectural deep dive: Azure Terraform
     2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure Terraform
-    2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Azure Terraform
+    2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 13
   yt_likes: 0
@@ -768594,28 +768888,35 @@ https://www.youtube.com/watch?v=zFRMP6N0-Aw:
   title: 'Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura
     OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura
-    OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia. [SPANISH CONTENT]'
-  category: Architecture and Cloud Strategy
-  technology: Red Hat OpenShift and Kubernetes
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura
+    OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Architecture and Cloud Strategy
+  technology: Red Hat OpenShift and Kubernetes
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 38
   yt_likes: 0
@@ -768626,28 +768927,35 @@ https://www.youtube.com/watch?v=hUSGPVtyidc:
     L4-L7'
   description: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
     Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
-    Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
+    Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 7
   yt_likes: 0
@@ -768657,28 +768965,35 @@ https://www.youtube.com/watch?v=cvgCPUqnwwQ:
   title: 'GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik'
   description: 'Official @nubenetes Spanish architectural deep dive: GitOps en OpenShift
     Desconectado: Automatización con ArgoCD y Traefik. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: GitOps en OpenShift
-    Desconectado: Automatización con ArgoCD y Traefik. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: GitOps en OpenShift
+    Desconectado: Automatización con ArgoCD y Traefik. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -768688,28 +769003,35 @@ https://www.youtube.com/watch?v=H8VQ8sEHlBU:
   title: 'OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault'
   description: 'Official @nubenetes Spanish architectural deep dive: OpenShift Aislado:
     Seguridad Zero-Trust con Traefik, Keycloak y Vault. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift Aislado:
-    Seguridad Zero-Trust con Traefik, Keycloak y Vault. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift Aislado:
+    Seguridad Zero-Trust con Traefik, Keycloak y Vault. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -768720,28 +769042,35 @@ https://www.youtube.com/watch?v=JP5bagloh5c:
     Traefik
   description: 'Official @nubenetes Spanish architectural deep dive: Kubernetes Gateway
     API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Kubernetes Gateway
-    API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Kubernetes Gateway
+    API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 21
   yt_likes: 0
@@ -768751,28 +769080,35 @@ https://www.youtube.com/watch?v=YghuUEBbD-o:
   title: ArgoCD demo con herramientas ALM
   description: 'Official @nubenetes Spanish architectural deep dive: ArgoCD demo con
     herramientas ALM. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: ArgoCD demo con
-    herramientas ALM. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: ArgoCD demo con
+    herramientas ALM. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -768782,28 +769118,35 @@ https://www.youtube.com/watch?v=iooz56xSOXA:
   title: Identidad en OpenShift con Keycloak
   description: 'Official @nubenetes Spanish architectural deep dive: Identidad en
     OpenShift con Keycloak. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift
-    con Keycloak. [SPANISH CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift
+    con Keycloak. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 50
   yt_likes: 0
@@ -768815,29 +769158,36 @@ https://www.youtube.com/watch?v=yFXzKT0t5bg:
   description: 'Official @nubenetes Spanish architectural deep dive: IaC Governance
     con OGH y Code as Docs: Integrating Azure, Jira, Confluence, and AI Agents. [SPANISH
     CONTENT]'
+  year: '2026'
+  stars: 5
   ai_summary: 'Official @nubenetes Spanish architectural deep dive: IaC Governance
     con OGH y Code as Docs: Integrating Azure, Jira, Confluence, and AI Agents. [SPANISH
     CONTENT]'
-  category: AI and Future Operations
-  technology: Microsoft Foundry and Enterprise AI
-  year: '2026'
-  stars: 5
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: AI and Future Operations
+  technology: Microsoft Foundry and Enterprise AI
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 17
   yt_likes: 0
@@ -768847,28 +769197,35 @@ https://www.youtube.com/watch?v=b7M_M9dYPsk:
   title: OpenShift East West con Traefik en AWS - Split Horizon de AWS
   description: 'Official @nubenetes Spanish architectural deep dive: OpenShift East
     West con Traefik en AWS - Split Horizon de AWS. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift East
-    West con Traefik en AWS - Split Horizon de AWS. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: OpenShift East
+    West con Traefik en AWS - Split Horizon de AWS. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 14
   yt_likes: 0
@@ -768878,28 +769235,35 @@ https://www.youtube.com/watch?v=pWIy-3vABQo:
   title: Interceptación L7 - Traefik en OpenShift AWS
   description: 'Official @nubenetes Spanish architectural deep dive: Interceptación
     L7 - Traefik en OpenShift AWS. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Interceptación
-    L7 - Traefik en OpenShift AWS. [SPANISH CONTENT]'
-  category: Networking and Service Mesh
-  technology: Istio Ambient and Gateway API
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Interceptación
+    L7 - Traefik en OpenShift AWS. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Networking and Service Mesh
+  technology: Istio Ambient and Gateway API
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 11
   yt_likes: 0
@@ -768909,28 +769273,35 @@ https://www.youtube.com/watch?v=9-SEY9DKrFA:
   title: GitOps y Backstage con Jenkins
   description: 'Official @nubenetes Spanish architectural deep dive: GitOps y Backstage
     con Jenkins. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: GitOps y Backstage
-    con Jenkins. [SPANISH CONTENT]'
-  category: Fundamentals
-  technology: Cloud Native Architecture
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: GitOps y Backstage
+    con Jenkins. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Fundamentals
+  technology: Cloud Native Architecture
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 15
   yt_likes: 0
@@ -768940,28 +769311,35 @@ https://www.youtube.com/watch?v=oM3wSq-ECCc:
   title: 'Podcast: Despliegues en GKE sin intervención humana'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Despliegues
     en GKE sin intervención humana. [SPANISH CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Despliegues
-    en GKE sin intervención humana. [SPANISH CONTENT]'
-  category: Fundamentals
-  technology: Cloud Native Architecture
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Podcast: Despliegues
+    en GKE sin intervención humana. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Fundamentals
+  technology: Cloud Native Architecture
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -768973,29 +769351,36 @@ https://www.youtube.com/watch?v=kQpkRmtZWgE:
   description: 'Official @nubenetes Spanish architectural deep dive: Terraform en
     Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas.
     [SPANISH CONTENT]'
+  year: '2026'
+  stars: 5
   ai_summary: 'Official @nubenetes Spanish architectural deep dive: Terraform en Azure
     con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas. [SPANISH
     CONTENT]'
-  category: Security and Compliance
-  technology: Zero-Trust IAM and Compliance
-  year: '2026'
-  stars: 5
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Security and Compliance
+  technology: Zero-Trust IAM and Compliance
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 22
   yt_likes: 0
@@ -769007,28 +769392,35 @@ https://www.youtube.com/watch?v=NMSyPk3JgOQ:
   description: 'Official @nubenetes Spanish architectural deep dive: Terraform en
     Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH
     CONTENT]'
-  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Terraform en Azure
-    con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH CONTENT]'
-  category: Infrastructure as Code
-  technology: Azure FinOps and Platform Engineering
   year: '2026'
   stars: 5
+  ai_summary: 'Official @nubenetes Spanish architectural deep dive: Terraform en Azure
+    con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH CONTENT]'
   language: Spanish
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_enriched: true
-  video_order: 30
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796166170
   needs_ai_refresh: false
   discovered_at: '2026-12-02T00:02:50.170619+01:00'
+  last_ai_eval: null
   company: Nubenetes
   geo_region: Spain
+  hierarchy: []
+  tags: []
+  v1_locations: []
+  v2_locations: []
+  youtube_mosaic: {}
+  category: Infrastructure as Code
+  technology: Azure FinOps and Platform Engineering
+  is_featured_video: true
+  is_short: false
+  is_enriched: true
+  video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 15
   yt_likes: 0
