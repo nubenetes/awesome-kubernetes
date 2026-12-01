@@ -405,122 +405,122 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <input type="checkbox" id="shorts-expand-more" class="video-shorts-toggle" />
 <div class="video-shorts-grid">
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-MO4MDktKsXI" class="video-short-card__media" title="Open How Memory Snapshots Eliminate Agent Cold Starts in Video Hub">
+<a href="https://www.youtube.com/shorts/MO4MDktKsXI" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Memory Snapshots Eliminate Agent Cold Starts on YouTube">
 <img src="https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
 <span class="video-short-card__duration">1:08</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-MO4MDktKsXI">How Memory Snapshots Eliminate Agent Cold Starts</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/MO4MDktKsXI" target="_blank" rel="noopener noreferrer">How Memory Snapshots Eliminate Agent Cold Starts</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-cn_lMyaAWk4" class="video-short-card__media" title="Open The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features in Video Hub">
+<a href="https://www.youtube.com/shorts/cn_lMyaAWk4" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features on YouTube">
 <img src="https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 OPENSHIFT 5</span>
 <span class="video-short-card__duration">1:34</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-cn_lMyaAWk4">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/cn_lMyaAWk4" target="_blank" rel="noopener noreferrer">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
 <div class="video-short-card__meta">AI Agents and MCP · 117 views</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-iUXoOzv4Wz8" class="video-short-card__media" title="Open How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway in Video Hub">
+<a href="https://www.youtube.com/shorts/iUXoOzv4Wz8" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway on YouTube">
 <img src="https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 AZURE AI GATEWAY</span>
 <span class="video-short-card__duration">1:12</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-iUXoOzv4Wz8">How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/iUXoOzv4Wz8" target="_blank" rel="noopener noreferrer">How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/devops-iac/#video-D9r-SuzLuek" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Rogue Admins in Video Hub">
+<a href="https://www.youtube.com/shorts/D9r-SuzLuek" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Microsoft Entra Resource Policy Stops Rogue Admins on YouTube">
 <img src="https://i.ytimg.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:16</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-D9r-SuzLuek">How Microsoft Entra Resource Policy Stops Rogue Admins</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/D9r-SuzLuek" target="_blank" rel="noopener noreferrer">How Microsoft Entra Resource Policy Stops Rogue Admins</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/cloud-native/#video-27qa8ycKKqQ" class="video-short-card__media" title="Open Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions in Video Hub">
+<a href="https://www.youtube.com/shorts/27qa8ycKKqQ" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions on YouTube">
 <img src="https://i.ytimg.com/vi/27qa8ycKKqQ/hqdefault.jpg" alt="Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">⚡ SHORT</span>
 <span class="video-short-card__duration">1:37</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/cloud-native/#video-27qa8ycKKqQ">Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/27qa8ycKKqQ" target="_blank" rel="noopener noreferrer">Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions</a></div>
 <div class="video-short-card__meta">Cloud Native Core · 181 views</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/ai-agents/#video-Tt26ToufqpY" class="video-short-card__media" title="Open How Foundry Sandboxes AI Agents in Video Hub">
+<a href="https://www.youtube.com/shorts/Tt26ToufqpY" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Foundry Sandboxes AI Agents on YouTube">
 <img src="https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
 <span class="video-short-card__duration">1:11</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-Tt26ToufqpY">How Foundry Sandboxes AI Agents</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/Tt26ToufqpY" target="_blank" rel="noopener noreferrer">How Foundry Sandboxes AI Agents</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/ai-agents/#video-PPpSLpXL1HA" class="video-short-card__media" title="Open How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways in Video Hub">
+<a href="https://www.youtube.com/shorts/PPpSLpXL1HA" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways on YouTube">
 <img src="https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 MCP · GATEWAY</span>
 <span class="video-short-card__duration">1:09</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-PPpSLpXL1HA">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/PPpSLpXL1HA" target="_blank" rel="noopener noreferrer">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
+<a href="https://www.youtube.com/shorts/7ysQYvgPIDE" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How to Safely Deploy Microsoft Entra Policies with Terraform on YouTube">
 <img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:11</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-7ysQYvgPIDE">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/7ysQYvgPIDE" target="_blank" rel="noopener noreferrer">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/devops-iac/#video-yvX1LUrc0yk" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Misconfigurations in Video Hub">
+<a href="https://www.youtube.com/shorts/yvX1LUrc0yk" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Microsoft Entra Resource Policy Stops Misconfigurations on YouTube">
 <img src="https://i.ytimg.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:19</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-yvX1LUrc0yk">How Microsoft Entra Resource Policy Stops Misconfigurations</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/yvX1LUrc0yk" target="_blank" rel="noopener noreferrer">How Microsoft Entra Resource Policy Stops Misconfigurations</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/cloud-native/#video-hhxW4azWSRY" class="video-short-card__media" title="Open The Real Differences Between ARO and AKS in Video Hub">
+<a href="https://www.youtube.com/shorts/hhxW4azWSRY" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch The Real Differences Between ARO and AKS on YouTube">
 <img src="https://i.ytimg.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:18</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/cloud-native/#video-hhxW4azWSRY">The Real Differences Between ARO and AKS</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/hhxW4azWSRY" target="_blank" rel="noopener noreferrer">The Real Differences Between ARO and AKS</a></div>
 <div class="video-short-card__meta">Cloud Native Core</div>
 </div>
 </div>
@@ -534,42 +534,42 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-en-shorts" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">⚡ Top 15 Nubenetes Shorts (English · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture](/videos/devops-iac/#video-ptetbW0C0P8)** (`DevOps, IaC, and SRE · 2026-10-21 · 457 views · 2 likes`) — This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the… · [YouTube](https://www.youtube.com/watch?v=ptetbW0C0P8)
-2. **[How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing](/videos/ai-agents/#video-RHHQJUp21Xk)** (`AI Agents and MCP · 2026-11-07 · 393 views`) — This architectural breakdown explains how Kueue functions as a cloud-native job queue controller on Kubernetes to manage multi-tenant access to scarce GPU accelerators. · [YouTube](https://www.youtube.com/watch?v=RHHQJUp21Xk)
-3. **[How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-Q2fhHPqJnKk)** (`DevOps, IaC, and SRE · 2026-10-21 · 217 views`) — Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month… · [YouTube](https://www.youtube.com/watch?v=Q2fhHPqJnKk)
-4. **[How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-O_Mfirh5xqM)** (`DevOps, IaC, and SRE · 2026-10-21 · 216 views`) — Illustrates how the Terraform AzAPI provider enables Day-Zero deployments on Microsoft Azure by communicating directly with the Azure Resource Manager (ARM) REST control… · [YouTube](https://www.youtube.com/watch?v=O_Mfirh5xqM)
-5. **[Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions](/videos/cloud-native/#video-27qa8ycKKqQ)** (`Cloud Native Core · 2026-11-09 · 181 views · 2 likes`) — This architectural breakdown delineates a strategic decision matrix between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) across five critical enterprise… · [YouTube](https://www.youtube.com/watch?v=27qa8ycKKqQ)
-6. **[Deploying Secure Azure Architecture with Verified Modules | AVM Labs](/videos/devops-iac/#video-xIkzOaSfB1c)** (`DevOps, IaC, and SRE · 2026-10-24 · 159 views · 1 likes`) — This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of… · [YouTube](https://www.youtube.com/watch?v=xIkzOaSfB1c)
-7. **[How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-YWNUZfYelIM)** (`DevOps, IaC, and SRE · 2026-10-21 · 154 views`) — Details how platform engineers using Azure Verified Modules (AVM) and the AzAPI provider can pass raw ARM JSON payloads directly inside Terraform manifests to unlock preview… · [YouTube](https://www.youtube.com/watch?v=YWNUZfYelIM)
-8. **[How Azure Bastion Secures Virtual Machines | Zero Public IP Access](/videos/devops-iac/#video-QeVoCsTMBOQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 129 views`) — This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through… · [YouTube](https://www.youtube.com/watch?v=QeVoCsTMBOQ)
-9. **[How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace](/videos/devops-iac/#video-oBkA9k32ECQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 119 views · 1 likes`) — This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics… · [YouTube](https://www.youtube.com/watch?v=oBkA9k32ECQ)
-10. **[Inside Microsoft Foundry's New Architecture | Azure AI Migration (Short)](/videos/ai-agents/#video-pPeNvrZUnV8)** (`AI Agents and MCP · 2026-11-09 · 117 views · 2 likes`) — Microsoft AI Foundry unifies Azure AI Studio, Azure OpenAI, and Cognitive Services under a consolidated Microsoft.CognitiveServices/accounts enterprise control plane… · [YouTube](https://www.youtube.com/watch?v=pPeNvrZUnV8)
-11. **[The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features](/videos/ai-agents/#video-cn_lMyaAWk4)** (`AI Agents and MCP · 2026-11-11 · 117 views`) — Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from… · [YouTube](https://www.youtube.com/watch?v=cn_lMyaAWk4)
-12. **[How Azure Key Vault Secures Infrastructure | AVM Secret Management](/videos/devops-iac/#video--JlLcd-4CIs)** (`DevOps, IaC, and SRE · 2026-10-24 · 111 views`) — Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual… · [YouTube](https://www.youtube.com/watch?v=-JlLcd-4CIs)
-13. **[How Managed Identities Kill Passwords | Azure Zero-Secret Security](/videos/devops-iac/#video-2YlxRtiYll4)** (`DevOps, IaC, and SRE · 2026-10-24 · 108 views`) — This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to… · [YouTube](https://www.youtube.com/watch?v=2YlxRtiYll4)
-14. **[How Azure VMs Access Storage Without Passwords | Managed Identity RBAC](/videos/devops-iac/#video-jwASueLUzhI)** (`DevOps, IaC, and SRE · 2026-10-24 · 102 views`) — Shows how an Azure Virtual Machine provisioned with Azure Verified Modules authenticates via its System-Assigned Managed Identity (az login --identity) against the Azure… · [YouTube](https://www.youtube.com/watch?v=jwASueLUzhI)
-15. **[How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 (Short)](/videos/ai-agents/#video-sYAEKwUDqJY)** (`AI Agents and MCP · 2026-11-11 · 94 views`) — Red Hat OpenShift 5 eliminates traditional major-version migration friction by introducing non-disruptive, in-place upgrade pathways directly from OpenShift 4.22 treated… · [YouTube](https://www.youtube.com/watch?v=sYAEKwUDqJY)
+1. **[Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture](/videos/devops-iac/#video-ptetbW0C0P8)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:07 · 457 views · 2 likes`) — This architectural overview explains why enterprise Azure platform teams strategically adopt the Terraform AzAPI provider alongside AzureRM to directly interface with the… · [YouTube](https://www.youtube.com/watch?v=ptetbW0C0P8)
+2. **[How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing](/videos/ai-agents/#video-RHHQJUp21Xk)** (`AI Agents and MCP · 2026-11-07 · 1:14 · 393 views`) — This architectural breakdown explains how Kueue functions as a cloud-native job queue controller on Kubernetes to manage multi-tenant access to scarce GPU accelerators. · [YouTube](https://www.youtube.com/watch?v=RHHQJUp21Xk)
+3. **[How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-Q2fhHPqJnKk)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:10 · 217 views`) — Explains how Azure Verified Modules (AVM) leverage the AzAPI provider under the hood to declare Azure Resource Manager (ARM) API properties directly, eliminating multi-month… · [YouTube](https://www.youtube.com/watch?v=Q2fhHPqJnKk)
+4. **[How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-O_Mfirh5xqM)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:08 · 216 views`) — Illustrates how the Terraform AzAPI provider enables Day-Zero deployments on Microsoft Azure by communicating directly with the Azure Resource Manager (ARM) REST control… · [YouTube](https://www.youtube.com/watch?v=O_Mfirh5xqM)
+5. **[Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions](/videos/cloud-native/#video-27qa8ycKKqQ)** (`Cloud Native Core · 2026-11-09 · 1:37 · 181 views · 2 likes`) — This architectural breakdown delineates a strategic decision matrix between Azure Container Apps (ACA) and Azure Kubernetes Service (AKS) across five critical enterprise… · [YouTube](https://www.youtube.com/watch?v=27qa8ycKKqQ)
+6. **[Deploying Secure Azure Architecture with Verified Modules | AVM Labs](/videos/devops-iac/#video-xIkzOaSfB1c)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:05 · 159 views · 1 likes`) — This video demonstrates how to rapidly provision a hardened, zero-trust Azure foundation using Microsoft's pre-vetted Terraform Azure Verified Modules (AVM) instead of… · [YouTube](https://www.youtube.com/watch?v=xIkzOaSfB1c)
+7. **[How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway](/videos/devops-iac/#video-YWNUZfYelIM)** (`DevOps, IaC, and SRE · 2026-10-21 · 1:18 · 154 views`) — Details how platform engineers using Azure Verified Modules (AVM) and the AzAPI provider can pass raw ARM JSON payloads directly inside Terraform manifests to unlock preview… · [YouTube](https://www.youtube.com/watch?v=YWNUZfYelIM)
+8. **[How Azure Bastion Secures Virtual Machines | Zero Public IP Access](/videos/devops-iac/#video-QeVoCsTMBOQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:18 · 129 views`) — This video explains how Azure Bastion enforces zero-trust network architecture by providing secure, seamless RDP and SSH connectivity to virtual machines directly through… · [YouTube](https://www.youtube.com/watch?v=QeVoCsTMBOQ)
+9. **[How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace](/videos/devops-iac/#video-oBkA9k32ECQ)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:26 · 119 views · 1 likes`) — This video demonstrates a 'telemetry-first' infrastructure deployment pattern using Azure Verified Modules (AVM) with Terraform to provision a centralized Log Analytics… · [YouTube](https://www.youtube.com/watch?v=oBkA9k32ECQ)
+10. **[Inside Microsoft Foundry's New Architecture | Azure AI Migration (Short)](/videos/ai-agents/#video-pPeNvrZUnV8)** (`AI Agents and MCP · 2026-11-09 · 1:11 · 117 views · 2 likes`) — Microsoft AI Foundry unifies Azure AI Studio, Azure OpenAI, and Cognitive Services under a consolidated Microsoft.CognitiveServices/accounts enterprise control plane… · [YouTube](https://www.youtube.com/watch?v=pPeNvrZUnV8)
+11. **[The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features](/videos/ai-agents/#video-cn_lMyaAWk4)** (`AI Agents and MCP · 2026-11-11 · 1:34 · 117 views`) — Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from… · [YouTube](https://www.youtube.com/watch?v=cn_lMyaAWk4)
+12. **[How Azure Key Vault Secures Infrastructure | AVM Secret Management](/videos/devops-iac/#video--JlLcd-4CIs)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:15 · 111 views`) — Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault) provisions a hardened vault, generates cryptographic SSH keys in-cloud, and injects virtual… · [YouTube](https://www.youtube.com/watch?v=-JlLcd-4CIs)
+13. **[How Managed Identities Kill Passwords | Azure Zero-Secret Security](/videos/devops-iac/#video-2YlxRtiYll4)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:13 · 108 views`) — This video illustrates how Azure Managed Identities eliminate static credentials and connection strings in cloud-native architectures by binding workloads directly to… · [YouTube](https://www.youtube.com/watch?v=2YlxRtiYll4)
+14. **[How Azure VMs Access Storage Without Passwords | Managed Identity RBAC](/videos/devops-iac/#video-jwASueLUzhI)** (`DevOps, IaC, and SRE · 2026-10-24 · 1:07 · 102 views`) — Shows how an Azure Virtual Machine provisioned with Azure Verified Modules authenticates via its System-Assigned Managed Identity (az login --identity) against the Azure… · [YouTube](https://www.youtube.com/watch?v=jwASueLUzhI)
+15. **[How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 (Short)](/videos/ai-agents/#video-sYAEKwUDqJY)** (`AI Agents and MCP · 2026-11-11 · 1:21 · 94 views`) — Red Hat OpenShift 5 eliminates traditional major-version migration friction by introducing non-disruptive, in-place upgrade pathways directly from OpenShift 4.22 treated… · [YouTube](https://www.youtube.com/watch?v=sYAEKwUDqJY)
 
 </details>
 
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-en-long" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🎬 Top 15 Nubenetes Deep Dives (English · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization](/videos/ai-agents/#video-1bs9TiAjWO8)** (`AI Agents and MCP · 2026-11-11 · 161 views`) — Red Hat OpenShift 5 introduces a modernized enterprise hybrid cloud platform aligned with Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and an… · [YouTube](https://www.youtube.com/watch?v=1bs9TiAjWO8)
-2. **[Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs](/videos/ai-agents/#video-wJeUCakwZO0)** (`AI Agents and MCP · 2026-11-13 · 63 views · 1 likes`) — This architectural guide details how to integrate Amazon's open-source AWS Emulator into local workflows, Atmos, and CI/CD pipelines to validate Terraform infrastructure… · [YouTube](https://www.youtube.com/watch?v=wJeUCakwZO0)
-3. **[From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass](/videos/ai-agents/#video-5J484Se-Nso)** (`AI Agents and MCP · 2026-11-11 · 53 views`) — This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through… · [YouTube](https://www.youtube.com/watch?v=5J484Se-Nso)
-4. **[NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide](/videos/ai-agents/#video-DVWkJ-5Z_zY)** (`AI Agents and MCP · 2026-11-13 · 44 views`) — NVIDIA SkillEvaluator establishes an enterprise-grade validation framework for Agent Skills, structuring verification across deterministic static security gates (Tier 1)… · [YouTube](https://www.youtube.com/watch?v=DVWkJ-5Z_zY)
-5. **[Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough](/videos/devops-iac/#video-I4s0A1uXEUg)** (`DevOps, IaC, and SRE · 2026-10-24 · 40 views`) — Hands-on technical walkthrough demonstrating how to compose and deploy production Azure infrastructure using Terraform Azure Verified Modules (AVM), enforcing RBAC, private… · [YouTube](https://www.youtube.com/watch?v=I4s0A1uXEUg)
-6. **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core · 2026-11-14 · 38 views · 1 likes`) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
-7. **[Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases](/videos/devops-iac/#video-DVzzQofoHLc)** (`DevOps, IaC, and SRE · 2026-11-15 · 35 views`) — NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR)… · [YouTube](https://www.youtube.com/watch?v=DVzzQofoHLc)
-8. **[Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide](/videos/cloud-native/#video-gIBnUR1CHNY)** (`Cloud Native Core · 2026-11-09 · 35 views`) — This architectural guide dissects Azure's container hosting landscape, establishing clear boundaries between Azure Container Instances (ACI), Azure Container Apps (ACA), and… · [YouTube](https://www.youtube.com/watch?v=gIBnUR1CHNY)
-9. **[AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud](/videos/cloud-native/#video-AdKSA50W4P4)** (`Cloud Native Core · 2026-11-09 · 34 views`) — This architectural guide navigates the enterprise container orchestration spectrum across Azure Container Apps, AKS Automatic, AKS Standard, AKS Local, and Azure Red Hat… · [YouTube](https://www.youtube.com/watch?v=AdKSA50W4P4)
-10. **[Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix](/videos/cloud-native/#video-kSlp-I6WvqE)** (`Cloud Native Core · 2026-11-09 · 31 views`) — This architectural breakdown navigates enterprise container adoption by evaluating the spectrum between developer-focused serverless platforms (Azure Container Apps with… · [YouTube](https://www.youtube.com/watch?v=kSlp-I6WvqE)
-11. **[Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5](/videos/ai-agents/#video-4-oLXvCaZiM)** (`AI Agents and MCP · 2026-11-11 · 30 views`) — Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance… · [YouTube](https://www.youtube.com/watch?v=4-oLXvCaZiM)
-12. **[Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide](/videos/ai-agents/#video-0jIpmIPxCSs)** (`AI Agents and MCP · 2026-11-09 · 28 views`) — This masterclass provides an architectural blueprint for operationalizing generative AI workloads using Microsoft AI Foundry, spanning foundation model evaluation, Azure AI… · [YouTube](https://www.youtube.com/watch?v=0jIpmIPxCSs)
-13. **[The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance](/videos/ai-agents/#video-CkFIcxzEnVw)** (`AI Agents and MCP · 2026-11-09 · 26 views · 1 likes`) — This architectural guide details the implementation of a scalable enterprise operating model and FinOps framework for generative AI workloads on Microsoft Azure AI Foundry. · [YouTube](https://www.youtube.com/watch?v=CkFIcxzEnVw)
-14. **[AWS Emulator: Inside Amazon's AI-Built Local AWS Cloud Clone](/videos/ai-agents/#video-e15CNmR8oY0)** (`AI Agents and MCP · 2026-11-13 · 23 views`) — This architectural breakdown explores Amazon's open-source `aws/aws-emulator`, a local AWS cloud clone featuring 436 Rust service crates generated and maintained… · [YouTube](https://www.youtube.com/watch?v=e15CNmR8oY0)
-15. **[Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library 2026](/videos/devops-iac/#video-BNEGxzQgDB8)** (`DevOps, IaC, and SRE · 2026-10-18 · 23 views`) — Explains the architectural migration from the legacy monolithic CAF Enterprise-Scale Terraform module to the decoupled Azure Landing Zones (ALZ) library and composable Azure… · [YouTube](https://www.youtube.com/watch?v=BNEGxzQgDB8)
+1. **[Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization](/videos/ai-agents/#video-1bs9TiAjWO8)** (`AI Agents and MCP · 2026-11-11 · 8:41 · 161 views`) — Red Hat OpenShift 5 introduces a modernized enterprise hybrid cloud platform aligned with Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and an… · [YouTube](https://www.youtube.com/watch?v=1bs9TiAjWO8)
+2. **[Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs](/videos/ai-agents/#video-wJeUCakwZO0)** (`AI Agents and MCP · 2026-11-13 · 9:49 · 63 views · 1 likes`) — This architectural guide details how to integrate Amazon's open-source AWS Emulator into local workflows, Atmos, and CI/CD pipelines to validate Terraform infrastructure… · [YouTube](https://www.youtube.com/watch?v=wJeUCakwZO0)
+3. **[From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass](/videos/ai-agents/#video-5J484Se-Nso)** (`AI Agents and MCP · 2026-11-11 · 8:44 · 53 views`) — This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through… · [YouTube](https://www.youtube.com/watch?v=5J484Se-Nso)
+4. **[NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide](/videos/ai-agents/#video-DVWkJ-5Z_zY)** (`AI Agents and MCP · 2026-11-13 · 7:09 · 44 views`) — NVIDIA SkillEvaluator establishes an enterprise-grade validation framework for Agent Skills, structuring verification across deterministic static security gates (Tier 1)… · [YouTube](https://www.youtube.com/watch?v=DVWkJ-5Z_zY)
+5. **[Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough](/videos/devops-iac/#video-I4s0A1uXEUg)** (`DevOps, IaC, and SRE · 2026-10-24 · 7:02 · 40 views`) — Hands-on technical walkthrough demonstrating how to compose and deploy production Azure infrastructure using Terraform Azure Verified Modules (AVM), enforcing RBAC, private… · [YouTube](https://www.youtube.com/watch?v=I4s0A1uXEUg)
+6. **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core · 2026-11-14 · 7:26 · 38 views · 1 likes`) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
+7. **[Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases](/videos/devops-iac/#video-DVzzQofoHLc)** (`DevOps, IaC, and SRE · 2026-11-15 · 6:43 · 35 views`) — NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR)… · [YouTube](https://www.youtube.com/watch?v=DVzzQofoHLc)
+8. **[Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide](/videos/cloud-native/#video-gIBnUR1CHNY)** (`Cloud Native Core · 2026-11-09 · 9:14 · 35 views`) — This architectural guide dissects Azure's container hosting landscape, establishing clear boundaries between Azure Container Instances (ACI), Azure Container Apps (ACA), and… · [YouTube](https://www.youtube.com/watch?v=gIBnUR1CHNY)
+9. **[AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud](/videos/cloud-native/#video-AdKSA50W4P4)** (`Cloud Native Core · 2026-11-09 · 8:03 · 34 views`) — This architectural guide navigates the enterprise container orchestration spectrum across Azure Container Apps, AKS Automatic, AKS Standard, AKS Local, and Azure Red Hat… · [YouTube](https://www.youtube.com/watch?v=AdKSA50W4P4)
+10. **[Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix](/videos/cloud-native/#video-kSlp-I6WvqE)** (`Cloud Native Core · 2026-11-09 · 8:17 · 31 views`) — This architectural breakdown navigates enterprise container adoption by evaluating the spectrum between developer-focused serverless platforms (Azure Container Apps with… · [YouTube](https://www.youtube.com/watch?v=kSlp-I6WvqE)
+11. **[Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5](/videos/ai-agents/#video-4-oLXvCaZiM)** (`AI Agents and MCP · 2026-11-11 · 7:25 · 30 views`) — Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance… · [YouTube](https://www.youtube.com/watch?v=4-oLXvCaZiM)
+12. **[Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide](/videos/ai-agents/#video-0jIpmIPxCSs)** (`AI Agents and MCP · 2026-11-09 · 9:08 · 28 views`) — This masterclass provides an architectural blueprint for operationalizing generative AI workloads using Microsoft AI Foundry, spanning foundation model evaluation, Azure AI… · [YouTube](https://www.youtube.com/watch?v=0jIpmIPxCSs)
+13. **[The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance](/videos/ai-agents/#video-CkFIcxzEnVw)** (`AI Agents and MCP · 2026-11-09 · 7:39 · 26 views · 1 likes`) — This architectural guide details the implementation of a scalable enterprise operating model and FinOps framework for generative AI workloads on Microsoft Azure AI Foundry. · [YouTube](https://www.youtube.com/watch?v=CkFIcxzEnVw)
+14. **[AWS Emulator: Inside Amazon's AI-Built Local AWS Cloud Clone](/videos/ai-agents/#video-e15CNmR8oY0)** (`AI Agents and MCP · 2026-11-13 · 9:50 · 23 views`) — This architectural breakdown explores Amazon's open-source `aws/aws-emulator`, a local AWS cloud clone featuring 436 Rust service crates generated and maintained… · [YouTube](https://www.youtube.com/watch?v=e15CNmR8oY0)
+15. **[Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library 2026](/videos/devops-iac/#video-BNEGxzQgDB8)** (`DevOps, IaC, and SRE · 2026-10-18 · 8:00 · 23 views`) — Explains the architectural migration from the legacy monolithic CAF Enterprise-Scale Terraform module to the decoupled Azure Landing Zones (ALZ) library and composable Azure… · [YouTube](https://www.youtube.com/watch?v=BNEGxzQgDB8)
 
 </details>
 
@@ -583,10 +583,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" data-video-drawer="nubenetes-es-long" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🎬 Top 4 Nubenetes Deep Dives (Español · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema](/videos/ai-agents/#video-Tvz-CxJr9nM)** (`AI Agents and MCP · 2026-11-13 · 19 views · 1 likes`) `[SPANISH CONTENT]` — Analiza la transición estratégica de la IA en imagen médica desde algoritmos aislados hacia plataformas de orquestación integradas en flujos clínicos reales e interoperables… · [YouTube](https://www.youtube.com/watch?v=Tvz-CxJr9nM)
-2. **[Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos](/videos/ai-agents/#video-jlYcf5S5Wvw)** (`AI Agents and MCP · 2026-11-09 · 11 views`) `[SPANISH CONTENT]` — Analiza la convergencia arquitectónica de Azure AI Studio, Azure OpenAI y Cognitive Services hacia el plano de control unificado de Microsoft AI Foundry bajo el proveedor de… · [YouTube](https://www.youtube.com/watch?v=jlYcf5S5Wvw)
-3. **[Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción](/videos/ai-agents/#video-Y5g-xEnYMYw)** (`AI Agents and MCP · 2026-11-09 · 8 views`) `[SPANISH CONTENT]` — Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. · [YouTube](https://www.youtube.com/watch?v=Y5g-xEnYMYw)
-4. **[La Corrección Clínica en IA Médica: Estrategia e Imagen en España](/videos/ai-agents/#video-ykrlQKFAhgI)** (`AI Agents and MCP · 2026-11-13 · 2 views`) `[SPANISH CONTENT]` — Analiza la transición arquitectónica y operativa desde prototipos aislados de IA médica hacia plataformas integradas de orquestación clínica en flujos PACS/RIS para 2026. · [YouTube](https://www.youtube.com/watch?v=ykrlQKFAhgI)
+1. **[Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema](/videos/ai-agents/#video-Tvz-CxJr9nM)** (`AI Agents and MCP · 2026-11-13 · 7:01 · 19 views · 1 likes`) `[SPANISH CONTENT]` — Analiza la transición estratégica de la IA en imagen médica desde algoritmos aislados hacia plataformas de orquestación integradas en flujos clínicos reales e interoperables… · [YouTube](https://www.youtube.com/watch?v=Tvz-CxJr9nM)
+2. **[Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos](/videos/ai-agents/#video-jlYcf5S5Wvw)** (`AI Agents and MCP · 2026-11-09 · 6:52 · 11 views`) `[SPANISH CONTENT]` — Analiza la convergencia arquitectónica de Azure AI Studio, Azure OpenAI y Cognitive Services hacia el plano de control unificado de Microsoft AI Foundry bajo el proveedor de… · [YouTube](https://www.youtube.com/watch?v=jlYcf5S5Wvw)
+3. **[Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción](/videos/ai-agents/#video-Y5g-xEnYMYw)** (`AI Agents and MCP · 2026-11-09 · 6:18 · 8 views`) `[SPANISH CONTENT]` — Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. · [YouTube](https://www.youtube.com/watch?v=Y5g-xEnYMYw)
+4. **[La Corrección Clínica en IA Médica: Estrategia e Imagen en España](/videos/ai-agents/#video-ykrlQKFAhgI)** (`AI Agents and MCP · 2026-11-13 · 7:48 · 2 views`) `[SPANISH CONTENT]` — Analiza la transición arquitectónica y operativa desde prototipos aislados de IA médica hacia plataformas integradas de orquestación clínica en flujos PACS/RIS para 2026. · [YouTube](https://www.youtube.com/watch?v=ykrlQKFAhgI)
 
 </details>
 

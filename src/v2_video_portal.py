@@ -925,7 +925,8 @@ def build_video_spotlight_md(
             lines.append('<input type="checkbox" id="shorts-expand-more" class="video-shorts-toggle" />')
         lines.append('<div class="video-shorts-grid">')
         for idx, (url, entry, is_pinned_short) in enumerate(shorts_selected):
-            video_id, theme_title, hub_href, _ = _resolve_video_links(url, entry)
+            video_id, theme_title, _, watch_href = _resolve_video_links(url, entry)
+            short_yt_href = f"https://www.youtube.com/shorts/{video_id}" if video_id else watch_href
             safe_title = _sanitize_link_title(entry.get("title", "YouTube Short"))
             short_title = re.sub(r'\s*\((Short|\d{1,2}:\d{2})\)\s*', ' ', safe_title, flags=re.I).strip()
             short_title = re.sub(r'\s+', ' ', short_title)
@@ -943,7 +944,7 @@ def build_video_spotlight_md(
             extra_cls = " video-short-card--extra" if idx >= visible_shorts else ""
             card_lines = [
                 f'<div class="video-short-card{extra_cls}">',
-                f'<a href="{hub_href}" class="video-short-card__media" title="Open {html_title} in Video Hub">',
+                f'<a href="{short_yt_href}" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch {html_title} on YouTube">',
                 f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-short-card__thumb" />',
                 f'<span class="video-short-card__badge">{badge_prefix}{badge_html}</span>',
             ]
@@ -953,7 +954,7 @@ def build_video_spotlight_md(
                 '<span class="video-short-card__play" aria-hidden="true">▶</span>',
                 '</a>',
                 '<div class="video-short-card__body">',
-                f'<div class="video-short-card__title"><a href="{hub_href}">{html_title}</a></div>',
+                f'<div class="video-short-card__title"><a href="{short_yt_href}" target="_blank" rel="noopener noreferrer">{html_title}</a></div>',
                 f'<div class="video-short-card__meta">{meta_html}</div>',
                 '</div>',
                 '</div>',
