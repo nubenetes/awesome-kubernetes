@@ -1374,3 +1374,655 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?si=fJvBV63-mjQ6S-Ht&amp;list=PL7sEPiUbBLo_iTds-NV-9Tu05Gg2Aj8N7" title="NetBox Zero To Hero" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
 
     </center>
+
+## OpenTelemetry and eBPF Observability
+
+<div id="video-2XFYvmGmaS0" class="v2-video-anchor"></div>
+
+??? note "🎬 Por Qué las Medias Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Por Qué las Medias Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="2XFYvmGmaS0" data-video-url="https://www.youtube.com/embed/2XFYvmGmaS0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2XFYvmGmaS0/hqdefault.jpg" alt="Por Qué las Medias Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-3SfLjZ0hHno" class="v2-video-anchor"></div>
+
+??? note "🎬 Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="3SfLjZ0hHno" data-video-url="https://www.youtube.com/embed/3SfLjZ0hHno" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/3SfLjZ0hHno/hqdefault.jpg" alt="Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-5XYbAeKnSLs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="5XYbAeKnSLs" data-video-url="https://www.youtube.com/embed/5XYbAeKnSLs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5XYbAeKnSLs/hqdefault.jpg" alt="Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-6Yvs6DSSUdI" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="6Yvs6DSSUdI" data-video-url="https://www.youtube.com/embed/6Yvs6DSSUdI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6Yvs6DSSUdI/hqdefault.jpg" alt="Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-I3iPK1lsINw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="I3iPK1lsINw" data-video-url="https://www.youtube.com/embed/I3iPK1lsINw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/I3iPK1lsINw/hqdefault.jpg" alt="Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-L8RF5shI_v4" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo dominar Datadog en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo dominar Datadog en OpenShift. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="L8RF5shI_v4" data-video-url="https://www.youtube.com/embed/L8RF5shI_v4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/L8RF5shI_v4/hqdefault.jpg" alt="Cómo dominar Datadog en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-NqVcTV7XuuQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo OBI Inyecta Trazas en los Logs sin Modificar Código [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo OBI Inyecta Trazas en los Logs sin Modificar Código. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="NqVcTV7XuuQ" data-video-url="https://www.youtube.com/embed/NqVcTV7XuuQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NqVcTV7XuuQ/hqdefault.jpg" alt="Cómo OBI Inyecta Trazas en los Logs sin Modificar Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-QdUdLTSOyZE" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="QdUdLTSOyZE" data-video-url="https://www.youtube.com/embed/QdUdLTSOyZE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/QdUdLTSOyZE/hqdefault.jpg" alt="Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-RmZzaj9eT8U" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo reducir costes en Datadog [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo reducir costes en Datadog. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="RmZzaj9eT8U" data-video-url="https://www.youtube.com/embed/RmZzaj9eT8U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RmZzaj9eT8U/hqdefault.jpg" alt="Cómo reducir costes en Datadog" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-aRfPpFjYiFM" class="v2-video-anchor"></div>
+
+??? note "🎬 Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="aRfPpFjYiFM" data-video-url="https://www.youtube.com/embed/aRfPpFjYiFM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/aRfPpFjYiFM/hqdefault.jpg" alt="Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-eHCTIUg4GmY" class="v2-video-anchor"></div>
+
+??? note "🎬 Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="eHCTIUg4GmY" data-video-url="https://www.youtube.com/embed/eHCTIUg4GmY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eHCTIUg4GmY/hqdefault.jpg" alt="Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-edros1m5Aoo" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Datadog inyecta librerías en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Datadog inyecta librerías en OpenShift. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="edros1m5Aoo" data-video-url="https://www.youtube.com/embed/edros1m5Aoo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/edros1m5Aoo/hqdefault.jpg" alt="Cómo Datadog inyecta librerías en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-g8YGDj7FrEI" class="v2-video-anchor"></div>
+
+??? note "🎬 El Fin de los Agentes de Monitorización: Observabilidad con eBPF [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: El Fin de los Agentes de Monitorización: Observabilidad con eBPF. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="g8YGDj7FrEI" data-video-url="https://www.youtube.com/embed/g8YGDj7FrEI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/g8YGDj7FrEI/hqdefault.jpg" alt="El Fin de los Agentes de Monitorización: Observabilidad con eBPF" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-jXgyXSNmXwM" class="v2-video-anchor"></div>
+
+??? note "🎬 FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="jXgyXSNmXwM" data-video-url="https://www.youtube.com/embed/jXgyXSNmXwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jXgyXSNmXwM/hqdefault.jpg" alt="FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-kP_FrCcn_jE" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI) [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="kP_FrCcn_jE" data-video-url="https://www.youtube.com/embed/kP_FrCcn_jE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kP_FrCcn_jE/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-mpSVsUIpaMc" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="mpSVsUIpaMc" data-video-url="https://www.youtube.com/embed/mpSVsUIpaMc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mpSVsUIpaMc/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-n-Ha2MPAoi0" class="v2-video-anchor"></div>
+
+??? note "🎬 Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="n-Ha2MPAoi0" data-video-url="https://www.youtube.com/embed/n-Ha2MPAoi0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n-Ha2MPAoi0/hqdefault.jpg" alt="Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ulOScXmXit8" class="v2-video-anchor"></div>
+
+??? note "🎬 Telemetría Full Stack OBI: Conectando el Navegador con el Kernel [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Telemetría Full Stack OBI: Conectando el Navegador con el Kernel. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ulOScXmXit8" data-video-url="https://www.youtube.com/embed/ulOScXmXit8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ulOScXmXit8/hqdefault.jpg" alt="Telemetría Full Stack OBI: Conectando el Navegador con el Kernel" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Zero-Trust IAM and Compliance
+
+<div id="video-7ZerGBHznr8" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Archivar Facturas Seis Años en Azure sin Arruinarte [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7ZerGBHznr8" data-video-url="https://www.youtube.com/embed/7ZerGBHznr8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7ZerGBHznr8/hqdefault.jpg" alt="Cómo Archivar Facturas Seis Años en Azure sin Arruinarte" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-A28ztMSJuPc" class="v2-video-anchor"></div>
+
+??? note "🎬 FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="A28ztMSJuPc" data-video-url="https://www.youtube.com/embed/A28ztMSJuPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/A28ztMSJuPc/hqdefault.jpg" alt="FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Ck36Qyz0QJs" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Ck36Qyz0QJs" data-video-url="https://www.youtube.com/embed/Ck36Qyz0QJs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ck36Qyz0QJs/hqdefault.jpg" alt="Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-IZBAQg3kP7c" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Storage WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Azure Storage WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="IZBAQg3kP7c" data-video-url="https://www.youtube.com/embed/IZBAQg3kP7c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IZBAQg3kP7c/hqdefault.jpg" alt="Azure Storage WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-RoGpL_4YGkA" class="v2-video-anchor"></div>
+
+??? note "🎬 Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="RoGpL_4YGkA" data-video-url="https://www.youtube.com/embed/RoGpL_4YGkA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RoGpL_4YGkA/hqdefault.jpg" alt="Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-iooz56xSOXA" class="v2-video-anchor"></div>
+
+??? note "🎬 Identidad en OpenShift con Keycloak [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift con Keycloak. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="iooz56xSOXA" data-video-url="https://www.youtube.com/embed/iooz56xSOXA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iooz56xSOXA/hqdefault.jpg" alt="Identidad en OpenShift con Keycloak" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-kQpkRmtZWgE" class="v2-video-anchor"></div>
+
+??? note "🎬 Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="kQpkRmtZWgE" data-video-url="https://www.youtube.com/embed/kQpkRmtZWgE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kQpkRmtZWgE/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-n0WsRakBpZQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="n0WsRakBpZQ" data-video-url="https://www.youtube.com/embed/n0WsRakBpZQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n0WsRakBpZQ/hqdefault.jpg" alt="Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-sgjOcxaWlOI" class="v2-video-anchor"></div>
+
+??? note "🎬 Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="sgjOcxaWlOI" data-video-url="https://www.youtube.com/embed/sgjOcxaWlOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sgjOcxaWlOI/hqdefault.jpg" alt="Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure FinOps and Platform Engineering
+
+<div id="video-BKkvEATTGfo" class="v2-video-anchor"></div>
+
+??? note "🎬 La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="BKkvEATTGfo" data-video-url="https://www.youtube.com/embed/BKkvEATTGfo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BKkvEATTGfo/hqdefault.jpg" alt="La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-DgkKpSksmjQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo funciona un despliegue Canary automatizado (Tibco BWCE) [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo funciona un despliegue Canary automatizado (Tibco BWCE). [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="DgkKpSksmjQ" data-video-url="https://www.youtube.com/embed/DgkKpSksmjQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DgkKpSksmjQ/hqdefault.jpg" alt="Cómo funciona un despliegue Canary automatizado (Tibco BWCE)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JSudzAtZr9g" class="v2-video-anchor"></div>
+
+??? note "🎬 Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JSudzAtZr9g" data-video-url="https://www.youtube.com/embed/JSudzAtZr9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JSudzAtZr9g/hqdefault.jpg" alt="Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-MoXkLow-asc" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="MoXkLow-asc" data-video-url="https://www.youtube.com/embed/MoXkLow-asc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MoXkLow-asc/hqdefault.jpg" alt="Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-NMSyPk3JgOQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="NMSyPk3JgOQ" data-video-url="https://www.youtube.com/embed/NMSyPk3JgOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NMSyPk3JgOQ/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-RIiM9thkq2U" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="RIiM9thkq2U" data-video-url="https://www.youtube.com/embed/RIiM9thkq2U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RIiM9thkq2U/hqdefault.jpg" alt="Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-YghuUEBbD-o" class="v2-video-anchor"></div>
+
+??? note "🎬 ArgoCD demo con herramientas ALM [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: ArgoCD demo con herramientas ALM. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="YghuUEBbD-o" data-video-url="https://www.youtube.com/embed/YghuUEBbD-o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YghuUEBbD-o/hqdefault.jpg" alt="ArgoCD demo con herramientas ALM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-b4QUPOKc_ng" class="v2-video-anchor"></div>
+
+??? note "🎬 Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="b4QUPOKc_ng" data-video-url="https://www.youtube.com/embed/b4QUPOKc_ng" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/b4QUPOKc_ng/hqdefault.jpg" alt="Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-vOAP50bVGRk" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo ArgoCD orquesta dependencias complejas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="vOAP50bVGRk" data-video-url="https://www.youtube.com/embed/vOAP50bVGRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vOAP50bVGRk/hqdefault.jpg" alt="Cómo ArgoCD orquesta dependencias complejas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-vxBSeN1c3os" class="v2-video-anchor"></div>
+
+??? note "🎬 Almacenamiento FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Almacenamiento FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="vxBSeN1c3os" data-video-url="https://www.youtube.com/embed/vxBSeN1c3os" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vxBSeN1c3os/hqdefault.jpg" alt="Almacenamiento FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-yAm1-z2ZpfA" class="v2-video-anchor"></div>
+
+??? note "🎬 FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yAm1-z2ZpfA" data-video-url="https://www.youtube.com/embed/yAm1-z2ZpfA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yAm1-z2ZpfA/hqdefault.jpg" alt="FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>

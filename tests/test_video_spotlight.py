@@ -227,7 +227,11 @@ class TestVideoSpotlight(unittest.TestCase):
             self.assertIn(f'data-video-drawer="{key}"', index_md)
         self.assertIn("Top 15 Nubenetes Shorts (English", index_md)
         self.assertIn("Top 15 Nubenetes Deep Dives (English", index_md)
+        self.assertIn("Top 15 Nubenetes Shorts (Spanish", index_md)
+        self.assertIn("Top 15 Nubenetes Deep Dives (Spanish", index_md)
         self.assertIn("Top 15 Community & External Videos in Nubenetes", index_md)
+        self.assertNotIn("Nubenetes Shorts (Español", index_md)
+        self.assertNotIn("Nubenetes Deep Dives (Español", index_md)
         for spec in load_pinned_shorts(PINNED_VIDEOS_PATH):
             self.assertIn(spec["id"], index_md, f"Pinned Short {spec['id']} missing from v2-docs/index.md")
             self.assertIn(

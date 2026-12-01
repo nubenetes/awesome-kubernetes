@@ -262,6 +262,40 @@ Welcome to the **Fundamentals** section of the V2 Video Hub. Explore curated hig
 
     </center>
 
+<div id="video-9-SEY9DKrFA" class="v2-video-anchor"></div>
+
+??? note "🎬 GitOps y Backstage con Jenkins [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: GitOps y Backstage con Jenkins. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="9-SEY9DKrFA" data-video-url="https://www.youtube.com/embed/9-SEY9DKrFA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9-SEY9DKrFA/hqdefault.jpg" alt="GitOps y Backstage con Jenkins" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-oM3wSq-ECCc" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Despliegues en GKE sin intervención humana [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Despliegues en GKE sin intervención humana. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="oM3wSq-ECCc" data-video-url="https://www.youtube.com/embed/oM3wSq-ECCc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oM3wSq-ECCc/hqdefault.jpg" alt="Podcast: Despliegues en GKE sin intervención humana" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## CSS Web Platform
 
 <div id="video-Nha_7ErdGTI" class="v2-video-anchor"></div>

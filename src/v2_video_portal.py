@@ -797,15 +797,15 @@ def build_video_spotlight_md(
         ),
         (
             "nubenetes-es-shorts",
-            "⚡ Top {n} Nubenetes Shorts (Español · Views + Likes + Comments)",
+            "⚡ Top {n} Nubenetes Shorts (Spanish · Views + Likes + Comments)",
             _rank_bucket(nub_es_shorts_raw, limit=drawer_limit),
-            "Todavía no hay Shorts en español indexados en `@nubenetes` — esta lista se rellenará automáticamente en cuanto se publiquen.",
+            "No Spanish Nubenetes Shorts indexed yet.",
         ),
         (
             "nubenetes-es-long",
-            "🎬 Top {n} Nubenetes Deep Dives (Español · Views + Likes + Comments)",
+            "🎬 Top {n} Nubenetes Deep Dives (Spanish · Views + Likes + Comments)",
             _rank_bucket(nub_es_long_raw, limit=drawer_limit),
-            "Todavía no hay vídeos largos en español indexados en `@nubenetes`.",
+            "No Spanish Nubenetes long-form talks indexed yet.",
         ),
         (
             "external-curated",
@@ -1192,8 +1192,8 @@ def build_ranked_video_drawers_md(
     drawers = [
         ("nubenetes-en-shorts", "⚡ Top {n} Nubenetes Shorts (English · Views + Likes + Comments)", _rank(nub_en_sh, limit), "No English Nubenetes Shorts indexed yet."),
         ("nubenetes-en-long", "🎬 Top {n} Nubenetes Deep Dives (English · Views + Likes + Comments)", _rank(nub_en_lg, limit), "No English Nubenetes long-form talks indexed yet."),
-        ("nubenetes-es-shorts", "⚡ Top {n} Nubenetes Shorts (Español · Views + Likes + Comments)", _rank(nub_es_sh, limit), "Todavía no hay Shorts en español indexados en `@nubenetes` — esta lista se rellenará automáticamente en cuanto se publiquen."),
-        ("nubenetes-es-long", "🎬 Top {n} Nubenetes Deep Dives (Español · Views + Likes + Comments)", _rank(nub_es_lg, limit), "Todavía no hay vídeos largos en español indexados en `@nubenetes`."),
+        ("nubenetes-es-shorts", "⚡ Top {n} Nubenetes Shorts (Spanish · Views + Likes + Comments)", _rank(nub_es_sh, limit), "No Spanish Nubenetes Shorts indexed yet."),
+        ("nubenetes-es-long", "🎬 Top {n} Nubenetes Deep Dives (Spanish · Views + Likes + Comments)", _rank(nub_es_lg, limit), "No Spanish Nubenetes long-form talks indexed yet."),
         ("external-curated", "🌍 Top {n} Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments)", _rank(ext_all, limit), "No external curated videos indexed yet."),
     ]
 
