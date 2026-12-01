@@ -766193,13 +766193,9 @@ https://www.youtube.com/shorts/D9r-SuzLuek:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Microsoft Entra ID + Terraform
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766217,6 +766213,11 @@ https://www.youtube.com/shorts/D9r-SuzLuek:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID + Terraform
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 40
   yt_likes: 1
@@ -766247,13 +766248,9 @@ https://www.youtube.com/shorts/7ysQYvgPIDE:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Terraform + Microsoft Entra ID
-  category: Infrastructure as Code
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766271,6 +766268,11 @@ https://www.youtube.com/shorts/7ysQYvgPIDE:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra ID
+  category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 18
   yt_likes: 1
@@ -766300,13 +766302,9 @@ https://www.youtube.com/shorts/yvX1LUrc0yk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Microsoft Entra ID & Rego
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766324,6 +766322,11 @@ https://www.youtube.com/shorts/yvX1LUrc0yk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID & Rego
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 17
   yt_likes: 0
@@ -766359,13 +766362,9 @@ https://www.youtube.com/watch?v=qj9KBFSyJRk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Terraform + Microsoft Entra + OPA
-  category: Infrastructure as Code
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766383,6 +766382,11 @@ https://www.youtube.com/watch?v=qj9KBFSyJRk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra + OPA
+  category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -766416,13 +766420,9 @@ https://www.youtube.com/watch?v=UI1V9EB7vm4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Microsoft Entra ID & Rego
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766440,6 +766440,11 @@ https://www.youtube.com/watch?v=UI1V9EB7vm4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID & Rego
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 7
   yt_likes: 0
@@ -766464,13 +766469,9 @@ https://www.youtube.com/playlist?list=PLIft90MRSSsI:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_enriched: true
-  video_order: 25
-  technology: Terraform + Microsoft Entra
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796162331
   needs_ai_refresh: false
@@ -766488,4 +766489,9 @@ https://www.youtube.com/playlist?list=PLIft90MRSSsI:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
