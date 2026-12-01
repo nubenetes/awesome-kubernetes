@@ -150,6 +150,8 @@ Kui enriches the good old terminal experience with GUI features, giving you a di
     - Kubernetes Object Management
     - Container Shell
     - Command Palette
+- **(2026)** [Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens](https://alexandre-vazquez.com/kubernetes-desktop-clients-2026/) - Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers stack, licence, price and MCP/AI support, and measures memory (PSS of the whole process tree): the Tauri, Wails and webview clients land around 300-350 MB, while Radar and FreeLens use about 600 MB.
+- **(2026)** [Kubernetes Dashboard Is Archived: 9 Alternatives (2026)](https://alexandre-vazquez.com/kubernetes-dashboard-alternatives-2026/) - Why the legacy Kubernetes Dashboard was retired and how the replacements compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron, KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team type and migration considerations.
 
 ### Octant
 
@@ -181,6 +183,7 @@ Kui enriches the good old terminal experience with GUI features, giving you a di
 - [blog.devgenius.io: Is it time to migrate from Lens to OpenLens to manage your Kubernetes clusters?](https://blog.devgenius.io/is-it-time-to-migrate-from-lens-to-openlens-75496e5758d8?gi=c91cd89fe535)
 - [medium.com/k8slens: Eliminating Kubernetes Complexity for Developers Using Lens](https://medium.com/k8slens/eliminating-kubernetes-complexity-for-developers-using-lens-5c199e5aff4e)
 - [medium.com/k8slens: Lens Kubernetes is all you need in the development env to build, ship, and run](https://medium.com/k8slens/lens-kubernetes-is-all-you-need-in-the-development-env-to-build-ship-and-run-5c1980a12fcf)
+- **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide/) - How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
 
 ### Kubenav
 

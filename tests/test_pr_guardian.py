@@ -388,13 +388,13 @@ class TestPRGuardianGates(unittest.TestCase):
             "## Application Performance Management (APM)\n\n"
             "- Exception Tracking:\n"
             "    - [sentry.io](https://sentry.io/welcome/)\n"
-            "    - **(2026)** [LogBrew](https://logbrew.co) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing.\n"
+            "    - **(2026)** [LogBrew](https://logbrew-test.example) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing.\n"
         )
         patch_txt = (
             "@@ -5,2 +5,3 @@\n"
             " - Exception Tracking:\n"
             "     - [sentry.io](https://sentry.io/welcome/)\n"
-            "+    - **(2026)** [LogBrew](https://logbrew.co) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing.\n"
+            "+    - **(2026)** [LogBrew](https://logbrew-test.example) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing.\n"
         )
         head_sha = "416a41598e2f116d6689154b09372a6063ceaade"
 
@@ -561,6 +561,206 @@ class TestPRGuardianGates(unittest.TestCase):
             self.assertIn("Verified, Approved & Auto-Merged", pr4._comments[-1].body)
 
         asyncio.run(run_scenarios())
+
+    def test_gate1_blocks_prominence_markup_and_top_posting(self):
+        # 1. Star badge, highlight, and bold link wrappers are blocked for external contributors
+        for bad_line in (
+            "+- [My Blog](https://myblog.example/k8s) 🌟 - Great Kubernetes guide for production clusters.\n",
+            "+- ==[My Blog](https://myblog.example/k8s)== - Great Kubernetes guide for production clusters.\n",
+            "+- **[My Blog](https://myblog.example/k8s)** - Great Kubernetes guide for production clusters.\n",
+        ):
+            patch_txt = f"@@ -9,1 +9,2 @@\n{bad_line}"
+            ok, reasons, _ = parse_and_validate_external_diff(
+                [{"filename": "docs/azure.md", "status": "modified", "patch": patch_txt}],
+                get_head_file_fn=lambda _: SAMPLE_AZURE_DOC,
+                get_base_existing_urls_fn=lambda _: set(),
+            )
+            self.assertFalse(ok, f"Expected prominence markup to be held: {bad_line}")
+            self.assertTrue(any("prominence" in r.lower() for r in reasons))
+
+        # 2. Top-posting at the very top of an existing section is blocked
+        top_posted_doc = (
+            "# Azure\n\n"
+            "## Azure AD and RBAC\n\n"
+            "- [My Blog First](https://myblog.example/top) - Inserted above existing curated entries.\n"
+            "- [Azure Workload Identity Overview](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview) - Official guide.\n"
+        )
+        top_patch = (
+            "@@ -4,1 +4,2 @@\n"
+            "+- [My Blog First](https://myblog.example/top) - Inserted above existing curated entries.\n"
+            " - [Azure Workload Identity Overview](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview) - Official guide.\n"
+        )
+        ok_top, reasons_top, _ = parse_and_validate_external_diff(
+            [{"filename": "docs/azure.md", "status": "modified", "patch": top_patch}],
+            get_head_file_fn=lambda _: top_posted_doc,
+            get_base_existing_urls_fn=lambda _: {"https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview"},
+        )
+        self.assertFalse(ok_top)
+        self.assertTrue(any("very top" in r.lower() for r in reasons_top))
+
+    def test_anti_abuse_domain_caps_and_exempt_reference_domains(self):
+        from src.pr_guardian import (
+            evaluate_external_anti_abuse_policy,
+            extract_domain_key,
+            is_exempt_reference_domain,
+        )
+
+        self.assertEqual(extract_domain_key("https://blog.alexandre-vazquez.com/post"), "alexandre-vazquez.com")
+        self.assertEqual(extract_domain_key("https://alice.github.io/k8s-post"), "alice.github.io")
+        self.assertEqual(extract_domain_key("https://blog.kubernetes.io/2026/06/headlamp"), "kubernetes.io")
+        self.assertTrue(is_exempt_reference_domain(extract_domain_key("https://github.com/org/repo")))
+        self.assertTrue(is_exempt_reference_domain(extract_domain_key("https://docs.aws.amazon.com/eks/")))
+        self.assertFalse(is_exempt_reference_domain(extract_domain_key("https://alice.github.io/k8s-post")))
+        self.assertFalse(is_exempt_reference_domain(extract_domain_key("https://myblog.example/post")))
+
+        # Same personal domain twice in one PR -> declined
+        ok_dup, reasons_dup = evaluate_external_anti_abuse_policy(
+            [
+                {"url": "https://myblog.example/post-1"},
+                {"url": "https://www.myblog.example/post-2"},
+            ],
+            count_repo_domain_fn=lambda _: {"myblog.example": 0},
+        )
+        self.assertFalse(ok_dup)
+        self.assertTrue(any("2 times" in r for r in reasons_dup))
+
+        # Personal domain already has 3 links across docs/ -> declined
+        ok_cap, reasons_cap = evaluate_external_anti_abuse_policy(
+            [{"url": "https://myblog.example/post-4"}],
+            count_repo_domain_fn=lambda _: {"myblog.example": 3},
+        )
+        self.assertFalse(ok_cap)
+        self.assertTrue(any("already has **3**" in r for r in reasons_cap))
+
+        # Multiple official GitHub / Kubernetes docs links in one PR -> allowed
+        ok_exempt, reasons_exempt = evaluate_external_anti_abuse_policy(
+            [
+                {"url": "https://github.com/org/tool-a"},
+                {"url": "https://github.com/org/tool-b"},
+                {"url": "https://kubernetes.io/blog/2026/07/guide"},
+            ],
+            count_repo_domain_fn=lambda _: {},
+        )
+        self.assertTrue(ok_exempt, f"Official exempt domains should pass, got: {reasons_exempt}")
+
+    def test_author_velocity_quota_and_auto_decline_closure(self):
+        from datetime import datetime, timedelta, timezone
+        from types import SimpleNamespace
+        from src.pr_guardian import (
+            DECLINED_LABEL,
+            check_external_author_quota,
+            evaluate_single_pr,
+        )
+
+        now = datetime(2026, 12, 1, 18, 0, tzinfo=timezone.utc)
+
+        class QuotaRepo:
+            def __init__(self, pulls):
+                self._pulls = pulls
+
+            def get_pulls(self, **kwargs):
+                return list(self._pulls)
+
+            def get_labels(self):
+                return [SimpleNamespace(name=DECLINED_LABEL)]
+
+        # 1. Author already had 1 merged PR 3 days ago -> exceeds 7-day cap
+        recent_merged = SimpleNamespace(
+            number=660,
+            user=SimpleNamespace(login="spammer"),
+            created_at=now - timedelta(days=3),
+            merged_at=now - timedelta(days=3),
+        )
+        ok_7d, reasons_7d = check_external_author_quota(
+            QuotaRepo([recent_merged]), "spammer", current_pr_number=670, now=now
+        )
+        self.assertFalse(ok_7d)
+        self.assertTrue(any("7 days" in r for r in reasons_7d))
+
+        # 2. Author had 2 merged PRs 12 and 20 days ago -> exceeds 30-day cap
+        older_merged = [
+            SimpleNamespace(
+                number=640,
+                user=SimpleNamespace(login="blogger"),
+                created_at=now - timedelta(days=12),
+                merged_at=now - timedelta(days=12),
+            ),
+            SimpleNamespace(
+                number=620,
+                user=SimpleNamespace(login="blogger"),
+                created_at=now - timedelta(days=20),
+                merged_at=now - timedelta(days=20),
+            ),
+        ]
+        ok_30d, reasons_30d = check_external_author_quota(
+            QuotaRepo(older_merged), "blogger", current_pr_number=671, now=now
+        )
+        self.assertFalse(ok_30d)
+        self.assertTrue(any("30 days" in r for r in reasons_30d))
+
+        # 3. End-to-end auto-decline closes PR with clear explanation and 0 HTTP/AI calls
+        class ClosingFakePR:
+            def __init__(self):
+                self.number = 672
+                self.state = "open"
+                self.draft = False
+                self.base = SimpleNamespace(ref="master")
+                self.head = SimpleNamespace(
+                    sha="a" * 40,
+                    ref="add-blog-post",
+                    repo=SimpleNamespace(full_name="spammer/awesome-kubernetes"),
+                )
+                self.user = SimpleNamespace(login="spammer")
+                self.mergeable = True
+                self.title = "Add my blog post"
+                self.body = ""
+                self._labels = []
+                self._comments = []
+
+            def get_files(self):
+                return [SimpleNamespace(filename="docs/azure.md", status="modified", additions=1, deletions=0, patch="")]
+
+            def get_labels(self):
+                return [SimpleNamespace(name=n) for n in self._labels]
+
+            def add_to_labels(self, name):
+                self._labels.append(name)
+
+            def remove_from_labels(self, name):
+                if name in self._labels:
+                    self._labels.remove(name)
+
+            def get_issue_comments(self):
+                return list(self._comments)
+
+            def create_issue_comment(self, body):
+                self._comments.append(SimpleNamespace(body=body))
+
+            def get_reviews(self):
+                return []
+
+            def edit(self, state=None):
+                if state:
+                    self.state = state
+
+        pr = ClosingFakePR()
+        repo = QuotaRepo([recent_merged])
+
+        async def run_decline():
+            with patch(
+                "src.pr_guardian.verify_url_and_extract_ground_truth",
+                side_effect=AssertionError("Gate 2 must not run on rate-limited PR"),
+            ), patch(
+                "src.pr_guardian.verify_semantic_placement",
+                side_effect=AssertionError("Gate 3 must not run on rate-limited PR"),
+            ):
+                return await evaluate_single_pr(repo, pr, linter_conclusion="success", dry_run=False)
+
+        res = asyncio.run(run_decline())
+        self.assertEqual(res["decision"], "DECLINED_QUOTA")
+        self.assertEqual(pr.state, "closed")
+        self.assertIn(DECLINED_LABEL, pr._labels)
+        self.assertIn("Automatically Declined", pr._comments[-1].body)
 
 
 if __name__ == "__main__":
