@@ -2766,3 +2766,13 @@ input[type="text"] {
   border: 1px solid rgba(248, 250, 252, 0.22);
   letter-spacing: 0.02em;
 }
+.video-ranked-drawers {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 0.6rem 0 0.85rem;
+}
+.video-ranked-drawers .video-recent-details {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
