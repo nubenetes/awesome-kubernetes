@@ -1422,3 +1422,262 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </div>
 
     </center>
+
+## Istio Ambient and Gateway API
+
+<div id="video-EnJgbDC2bDI" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo ztunnel en Istio Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20 [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo ztunnel en Istio Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="EnJgbDC2bDI" data-video-url="https://www.youtube.com/embed/EnJgbDC2bDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EnJgbDC2bDI/hqdefault.jpg" alt="Cómo ztunnel en Istio Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-H8VQ8sEHlBU" class="v2-video-anchor"></div>
+
+??? note "🎬 OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="H8VQ8sEHlBU" data-video-url="https://www.youtube.com/embed/H8VQ8sEHlBU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H8VQ8sEHlBU/hqdefault.jpg" alt="OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JP5bagloh5c" class="v2-video-anchor"></div>
+
+??? note "🎬 Kubernetes Gateway API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Kubernetes Gateway API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JP5bagloh5c" data-video-url="https://www.youtube.com/embed/JP5bagloh5c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JP5bagloh5c/hqdefault.jpg" alt="Kubernetes Gateway API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-PACqEYWuRQ8" class="v2-video-anchor"></div>
+
+??? note "🎬 OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="PACqEYWuRQ8" data-video-url="https://www.youtube.com/embed/PACqEYWuRQ8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PACqEYWuRQ8/hqdefault.jpg" alt="OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-PN98rBaf0vM" class="v2-video-anchor"></div>
+
+??? note "🎬 Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="PN98rBaf0vM" data-video-url="https://www.youtube.com/embed/PN98rBaf0vM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PN98rBaf0vM/hqdefault.jpg" alt="Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-T9Xv91o_awE" class="v2-video-anchor"></div>
+
+??? note "🎬 La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="T9Xv91o_awE" data-video-url="https://www.youtube.com/embed/T9Xv91o_awE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/T9Xv91o_awE/hqdefault.jpg" alt="La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-TBkAAdcwoOQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Traefik Redirige Hacia Keycloak [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Traefik Redirige Hacia Keycloak. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="TBkAAdcwoOQ" data-video-url="https://www.youtube.com/embed/TBkAAdcwoOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TBkAAdcwoOQ/hqdefault.jpg" alt="Cómo Traefik Redirige Hacia Keycloak" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ZnUcxt7ADN8" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ZnUcxt7ADN8" data-video-url="https://www.youtube.com/embed/ZnUcxt7ADN8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ZnUcxt7ADN8/hqdefault.jpg" alt="Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-b7M_M9dYPsk" class="v2-video-anchor"></div>
+
+??? note "🎬 OpenShift East West con Traefik en AWS - Split Horizon de AWS [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: OpenShift East West con Traefik en AWS - Split Horizon de AWS. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="b7M_M9dYPsk" data-video-url="https://www.youtube.com/embed/b7M_M9dYPsk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/b7M_M9dYPsk/hqdefault.jpg" alt="OpenShift East West con Traefik en AWS - Split Horizon de AWS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-cvgCPUqnwwQ" class="v2-video-anchor"></div>
+
+??? note "🎬 GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cvgCPUqnwwQ" data-video-url="https://www.youtube.com/embed/cvgCPUqnwwQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cvgCPUqnwwQ/hqdefault.jpg" alt="GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-hUSGPVtyidc" class="v2-video-anchor"></div>
+
+??? note "🎬 OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7 [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="hUSGPVtyidc" data-video-url="https://www.youtube.com/embed/hUSGPVtyidc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hUSGPVtyidc/hqdefault.jpg" alt="OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-j9HNF-73zDQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="j9HNF-73zDQ" data-video-url="https://www.youtube.com/embed/j9HNF-73zDQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/j9HNF-73zDQ/hqdefault.jpg" alt="Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-pWIy-3vABQo" class="v2-video-anchor"></div>
+
+??? note "🎬 Interceptación L7 - Traefik en OpenShift AWS [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Interceptación L7 - Traefik en OpenShift AWS. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="pWIy-3vABQo" data-video-url="https://www.youtube.com/embed/pWIy-3vABQo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pWIy-3vABQo/hqdefault.jpg" alt="Interceptación L7 - Traefik en OpenShift AWS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Red Hat OpenShift and Kubernetes
+
+<div id="video-_SWMWEVFAtg" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo un clúster aislado engaña a la nube [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo un clúster aislado engaña a la nube. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="_SWMWEVFAtg" data-video-url="https://www.youtube.com/embed/_SWMWEVFAtg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_SWMWEVFAtg/hqdefault.jpg" alt="Cómo un clúster aislado engaña a la nube" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-zFRMP6N0-Aw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="zFRMP6N0-Aw" data-video-url="https://www.youtube.com/embed/zFRMP6N0-Aw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zFRMP6N0-Aw/hqdefault.jpg" alt="Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
