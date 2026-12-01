@@ -191,6 +191,7 @@
 - [cloudnatively.com: Kubernetes client tools overview](https://www.cloudnatively.com/kubernetes-client-tools-overview)
 - [==kubectx + kubens: : Power tools for kubectl==🌟🌟](https://github.com/ahmetb/kubectx) Faster way to switch between clusters and namespaces in kubectl
 - [go-kubectx](https://github.com/aca/go-kubectx) 5x-10x faster alternative to kubectx. Uses client-go.
+- [EnvMap](https://github.com/ammar-hassoun/envmap) Open-source (Apache-2.0) self-hosted DevOps control plane: multi-cluster Kubernetes web UI with pods, events, logs and a kubectl console, GitOps values edited and sealed through Git, certificate expiry tracking, and a PAM that records SSH, RDP and VNC sessions. Installs with Helm or Docker Compose.
 - [kubevious: application centric Kubernetes UI 🌟](https://kubevious.io) is open-source software that provides a usable and highly graphical interface for Kubernetes. Kubevious renders all configurations relevant to the application in one place.
 - [KubeStellar Console 🌟](https://console.kubestellar.io) Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF integrations. CNCF Sandbox project.
     - [Kubevious SaaS: portal.kubevious.io](https://portal.kubevious.io)
