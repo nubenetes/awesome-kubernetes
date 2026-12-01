@@ -253,10 +253,14 @@ async def enrich_video_entry(url: str, entry: dict):
     
     return entry
 
+from src.v2_video_portal import parse_iso8601_duration
+
+
 async def sync_youtube_video_stats(inventory: dict) -> int:
     """
-    Batch-sync YouTube view/like/comment statistics for all featured videos
-    using YouTube Data API v3 (`videos.list?part=statistics`, 50 IDs/request,
+    Batch-sync YouTube view/like/comment statistics, publishedAt, and duration
+    for all featured videos using YouTube Data API v3
+    (`videos.list?part=snippet,statistics,contentDetails`, 50 IDs/request,
     0 AI tokens). Gracefully skips if YOUTUBE_API_KEY is not configured.
     """
     api_key = (os.getenv("YOUTUBE_API_KEY") or "").strip()
@@ -288,7 +292,7 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                 resp = await client.get(
                     "https://www.googleapis.com/youtube/v3/videos",
                     params={
-                        "part": "snippet,statistics",
+                        "part": "snippet,statistics,contentDetails",
                         "id": ",".join(chunk),
                         "key": api_key,
                     },
@@ -301,12 +305,14 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                     vid = item.get("id")
                     stats = item.get("statistics") or {}
                     snippet = item.get("snippet") or {}
+                    content_details = item.get("contentDetails") or {}
                     if not vid or vid not in id_to_urls:
                         continue
                     views = int(stats.get("viewCount") or 0)
                     likes = int(stats.get("likeCount") or 0)
                     comments = int(stats.get("commentCount") or 0)
                     published_at = str(snippet.get("publishedAt") or "").strip()
+                    duration_fmt = parse_iso8601_duration(content_details.get("duration", ""))
                     for target_url in id_to_urls[vid]:
                         entry = inventory[target_url]
                         entry["yt_views"] = views
@@ -317,6 +323,8 @@ async def sync_youtube_video_stats(inventory: dict) -> int:
                             entry["yt_published_at"] = published_at
                             if not str(entry.get("year") or "").isdigit() and len(published_at) >= 4:
                                 entry["year"] = published_at[:4]
+                        if duration_fmt:
+                            entry["yt_duration"] = duration_fmt
                         updated_count += 1
             except Exception as e:
                 log_event(f"[WARN] YouTube stats batch exception: {str(e)[:100]}")

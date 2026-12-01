@@ -2752,3 +2752,17 @@ input[type="text"] {
   margin: 0.55rem 0 0;
   padding-left: 1.45rem;
 }
+.video-spotlight-card__duration,
+.video-short-card__duration {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #f8fafc;
+  background: rgba(9, 9, 11, 0.82);
+  border: 1px solid rgba(248, 250, 252, 0.22);
+  letter-spacing: 0.02em;
+}

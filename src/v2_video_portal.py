@@ -3,7 +3,8 @@ import math
 import yaml
 import os
 import re
-from datetime import datetime
+from datetime import date, datetime
+from src.config import MADRID_TZ
 from src.logger import log_event
 
 INVENTORY_PATH = "data/inventory.yaml"
@@ -325,7 +326,61 @@ def compute_video_impact_score(entry: dict, ref_ts: float) -> float:
     return round(base_quality * recency_decay, 6)
 
 
-def _load_registry_list(path: str | None, key: str, default_url_prefix: str) -> list[dict]:
+def _is_pin_expired(raw_expires_at, reference_date: date | None = None) -> bool:
+    s = str(raw_expires_at or "").strip()
+    if not s:
+        return False
+    try:
+        exp_date = date.fromisoformat(s[:10])
+    except ValueError:
+        return False
+    today = reference_date or datetime.now(MADRID_TZ).date()
+    return today > exp_date
+
+
+def parse_iso8601_duration(raw: str) -> str:
+    """Convert YouTube ISO-8601 duration (e.g. PT1M8S, PT1H2M5S) to '1:08' / '1:02:05'."""
+    s = str(raw or "").strip().upper()
+    m = re.match(r"^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$", s)
+    if not m:
+        return ""
+    hours = int(m.group(1) or 0)
+    minutes = int(m.group(2) or 0)
+    seconds = int(m.group(3) or 0)
+    if hours == 0 and minutes == 0 and seconds == 0:
+        return ""
+    if hours > 0:
+        return f"{hours}:{minutes:02d}:{seconds:02d}"
+    return f"{minutes}:{seconds:02d}"
+
+
+def _format_video_duration(entry: dict) -> str:
+    if not isinstance(entry, dict):
+        return ""
+    dur = str(entry.get("yt_duration") or "").strip()
+    if dur:
+        return dur
+    title = str(entry.get("title") or "")
+    m = re.search(r"\((\d{1,2}:\d{2}(?::\d{2})?)\)", title)
+    return m.group(1) if m else ""
+
+
+def _is_fresh_video(entry: dict, ref_ts: float, days: int = 14) -> bool:
+    if not isinstance(entry, dict) or ref_ts <= 0:
+        return False
+    ts = _parse_discovered_ts(entry.get("yt_published_at")) or _parse_discovered_ts(entry.get("discovered_at"))
+    if ts <= 0:
+        return False
+    age_days = (ref_ts - ts) / 86400.0
+    return 0.0 <= age_days <= float(days)
+
+
+def _load_registry_list(
+    path: str | None,
+    key: str,
+    default_url_prefix: str,
+    reference_date: date | None = None,
+) -> list[dict]:
     if not path or not os.path.exists(path):
         return []
     try:
@@ -340,6 +395,8 @@ def _load_registry_list(path: str | None, key: str, default_url_prefix: str) -> 
         valid = []
         for idx, raw in enumerate(items, start=1):
             if not isinstance(raw, dict):
+                continue
+            if _is_pin_expired(raw.get("expires_at"), reference_date=reference_date):
                 continue
             url = str(raw.get("url") or "").strip()
             vid = str(raw.get("id") or "").strip()
@@ -359,14 +416,20 @@ def _load_registry_list(path: str | None, key: str, default_url_prefix: str) -> 
         return []
 
 
-def load_pinned_videos(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
+def load_pinned_videos(
+    path: str | None = PINNED_VIDEOS_PATH,
+    reference_date: date | None = None,
+) -> list[dict]:
     """Load declarative permanently pinned homepage videos from data/pinned_videos.yaml."""
-    return _load_registry_list(path, "pinned_videos", "https://www.youtube.com/watch?v=")
+    return _load_registry_list(path, "pinned_videos", "https://www.youtube.com/watch?v=", reference_date=reference_date)
 
 
-def load_pinned_shorts(path: str | None = PINNED_VIDEOS_PATH) -> list[dict]:
+def load_pinned_shorts(
+    path: str | None = PINNED_VIDEOS_PATH,
+    reference_date: date | None = None,
+) -> list[dict]:
     """Load declarative pinned Shorts for the homepage Quick-Hit Shorts strip."""
-    return _load_registry_list(path, "pinned_shorts", "https://www.youtube.com/shorts/")
+    return _load_registry_list(path, "pinned_shorts", "https://www.youtube.com/shorts/", reference_date=reference_date)
 
 
 def merge_pinned_videos_into_inventory(
@@ -738,6 +801,8 @@ def build_video_spotlight_md(
         badge_text = html.escape(str(entry.get("pin_badge") or "PINNED"))
         lang_code = "ES" if is_sp else "EN"
         lang_badge = f'<span class="video-spotlight-card__lang">{lang_code}</span>'
+        dur_str = _format_video_duration(entry)
+        dur_badge = f'<span class="video-spotlight-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
 
         if video_id:
             media_lines = [
@@ -745,9 +810,13 @@ def build_video_spotlight_md(
                 f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />',
                 f'<span class="video-spotlight-card__badge">📌 {badge_text}</span>',
                 lang_badge,
+            ]
+            if dur_badge:
+                media_lines.append(dur_badge)
+            media_lines.extend([
                 '<span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>',
                 '</a>',
-            ]
+            ])
         else:
             media_lines = [
                 f'<a href="{hub_href}" class="video-spotlight-card__media video-spotlight-card__media--playlist" title="Open {html_title} in Video Hub">',
@@ -793,19 +862,25 @@ def build_video_spotlight_md(
             short_title = re.sub(r'\s+', ' ', short_title)
             html_title = html.escape(short_title)
             raw_badge = str(entry.get("short_badge") or ("PINNED SHORT" if is_pinned_short else "SHORT"))
-            badge_prefix = "📌 " if is_pinned_short else "⚡ "
+            badge_prefix = "📌 " if is_pinned_short else ("🆕 " if _is_fresh_video(entry, ref_ts) else "⚡ ")
             badge_html = html.escape(raw_badge)
+            dur_str = _format_video_duration(entry)
+            dur_html = f'<span class="video-short-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
             views_label = format_compact_views(entry.get("yt_views", 0))
             meta_parts = [theme_title]
             if views_label:
                 meta_parts.append(f"{views_label} views")
             meta_html = html.escape(" · ".join(meta_parts))
             extra_cls = " video-short-card--extra" if idx >= visible_shorts else ""
-            lines.extend([
+            card_lines = [
                 f'<div class="video-short-card{extra_cls}">',
                 f'<a href="{hub_href}" class="video-short-card__media" title="Open {html_title} in Video Hub">',
                 f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-short-card__thumb" />',
                 f'<span class="video-short-card__badge">{badge_prefix}{badge_html}</span>',
+            ]
+            if dur_html:
+                card_lines.append(dur_html)
+            card_lines.extend([
                 '<span class="video-short-card__play" aria-hidden="true">▶</span>',
                 '</a>',
                 '<div class="video-short-card__body">',
@@ -814,6 +889,7 @@ def build_video_spotlight_md(
                 '</div>',
                 '</div>',
             ])
+            lines.extend(card_lines)
         lines.append("</div>")
         if extra_shorts_count > 0:
             lines.append(
@@ -841,9 +917,13 @@ def build_video_spotlight_md(
             raw_summary = entry.get("ai_summary") or entry.get("description") or ""
             is_sp = is_spanish(entry.get("title", ""), raw_summary, entry.get("language", ""))
             date_str = _format_video_date(entry)
+            dur_str = _format_video_duration(entry)
+            fresh_tag = "🆕 " if _is_fresh_video(entry, ref_ts) else ""
             meta_tokens = [theme_title]
             if date_str:
                 meta_tokens.append(date_str)
+            if dur_str:
+                meta_tokens.append(dur_str)
             v_cnt = max(int(entry.get("yt_views") or 0), 0)
             l_cnt = max(int(entry.get("yt_likes") or 0), 0)
             c_cnt = max(int(entry.get("yt_comments") or 0), 0)
@@ -859,7 +939,7 @@ def build_video_spotlight_md(
             takeaway = _one_line_takeaway(raw_summary)
             takeaway_part = f" — {takeaway}" if takeaway else ""
             lines.append(
-                f"{rank}. **[{safe_title}]({hub_href})** (`{meta_block}`){lang_part}{takeaway_part} · [YouTube]({watch_href})"
+                f"{rank}. {fresh_tag}**[{safe_title}]({hub_href})** (`{meta_block}`){lang_part}{takeaway_part} · [YouTube]({watch_href})"
             )
         lines.append("")
         lines.append("</details>")
