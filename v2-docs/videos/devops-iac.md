@@ -398,6 +398,111 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+## Terraform Microsoft Entra ID
+
+<div id="video-7ysQYvgPIDE" class="v2-video-anchor"></div>
+
+??? note "🎬 How to Safely Deploy Microsoft Entra Policies with Terraform [Short]"
+    !!! info "Architectural Summary"
+        This technical short outlines safe Policy-as-Code practices for managing Microsoft Entra ID governance and tenant resource policies using Terraform with the msgraph and azuread providers. It emphasizes staged rollouts via report-only (doNotEnforce) impact assessment, strict blast-radius scoping, continuous drift detection, and automated CI/CD rollout gates. For 2026 Cloud Native architectures, these patterns are critical for enforcing Zero-Trust identity governance at scale without causing unintended access lockouts or production disruptions.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7ysQYvgPIDE" data-video-url="https://www.youtube.com/embed/7ysQYvgPIDE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Microsoft Entra ID Terraform
+
+<div id="video-D9r-SuzLuek" class="v2-video-anchor"></div>
+
+??? note "🎬 How Microsoft Entra Resource Policy Stops Rogue Admins [Short]"
+    !!! info "Architectural Summary"
+        This video demonstrates how to mitigate insider threats and compromised privileged accounts using Microsoft Entra Resource Policies in enforce mode. By pairing strict separation of duties—distinguishing Resource Policy Administrator and Reader roles—with automated Terraform Policy-as-Code pipelines, architects can establish immutable organizational identity guardrails. In a 2026 cloud-native context, this pattern hardens zero-trust control plane governance while preserving automated infrastructure delivery velocity.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="D9r-SuzLuek" data-video-url="https://www.youtube.com/embed/D9r-SuzLuek" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Microsoft Entra ID and Rego
+
+<div id="video-UI1V9EB7vm4" class="v2-video-anchor"></div>
+
+??? note "🎬 Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture"
+    !!! info "Architectural Summary"
+        This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed. It contrasts built-in policies with custom Rego rules and outlines progressive rollout strategies using doNotEnforce (report-only) versus enforce modes. For a 2026 cloud-native enterprise, this brings Kubernetes-style admission control and Policy-as-Code directly to the identity plane, establishing deterministic zero-trust guardrails across automated provisioning and multi-cloud environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="UI1V9EB7vm4" data-video-url="https://www.youtube.com/embed/UI1V9EB7vm4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/UI1V9EB7vm4/hqdefault.jpg" alt="Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-yvX1LUrc0yk" class="v2-video-anchor"></div>
+
+??? note "🎬 How Microsoft Entra Resource Policy Stops Misconfigurations [Short]"
+    !!! info "Architectural Summary"
+        This overview demonstrates how Microsoft Entra Resource Policy functions as a preventative control-plane guardrail by intercepting and evaluating Microsoft Graph API requests before state changes take effect. By leveraging custom Rego policies, platform and security teams can enforce policy-as-code rules directly at the identity layer to block access misconfigurations in real time. In a 2026 cloud-native zero-trust architecture, this capability provides deterministic governance that prevents privilege escalation and configuration drift across automated workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yvX1LUrc0yk" data-video-url="https://www.youtube.com/embed/yvX1LUrc0yk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Terraform Microsoft Entra OPA
+
+<div id="video-qj9KBFSyJRk" class="v2-video-anchor"></div>
+
+??? note "🎬 Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance"
+    !!! info "Architectural Summary"
+        This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies. In a 2026 cloud-native enterprise context, treating identity and tenant governance endpoints declaratively enables automated drift detection, reliable state management, and auditable policy enforcement across distributed environments. By integrating least-privilege CI/CD rollouts with Microsoft Graph tenant governance APIs, platform teams can eliminate manual IAM configuration sprawl and enforce zero-trust compliance at scale.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="qj9KBFSyJRk" data-video-url="https://www.youtube.com/embed/qj9KBFSyJRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qj9KBFSyJRk/hqdefault.jpg" alt="Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Terraform Microsoft Entra
+
+??? note "🎬 ⭐ Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform"
+    !!! info "Architectural Summary"
+        This five-part engineering series details how to implement preventative identity guardrails using Microsoft Entra Resource Policy managed as Policies as Code with Terraform. By establishing declarative Terraform workflows and safe rollout patterns, platform engineering teams can systematically prevent identity misconfigurations and restrict rogue administrator actions before enforcement impacts production workloads. For a 2026 cloud-native ecosystem defined by automated provisioning and zero-trust architectures, shifting identity governance left into version-controlled infrastructure pipelines provides auditable, scalable compliance.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIft90MRSSsI" title="⭐ Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
 ## WebAuthn Passkeys
 
 <div id="video-EdvpdCUaxqc" class="v2-video-anchor"></div>

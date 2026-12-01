@@ -634869,6 +634869,10 @@ https://www.youtube.com/embed/0Gb1z-2SjHY:
   is_featured_video: true
   technology: Spring Framework
   video_order: 999
+  yt_views: 150612
+  yt_likes: 2600
+  yt_comments: 138
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/1Fl25dR01pw?si=bJlQozIfT3J4rhN3:
   title: Building a developer platform? Ask these questions.
   description: Featured video in the Top Videos & Clips section.
@@ -634909,6 +634913,10 @@ https://www.youtube.com/embed/1Fl25dR01pw?si=bJlQozIfT3J4rhN3:
   is_featured_video: true
   technology: HashiCorp Stack (Terraform, Vault, Consul, Boundary)
   video_order: 14
+  yt_views: 1794
+  yt_likes: 21
+  yt_comments: 2
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/318elIq37PE:
   title: 'Kubernetes: The Documentary [PART 2]'
   description: Featured video in the Top Videos & Clips section.
@@ -634948,6 +634956,10 @@ https://www.youtube.com/embed/318elIq37PE:
   is_featured_video: true
   technology: Kubernetes
   video_order: 2
+  yt_views: 232769
+  yt_likes: 6065
+  yt_comments: 164
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/6eBSHbLKuN0:
   title: Mastering Claude Code in 30 minutes
   description: Featured video in the Top Videos & Clips section.
@@ -634991,6 +635003,10 @@ https://www.youtube.com/embed/6eBSHbLKuN0:
   is_featured_video: true
   technology: Claude Code
   video_order: 25
+  yt_views: 1906055
+  yt_likes: 39239
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/8g4qLzkpjeE?si=xcfl3ugsMGZ8Kthg:
   title: 'Panel: Azure DevOps vs. GitHub Actions'
   description: Featured video in the Top Videos & Clips section.
@@ -635031,6 +635047,10 @@ https://www.youtube.com/embed/8g4qLzkpjeE?si=xcfl3ugsMGZ8Kthg:
   is_featured_video: true
   technology: Azure DevOps & GitHub Actions
   video_order: 17
+  yt_views: 4682
+  yt_likes: 54
+  yt_comments: 1
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/9vM4p9NN0Ts:
   title: 'Stanford CS229: Building Large Language Models (LLMs)'
   description: Featured video in the Top Videos & Clips section.
@@ -635075,6 +635095,10 @@ https://www.youtube.com/embed/9vM4p9NN0Ts:
   is_featured_video: true
   technology: LLM Architecture & Post-Training
   video_order: 26
+  yt_views: 3279403
+  yt_likes: 80723
+  yt_comments: 1097
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/BE77h7dmoQU:
   title: 'Kubernetes: The Documentary [PART 1]'
   description: Featured video in the Top Videos & Clips section.
@@ -635114,6 +635138,10 @@ https://www.youtube.com/embed/BE77h7dmoQU:
   is_featured_video: true
   technology: Kubernetes
   video_order: 1
+  yt_views: 528773
+  yt_likes: 12850
+  yt_comments: 345
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxFMdlFKBQze7NVVd7q2nIwBYWkeaKeoX8&amp;clipt=EIzBzwIY1fnSAg:
   title: Thursday morning general session - May 9 - Red Hat Summit 2019
   description: Featured video in the Top Videos & Clips section.
@@ -635151,6 +635179,10 @@ https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxFMdlFKBQze7NVVd7q2nIwBYWkeaKe
   is_featured_video: true
   technology: Red Hat OpenShift
   video_order: 5
+  yt_views: 13152
+  yt_likes: 68
+  yt_comments: 4
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxLbUzIJtyeKPi66qAvxxRlGbofYp_Gr8B&amp;clipt=EIDy0gIY4MbWAg:
   title: Thursday morning general session - May 9 - Red Hat Summit 2019
   description: Featured video in the Top Videos & Clips section.
@@ -635192,6 +635224,10 @@ https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxLbUzIJtyeKPi66qAvxxRlGbofYp_G
   technology: Red Hat OpenShift
   video_order: 6
   duplicate_of: https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxFMdlFKBQze7NVVd7q2nIwBYWkeaKeoX8&amp;clipt=EIzBzwIY1fnSAg
+  yt_views: 13152
+  yt_likes: 68
+  yt_comments: 4
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/HI6KleJAZPY:
   title: I Stopped Staring at Dashboards. AI Reads My Grafana Metrics Now.
   description: Featured video in the Top Videos & Clips section.
@@ -635230,6 +635266,10 @@ https://www.youtube.com/embed/HI6KleJAZPY:
   is_featured_video: true
   technology: Grafana Assistant, Claude Code, Grafana MCP Server
   video_order: 20
+  yt_views: 5983
+  yt_likes: 158
+  yt_comments: 31
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/Hc8emNr2igU?si=kehLRUpOAvyK_Bku:
   title: Red Hat OpenShift AI overview
   description: Featured video in the Top Videos & Clips section.
@@ -635270,6 +635310,10 @@ https://www.youtube.com/embed/Hc8emNr2igU?si=kehLRUpOAvyK_Bku:
   is_featured_video: true
   technology: Red Hat OpenShift AI
   video_order: 22
+  yt_views: 12580
+  yt_likes: 81
+  yt_comments: 3
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/HlAXp0-M6SY?clip=UgkxWpu3QFPEDZBuMgy_Xq4mBR--uLA-3CSZ&amp;clipt=EMSoKxiG3C4:
   title: Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo
   description: Featured video in the Top Videos & Clips section.
@@ -635311,6 +635355,10 @@ https://www.youtube.com/embed/HlAXp0-M6SY?clip=UgkxWpu3QFPEDZBuMgy_Xq4mBR--uLA-3
   is_featured_video: true
   technology: Kubernetes
   video_order: 3
+  yt_views: 153104
+  yt_likes: 2499
+  yt_comments: 59
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/I8Qh-TafMvQ?si=1A2-kmq6mV-S-03c:
   title: Murli Thirumale | KubeCon CloudNativeCon EU 2023
   description: Featured video in the Top Videos & Clips section.
@@ -635350,6 +635398,10 @@ https://www.youtube.com/embed/I8Qh-TafMvQ?si=1A2-kmq6mV-S-03c:
   is_featured_video: true
   technology: Portworx
   video_order: 12
+  yt_views: 2419
+  yt_likes: 189
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/IFUPG9KCJ4E?si=KMEXeVlcKTp87-Ja:
   title: The creator of Rails on JavaScript FE vs. Classic Server-side Rendering
   description: Featured video in the Top Videos & Clips section.
@@ -635392,6 +635444,10 @@ https://www.youtube.com/embed/IFUPG9KCJ4E?si=KMEXeVlcKTp87-Ja:
   is_featured_video: true
   technology: Ruby on Rails / Hotwire
   video_order: 10
+  yt_views: 30853
+  yt_likes: 997
+  yt_comments: 73
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/L8eJh1sfc1U?si=y546MyZpRe-thoad:
   title: ¿De verdad son necesarios los microservicios?
   description: Featured video in the Top Videos & Clips section.
@@ -635430,6 +635486,10 @@ https://www.youtube.com/embed/L8eJh1sfc1U?si=y546MyZpRe-thoad:
   is_featured_video: true
   technology: Modular Monoliths
   video_order: 15
+  yt_views: 72421
+  yt_likes: 2432
+  yt_comments: 396
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/LiSb82Lug7M:
   title: 'GitOps Guide to the Galaxy: Hosted Control Planes (HyperShift)'
   description: Featured video in the Top Videos & Clips section.
@@ -635471,6 +635531,10 @@ https://www.youtube.com/embed/LiSb82Lug7M:
   is_featured_video: true
   technology: Hosted Control Planes
   video_order: 24
+  yt_views: 199
+  yt_likes: 6
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/MRIv2IwFTPg?si=F07g869i6yIfqRdg:
   title: '¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV'
   description: Featured video in the Top Videos & Clips section.
@@ -635511,6 +635575,10 @@ https://www.youtube.com/embed/MRIv2IwFTPg?si=F07g869i6yIfqRdg:
   is_featured_video: true
   technology: Neural Networks
   video_order: 25
+  yt_views: 879385
+  yt_likes: 30976
+  yt_comments: 534
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/PxyyY7TsCqs?si=kzCRojDteESqork1:
   title: Standardizing infrastructure automation with Terraform Enterprise
   description: Featured video in the Top Videos & Clips section.
@@ -635552,6 +635620,10 @@ https://www.youtube.com/embed/PxyyY7TsCqs?si=kzCRojDteESqork1:
   technology: Terraform Enterprise
   video_order: 11
   duplicate_of: https://www.hashicorp.com/resources/building-a-migration-factory-with-terraform-enterprise-at-axa-group
+  yt_views: 879
+  yt_likes: 10
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/QBqRAMVTmwE:
   title: Building Secure, Well‑Architected Azure Workloads with Azure Verified Modules
     and GitHub Copilot
@@ -635595,6 +635667,10 @@ https://www.youtube.com/embed/QBqRAMVTmwE:
   is_featured_video: true
   technology: Azure Verified Modules (AVM)
   video_order: 27
+  yt_views: 1488
+  yt_likes: 36
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/Tr4onEST70I:
   title: Fran Heeran, Red Hat | Red Hat Summit 2026
   description: Featured video in the Top Videos & Clips section.
@@ -635634,6 +635710,10 @@ https://www.youtube.com/embed/Tr4onEST70I:
   is_featured_video: true
   technology: OpenShift
   video_order: 28
+  yt_views: 6962
+  yt_likes: 117
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/U_IFGpJDbeU?si=XzHSGU9dTH-1_0EW:
   title: Branching Strategies Explained
   description: Featured video in the Top Videos & Clips section.
@@ -635673,6 +635753,10 @@ https://www.youtube.com/embed/U_IFGpJDbeU?si=XzHSGU9dTH-1_0EW:
   is_featured_video: true
   technology: Git
   video_order: 16
+  yt_views: 191341
+  yt_likes: 5050
+  yt_comments: 314
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/UmbjwSK9b3I?clip=UgkxRGuBMDAVDqKckQ1lhk-9U2jLBhBIBI5l&amp;clipt=EP2dHhjd8iE:
   title: 'Keynote: 7 Years of Running Kubernetes for Mercedes-Benz'
   description: Featured video in the Top Videos & Clips section.
@@ -635713,6 +635797,10 @@ https://www.youtube.com/embed/UmbjwSK9b3I?clip=UgkxRGuBMDAVDqKckQ1lhk-9U2jLBhBIB
   is_featured_video: true
   technology: Kubernetes
   video_order: 7
+  yt_views: 7592
+  yt_likes: 86
+  yt_comments: 1
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/V7PSnH8YnTk?si=6Mq4wjpipTLwUvYe:
   title: Red Hat OpenShift Platform Plus - Overview
   description: Featured video in the Top Videos & Clips section.
@@ -635753,6 +635841,10 @@ https://www.youtube.com/embed/V7PSnH8YnTk?si=6Mq4wjpipTLwUvYe:
   technology: Red Hat OpenShift
   video_order: 13
   duplicate_of: https://www.redhat.com/en/technologies/cloud-computing/openshift/platform-plus
+  yt_views: 7020
+  yt_likes: 44
+  yt_comments: 2
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/aZ5EsdnpLMI?si=ESsNnVwE8IdWSiWZ:
   title: Artificial Intelligence | 60 Minutes Full Episodes
   description: Featured video in the Top Videos & Clips section.
@@ -635793,6 +635885,10 @@ https://www.youtube.com/embed/aZ5EsdnpLMI?si=ESsNnVwE8IdWSiWZ:
   is_featured_video: true
   technology: Generative AI and Large Language Models
   video_order: 20
+  yt_views: 9671922
+  yt_likes: 97250
+  yt_comments: 8104
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/cdZZpaB2kDM?clip=UgkxWAPHZbVaNZzk9pi0lMu6k5ABLuMHBtRL&amp;clipt=EK2rfRjW9YAB:
   title: Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022
   description: Featured video in the Top Videos & Clips section.
@@ -635832,6 +635928,10 @@ https://www.youtube.com/embed/cdZZpaB2kDM?clip=UgkxWAPHZbVaNZzk9pi0lMu6k5ABLuMHB
   is_featured_video: true
   technology: Distributed Systems Strategy
   video_order: 19
+  yt_views: 14126224
+  yt_likes: 239751
+  yt_comments: 17984
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/ghzsBm8vOms:
   title: What is Platform Engineering and how it fits into DevOps and Cloud world
   description: Featured video in the Top Videos & Clips section.
@@ -635871,6 +635971,10 @@ https://www.youtube.com/embed/ghzsBm8vOms:
   is_featured_video: true
   technology: Platform Engineering
   video_order: 8
+  yt_views: 271521
+  yt_likes: 4996
+  yt_comments: 212
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/hAwtrJlBVJY?si=bnyptzNFx4jzOiEj:
   title: The Brutal Truth Behind Tech Layoffs
   description: Featured video in the Top Videos & Clips section.
@@ -635910,6 +636014,10 @@ https://www.youtube.com/embed/hAwtrJlBVJY?si=bnyptzNFx4jzOiEj:
   is_featured_video: true
   technology: FinOps
   video_order: 21
+  yt_views: 414536
+  yt_likes: 14963
+  yt_comments: 3411
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/niuJpAKyb7c:
   title: 'Remote VS Code with Dev Tunnels: access the editor from your browser'
   description: Featured video in the Top Videos & Clips section.
@@ -635951,6 +636059,10 @@ https://www.youtube.com/embed/niuJpAKyb7c:
   is_featured_video: true
   technology: VS Code
   video_order: 29
+  yt_views: 16043
+  yt_likes: 148
+  yt_comments: 32
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/nrhxNNH5lt0?si=U5h1mbkbF6ZEOvlj:
   title: What is DevSecOps? DevSecOps explained in 8 Mins
   description: Featured video in the Top Videos & Clips section.
@@ -635990,6 +636102,10 @@ https://www.youtube.com/embed/nrhxNNH5lt0?si=U5h1mbkbF6ZEOvlj:
   is_featured_video: true
   technology: DevSecOps
   video_order: 18
+  yt_views: 314521
+  yt_likes: 7604
+  yt_comments: 213
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/rT4fJNbfe14:
   title: 'Prometheus: The Documentary'
   description: Featured video in the Top Videos & Clips section.
@@ -636029,6 +636145,10 @@ https://www.youtube.com/embed/rT4fJNbfe14:
   is_featured_video: true
   technology: Prometheus
   video_order: 4
+  yt_views: 148064
+  yt_likes: 3619
+  yt_comments: 91
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/rkXGSLf-rVQ?si=Ho8Zzxbrecn7Yncb:
   title: 'David Heinemeier Hansson: Microservices vs. Monolith'
   description: Featured video in the Top Videos & Clips section.
@@ -636069,6 +636189,10 @@ https://www.youtube.com/embed/rkXGSLf-rVQ?si=Ho8Zzxbrecn7Yncb:
   is_featured_video: true
   technology: Ruby on Rails
   video_order: 9
+  yt_views: 105616
+  yt_likes: 3895
+  yt_comments: 184
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/embed/videoseries?list=PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp:
   title: Agentic DevOps Live
   description: Featured video series in the Top Videos & Clips section.
@@ -640513,6 +640637,10 @@ https://www.youtube.com/watch?v=36aGHlsxlow:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 39
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=3B41u33BS2E:
   title: Kubernetes New Contributor Orientation
   description: Kubernetes New Contributor Orientation video detailing the project's
@@ -640563,6 +640691,10 @@ https://www.youtube.com/watch?v=3B41u33BS2E:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 39
+  yt_likes: 4
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=3H9eNIf9KZs&ab_channel=CloudBeesTV:
   title: "youtube.com: CloudBeesTV - How to Monitor Jenkins With Grafana and Prometheus
     \U0001F31F"
@@ -641669,6 +641801,10 @@ https://www.youtube.com/watch?v=B_8vYxurU4k:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 355
+  yt_likes: 5
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=BiY3b7F96wc&ab_channel=TheFrontOpsGuy:
   title: Mock Test - 2, CKAD Prep Exam (Solution)
   description: ''
@@ -641784,6 +641920,10 @@ https://www.youtube.com/watch?v=BtgZLw8hYiU&feature=youtu.be:
   source_provenance: X.com (pvergadia)
   suggested_new_category: ''
   technology: IAM + AI Agents
+  yt_views: 419
+  yt_likes: 8
+  yt_comments: 2
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=C0E93Uc4h5k&ab_channel=xgeeks:
   title: Watch?V=C0E93Uc4H5K&Ab Channel=Xgeeks
   description: null
@@ -642144,6 +642284,10 @@ https://www.youtube.com/watch?v=DjBBV7oZxm8:
   suggested_new_category: kubernetes-onboarding
   technology: LLMs + AI Agents + MLOps
   duplicate_of: https://www.youtube.com/watch?v=B_8vYxurU4k
+  yt_views: 227
+  yt_likes: 5
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=E3Xyu29LIwY&ab_channel=CLOUDLEARNHUB:
   title: 'youtube: Cloud Learn Hub - How to Integrate Jenkins with Ansible Tower?'
   description: ''
@@ -642262,6 +642406,10 @@ https://www.youtube.com/watch?v=F3al0HP0MNo:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 84
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=FBAav6OoJlw:
   title: "youtube: Managed DevOps Pools for Azure DevOps | Full Overview & Demo \U0001F31F"
   description: ''
@@ -642381,6 +642529,10 @@ https://www.youtube.com/watch?v=Frje5KfNrxE:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 79
+  yt_likes: 4
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=G-baPg3XhBo:
   title: 'youtube: OpenShift on Google Cloud, AWS, Azure and localhost'
   description: ''
@@ -643005,6 +643157,10 @@ https://www.youtube.com/watch?v=J7R-T9Y1x3Y:
   suggested_new_category: kubernetes-community
   technology: Kubernetes
   duplicate_of: https://www.youtube.com/watch?v=36aGHlsxlow
+  yt_views: 53
+  yt_likes: 3
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=JC_PB1yZcIc:
   title: OpenShift 4 Resource Management
   description: ''
@@ -643258,6 +643414,10 @@ https://www.youtube.com/watch?v=MFai008Ze84:
   is_featured_video: true
   technology: AI Agents and Observability
   video_order: 35
+  yt_views: 2729
+  yt_likes: 28
+  yt_comments: 5
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=MU5LdM83x9s&ab_channel=KubeSphere:
   title: 'youtube: Create a Jenkins Pipeline on Kubernetes with CI/CD Pipeline Template
     in KubeSphere'
@@ -643853,6 +644013,10 @@ https://www.youtube.com/watch?v=SSe1VmVrtw0&feature=youtu.be:
   source_provenance: X.com (GoogleDevs)
   suggested_new_category: ''
   technology: MLOps + AI Agents
+  yt_views: 12034
+  yt_likes: 245
+  yt_comments: 22
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=SZM49lGovTg:
   title: 'youtube: Databricks CI/CD: Azure DevOps Pipeline + DABs'
   description: ''
@@ -644162,6 +644326,10 @@ https://www.youtube.com/watch?v=V3Sq0Fgy3ds:
   suggested_new_category: ''
   technology: Kubernetes
   duplicate_of: https://www.youtube.com/watch?v=3B41u33BS2E
+  yt_views: 37
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=VYRdirdjOAg:
   title: 'youtube: Level-Up your Jenkins-based Delivery with Keptn'
   description: ''
@@ -644502,6 +644670,10 @@ https://www.youtube.com/watch?v=XAOqUU5Xh1c:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: kubernetes-community
   technology: Kubernetes
+  yt_views: 30
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Za36qHbrf3g:
   title: 'youtube: Getting started with Podman'
   description: ''
@@ -645098,6 +645270,10 @@ https://www.youtube.com/watch?v=bH2nP-aCFjk&feature=youtu.be:
   source_provenance: X.com (OpenAI)
   suggested_new_category: ''
   technology: MLOps + AI Agents
+  yt_views: 13546
+  yt_likes: 383
+  yt_comments: 47
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=buzusNljpy4&feature=youtu.be:
   title: 'youtube: Migrating On Premise VM to AWS | VM Import/Export | Create EC2
     instance based on on-premises server'
@@ -645674,6 +645850,10 @@ https://www.youtube.com/watch?v=gkcZEXqkmZM:
   suggested_new_category: ''
   technology: Kubernetes
   duplicate_of: https://www.youtube.com/watch?v=Frje5KfNrxE
+  yt_views: 61
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=h4DM-Wa0aDQ&ab_channel=XPDaysUkraine:
   title: Watch?V=H4Dm Wa0Adq&Ab Channel=Xpdaysukraine
   description: null
@@ -646418,6 +646598,10 @@ https://www.youtube.com/watch?v=l2HpdgRFtN0:
   source_provenance: X.com (kubernetesio)
   suggested_new_category: ''
   technology: Kubernetes
+  yt_views: 137
+  yt_likes: 4
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=lgyO9C9zdrg&feature=youtu.be:
   title: Watch?V=Lgyo9C9Zdrg&Feature=Youtu.Be
   description: null
@@ -646776,6 +646960,10 @@ https://www.youtube.com/watch?v=ppMWxjsmk2k&linkId=61897585:
   source_provenance: X.com (GoogleCloud)
   suggested_new_category: ''
   technology: MLOps + AI Agents
+  yt_views: 908
+  yt_likes: 14
+  yt_comments: 2
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=qGdGMnQ83SA:
   title: 'youtube HashiCorp: Telemetry transformed: Terraforming Grafana for next-gen
     dashboards'
@@ -653227,6 +653415,10 @@ https://www.youtube.com/embed/TUKYbUIXLOE:
   is_featured_video: true
   technology: Claude Code
   video_order: 27
+  yt_views: 133883
+  yt_likes: 3484
+  yt_comments: 89
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://github.com/fabric8io/fabric8-maven-plugin:
   title: github - fabric8, maven plugin
   description: ''
@@ -663594,6 +663786,10 @@ https://www.youtube.com/embed/TcE56uuB1Qc:
   is_featured_video: true
   technology: OpenShift
   video_order: 10
+  yt_views: 12448
+  yt_likes: 325
+  yt_comments: 14
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.jsontoolbox.com:
   title: jsontoolbox.com
   description: null
@@ -710702,6 +710898,10 @@ https://www.youtube.com/watch?v=I4s0A1uXEUg:
   technology: Terraform and Azure Verified Modules
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 40
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=IcH7LalL5cc:
   title: 'Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC'
   description: Architectural deep-dive into building zero-secret Terraform CI/CD pipelines
@@ -710748,6 +710948,10 @@ https://www.youtube.com/watch?v=IcH7LalL5cc:
   technology: Terraform CI/CD and GitOps
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=BNEGxzQgDB8:
   title: 'Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library
     2026'
@@ -710795,6 +710999,10 @@ https://www.youtube.com/watch?v=BNEGxzQgDB8:
   technology: Terraform and Azure Verified Modules
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 23
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=HjLte2SGCk0:
   title: 'ALZ 2026 Masterclass: Modular Architecture and AVM Rebuild'
   description: Comprehensive architectural masterclass analyzing the modular rebuild
@@ -710840,6 +711048,10 @@ https://www.youtube.com/watch?v=HjLte2SGCk0:
   technology: Terraform and Azure Verified Modules
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=mZ944GFanYc:
   title: 'Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD'
   description: Examines the automated bootstrap framework for Azure Landing Zones
@@ -710885,6 +711097,10 @@ https://www.youtube.com/watch?v=mZ944GFanYc:
   technology: Terraform CI/CD and GitOps
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 16
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=N6PMQzmBwwE:
   title: 'Azure Landing Zones Testing Strategies: Canary, Sandboxes and Non-Prod'
   description: Details multi-stage testing strategies for enterprise Infrastructure
@@ -710929,6 +711145,10 @@ https://www.youtube.com/watch?v=N6PMQzmBwwE:
   technology: Terraform Testing and Validation
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLaNxiRbEBYJ8:
   title: Nubenetes Azure Hybrid IaaS FinOps Framework (Playlist)
   description: Enterprise FinOps architectural framework, mathematical break-even
@@ -711297,6 +711517,10 @@ https://www.youtube.com/shorts/EsIyH6PSGrE:
   technology: Terraform + Azure Verified Modules (AVM)
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 63
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/xf5UNTUjYjY:
   title: How Azure Private Endpoints Lock Down Data | Private PaaS Security
   description: 'How do Azure Private Endpoints protect sensitive cloud data from public
@@ -711385,6 +711609,10 @@ https://www.youtube.com/shorts/xf5UNTUjYjY:
   technology: Azure Private Link + Terraform
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 55
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/2YlxRtiYll4:
   title: How Managed Identities Kill Passwords | Azure Zero-Secret Security
   description: 'How do cloud resources communicate with each other completely password-free?
@@ -711473,6 +711701,10 @@ https://www.youtube.com/shorts/2YlxRtiYll4:
   technology: Azure Managed Identities / Terraform
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 108
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/QeVoCsTMBOQ:
   title: How Azure Bastion Secures Virtual Machines | Zero Public IP Access
   description: 'How does Azure Bastion connect to your virtual machines without exposing
@@ -711560,6 +711792,10 @@ https://www.youtube.com/shorts/QeVoCsTMBOQ:
   technology: Azure Bastion
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 129
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/-JlLcd-4CIs:
   title: How Azure Key Vault Secures Infrastructure | AVM Secret Management
   description: Demonstrates how the Azure Verified Module for Key Vault (avm-res-keyvault-vault)
@@ -711602,6 +711838,10 @@ https://www.youtube.com/shorts/-JlLcd-4CIs:
   technology: Terraform and Azure Verified Modules
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 111
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/BnkctVGCD8A:
   title: How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain
   description: Explains how platform engineers combine Visual Studio Code (with official
@@ -711644,6 +711884,10 @@ https://www.youtube.com/shorts/BnkctVGCD8A:
   technology: Terraform and Azure Verified Modules
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 68
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/jwASueLUzhI:
   title: How Azure VMs Access Storage Without Passwords | Managed Identity RBAC
   description: Shows how an Azure Virtual Machine provisioned with Azure Verified
@@ -711686,6 +711930,10 @@ https://www.youtube.com/shorts/jwASueLUzhI:
   technology: Azure Managed Identities and Terraform
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 102
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/xIkzOaSfB1c:
   title: Deploying Secure Azure Architecture with Verified Modules | AVM Labs
   description: 'Building a secure, zero-trust Azure foundation from scratch usually
@@ -711774,6 +712022,10 @@ https://www.youtube.com/shorts/xIkzOaSfB1c:
   technology: Terraform / Azure Verified Modules (AVM)
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 159
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/oBkA9k32ECQ:
   title: How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace
   description: 'A Log Analytics Workspace centralizes cloud telemetry, saving engineering
@@ -711864,6 +712116,10 @@ https://www.youtube.com/shorts/oBkA9k32ECQ:
   technology: Terraform & Azure Verified Modules (AVM)
   category: Observability and Monitoring
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 119
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/-Bo6tLrseDo:
   title: How Azure Verified Modules Automate CMK Encryption | Storage and Key Vault
   description: Demonstrates how the Azure Verified Module for Storage Accounts (avm-res-storage-storageaccount)
@@ -711906,6 +712162,10 @@ https://www.youtube.com/shorts/-Bo6tLrseDo:
   technology: Terraform and Azure Verified Modules
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 58
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/ptetbW0C0P8:
   title: Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture
   description: 'Why do enterprise Azure platform teams intentionally choose the REST-level
@@ -711989,6 +712249,10 @@ https://www.youtube.com/shorts/ptetbW0C0P8:
   technology: Terraform (AzAPI & AzureRM)
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 457
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Q2fhHPqJnKk:
   title: How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway
   description: Explains how Azure Verified Modules (AVM) leverage the AzAPI provider
@@ -712031,6 +712295,10 @@ https://www.youtube.com/shorts/Q2fhHPqJnKk:
   technology: Terraform AzAPI and AzureRM
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 217
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/O_Mfirh5xqM:
   title: How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway
   description: Illustrates how the Terraform AzAPI provider enables Day-Zero deployments
@@ -712073,6 +712341,10 @@ https://www.youtube.com/shorts/O_Mfirh5xqM:
   technology: Terraform AzAPI and AzureRM
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 216
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/YWNUZfYelIM:
   title: How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway
   description: Details how platform engineers using Azure Verified Modules (AVM) and
@@ -712113,6 +712385,10 @@ https://www.youtube.com/shorts/YWNUZfYelIM:
   technology: Terraform AzAPI and AzureRM
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 154
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLc2WtEw1pojo:
   title: Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist)
   description: Reference architecture and Infrastructure as Code (Terraform, Bicep,
@@ -714748,6 +715024,10 @@ https://www.youtube.com/shorts/uW_1qkhghgc:
   technology: Kubernetes + MLOps
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 24
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/t1ANWLvtsi8:
   title: How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment
   description: 'How does InstructLab teach an open-source foundation model highly
@@ -714829,6 +715109,10 @@ https://www.youtube.com/shorts/t1ANWLvtsi8:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 32
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/EjkL9runM-o:
   title: How llm d Splits AI Compute | Disaggregated Inference on Kubernetes
   description: 'Disaggregated inference splits AI processing in two, but how does
@@ -714908,6 +715192,10 @@ https://www.youtube.com/shorts/EjkL9runM-o:
   technology: MLOps with AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 29
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/RHHQJUp21Xk:
   title: How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing
   description: 'Kueue manages batch scheduling on Kubernetes, but how does it decide
@@ -714988,6 +715276,10 @@ https://www.youtube.com/shorts/RHHQJUp21Xk:
   technology: MLOps with AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 393
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/_EIKE8OLMs8:
   title: Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps
   description: 'Deploying one AI model is easy, but scaling across an enterprise creates
@@ -715066,6 +715358,10 @@ https://www.youtube.com/shorts/_EIKE8OLMs8:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/_RMJLGU2roo:
   title: The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook
   description: 'Building enterprise AI in 2024 meant spending months assembling custom
@@ -715145,6 +715441,10 @@ https://www.youtube.com/shorts/_RMJLGU2roo:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/PPpSLpXL1HA:
   title: How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways
   description: 'How does the Model Context Protocol (MCP) safely translate an AI agent''s
@@ -715225,6 +715525,10 @@ https://www.youtube.com/shorts/PPpSLpXL1HA:
   technology: AI Agents + MCP
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/elweRHyvWPc:
   title: Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift
   description: 'Why are 85% of enterprises abandoning DIY Kubernetes AI stacks in
@@ -715305,6 +715609,10 @@ https://www.youtube.com/shorts/elweRHyvWPc:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/eyGnHQSPX4w:
   title: How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx
   description: 'Why are enterprises turning to turnkey Kubernetes platforms instead
@@ -715386,6 +715694,10 @@ https://www.youtube.com/shorts/eyGnHQSPX4w:
   technology: Kubernetes + MLOps
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 33
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/mnkSjYsyfrg:
   title: How the Enterprise AI Decision Matrix Works | Cloud AI vs Kubernetes
   description: 'How do leading platform architects choose between Managed Cloud AI
@@ -715465,6 +715777,10 @@ https://www.youtube.com/shorts/mnkSjYsyfrg:
   technology: Kubernetes + MLOps with AI
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 25
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=TFK1tQ0bWnE:
   title: 'AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture'
   description: 'Comprehensive architectural breakdown comparing Managed AI Control
@@ -715580,6 +715896,10 @@ https://www.youtube.com/watch?v=TFK1tQ0bWnE:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 6
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=sfK3eKrKqOI:
   title: '2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance'
   description: 'In-depth architectural explainer examining enterprise identity, security
@@ -715689,6 +716009,10 @@ https://www.youtube.com/watch?v=sfK3eKrKqOI:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Zhn0M9rlw_k:
   title: '2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents'
   description: 'Explore two game-changing architectural paradigms transforming enterprise
@@ -715800,6 +716124,10 @@ https://www.youtube.com/watch?v=Zhn0M9rlw_k:
   technology: MLOps + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=TUyX5PzEPGA:
   title: 'The 2026 Infrastructure Fork: Managed Cloud AI vs Disaggregated K8s Serving'
   description: 'Architectural analysis of the major 2026 infrastructure fork: Managed
@@ -715909,6 +716237,10 @@ https://www.youtube.com/watch?v=TUyX5PzEPGA:
   technology: MLOps with AI
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=YbQP5WRSn_o:
   title: 'Enterprise AI Platforms: Resilient Distributed Training & GPU Orchestration'
   description: 'Deep-dive architectural explainer on moving from localized AI prototypes
@@ -716021,6 +716353,10 @@ https://www.youtube.com/watch?v=YbQP5WRSn_o:
   technology: MLOps + Kubernetes
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/gbXCFGCR1-Q:
   title: 'AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform'
   description: 'Deciding where your enterprise Kubernetes infrastructure lives: AKS
@@ -716115,6 +716451,10 @@ https://www.youtube.com/shorts/gbXCFGCR1-Q:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 60
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/jGvJ4tCzH90:
   title: 'SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes'
   description: 'Architectural comparison between SUSE Rancher and VMware Tanzu for
@@ -716196,6 +716536,10 @@ https://www.youtube.com/shorts/jGvJ4tCzH90:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 36
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/RyxKRdYWnuE:
   title: 'VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization
     [Short]'
@@ -716280,6 +716624,10 @@ https://www.youtube.com/shorts/RyxKRdYWnuE:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 32
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/R8JUMZPpXA8:
   title: 'How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard'
   description: 'Fast-paced architectural overview mapping the complete Azure container
@@ -716360,6 +716708,10 @@ https://www.youtube.com/shorts/R8JUMZPpXA8:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/NHeyQpW6i5s:
   title: 'AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps'
   description: 'Real-world FinOps breakdown comparing the cost of running a retail
@@ -716436,6 +716788,10 @@ https://www.youtube.com/shorts/NHeyQpW6i5s:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/27qa8ycKKqQ:
   title: 'Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions'
   description: 'The 5 essential evaluation criteria enterprise cloud architects must
@@ -716512,6 +716868,10 @@ https://www.youtube.com/shorts/27qa8ycKKqQ:
   technology: Azure Container Apps vs AKS
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 181
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/fiDX1UQEJGk:
   title: 'Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation'
   description: 'Architectural deep dive into network boundaries and VNet integration.
@@ -716586,6 +716946,10 @@ https://www.youtube.com/shorts/fiDX1UQEJGk:
   technology: Azure Container Apps / AKS
   category: Networking and Service Mesh
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 73
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/cFEVTanz10Q:
   title: 'Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum'
   description: 'Quick decision guide navigating the Azure container landscape: ACI,
@@ -716662,6 +717026,10 @@ https://www.youtube.com/shorts/cFEVTanz10Q:
   technology: Azure Containers (ACI, ACA, AKS)
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 23
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/rzSGdZlZXOg:
   title: 'Azure Containers Explained: Developer Velocity vs Infrastructure Governance'
   description: 'Unpacking the central tension in modern cloud infrastructure: how
@@ -716732,6 +717100,10 @@ https://www.youtube.com/shorts/rzSGdZlZXOg:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 77
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/OAS-Ptba1Ls:
   title: 'The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core
     [Short]'
@@ -716811,6 +717183,10 @@ https://www.youtube.com/shorts/OAS-Ptba1Ls:
   technology: Azure Kubernetes Service & Azure Container Apps
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/KHuhkhgc2Ck:
   title: 'How Azure Container Autoscaling Works: KEDA Queue Scaling vs Cluster Autoscaler'
   description: 'Explaining the mechanics of container autoscaling in Microsoft Azure.
@@ -716886,6 +717262,10 @@ https://www.youtube.com/shorts/KHuhkhgc2Ck:
   technology: Azure Container Apps / KEDA
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/u9TLuO1wNPw:
   title: 'Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction
     Walls'
@@ -716962,6 +717342,10 @@ https://www.youtube.com/shorts/u9TLuO1wNPw:
   technology: Azure Container Apps
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 26
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=AdKSA50W4P4:
   title: 'AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud'
   description: 'Deep-dive architectural explainer on navigating the complex enterprise
@@ -717091,6 +717475,10 @@ https://www.youtube.com/watch?v=AdKSA50W4P4:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 34
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=kSlp-I6WvqE:
   title: 'Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix'
   description: 'Architectural analysis of the core enterprise container dilemma: balancing
@@ -717217,6 +717605,10 @@ https://www.youtube.com/watch?v=kSlp-I6WvqE:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 31
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=gIBnUR1CHNY:
   title: 'Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide'
   description: 'Comprehensive engineering explainer mapping out the full Azure container
@@ -717337,6 +717729,10 @@ https://www.youtube.com/watch?v=gIBnUR1CHNY:
   technology: Azure Containers (AKS / ACA / ACI)
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 35
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLAs2nHm8nh2A:
   title: 'Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher'
   description: 'Strategic evaluation, architecture trade-offs, and multi-distribution
@@ -717506,6 +717902,10 @@ https://www.youtube.com/shorts/pPeNvrZUnV8:
   technology: MLOps + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 117
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/t_rzLVBe8CU:
   title: Navigating the Microsoft Foundry Upgrade | SDK & Project Migration
   description: "Navigating the Microsoft Foundry Upgrade: Essential developer and
@@ -717561,6 +717961,10 @@ https://www.youtube.com/shorts/t_rzLVBe8CU:
   technology: Azure AI Foundry + MLOps
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/JDlkNqJIy9Q:
   title: 'Microsoft Foundry Production Readiness: Evaluations, SLAs & Safety [Short]'
   description: "Microsoft Foundry Production Readiness: How to systematically evaluate,
@@ -717616,6 +718020,10 @@ https://www.youtube.com/shorts/JDlkNqJIy9Q:
   technology: Azure AI Foundry / MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/qW-sUej_8gA:
   title: 'The Great Microsoft Foundry Shift: Phased Enterprise AI Playbook'
   description: "The Great Microsoft Foundry Shift: A phased, battle-tested migration
@@ -717671,6 +718079,10 @@ https://www.youtube.com/shorts/qW-sUej_8gA:
   technology: MLOps with AI
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/i72ZvGizCEE:
   title: 'Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines'
   description: "Microsoft Foundry Enterprise Controls & Critical Deadlines: Network
@@ -717727,6 +718139,10 @@ https://www.youtube.com/shorts/i72ZvGizCEE:
   technology: Azure AI Foundry
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=dG74MjIVo1U:
   title: 'The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence'
   description: "The Great Foundry Shift (Part 1): Architectural Transformation & Hub
@@ -717792,6 +718208,10 @@ https://www.youtube.com/watch?v=dG74MjIVo1U:
   technology: MLOps + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=LOUDptSyJQI:
   title: 'Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition'
   description: "Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infrastructure
@@ -717854,6 +718274,10 @@ https://www.youtube.com/watch?v=LOUDptSyJQI:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 8
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=jlYcf5S5Wvw:
   title: 'Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos'
   description: "Arquitectura de Microsoft Foundry: Migración Empresarial y Control
@@ -717920,6 +718344,10 @@ https://www.youtube.com/watch?v=jlYcf5S5Wvw:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Y5g-xEnYMYw:
   title: 'Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción'
   description: "Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción.\n\nGuía
@@ -717983,6 +718411,10 @@ https://www.youtube.com/watch?v=Y5g-xEnYMYw:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 8
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=STC4L1w2cPg:
   title: 'Microsoft Foundry Deep Dive: Agent Service, Responses API & Observability'
   description: "Microsoft Foundry Deep Dive: Agent Service, Responses API & Observability.\n\nExplore
@@ -718046,6 +718478,10 @@ https://www.youtube.com/watch?v=STC4L1w2cPg:
   technology: Azure AI Foundry + AI Agents + Observability
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=CkFIcxzEnVw:
   title: 'The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance'
   description: "The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance.\n\nA
@@ -718111,6 +718547,10 @@ https://www.youtube.com/watch?v=CkFIcxzEnVw:
   technology: Azure AI Foundry + FinOps
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 26
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=0jIpmIPxCSs:
   title: 'Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide'
   description: "Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide.\n\nThe
@@ -718177,6 +718617,10 @@ https://www.youtube.com/watch?v=0jIpmIPxCSs:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 28
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLCvH88mzNLo8:
   title: 'Nubenetes Microsoft Foundry: Arquitectura y Migración Empresarial de IA'
   description: 'Guía arquitectónica completa y metodología de migración empresarial
@@ -718343,6 +718787,10 @@ https://www.youtube.com/watch?v=ZNMJVmmo6IA:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/rMlEo2dowJg:
   title: 'How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense
     [Short]'
@@ -718400,6 +718848,10 @@ https://www.youtube.com/shorts/rMlEo2dowJg:
   technology: Knative
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 17
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/odCadu7u5c4:
   title: 'How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]'
   description: "How to select the right Layer 1 workload autoscaler for microservices:
@@ -718456,6 +718908,10 @@ https://www.youtube.com/shorts/odCadu7u5c4:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 26
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/KbRcPBzgnk8:
   title: 'Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed
     [Short]'
@@ -718513,6 +718969,10 @@ https://www.youtube.com/shorts/KbRcPBzgnk8:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/VPu2Rmt2sBs:
   title: 'How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions
     [Short]'
@@ -718570,6 +719030,10 @@ https://www.youtube.com/shorts/VPu2Rmt2sBs:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 12
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/ILivqueOrS4:
   title: 'How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting
     [Short]'
@@ -718626,6 +719090,10 @@ https://www.youtube.com/shorts/ILivqueOrS4:
   technology: Kubernetes + MLOps
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 15
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=D_twmWLrBbI:
   title: 'Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation'
   description: "Deep dive comparison of Layer 2 infrastructure autoscalers in Kubernetes:
@@ -718690,6 +719158,10 @@ https://www.youtube.com/watch?v=D_twmWLrBbI:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 22
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=-cwXdqYqZgc:
   title: 'Production Guardrails for Kubernetes Autoscaling: Anti-Conflict Rules &
     FinOps'
@@ -718757,6 +719229,10 @@ https://www.youtube.com/watch?v=-cwXdqYqZgc:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=7TaMSrY2LME:
   title: 'Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter'
   description: "Comprehensive architectural guide and decision matrix covering the
@@ -718834,6 +719310,10 @@ https://www.youtube.com/watch?v=7TaMSrY2LME:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLF-sI1t2ehbs:
   title: 'Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide'
   description: 'Comprehensive architectural guide, decision matrix, and production
@@ -718941,6 +719421,10 @@ https://www.youtube.com/shorts/W-tQ_AWBfo0:
   technology: Observability + SRE + AI Agents
   category: Observability and Monitoring
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 56
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/cn_lMyaAWk4:
   title: 'The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features'
   description: "The top architectural innovations in Red Hat OpenShift 5: Kubernetes
@@ -718994,6 +719478,10 @@ https://www.youtube.com/shorts/cn_lMyaAWk4:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 117
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/ioMFzCbMfz8:
   title: 'How OpenShift 5 Modernizes Cloud Native Development: Dev Spaces & Tooling'
   description: "How Red Hat OpenShift 5 elevates the developer experience with Kubernetes
@@ -719043,6 +719531,10 @@ https://www.youtube.com/shorts/ioMFzCbMfz8:
   technology: OpenShift
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 68
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/sYAEKwUDqJY:
   title: 'How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]'
   description: "How Red Hat OpenShift 5 eliminates major version upgrade friction
@@ -719095,6 +719587,10 @@ https://www.youtube.com/shorts/sYAEKwUDqJY:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 94
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Xk6zkGfV34s:
   title: 'How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation
     [Short]'
@@ -719148,6 +719644,10 @@ https://www.youtube.com/shorts/Xk6zkGfV34s:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 67
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/N3u6VpDj6Bw:
   title: How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups
     [Short]
@@ -719199,6 +719699,10 @@ https://www.youtube.com/shorts/N3u6VpDj6Bw:
   technology: OpenShift Virtualization
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 30
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/-YbJ4TgLUg4:
   title: Three OpenShift 5 Breaking Changes to Address Before Upgrading
   description: "The three critical architectural breaking changes and API removals
@@ -719248,6 +719752,10 @@ https://www.youtube.com/shorts/-YbJ4TgLUg4:
   technology: OpenShift / Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 83
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/u07rBU5fYTE:
   title: 'How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance'
   description: "How Red Hat OpenShift 5 delivers sovereign cloud resilience with zero-trust
@@ -719298,6 +719806,10 @@ https://www.youtube.com/shorts/u07rBU5fYTE:
   technology: Red Hat OpenShift
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 76
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/MX505_pRGD0:
   title: How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]
   description: "How Confidential Containers (CoCo) in OpenShift 5 protect intellectual
@@ -719350,6 +719862,10 @@ https://www.youtube.com/shorts/MX505_pRGD0:
   technology: Confidential Containers (CoCo) + OpenShift
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 57
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/-1xhWXGE82w:
   title: 'How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust
     [Short]'
@@ -719403,6 +719919,10 @@ https://www.youtube.com/shorts/-1xhWXGE82w:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 70
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/H4U7khZdAoI:
   title: How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]
   description: "How Red Hat O-Cloud Manager on OpenShift 5 orchestrates carrier-grade
@@ -719454,6 +719974,10 @@ https://www.youtube.com/shorts/H4U7khZdAoI:
   technology: OpenShift & Telco Edge
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 24
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=4-oLXvCaZiM:
   title: 'Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades
     & Virt 5'
@@ -719515,6 +720039,10 @@ https://www.youtube.com/watch?v=4-oLXvCaZiM:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 30
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=1bs9TiAjWO8:
   title: 'Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization'
   description: "Comprehensive architectural guide and technical overview of Red Hat
@@ -719582,6 +720110,10 @@ https://www.youtube.com/watch?v=1bs9TiAjWO8:
   technology: Kubernetes + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 161
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLXDBfnEd7RX8:
   title: '⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide'
   description: 'Comprehensive architectural guide, technical deep dives, and production
@@ -719701,6 +720233,10 @@ https://www.youtube.com/shorts/BHxPC2TanRk:
   technology: AI Agents + Cloud Native
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/JOX1-fBvoJ0:
   title: 'How GraphRAG Fixes Vector RAG Blind Spots: Multi-Hop Reasoning & Accuracy
     [Short]'
@@ -719759,6 +720295,10 @@ https://www.youtube.com/shorts/JOX1-fBvoJ0:
   technology: GraphRAG + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 6
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/ksF7JeaUqrM:
   title: 'Why GraphRAG Will Not Replace Standard RAG: The 5x Compute Reality Check
     [Short]'
@@ -719815,6 +720355,10 @@ https://www.youtube.com/shorts/ksF7JeaUqrM:
   technology: MLOps with AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 15
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/r0jvhSmO-dY:
   title: 'How Graphify Compresses Codebases for AI: 71x Token Reduction with ASTs
     [Short]'
@@ -719871,6 +720415,10 @@ https://www.youtube.com/shorts/r0jvhSmO-dY:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/svU_V0URvIc:
   title: 'How AI Swarms Coordinate With Dual Graphs: Commit DAGs vs Knowledge Graphs'
   description: "How massive multi-agent swarms coordinate without chaos by strictly
@@ -719926,6 +720474,10 @@ https://www.youtube.com/shorts/svU_V0URvIc:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/88YDYS56Hbg:
   title: 'How Karpathy''s AI Never Forgets: Compiling Knowledge into Persistent Graphs'
   description: "How Andrej Karpathy's compiled knowledge thesis solves AI amnesia:
@@ -719980,6 +720532,10 @@ https://www.youtube.com/shorts/88YDYS56Hbg:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 48
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=5J484Se-Nso:
   title: 'From Prompts to Graph Swarms: Andrej Karpathy''s AI Graph Architecture Masterclass'
   description: "Comprehensive architectural guide and technical masterclass exploring
@@ -720053,6 +720609,10 @@ https://www.youtube.com/watch?v=5J484Se-Nso:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 53
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLE9XanQNEMZs:
   title: 'Andrej Karpathy: AI Graph Architecture, GraphRAG & Swarms Guide'
   description: 'Comprehensive architectural guide, technical deep dives, and production
@@ -720368,6 +720928,10 @@ https://www.youtube.com/shorts/-0n4ZfMxLQM:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 31
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/GE7NTMJdd20:
   title: How SkillEvaluator Detects Overlapping & Conflicting Agent Instructions [Short]
   description: "Bloat and overlapping rules across `SKILL.md` files confuse coding
@@ -720418,6 +720982,10 @@ https://www.youtube.com/shorts/GE7NTMJdd20:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 21
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/utYcuHPT1YY:
   title: How SkillEvaluator Tier 1 Secures AI Agents (SkillSpector & PII) [Short]
   description: "Before running an agent skill in production, Tier 1 (`skillevaluator
@@ -720467,6 +721035,10 @@ https://www.youtube.com/shorts/utYcuHPT1YY:
   technology: DevOps + AI Agents
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 34
+  yt_likes: 2
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/JDqpQOK6zjc:
   title: 'How NVIDIA Evaluates AI Agent Skills: Tier 1-3 Pipeline Explained [Short]'
   description: "How do you prove an AI agent skill (`SKILL.md` + scripts/references)
@@ -720518,6 +721090,10 @@ https://www.youtube.com/shorts/JDqpQOK6zjc:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=DVWkJ-5Z_zY:
   title: 'NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security
     Guide'
@@ -720590,6 +721166,10 @@ https://www.youtube.com/watch?v=DVWkJ-5Z_zY:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 44
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Tvz-CxJr9nM:
   title: 'Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema'
   description: "Radiografía estratégica de la evolución de la Inteligencia Artificial
@@ -720653,6 +721233,10 @@ https://www.youtube.com/watch?v=Tvz-CxJr9nM:
   technology: MLOps + AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=ykrlQKFAhgI:
   title: 'La Corrección Clínica en IA Médica: Estrategia e Imagen en España'
   description: "Análisis estratégico sobre la corrección clínica en la inteligencia
@@ -720717,6 +721301,10 @@ https://www.youtube.com/watch?v=ykrlQKFAhgI:
   technology: MLOps + AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/AOkBV18m_NQ:
   title: How Methinks AI Spots Strokes Without Contrast Dye [Short]
   description: "In acute stroke emergencies, waiting for contrast-enhanced imaging
@@ -720766,6 +721354,10 @@ https://www.youtube.com/shorts/AOkBV18m_NQ:
   technology: MLOps + AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/M1qtKgk9YH4:
   title: How AI Triages Skin Diseases & Dermatology Lesions [Short]
   description: "How clinical computer vision helps physicians prioritize dermatology
@@ -720814,6 +721406,10 @@ https://www.youtube.com/shorts/M1qtKgk9YH4:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/SgdTSjNe5gk:
   title: Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks
   description: "What turns a deployed hospital AI model into an \"algorithm zombie\"?
@@ -720863,6 +721459,10 @@ https://www.youtube.com/shorts/SgdTSjNe5gk:
   technology: MLOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/6QFZI9L1nUw:
   title: How AI Extracts Quantitative Imaging Biomarkers (Quibim)
   description: "Medical scans contain far more biological signal than the human eye
@@ -720912,6 +721512,10 @@ https://www.youtube.com/shorts/6QFZI9L1nUw:
   technology: MLOps + AI
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/dM2eBP3tSnw:
   title: How Incepto Gateway Unifies Medical Imaging AI in Hospitals [Short]
   description: "Hospital radiology departments cannot maintain dozens of disconnected
@@ -720961,6 +721565,10 @@ https://www.youtube.com/shorts/dM2eBP3tSnw:
   technology: MLOps + Enterprise AI Orchestration
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 30
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=eZaHPMBREWg:
   title: 'Strategic Analysis AI 2026: European Medical Imaging Ecosystem & Platforms'
   description: "Strategic ecosystem analysis mapping the core layers of Medical Imaging
@@ -721022,6 +721630,10 @@ https://www.youtube.com/watch?v=eZaHPMBREWg:
   technology: Medical Imaging AI + MLOps
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=5C7q6zeMq1w:
   title: '2026 Medical AI Correction: Clinical Imaging Market & Strategy Deep Dive'
   description: "In-depth strategic analysis of the 2026 correction in medical imaging
@@ -721085,6 +721697,10 @@ https://www.youtube.com/watch?v=5C7q6zeMq1w:
   technology: MLOps + AI Governance
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/SO6i_-fUero:
   title: 'How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption
     [Short]'
@@ -721142,6 +721758,10 @@ https://www.youtube.com/shorts/SO6i_-fUero:
   technology: Kubernetes, SPIFFE/SPIRE, TPM
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 21
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLZOsodxc3GIM:
   title: 'Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide'
   description: End-to-end engineering walkthrough and survival guide for Amazon's
@@ -721246,6 +721866,10 @@ https://www.youtube.com/shorts/VUzdShlAC1I:
   technology: AWS Emulator
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 27
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/DG0yCOvNWSQ:
   title: Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]
   description: "Compiling `aws/aws-emulator` from source demands 100+ GB of free disk
@@ -721296,6 +721920,10 @@ https://www.youtube.com/shorts/DG0yCOvNWSQ:
   technology: DevOps
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 28
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/j8Y2YjNH_Hg:
   title: How AWS Emulator Proves Its Accuracy (Fidelity & Issue Logs) [Short]
   description: "How trustworthy is an AI-built AWS clone? Amazon publishes automated
@@ -721344,6 +721972,10 @@ https://www.youtube.com/shorts/j8Y2YjNH_Hg:
   technology: DevOps + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/DAH5vQMVQDI:
   title: How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]
   description: "Skip sockets, localhost ports, and self-signed TLS certs: the `aws-emulator-embedded`
@@ -721393,6 +722025,10 @@ https://www.youtube.com/shorts/DAH5vQMVQDI:
   technology: Rust
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/cAxPdJSab6A:
   title: How AI Agents Set Up AWS Emulator (Agent Toolkit Skill) [Short]
   description: "Give Claude Code, Kiro, or Cursor an instant offline AWS sandbox:
@@ -721441,6 +722077,10 @@ https://www.youtube.com/shorts/cAxPdJSab6A:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 32
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/g-D2sB1gXS8:
   title: How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]
   description: "Keep GitHub Actions, GitLab CI, and integration suites clean and fast:
@@ -721488,6 +722128,10 @@ https://www.youtube.com/shorts/g-D2sB1gXS8:
   technology: CI/CD + Infrastructure as Code
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 21
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/WqL87cECloU:
   title: Validating Terraform with AWS Emulator (Endpoints & Limits) [Short]
   description: "Want fast Terraform validation without risking real AWS bills? Wire
@@ -721539,6 +722183,10 @@ https://www.youtube.com/shorts/WqL87cECloU:
   technology: IaC + Terraform
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/2MNcmkj9PMk:
   title: How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]
   description: "How does `aws/aws-emulator` simulate 436 AWS services in milliseconds?
@@ -721589,6 +722237,10 @@ https://www.youtube.com/shorts/2MNcmkj9PMk:
   technology: AWS / Rust / Cloud Emulation
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 89
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Uzosrqiq4I8:
   title: How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)
   description: "Point any AWS CLI command or SDK at your local AWS Emulator (`https://127.0.0.1:9297`)
@@ -721637,6 +722289,10 @@ https://www.youtube.com/shorts/Uzosrqiq4I8:
   technology: AWS CLI
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/u9rUEuuzXMI:
   title: How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]
   description: "Spin up Amazon's official AWS Emulator locally in seconds without
@@ -721686,6 +722342,10 @@ https://www.youtube.com/shorts/u9rUEuuzXMI:
   technology: DevOps
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 69
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=e15CNmR8oY0:
   title: 'AWS Emulator: Inside Amazon''s AI-Built Local AWS Cloud Clone'
   description: "Deep architectural breakdown of `aws/aws-emulator`, Amazon's CC0-1.0
@@ -721752,6 +722412,10 @@ https://www.youtube.com/watch?v=e15CNmR8oY0:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 23
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=wJeUCakwZO0:
   title: 'Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs'
   description: "Practical survival guide for running Amazon's open-source AWS Emulator
@@ -721818,6 +722482,10 @@ https://www.youtube.com/watch?v=wJeUCakwZO0:
   technology: IaC + Terraform + AI Agents
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 63
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLC-ZWbf-4aBg:
   title: 'Nubenetes Azure Naming Tool v5: CAF Governance, Terraform & Bicep'
   description: Complete governance walkthrough, .NET 10 architectural teardown, and
@@ -721920,6 +722588,10 @@ https://www.youtube.com/shorts/keltNNs66Zk:
   technology: Azure Naming Tool
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/23IcESr73UI:
   title: How Bicep Deploys the Azure Naming Tool [Short]
   description: "Deploy Azure Naming Tool cleanly onto Azure App Service using its
@@ -721968,6 +722640,10 @@ https://www.youtube.com/shorts/23IcESr73UI:
   technology: Bicep
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 28
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Eym7PPULwCQ:
   title: How Terraform Automates Azure Naming [Short]
   description: "Skip brittle local string concatenation in HCL: use Terraform's data
@@ -722016,6 +722692,10 @@ https://www.youtube.com/shorts/Eym7PPULwCQ:
   technology: IaC + Terraform
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 41
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/81NwX6YGoJg:
   title: How Azure Naming Tool Automates IaC Compliance [Short]
   description: "Wire naming governance directly into your CI/CD pipelines: have GitHub
@@ -722063,6 +722743,10 @@ https://www.youtube.com/shorts/81NwX6YGoJg:
   technology: IaC
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/uBH7GzQplok:
   title: How the Azure Naming Tool Automates Governance [Short]
   description: "Replace manual spreadsheets with API-driven governance: Azure Naming
@@ -722110,6 +722794,10 @@ https://www.youtube.com/shorts/uBH7GzQplok:
   technology: Azure Governance + Infrastructure as Code
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 17
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/YMzMpjE_li4:
   title: How to Enforce Azure Naming Compliance
   description: "Stop non-compliant resource names before deployment: lock configuration
@@ -722157,6 +722845,10 @@ https://www.youtube.com/shorts/YMzMpjE_li4:
   technology: Azure Naming Tool
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 52
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/jzIrxX-73nc:
   title: How the Azure Naming Tool Validates Resources
   description: "Before generating a name, Azure Naming Tool v5 checks length and character
@@ -722206,6 +722898,10 @@ https://www.youtube.com/shorts/jzIrxX-73nc:
   technology: Azure Naming Tool / Azure Resource Graph
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/gTggR2USsEs:
   title: How the Azure Naming Tool Enforces Cloud Standards [Short]
   description: "Turn Microsoft Cloud Adoption Framework (CAF) naming conventions into
@@ -722254,6 +722950,10 @@ https://www.youtube.com/shorts/gTggR2USsEs:
   technology: Azure CAF / Governance
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=jkxueb9fcRE:
   title: 'Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep'
   description: "Operationalizing Azure Naming Tool v5 across production CI/CD pipelines
@@ -722315,6 +723015,10 @@ https://www.youtube.com/watch?v=jkxueb9fcRE:
   technology: Terraform + Bicep + Azure Resource Manager
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=SQ7e-AyqsSA:
   title: 'Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage'
   description: "Architectural teardown of Azure Naming Tool v5 (ADR-001 through ADR-003):
@@ -722377,6 +723081,10 @@ https://www.youtube.com/watch?v=SQ7e-AyqsSA:
   technology: Azure Architecture & Cloud Governance
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=yRBGAES2Jb8:
   title: 'Azure Naming Tool v5: Cloud Adoption Framework Naming Governance'
   description: "Complete governance walkthrough of Microsoft's open-source Azure Naming
@@ -722438,6 +723146,10 @@ https://www.youtube.com/watch?v=yRBGAES2Jb8:
   technology: Azure CAF & IaC
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 8
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLLNGug_lQ4z8:
   title: 'Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry
     & SRE Guide'
@@ -722543,6 +723255,10 @@ https://www.youtube.com/shorts/sWWfqvnXsCE:
   technology: Kafka, Pulsar, RabbitMQ, NATS
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 23
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/DTnPk1CgSO8:
   title: How Kafka Partitions Fail on Kubernetes (URP & MinISR)
   description: "Tracing the JMX failure cascade during uncoordinated Kubernetes node
@@ -722590,6 +723306,10 @@ https://www.youtube.com/shorts/DTnPk1CgSO8:
   technology: Kafka on Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 37
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/qK-LHFBmadE:
   title: How Kafka Consumers Survive Data Center Disasters (MM2) [Short]
   description: "Why standby Kafka clusters have different internal offsets—and how
@@ -722638,6 +723358,10 @@ https://www.youtube.com/shorts/qK-LHFBmadE:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 16
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Rb0NCefXOk0:
   title: How Kafka Schema Registry Prevents Pipeline Crashes
   description: "How Kafka Schema Registry pairs a compact 4-byte schema ID with strict
@@ -722686,6 +723410,10 @@ https://www.youtube.com/shorts/Rb0NCefXOk0:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/tzKK4hHuQms:
   title: How Kafka Decouples Compute & Storage (Tiered to Diskless)
   description: "From Tiered Storage offloading cold segments to S3, to Diskless Kafka
@@ -722731,6 +723459,10 @@ https://www.youtube.com/shorts/tzKK4hHuQms:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Off52robJwE:
   title: How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]
   description: "How Apache Kafka 4.0 eliminates stop-the-world consumer rebalances
@@ -722777,6 +723509,10 @@ https://www.youtube.com/shorts/Off52robJwE:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 16
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/BZvGKb855cs:
   title: How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]
   description: "Why colocating Kafka 4.0 KRaft controllers with high-churn data brokers
@@ -722824,6 +723560,10 @@ https://www.youtube.com/shorts/BZvGKb855cs:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 48
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=YP5R5RkED_Y:
   title: 'Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS'
   description: "Objective SRE comparison of modern event streaming and messaging brokers
@@ -722891,6 +723631,10 @@ https://www.youtube.com/watch?v=YP5R5RkED_Y:
   technology: Kafka & Distributed Event Brokers
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=uwMZIxgAEZI:
   title: 'Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation'
   description: "Production SRE operations manual for running stateful Apache Kafka
@@ -722955,6 +723699,10 @@ https://www.youtube.com/watch?v=uwMZIxgAEZI:
   technology: Apache Kafka / Kubernetes
   category: Observability and Monitoring
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Y4ctPuDIXhY:
   title: 'Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks'
   description: "Enterprise blueprint for multi-region Apache Kafka disaster recovery,
@@ -723020,6 +723768,10 @@ https://www.youtube.com/watch?v=Y4ctPuDIXhY:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 38
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=UsaRlPU_Hg8:
   title: 'Kafka Schema Registries: Wire Format, Compatibility & CDC Data Contracts'
   description: "How Schema Registries turn informal agreements between database admins
@@ -723084,6 +723836,10 @@ https://www.youtube.com/watch?v=UsaRlPU_Hg8:
   technology: Apache Kafka + AI Agents
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 6
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=gOcDUB-jiLI:
   title: 'Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)'
   description: "Tracing Apache Kafka's storage evolution from tightly coupled local
@@ -723149,6 +723905,10 @@ https://www.youtube.com/watch?v=gOcDUB-jiLI:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=JDLt0Vt83Ec:
   title: 'Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups'
   description: "Architectural breakdown of Apache Kafka 4.0+ consumer and queueing
@@ -723214,6 +723974,10 @@ https://www.youtube.com/watch?v=JDLt0Vt83Ec:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=hacr-JaxbZk:
   title: 'Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2
     Ops'
@@ -723279,6 +724043,10 @@ https://www.youtube.com/watch?v=hacr-JaxbZk:
   technology: Apache Kafka
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 15
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLc06IRjYpC80:
   title: 'Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release
     Guide'
@@ -723664,6 +724432,10 @@ https://www.youtube.com/shorts/BZq7h1Xnomg:
   technology: DevOps / Supply Chain Security
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Lxc_rzsuhm8:
   title: How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]
   description: "How NVKR pairs catalog-pinned Syft offline scanning across Go binaries,
@@ -723710,6 +724482,10 @@ https://www.youtube.com/shorts/Lxc_rzsuhm8:
   technology: Supply Chain Security (Sigstore & Syft)
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 12
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Ob40Zpmhtkc:
   title: How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]
   description: "How NVKR enforces explicit root and transitive dependency selection
@@ -723758,6 +724534,10 @@ https://www.youtube.com/shorts/Ob40Zpmhtkc:
   technology: Kubernetes
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/j5AsTMy5e3w:
   title: How NVKR Builds NVIDIA Infrastructure (NVKE & AICR) [Short]
   description: "Inside NVIDIA Kubernetes Recipes (NVKR): turning declarative Definitions,
@@ -723803,6 +724583,10 @@ https://www.youtube.com/shorts/j5AsTMy5e3w:
   technology: MLOps + Kubernetes
   category: Infrastructure as Code
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/fO9NgQ2wwJA:
   title: How NVKR Verifies Software Releases (Cosign & Policies) [Short]
   description: "Why pulling a digest only checks bytes, not trust—and how bin/nvkr
@@ -723851,6 +724635,10 @@ https://www.youtube.com/shorts/fO9NgQ2wwJA:
   technology: Cosign / Sigstore / Supply Chain Security
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=DVzzQofoHLc:
   title: 'Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases'
   description: "Complete architectural walkthrough of NVIDIA Kubernetes Recipes (NVKR,
@@ -723917,6 +724705,10 @@ https://www.youtube.com/watch?v=DVzzQofoHLc:
   technology: Kubernetes + DevSecOps
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 35
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/5uwev9LOrLg:
   title: How Zero-Trust Architecture Secures AI Agents [Short]
   description: "Applying Zero-Trust architecture to AI SRE agents: non-ambient identities,
@@ -723964,6 +724756,10 @@ https://www.youtube.com/shorts/5uwev9LOrLg:
   technology: SRE + AI Agents
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/JTfFp2lSX18:
   title: How Ghostjacking Hijacks AI Agents [Short]
   description: "A rapid look at Ghostjacking: weaponizing trusted observability platforms
@@ -724009,6 +724805,10 @@ https://www.youtube.com/shorts/JTfFp2lSX18:
   technology: SRE + AI Agents
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/kCNIkzkU7o8:
   title: How Poisoned Logs Hijack AI SRE Agents [Short]
   description: "How untrusted attacker payloads written into system and WAF logs trick
@@ -724054,6 +724854,10 @@ https://www.youtube.com/shorts/kCNIkzkU7o8:
   technology: SRE + AI Agents
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/vnkpRyowc5o:
   title: Why AI Agents Fail at Cloud Operations
   description: "The real failure modes behind brittle AI ops agents—noisy telemetry
@@ -724100,6 +724904,10 @@ https://www.youtube.com/shorts/vnkpRyowc5o:
   technology: SRE + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/i21cn3cukuI:
   title: How AI Safely Troubleshoots Kubernetes Clusters
   description: "How read-only diagnostic MCP tools, least-privilege Kubernetes RBAC,
@@ -724145,6 +724953,10 @@ https://www.youtube.com/shorts/i21cn3cukuI:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/bLKDTC7jGZs:
   title: How MCP Transports Connect AI to Infrastructure [Short]
   description: "Understanding MCP transport mechanisms—local stdio vs remote HTTP
@@ -724189,6 +725001,10 @@ https://www.youtube.com/shorts/bLKDTC7jGZs:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/KXiYCrOPHNU:
   title: How MCP Eliminates AI-to-API Glue Code [Short]
   description: "How the Model Context Protocol (MCP) replaces brittle custom API integrations
@@ -724233,6 +725049,10 @@ https://www.youtube.com/shorts/KXiYCrOPHNU:
   technology: DevOps + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 22
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/JQhHBY2uglw:
   title: How AI SRE Agents Learn From Outages [Short]
   description: "How AI SRE architectures turn historical postmortems and incident
@@ -724278,6 +725098,10 @@ https://www.youtube.com/shorts/JQhHBY2uglw:
   technology: SRE + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 35
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/TdarSrQwDmE:
   title: How Agentic AI Self-Heals Cloud Pipelines [Short]
   description: "How agentic AI workflows execute closed-loop remediation across cloud
@@ -724324,6 +725148,10 @@ https://www.youtube.com/shorts/TdarSrQwDmE:
   technology: SRE + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 28
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://github.com/nubenetes/finops-agentic-ai-architectures:
   title: FinOps for Agentic-AI Architectures on Azure
   description: Vendor-neutral FinOps engineering study, decision framework, and reproducible
@@ -724501,6 +725329,10 @@ https://www.youtube.com/watch?v=wbG4ZO3BF_U:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 14
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=0SH6H5phFP4:
   title: 'Azure Agentic AI Architectures Compared: Functions, Foundry, AKS & ACA Crossover
     (7:23)'
@@ -724556,6 +725388,10 @@ https://www.youtube.com/watch?v=0SH6H5phFP4:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=10-s91vgbQs:
   title: 'FinOps for Agentic AI: Cost Equations, Model Routing, Caching & PTU Break-Even
     (7:10)'
@@ -724611,6 +725447,10 @@ https://www.youtube.com/watch?v=10-s91vgbQs:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=cKmt7jhtCAo:
   title: 'SaaS vs Build on Azure: Agentic AI Break-Even, Multi-Agent TCO & ROI Model
     (9:05)'
@@ -724666,6 +725506,10 @@ https://www.youtube.com/watch?v=cKmt7jhtCAo:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=i5UzI-FrFfU:
   title: 'Agentic AI FinOps Operations: DEV/PRE/PRO Parity, EU/US Regions & Anti-Patterns
     (7:40)'
@@ -724720,6 +725564,10 @@ https://www.youtube.com/watch?v=i5UzI-FrFfU:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Dsv6AclJKik:
   title: Choosing the Most Cost-Effective Azure AI Architecture for Your Enterprise
     [Short] (1:28)
@@ -724772,6 +725620,10 @@ https://www.youtube.com/shorts/Dsv6AclJKik:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 12
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/vAat9zOBBzI:
   title: How to Stop Overpaying for Azure AI Agents (Pilot Paradox) [Short] (1:28)
   description: Why 97.1%–99.3% of a regulated 1,000-query pilot is fixed infrastructure
@@ -724823,6 +725675,10 @@ https://www.youtube.com/shorts/vAat9zOBBzI:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 34
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/8Lq9pNc7J7g:
   title: Why Enterprise AI Architecture Scales by Agents, Not Volume [Short] (1:25)
   description: Why the Serverless (A) to Microsoft Foundry (B) TCO crossover happens
@@ -724873,6 +725729,10 @@ https://www.youtube.com/shorts/8Lq9pNc7J7g:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Enu5sqiYstc:
   title: How Break-Even Analysis Dictates Your Enterprise AI Strategy [Short] (1:18)
   description: How unit-efficiency, architecture crossover, and ROI/SaaS break-even
@@ -724923,6 +725783,10 @@ https://www.youtube.com/shorts/Enu5sqiYstc:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/g7LOltuhtx0:
   title: 'FinOps for AI: The Kubernetes (AKS) Tipping Point on Azure [Short] (1:14)'
   description: Pinpointing when AKS Automatic (C) beats Microsoft Foundry (B) on cloud
@@ -724973,6 +725837,10 @@ https://www.youtube.com/shorts/g7LOltuhtx0:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/iCGUTVuWwgY:
   title: How Model Routing & Semantic Caching Slash Agentic AI Costs [Short] (1:26)
   description: Why optimizing token spend cuts 45–65% of AI bills once monthly volume
@@ -725024,6 +725892,10 @@ https://www.youtube.com/shorts/iCGUTVuWwgY:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 17
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/k8yBySfHSfE:
   title: How Decoupled Agentic AI Architecture Absorbs Traffic Spikes [Short] (1:11)
   description: Separating Front Door WAF and serverless deterministic barriers via
@@ -725074,6 +725946,10 @@ https://www.youtube.com/shorts/k8yBySfHSfE:
   technology: Agentic AI FinOps & Azure Architectures
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles:
   title: 'Kubernetes v1.37: Pod Certificates and Cluster Trust Bundles'
   description: Kubernetes brings a wealth of features that make it easy to run your
@@ -744607,6 +745483,10 @@ https://www.youtube.com/watch?v=hWe-j78vNpc:
   video_order: 29
   category: AI and Future Operations
   technology: AI Agents and Multi-Repo Workflows
+  yt_views: 369314
+  yt_likes: 5333
+  yt_comments: 291
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://memorylimit.dev/kubernetes:
   title: 'memorylimit.dev: Kubernetes memory requests and limits calculator'
   description: ''
@@ -744717,6 +745597,10 @@ https://www.youtube.com/shorts/Nha_7ErdGTI:
   technology: CSS / Web Platform
   category: Fundamentals and Documentaries
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/EdvpdCUaxqc:
   title: How WebAuthn Passkeys Kill Passwords [Short]
   description: "Replace brittle passwords with phishing-resistant WebAuthn Passkeys
@@ -744763,6 +745647,10 @@ https://www.youtube.com/shorts/EdvpdCUaxqc:
   technology: WebAuthn / Passkeys
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/3pwzlfejHNw:
   title: How Browsers Run Local AI (Built-in AI & WebGPU) [Short]
   description: "Explore how modern browsers run local AI inference directly on-device
@@ -744810,6 +745698,10 @@ https://www.youtube.com/shorts/3pwzlfejHNw:
   technology: Built-in AI & WebGPU
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 10
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/KTCzZvJ5U04:
   title: How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]
   description: "Improve Interaction to Next Paint (INP) and keep the browser main
@@ -744855,6 +745747,10 @@ https://www.youtube.com/shorts/KTCzZvJ5U04:
   technology: Web Performance (scheduler.yield)
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/H2kXnDoDWCs:
   title: How Modern Web Guidance Fixes AI Code [Short]
   description: "How GoogleChrome/modern-web-guidance prevents AI coding agents from
@@ -744901,6 +745797,10 @@ https://www.youtube.com/shorts/H2kXnDoDWCs:
   technology: Web Standards + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/BsJ73d8GXlc:
   title: How MCP Connects AI to OpenShift [Short]
   description: "See how Model Context Protocol (MCP) connects AI agents and assistants
@@ -744947,6 +745847,10 @@ https://www.youtube.com/shorts/BsJ73d8GXlc:
   technology: Kubernetes + AI Agents
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 15
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/p_LnIoUPDiI:
   title: How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]
   description: "How Isovalent eBPF / Cilium secures network traffic, enforces zero-trust
@@ -744995,6 +745899,10 @@ https://www.youtube.com/shorts/p_LnIoUPDiI:
   technology: Kubernetes / Cilium (eBPF)
   category: Networking and Service Mesh
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 6
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/oc8u0axlLUU:
   title: Why Choose Azure Container Apps vs ARO & AKS [Short]
   description: "When to choose serverless Azure Container Apps (ACA) over Azure Red
@@ -745041,6 +745949,10 @@ https://www.youtube.com/shorts/oc8u0axlLUU:
   technology: Azure Container Apps, Kubernetes, Azure Red Hat OpenShift
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 11
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/hhxW4azWSRY:
   title: The Real Differences Between ARO and AKS [Short]
   description: "Key architectural and operational differences between Azure Red Hat
@@ -745086,6 +745998,10 @@ https://www.youtube.com/shorts/hhxW4azWSRY:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 42
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/y-AilodlV0U:
   title: How ARO HCP Isolates and Secures Workloads [Short]
   description: "Learn how Azure Red Hat OpenShift (ARO) with Hosted Control Planes
@@ -745132,6 +746048,10 @@ https://www.youtube.com/shorts/y-AilodlV0U:
   technology: Azure Red Hat OpenShift
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 19
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/88YYYSQ4pLo:
   title: How Hosted Control Planes Slash ARO Costs [Short]
   description: "See how Hosted Control Planes (HCP) eliminate dedicated master node
@@ -745178,6 +746098,10 @@ https://www.youtube.com/shorts/88YYYSQ4pLo:
   technology: Azure Red Hat OpenShift
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/ctuygjjVHkM:
   title: Why Hosted Control Planes Change OpenShift on Azure [Short]
   description: "Why Hosted Control Planes (HCP) on Azure Red Hat OpenShift (ARO) fundamentally
@@ -745225,6 +746149,10 @@ https://www.youtube.com/shorts/ctuygjjVHkM:
   technology: Azure Red Hat OpenShift / Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 21
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=pJ2njiTF5xA:
   title: 'Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes
     Strategy'
@@ -745274,6 +746202,10 @@ https://www.youtube.com/watch?v=pJ2njiTF5xA:
   technology: Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 15
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=YMkrUNCirwM:
   title: 'ARO Hosted Control Planes: Security, Governance & Compliance'
   description: "Security and governance deep dive for Azure Red Hat OpenShift (ARO)
@@ -745322,6 +746254,10 @@ https://www.youtube.com/watch?v=YMkrUNCirwM:
   technology: Azure Red Hat OpenShift (ARO) / Kubernetes
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=PlwC6Iwo-BU:
   title: 'ARO Hosted Control Planes: Deployment, Scaling & Operations'
   description: "Operational guide to deploying, scaling, and managing Azure Red Hat
@@ -745368,6 +746304,10 @@ https://www.youtube.com/watch?v=PlwC6Iwo-BU:
   technology: Azure Red Hat OpenShift (ARO) / Kubernetes
   category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 9
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/scanner-environment/general-requirements:
   title: Ant - SonarScanner for Ant
   description: ''
@@ -763511,6 +764451,10 @@ https://www.youtube.com/watch?v=_4cAgqw9BNk:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=tg8ckKTRZ90:
   title: Securing Foundry Agents (6:07)
   description: 'Enterprise security architecture for Microsoft Foundry Hosted Agents
@@ -763562,6 +764506,10 @@ https://www.youtube.com/watch?v=tg8ckKTRZ90:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=HOj810y8g9g:
   title: AI Agent Economics (8:21)
   description: FinOps and TCO analysis comparing Microsoft-managed Foundry Hosted
@@ -763612,6 +764560,10 @@ https://www.youtube.com/watch?v=HOj810y8g9g:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=rwwDHH6CB2I:
   title: 'Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)'
   description: Extending Microsoft Foundry and AKS across hybrid infrastructure using
@@ -763661,6 +764613,10 @@ https://www.youtube.com/watch?v=rwwDHH6CB2I:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/h-lcP1eb_Zg:
   title: Choosing Your Foundry Agent Communication Protocol [Short] (1:16)
   description: Comparing Responses API, Model Context Protocol (MCP), and Agent-to-Agent
@@ -763709,6 +764665,10 @@ https://www.youtube.com/shorts/h-lcP1eb_Zg:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 8
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/7w9pz9dwMew:
   title: How Foundry Agents Run on Private AKS [Short] (1:00)
   description: Running Microsoft Foundry Hosted Agents inside private VNet-isolated
@@ -763757,6 +764717,10 @@ https://www.youtube.com/shorts/7w9pz9dwMew:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/1aSBN9fFHNg:
   title: Foundry on AKS Division of Roles [Short] (1:07)
   description: Shared responsibility model between Microsoft Foundry and Customer
@@ -763805,6 +764769,10 @@ https://www.youtube.com/shorts/1aSBN9fFHNg:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 20
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/MO4MDktKsXI:
   title: How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)
   description: Using Memory Snapshots in Microsoft Foundry Hosted Agents on AKS to
@@ -763852,6 +764820,10 @@ https://www.youtube.com/shorts/MO4MDktKsXI:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 13
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/Tt26ToufqpY:
   title: How Foundry Sandboxes AI Agents [Short] (1:11)
   description: 'VM-level pod sandboxing for Microsoft Foundry Hosted Agents on AKS:
@@ -763899,6 +764871,10 @@ https://www.youtube.com/shorts/Tt26ToufqpY:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 39
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/shorts/sZTs9qEysx8:
   title: How Image Streaming Boots LLMs in Seconds [Short] (1:06)
   description: Accelerating container and LLM startup on AKS with image streaming,
@@ -763946,6 +764922,10 @@ https://www.youtube.com/shorts/sZTs9qEysx8:
   technology: Microsoft Foundry Hosted Agents on AKS
   category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/playlist?list=PLTnJqweOdjPU:
   title: '⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid
     AI'
@@ -764986,6 +765966,10 @@ https://www.youtube.com/watch?v=AtB588q1j2g:
   is_enriched: true
   highlight_on_index: true
   video_order: 2
+  yt_views: 9543
+  yt_likes: 153
+  yt_comments: 13
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://www.youtube.com/watch?v=Duvy6xS8R0k:
   title: 'El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred,
     explicado'
@@ -765022,6 +766006,10 @@ https://www.youtube.com/watch?v=Duvy6xS8R0k:
   is_enriched: true
   highlight_on_index: true
   video_order: 1
+  yt_views: 6564
+  yt_likes: 62
+  yt_comments: 4
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
 https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide:
   title: 'FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use'
   description: '- How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens),
@@ -765180,3 +766168,324 @@ https://github.com/ammar-hassoun/envmap:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+https://www.youtube.com/shorts/D9r-SuzLuek:
+  title: How Microsoft Entra Resource Policy Stops Rogue Admins [Short]
+  description: "Prevent rogue or compromised administrators from bypassing organizational
+    identity guardrails using Microsoft Entra Resource Policies in enforce mode alongside
+    separation of duties (Resource Policy Administrator vs Reader) and Terraform Policy-as-Code
+    pipelines. #Shorts\n\n\U0001F4DA Official References:\n• Microsoft Entra Built-in
+    Roles (Resource Policy Administrator / Reader): https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference\n•
+    Resource Policy Enforcement Modes & Audit Guardrails: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-concepts\n•
+    Manage Resource Policies in Entra Admin Center: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-manage-portal\n\n---\n\U0001F510
+    Zero-Trust IAM & Terraform Guides: https://nubenetes.com/videos/\n\U0001F4FA Subscribe
+    to @nubenetes for more Microsoft Entra ID, Azure Governance, Terraform & Kubernetes
+    deep dives."
+  year: '2026'
+  stars: 5
+  ai_summary: This video demonstrates how to mitigate insider threats and compromised
+    privileged accounts using Microsoft Entra Resource Policies in enforce mode. By
+    pairing strict separation of duties—distinguishing Resource Policy Administrator
+    and Reader roles—with automated Terraform Policy-as-Code pipelines, architects
+    can establish immutable organizational identity guardrails. In a 2026 cloud-native
+    context, this pattern hardens zero-trust control plane governance while preserving
+    automated infrastructure delivery velocity.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID + Terraform
+  category: Security and Compliance
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 40
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
+https://www.youtube.com/shorts/7ysQYvgPIDE:
+  title: How to Safely Deploy Microsoft Entra Policies with Terraform [Short]
+  description: "Best practices for safely deploying and validating Microsoft Entra
+    policies as code with Terraform: report-only (doNotEnforce) impact assessment,
+    blast-radius scoping, drift checks, and automated CI/CD rollout gates. #Shorts\n\n\U0001F4DA
+    Official References:\n• Tutorial: Report-Only & Safe Policy Rollout: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-tutorial-portal\n•
+    Terraform for Microsoft Graph Overview: https://learn.microsoft.com/en-us/graph/templates/terraform/overview-terraform-for-graph\n•
+    Terraform msgraph Provider: https://registry.terraform.io/providers/microsoft/msgraph/latest/docs\n•
+    Terraform azuread Provider: https://registry.terraform.io/providers/hashicorp/azuread/latest/docs\n\n---\n\U0001F510
+    Zero-Trust IAM & Terraform Guides: https://nubenetes.com/videos/\n\U0001F4FA Subscribe
+    to @nubenetes for more Microsoft Entra ID, Azure Governance, Terraform & Kubernetes
+    deep dives."
+  year: '2026'
+  stars: 5
+  ai_summary: This technical short outlines safe Policy-as-Code practices for managing
+    Microsoft Entra ID governance and tenant resource policies using Terraform with
+    the msgraph and azuread providers. It emphasizes staged rollouts via report-only
+    (doNotEnforce) impact assessment, strict blast-radius scoping, continuous drift
+    detection, and automated CI/CD rollout gates. For 2026 Cloud Native architectures,
+    these patterns are critical for enforcing Zero-Trust identity governance at scale
+    without causing unintended access lockouts or production disruptions.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra ID
+  category: Infrastructure as Code
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 18
+  yt_likes: 1
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
+https://www.youtube.com/shorts/yvX1LUrc0yk:
+  title: How Microsoft Entra Resource Policy Stops Misconfigurations [Short]
+  description: "See how Microsoft Entra Resource Policy intercepts Microsoft Graph
+    requests before changes take effect, acting as a preventative guardrail to stop
+    identity and access misconfigurations. #Shorts\n\n\U0001F4DA Official References:\n•
+    Microsoft Entra Resource Policy Overview: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-overview\n•
+    Resource Policy Concepts & Evaluation Flow: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-concepts\n•
+    Custom Policies with Rego: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-rego\n\n---\n\U0001F510
+    Zero-Trust IAM & Terraform Guides: https://nubenetes.com/videos/\n\U0001F4FA Subscribe
+    to @nubenetes for more Microsoft Entra ID, Azure Governance, Terraform & Kubernetes
+    deep dives."
+  year: '2026'
+  stars: 5
+  ai_summary: This overview demonstrates how Microsoft Entra Resource Policy functions
+    as a preventative control-plane guardrail by intercepting and evaluating Microsoft
+    Graph API requests before state changes take effect. By leveraging custom Rego
+    policies, platform and security teams can enforce policy-as-code rules directly
+    at the identity layer to block access misconfigurations in real time. In a 2026
+    cloud-native zero-trust architecture, this capability provides deterministic governance
+    that prevents privilege escalation and configuration drift across automated workloads.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID & Rego
+  category: Security and Compliance
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 17
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
+https://www.youtube.com/watch?v=qj9KBFSyJRk:
+  title: 'Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance'
+  description: "End-to-end engineering guide to managing Microsoft Entra policies
+    as code with Terraform (microsoft/msgraph & hashicorp/azuread) and OPA Rego custom
+    resource policies. Covers declarative workflows, Graph API tenant governance endpoints,
+    drift detection, state management, and least-privilege CI/CD rollouts for enterprise
+    Entra tenants.\n\n\U0001F4DA Official References:\n• Terraform for Microsoft Graph
+    Overview: https://learn.microsoft.com/en-us/graph/templates/terraform/overview-terraform-for-graph\n•
+    Terraform microsoft/msgraph Provider Docs: https://registry.terraform.io/providers/microsoft/msgraph/latest/docs\n•
+    Terraform hashicorp/azuread Provider Docs: https://registry.terraform.io/providers/hashicorp/azuread/latest/docs\n•
+    Author Custom Entra Resource Policies with Rego: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-rego\n•
+    Open Policy Agent (OPA) Rego Policy Language: https://www.openpolicyagent.org/docs/policy-language\n•
+    Microsoft Graph Tenant Governance API: https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-tenantgovernance-overview?view=graph-rest-1.0\n\n---\n\U0001F510
+    Zero-Trust IAM & Terraform Guides: https://nubenetes.com/videos/\n\U0001F4FA Subscribe
+    to @nubenetes for more Microsoft Entra ID, Azure Governance, Terraform & Kubernetes
+    deep dives."
+  year: '2026'
+  stars: 5
+  ai_summary: This guide details an architectural approach to managing Microsoft Entra
+    ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform
+    providers alongside OPA Rego custom resource policies. In a 2026 cloud-native
+    enterprise context, treating identity and tenant governance endpoints declaratively
+    enables automated drift detection, reliable state management, and auditable policy
+    enforcement across distributed environments. By integrating least-privilege CI/CD
+    rollouts with Microsoft Graph tenant governance APIs, platform teams can eliminate
+    manual IAM configuration sprawl and enforce zero-trust compliance at scale.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra + OPA
+  category: Infrastructure as Code
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 8
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
+https://www.youtube.com/watch?v=UI1V9EB7vm4:
+  title: 'Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture'
+  description: "Architectural deep dive into Microsoft Entra Resource Policy (Tenant
+    Governance). Learn how declarative resource policies evaluate incoming Microsoft
+    Graph requests before changes are committed, compare Built-in vs Custom Rego policies,
+    use doNotEnforce (report-only) vs enforce modes, and govern enterprise identity
+    planes.\n\n\U0001F4DA Official References:\n• Microsoft Entra Resource Policy
+    Overview: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-overview\n•
+    Resource Policy Concepts (Built-in, Custom & Enforcement Modes): https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-concepts\n•
+    Manage Resource Policies in Entra Admin Center: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-manage-portal\n•
+    Microsoft Entra ID Governance Licensing: https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals\n\n---\n\U0001F510
+    Zero-Trust IAM & Terraform Guides: https://nubenetes.com/videos/\n\U0001F4FA Subscribe
+    to @nubenetes for more Microsoft Entra ID, Azure Governance, Terraform & Kubernetes
+    deep dives."
+  year: '2026'
+  stars: 5
+  ai_summary: This architectural deep dive explores Microsoft Entra Resource Policy
+    for tenant governance, demonstrating how declarative policies intercept and evaluate
+    incoming Microsoft Graph API requests before state changes are committed. It contrasts
+    built-in policies with custom Rego rules and outlines progressive rollout strategies
+    using doNotEnforce (report-only) versus enforce modes. For a 2026 cloud-native
+    enterprise, this brings Kubernetes-style admission control and Policy-as-Code
+    directly to the identity plane, establishing deterministic zero-trust guardrails
+    across automated provisioning and multi-cloud environments.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Microsoft Entra ID & Rego
+  category: Security and Compliance
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+  yt_views: 7
+  yt_likes: 0
+  yt_comments: 0
+  yt_stats_updated_at: '2026-12-01T22:58:58.903979+01:00'
+https://www.youtube.com/playlist?list=PLIft90MRSSsI:
+  title: '⭐ Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform'
+  description: '5-part engineering series on Microsoft Entra Resource Policy and Policies
+    as Code with Terraform: preventative identity guardrails, stopping misconfigurations
+    and rogue admins, declarative Terraform workflows, and safe rollout patterns.'
+  year: '2026'
+  stars: 5
+  ai_summary: This five-part engineering series details how to implement preventative
+    identity guardrails using Microsoft Entra Resource Policy managed as Policies
+    as Code with Terraform. By establishing declarative Terraform workflows and safe
+    rollout patterns, platform engineering teams can systematically prevent identity
+    misconfigurations and restrict rogue administrator actions before enforcement
+    impacts production workloads. For a 2026 cloud-native ecosystem defined by automated
+    provisioning and zero-trust architectures, shifting identity governance left into
+    version-controlled infrastructure pipelines provides auditable, scalable compliance.
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_enriched: true
+  video_order: 25
+  technology: Terraform + Microsoft Entra
+  category: Security and Compliance
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1796162331
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T22:58:51.842114+01:00'
+  last_ai_eval: '2026-12-01T22:58:51.842114+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel

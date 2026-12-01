@@ -368,7 +368,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026 · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026 · 6.6k views · [SPANISH CONTENT]</div>
 <div class="video-spotlight-card__title"><a href="/videos/fundamentals/#video-Duvy6xS8R0k">El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado</a></div>
 <p class="video-spotlight-card__summary">Analysis of the Spanish tech job market based on Manfred&#x27;s Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software…</p>
 <div class="video-spotlight-card__actions">
@@ -385,7 +385,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 9.5k views · [SPANISH CONTENT]</div>
 <div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
 <p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
 <div class="video-spotlight-card__actions">
@@ -420,7 +420,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </a>
 <div class="video-short-card__body">
 <div class="video-short-card__title"><a href="/videos/ai-agents/#video-cn_lMyaAWk4">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
-<div class="video-short-card__meta">AI Agents and MCP</div>
+<div class="video-short-card__meta">AI Agents and MCP · 117 views</div>
 </div>
 </div>
 <div class="video-short-card">
@@ -435,25 +435,25 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-3pwzlfejHNw" class="video-short-card__media" title="Open How Browsers Run Local AI (Built-in AI &amp; WebGPU) in Video Hub">
-<img src="https://i.ytimg.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI &amp; WebGPU)" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="/videos/devops-iac/#video-D9r-SuzLuek" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Rogue Admins in Video Hub">
+<img src="https://i.ytimg.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">⚡ SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-3pwzlfejHNw">How Browsers Run Local AI (Built-in AI &amp; WebGPU)</a></div>
-<div class="video-short-card__meta">AI Agents and MCP</div>
+<div class="video-short-card__title"><a href="/videos/devops-iac/#video-D9r-SuzLuek">How Microsoft Entra Resource Policy Stops Rogue Admins</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/cloud-native/#video-88YYYSQ4pLo" class="video-short-card__media" title="Open How Hosted Control Planes Slash ARO Costs in Video Hub">
-<img src="https://i.ytimg.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
+<img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">⚡ SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/cloud-native/#video-88YYYSQ4pLo">How Hosted Control Planes Slash ARO Costs</a></div>
-<div class="video-short-card__meta">Cloud Native Core</div>
+<div class="video-short-card__title"><a href="/videos/devops-iac/#video-7ysQYvgPIDE">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
+<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 </div>
@@ -463,18 +463,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🎬 +6 Recent Curated Talks and Playlists (Impact-Ranked · Click to expand)</summary>
 
-- 🆕 **[⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI](/videos/ai-agents/#microsoft-foundry-hosted-agents-on-aks)** (`AI Agents and MCP` · 2026) — This 10-part @nubenetes engineering curriculum (4 long-form architectural deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager and customer-owned… · [YouTube](https://www.youtube.com/playlist?list=PLTnJqweOdjPU)
-- 🆕 **[⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS](/videos/cloud-native/#modern-web-built-in-ai-webauthn)** (`Cloud Native Core` · 2026) — This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code… · [YouTube](https://www.youtube.com/playlist?list=PLGAd0E0sFnHo)
-- 🆕 **[⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security](/videos/ai-agents/#azure-ai-gateway-mcp-ai-agents)** (`AI Agents and MCP` · 2026) — This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. · [YouTube](https://www.youtube.com/playlist?list=PLTWdjaOFYLCg)
-- 🆕 **[ARO Hosted Control Planes: Deployment, Scaling & Operations](/videos/cloud-native/#video-PlwC6Iwo-BU)** (`Cloud Native Core` · 2026) — This session provides an operational deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), demonstrating how decoupling the Kubernetes control plane… · [YouTube](https://www.youtube.com/watch?v=PlwC6Iwo-BU)
-- 🆕 **[ARO Hosted Control Planes: Security, Governance & Compliance](/videos/devops-iac/#video-YMkrUNCirwM)** (`DevOps, IaC, and SRE` · 2026) — This technical deep dive examines the security and governance architecture of Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), focusing on decoupling the… · [YouTube](https://www.youtube.com/watch?v=YMkrUNCirwM)
-- 🆕 **[Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases](/videos/devops-iac/#video-DVzzQofoHLc)** (`DevOps, IaC, and SRE` · 2026) — NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR)… · [YouTube](https://www.youtube.com/watch?v=DVzzQofoHLc)
+- 🆕 **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP` · 2026 · 369.3k views) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
+- 🆕 **[Kubernetes vs. OpenShift: Choosing DevOps and CI/CD Workflows](/videos/cloud-native/#video-TcE56uuB1Qc)** (`Cloud Native Core` · 2026 · 12.4k views) — This panel discussion features Ray Abaid detailing the core operational and architectural differences between running vanilla Kubernetes and Red Hat OpenShift. · [YouTube](https://www.youtube.com/watch?v=TcE56uuB1Qc)
+- 🆕 **[Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance](/videos/devops-iac/#video-qj9KBFSyJRk)** (`DevOps, IaC, and SRE` · 2026) — This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers… · [YouTube](https://www.youtube.com/watch?v=qj9KBFSyJRk)
+- 🆕 **[Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)](/videos/ai-agents/#video-rwwDHH6CB2I)** (`AI Agents and MCP` · 2026) — This 9:13 hybrid cloud walkthrough explores how AKS Flex Nodes (announced at Microsoft Ignite 2026) extend a single AKS control plane to customer-managed VMs, on-premises… · [YouTube](https://www.youtube.com/watch?v=rwwDHH6CB2I)
+- 🆕 **[Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture](/videos/devops-iac/#video-UI1V9EB7vm4)** (`DevOps, IaC, and SRE` · 2026) — This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft… · [YouTube](https://www.youtube.com/watch?v=UI1V9EB7vm4)
+- 🆕 **[Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks](/videos/cloud-native/#video-Y4ctPuDIXhY)** (`Cloud Native Core` · 2026) — This architectural guide details multi-region disaster recovery for enterprise Apache Kafka deployments, evaluating synchronous stretch clusters versus asynchronous… · [YouTube](https://www.youtube.com/watch?v=Y4ctPuDIXhY)
 
 </details>
 
 <div class="video-spotlight-footer">
 <span class="video-spotlight-note">📌 Pinned talks &amp; Shorts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>
-<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 316 Curated Talks in Video Hub →</a>
+<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 322 Curated Talks in Video Hub →</a>
 </div>
 
 <!-- VIDEO_SPOTLIGHT_END -->
