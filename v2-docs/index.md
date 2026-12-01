@@ -446,14 +446,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
-<img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<a href="/videos/cloud-native/#video-27qa8ycKKqQ" class="video-short-card__media" title="Open Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions in Video Hub">
+<img src="https://i.ytimg.com/vi/27qa8ycKKqQ/hqdefault.jpg" alt="Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">⚡ SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-7ysQYvgPIDE">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
-<div class="video-short-card__meta">DevOps, IaC, and SRE</div>
+<div class="video-short-card__title"><a href="/videos/cloud-native/#video-27qa8ycKKqQ">Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions</a></div>
+<div class="video-short-card__meta">Cloud Native Core · 181 views</div>
 </div>
 </div>
 </div>

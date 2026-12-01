@@ -559,6 +559,7 @@ def build_video_spotlight_md(
             seen_short_subtopics.add((filename, clean_tech))
             shorts_selected.append((url, entry, True))
 
+        dynamic_short_tracks = set()
         for url, entry in dynamic_shorts_pool:
             if len(shorts_selected) >= max_shorts:
                 break
@@ -569,8 +570,11 @@ def build_video_spotlight_md(
             clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
             if (filename, clean_tech) in seen_short_subtopics:
                 continue
+            if filename in dynamic_short_tracks:
+                continue
             seen_video_ids.add(vid)
             seen_short_subtopics.add((filename, clean_tech))
+            dynamic_short_tracks.add(filename)
             shorts_selected.append((url, entry, False))
 
     # Build folded Impact + Recency drawer (preferring long-form talks/playlists, zero overlap with above)

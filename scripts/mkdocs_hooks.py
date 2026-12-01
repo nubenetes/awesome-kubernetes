@@ -11,6 +11,7 @@ The version is resolved from, in order:
 If neither is available (e.g. a local `mkdocs serve` in a shallow checkout),
 the asset URLs are left untouched so the build never fails.
 """
+import hashlib
 import logging
 import os
 import subprocess
@@ -35,13 +36,32 @@ def _resolve_version():
     return v.lstrip("v") or None
 
 
-def _bump(items, version):
+def _asset_content_hash(docs_dir, clean_path):
+    if not docs_dir or not clean_path:
+        return None
+    candidate = os.path.join(docs_dir, clean_path.lstrip("/"))
+    if not os.path.isfile(candidate):
+        return None
+    try:
+        with open(candidate, "rb") as f:
+            return hashlib.sha256(f.read()).hexdigest()[:8]
+    except Exception:
+        return None
+
+
+def _bump(items, version, docs_dir=None):
     out = []
     for item in items:
         # extra_javascript entries may be plain strings or ExtraScript objects.
         path = item if isinstance(item, str) else getattr(item, "path", None)
         if path and any(name in path for name in _VERSIONED_ASSETS):
-            new_path = f"{path.split('?')[0]}?v={version}"
+            clean_path = path.split("?")[0]
+            digest = _asset_content_hash(docs_dir, clean_path)
+            if version and digest:
+                token = f"{version}-{digest}"
+            else:
+                token = digest or version
+            new_path = f"{clean_path}?v={token}" if token else clean_path
             if isinstance(item, str):
                 out.append(new_path)
             else:
@@ -54,10 +74,9 @@ def _bump(items, version):
 
 def on_config(config, **kwargs):
     version = _resolve_version()
-    if not version:
-        return config
-    config["extra_css"] = _bump(config.get("extra_css", []), version)
-    config["extra_javascript"] = _bump(config.get("extra_javascript", []), version)
+    docs_dir = config.get("docs_dir")
+    config["extra_css"] = _bump(config.get("extra_css", []), version, docs_dir=docs_dir)
+    config["extra_javascript"] = _bump(config.get("extra_javascript", []), version, docs_dir=docs_dir)
     return config
 
 
