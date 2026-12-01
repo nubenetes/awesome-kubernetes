@@ -230,6 +230,10 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("Top 15 Community & External Videos in Nubenetes", index_md)
         for spec in load_pinned_shorts(PINNED_VIDEOS_PATH):
             self.assertIn(spec["id"], index_md, f"Pinned Short {spec['id']} missing from v2-docs/index.md")
+            self.assertIn(
+                f'href="https://www.youtube.com/shorts/{spec["id"]}" target="_blank" rel="noopener noreferrer"',
+                index_md,
+            )
 
         with open("docs/static/v2_elite.css", "r", encoding="utf-8") as f:
             css = f.read()

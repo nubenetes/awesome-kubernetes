@@ -405,122 +405,122 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <input type="checkbox" id="shorts-expand-more" class="video-shorts-toggle" />
 <div class="video-shorts-grid">
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-MO4MDktKsXI" class="video-short-card__media" title="Open How Memory Snapshots Eliminate Agent Cold Starts in Video Hub">
+<a href="https://www.youtube.com/shorts/MO4MDktKsXI" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Memory Snapshots Eliminate Agent Cold Starts on YouTube">
 <img src="https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
 <span class="video-short-card__duration">1:08</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-MO4MDktKsXI">How Memory Snapshots Eliminate Agent Cold Starts</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/MO4MDktKsXI" target="_blank" rel="noopener noreferrer">How Memory Snapshots Eliminate Agent Cold Starts</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-cn_lMyaAWk4" class="video-short-card__media" title="Open The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features in Video Hub">
+<a href="https://www.youtube.com/shorts/cn_lMyaAWk4" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features on YouTube">
 <img src="https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 OPENSHIFT 5</span>
 <span class="video-short-card__duration">1:34</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-cn_lMyaAWk4">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/cn_lMyaAWk4" target="_blank" rel="noopener noreferrer">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
 <div class="video-short-card__meta">AI Agents and MCP · 117 views</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-iUXoOzv4Wz8" class="video-short-card__media" title="Open How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway in Video Hub">
+<a href="https://www.youtube.com/shorts/iUXoOzv4Wz8" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway on YouTube">
 <img src="https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 AZURE AI GATEWAY</span>
 <span class="video-short-card__duration">1:12</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-iUXoOzv4Wz8">How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/iUXoOzv4Wz8" target="_blank" rel="noopener noreferrer">How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/devops-iac/#video-D9r-SuzLuek" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Rogue Admins in Video Hub">
+<a href="https://www.youtube.com/shorts/D9r-SuzLuek" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Microsoft Entra Resource Policy Stops Rogue Admins on YouTube">
 <img src="https://i.ytimg.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:16</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-D9r-SuzLuek">How Microsoft Entra Resource Policy Stops Rogue Admins</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/D9r-SuzLuek" target="_blank" rel="noopener noreferrer">How Microsoft Entra Resource Policy Stops Rogue Admins</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/cloud-native/#video-27qa8ycKKqQ" class="video-short-card__media" title="Open Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions in Video Hub">
+<a href="https://www.youtube.com/shorts/27qa8ycKKqQ" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions on YouTube">
 <img src="https://i.ytimg.com/vi/27qa8ycKKqQ/hqdefault.jpg" alt="Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">⚡ SHORT</span>
 <span class="video-short-card__duration">1:37</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/cloud-native/#video-27qa8ycKKqQ">Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/27qa8ycKKqQ" target="_blank" rel="noopener noreferrer">Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions</a></div>
 <div class="video-short-card__meta">Cloud Native Core · 181 views</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/ai-agents/#video-Tt26ToufqpY" class="video-short-card__media" title="Open How Foundry Sandboxes AI Agents in Video Hub">
+<a href="https://www.youtube.com/shorts/Tt26ToufqpY" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Foundry Sandboxes AI Agents on YouTube">
 <img src="https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
 <span class="video-short-card__duration">1:11</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-Tt26ToufqpY">How Foundry Sandboxes AI Agents</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/Tt26ToufqpY" target="_blank" rel="noopener noreferrer">How Foundry Sandboxes AI Agents</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/ai-agents/#video-PPpSLpXL1HA" class="video-short-card__media" title="Open How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways in Video Hub">
+<a href="https://www.youtube.com/shorts/PPpSLpXL1HA" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways on YouTube">
 <img src="https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 MCP · GATEWAY</span>
 <span class="video-short-card__duration">1:09</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-PPpSLpXL1HA">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/PPpSLpXL1HA" target="_blank" rel="noopener noreferrer">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
+<a href="https://www.youtube.com/shorts/7ysQYvgPIDE" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How to Safely Deploy Microsoft Entra Policies with Terraform on YouTube">
 <img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:11</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-7ysQYvgPIDE">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/7ysQYvgPIDE" target="_blank" rel="noopener noreferrer">How to Safely Deploy Microsoft Entra Policies with Terraform</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/devops-iac/#video-yvX1LUrc0yk" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Misconfigurations in Video Hub">
+<a href="https://www.youtube.com/shorts/yvX1LUrc0yk" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch How Microsoft Entra Resource Policy Stops Misconfigurations on YouTube">
 <img src="https://i.ytimg.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:19</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/devops-iac/#video-yvX1LUrc0yk">How Microsoft Entra Resource Policy Stops Misconfigurations</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/yvX1LUrc0yk" target="_blank" rel="noopener noreferrer">How Microsoft Entra Resource Policy Stops Misconfigurations</a></div>
 <div class="video-short-card__meta">DevOps, IaC, and SRE</div>
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
-<a href="/videos/cloud-native/#video-hhxW4azWSRY" class="video-short-card__media" title="Open The Real Differences Between ARO and AKS in Video Hub">
+<a href="https://www.youtube.com/shorts/hhxW4azWSRY" target="_blank" rel="noopener noreferrer" class="video-short-card__media" title="Watch The Real Differences Between ARO and AKS on YouTube">
 <img src="https://i.ytimg.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__duration">1:18</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/cloud-native/#video-hhxW4azWSRY">The Real Differences Between ARO and AKS</a></div>
+<div class="video-short-card__title"><a href="https://www.youtube.com/shorts/hhxW4azWSRY" target="_blank" rel="noopener noreferrer">The Real Differences Between ARO and AKS</a></div>
 <div class="video-short-card__meta">Cloud Native Core</div>
 </div>
 </div>
