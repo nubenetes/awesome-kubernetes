@@ -9,7 +9,8 @@ on:
       - 'src/enrich_videos.py'
       - 'data/pinned_videos.yaml'
   schedule:
-    - cron: '0 6 1 * *'  # Runs on the 1st of every month at 06:00 UTC (every ~30 days)
+    - cron: '0 6 1 * *'  # Monthly full discovery + AI enrichment (1st of month, 06:00 UTC)
+    - cron: '0 6 * * 0'  # Weekly YouTube stats/duration refresh (Sundays 06:00 UTC, 0 AI tokens)
   workflow_dispatch:
     inputs:
       restore_cache:
@@ -37,6 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       run_enrichment: ${{ steps.decide.outputs.run_enrichment }}
+      run_stats_only: ${{ steps.decide.outputs.run_stats_only }}
     steps:
       - name: Decide whether AI video enrichment is needed
         id: decide
@@ -49,14 +51,24 @@ jobs:
             if [[ "${{ github.event.inputs.skip_ai_enrichment }}" == "true" ]]; then
               echo "Skipping AI video enrichment (skip_ai_enrichment=true)."
               echo "run_enrichment=false" >> "$GITHUB_OUTPUT"
+              echo "run_stats_only=false" >> "$GITHUB_OUTPUT"
             else
               echo "run_enrichment=true" >> "$GITHUB_OUTPUT"
+              echo "run_stats_only=false" >> "$GITHUB_OUTPUT"
             fi
             exit 0
           fi
 
           if [[ "${{ github.event_name }}" == "schedule" ]]; then
-            echo "run_enrichment=true" >> "$GITHUB_OUTPUT"
+            if [[ "${{ github.event.schedule }}" == "0 6 * * 0" ]]; then
+              echo "Weekly Sunday schedule — refreshing YouTube stats/durations only (0 AI tokens)."
+              echo "run_enrichment=false" >> "$GITHUB_OUTPUT"
+              echo "run_stats_only=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Monthly schedule — running full video discovery, stats, and enrichment."
+              echo "run_enrichment=true" >> "$GITHUB_OUTPUT"
+              echo "run_stats_only=false" >> "$GITHUB_OUTPUT"
+            fi
             exit 0
           fi
 
@@ -75,9 +87,11 @@ jobs:
           if [[ "$TOUCHED_ENRICH" == "true" ]]; then
             echo "src/enrich_videos.py changed — running AI video enrichment."
             echo "run_enrichment=true" >> "$GITHUB_OUTPUT"
+            echo "run_stats_only=false" >> "$GITHUB_OUTPUT"
           else
             echo "Only src/v2_video_portal.py changed — skipping AI enrichment (0 tokens)."
             echo "run_enrichment=false" >> "$GITHUB_OUTPUT"
+            echo "run_stats_only=false" >> "$GITHUB_OUTPUT"
           fi
 
   build-video-hub:
@@ -129,6 +143,14 @@ jobs:
           elif [ $EXIT_CODE -ne 0 ]; then
             exit $EXIT_CODE
           fi
+
+      - name: Execute Weekly YouTube Stats Sync (--stats-only, 0 AI tokens)
+        if: needs.precheck.outputs.run_stats_only == 'true'
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python src/enrich_videos.py --stats-only
 
       - name: Execute Video Portal Generator
         run: |

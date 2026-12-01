@@ -206,6 +206,110 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Azure AI Gateway
+
+<div id="video-iUXoOzv4Wz8" class="v2-video-anchor"></div>
+
+??? note "🎬 How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]"
+    !!! info "Architectural Summary"
+        Architectural overview of using Federated Model Context Protocol (MCP) in Azure AI Gateway to centralize agent tool discovery, authentication, and governance across enterprise workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="iUXoOzv4Wz8" data-video-url="https://www.youtube.com/embed/iUXoOzv4Wz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-xr8MqD7w1qo" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure AI Gateway Intercepts Malicious Prompts with Prompt Shields [Short]"
+    !!! info "Architectural Summary"
+        Explains how Azure AI Gateway integrates Azure AI Content Safety Prompt Shields to detect and block direct and indirect prompt injection attacks at the API control plane.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="xr8MqD7w1qo" data-video-url="https://www.youtube.com/embed/xr8MqD7w1qo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xr8MqD7w1qo/hqdefault.jpg" alt="How Azure AI Gateway Intercepts Malicious Prompts with Prompt Shields [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Ssg5qdkC7gs" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure AI Gateway Stops Surprise Bills with Token Budgets [Short]"
+    !!! info "Architectural Summary"
+        Demonstrates FinOps token-per-minute (TPM) rate limits and per-tenant token budgets enforced natively at Azure AI Gateway to prevent runaway LLM spend.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Ssg5qdkC7gs" data-video-url="https://www.youtube.com/embed/Ssg5qdkC7gs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ssg5qdkC7gs/hqdefault.jpg" alt="How Azure AI Gateway Stops Surprise Bills with Token Budgets [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-adMzCKq6Ouk" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure AI Gateway Prevents App Crashes with Model Failover [Short]"
+    !!! info "Architectural Summary"
+        Shows dynamic model routing, circuit breaking, and multi-region failover across Azure AI Foundry deployments using Azure AI Gateway.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="adMzCKq6Ouk" data-video-url="https://www.youtube.com/embed/adMzCKq6Ouk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/adMzCKq6Ouk/hqdefault.jpg" alt="How Azure AI Gateway Prevents App Crashes with Model Failover [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-2UXnf-M8LrA" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure AI Gateway Secures AI APIs with Entra ID & Private Link [Short]"
+    !!! info "Architectural Summary"
+        Covers zero-trust network isolation with Azure Private Link and secretless Microsoft Entra ID authentication for enterprise AI APIs behind Azure AI Gateway.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="2UXnf-M8LrA" data-video-url="https://www.youtube.com/embed/2UXnf-M8LrA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2UXnf-M8LrA/hqdefault.jpg" alt="How Azure AI Gateway Secures AI APIs with Entra ID & Private Link [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-WcyjT5jsAjM" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Hardcoded API Keys Ruin AI Agents (Use Azure AI Gateway Aliases) [Short]"
+    !!! info "Architectural Summary"
+        Explains how stable model aliases and managed identity mediation in Azure AI Gateway eliminate hardcoded API keys and decouple agents from model version churn.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="WcyjT5jsAjM" data-video-url="https://www.youtube.com/embed/WcyjT5jsAjM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/WcyjT5jsAjM/hqdefault.jpg" alt="Why Hardcoded API Keys Ruin AI Agents (Use Azure AI Gateway Aliases) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Agentic AI FinOps and Azure Architectures
 
 ??? note "🎬 ⭐ Nubenetes FinOps for Agentic AI Architectures: Azure TCO, Foundry, AKS & Serverless"

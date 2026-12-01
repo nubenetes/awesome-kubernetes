@@ -339,6 +339,39 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertEqual(parser.errors, [], f"Unbalanced HTML tags: {parser.errors}")
         self.assertEqual(parser.stack, [], f"Unclosed HTML tags: {parser.stack}")
 
+    def test_pin_expiration_iso_duration_and_weekly_stats_cron(self):
+        from datetime import date
+        from src.v2_video_portal import parse_iso8601_duration
+
+        self.assertEqual(parse_iso8601_duration("PT1M8S"), "1:08")
+        self.assertEqual(parse_iso8601_duration("PT58S"), "0:58")
+        self.assertEqual(parse_iso8601_duration("PT1H2M5S"), "1:02:05")
+        self.assertEqual(parse_iso8601_duration(""), "")
+
+        yaml_sample = (
+            "pinned_shorts:\n"
+            "  - id: ActiveShort1\n"
+            "    expires_at: '2027-03-01'\n"
+            "    order: 1\n"
+            "  - id: ExpiredShort\n"
+            "    expires_at: '2026-11-01'\n"
+            "    order: 2\n"
+        )
+        with tempfile.NamedTemporaryFile("w+", suffix=".yaml", delete=False, encoding="utf-8") as tmp:
+            tmp.write(yaml_sample)
+            tmp_path = tmp.name
+        try:
+            active = load_pinned_shorts(tmp_path, reference_date=date(2026, 12, 1))
+            self.assertEqual([x["id"] for x in active], ["ActiveShort1"])
+        finally:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
+
+        with open(".github/workflows/03.3.agentic_v2_videos.yml", "r", encoding="utf-8") as f:
+            wf = f.read()
+        self.assertIn("cron: '0 6 * * 0'", wf)
+        self.assertIn("--stats-only", wf)
+
 
 if __name__ == "__main__":
     unittest.main()

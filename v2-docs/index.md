@@ -406,6 +406,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="/videos/ai-agents/#video-MO4MDktKsXI" class="video-short-card__media" title="Open How Memory Snapshots Eliminate Agent Cold Starts in Video Hub">
 <img src="https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
+<span class="video-short-card__duration">1:08</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
@@ -425,20 +426,20 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card">
-<a href="/videos/ai-agents/#video-PPpSLpXL1HA" class="video-short-card__media" title="Open How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways in Video Hub">
-<img src="https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">📌 MCP · GATEWAY</span>
+<a href="/videos/ai-agents/#video-iUXoOzv4Wz8" class="video-short-card__media" title="Open How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway in Video Hub">
+<img src="https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 AZURE AI GATEWAY</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-PPpSLpXL1HA">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-iUXoOzv4Wz8">How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway</a></div>
 <div class="video-short-card__meta">AI Agents and MCP</div>
 </div>
 </div>
 <div class="video-short-card">
 <a href="/videos/devops-iac/#video-D9r-SuzLuek" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Rogue Admins in Video Hub">
 <img src="https://i.ytimg.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
@@ -461,6 +462,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="/videos/ai-agents/#video-Tt26ToufqpY" class="video-short-card__media" title="Open How Foundry Sandboxes AI Agents in Video Hub">
 <img src="https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents" loading="lazy" decoding="async" class="video-short-card__thumb" />
 <span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
+<span class="video-short-card__duration">1:11</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
@@ -469,9 +471,20 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-short-card video-short-card--extra">
+<a href="/videos/ai-agents/#video-PPpSLpXL1HA" class="video-short-card__media" title="Open How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways in Video Hub">
+<img src="https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 MCP · GATEWAY</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-PPpSLpXL1HA">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-short-card video-short-card--extra">
 <a href="/videos/devops-iac/#video-7ysQYvgPIDE" class="video-short-card__media" title="Open How to Safely Deploy Microsoft Entra Policies with Terraform in Video Hub">
 <img src="https://i.ytimg.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
@@ -482,7 +495,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-short-card video-short-card--extra">
 <a href="/videos/devops-iac/#video-yvX1LUrc0yk" class="video-short-card__media" title="Open How Microsoft Entra Resource Policy Stops Misconfigurations in Video Hub">
 <img src="https://i.ytimg.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
@@ -493,23 +506,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-short-card video-short-card--extra">
 <a href="/videos/cloud-native/#video-hhxW4azWSRY" class="video-short-card__media" title="Open The Real Differences Between ARO and AKS in Video Hub">
 <img src="https://i.ytimg.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__badge">🆕 SHORT</span>
 <span class="video-short-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-short-card__body">
 <div class="video-short-card__title"><a href="/videos/cloud-native/#video-hhxW4azWSRY">The Real Differences Between ARO and AKS</a></div>
 <div class="video-short-card__meta">Cloud Native Core</div>
-</div>
-</div>
-<div class="video-short-card video-short-card--extra">
-<a href="/videos/ai-agents/#video-pPeNvrZUnV8" class="video-short-card__media" title="Open Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration in Video Hub">
-<img src="https://i.ytimg.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration" loading="lazy" decoding="async" class="video-short-card__thumb" />
-<span class="video-short-card__badge">⚡ SHORT</span>
-<span class="video-short-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-short-card__body">
-<div class="video-short-card__title"><a href="/videos/ai-agents/#video-pPeNvrZUnV8">Inside Microsoft Foundry&#x27;s New Architecture | Azure AI Migration</a></div>
-<div class="video-short-card__meta">AI Agents and MCP · 117 views</div>
 </div>
 </div>
 </div>
@@ -540,7 +542,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="video-spotlight-footer">
 <span class="video-spotlight-note">📌 Pinned talks &amp; Shorts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>
-<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 322 Curated Talks in Video Hub →</a>
+<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 328 Curated Talks in Video Hub →</a>
 </div>
 
 <!-- VIDEO_SPOTLIGHT_END -->

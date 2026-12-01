@@ -9,6 +9,7 @@
 # - Fallback metadata ensures pinned entries can NEVER disappear even if inventory
 #   flags are overwritten during enrichment runs.
 # - To pin or unpin a video, edit this file and run `PYTHONPATH=. python3 src/v2_video_portal.py`.
+# - Optional `expires_at: "YYYY-MM-DD"` automatically unpins a launch item after that date.
 pinned_videos:
   - id: Duvy6xS8R0k
     url: https://www.youtube.com/watch?v=Duvy6xS8R0k
@@ -57,13 +58,13 @@ pinned_shorts:
     title: "The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features"
     year: "2026"
     stars: 5
-  - id: PPpSLpXL1HA
-    url: https://www.youtube.com/shorts/PPpSLpXL1HA
+  - id: iUXoOzv4Wz8
+    url: https://www.youtube.com/shorts/iUXoOzv4Wz8
     order: 3
-    badge: "MCP · GATEWAY"
+    badge: "AZURE AI GATEWAY"
     category: "AI and Future Operations"
-    technology: "AI Agents + MCP"
-    title: "How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways"
+    technology: "Azure AI Gateway"
+    title: "How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]"
     year: "2026"
     stars: 5
   - id: Tt26ToufqpY
@@ -74,5 +75,15 @@ pinned_shorts:
     category: "AI and Future Operations"
     technology: "Microsoft Foundry Hosted Agents on AKS"
     title: "How Foundry Sandboxes AI Agents [Short] (1:11)"
+    year: "2026"
+    stars: 5
+  - id: PPpSLpXL1HA
+    url: https://www.youtube.com/shorts/PPpSLpXL1HA
+    row: 2
+    order: 2
+    badge: "MCP · GATEWAY"
+    category: "AI and Future Operations"
+    technology: "AI Agents + MCP"
+    title: "How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways"
     year: "2026"
     stars: 5

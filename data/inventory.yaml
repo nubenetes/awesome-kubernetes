@@ -766747,3 +766747,165 @@ https://www.youtube.com/playlist?list=PLIft90MRSSsI:
   technology: Terraform + Microsoft Entra
   category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/iUXoOzv4Wz8:
+  title: How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]
+  description: Architectural overview of using Federated Model Context Protocol (MCP)
+    in Azure AI Gateway to centralize agent tool discovery, authentication, and governance
+    across enterprise workloads.
+  ai_summary: Architectural overview of using Federated Model Context Protocol (MCP)
+    in Azure AI Gateway to centralize agent tool discovery, authentication, and governance
+    across enterprise workloads.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 1
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/xr8MqD7w1qo:
+  title: How Azure AI Gateway Intercepts Malicious Prompts with Prompt Shields [Short]
+  description: Explains how Azure AI Gateway integrates Azure AI Content Safety Prompt
+    Shields to detect and block direct and indirect prompt injection attacks at the
+    API control plane.
+  ai_summary: Explains how Azure AI Gateway integrates Azure AI Content Safety Prompt
+    Shields to detect and block direct and indirect prompt injection attacks at the
+    API control plane.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 2
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/Ssg5qdkC7gs:
+  title: How Azure AI Gateway Stops Surprise Bills with Token Budgets [Short]
+  description: Demonstrates FinOps token-per-minute (TPM) rate limits and per-tenant
+    token budgets enforced natively at Azure AI Gateway to prevent runaway LLM spend.
+  ai_summary: Demonstrates FinOps token-per-minute (TPM) rate limits and per-tenant
+    token budgets enforced natively at Azure AI Gateway to prevent runaway LLM spend.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 3
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/adMzCKq6Ouk:
+  title: How Azure AI Gateway Prevents App Crashes with Model Failover [Short]
+  description: Shows dynamic model routing, circuit breaking, and multi-region failover
+    across Azure AI Foundry deployments using Azure AI Gateway.
+  ai_summary: Shows dynamic model routing, circuit breaking, and multi-region failover
+    across Azure AI Foundry deployments using Azure AI Gateway.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 4
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/2UXnf-M8LrA:
+  title: How Azure AI Gateway Secures AI APIs with Entra ID & Private Link [Short]
+  description: Covers zero-trust network isolation with Azure Private Link and secretless
+    Microsoft Entra ID authentication for enterprise AI APIs behind Azure AI Gateway.
+  ai_summary: Covers zero-trust network isolation with Azure Private Link and secretless
+    Microsoft Entra ID authentication for enterprise AI APIs behind Azure AI Gateway.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 5
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/WcyjT5jsAjM:
+  title: Why Hardcoded API Keys Ruin AI Agents (Use Azure AI Gateway Aliases) [Short]
+  description: Explains how stable model aliases and managed identity mediation in
+    Azure AI Gateway eliminate hardcoded API keys and decouple agents from model version
+    churn.
+  ai_summary: Explains how stable model aliases and managed identity mediation in
+    Azure AI Gateway eliminate hardcoded API keys and decouple agents from model version
+    churn.
+  category: AI and Future Operations
+  technology: Azure AI Gateway
+  year: '2026'
+  stars: 5
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_enriched: true
+  video_order: 6
+  status: online
+  addition_method: manual
+  health_score: 100.0
+  last_checked: 1796164001
+  needs_ai_refresh: false
+  discovered_at: '2026-12-01T23:26:41.690307+01:00'
+  company: Nubenetes
+  source_provenance: Official @nubenetes YouTube Channel
