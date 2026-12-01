@@ -222,7 +222,8 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('class="video-shorts-grid"', index_md)
         self.assertIn('id="shorts-expand-more"', index_md)
         self.assertIn('video-short-card--extra', index_md)
-        self.assertIn("Show 5 more Shorts", index_md)
+        self.assertIn("Show 10 more Shorts", index_md)
+        self.assertIn('class="video-short-card__lang">ES</span>', index_md)
         for key in ("nubenetes-en-shorts", "nubenetes-en-long", "nubenetes-es-shorts", "nubenetes-es-long", "external-curated"):
             self.assertIn(f'data-video-drawer="{key}"', index_md)
         self.assertIn("Top 15 Nubenetes Shorts (English", index_md)
