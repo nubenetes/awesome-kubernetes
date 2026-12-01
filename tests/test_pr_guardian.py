@@ -762,6 +762,42 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIn(DECLINED_LABEL, pr._labels)
         self.assertIn("Automatically Declined", pr._comments[-1].body)
 
+    def test_pr_guardian_workflow_never_exposes_paid_gemini_keys_and_defaults_strict_free(self):
+        from pathlib import Path
+
+        wf_text = Path(".github/workflows/07.1.pr_guardian.yml").read_text(encoding="utf-8")
+        self.assertNotIn("GEMINI_API_KEY_1", wf_text)
+        self.assertNotIn("GEMINI_API_KEY_2", wf_text)
+        self.assertIn("GITHUB_MODELS_TOKEN", wf_text)
+        self.assertIn("GEMINI_FREE_PR_KEY", wf_text)
+        self.assertIn('PR_GUARDIAN_ALLOW_PAID_FALLBACK: "false"', wf_text)
+
+        sample_candidates = [
+            {
+                "file": "docs/azure.md",
+                "h1_title": "Azure",
+                "section_path": "Azure AD and RBAC",
+                "siblings": [],
+                "title": "AKS Guide",
+                "url": "https://example.com/aks",
+                "description": "Technical AKS guide for RBAC.",
+                "ground_truth": {"final_url": "https://example.com/aks", "page_title": "AKS"},
+            }
+        ]
+
+        async def run_strict_free():
+            with patch("src.pr_guardian._call_github_models_free", return_value=None), patch(
+                "src.pr_guardian._call_gemini_free_key", return_value=None
+            ), patch(
+                "src.pr_guardian.call_gemini_with_retry",
+                side_effect=AssertionError("Paid Gemini fallback must not be called when disabled"),
+            ):
+                ok, reasons, _, _ = await verify_semantic_placement(sample_candidates)
+                self.assertFalse(ok)
+                self.assertTrue(any("fail-closed" in r.lower() for r in reasons))
+
+        asyncio.run(run_strict_free())
+
 
 if __name__ == "__main__":
     unittest.main()
