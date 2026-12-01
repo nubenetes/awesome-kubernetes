@@ -395,22 +395,85 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 </div>
+<div class="video-shorts-strip">
+<div class="video-shorts-header">
+<span class="video-shorts-header__title">⚡ Quick-Hit Architectural Shorts</span>
+<span class="video-shorts-header__sub">60-second signals · Pinned + Top Impact</span>
+</div>
+<div class="video-shorts-grid">
+<div class="video-short-card">
+<a href="/videos/ai-agents/#video-MO4MDktKsXI" class="video-short-card__media" title="Open How Memory Snapshots Eliminate Agent Cold Starts in Video Hub">
+<img src="https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 FOUNDRY · AKS</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-MO4MDktKsXI">How Memory Snapshots Eliminate Agent Cold Starts</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-short-card">
+<a href="/videos/ai-agents/#video-cn_lMyaAWk4" class="video-short-card__media" title="Open The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features in Video Hub">
+<img src="https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 OPENSHIFT 5</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-cn_lMyaAWk4">The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-short-card">
+<a href="/videos/ai-agents/#video-PPpSLpXL1HA" class="video-short-card__media" title="Open How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways in Video Hub">
+<img src="https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">📌 MCP · GATEWAY</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-PPpSLpXL1HA">How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-short-card">
+<a href="/videos/ai-agents/#video-3pwzlfejHNw" class="video-short-card__media" title="Open How Browsers Run Local AI (Built-in AI &amp; WebGPU) in Video Hub">
+<img src="https://i.ytimg.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI &amp; WebGPU)" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/ai-agents/#video-3pwzlfejHNw">How Browsers Run Local AI (Built-in AI &amp; WebGPU)</a></div>
+<div class="video-short-card__meta">AI Agents and MCP</div>
+</div>
+</div>
+<div class="video-short-card">
+<a href="/videos/cloud-native/#video-88YYYSQ4pLo" class="video-short-card__media" title="Open How Hosted Control Planes Slash ARO Costs in Video Hub">
+<img src="https://i.ytimg.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs" loading="lazy" decoding="async" class="video-short-card__thumb" />
+<span class="video-short-card__badge">⚡ SHORT</span>
+<span class="video-short-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-short-card__body">
+<div class="video-short-card__title"><a href="/videos/cloud-native/#video-88YYYSQ4pLo">How Hosted Control Planes Slash ARO Costs</a></div>
+<div class="video-short-card__meta">Cloud Native Core</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 
 <details class="devops-stack-details video-recent-details" markdown="1">
-<summary class="devops-stack-summary video-recent-summary">🎬 +6 Recent Curated Talks and Playlists (Auto-Updated · Click to expand)</summary>
+<summary class="devops-stack-summary video-recent-summary">🎬 +6 Recent Curated Talks and Playlists (Impact-Ranked · Click to expand)</summary>
 
 - 🆕 **[⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI](/videos/ai-agents/#microsoft-foundry-hosted-agents-on-aks)** (`AI Agents and MCP` · 2026) — This 10-part @nubenetes engineering curriculum (4 long-form architectural deep dives + 6 Technical Shorts) explores Microsoft Ignite 2026's AKS AI Manager and customer-owned… · [YouTube](https://www.youtube.com/playlist?list=PLTnJqweOdjPU)
 - 🆕 **[⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS](/videos/cloud-native/#modern-web-built-in-ai-webauthn)** (`Cloud Native Core` · 2026) — This technical series distills Google Chrome's modern web guidance for architecting resilient, cloud-native frontends, focusing on remediating AI-generated code… · [YouTube](https://www.youtube.com/playlist?list=PLGAd0E0sFnHo)
 - 🆕 **[⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security](/videos/ai-agents/#azure-ai-gateway-mcp-ai-agents)** (`AI Agents and MCP` · 2026) — This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. · [YouTube](https://www.youtube.com/playlist?list=PLTWdjaOFYLCg)
-- 🆕 **[How Hosted Control Planes Slash ARO Costs (Short)](/videos/cloud-native/#video-88YYYSQ4pLo)** (`Cloud Native Core` · 2026) — This video illustrates how Hosted Control Planes (HCP) in Azure Red Hat OpenShift (ARO) decouple control plane components from dedicated master node virtual machines… · [YouTube](https://www.youtube.com/watch?v=88YYYSQ4pLo)
-- 🆕 **[How WebAuthn Passkeys Kill Passwords (Short)](/videos/devops-iac/#video-EdvpdCUaxqc)** (`DevOps, IaC, and SRE` · 2026) — This overview highlights transitioning away from brittle password-based authentication toward phishing-resistant WebAuthn Passkeys built on modern browser authentication APIs. · [YouTube](https://www.youtube.com/watch?v=EdvpdCUaxqc)
-- 🆕 **[How CSS Anchor Positioning Replaces JavaScript (Short)](/videos/fundamentals/#video-Nha_7ErdGTI)** (`Fundamentals` · 2026) — Demonstrates how native CSS Anchor Positioning enables tooltips, popovers, and floating UI elements without relying on heavy JavaScript positioning libraries. · [YouTube](https://www.youtube.com/watch?v=Nha_7ErdGTI)
+- 🆕 **[ARO Hosted Control Planes: Deployment, Scaling & Operations](/videos/cloud-native/#video-PlwC6Iwo-BU)** (`Cloud Native Core` · 2026) — This session provides an operational deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), demonstrating how decoupling the Kubernetes control plane… · [YouTube](https://www.youtube.com/watch?v=PlwC6Iwo-BU)
+- 🆕 **[ARO Hosted Control Planes: Security, Governance & Compliance](/videos/devops-iac/#video-YMkrUNCirwM)** (`DevOps, IaC, and SRE` · 2026) — This technical deep dive examines the security and governance architecture of Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP), focusing on decoupling the… · [YouTube](https://www.youtube.com/watch?v=YMkrUNCirwM)
+- 🆕 **[Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases](/videos/devops-iac/#video-DVzzQofoHLc)** (`DevOps, IaC, and SRE` · 2026) — NVIDIA Kubernetes Recipes (NVKR) provides a declarative, reproducible release factory for constructing NVIDIA Kubernetes Engine (NVKE) and AI Cluster Runtime (AICR)… · [YouTube](https://www.youtube.com/watch?v=DVzzQofoHLc)
 
 </details>
 
 <div class="video-spotlight-footer">
-<span class="video-spotlight-note">📌 Pinned picks managed in <code>data/pinned_videos.yaml</code> · 🆕 Recent talks refresh automatically</span>
+<span class="video-spotlight-note">📌 Pinned talks &amp; Shorts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>
 <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 316 Curated Talks in Video Hub →</a>
 </div>
 

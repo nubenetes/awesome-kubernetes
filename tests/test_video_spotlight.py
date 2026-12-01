@@ -10,6 +10,9 @@ from src.v2_video_portal import (
     VIDEO_SPOTLIGHT_END,
     VIDEO_SPOTLIGHT_START,
     build_video_spotlight_md,
+    compute_video_impact_score,
+    format_compact_views,
+    load_pinned_shorts,
     load_pinned_videos,
     refresh_index_video_spotlight,
 )
@@ -213,6 +216,124 @@ class TestVideoSpotlight(unittest.TestCase):
             js = f.read()
         self.assertIn("openTargetVideoFromHash", js)
         self.assertIn("#video-", js)
+
+        # Shorts strip rendered on homepage with all declarative pinned_shorts
+        self.assertIn('class="video-shorts-strip"', index_md)
+        self.assertIn('class="video-shorts-grid"', index_md)
+        for spec in load_pinned_shorts(PINNED_VIDEOS_PATH):
+            self.assertIn(spec["id"], index_md, f"Pinned Short {spec['id']} missing from v2-docs/index.md")
+
+        with open("docs/static/v2_elite.css", "r", encoding="utf-8") as f:
+            css = f.read()
+        self.assertIn(".video-shorts-grid", css)
+        self.assertIn(".video-short-card", css)
+
+    def test_shorts_strip_hybrid_ranking_and_impact_scoring(self):
+        self.assertEqual(format_compact_views(50), "")
+        self.assertEqual(format_compact_views(420), "420")
+        self.assertEqual(format_compact_views(12400), "12.4k")
+        self.assertEqual(format_compact_views(1500000), "1.5M")
+
+        ref_ts = 1796000000.0
+        recent_high_engagement = {
+            "yt_views": 18500,
+            "yt_likes": 950,
+            "yt_comments": 85,
+            "stars": 5,
+            "discovered_at": "2026-11-28T10:00:00+01:00",
+            "year": "2026",
+        }
+        recent_low_engagement = {
+            "yt_views": 120,
+            "yt_likes": 5,
+            "yt_comments": 0,
+            "stars": 5,
+            "discovered_at": "2026-11-28T10:00:00+01:00",
+            "year": "2026",
+        }
+        old_viral_classic = {
+            "yt_views": 500000,
+            "yt_likes": 12000,
+            "yt_comments": 400,
+            "stars": 5,
+            "discovered_at": "2021-01-01T10:00:00+01:00",
+            "year": "2021",
+        }
+        self.assertGreater(
+            compute_video_impact_score(recent_high_engagement, ref_ts),
+            compute_video_impact_score(recent_low_engagement, ref_ts),
+        )
+        self.assertGreater(
+            compute_video_impact_score(recent_high_engagement, ref_ts),
+            compute_video_impact_score(old_viral_classic, ref_ts),
+        )
+
+        inv = {
+            "https://www.youtube.com/watch?v=MainTalk001": {
+                "title": "Main Pinned Talk",
+                "category": "Fundamentals",
+                "technology": "Cloud Fundamentals",
+                "year": "2026",
+                "stars": 5,
+                "is_featured_video": True,
+                "highlight_on_index": True,
+                "video_order": 1,
+                "discovered_at": "2026-11-28T10:00:00+01:00",
+                "ai_summary": "Main talk.",
+            },
+            "https://www.youtube.com/shorts/PinShort001": {
+                "title": "OpenShift 5 Architectural Short [Short]",
+                "category": "Architecture and Cloud Strategy",
+                "technology": "OpenShift 5",
+                "year": "2026",
+                "stars": 5,
+                "is_featured_video": True,
+                "highlight_short": True,
+                "short_order": 1,
+                "short_badge": "OPENSHIFT 5",
+                "discovered_at": "2026-11-20T10:00:00+01:00",
+                "ai_summary": "OpenShift 5 summary.",
+            },
+            "https://www.youtube.com/shorts/DynShortHi1": {
+                "title": "High-Impact ARO Short [Short]",
+                "category": "Architecture and Cloud Strategy",
+                "technology": "ARO HCP",
+                "year": "2026",
+                "stars": 5,
+                "yt_views": 14200,
+                "yt_likes": 600,
+                "yt_comments": 40,
+                "is_featured_video": True,
+                "discovered_at": "2026-11-28T10:00:00+01:00",
+                "ai_summary": "ARO HCP short.",
+            },
+            "https://www.youtube.com/watch?v=LongTalkHi1": {
+                "title": "High-Impact Long Talk",
+                "category": "Observability and Monitoring",
+                "technology": "OpenTelemetry",
+                "year": "2026",
+                "stars": 5,
+                "yt_views": 12400,
+                "yt_likes": 500,
+                "yt_comments": 30,
+                "is_featured_video": True,
+                "discovered_at": "2026-11-28T10:00:00+01:00",
+                "ai_summary": "OTel deep dive.",
+            },
+        }
+        md = build_video_spotlight_md(inv, max_items=6, max_shorts=5, pinned_videos_path=None)
+        self.assertIn('class="video-shorts-strip"', md)
+        self.assertIn("PinShort001", md)
+        self.assertIn("DynShortHi1", md)
+        self.assertIn("14.2k views", md)
+        self.assertIn("12.4k views", md)
+        # Strict HTML balance & zero iframes
+        self.assertNotIn("<iframe", md)
+        rendered_html = markdown.markdown(md, extensions=["md_in_html", "attr_list", "admonition", "pymdownx.details"])
+        parser = _StrictTagBalanceParser()
+        parser.feed(rendered_html)
+        self.assertEqual(parser.errors, [], f"Unbalanced HTML tags: {parser.errors}")
+        self.assertEqual(parser.stack, [], f"Unclosed HTML tags: {parser.stack}")
 
 
 if __name__ == "__main__":
