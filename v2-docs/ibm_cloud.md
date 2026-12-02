@@ -18,6 +18,50 @@ description: "Top IBM Cloud resources for 2026, AI-ranked: IBM Cloud, Download W
 !!! info "Architectural Context"
     Detailed reference for IBM in the context of Cloud Providers (Hyperscalers).
 
+## Architectural Blueprint: IBM Cloud Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (IBM Cloud Framework for Financial Services Alignment)"
+    Scaling a regulated enterprise IBM Cloud estate requires a clear boundary between **foundational enterprise governance** and **shared platform enablement**. While the [IBM Cloud Framework for Financial Services](https://cloud.ibm.com/docs/framework-financial-services?topic=framework-financial-services-about) and [IBM Cloud Deployable Reference Architectures](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra) codify zero-trust compliance controls, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Schematics workspaces, IBM Cloud Projects, and operational teams. Isolating low-churn, compliance-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on enterprise-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the enterprise-wide control plane, regulated compliance posture, and network perimeter under which every IBM Cloud account operates:
+
+- **Identity and Enterprise Hierarchy**: [IBM Cloud IAM, Account, and Enterprise Management](https://cloud.ibm.com/docs/account) (Access Groups, Trusted Profiles, Enterprise Account Groups, and Resource Groups).
+- **Policy and Regulated Compliance**: [IBM Cloud Framework for Financial Services](https://cloud.ibm.com/docs/framework-financial-services?topic=framework-financial-services-about), [IBM Cloud Secure Enterprise and Projects](https://cloud.ibm.com/docs/secure-enterprise), and [Secure Infrastructure for VPC](https://cloud.ibm.com/docs/secure-infrastructure-vpc) (Context-Based Restrictions and compliance baselines).
+- **Encryption and Key Management**: Customer-managed hardware encryption with [IBM Key Protect](https://cloud.ibm.com/docs/key-protect?topic=key-protect-about) and Hyper Protect Crypto Services.
+- **Core Connectivity**: Hub-and-spoke [IBM Cloud VPC](https://cloud.ibm.com/docs/vpc?topic=vpc-about-networking-for-vpc), [IBM Cloud Transit Gateway](https://cloud.ibm.com/docs/transit-gateway?topic=transit-gateway-about), and [IBM Cloud Direct Link](https://cloud.ibm.com/docs/dl).
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Red Hat OpenShift on IBM Cloud (ROKS)](https://cloud.ibm.com/docs/openshift?topic=openshift-getting-started), [IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine?topic=codeengine-getting-started), and [IBM Cloud Container Registry](https://cloud.ibm.com/docs/Registry?topic=Registry-getting-started).
+- **Shared Operational Services**: Centralized observability with [IBM Cloud Monitoring](https://cloud.ibm.com/docs/monitoring?topic=monitoring-getting-started) and [IBM Cloud Logs](https://cloud.ibm.com/docs/cloud-logs?topic=cloud-logs-getting-started), [IBM Cloud DNS Services](https://cloud.ibm.com/docs/dns-svcs), and [IBM Cloud Secrets Manager](https://cloud.ibm.com/docs/secrets-manager).
+- **Data and AI Foundations**: Shared enterprise AI and governance platforms powered by [IBM watsonx.ai](https://www.ibm.com/products/watsonx-ai), watsonx.data, and watsonx.governance.
+- **Developer Enablement**: Terraform automation via [IBM Cloud Schematics](https://cloud.ibm.com/docs/schematics) and pre-validated [Deployable Architectures](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra).
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated accounts and VPCs isolated per regulated business domain (such as core banking/ERP, customer-facing platforms, or enterprise AI workloads). Because Context-Based Restrictions, key management, and Transit Gateway routing are inherited from the Core and Platform layers, product teams can ship compliant software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | IAM, hub VPC/Transit Gateway, compliance controls, KMS, billing | Shared ROKS/Code Engine, watsonx, observability, Schematics | Regulated business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all enterprise accounts | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise IBM Cloud Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_ibm_cloud_landing_zones_core_vs_platform.jpg)](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra)
+
+</center>
+
+
 ## Cloud-native Java
 
 ### Runtimes

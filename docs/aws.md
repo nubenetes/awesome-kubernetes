@@ -201,6 +201,41 @@ You can filter by topic using the toolbar above.
 
 ## AWS Cloud Adoption Framework (AWS CAF)
 
+Scaling an enterprise AWS Organization requires a clear boundary between **multi-account foundational governance** and **shared platform enablement**. While [AWS Control Tower](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html) and [AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html) establish the baseline multi-account structure, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform/CDK repositories, pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on organization-wide governance approvals.
+
+**Core Landing Zone (Foundation and Guardrails)** — Establishes the organization-wide control plane, audit baseline, and network perimeter under which every AWS account operates:
+
+- **Identity and Privileged Access**: [AWS IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html), [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) least-privilege roles, and [Service Control Policies (SCPs)](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html).
+- **Multi-Account Hierarchy and Vending**: [AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html) Organizational Units (OUs) and automated account provisioning via [Account Factory for Terraform (AFT)](https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html).
+- **Policy and Compliance Baselines**: [AWS Control Tower](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html) controls, [AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html), [AWS Security Hub](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html), [Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html), [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html), and [AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html).
+- **Core Connectivity**: [AWS Transit Gateway](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html), [AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html), [AWS Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html), and [AWS Network Firewall](https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html).
+- **FinOps Governance**: Consolidated billing, mandatory cost-allocation tags, and [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) guardrails.
+
+**Platform Landing Zone (Shared Capabilities and Enablement)** — Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), [Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html), and [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html).
+- **Shared Operational Services**: Centralized observability with [Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Amazon Route 53 Private Hosted Zones](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-private.html), and [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html), [Amazon SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html), and [AWS Lake Formation](https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html).
+- **Developer Enablement**: Reusable [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html) and Terraform modules, [AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html) templates, and governed self-service via [AWS Service Catalog](https://docs.aws.amazon.com/servicecatalog/latest/adminguide/introduction.html).
+
+**Workload Landing Zones (Business Application Delivery)** — Dedicated AWS accounts isolated per business domain and environment (such as ERP, customer-facing platforms, or data/AI applications). Because SCP guardrails, centralized logging, and hub networking are inherited from the Core and Platform layers, product teams can deliver features continuously without re-building foundational infrastructure.
+
+Ultimately, an AWS landing zone is not merely a multi-account layout—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, perimeter network, SCPs, security baselines, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all AWS accounts | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise AWS Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](images/nubenetes_aws_landing_zones_core_vs_platform.jpg)](https://aws.amazon.com/controltower/)
+
+</center>
+
 - [==AWS Cloud Adoption Framework (AWS CAF)==](https://aws.amazon.com/cloud-adoption-framework) The AWS Cloud Adoption Framework (AWS CAF) leverages AWS experience and best practices to help you digitally transform and accelerate your business outcomes through innovative use of AWS. AWS CAF identifies specific organizational capabilities that underpin successful cloud transformations. These capabilities provide best practice guidance that helps you improve your cloud readiness. AWS CAF groups its capabilities in six perspectives: Business, People, Governance, Platform, Security, and Operations. Each perspective comprises a set of capabilities that functionally related stakeholders own or manage in the cloud transformation journey. Use the AWS CAF to identify and prioritize transformation opportunities, evaluate and improve your cloud readiness, and iteratively evolve your transformation roadmap.
 - [AWS Cloud Adoption Framework (CAF) 3.0 is Now Available](https://aws.amazon.com/blogs/aws/aws-cloud-adoption-framework-caf-3-0-is-now-available)
 

@@ -1,0 +1,230 @@
+"""
+Canonical V2 Architectural Blueprints for Enterprise Cloud Landing Zones
+(Core vs. Platform vs. Workload Operating Model) across Azure, AWS, GCP, OCI,
+and IBM Cloud.
+
+Every service reference links to HTTP-200 verified official vendor documentation,
+and every Nubenetes-branded diagram is stored in ``docs/images/`` (symlinked into
+``v2-docs/images/``).
+"""
+
+CLOUD_LANDING_ZONE_BLUEPRINTS = {
+    "azure.md": """## Architectural Blueprint: Azure Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (Microsoft CAF Alignment)"
+    Designing an enterprise Azure estate requires a clear boundary between **foundational tenant governance** and **shared platform enablement**. While Microsoft's [Cloud Adoption Framework (CAF) Azure Landing Zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) formally distinguishes between platform landing zones and application landing zones, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across IaC repositories, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on tenant-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the tenant-wide control plane and security perimeter under which every subscription operates:
+
+- **Identity and Privileged Access**: [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis), [Role-Based Access Control (RBAC)](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview), and [Privileged Identity Management (PIM)](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure).
+- **Tenant Hierarchy and Vending**: [Management Groups](https://learn.microsoft.com/en-us/azure/governance/management-groups/overview), subscription organization, and automated [Subscription Vending](https://learn.microsoft.com/en-us/azure/architecture/landing-zones/subscription-vending) standards.
+- **Policy and Compliance Baselines**: [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview) initiative assignments, [Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction), and regulatory guardrails.
+- **Core Connectivity**: [Hub-and-Spoke](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke) or [Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about) topologies, [Azure Firewall](https://learn.microsoft.com/en-us/azure/firewall/overview), [Azure ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction), and [VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways).
+- **FinOps Governance**: Mandatory [resource naming and tagging standards](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming) and [FinOps Framework](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/finops-framework) cost-control boundaries.
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks), [Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/overview), and [Azure Container Registry (ACR)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro).
+- **Shared Operational Services**: Centralized observability with [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview), [Azure Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview), and [Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/introduction/), [Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview), and [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry).
+- **Developer Enablement**: Reusable Terraform and Bicep modules via [Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/) and the [Azure Landing Zone IaC Accelerator](https://azure.github.io/Azure-Landing-Zones/accelerator/), CI/CD templates, and automated platform operations.
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated subscriptions where application teams deploy business workloads (such as ERP, customer-facing platforms, or manufacturing systems). Because identity, network routing, and policy compliance are inherited from the Core and Platform layers, product teams can ship software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an Azure landing zone is not merely a topology of cloud resources—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, perimeter network, policy, compliance, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all workload subscriptions | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise Azure Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_azure_landing_zones_core_vs_platform.jpg)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
+
+</center>
+""",
+    "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (AWS Control Tower and Multi-Account Strategy)"
+    Scaling an enterprise AWS Organization requires a clear boundary between **multi-account foundational governance** and **shared platform enablement**. While [AWS Control Tower](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html) and [AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html) establish the baseline multi-account structure, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform/CDK repositories, pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on organization-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the organization-wide control plane, audit baseline, and network perimeter under which every AWS account operates:
+
+- **Identity and Privileged Access**: [AWS IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html), [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) least-privilege roles, and [Service Control Policies (SCPs)](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html).
+- **Multi-Account Hierarchy and Vending**: [AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html) Organizational Units (OUs) and automated account provisioning via [Account Factory for Terraform (AFT)](https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html).
+- **Policy and Compliance Baselines**: [AWS Control Tower](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html) controls, [AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html), [AWS Security Hub](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html), [Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html), [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html), and [AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html).
+- **Core Connectivity**: [AWS Transit Gateway](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html), [AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html), [AWS Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html), and [AWS Network Firewall](https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html).
+- **FinOps Governance**: Consolidated billing, mandatory cost-allocation tags, and [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) guardrails.
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), [Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html), and [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html).
+- **Shared Operational Services**: Centralized observability with [Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Amazon Route 53 Private Hosted Zones](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-private.html), and [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html), [Amazon SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html), and [AWS Lake Formation](https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html).
+- **Developer Enablement**: Reusable [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html) and Terraform modules, [AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html) templates, and governed self-service via [AWS Service Catalog](https://docs.aws.amazon.com/servicecatalog/latest/adminguide/introduction.html).
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated AWS accounts isolated per business domain and environment (such as ERP, customer-facing platforms, or data/AI applications). Because SCP guardrails, centralized logging, and hub networking are inherited from the Core and Platform layers, product teams can deliver features continuously without re-building foundational infrastructure.
+
+Ultimately, an AWS landing zone is not merely a multi-account layout—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, perimeter network, SCPs, security baselines, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all AWS accounts | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise AWS Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_aws_landing_zones_core_vs_platform.jpg)](https://aws.amazon.com/controltower/)
+
+</center>
+""",
+    "GoogleCloudPlatform.md": """## Architectural Blueprint: GCP Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (Google Cloud Enterprise Foundations)"
+    Scaling an enterprise Google Cloud Organization requires a clear boundary between **foundational organization governance** and **shared platform enablement**. While Google Cloud's [Landing Zone Design Guide](https://cloud.google.com/architecture/landing-zones) defines the core resource hierarchy and security baselines, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform repositories, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on org-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the organization-wide control plane, network perimeter, and compliance posture under which every GCP project operates:
+
+- **Identity and Privileged Access**: [Cloud Identity](https://cloud.google.com/identity/docs/overview), [Google Cloud IAM](https://cloud.google.com/iam/docs/overview), and just-in-time elevation via [Privileged Access Manager (PAM)](https://cloud.google.com/iam/docs/pam-overview).
+- **Organization Hierarchy and Vending**: [Resource Manager Folders](https://cloud.google.com/resource-manager/docs/creating-managing-folders), automated Project Factory provisioning, and [Cloud Billing FinOps Hub](https://cloud.google.com/billing/docs/how-to/finops-hub).
+- **Policy and Compliance Baselines**: [Organization Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview), [Assured Workloads](https://cloud.google.com/assured-workloads/docs/overview), and data-exfiltration boundaries with [VPC Service Controls](https://cloud.google.com/vpc-service-controls/docs/overview).
+- **Security Baselines**: [Security Command Center](https://cloud.google.com/security-command-center/docs/security-command-center-overview), [Cloud Audit Logs](https://cloud.google.com/logging/docs/audit), and [Cloud Key Management Service (KMS)](https://docs.cloud.google.com/kms/docs/key-management-service).
+- **Core Connectivity**: [Shared VPC](https://cloud.google.com/vpc/docs/shared-vpc), [Network Connectivity Center](https://cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview), [Cloud Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/dedicated-overview), and [Cloud Armor](https://cloud.google.com/armor/docs/cloud-armor-overview).
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Google Kubernetes Engine (GKE)](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), [Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run), and [Artifact Registry](https://cloud.google.com/artifact-registry/docs/overview).
+- **Shared Operational Services**: Centralized observability with [Cloud Monitoring](https://cloud.google.com/monitoring/docs/monitoring-overview), [Cloud DNS](https://cloud.google.com/dns/docs/overview), and [Secret Manager](https://cloud.google.com/secret-manager/docs/overview).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [Vertex AI](https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform), [BigQuery](https://cloud.google.com/bigquery/docs/introduction), and [Dataplex](https://cloud.google.com/dataplex/docs/introduction).
+- **Developer Enablement**: Reusable Terraform blueprints via [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric), [Cloud Build](https://cloud.google.com/build/docs/overview), [Cloud Deploy](https://cloud.google.com/deploy/docs/overview), and multi-cluster governance with [GKE Fleets](https://cloud.google.com/anthos/fleet-management/docs/overview).
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated GCP service projects attached to Shared VPCs where application teams deploy business workloads (such as ERP, customer-facing platforms, or data/AI applications). Because organization policies, VPC Service Controls, and identity guardrails are inherited from the Core and Platform layers, product teams can ship software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, a GCP landing zone is not merely a folder and project tree—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, Shared VPC, org policies, VPC-SC, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all GCP projects | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise GCP Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_gcp_landing_zones_core_vs_platform.jpg)](https://cloud.google.com/architecture/landing-zones)
+
+</center>
+""",
+    "oraclecloud.md": """## Architectural Blueprint: OCI Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (OCI CIS and Open Landing Zone Alignment)"
+    Scaling an enterprise Oracle Cloud Infrastructure (OCI) Tenancy requires a clear boundary between **foundational tenancy governance** and **shared platform enablement**. While Oracle's [CIS OCI Landing Zone Blueprint](https://docs.oracle.com/en/solutions/cis-oci-benchmark/index.html) and [OCI Open Landing Zone](https://github.com/oci-landing-zones/terraform-oci-open-lz) define compartment hierarchies and CIS security baselines, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform stacks, Resource Manager pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on tenancy-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the tenancy-wide control plane, CIS security posture, and network perimeter under which every compartment operates:
+
+- **Identity and Privileged Access**: [OCI IAM Identity Domains](https://docs.oracle.com/en-us/iaas/Content/Identity/home.htm), dynamic groups, and least-privilege IAM policies.
+- **Tenancy Hierarchy and FinOps**: [Compartment hierarchy](https://docs.oracle.com/en-us/iaas/Content/Identity/compartments/managingcompartments.htm), compartment quotas, tag defaults, and [OCI Cost Analysis](https://docs.oracle.com/en-us/iaas/Content/Billing/Concepts/costanalysisoverview.htm).
+- **Policy and Security Baselines**: Preventive [OCI Security Zones](https://docs.oracle.com/en-us/iaas/security-zone/using/security-zones.htm), detective [OCI Cloud Guard](https://docs.oracle.com/en-us/iaas/cloud-guard/using/index.htm), and hardware-backed encryption with [OCI Vault](https://docs.oracle.com/en-us/iaas/Content/KeyManagement/Concepts/keyoverview.htm).
+- **Core Connectivity**: Hub-and-spoke [Virtual Cloud Networks (VCN)](https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/overview.htm), [Dynamic Routing Gateway (DRG v2)](https://docs.oracle.com/en-us/iaas/Content/Network/Tasks/managingDRGs.htm), [OCI FastConnect](https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/fastconnect.htm), and [OCI Network Firewall](https://docs.oracle.com/en-us/iaas/Content/network-firewall/overview.htm).
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [OCI Kubernetes Engine (OKE)](https://docs.oracle.com/en-us/iaas/Content/ContEng/Concepts/contengoverview.htm) and [OCI Container Registry (OCIR)](https://docs.oracle.com/en-us/iaas/Content/Registry/Concepts/registryoverview.htm).
+- **Shared Operational Services**: Centralized observability with [OCI Monitoring](https://docs.oracle.com/en-us/iaas/Content/Monitoring/Concepts/monitoringoverview.htm) and [OCI Logging Analytics](https://docs.oracle.com/en-us/iaas/logging-analytics/home.htm), [Private DNS](https://docs.oracle.com/en-us/iaas/Content/DNS/Concepts/dnszonemanagement.htm), and [OCI Bastion](https://docs.oracle.com/en-us/iaas/Content/Bastion/Concepts/bastionoverview.htm).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [OCI Generative AI](https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm) and [Oracle Autonomous Database](https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/index.html).
+- **Developer Enablement**: [OCI DevOps](https://docs.oracle.com/en-us/iaas/Content/devops/using/home.htm), [OCI Resource Manager](https://docs.oracle.com/en-us/iaas/Content/ResourceManager/Concepts/resourcemanager.htm), and modular Terraform stacks via [OCI Open Landing Zone](https://github.com/oci-landing-zones/terraform-oci-open-lz).
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated workload compartments isolated per business system and lifecycle stage (such as ERP, customer-facing platforms, or data/AI applications). Because Security Zones, Cloud Guard recipes, and DRG routing are inherited from the Core and Platform layers, product teams can deploy mission-critical workloads rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an OCI landing zone is not merely a compartment tree—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity domains, hub VCN/DRG, Security Zones, Cloud Guard, FinOps | Shared OKE, data/AI, observability, CI/CD, Resource Manager | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all OCI compartments | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise OCI Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_oci_landing_zones_core_vs_platform.jpg)](https://docs.oracle.com/en/solutions/cis-oci-benchmark/index.html)
+
+</center>
+""",
+    "ibm_cloud.md": """## Architectural Blueprint: IBM Cloud Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (IBM Cloud Framework for Financial Services Alignment)"
+    Scaling a regulated enterprise IBM Cloud estate requires a clear boundary between **foundational enterprise governance** and **shared platform enablement**. While the [IBM Cloud Framework for Financial Services](https://cloud.ibm.com/docs/framework-financial-services?topic=framework-financial-services-about) and [IBM Cloud Deployable Reference Architectures](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra) codify zero-trust compliance controls, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Schematics workspaces, IBM Cloud Projects, and operational teams. Isolating low-churn, compliance-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on enterprise-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the enterprise-wide control plane, regulated compliance posture, and network perimeter under which every IBM Cloud account operates:
+
+- **Identity and Enterprise Hierarchy**: [IBM Cloud IAM, Account, and Enterprise Management](https://cloud.ibm.com/docs/account) (Access Groups, Trusted Profiles, Enterprise Account Groups, and Resource Groups).
+- **Policy and Regulated Compliance**: [IBM Cloud Framework for Financial Services](https://cloud.ibm.com/docs/framework-financial-services?topic=framework-financial-services-about), [IBM Cloud Secure Enterprise and Projects](https://cloud.ibm.com/docs/secure-enterprise), and [Secure Infrastructure for VPC](https://cloud.ibm.com/docs/secure-infrastructure-vpc) (Context-Based Restrictions and compliance baselines).
+- **Encryption and Key Management**: Customer-managed hardware encryption with [IBM Key Protect](https://cloud.ibm.com/docs/key-protect?topic=key-protect-about) and Hyper Protect Crypto Services.
+- **Core Connectivity**: Hub-and-spoke [IBM Cloud VPC](https://cloud.ibm.com/docs/vpc?topic=vpc-about-networking-for-vpc), [IBM Cloud Transit Gateway](https://cloud.ibm.com/docs/transit-gateway?topic=transit-gateway-about), and [IBM Cloud Direct Link](https://cloud.ibm.com/docs/dl).
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Red Hat OpenShift on IBM Cloud (ROKS)](https://cloud.ibm.com/docs/openshift?topic=openshift-getting-started), [IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine?topic=codeengine-getting-started), and [IBM Cloud Container Registry](https://cloud.ibm.com/docs/Registry?topic=Registry-getting-started).
+- **Shared Operational Services**: Centralized observability with [IBM Cloud Monitoring](https://cloud.ibm.com/docs/monitoring?topic=monitoring-getting-started) and [IBM Cloud Logs](https://cloud.ibm.com/docs/cloud-logs?topic=cloud-logs-getting-started), [IBM Cloud DNS Services](https://cloud.ibm.com/docs/dns-svcs), and [IBM Cloud Secrets Manager](https://cloud.ibm.com/docs/secrets-manager).
+- **Data and AI Foundations**: Shared enterprise AI and governance platforms powered by [IBM watsonx.ai](https://www.ibm.com/products/watsonx-ai), watsonx.data, and watsonx.governance.
+- **Developer Enablement**: Terraform automation via [IBM Cloud Schematics](https://cloud.ibm.com/docs/schematics) and pre-validated [Deployable Architectures](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra).
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated accounts and VPCs isolated per regulated business domain (such as core banking/ERP, customer-facing platforms, or enterprise AI workloads). Because Context-Based Restrictions, key management, and Transit Gateway routing are inherited from the Core and Platform layers, product teams can ship compliant software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | IAM, hub VPC/Transit Gateway, compliance controls, KMS, billing | Shared ROKS/Code Engine, watsonx, observability, Schematics | Regulated business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all enterprise accounts | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise IBM Cloud Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_ibm_cloud_landing_zones_core_vs_platform.jpg)](https://cloud.ibm.com/docs/deployable-reference-architectures?topic=deployable-reference-architectures-vsi-ra)
+
+</center>
+""",
+}

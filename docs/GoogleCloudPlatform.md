@@ -79,6 +79,41 @@
 
 ## Google Landing Zone
 
+Scaling an enterprise Google Cloud Organization requires a clear boundary between **foundational organization governance** and **shared platform enablement**. While Google Cloud's [Landing Zone Design Guide](https://cloud.google.com/architecture/landing-zones) defines the core resource hierarchy and security baselines, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform repositories, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on org-wide governance approvals.
+
+**Core Landing Zone (Foundation and Guardrails)** — Establishes the organization-wide control plane, network perimeter, and compliance posture under which every GCP project operates:
+
+- **Identity and Privileged Access**: [Cloud Identity](https://cloud.google.com/identity/docs/overview), [Google Cloud IAM](https://cloud.google.com/iam/docs/overview), and just-in-time elevation via [Privileged Access Manager (PAM)](https://cloud.google.com/iam/docs/pam-overview).
+- **Organization Hierarchy and Vending**: [Resource Manager Folders](https://cloud.google.com/resource-manager/docs/creating-managing-folders), automated Project Factory provisioning, and [Cloud Billing FinOps Hub](https://cloud.google.com/billing/docs/how-to/finops-hub).
+- **Policy and Compliance Baselines**: [Organization Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview), [Assured Workloads](https://cloud.google.com/assured-workloads/docs/overview), and data-exfiltration boundaries with [VPC Service Controls](https://cloud.google.com/vpc-service-controls/docs/overview).
+- **Security Baselines**: [Security Command Center](https://cloud.google.com/security-command-center/docs/security-command-center-overview), [Cloud Audit Logs](https://cloud.google.com/logging/docs/audit), and [Cloud Key Management Service (KMS)](https://docs.cloud.google.com/kms/docs/key-management-service).
+- **Core Connectivity**: [Shared VPC](https://cloud.google.com/vpc/docs/shared-vpc), [Network Connectivity Center](https://cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview), [Cloud Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/dedicated-overview), and [Cloud Armor](https://cloud.google.com/armor/docs/cloud-armor-overview).
+
+**Platform Landing Zone (Shared Capabilities and Enablement)** — Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [Google Kubernetes Engine (GKE)](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), [Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run), and [Artifact Registry](https://cloud.google.com/artifact-registry/docs/overview).
+- **Shared Operational Services**: Centralized observability with [Cloud Monitoring](https://cloud.google.com/monitoring/docs/monitoring-overview), [Cloud DNS](https://cloud.google.com/dns/docs/overview), and [Secret Manager](https://cloud.google.com/secret-manager/docs/overview).
+- **Data and AI Foundations**: Shared analytics and AI platforms including [Vertex AI](https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform), [BigQuery](https://cloud.google.com/bigquery/docs/introduction), and [Dataplex](https://cloud.google.com/dataplex/docs/introduction).
+- **Developer Enablement**: Reusable Terraform blueprints via [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric), [Cloud Build](https://cloud.google.com/build/docs/overview), [Cloud Deploy](https://cloud.google.com/deploy/docs/overview), and multi-cluster governance with [GKE Fleets](https://cloud.google.com/anthos/fleet-management/docs/overview).
+
+**Workload Landing Zones (Business Application Delivery)** — Dedicated GCP service projects attached to Shared VPCs where application teams deploy business workloads (such as ERP, customer-facing platforms, or data/AI applications). Because organization policies, VPC Service Controls, and identity guardrails are inherited from the Core and Platform layers, product teams can ship software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, a GCP landing zone is not merely a folder and project tree—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, Shared VPC, org policies, VPC-SC, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all GCP projects | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise GCP Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](images/nubenetes_gcp_landing_zones_core_vs_platform.jpg)](https://cloud.google.com/architecture/landing-zones)
+
+</center>
+
 - [medium.com/google-cloud: Design your Landing Zone — Design Considerations Part 4— IaC, GitOps and CI/CD (Google Cloud Adoption Series)](https://medium.com/google-cloud/design-your-landing-zone-design-considerations-part-4-iac-gitops-and-ci-cd-google-cloud-ae3f533c6dbd)
 
 ## Dev Library
