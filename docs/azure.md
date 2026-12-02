@@ -251,7 +251,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 <center markdown="1">
 
-![Enterprise Azure Landing Zone Architecture comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](images/azure_landing_zones_core_vs_platform.jpg)
+[![Enterprise Azure Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](images/nubenetes_azure_landing_zones_core_vs_platform.jpg)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
 
 </center>
 
