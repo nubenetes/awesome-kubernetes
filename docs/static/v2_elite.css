@@ -2225,6 +2225,9 @@ input[type="text"] {
 .devops-stack-image--ai {
   aspect-ratio: 1164 / 1428;
 }
+.devops-stack-image--agentic-9l {
+  aspect-ratio: 1600 / 1020;
+}
 .devops-stack-toolbar {
   display: flex;
   align-items: center;

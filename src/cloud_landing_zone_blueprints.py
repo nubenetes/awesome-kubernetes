@@ -427,6 +427,10 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 | **8. Trust Layer** | Guardrails, evals, tracing, kill switch | Prompt injection, drift, un-audited actions | NeMo Guardrails, Ragas, Langfuse, OTel |
 | **9. CI/CD Ops** | Versioned prompts, eval gates, canaries | Silent prompt regressions in production | GitHub Actions, Docker, Helm, Argo CD |
 
+!!! tip "Why Kubernetes Matters — And Why This Is the Natural Evolution of DevOps and SRE"
+    - **Kubernetes as the Production Backbone (Layers 2, 4, 5, 7, 8 and 9)**: Even when foundation models are consumed via managed APIs, **Kubernetes** (AKS, EKS, GKE, or OpenShift) provides the resilient execution plane for long-running async agent workers ([Kafka](https://kafka.apache.org/documentation/), [Temporal](https://docs.temporal.io/), [KEDA](https://keda.sh/docs/latest/)), sandboxed [MCP](https://modelcontextprotocol.io/introduction) tool servers with NetworkPolicies and per-agent OIDC identities, AI Gateways, self-hosted [vLLM](https://docs.vllm.ai/en/latest/) GPU inference, and progressive GitOps rollouts ([Helm](https://helm.sh/docs/), [Argo CD](https://argo-cd.readthedocs.io/en/stable/)).
+    - **The Natural Evolution of DevOps and SRE Profiles**: DevOps and SRE teams already own GitOps, autoscaling, zero-trust networking, observability, SLOs, and automated rollbacks. Production Agentic AI extends those exact same disciplines to **non-deterministic** workloads: prompts and agent graphs become versioned artifacts, CI gates add automated quality evals ([Ragas](https://docs.ragas.io/en/stable/)), and SRE golden signals expand to track **quality, latency, guardrail compliance, and token unit economics** ([OpenTelemetry](https://opentelemetry.io/docs/), [Langfuse](https://langfuse.com/docs)).
+
 <center markdown="1">
 
 [![Production Agentic AI System Design by Nubenetes showing the 9 Architectural Layers Beyond the LLM](/images/nubenetes_agentic_system_design_9_layers.svg)](https://modelcontextprotocol.io/introduction)
