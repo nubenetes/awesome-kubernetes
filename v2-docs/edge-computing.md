@@ -18,6 +18,49 @@ description: "Curated, AI-ranked Edge Computing resources for the 2026 Cloud Nat
 !!! info "Architectural Context"
     Detailed reference for Edge Computing in the context of Cloud Providers (Hyperscalers).
 
+## Architectural Blueprint: Edge Computing (Core vs. Platform)
+
+!!! info "Operating Model Boundary (Cloud Control Plane vs. Distributed Edge)"
+    Operating distributed edge fleets at scale requires a clear boundary between **central zero-trust governance** and **distributed edge runtime enablement**. Unlike centralized hyperscaler regions, edge estates must survive intermittent or disconnected WAN links while maintaining strict fleet attestation and policy compliance. Separating the **Central Core Plane** from the **Edge Platform Plane** isolates signed supply-chain and identity foundations from staged over-the-air (OTA) runtime rollouts across hundreds or thousands of remote sites.
+
+### Central Core Plane (Zero-Trust and Fleet Guardrails)
+
+Establishes the centralized trust anchor, policy engine, and secure backhaul governing every remote edge node:
+
+- **Fleet Identity and Attestation**: Workload identity with [SPIFFE and SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/), mutual TLS (mTLS), and hardware root-of-trust (TPM / Secure Boot).
+- **Connectivity and Mesh**: Encrypted edge-to-cloud tunnels via [WireGuard](https://www.wireguard.com/), private backhaul, and zero-trust edge access via [Cloudflare One](https://developers.cloudflare.com/cloudflare-one/).
+- **Policy and Supply Chain Compliance**: Declarative admission guardrails with [Open Policy Agent (OPA)](https://www.openpolicyagent.org/docs/latest/) and [Kyverno](https://kyverno.io/docs/introduction/), signed container images, and SBOM verification.
+
+### Edge Platform Plane (Distributed Runtime and Enablement)
+
+Delivers lightweight, resilient runtimes, fleet GitOps, and local AI inference capabilities across heterogeneous edge hardware:
+
+- **Lightweight Edge Runtimes**: [K3s](https://docs.k3s.io/), [KubeEdge](https://kubeedge.io/docs/), [MicroShift](https://github.com/openshift/microshift), [Akri](https://docs.akri.sh/) for leaf-device discovery, and [WasmEdge](https://wasmedge.org/docs/) for ultra-low-footprint WebAssembly workloads.
+- **Fleet GitOps and OTA Lifecycle**: Declarative fleet synchronization with [Argo CD](https://argo-cd.readthedocs.io/en/stable/), [Flux](https://fluxcd.io/flux/), and [Open Cluster Management (OCM)](https://open-cluster-management.io/docs/concepts/architecture/).
+- **Store-and-Forward Observability**: Local telemetry buffering and aggregation via [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) and [Prometheus](https://prometheus.io/docs/introduction/overview/).
+- **Edge AI and Local Inference**: Hardware-accelerated local inference with [NVIDIA Embedded and Jetson](https://developer.nvidia.com/embedded-computing), [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM), and [ONNX Runtime](https://onnxruntime.ai/docs/).
+
+### Edge Workload Sites (Autonomous Local Execution)
+
+Distributed retail/branch sites, industrial IoT factories, and telco 5G MEC nodes executing latency-sensitive applications locally. Because identity attestation, policy guardrails, and GitOps reconciliation are inherited from the Central Core and Edge Platform planes, site teams can deploy local applications that continue operating seamlessly even during WAN outages.
+
+Ultimately, an enterprise edge architecture is not merely distributed hardware—it is the executable blueprint of a resilient, zero-trust fleet operating model.
+
+| Dimension | Central Core Plane | Edge Platform Plane | Edge Workload Sites |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and attest fleets | Enable and orchestrate edge | Deliver low-latency local apps |
+| **Core Scope** | SPIFFE/mTLS, Zero-Trust mesh, OPA/Kyverno, immutable OS | K3s/KubeEdge/Wasm, GitOps/OTA, OpenTelemetry, Edge AI | Retail/branch apps, Industrial IoT, 5G MEC workloads |
+| **Ownership** | Security and Cloud Architecture | Edge Platform Engineering | Site / OT and Product Teams |
+| **Change Cadence** | Low-frequency, signed releases | Scheduled staged OTA rollouts | Iterative local application updates |
+| **Consumers** | Edge platforms and all remote sites | Edge workloads and OT teams | Local sensors, stores, and end users |
+
+<center markdown="1">
+
+[![Enterprise Edge Computing Architecture by Nubenetes comparing Central Core Plane, Edge Platform Plane, and Edge Workload Sites](/images/nubenetes_edge_computing_core_vs_platform.jpg)](https://kubeedge.io/docs/)
+
+</center>
+
+
 ## Architecture
 
 ### Edge Computing (1)
