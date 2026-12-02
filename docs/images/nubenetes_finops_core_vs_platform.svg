@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="wlHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Header Left (2-line title cleanly within x=40..495) -->
+  <text x="40" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.5" fill="#059669">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="40" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A">Cloud FinOps:</text>
+  <text x="40" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A">Core vs. Platform</text>
+  <text x="40" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" fill="#475569">Separating billing governance and commitments</text>
+  <text x="40" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" fill="#475569">from automated allocation and elastic rightsizing.</text>
+
+  <!-- Key Principles Card -->
+  <rect x="40" y="218" width="455" height="420" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="62" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Key Principles</text>
+  
+  <rect x="60" y="290" width="415" height="96" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="92" cy="338" r="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="92" y="344" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">01</text>
+  <text x="124" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Inform, Optimize, Operate</text>
+  <text x="124" y="346" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Core sets FOCUS taxonomy, budgets, and rates;</text>
+  <text x="124" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Platform automates visibility and elastic scaling.</text>
+  <rect x="60" y="400" width="415" height="96" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="92" cy="448" r="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="92" y="454" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">02</text>
+  <text x="124" y="434" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Shift-Left Cost Control</text>
+  <text x="124" y="456" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Surface pull-request cost impact in CI/CD before</text>
+  <text x="124" y="474" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">cloud or GPU infrastructure is provisioned.</text>
+  <rect x="60" y="510" width="415" height="96" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="92" cy="558" r="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="92" y="564" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">03</text>
+  <text x="124" y="544" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Unit Economics First</text>
+  <text x="124" y="566" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Measure cost per request, per tenant, and per</text>
+  <text x="124" y="584" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">1M LLM tokens inside daily engineering workflows.</text>
+
+  <!-- Main Right Architecture Container -->
+  <rect x="520" y="34" width="1040" height="604" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1040" y="72" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Enterprise Cloud FinOps Architecture</text>
+
+  <!-- Inner Dashed Estate Frame -->
+  <rect x="536" y="90" width="1008" height="534" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <text x="1040" y="116" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">Multi-Cloud, Kubernetes &amp; AI Cost Estate</text>
+
+  <!-- Core Column Box -->
+  <rect x="548" y="134" width="430" height="384" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <path d="M548,146 Q548,134 560,134 L966,134 Q978,134 978,146 L978,220 L548,220 Z" fill="#059669"/>
+  <text x="763" y="172" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Core FinOps Governance</text>
+  <text x="763" y="198" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#E2E8F0">Taxonomy, Policy &amp; Commitments</text>
+  
+  <rect x="558" y="236" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="763" y="260" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Open Billing &amp; Taxonomy</text>
+  <text x="763" y="280" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">FOCUS Spec, Mandatory Tagging, Org Hierarchy</text>
+  <rect x="558" y="304" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="763" y="328" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Rate Optimization</text>
+  <text x="763" y="348" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Savings Plans, Reserved Instances, CUDs</text>
+  <rect x="558" y="372" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="763" y="396" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Budgets &amp; Chargeback</text>
+  <text x="763" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Automated Budgets, Anomaly Alerts, Showback</text>
+  <rect x="558" y="440" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="763" y="464" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">AI &amp; GPU Economics</text>
+  <text x="763" y="484" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">GPU Quotas, Token Unit Cost, Multi-Cloud Audit</text>
+
+  <!-- Platform Column Box -->
+  <rect x="1102" y="134" width="430" height="384" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+  <path d="M1102,146 Q1102,134 1114,134 L1520,134 Q1532,134 1532,146 L1532,220 L1102,220 Z" fill="#0284C7"/>
+  <text x="1317" y="172" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">FinOps Platform Enablement</text>
+  <text x="1317" y="198" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#E2E8F0">Allocation, Autoscaling &amp; Shift-Left</text>
+  
+  <rect x="1112" y="236" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1317" y="260" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">K8s Cost Allocation</text>
+  <text x="1317" y="280" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">OpenCost (CNCF), Kubecost, Namespace Attribution</text>
+  <rect x="1112" y="304" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1317" y="328" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Cloud FinOps Hubs</text>
+  <text x="1317" y="348" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">AWS Cost Explorer, Azure FinOps Toolkit, GCP Hub</text>
+  <rect x="1112" y="372" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1317" y="396" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Elastic Rightsizing</text>
+  <text x="1317" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Karpenter, HPA / VPA, KEDA, Spot Orchestration</text>
+  <rect x="1112" y="440" width="410" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1317" y="464" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Shift-Left CI/CD</text>
+  <text x="1317" y="484" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Infracost PR Checks, OPA / Kyverno Policies</text>
+
+  <!-- Bidirectional Arrow -->
+  <line x1="984" y1="326" x2="1096" y2="326" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="984,326 994,320 994,332" fill="#334155"/>
+  <polygon points="1096,326 1086,320 1086,332" fill="#334155"/>
+  <rect x="994" y="294" width="92" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1040" y="319" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Aligned &amp;</text>
+  <text x="1040" y="338" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Automated</text>
+
+  <!-- Downward Arrows -->
+  <line x1="763" y1="518" x2="763" y2="540" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="763,542 757,532 769,532" fill="#334155"/>
+  <line x1="1317" y1="518" x2="1317" y2="540" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="1317,542 1311,532 1323,532" fill="#334155"/>
+
+  <!-- Workload Container -->
+  <rect x="548" y="542" width="984" height="86" rx="10" fill="#EFF6FF" stroke="#334155" stroke-width="1.5"/>
+  <path d="M548,552 Q548,542 558,542 L1522,542 Q1532,542 1532,552 L1532,572 L548,572 Z" fill="url(#wlHeader)"/>
+  <text x="1040" y="562" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Engineering &amp; Product Workloads — Unit-Cost Ownership</text>
+  
+  <rect x="562" y="578" width="308" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="716" y="603" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">SaaS &amp; API Teams</text>
+  <rect x="884" y="578" width="308" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1038" y="603" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Data &amp; Analytics Teams</text>
+  <rect x="1206" y="578" width="308" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1360" y="603" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">AI &amp; GPU Engineering Teams</text>
+
+  <!-- Operating Model Comparison Table -->
+  <text x="40" y="670" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">Operating Model Comparison</text>
+  <rect x="40" y="682" width="1520" height="34" rx="6" fill="#0F172A"/>
+  <text x="58" y="704" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Dimension</text>
+  <text x="480" y="704" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Core FinOps Governance</text>
+  <text x="920" y="704" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">FinOps Platform Enablement</text>
+  <text x="1340" y="704" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Product &amp; Eng Workloads</text>
+  
+  <rect x="40" y="716" width="1520" height="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="737" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Mandate</text>
+  <text x="480" y="737" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Govern rates &amp; budgets</text>
+  <text x="920" y="737" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Enable visibility &amp; automation</text>
+  <text x="1340" y="737" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Optimize unit economics</text>
+  <rect x="40" y="748" width="1520" height="32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="769" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Ownership</text>
+  <text x="480" y="769" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">FinOps CoE &amp; Finance</text>
+  <text x="920" y="769" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Platform Engineering</text>
+  <text x="1340" y="769" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Application / Product Teams</text>
+  <rect x="40" y="780" width="1520" height="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="801" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Change Cadence</text>
+  <text x="480" y="801" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Monthly / quarterly reviews</text>
+  <text x="920" y="801" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Continuous tooling releases</text>
+  <text x="1340" y="801" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Daily PR &amp; runtime tuning</text>
+  <rect x="40" y="812" width="1520" height="32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="833" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Consumers</text>
+  <text x="480" y="833" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Executives, Finance &amp; BUs</text>
+  <text x="920" y="833" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Engineering &amp; SRE teams</text>
+  <text x="1340" y="833" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">Business stakeholders</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="862" x2="1560" y2="862" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="886" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="886" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">FINOPS / CLOUD FINANCIAL MANAGEMENT / ARCHITECTURE</text>
+</svg>
