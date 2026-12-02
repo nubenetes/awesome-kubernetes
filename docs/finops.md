@@ -15,6 +15,40 @@
 
 ## Introduction
 
+Scaling cloud financial management across multi-cloud, Kubernetes, and AI/GPU estates requires a clear boundary between **centralized billing governance and rate commitments** and **automated engineering enablement**. Grounded in the [FinOps Foundation Framework](https://www.finops.org/framework/) and the open [FOCUS Billing Specification](https://focus.finops.org/), explicitly separating **Core FinOps Governance** from **FinOps Platform Enablement** ensures Finance and the FinOps CoE govern commitments and budgets while Platform Engineering automates real-time cost attribution, elastic scaling, and shift-left PR cost checks.
+
+**Core FinOps Governance (Taxonomy, Policy and Commitments)** — Establishes the financial taxonomy, rate optimization strategy, and executive visibility governing the entire cloud estate:
+
+- **Open Billing and Taxonomy**: Standardized multi-cloud schemas via [FOCUS](https://focus.finops.org/), mandatory cost-allocation tagging, and enterprise account/namespace hierarchies.
+- **Rate Optimization**: Centralized commitment portfolios covering [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html), Reserved Instances, and [Google Cloud Committed Use Discounts (CUDs)](https://cloud.google.com/docs/cuds).
+- **Budgets, Anomalies and Chargeback**: Automated budget thresholds, real-time anomaly alerts, and showback/chargeback alignment across business units.
+- **AI and GPU Economics**: GPU quota ceilings, token unit-cost benchmarks, and multi-cloud inference/training spend transparency.
+
+**FinOps Platform Enablement (Allocation, Autoscaling and Shift-Left)** — Delivers real-time cost visibility, automated Kubernetes rightsizing, and CI/CD guardrails directly inside engineering workflows:
+
+- **Kubernetes Cost Allocation**: Namespace, label, and pod-level attribution using CNCF [OpenCost](https://www.opencost.io/docs/) and [Kubecost](https://www.kubecost.com/).
+- **Cloud-Native FinOps Hubs**: [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html), [Microsoft FinOps Framework](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/finops-framework) and [FinOps Toolkit](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/finops-toolkit-overview), [Google Cloud FinOps Hub](https://cloud.google.com/billing/docs/how-to/finops-hub), and [OCI Cost Analysis](https://docs.oracle.com/en-us/iaas/Content/Billing/Concepts/costanalysisoverview.htm).
+- **Elastic Compute and Rightsizing**: Automated node provisioning and pod scaling via [Karpenter](https://karpenter.sh/docs/), [Horizontal Pod Autoscaler (HPA)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/), [Vertical Pod Autoscaler (VPA)](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler), and [KEDA](https://keda.sh/docs/latest/).
+- **Shift-Left CI/CD Controls**: Pull-request cost estimation with [Infracost](https://www.infracost.io/docs/) and policy-as-code cost guardrails via [OPA](https://www.openpolicyagent.org/docs/latest/) and [Kyverno](https://kyverno.io/docs/introduction/).
+
+**Engineering and Product Workloads (Unit-Cost Ownership)** — SaaS/API teams, data and analytics teams, and AI/GPU engineering teams owning unit-economics KPIs (cost per request, per tenant, or per 1M LLM tokens). Because billing normalization, commitment coverage, and automated rightsizing are handled by the Core and Platform layers, engineering teams can optimize architecture efficiency continuously without manual spreadsheet reconciliation.
+
+Ultimately, enterprise FinOps is not merely cost cutting—it is the executable operating model that connects cloud engineering decisions directly to business unit economics.
+
+| Dimension | Core FinOps Governance | FinOps Platform Enablement | Product and Eng Workloads |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern rates and budgets | Enable visibility and automation | Optimize unit economics |
+| **Core Scope** | FOCUS spec, tagging, Savings Plans/CUDs, chargeback, AI quotas | OpenCost/Kubecost, Cloud FinOps Hubs, Karpenter/HPA/VPA, Infracost | SaaS/API efficiency, data pipelines, LLM/GPU unit cost |
+| **Ownership** | FinOps CoE and Finance | Platform Engineering | Application and Product Teams |
+| **Change Cadence** | Monthly / quarterly reviews | Continuous tooling releases | Daily PR and runtime tuning |
+| **Consumers** | Executives, Finance, and BUs | Engineering and SRE teams | Business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise Cloud FinOps Architecture by Nubenetes comparing Core FinOps Governance, FinOps Platform Enablement, and Product Workloads](images/nubenetes_finops_core_vs_platform.svg)](https://www.finops.org/framework/)
+
+</center>
+
 - [FinOps Foundation: FinOps.org](https://www.finops.org) Collaborative, Real-Time Cloud Financial Management
 - [medium: DevOps, NoOps, and Now FinOps?](https://medium.com/better-programming/devops-noops-finops-64e0df91bcb8) Why do we need an accountant in IT?
 - [padok.fr: FinOps, or the Culture of Cloud Cost Optimization](https://www.theodo.com/en-fr/blog/what-is-finops-and-what-are-its-best-practices)

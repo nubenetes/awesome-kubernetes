@@ -24,6 +24,40 @@
 
 ## Serverless Architectures
 
+Scaling enterprise serverless and event-driven estates requires a clear boundary between **central security and cost guardrails** and **shared runtime enablement**. While the [CNCF Serverless Working Group](https://github.com/cncf/wg-serverless) and [CloudEvents](https://cloudevents.io/) standardize event-driven portability, explicitly separating the **Core Governance Plane** from the **Platform Enablement Plane** prevents function sprawl, overly permissive IAM roles, and denial-of-wallet incidents across teams. Isolating perimeter security, concurrency limits, and audit controls in the Core layer frees engineering teams to ship scale-to-zero workloads continuously.
+
+**Core Governance Plane (Security, Quotas and Guardrails)** — Establishes the non-negotiable security perimeter, execution identity, and financial safety ceilings governing every function and serverless container:
+
+- **Identity and Least Privilege**: Per-function short-lived IAM/OIDC execution roles and zero-trust API authentication.
+- **Perimeter and Ingress**: Managed [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html), WAF rules, private VPC egress, and managed secrets injection.
+- **Quotas and Cost Safety**: Reserved concurrency ceilings, execution timeouts, dead-letter queues (DLQs), and billing anomaly alerts to prevent runaway recursion.
+- **Supply Chain and Audit**: Signed container and function artifacts, automated runtime patching policies, and centralized audit logs.
+
+**Platform Enablement Plane (Runtimes, Event Mesh and Tooling)** — Delivers standardized FaaS runtimes, Kubernetes-native scale-to-zero platforms, event routing, and developer tooling:
+
+- **Cloud FaaS and Serverless Containers**: [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html), [Google Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run), [Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview), [Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview), and [Cloudflare Workers](https://developers.cloudflare.com/workers/).
+- **Kubernetes-Native Serverless**: [Knative](https://knative.dev/docs/), [KEDA](https://keda.sh/docs/latest/) event-driven autoscaling, [Dapr](https://docs.dapr.io/), and [OpenFaaS](https://docs.openfaas.com/).
+- **Event Mesh and Workflow Orchestration**: [CloudEvents](https://cloudevents.io/), [Amazon EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html), [AWS Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html), [Azure Event Grid](https://learn.microsoft.com/en-us/azure/event-grid/overview), and [Google Cloud Eventarc](https://cloud.google.com/eventarc/docs/overview).
+- **Observability and IaC**: Distributed tracing with [OpenTelemetry](https://opentelemetry.io/docs/) and declarative delivery with [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html), Terraform, and CDK templates.
+
+**Workload Functions and Services (Scale-to-Zero Delivery)** — Event-driven APIs, asynchronous data and media pipelines, and AI agent tool backends deployed by product teams. Because IAM boundaries, API ingress, observability, and cost ceilings are inherited from the Core and Platform planes, teams can ship fine-grained services that scale automatically to zero without managing servers.
+
+Ultimately, an enterprise serverless architecture is not merely a collection of functions—it is the executable blueprint of a governed, event-driven operating model.
+
+| Dimension | Core Governance Plane | Platform Enablement Plane | Workload Functions |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and cap blast radius | Enable and standardize runtimes | Deliver event-driven value |
+| **Core Scope** | Per-function IAM, WAF, concurrency caps, DLQs, audit | Lambda/Cloud Run/Functions, Knative/KEDA, Event Mesh, OTel | Event-driven APIs, async pipelines, AI tool backends |
+| **Ownership** | Security and Cloud Architecture | Platform Engineering | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly reviewed | Moderate, iterative updates | High-frequency continuous delivery |
+| **Consumers** | Platform and all functions | Workloads and developer teams | End users, APIs, and AI agents |
+
+<center markdown="1">
+
+[![Enterprise Serverless Architecture by Nubenetes comparing Core Governance Plane, Platform Enablement Plane, and Workload Functions](images/nubenetes_serverless_core_vs_platform.svg)](https://cloudevents.io/)
+
+</center>
+
 - [martinfowler.com: Serverless Architectures](https://martinfowler.com/articles/serverless.html)
 - [developers.redhat.com: Serverless Architecture](https://developers.redhat.com/topics/serverless-architecture)
 - [itnext.io: Scaling My App: Serverless vs Kubernetes 🌟](https://itnext.io/scaling-my-app-serverless-vs-kubernetes-cdb8adf446e1?gi=2b72868d50d4)
