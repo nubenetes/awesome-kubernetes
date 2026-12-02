@@ -743,7 +743,8 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                             payload_size = len(json.dumps(payload))
                             log_event(f"    [TELEMETRY] Attempting Key {current_idx+1} | Model: {model} | Payload: ~{payload_size//4} tokens")
                             
-                            response = await client.post(api_url, json=payload, timeout=20.0)
+                            request_timeout = 90.0 if use_grounding else 45.0
+                            response = await client.post(api_url, json=payload, timeout=request_timeout)
                             
                             resp_json = {}
                             try: resp_json = response.json()
