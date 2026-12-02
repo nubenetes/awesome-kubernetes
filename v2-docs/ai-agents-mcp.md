@@ -89,6 +89,42 @@ description: "Top AI Agents & MCP resources for 2026, AI-ranked: Claude Academy 
 </div>
 
 
+## Architectural Blueprint: Production Agentic AI System Design
+
+!!! info "Beyond the Demo: Why the LLM Is Only One Component"
+    Shipping a prototype AI agent requires an LLM, a prompt, and a few tool bindings; operating one reliably in production requires a **9-layer distributed system**. While foundation models generate reasoning steps, production survivability depends on AI gateways for cost and rate control, stateful multi-agent orchestration with durable checkpoints, standardized [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) tool boundaries, hybrid retrieval and memory, event-driven asynchronous workers, automated evaluation gates, and a cross-cutting **Trust Layer** spanning every interaction.
+
+### The 9 Architectural Layers
+
+1. **Channels (User and System Entry Points)** — Omnichannel interaction surfaces including web apps, mobile clients, Microsoft Teams, Slack, and REST/streaming event APIs.
+2. **AI Gateway (Centralized Traffic, Cost and Policy Control)** — Enforces OIDC/API authentication, token rate limits, spend attribution, semantic caching, and multi-provider model routing via [Azure API Management GenAI Gateway](https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities), [LiteLLM](https://docs.litellm.ai/docs/), or [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/).
+3. **Orchestration and Durable Checkpoints (Coordinated Intelligence)** — A supervisor agent decomposes goals and delegates to specialist agents (research, action, review) while persisting durable state checkpoints so long-running graphs can pause, wait for human approval, and resume cleanly using [LangGraph](https://langchain-ai.github.io/langgraph/), [Microsoft Agent Framework](https://github.com/microsoft/agent-framework), [Google ADK](https://google.github.io/adk-docs/), or [Strands Agents](https://strandsagents.com/latest/).
+4. **Models (Tiered Intelligence Routing)** — Routes routine classification and extraction to fast, low-cost small models while escalating complex multi-step reasoning to frontier models and self-hosted fallbacks across [Azure OpenAI](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/overview), [Gemini API](https://ai.google.dev/gemini-api/docs), [Claude](https://docs.anthropic.com/en/docs/welcome), and open-weight models served on [vLLM](https://docs.vllm.ai/en/latest/).
+5. **Tools and MCP (Governed Enterprise Execution)** — Connects agents to internal APIs, databases, and SaaS platforms through standardized [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) servers, enforcing explicit human-in-the-loop (HITL) approval gates before destructive or high-impact actions.
+6. **Knowledge and Memory (Grounded Enterprise Context)** — Combines hybrid vector RAG, GraphRAG, ephemeral session state, and long-term episodic memory using [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search), [Qdrant](https://qdrant.tech/documentation/), [Neo4j](https://neo4j.com/docs/), [Redis](https://redis.io/docs/latest/), and [PostgreSQL](https://www.postgresql.org/docs/) with [pgvector](https://github.com/pgvector/pgvector).
+7. **Async Backbone (Event-Driven Long-Running Execution)** — Decouples multi-minute agent workflows from brittle synchronous HTTP timeouts by executing background workers over [Apache Kafka](https://kafka.apache.org/documentation/), [NATS](https://docs.nats.io/), or [Temporal](https://docs.temporal.io/) on [Kubernetes](https://kubernetes.io/docs/home/) (AKS, EKS, or GKE).
+8. **Trust Layer (Cross-Cutting Safety, Reliability and Governance)** — Spans every layer end-to-end with input/output guardrails ([NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)), model and agent fallbacks, emergency kill switches, automated evaluation ([Ragas](https://docs.ragas.io/en/stable/)), distributed tracing ([Langfuse](https://langfuse.com/docs) and [OpenTelemetry](https://opentelemetry.io/docs/)), immutable audit trails, and least-privilege per-agent identity.
+9. **CI/CD and Cloud Operations (Progressive Delivery and Rollback)** — Versions prompts, tool schemas, and agent graphs alongside application code through an automated pipeline (`Commit -> Build -> Eval Gate -> 5% Canary -> Full Rollout`) with automatic rollback on quality or cost regressions using [GitHub Actions](https://docs.github.com/en/actions), [Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/), [Docker](https://docs.docker.com/), [Helm](https://helm.sh/docs/), and [Argo CD](https://argo-cd.readthedocs.io/en/stable/).
+
+| Layer | Primary Responsibility | Key Production Failure Prevented | Reference Stack |
+| :--- | :--- | :--- | :--- |
+| **1. Channels** | Omnichannel UX and API ingestion | Fragmented client integrations | Web, Mobile, Teams, Slack, APIs |
+| **2. AI Gateway** | Auth, rate limits, cache, cost, routing | Runaway token spend and provider lock-in | Azure APIM, LiteLLM, Kong |
+| **3. Orchestration** | Supervisor delegation and checkpoints | Lost state in multi-step agent loops | LangGraph, MS Agent Framework, ADK |
+| **4. Models** | Small-first routing and frontier escalation | Overpaying for trivial inference tasks | Azure OpenAI, Gemini, Claude, vLLM |
+| **5. Tools (MCP)** | Standardized tool invocation and HITL | Uncontrolled writes to enterprise systems | MCP Servers, Internal APIs, Approval Gates |
+| **6. Knowledge** | Hybrid RAG, GraphRAG, short/long memory | Hallucinations and stateless amnesia | Qdrant, Neo4j, AI Search, Redis, pgvector |
+| **7. Async Backbone** | Event-driven queues and worker pools | HTTP timeouts during long agent tasks | Kafka, NATS, Temporal, Kubernetes |
+| **8. Trust Layer** | Guardrails, evals, tracing, kill switch | Prompt injection, drift, un-audited actions | NeMo Guardrails, Ragas, Langfuse, OTel |
+| **9. CI/CD Ops** | Versioned prompts, eval gates, canaries | Silent prompt regressions in production | GitHub Actions, Docker, Helm, Argo CD |
+
+<center markdown="1">
+
+[![Production Agentic AI System Design by Nubenetes showing the 9 Architectural Layers Beyond the LLM](/images/nubenetes_agentic_system_design_9_layers.svg)](https://modelcontextprotocol.io/introduction)
+
+</center>
+
+
 ## AI and Agents
 
 ### Environments

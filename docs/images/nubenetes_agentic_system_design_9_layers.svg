@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="26" width="1520" height="96" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="54" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#7DD3FC">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">Production Agentic AI System Design</text>
+  <text x="1528" y="88" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">The 9 Architectural Layers Beyond the LLM</text>
+
+  <!-- LAYER 1: CHANNELS -->
+  <rect x="40" y="142" width="1145" height="76" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6"/>
+  <circle cx="76" cy="180" r="18" fill="#2563EB"/>
+  <text x="76" y="186" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="108" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Channels</text>
+  <text x="108" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">User &amp; system entry points</text>
+  <line x1="365" y1="156" x2="365" y2="204" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="386" y="159" width="136" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="454" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Web Apps</text>
+  <rect x="536" y="159" width="136" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="604" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Mobile</text>
+  <rect x="686" y="159" width="150" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="761" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">MS Teams</text>
+  <rect x="850" y="159" width="136" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="918" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Slack</text>
+  <rect x="1000" y="159" width="166" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="1083" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">REST / Event APIs</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="612" y1="218" x2="612" y2="238" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="612,240 606,230 618,230" fill="#334155"/>
+
+  <!-- LAYER 2: AI GATEWAY -->
+  <rect x="40" y="240" width="1145" height="82" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="76" cy="281" r="18" fill="#059669"/>
+  <text x="76" y="287" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="108" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">AI Gateway</text>
+  <text x="108" y="299" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Azure APIM · LiteLLM · Kong</text>
+  <line x1="365" y1="254" x2="365" y2="308" stroke="#6EE7B7" stroke-width="1.5"/>
+  <rect x="386" y="259" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="459" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Auth &amp; OIDC</text>
+  <rect x="546" y="259" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="619" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Rate Limits</text>
+  <rect x="706" y="259" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="779" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Cost Tracking</text>
+  <rect x="866" y="259" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="939" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Semantic Cache</text>
+  <rect x="1026" y="259" width="140" height="44" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="1096" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Model Routing</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="612" y1="322" x2="612" y2="342" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="612,344 606,334 618,334" fill="#334155"/>
+
+  <!-- LAYER 3: ORCHESTRATION -->
+  <rect x="40" y="344" width="1145" height="162" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+  <circle cx="76" cy="382" r="18" fill="#4338CA"/>
+  <text x="76" y="388" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="108" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Orchestration &amp; State Checkpoints</text>
+  <text x="108" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">LangGraph · Microsoft Agent Framework · Google ADK · Strands</text>
+
+  <!-- Supervisor Box -->
+  <rect x="615" y="360" width="346" height="46" rx="10" fill="#0F172A"/>
+  <text x="788" y="389" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Supervisor Agent (Durable State)</text>
+
+  <!-- Branches from Supervisor to 3 specialist agents -->
+  <line x1="788" y1="406" x2="788" y2="424" stroke="#4338CA" stroke-width="2"/>
+  <line x1="250" y1="424" x2="990" y2="424" stroke="#4338CA" stroke-width="2"/>
+  <line x1="250" y1="424" x2="250" y2="438" stroke="#4338CA" stroke-width="2"/>
+  <line x1="620" y1="424" x2="620" y2="438" stroke="#4338CA" stroke-width="2"/>
+  <line x1="990" y1="424" x2="990" y2="438" stroke="#4338CA" stroke-width="2"/>
+
+  <rect x="82" y="438" width="336" height="50" rx="9" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="250" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Research &amp; Retrieval Agent</text>
+  <rect x="452" y="438" width="336" height="50" rx="9" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="620" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Action &amp; Execution Agent</text>
+  <rect x="822" y="438" width="336" height="50" rx="9" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="990" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Review &amp; Critic Agent</text>
+
+  <!-- Arrows 3 -> 4, 5, 6 -->
+  <line x1="226" y1="506" x2="226" y2="528" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="226,530 220,520 232,520" fill="#334155"/>
+  <line x1="612" y1="506" x2="612" y2="528" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="612,530 606,520 618,520" fill="#334155"/>
+  <line x1="998" y1="506" x2="998" y2="528" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="998,530 992,520 1004,520" fill="#334155"/>
+
+  <!-- LAYER 4: MODELS -->
+  <rect x="40" y="530" width="368" height="172" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <circle cx="74" cy="566" r="18" fill="#0D9488"/>
+  <text x="74" y="572" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">4</text>
+  <text x="104" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Models</text>
+  <text x="64" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Small model first (cost/latency routing)</text>
+  <text x="64" y="636" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Frontier models for complex reasoning</text>
+  <text x="64" y="662" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Open weights &amp; fallbacks via vLLM</text>
+  <text x="64" y="688" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">Azure OpenAI · Gemini · Claude · vLLM</text>
+
+  <!-- LAYER 5: TOOLS (MCP) -->
+  <rect x="428" y="530" width="368" height="172" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <circle cx="462" cy="566" r="18" fill="#0D9488"/>
+  <text x="462" y="572" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">5</text>
+  <text x="492" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Tools (MCP)</text>
+  <text x="452" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Standardized MCP servers &amp; schemas</text>
+  <text x="452" y="636" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Enterprise APIs, databases &amp; SaaS</text>
+  <text x="452" y="662" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Human approval for high-impact actions</text>
+  <text x="452" y="688" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">Model Context Protocol · Scoped Tools</text>
+
+  <!-- LAYER 6: KNOWLEDGE & MEMORY -->
+  <rect x="816" y="530" width="369" height="172" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <circle cx="850" cy="566" r="18" fill="#0D9488"/>
+  <text x="850" y="572" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">6</text>
+  <text x="880" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Knowledge &amp; Memory</text>
+  <text x="840" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Hybrid RAG + GraphRAG retrieval</text>
+  <text x="840" y="636" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Short-term session state (Redis)</text>
+  <text x="840" y="662" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1E293B">• Long-term episodic &amp; vector memory</text>
+  <text x="840" y="688" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">Qdrant · Neo4j · AI Search · PostgreSQL</text>
+
+  <!-- Arrow 4/5/6 -> 7 -->
+  <line x1="612" y1="702" x2="612" y2="726" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="612,728 606,718 618,718" fill="#334155"/>
+
+  <!-- LAYER 7: ASYNC BACKBONE -->
+  <rect x="40" y="728" width="1145" height="92" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.6"/>
+  <circle cx="76" cy="774" r="18" fill="#0284C7"/>
+  <text x="76" y="780" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">7</text>
+  <text x="108" y="768" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Async Backbone</text>
+  <text x="108" y="793" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Long-running tasks = events, not blocking HTTP</text>
+  <line x1="454" y1="742" x2="454" y2="806" stroke="#7DD3FC" stroke-width="1.5"/>
+  <rect x="472" y="751" width="218" height="46" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="581" y="779" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#1E293B">Kafka / NATS Queues</text>
+  <rect x="704" y="751" width="224" height="46" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="816" y="779" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#1E293B">Durable Workers / Temporal</text>
+  <rect x="942" y="751" width="224" height="46" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1054" y="779" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#1E293B">Kubernetes (AKS/EKS/GKE)</text>
+
+  <!-- Arrow 7 -> 9 -->
+  <line x1="612" y1="820" x2="612" y2="844" stroke="#334155" stroke-width="2.2"/>
+  <polygon points="612,846 606,836 618,836" fill="#334155"/>
+
+  <!-- LAYER 9: CI/CD & CLOUD OPS -->
+  <rect x="40" y="846" width="1145" height="106" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="76" cy="899" r="18" fill="#059669"/>
+  <text x="76" y="905" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">9</text>
+  <text x="108" y="891" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">CI/CD &amp; Cloud Operations</text>
+  <text x="108" y="916" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">GitHub Actions · Azure DevOps · Docker · Helm · Argo CD</text>
+  <line x1="505" y1="862" x2="505" y2="936" stroke="#6EE7B7" stroke-width="1.5"/>
+
+  <!-- Pipeline steps -->
+  <rect x="524" y="877" width="88" height="44" rx="8" fill="#0F172A"/>
+  <text x="568" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Commit</text>
+  <text x="622" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">→</text>
+  <rect x="632" y="877" width="82" height="44" rx="8" fill="#1E3A8A"/>
+  <text x="673" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Build</text>
+  <text x="724" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">→</text>
+  <rect x="734" y="877" width="102" height="44" rx="8" fill="#2563EB"/>
+  <text x="785" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Eval Gate</text>
+  <text x="846" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">→</text>
+  <rect x="856" y="877" width="96" height="44" rx="8" fill="#0D9488"/>
+  <text x="904" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5% Canary</text>
+  <text x="962" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">→</text>
+  <rect x="972" y="877" width="98" height="44" rx="8" fill="#059669"/>
+  <text x="1021" y="904" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Full Rollout</text>
+  <rect x="1084" y="877" width="84" height="44" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="1126" y="896" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#B91C1C">Auto</text>
+  <text x="1126" y="912" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#B91C1C">Rollback</text>
+
+  <!-- LAYER 8: TRUST LAYER (CROSS-CUTTING RIGHT PILLAR) -->
+  <rect x="1210" y="142" width="350" height="810" rx="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <path d="M1210,156 Q1210,142 1224,142 L1546,142 Q1560,142 1560,156 L1560,210 L1210,210 Z" fill="#0F172A"/>
+  <circle cx="1244" cy="176" r="18" fill="#2563EB"/>
+  <text x="1244" y="182" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">8</text>
+  <text x="1274" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Trust Layer</text>
+  <text x="1274" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Cross-Cutting Safety &amp; Governance</text>
+  
+  <rect x="1226" y="224" width="318" height="92" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4"/>
+  <rect x="1226" y="224" width="7" height="92" rx="3" fill="#059669"/>
+  <text x="1248" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Input &amp; Output Guardrails</text>
+  <text x="1248" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">NeMo Guardrails, PII &amp; injection checks</text>
+  <rect x="1226" y="328" width="318" height="92" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1226" y="328" width="7" height="92" rx="3" fill="#0284C7"/>
+  <text x="1248" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Fallbacks &amp; Recovery</text>
+  <text x="1248" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Model + agent circuit breakers &amp; retries</text>
+  <rect x="1226" y="432" width="318" height="92" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.4"/>
+  <rect x="1226" y="432" width="7" height="92" rx="3" fill="#DC2626"/>
+  <text x="1248" y="470" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">HITL &amp; Kill Switch</text>
+  <text x="1248" y="494" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Human escalation &amp; instant agent halt</text>
+  <rect x="1226" y="536" width="318" height="92" rx="10" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4"/>
+  <rect x="1226" y="536" width="7" height="92" rx="3" fill="#7C3AED"/>
+  <text x="1248" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Automated Evals</text>
+  <text x="1248" y="598" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Ragas quality, groundedness &amp; latency</text>
+  <rect x="1226" y="640" width="318" height="92" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <rect x="1226" y="640" width="7" height="92" rx="3" fill="#2563EB"/>
+  <text x="1248" y="678" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Tracing &amp; Telemetry</text>
+  <text x="1248" y="702" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Langfuse &amp; OpenTelemetry spans</text>
+  <rect x="1226" y="744" width="318" height="92" rx="10" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="1226" y="744" width="7" height="92" rx="3" fill="#0F766E"/>
+  <text x="1248" y="782" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Immutable Audit Log</text>
+  <text x="1248" y="806" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Every tool call, prompt &amp; decision</text>
+  <rect x="1226" y="848" width="318" height="92" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="1226" y="848" width="7" height="92" rx="3" fill="#4338CA"/>
+  <text x="1248" y="886" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Per-Agent Identity</text>
+  <text x="1248" y="910" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Scoped IAM / OIDC least-privilege auth</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">AGENTIC AI / MCP / PRODUCTION SYSTEM DESIGN</text>
+</svg>

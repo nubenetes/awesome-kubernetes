@@ -813,6 +813,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Production Agentic AI System Design (The 9-Layer Blueprint)
+
+!!! info "Beyond the LLM: 9 Architectural Layers for Enterprise Agentic AI"
+    A demo agent only needs an LLM and a few tools — a production agentic system requires an **AI Gateway**, durable multi-agent **Orchestration**, tiered **Models**, standardized **MCP Tools** with human approval, hybrid **RAG/GraphRAG Memory**, an **Async Kubernetes Backbone**, a cross-cutting **Trust Layer**, and **Eval-Gated CI/CD**. Read the full reference breakdown with 31 verified official docs in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
+
+[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--ai }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+  </div>
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">9 Layers · AI Gateway · Multi-Agent · MCP · Async K8s · Trust Layer · Eval CI/CD</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📋 9-Layer Production Agentic Breakdown (Click to expand or jump to full blueprint)</summary>
+
+- **1. Channels** — Web, Mobile, Microsoft Teams, Slack, and REST/Streaming APIs.
+- **2. AI Gateway** — Auth, rate limits, semantic caching, cost tracking, and routing (Azure APIM, LiteLLM, Kong).
+- **3. Orchestration** — Supervisor + specialist agents with durable state checkpoints (LangGraph, Microsoft Agent Framework, Google ADK, Strands).
+- **4. Models** — Small-model-first routing with frontier escalation and vLLM open-weight fallbacks.
+- **5. Tools (MCP)** — Model Context Protocol servers, enterprise APIs, and human-in-the-loop approval gates.
+- **6. Knowledge and Memory** — Hybrid RAG, GraphRAG, Redis state, and long-term memory (Qdrant, Neo4j, Azure AI Search, pgvector).
+- **7. Async Backbone** — Event-driven long-running execution via Kafka, NATS, or Temporal on Kubernetes.
+- **8. Trust Layer (Cross-Cutting)** — Input/output guardrails (NeMo), fallbacks, kill switches, evals (Ragas), tracing (Langfuse/OTel), audit logs, and per-agent identity.
+- **9. CI/CD and Cloud Ops** — Versioned prompts and graphs with `Commit -> Build -> Eval Gate -> 5% Canary -> Full Rollout` and automatic rollback (GitHub Actions, Helm, Argo CD).
+
+👉 [**Explore the full 9-layer blueprint with 31 official links →**](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
