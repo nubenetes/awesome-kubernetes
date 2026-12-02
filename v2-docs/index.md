@@ -816,12 +816,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 ## Production Agentic AI System Design (The 9-Layer Blueprint)
 
 !!! info "Beyond the LLM: 9 Architectural Layers for Enterprise Agentic AI"
-    A demo agent only needs an LLM and a few tools — a production agentic system requires an **AI Gateway**, durable multi-agent **Orchestration**, tiered **Models**, standardized **MCP Tools** with human approval, hybrid **RAG/GraphRAG Memory**, an **Async Kubernetes Backbone**, a cross-cutting **Trust Layer**, and **Eval-Gated CI/CD**. Read the full reference breakdown with 31 verified official docs in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design).
+    A demo agent only needs an LLM and a few tools — a production agentic system is a **9-layer distributed system** spanning an **AI Gateway**, durable multi-agent **Orchestration**, tiered **Models**, standardized **MCP Tools** with human approval, hybrid **RAG/GraphRAG Memory**, an **Async Kubernetes Backbone**, a cross-cutting **Trust Layer**, and **Eval-Gated CI/CD**. Read the full reference breakdown and comparison matrix in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--ai }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -833,20 +833,27 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
   <div class="devops-stack-guide" markdown="1">
 
+!!! tip "Why Kubernetes Matters Here — And Why This Is the Natural Evolution of DevOps and SRE"
+    - **Kubernetes as the Structural Backbone (Layers 2, 4, 5, 7, 8 and 9)**: While the LLM itself may live behind a managed API or self-hosted GPU pool ([vLLM](https://docs.vllm.ai/en/latest/)), **Kubernetes** (AKS, EKS, GKE, or OpenShift) is the control plane that keeps the other 8 layers production-grade: running resilient event-driven agent workers ([Kafka](https://kafka.apache.org/documentation/), [Temporal](https://docs.temporal.io/), [KEDA](https://keda.sh/docs/latest/)), sandboxing [MCP](https://modelcontextprotocol.io/introduction) tool servers with NetworkPolicies and per-agent OIDC identities, hosting AI Gateways, and executing progressive canary rollouts with [Helm](https://helm.sh/docs/) and [Argo CD](https://argo-cd.readthedocs.io/en/stable/).
+    - **The Natural Evolution of DevOps and SRE Profiles**: Classic DevOps and SRE mastered deterministic systems—GitOps, autoscaling, observability, zero-trust networking, SLOs, and automated rollbacks. Production Agentic AI layers **non-deterministic reasoning** onto those exact same foundations: prompts and agent graphs become versioned code, CI tests expand into automated **Eval Gates** ([Ragas](https://docs.ragas.io/en/stable/)), golden signals expand to **quality, latency, guardrail, and token-cost SLOs** ([OpenTelemetry](https://opentelemetry.io/docs/), [Langfuse](https://langfuse.com/docs)), and DevOps/SRE engineers naturally evolve into **AI Platform and Agentic Reliability Engineers**.
+
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">📋 9-Layer Production Agentic Breakdown (Click to expand or jump to full blueprint)</summary>
+<summary class="devops-stack-summary">📋 9-Layer Production Agentic Breakdown by Category (Click to expand with verified official docs)</summary>
 
-- **1. Channels** — Web, Mobile, Microsoft Teams, Slack, and REST/Streaming APIs.
-- **2. AI Gateway** — Auth, rate limits, semantic caching, cost tracking, and routing (Azure APIM, LiteLLM, Kong).
-- **3. Orchestration** — Supervisor + specialist agents with durable state checkpoints (LangGraph, Microsoft Agent Framework, Google ADK, Strands).
-- **4. Models** — Small-model-first routing with frontier escalation and vLLM open-weight fallbacks.
-- **5. Tools (MCP)** — Model Context Protocol servers, enterprise APIs, and human-in-the-loop approval gates.
-- **6. Knowledge and Memory** — Hybrid RAG, GraphRAG, Redis state, and long-term memory (Qdrant, Neo4j, Azure AI Search, pgvector).
-- **7. Async Backbone** — Event-driven long-running execution via Kafka, NATS, or Temporal on Kubernetes.
-- **8. Trust Layer (Cross-Cutting)** — Input/output guardrails (NeMo), fallbacks, kill switches, evals (Ragas), tracing (Langfuse/OTel), audit logs, and per-agent identity.
-- **9. CI/CD and Cloud Ops** — Versioned prompts and graphs with `Commit -> Build -> Eval Gate -> 5% Canary -> Full Rollout` and automatic rollback (GitHub Actions, Helm, Argo CD).
+1. **Entry, Traffic Control and Multi-Agent Coordination (Layers 1–3)**
+    - **Layer 1 — Channels**: User and system entry points across Web, Mobile, Microsoft Teams, Slack, and REST/Streaming APIs.
+    - **Layer 2 — AI Gateway**: Centralized auth, token rate limits, cost tracking, semantic caching, and model routing ([Azure APIM GenAI Gateway](https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities) · [LiteLLM](https://docs.litellm.ai/docs/) · [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/)).
+    - **Layer 3 — Orchestration and Durable Checkpoints**: Supervisor agent delegating to specialist agents (Research, Action, Review) with pause/resume state checkpoints ([LangGraph](https://langchain-ai.github.io/langgraph/) · [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) · [Google ADK](https://google.github.io/adk-docs/) · [Strands Agents](https://strandsagents.com/latest/)).
+2. **Intelligence, Governed Tools and Enterprise Context (Layers 4–6)**
+    - **Layer 4 — Models**: Small-model-first routing for routine tasks, frontier escalation for complex reasoning, and open-weight fallbacks ([Azure OpenAI](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/overview) · [Gemini API](https://ai.google.dev/gemini-api/docs) · [Claude](https://docs.anthropic.com/en/docs/welcome) · [vLLM](https://docs.vllm.ai/en/latest/)).
+    - **Layer 5 — Tools (MCP)**: Standardized enterprise API and database execution via [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) servers with explicit human-in-the-loop (HITL) approval gates for high-impact actions.
+    - **Layer 6 — Knowledge and Memory**: Hybrid vector RAG, GraphRAG, short-term session state, and long-term episodic memory ([Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search) · [Qdrant](https://qdrant.tech/documentation/) · [Neo4j](https://neo4j.com/docs/) · [Redis](https://redis.io/docs/latest/) · [PostgreSQL](https://www.postgresql.org/docs/) / [pgvector](https://github.com/pgvector/pgvector)).
+3. **Execution Backbone, Cross-Cutting Trust and CloudOps (Layers 7–9)**
+    - **Layer 7 — Async Backbone**: Event-driven long-running execution replacing brittle synchronous HTTP timeouts on [Kubernetes](https://kubernetes.io/docs/home/) ([Apache Kafka](https://kafka.apache.org/documentation/) · [NATS](https://docs.nats.io/) · [Temporal](https://docs.temporal.io/) · [KEDA](https://keda.sh/docs/latest/)).
+    - **Layer 8 — Trust Layer (Cross-Cutting)**: Input/output guardrails, fallbacks, emergency kill switches, automated evals, distributed tracing, immutable audit logs, and per-agent identity ([NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html) · [Ragas](https://docs.ragas.io/en/stable/) · [Langfuse](https://langfuse.com/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)).
+    - **Layer 9 — CI/CD and Cloud Operations**: Versioned prompts, tool schemas, and workflows shipped via `Commit -> Build -> Eval Gate -> 5% Canary -> Full Rollout` with automatic rollback ([GitHub Actions](https://docs.github.com/en/actions) · [Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/) · [Docker](https://docs.docker.com/) · [Helm](https://helm.sh/docs/) · [Argo CD](https://argo-cd.readthedocs.io/en/stable/)).
 
-👉 [**Explore the full 9-layer blueprint with 31 official links →**](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design)
+👉 [**Explore the full 9-layer blueprint and matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design)
 
 </details>
 
