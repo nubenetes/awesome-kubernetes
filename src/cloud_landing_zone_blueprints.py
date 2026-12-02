@@ -227,4 +227,89 @@ Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the e
 
 </center>
 """,
+    "digitalocean.md": """## Architectural Blueprint: DigitalOcean Cloud Foundation (Core vs. Platform)
+
+!!! info "Operating Model Boundary (DigitalOcean Production Foundation)"
+    Scaling production workloads on [DigitalOcean](https://docs.digitalocean.com/) requires a clear boundary between **team governance and VPC security** and **shared developer enablement**. While DigitalOcean emphasizes developer simplicity over heavyweight enterprise hierarchies, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across Terraform workspaces, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical networking and access IaC in the Core layer from faster-moving managed runtimes in the Platform layer minimizes blast radius and keeps product delivery fast.
+
+### Core Foundation (Governance and Security Guardrails)
+
+Establishes the team-wide access boundaries, private networking perimeter, and cost controls under which every DigitalOcean Project operates:
+
+- **Identity and Access**: [DigitalOcean Teams](https://docs.digitalocean.com/platform/teams/) with RBAC, SSO/SAML, and least-privilege scoped API tokens.
+- **Core Networking**: [VPC Networks and VPC Peering](https://docs.digitalocean.com/products/networking/vpc/), [Cloud Firewalls](https://docs.digitalocean.com/products/networking/firewalls/), and [Reserved IPs](https://docs.digitalocean.com/products/networking/reserved-ips/).
+- **Governance and Hierarchy**: [DigitalOcean Projects](https://docs.digitalocean.com/products/projects/), resource tagging, and team audit logs.
+- **FinOps and Controls**: [Billing Alerts, Team Budgets, and Usage Insights](https://docs.digitalocean.com/platform/billing/).
+
+### Platform Layer (Shared Capabilities and Enablement)
+
+Delivers reusable managed runtimes, data services, and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: [DigitalOcean Kubernetes (DOKS)](https://docs.digitalocean.com/products/kubernetes/), [App Platform](https://docs.digitalocean.com/products/app-platform/), and [DigitalOcean Container Registry (DOCR)](https://docs.digitalocean.com/products/container-registry/).
+- **Shared Operational Services**: [Monitoring and Alerts](https://docs.digitalocean.com/products/monitoring/), [Load Balancers](https://docs.digitalocean.com/products/networking/load-balancers/), and [Cloud DNS](https://docs.digitalocean.com/products/networking/dns/).
+- **Data and AI Foundations**: [Managed Databases](https://docs.digitalocean.com/products/databases/), [Spaces Object Storage](https://docs.digitalocean.com/products/spaces/), [GPU Droplets](https://www.digitalocean.com/products/gpu-droplets), and [DigitalOcean AI Inference](https://docs.digitalocean.com/products/inference/).
+- **Developer Enablement**: Infrastructure as Code via the [DigitalOcean Terraform Provider](https://docs.digitalocean.com/reference/terraform/) and automation via [`doctl` CLI](https://docs.digitalocean.com/reference/doctl/).
+
+### Workload Projects (Business Application Delivery)
+
+Dedicated DigitalOcean Projects and isolated VPCs per business domain and environment (such as SaaS web apps, customer APIs, or AI/data services). Because team RBAC, Cloud Firewalls, and private VPC routing are inherited from the Core and Platform layers, product teams can ship continuously without re-implementing foundational infrastructure.
+
+Ultimately, a DigitalOcean cloud foundation is not merely a collection of Droplets and clusters—it is the executable blueprint of a lightweight cloud operating model.
+
+| Dimension | Core Foundation | Platform Layer | Workload Projects |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and isolate | Enable and standardize | Deliver business value |
+| **Core Scope** | Teams RBAC, VPC, Cloud Firewalls, Projects, Billing | DOKS, App Platform, Managed DBs, Spaces, GPU/AI, Terraform | SaaS applications, customer APIs, and domain data |
+| **Ownership** | Cloud Ops and Security | Platform Engineering | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all Projects | Workload Projects and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![DigitalOcean Cloud Foundation Architecture by Nubenetes comparing Core Foundation, Platform Layer, and Workload Projects](/images/nubenetes_digitalocean_core_vs_platform.jpg)](https://docs.digitalocean.com/)
+
+</center>
+""",
+    "edge-computing.md": """## Architectural Blueprint: Edge Computing (Core vs. Platform)
+
+!!! info "Operating Model Boundary (Cloud Control Plane vs. Distributed Edge)"
+    Operating distributed edge fleets at scale requires a clear boundary between **central zero-trust governance** and **distributed edge runtime enablement**. Unlike centralized hyperscaler regions, edge estates must survive intermittent or disconnected WAN links while maintaining strict fleet attestation and policy compliance. Separating the **Central Core Plane** from the **Edge Platform Plane** isolates signed supply-chain and identity foundations from staged over-the-air (OTA) runtime rollouts across hundreds or thousands of remote sites.
+
+### Central Core Plane (Zero-Trust and Fleet Guardrails)
+
+Establishes the centralized trust anchor, policy engine, and secure backhaul governing every remote edge node:
+
+- **Fleet Identity and Attestation**: Workload identity with [SPIFFE and SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/), mutual TLS (mTLS), and hardware root-of-trust (TPM / Secure Boot).
+- **Connectivity and Mesh**: Encrypted edge-to-cloud tunnels via [WireGuard](https://www.wireguard.com/), private backhaul, and zero-trust edge access via [Cloudflare One](https://developers.cloudflare.com/cloudflare-one/).
+- **Policy and Supply Chain Compliance**: Declarative admission guardrails with [Open Policy Agent (OPA)](https://www.openpolicyagent.org/docs/latest/) and [Kyverno](https://kyverno.io/docs/introduction/), signed container images, and SBOM verification.
+
+### Edge Platform Plane (Distributed Runtime and Enablement)
+
+Delivers lightweight, resilient runtimes, fleet GitOps, and local AI inference capabilities across heterogeneous edge hardware:
+
+- **Lightweight Edge Runtimes**: [K3s](https://docs.k3s.io/), [KubeEdge](https://kubeedge.io/docs/), [MicroShift](https://github.com/openshift/microshift), [Akri](https://docs.akri.sh/) for leaf-device discovery, and [WasmEdge](https://wasmedge.org/docs/) for ultra-low-footprint WebAssembly workloads.
+- **Fleet GitOps and OTA Lifecycle**: Declarative fleet synchronization with [Argo CD](https://argo-cd.readthedocs.io/en/stable/), [Flux](https://fluxcd.io/flux/), and [Open Cluster Management (OCM)](https://open-cluster-management.io/docs/concepts/architecture/).
+- **Store-and-Forward Observability**: Local telemetry buffering and aggregation via [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) and [Prometheus](https://prometheus.io/docs/introduction/overview/).
+- **Edge AI and Local Inference**: Hardware-accelerated local inference with [NVIDIA Embedded and Jetson](https://developer.nvidia.com/embedded-computing), [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM), and [ONNX Runtime](https://onnxruntime.ai/docs/).
+
+### Edge Workload Sites (Autonomous Local Execution)
+
+Distributed retail/branch sites, industrial IoT factories, and telco 5G MEC nodes executing latency-sensitive applications locally. Because identity attestation, policy guardrails, and GitOps reconciliation are inherited from the Central Core and Edge Platform planes, site teams can deploy local applications that continue operating seamlessly even during WAN outages.
+
+Ultimately, an enterprise edge architecture is not merely distributed hardware—it is the executable blueprint of a resilient, zero-trust fleet operating model.
+
+| Dimension | Central Core Plane | Edge Platform Plane | Edge Workload Sites |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and attest fleets | Enable and orchestrate edge | Deliver low-latency local apps |
+| **Core Scope** | SPIFFE/mTLS, Zero-Trust mesh, OPA/Kyverno, immutable OS | K3s/KubeEdge/Wasm, GitOps/OTA, OpenTelemetry, Edge AI | Retail/branch apps, Industrial IoT, 5G MEC workloads |
+| **Ownership** | Security and Cloud Architecture | Edge Platform Engineering | Site / OT and Product Teams |
+| **Change Cadence** | Low-frequency, signed releases | Scheduled staged OTA rollouts | Iterative local application updates |
+| **Consumers** | Edge platforms and all remote sites | Edge workloads and OT teams | Local sensors, stores, and end users |
+
+<center markdown="1">
+
+[![Enterprise Edge Computing Architecture by Nubenetes comparing Central Core Plane, Edge Platform Plane, and Edge Workload Sites](/images/nubenetes_edge_computing_core_vs_platform.jpg)](https://kubeedge.io/docs/)
+
+</center>
+""",
 }
