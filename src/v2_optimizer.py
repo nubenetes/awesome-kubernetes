@@ -2885,6 +2885,54 @@ class V2VisionEngine:
                 _body = f"{_neo_bp}\n\n" + _body
                 assert _neo_bp.splitlines()[0] in _body, f"Safety assertion failed: Neoclouds blueprint injection skipped for {f_name}!"
 
+            if f_name == "azure.md":
+                azure_lz_blueprint = """## Architectural Blueprint: Azure Landing Zones (Core vs. Platform)
+
+!!! info "Operating Model Boundary (CAF Alignment)"
+    Designing an enterprise Azure estate requires a clear boundary between **foundational tenant governance** and **shared platform enablement**. While Microsoft's [Cloud Adoption Framework (CAF)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) formally distinguishes between platform landing zones and application landing zones, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across IaC repositories, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer minimizes blast radius and keeps developer enablement from bottlenecking on tenant-wide governance approvals.
+
+### Core Landing Zone (Foundation and Guardrails)
+
+Establishes the tenant-wide control plane and security perimeter under which every subscription operates:
+
+- **Identity and Privileged Access**: Microsoft Entra ID, Role-Based Access Control (RBAC), and Privileged Identity Management (PIM).
+- **Tenant Hierarchy and Vending**: Management group design, subscription organization, and automated subscription provisioning standards.
+- **Policy and Compliance Baselines**: Azure Policy initiative assignments, Microsoft Defender for Cloud, and regulatory guardrails.
+- **Core Connectivity**: Hub-and-spoke or Azure Virtual WAN topologies, Azure Firewall, ExpressRoute, and VPN gateways.
+- **FinOps Governance**: Mandatory naming conventions, tagging taxonomies, and enterprise cost-control boundaries.
+
+### Platform Landing Zone (Shared Capabilities and Enablement)
+
+Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: Azure Kubernetes Service (AKS), App Service, and Azure Container Registry.
+- **Shared Operational Services**: Centralized observability (Azure Monitor, Log Analytics), Private DNS, and Azure Key Vault.
+- **Data and AI Foundations**: Shared analytics and AI platforms including Databricks, Microsoft Fabric, and Azure AI Foundry.
+- **Developer Enablement**: Reusable Terraform/Bicep modules (such as Azure Verified Modules), CI/CD templates, and automated platform operations.
+
+### Workload Landing Zones (Business Application Delivery)
+
+Dedicated subscriptions where application teams deploy business workloads (such as ERP, customer-facing platforms, or manufacturing systems). Because identity, network routing, and policy compliance are inherited from the Core and Platform layers, product teams can ship software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an Azure landing zone is not merely a topology of cloud resources—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, perimeter network, policy, compliance, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all workload subscriptions | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+[![Enterprise Azure Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_azure_landing_zones_core_vs_platform.jpg)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
+
+</center>
+"""
+                _body = f"{azure_lz_blueprint}\n\n" + _body
+                assert "Architectural Blueprint: Azure Landing Zones (Core vs. Platform)" in _body, "Safety assertion failed: Azure Landing Zones blueprint injection was skipped!"
+
             if f_name == "cloud-asset-inventory.md":
                 ari_blueprint = """## High-Value Spotlight: Microsoft Azure Resource Inventory (ARI)
 
