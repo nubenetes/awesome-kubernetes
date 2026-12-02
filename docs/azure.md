@@ -219,6 +219,42 @@
 - [techcommunity.microsoft.com: Infra in Azure for Developers - The What](https://techcommunity.microsoft.com/blog/azuredevcommunityblog/infra-in-azure-for-developers---the-what/4026102)
 
 ## Azure Landing Zones
+
+Designing an enterprise Azure estate requires a clear boundary between **foundational tenant governance** and **shared platform enablement**. While Microsoft's Cloud Adoption Framework (CAF) formally distinguishes between platform landing zones and application landing zones, explicitly separating the **Core** layer from the **Platform** layer prevents ownership ambiguity across IaC repositories, CI/CD pipelines, and operational teams. Isolating low-churn, security-critical IaC state in the Core layer from faster-moving shared services in the Platform layer also minimizes blast radius and keeps developer enablement from bottlenecking on tenant-wide governance approvals.
+
+**Core Landing Zone (Foundation and Guardrails)** — Establishes the tenant-wide control plane and security perimeter under which every subscription operates:
+
+- **Identity and Privileged Access**: Microsoft Entra ID, Role-Based Access Control (RBAC), and Privileged Identity Management (PIM).
+- **Tenant Hierarchy and Vending**: Management group design, subscription organization, and automated subscription provisioning standards.
+- **Policy and Compliance Baselines**: Azure Policy initiative assignments, Microsoft Defender for Cloud, and regulatory guardrails.
+- **Core Connectivity**: Hub-and-spoke or Azure Virtual WAN topologies, Azure Firewall, ExpressRoute, and VPN gateways.
+- **FinOps Governance**: Mandatory naming conventions, tagging taxonomies, and enterprise cost-control boundaries.
+
+**Platform Landing Zone (Shared Capabilities and Enablement)** — Delivers reusable, centralized technical services and developer tooling consumed by product teams:
+
+- **Shared Runtime and Container Platforms**: Azure Kubernetes Service (AKS), App Service, and Azure Container Registry.
+- **Shared Operational Services**: Centralized observability (Azure Monitor, Log Analytics), Private DNS, and Azure Key Vault.
+- **Data and AI Foundations**: Shared analytics and AI platforms including Databricks, Microsoft Fabric, and Azure AI Foundry.
+- **Developer Enablement**: Reusable Terraform/Bicep modules (such as Azure Verified Modules), CI/CD templates, and automated platform operations.
+
+**Workload Landing Zones (Business Application Delivery)** — Dedicated subscriptions where application teams deploy business workloads (such as ERP, customer-facing platforms, or manufacturing systems). Because identity, network routing, and policy compliance are inherited from the Core and Platform layers, product teams can ship software rapidly without re-implementing foundational infrastructure.
+
+Ultimately, an Azure landing zone is not merely a topology of cloud resources—it is the executable blueprint of an enterprise cloud operating model.
+
+| Dimension | Core Landing Zone | Platform Landing Zone | Workload Landing Zones |
+| :--- | :--- | :--- | :--- |
+| **Primary Mandate** | Govern and constrain | Enable and standardize | Deliver business value |
+| **Core Scope** | Identity, perimeter network, policy, compliance, FinOps | Shared compute, data/AI, observability, CI/CD, IaC | Business applications, APIs, and domain data |
+| **Ownership** | Cloud Architecture and Security Governance | Platform Engineering and Enablement | Application and Product Teams |
+| **Change Cadence** | Low-frequency, tightly controlled | Moderate-frequency, iterative service updates | High-frequency, continuous deployment |
+| **Consumers** | Platform services and all workload subscriptions | Workload landing zones and engineering teams | End users and business stakeholders |
+
+<center markdown="1">
+
+![Enterprise Azure Landing Zone Architecture comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](images/azure_landing_zones_core_vs_platform.jpg)
+
+</center>
+
   - [Enterprise-Scale Azure Subscription Vending Using Azure Verified Modules (AVM)](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/enterprise%e2%80%91scale-azure-subscription-vending-using-azure-verified-modules-avm/4507751) 🌟 - This article from the Microsoft Community Hub details a production-ready guide for implementing automated Azure subscription vending at enterprise scale. It leverages Azure Verified Modules (AVM) with Terraform to ensure standardized, governed, and automated subscription creation, addressing common scalability and governance challenges associated with manual processes. The guide covers necessary permissions, role assignments, and best practices aligned with Azure Landing Zones.
   - [Azure Landing Zone IaC Accelerator Release Notes](https://azure.github.io/Azure-Landing-Zones/accelerator/accelerator-release-notes) - *(Related to iac topic)*
   - [Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706) - *(Related to finops topic)*
