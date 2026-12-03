@@ -62,6 +62,7 @@
     - Learn how to debug CPU utilization issues in a Java app using asynchronous programming techniques like CompletableFuture
     - Discover how to identify and resolve CPU bottlenecks using JVM arguments and container resource allocation
     - Another workaround for this issue was to set the “-XX: ActiveProcessorCount” JVM argument to the number of cores that are allocated to the java container. We found this recommendation in a comment on the openjdk issue tracker. The application team validated this and the central Load Tests were run with this workaround. Post the load tests, the application team upgraded the java version to 17 where these issues were already resolved.
+- [github.com/andronaft/jvm-fit](https://github.com/andronaft/jvm-fit) - CLI that reads a pod spec and its JVM flags together and reports, before deploy, whether heap plus non-heap memory fits the container limit, how the CPU limit changes the GC the JVM picks, and missing startup probes.
 
 ### Benchmarking modern Java Virtual Machines and the next-generation garbage collectors
 
