@@ -769556,3 +769556,29 @@ https://www.youtube.com/watch?v=NMSyPk3JgOQ:
   yt_duration: '21:01'
   yt_stats_updated_at: '2026-12-02T01:51:57.572012+01:00'
   yt_published_at: '2026-09-10T10:14:58Z'
+https://github.com/andronaft/jvm-fit:
+  title: github.com/andronaft/jvm-fit
+  description: '- CLI that reads a pod spec and its JVM flags together and reports,
+    before deploy, whether heap plus non-heap memory fits the container limit, how
+    the CPU limit changes the GC the JVM picks, and missing startup probes.'
+  ai_summary: CLI that reads a pod spec and its JVM flags together and reports, before
+    deploy, whether heap plus non-heap memory fits the container limit, how the CPU
+    limit changes the GC the JVM picks, and missing startup probes.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Developer Ecosystem
+  - Java Performance & JVM Tuning
+  - Java on Kubernetes. Java Memory Arguments for Containers
+  v1_locations:
+  - docs/java-and-java-performance-optimization.md
+  v2_locations:
+  - java-and-java-performance-optimization.md
+  addition_method: manual
+  discovered_at: '2026-12-04T00:32:22.400586+01:00'
+  tags:
+  - '[EMERGING]'

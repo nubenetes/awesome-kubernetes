@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Java and Memory Management"
 dimension: "Developer Ecosystem"
-resource_count: 54
-fresh_2025_2026_count: 6
+resource_count: 55
+fresh_2025_2026_count: 7
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java-and-java-performance-optimization.md"
@@ -109,6 +109,9 @@ description: "Top Java Performance & JVM Tuning resources for 2026, AI-ranked: B
 
   - [itnext.io: How to cold start fast a java service on k8s (EKS)](https://itnext.io/how-to-cold-start-fast-a-java-service-on-k8s-eks-3a7b4450845d?gi=56dfdcca2ad5) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: How to cold start fast a java service on k8s (EKS) covering Tuning Java Containers in Java And Java Performance Optimization (itnext.io).
   - [dzone.com: Java Inside Docker: What You Must Know to Not FAIL](https://dzone.com/articles/java-inside-docker-what-you-must-know-to-not-fail)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Java Inside Docker: What You Must Know to Not FAIL covering Tuning Java Containers in Java And Java Performance Optimization (dzone.com).
+## Java On Kubernetes. Java Memory Arguments For Containers (1)
+
+  - **(2026)** [github.com/andronaft/jvm-fit](https://github.com/andronaft/jvm-fit) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — CLI that reads a pod spec and its JVM flags together and reports, before deploy, whether heap plus non-heap memory fits the container limit, how the CPU limit changes the GC the JVM picks, and missing startup probes.
 ## Java Platform
 
 ### Runtime and JVM

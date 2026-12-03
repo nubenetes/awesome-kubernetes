@@ -233,7 +233,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/java_frameworks/" title="Java Frameworks — 168 resources"><span class="topic-heatcell__name">Java Frameworks</span><span class="topic-heatcell__n">168</span></a>
 <a class="topic-heatcell th-5" href="/api/" title="API — 115 resources"><span class="topic-heatcell__name">API</span><span class="topic-heatcell__n">115</span></a>
 <a class="topic-heatcell th-4" href="/golang/" title="Golang — 71 resources"><span class="topic-heatcell__name">Golang</span><span class="topic-heatcell__n">71</span></a>
-<a class="topic-heatcell th-4" href="/java-and-java-performance-optimization/" title="Java Performance & JVM Tuning — 54 resources"><span class="topic-heatcell__name">Java Performance & JVM Tuning</span><span class="topic-heatcell__n">54</span></a>
+<a class="topic-heatcell th-4" href="/java-and-java-performance-optimization/" title="Java Performance & JVM Tuning — 55 resources"><span class="topic-heatcell__name">Java Performance & JVM Tuning</span><span class="topic-heatcell__n">55</span></a>
 <a class="topic-heatcell th-4" href="/maven-gradle/" title="Maven & Gradle — 52 resources"><span class="topic-heatcell__name">Maven & Gradle</span><span class="topic-heatcell__n">52</span></a>
 <a class="topic-heatcell th-4" href="/devel-sites/" title="Developer Sites — 36 resources"><span class="topic-heatcell__name">Developer Sites</span><span class="topic-heatcell__n">36</span></a>
 <a class="topic-heatcell th-4" href="/javascript/" title="JavaScript — 30 resources"><span class="topic-heatcell__name">JavaScript</span><span class="topic-heatcell__n">30</span></a>
@@ -516,7 +516,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[.NET](./dotnet.md)** <span class="topic-count">25</span>
 - **[Embedded Servlet Containers](./embedded-servlet-containers.md)** <span class="topic-count">2</span>
 - **[Golang](./golang.md)** <span class="topic-count">71</span>
-- **[Java Performance & JVM Tuning](./java-and-java-performance-optimization.md)** <span class="topic-count">54</span>
+- **[Java Performance & JVM Tuning](./java-and-java-performance-optimization.md)** <span class="topic-count">55</span>
 - **[Java App Servers](./java_app_servers.md)** <span class="topic-count">11</span>
 - **[Java Frameworks](./java_frameworks.md)** <span class="topic-count">168</span>
 - **[JavaScript](./javascript.md)** <span class="topic-count">30</span>

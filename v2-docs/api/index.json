@@ -10,11 +10,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21109,
-    "v2_total_resources": 16942,
-    "v2_verified_online": 12865,
-    "v2_fresh_2025_2026": 4054,
-    "v2_deep_ai_summaries": 11729,
+    "v1_total_inventory": 21110,
+    "v2_total_resources": 16943,
+    "v2_verified_online": 12866,
+    "v2_fresh_2025_2026": 4055,
+    "v2_deep_ai_summaries": 11730,
     "v2_cncf_projects": 64,
     "v2_categories": 164
   },
@@ -12966,8 +12966,8 @@
       "url": "https://nubenetes.com/java-and-java-performance-optimization/",
       "v1_url": "https://nubenetes.com/v1/java-and-java-performance-optimization/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java-and-java-performance-optimization.md",
-      "resource_count": 54,
-      "fresh_2025_2026_count": 6,
+      "resource_count": 55,
+      "fresh_2025_2026_count": 7,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12989,6 +12989,19 @@
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Highly optimized library that binds Java execution threads to specific CPU cores. Mitigates task context-switching overhead in low-latency financial systems, guaranteeing deterministic scheduling on modern multi-core..."
+        },
+        {
+          "title": "github.com/andronaft/jvm-fit",
+          "url": "https://github.com/andronaft/jvm-fit",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "CLI that reads a pod spec and its JVM flags together and reports, before deploy, whether heap plus non-heap memory fits the container limit, how the CPU limit changes the GC the JVM picks, and missing startup probes."
         },
         {
           "title": "Leave the Class Path in the Rearview Mirror",
@@ -13028,19 +13041,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Technical documentation and implementation reference for danoncoding.com: Tricky Kubernetes memory management for Java applications 🌟 covering Java on Kubernetes. Java Memory Arguments for Containers in Java And Java..."
-        },
-        {
-          "title": "How Garbage Collection differs in the three big JVMs",
-          "url": "https://www.dynatrace.com/resources/ebooks/javabook/how-garbage-collection-works",
-          "year": "N/A",
-          "stars": 1,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Technical documentation and implementation reference for How Garbage Collection differs in the three big JVMs covering Garbage Collection and Heap Offloading in Java And Java Performance Optimization (dynatrace.com)."
         }
       ]
     },
