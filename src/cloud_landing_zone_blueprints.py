@@ -437,4 +437,52 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 
 </center>
 """,
+    "terraform.md": """## Architectural Blueprint: AVM, Terraform and GitHub Actions for Azure
+
+!!! info "Platform Engineering Triad: Standardize, Govern and Automate"
+    Delivering enterprise Azure infrastructure reliably at scale requires combining three complementary planes: **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets provisioned using [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) defaults; **[Terraform](https://developer.hashicorp.com/terraform/docs)** governs *how* declarative state is versioned and promoted across environments; and **[GitHub Actions](https://docs.github.com/en/actions)** automates *how* every change is validated, scanned, approved, and applied using passwordless [Microsoft Entra Workload Identity Federation (OIDC)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation).
+
+### The Three Architectural Pillars
+
+1. **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)** — Official, Microsoft-aligned Terraform modules implementing Well-Architected security, diagnostics, and naming conventions out of the box, eliminating repetitive resource boilerplate across teams.
+2. **[Terraform](https://developer.hashicorp.com/terraform/docs)** — Declarative Infrastructure as Code with pinned module and provider versions, encrypted [Azure Storage remote state with lease locking](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage), and repeatable promotion across Dev, Test, and Production.
+3. **[GitHub Actions](https://docs.github.com/en/actions)** — Automated CI/CD executing formatting, validation, policy scanning ([Checkov](https://www.checkov.io/), [Trivy](https://trivy.dev/)), PR plan publishing, [OIDC federation to Azure](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure), and [protected environment approvals](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
+
+### End-to-End Enterprise Deployment Workflow
+
+1. **Author with Pinned AVM Modules**: Engineer updates HCL configuration consuming version-pinned [AVM Terraform modules](https://registry.terraform.io/modules/Azure/avm-res-network-virtualnetwork/azurerm/latest).
+2. **Open Pull Request**: Changes are committed to a short-lived feature branch targeting `main` / `master`.
+3. **Automated CI Validation**: GitHub Actions runs `terraform fmt -check`, `terraform init`, and `terraform validate`.
+4. **Shift-Left Security and Policy Scanning**: [Checkov](https://www.checkov.io/) and [Trivy](https://trivy.dev/) evaluate IaC templates against CIS, Well-Architected, and organizational guardrails before any cloud mutation.
+5. **Generate and Publish Plan**: Pipeline creates a deterministic `.tfplan` artifact and posts the diff summary onto the PR for peer review.
+6. **Manual Approval Gate**: Authorized platform reviewers approve the target [GitHub Environment](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) before production promotion.
+7. **Passwordless OIDC Authentication**: GitHub Actions exchanges a short-lived OIDC JWT for a scoped [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) token bound to least-privilege [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)—zero long-lived client secrets.
+8. **Apply Exact Reviewed Plan and Monitor**: Pipeline applies the exact saved `.tfplan` under remote state locking and tracks deployment outcomes via [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview).
+
+```hcl
+module "virtual_network" {
+  source              = "Azure/avm-res-network-virtualnetwork/azurerm"
+  version             = "0.8.1" # Always pin exact AVM module & provider versions
+  name                = "vnet-prod-eu"
+  location            = "westeurope"
+  resource_group_name = "rg-network-prod"
+  address_space       = ["10.10.0.0/16"]
+}
+```
+
+| Control Area | Enterprise Standard | Risk Mitigated |
+| :--- | :--- | :--- |
+| **Version Pinning** | Pin exact AVM module and `azurerm` provider versions | Breaking upstream changes during apply |
+| **Remote State** | Encrypted Azure Storage backend with lease locking and RBAC | State corruption, concurrent apply races, local secret leaks |
+| **Authentication** | Short-lived Microsoft Entra OIDC federation (zero static secrets) | Compromised or expired Service Principal client secrets |
+| **Environment Isolation** | Separate Dev, Test, and Prod state files, variables, and RBAC | Cross-environment blast radius |
+| **Plan Integrity** | Save `.tfplan` artifact on review and apply that exact plan | Drift between reviewed diff and applied mutation |
+| **Production Gates** | Protected GitHub Environments with required reviewers | Unreviewed or unauthorized production infrastructure changes |
+
+<center markdown="1">
+
+[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](/images/nubenetes_avm_terraform_github_actions.svg)](https://azure.github.io/Azure-Verified-Modules/)
+
+</center>
+""",
 }
