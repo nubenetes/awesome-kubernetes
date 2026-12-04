@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#005A9E"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1520" height="94" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#7DD3FC">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="90" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">AVM + Terraform + GitHub Actions</text>
+  <text x="1528" y="86" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">End-to-End Enterprise Azure Infrastructure Delivery</text>
+
+  <!-- Top 3 Pillar Cards -->
+  <!-- Pillar 1: AVM -->
+  <rect x="40" y="136" width="490" height="132" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="1.6"/>
+  <path d="M40,148 Q40,136 52,136 L518,136 Q530,136 530,148 L530,178 L40,178 Z" fill="#0078D4"/>
+  <text x="285" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">1. Azure Verified Modules (AVM)</text>
+  <text x="60" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Reusable, Microsoft-aligned Terraform modules</text>
+  <text x="60" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Well-Architected Framework defaults built in</text>
+  <text x="60" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Standardized resources with minimal boilerplate</text>
+
+  <!-- Pillar 2: Terraform -->
+  <rect x="555" y="136" width="490" height="132" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <path d="M555,148 Q555,136 567,136 L1033,136 Q1045,136 1045,148 L1045,178 L555,178 Z" fill="#7C3AED"/>
+  <text x="800" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">2. Terraform (Infrastructure as Code)</text>
+  <text x="575" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Declarative, version-controlled Azure estates</text>
+  <text x="575" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Encrypted remote state with lease locking</text>
+  <text x="575" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Repeatable promotion across Dev, Test &amp; Prod</text>
+
+  <!-- Pillar 3: GitHub Actions -->
+  <rect x="1070" y="136" width="490" height="132" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <path d="M1070,148 Q1070,136 1082,136 L1548,136 Q1560,136 1560,148 L1560,178 L1070,178 Z" fill="#0D9488"/>
+  <text x="1315" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">3. GitHub Actions (Automated CI/CD)</text>
+  <text x="1090" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Automated fmt, validate, plan &amp; PR security scans</text>
+  <text x="1090" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Passwordless Microsoft Entra OIDC federation</text>
+  <text x="1090" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Approval-gated production environment rollouts</text>
+
+  <!-- LEFT COLUMN: 8-Step End-to-End Workflow -->
+  <rect x="40" y="286" width="740" height="666" rx="14" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.6"/>
+  <path d="M40,300 Q40,286 54,286 L766,286 Q780,286 780,300 L780,328 L40,328 Z" fill="#0F172A"/>
+  <text x="410" y="313" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">End-to-End Enterprise Deployment Workflow (8 Stages)</text>
+  
+  <rect x="56" y="338" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="371" r="18" fill="#2563EB"/>
+  <text x="90" y="377" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">01</text>
+  <text x="122" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Developer</text>
+  <text x="122" y="387" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Writes Terraform config using pinned AVM modules</text>
+  <line x1="90" y1="404" x2="90" y2="412" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,413 85,407 95,407" fill="#64748B"/>
+  <rect x="56" y="413" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="446" r="18" fill="#0F172A"/>
+  <text x="90" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">02</text>
+  <text x="122" y="441" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">GitHub Pull Request</text>
+  <text x="122" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Commits IaC changes and opens PR for peer review</text>
+  <line x1="90" y1="479" x2="90" y2="487" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,488 85,482 95,482" fill="#64748B"/>
+  <rect x="56" y="488" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="521" r="18" fill="#0284C7"/>
+  <text x="90" y="527" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">03</text>
+  <text x="122" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">GitHub Actions CI</text>
+  <text x="122" y="537" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Runs fmt, init, validate + Checkov / Trivy scans</text>
+  <line x1="90" y1="554" x2="90" y2="562" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,563 85,557 95,557" fill="#64748B"/>
+  <rect x="56" y="563" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="596" r="18" fill="#6D28D9"/>
+  <text x="90" y="602" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">04</text>
+  <text x="122" y="591" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Terraform Plan</text>
+  <text x="122" y="612" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Generates execution plan artifact and PR summary</text>
+  <line x1="90" y1="629" x2="90" y2="637" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,638 85,632 95,632" fill="#64748B"/>
+  <rect x="56" y="638" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="671" r="18" fill="#059669"/>
+  <text x="90" y="677" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">05</text>
+  <text x="122" y="666" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Approval Gate</text>
+  <text x="122" y="687" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Authorized reviewer approves target environment</text>
+  <line x1="90" y1="704" x2="90" y2="712" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,713 85,707 95,707" fill="#64748B"/>
+  <rect x="56" y="713" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="746" r="18" fill="#0D9488"/>
+  <text x="90" y="752" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">06</text>
+  <text x="122" y="741" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Entra OIDC Auth</text>
+  <text x="122" y="762" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Short-lived federated token — ZERO client secrets</text>
+  <line x1="90" y1="779" x2="90" y2="787" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,788 85,782 95,782" fill="#64748B"/>
+  <rect x="56" y="788" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="821" r="18" fill="#7C3AED"/>
+  <text x="90" y="827" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">07</text>
+  <text x="122" y="816" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Terraform Apply</text>
+  <text x="122" y="837" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Applies the exact reviewed plan with state lock</text>
+  <line x1="90" y1="854" x2="90" y2="862" stroke="#64748B" stroke-width="2"/>
+  <polygon points="90,863 85,857 95,857" fill="#64748B"/>
+  <rect x="56" y="863" width="708" height="66" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="90" cy="896" r="18" fill="#0078D4"/>
+  <text x="90" y="902" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">08</text>
+  <text x="122" y="891" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Microsoft Azure</text>
+  <text x="122" y="912" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#475569">Deploys governed VNet, Storage, Key Vault &amp; AKS</text>
+
+  <!-- RIGHT COLUMN TOP: Controlled Environment Promotion -->
+  <rect x="802" y="286" width="758" height="176" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M802,300 Q802,286 816,286 L1546,286 Q1560,286 1560,300 L1560,328 L802,328 Z" fill="#1E3A8A"/>
+  <text x="1181" y="313" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Controlled Environment Promotion</text>
+
+  <rect x="820" y="344" width="224" height="102" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="932" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#1D4ED8">DEV</text>
+  <text x="836" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Isolated dev state &amp; vars</text>
+  <text x="836" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Least-privilege dev RBAC</text>
+  <text x="836" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Fast PR plan validation</text>
+
+  <text x="1057" y="400" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E3A8A">→</text>
+
+  <rect x="1069" y="344" width="224" height="102" rx="10" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="1181" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F766E">TEST / STAGE</text>
+  <text x="1085" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Prod-like SKU parity</text>
+  <text x="1085" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Automated policy tests</text>
+  <text x="1085" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Controlled promotion</text>
+
+  <text x="1306" y="400" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E3A8A">→</text>
+
+  <rect x="1318" y="344" width="224" height="102" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="1430" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#6D28D9">PRODUCTION</text>
+  <text x="1334" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Strict least-privilege RBAC</text>
+  <text x="1334" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Manual approval gate</text>
+  <text x="1334" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#334155">• Apply exact saved tfplan</text>
+
+  <!-- RIGHT COLUMN MIDDLE: Terraform AVM Module Snippet -->
+  <rect x="802" y="478" width="758" height="168" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  <path d="M802,492 Q802,478 816,478 L1546,478 Q1560,478 1560,492 L1560,516 L802,516 Z" fill="#1E293B"/>
+  <text x="826" y="502" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8">&gt;_  Pinned Terraform AVM Module Example (HCL)</text>
+  <text x="826" y="542" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#E2E8F0">module "virtual_network" {</text>
+  <text x="846" y="562" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#7DD3FC">source              = "Azure/avm-res-network-virtualnetwork/azurerm"</text>
+  <text x="846" y="582" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#86EFAC">version             = "0.8.1"  # Pin exact module &amp; provider versions</text>
+  <text x="846" y="602" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#E2E8F0">name                = "vnet-prod-eu"   |  location = "westeurope"</text>
+  <text x="846" y="622" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#E2E8F0">resource_group_name = "rg-network-prod" |  address_space = ["10.10.0.0/16"]</text>
+  <text x="826" y="638" font-family="DejaVu Sans Mono, monospace" font-size="13.5" fill="#E2E8F0">}</text>
+
+  <!-- RIGHT COLUMN LOWER: Security & Governance Controls -->
+  <rect x="802" y="662" width="758" height="152" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M802,676 Q802,662 816,662 L1546,662 Q1560,662 1560,676 L1560,696 L802,696 Z" fill="#0F766E"/>
+  <text x="1181" y="684" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Security &amp; Governance Controls</text>
+  
+  <rect x="820" y="706" width="138" height="92" rx="10" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.3"/>
+  <rect x="820" y="706" width="138" height="6" rx="3" fill="#0D9488"/>
+  <text x="889" y="736" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">OIDC Auth</text>
+  <text x="889" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">Federated tokens,</text>
+  <text x="889" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">no client secrets</text>
+  <rect x="966" y="706" width="138" height="92" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <rect x="966" y="706" width="138" height="6" rx="3" fill="#2563EB"/>
+  <text x="1035" y="736" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Azure RBAC</text>
+  <text x="1035" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">Least-privilege</text>
+  <text x="1035" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">deploy identities</text>
+  <rect x="1112" y="706" width="138" height="92" rx="10" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3"/>
+  <rect x="1112" y="706" width="138" height="6" rx="3" fill="#7C3AED"/>
+  <text x="1181" y="736" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Remote State</text>
+  <text x="1181" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">Encrypted blob</text>
+  <text x="1181" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">with state locking</text>
+  <rect x="1258" y="706" width="138" height="92" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+  <rect x="1258" y="706" width="138" height="6" rx="3" fill="#059669"/>
+  <text x="1327" y="736" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Policy Scan</text>
+  <text x="1327" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">Checkov / Trivy</text>
+  <text x="1327" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">on every PR</text>
+  <rect x="1404" y="706" width="138" height="92" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3"/>
+  <rect x="1404" y="706" width="138" height="6" rx="3" fill="#D97706"/>
+  <text x="1473" y="736" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Approvals</text>
+  <text x="1473" y="758" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">Protected prod</text>
+  <text x="1473" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#475569">environment gates</text>
+
+  <!-- RIGHT COLUMN BOTTOM: Executive Takeaway Bar -->
+  <rect x="802" y="830" width="758" height="122" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="1181" y="860" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Enterprise Platform Engineering Operating Model</text>
+  <text x="1181" y="888" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">AVM standardizes what you deploy  ·  Terraform governs state  ·  GitHub Actions automates delivery</text>
+  <text x="1181" y="916" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Pin versions · Lock remote state · Zero static secrets (OIDC) · Apply reviewed tfplan · Audit via Azure Monitor</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">AVM / TERRAFORM / GITHUB ACTIONS / PLATFORM ENGINEERING</text>
+</svg>

@@ -860,6 +860,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
+
+!!! info "Standardize, Govern and Automate Azure Infrastructure"
+    **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets deployed, **[Terraform](https://developer.hashicorp.com/terraform/docs)** governs declarative state across Dev/Test/Prod, and **[GitHub Actions](https://docs.github.com/en/actions)** automates policy-scanned, passwordless **Entra OIDC** delivery with approval gates. Expand the blueprint below or jump to the full guide in [Terraform and IaC](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AVM · Terraform · GitHub Actions · Entra OIDC · Zero Secrets · 8-Stage CI/CD</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏗️ Expand AVM + Terraform + GitHub Actions End-to-End Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Core IaC Pillars**
+    - **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)**: Reusable Microsoft-aligned Terraform modules with [Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) defaults.
+    - **[Terraform](https://developer.hashicorp.com/terraform/docs)**: Declarative state pinned by version, backed by [encrypted Azure Storage remote state with locking](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage).
+    - **[GitHub Actions](https://docs.github.com/en/actions)**: Automated PR validation, [Checkov](https://www.checkov.io/) / [Trivy](https://trivy.dev/) scanning, [Entra OIDC federation](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure), and [protected environment approvals](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
+2. **8-Stage Enterprise Workflow**
+    - `01 Developer (Pinned AVM)` -> `02 Pull Request` -> `03 CI (fmt/init/validate + Checkov/Trivy)` -> `04 Saved .tfplan` -> `05 Manual Approval Gate` -> `06 Entra OIDC (Zero Static Secrets)` -> `07 Apply Exact Plan` -> `08 Governed Azure Deploy & Monitor`.
+3. **Non-Negotiable Production Controls**
+    - Pin exact AVM and provider versions; isolate Dev/Test/Prod state; enforce least-privilege [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview); apply only the exact reviewed `.tfplan`; monitor via [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview).
+
+👉 [**Explore the full AVM + Terraform + GitHub Actions blueprint and HCL example →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
