@@ -70,6 +70,28 @@ Architectural analysis, decision framework, and curated 2026 reference hub for *
 
 ## Modern RAG, Contextual Retrieval and Deep Document Parsing
 
+**Permission-Aware Enterprise RAG (Zero-Trust Retrieval with Microsoft Foundry IQ)**: The single hardest failure mode in enterprise RAG is **over-privileged retrieval**—using a shared "all-seeing" service account to index internal documents and relying on prompt instructions to hide confidential data. With **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** backed by **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)**, content chunks and source permission metadata (ACLs and Azure RBAC scopes) are indexed together and filtered deterministically at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token before a single token reaches the LLM.
+
+1. **Offline Data and Permission Ingestion**:
+    - Enterprise content is stored in [Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access), [Azure Data Lake Storage (ADLS Gen2)](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control), or [SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online).
+    - The indexer authenticates via [Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview) and ingests both vector/hybrid document chunks and their corresponding ACLs / RBAC scopes into [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search).
+2. **Online Query-Time Security Trimming**:
+    - The enterprise user authenticates through Microsoft Entra ID; the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) or application obtains a delegated user token via [OAuth 2.0 On-Behalf-Of (OBO)](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow).
+    - Foundry IQ evaluates the delegated user's identity and group claims against indexed permission metadata and returns **only authorized chunks**—unauthorized chunks (such as HR salary documents queried by an Engineering user) are blocked before LLM prompt assembly.
+    - The model synthesizes a grounded, cited response strictly from authorized context, aligning enterprise RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) and least-privilege governance.
+
+| Knowledge Source | Documented Permission Model | Architectural Nuance |
+| :--- | :--- | :--- |
+| **[ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control)** | Fine-grained file/directory POSIX ACLs + container RBAC | Supports both granular per-file access trimming and broader container-level RBAC inheritance |
+| **[Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access)** | Container-level RBAC scope ingestion | Enforces container-level RBAC rather than per-blob file ACLs; organize sensitive corpora into isolated containers |
+| **[SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online)** | Source-specific ACL enforcement | Inherits SharePoint site/library permissions; validate indexer sync cadence for permission freshness |
+
+<center markdown="1">
+
+[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg)](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
+
+</center>
+
 - **(2026)** [==NVIDIA DLI: Introduction to Deploying RAG Pipelines for Production at Scale (`S-FX-19`)==](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-19+V1) 🌟 - **`$90` (~`€82.80`)**, `4h`, Technical - Intermediate. Production Kubernetes and Helm deployment workshop for NVIDIA NIM-backed RAG pipelines covering cluster sizing, scaling bottlenecks, and component customization.
 - **(2026)** [NVIDIA DLI: Building RAG Agents with LLMs (`S-FX-15`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1) 🌟 - **`$90` (~`€82.80`)**, `8h`, Competency Certificate. Paid (not free) intermediate lab teaching LangChain, LangServe, FastAPI, Gradio, FAISS, NVIDIA NIM microservices, and agentic dialog management.
 - **(2026)** [NVIDIA DLI: Building and Evaluating Retrieval for Agentic Applications with NVIDIA Nemotron (`S-FX-45`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-45+V1) - **`$30` (~`€27.60`)**, `4h`, Technical - Intermediate. Hands-on retrieval pipeline design covering layout-aware document parsing and evidence verification for enterprise agentic RAG.
