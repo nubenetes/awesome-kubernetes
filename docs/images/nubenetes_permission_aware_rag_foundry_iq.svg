@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#005A9E"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1520" height="92" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#7DD3FC">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">Permission-Aware Enterprise RAG (Foundry IQ)</text>
+  <text x="1528" y="85" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">Zero-Trust Retrieval-Time Security Trimming</text>
+
+  <!-- Core Principle Banner -->
+  <rect x="40" y="132" width="1520" height="46" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="800" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E3A8A">Enforce access control at retrieval time with delegated user tokens — never rely on prompt instructions or an all-seeing bot account.</text>
+
+  <!-- PHASE 1: DATA INGESTION (OFFLINE) -->
+  <rect x="40" y="194" width="1520" height="236" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  <path d="M40,208 Q40,194 54,194 L1546,194 Q1560,194 1560,208 L1560,238 L40,238 Z" fill="#1E3A8A"/>
+  <circle cx="72" cy="216" r="14" fill="#38BDF8"/>
+  <text x="72" y="221" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#0F172A">1</text>
+  <text x="98" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Offline Data &amp; Permission Ingestion  —  Index enterprise content alongside ACLs &amp; RBAC metadata</text>
+
+  <!-- Sources -->
+  <rect x="64" y="256" width="384" height="46" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="256" y="277" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Azure Blob Storage</text>
+  <text x="256" y="294" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Container-level RBAC scope ingestion</text>
+
+  <rect x="64" y="312" width="384" height="46" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="256" y="333" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Azure Data Lake Storage (ADLS Gen2)</text>
+  <text x="256" y="350" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Fine-grained file/dir ACLs + container RBAC</text>
+
+  <rect x="64" y="368" width="384" height="46" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="256" y="389" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">SharePoint Online</text>
+  <text x="256" y="406" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Source-specific ACL enforcement</text>
+
+  <!-- Connector Sources -> Indexer -->
+  <line x1="448" y1="279" x2="482" y2="279" stroke="#2563EB" stroke-width="2"/>
+  <line x1="448" y1="335" x2="532" y2="335" stroke="#2563EB" stroke-width="2.2"/>
+  <line x1="448" y1="391" x2="482" y2="391" stroke="#2563EB" stroke-width="2"/>
+  <line x1="482" y1="279" x2="482" y2="391" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="534,335 524,329 524,341" fill="#2563EB"/>
+
+  <!-- Indexer -->
+  <rect x="534" y="276" width="320" height="118" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <text x="694" y="310" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Indexer / Knowledge Source</text>
+  <text x="694" y="334" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Extracts chunks, embeddings &amp; ACLs</text>
+  <rect x="558" y="348" width="272" height="32" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="694" y="369" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1D4ED8">Authenticated via Managed Identity</text>
+
+  <!-- Arrow Indexer -> Foundry IQ -->
+  <line x1="854" y1="335" x2="914" y2="335" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="916,335 906,329 906,341" fill="#2563EB"/>
+
+  <!-- Foundry IQ Index Box -->
+  <rect x="916" y="256" width="618" height="158" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="1225" y="286" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#4C1D95">Microsoft Foundry IQ  (Azure AI Search Knowledge Base)</text>
+  <rect x="940" y="302" width="276" height="94" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="1078" y="334" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Vector &amp; Hybrid Index</text>
+  <text x="1078" y="358" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Chunked enterprise documents</text>
+  <text x="1078" y="378" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">with semantic &amp; keyword embeddings</text>
+
+  <rect x="1234" y="302" width="276" height="94" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="1372" y="334" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Permission Metadata</text>
+  <text x="1372" y="358" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Document ACLs, Entra OIDs,</text>
+  <text x="1372" y="378" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">group memberships &amp; RBAC scopes</text>
+
+  <!-- PHASE 2: QUERY TIME (ONLINE) -->
+  <rect x="40" y="446" width="1520" height="278" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="1.6"/>
+  <path d="M40,460 Q40,446 54,446 L1546,446 Q1560,446 1560,460 L1560,490 L40,490 Z" fill="#065F46"/>
+  <circle cx="72" cy="468" r="14" fill="#6EE7B7"/>
+  <text x="72" y="473" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#0F172A">2</text>
+  <text x="98" y="474" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Online Query-Time Filtering  —  Retrieve and ground answers strictly from authorized chunks</text>
+
+  <!-- User -->
+  <rect x="64" y="512" width="196" height="92" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="162" y="544" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Enterprise User</text>
+  <text x="162" y="568" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">e.g., HR or Engineering</text>
+  <text x="162" y="586" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">interactive query</text>
+
+  <line x1="260" y1="558" x2="296" y2="558" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="298,558 288,552 288,564" fill="#059669"/>
+
+  <!-- Entra ID -->
+  <rect x="298" y="512" width="210" height="92" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="403" y="544" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#1E3A8A">Microsoft Entra ID</text>
+  <text x="403" y="568" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">OIDC authentication &amp;</text>
+  <text x="403" y="586" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">OAuth2 On-Behalf-Of</text>
+
+  <line x1="508" y1="558" x2="544" y2="558" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="546,558 536,552 536,564" fill="#059669"/>
+
+  <!-- Agent / App -->
+  <rect x="546" y="512" width="224" height="92" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="658" y="544" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F766E">Foundry Agent / App</text>
+  <text x="658" y="568" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Copilot, custom agent,</text>
+  <text x="658" y="586" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">or enterprise web app</text>
+
+  <!-- Delegated Token Arrow -->
+  <line x1="770" y1="558" x2="914" y2="558" stroke="#059669" stroke-width="2.4"/>
+  <polygon points="916,558 906,552 906,564" fill="#059669"/>
+  <rect x="782" y="528" width="122" height="24" rx="6" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="843" y="544" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#065F46">Delegated Token</text>
+
+  <!-- Foundry IQ Filter Box -->
+  <rect x="916" y="506" width="618" height="122" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <text x="1225" y="532" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F766E">Foundry IQ — Identity-Based Security Trimming</text>
+
+  <rect x="936" y="546" width="280" height="68" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1076" y="573" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#065F46">Authorized Chunks (Returned)</text>
+  <text x="1076" y="595" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#047857">Matches user OID / group / RBAC</text>
+
+  <rect x="1234" y="546" width="280" height="68" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="1374" y="573" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#991B1B">Unauthorized Chunks (Blocked)</text>
+  <text x="1374" y="595" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#B91C1C">Excluded before LLM prompt assembly</text>
+
+  <!-- Return Flow: Foundry IQ -> Model -> Grounded Answer -> User -->
+  <line x1="1076" y1="628" x2="1076" y2="672" stroke="#059669" stroke-width="2.2"/>
+  <line x1="1076" y1="672" x2="914" y2="672" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="912,672 922,666 922,678" fill="#059669"/>
+
+  <rect x="442" y="640" width="470" height="64" rx="10" fill="#0F172A"/>
+  <text x="677" y="667" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">LLM Generation (Grounded Only on Allowed Chunks)</text>
+  <text x="677" y="689" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94A3B8">Produces cited response with zero unauthorized leakage</text>
+
+  <line x1="442" y1="672" x2="348" y2="672" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="346,672 356,666 356,678" fill="#059669"/>
+
+  <rect x="64" y="642" width="282" height="60" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="205" y="668" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#065F46">Grounded Answer + Citations</text>
+  <text x="205" y="688" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#047857">Returned safely to authenticated user</text>
+
+  <line x1="162" y1="642" x2="162" y2="606" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="162,604 156,614 168,614" fill="#059669"/>
+
+  <!-- BOTTOM LEFT: Access Example -->
+  <rect x="40" y="742" width="844" height="214" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M40,756 Q40,742 54,742 L870,742 Q884,742 884,756 L884,782 L40,782 Z" fill="#0F172A"/>
+  <text x="64" y="768" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Access Example: Same Query, Identity-Filtered Results</text>
+
+  <!-- HR Row -->
+  <rect x="60" y="798" width="804" height="64" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="82" y="826" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#4C1D95">HR User</text>
+  <text x="82" y="846" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#64748B">(HR Security Group)</text>
+  <rect x="266" y="810" width="276" height="40" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3"/>
+  <text x="404" y="835" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#065F46">HR Policies  [ALLOWED]</text>
+  <rect x="562" y="810" width="282" height="40" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3"/>
+  <text x="703" y="835" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#065F46">Salary Documents  [ALLOWED]</text>
+
+  <!-- Engineering Row -->
+  <rect x="60" y="874" width="804" height="64" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="82" y="902" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#1D4ED8">Engineering User</text>
+  <text x="82" y="922" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#64748B">(Engineering Role)</text>
+  <rect x="266" y="886" width="276" height="40" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3"/>
+  <text x="404" y="911" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#065F46">Shared Policies  [ALLOWED]</text>
+  <rect x="562" y="886" width="282" height="40" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.3"/>
+  <text x="703" y="911" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">Salary Documents  [BLOCKED]</text>
+
+  <!-- BOTTOM RIGHT: Supported Permission Granularity -->
+  <rect x="906" y="742" width="654" height="214" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M906,756 Q906,742 920,742 L1546,742 Q1560,742 1560,756 L1560,782 L906,782 Z" fill="#005A9E"/>
+  <text x="930" y="768" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Supported Permission Models by Source</text>
+
+  <rect x="926" y="798" width="614" height="42" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="944" y="824" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Azure Blob Storage</text>
+  <text x="1522" y="824" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#334155">Container-level RBAC scope (not file ACLs)</text>
+
+  <rect x="926" y="848" width="614" height="42" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="944" y="874" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">ADLS Gen2</text>
+  <text x="1522" y="874" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#334155">Fine-grained file/dir ACLs + container RBAC</text>
+
+  <rect x="926" y="898" width="614" height="42" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2"/>
+  <text x="944" y="924" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">SharePoint Online</text>
+  <text x="1522" y="924" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" fill="#334155">Source-specific ACL enforcement</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">ENTERPRISE RAG / ZERO-TRUST / MICROSOFT FOUNDRY IQ</text>
+</svg>

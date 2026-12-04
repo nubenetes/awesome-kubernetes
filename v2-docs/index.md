@@ -900,6 +900,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)
+
+!!! info "Enforce Access Control at Retrieval Time — Not in the Prompt"
+    Enterprise RAG cannot rely on an all-seeing service account. **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** with **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token before the LLM ever sees the context. Expand the blueprint below or explore the full guide in [AI RAG and OKF](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand Permission-Aware Enterprise RAG Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Offline Data and Permission Ingestion**
+    - Index enterprise corpora alongside ACL and RBAC metadata via [Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview) into [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search).
+    - **Granularity nuance**: [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control) supports file/directory ACLs + container RBAC; [Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access) enforces container-level RBAC scopes; [SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online) applies source-specific ACLs.
+2. **Online Query-Time Security Trimming**
+    - User authenticates with Entra ID; the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) calls Foundry IQ with a delegated [OAuth 2.0 OBO](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token.
+    - Unauthorized chunks (e.g., HR salary documents for an Engineering user) are excluded before LLM prompt assembly, aligning RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview).
+
+👉 [**Explore the full Permission-Aware RAG blueprint and source matrix in AI RAG and OKF →**](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
