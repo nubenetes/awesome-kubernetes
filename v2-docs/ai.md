@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Artificial Intelligence"
 dimension: "AI"
-resource_count: 93
-fresh_2025_2026_count: 51
+resource_count: 94
+fresh_2025_2026_count: 52
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md"
@@ -436,6 +436,7 @@ description: "Top AI resources for 2026, AI-ranked: Claude Academy (Anthropic), 
   - **(2024)** [platformengineering.org: AI is changing the future of platform engineering. Are you ready?](https://platformengineering.org/blog/ai-is-changing-the-future-of-platform-engineering-are-you-ready)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Discusses how generative AI is shifting internal developer platform (IDP) dynamics. Details how AI assistance simplifies configuration management, infrastructure provisioning, and self-service portals for developer teams.
 ## Llmops (1)
 
+  - **(2026)** [NoctHost LLM VRAM and RAM Calculator](https://nocthost.com/tools/llm-memory-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Free web calculator that estimates the VRAM or RAM a local LLM needs from model size, quantization and context length, and which GPU or CPU servers fit it; inputs stay in the browser.
   - [itnext.io: Deploy Flexible and Custom Setups with Anything LLM on Kubernetes](https://itnext.io/deploy-flexible-and-custom-setups-with-anything-llm-on-kubernetes-a2b5687f2bcc?gi=6ae60398d669) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Technical documentation and implementation reference for itnext.io: Deploy Flexible and Custom Setups with Anything LLM on Kubernetes covering LLMOps in AI (itnext.io).
   - [Docker for LLMs](https://www.docker.com/llm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Technical documentation and implementation reference for Docker for LLMs covering LLMOps in AI (docker.com).
 ## Programming

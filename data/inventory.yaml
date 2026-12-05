@@ -769591,3 +769591,31 @@ https://github.com/andronaft/jvm-fit:
   v2_locations:
   - java-and-java-performance-optimization.md
   youtube_mosaic: {}
+https://nocthost.com/tools/llm-memory-calculator:
+  title: NoctHost LLM VRAM and RAM Calculator
+  description: '- Free web calculator that estimates the VRAM or RAM a local LLM needs
+    from model size, quantization and context length, and which GPU or CPU servers
+    fit it; inputs stay in the browser.'
+  ai_summary: Free web calculator that estimates the VRAM or RAM a local LLM needs
+    from model size, quantization and context length, and which GPU or CPU servers
+    fit it; inputs stay in the browser.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - AI
+  - LLMOps
+  v1_locations:
+  - docs/ai.md
+  v2_locations:
+  - ai.md
+  addition_method: manual
+  discovered_at: '2026-12-05T09:36:03.407567+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[GPU]'
+  - '[LLM]'

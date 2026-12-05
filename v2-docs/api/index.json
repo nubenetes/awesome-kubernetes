@@ -10,11 +10,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21110,
-    "v2_total_resources": 16943,
-    "v2_verified_online": 12866,
-    "v2_fresh_2025_2026": 4055,
-    "v2_deep_ai_summaries": 11730,
+    "v1_total_inventory": 21111,
+    "v2_total_resources": 16944,
+    "v2_verified_online": 12867,
+    "v2_fresh_2025_2026": 4056,
+    "v2_deep_ai_summaries": 11731,
     "v2_cncf_projects": 64,
     "v2_categories": 164
   },
@@ -698,16 +698,16 @@
       "url": "https://nubenetes.com/ai/",
       "v1_url": "https://nubenetes.com/v1/ai/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 93,
-      "fresh_2025_2026_count": 51,
+      "resource_count": 94,
+      "fresh_2025_2026_count": 52,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[LLM]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[DRP-RESILIENCE]"
       ],
