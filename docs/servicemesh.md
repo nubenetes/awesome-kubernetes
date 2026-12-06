@@ -98,6 +98,7 @@
 ### Consul Connect
 
 - [consul Connect](https://developer.hashicorp.com/consul/docs/connect)
+  - **(2026)** [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) 🌟 - Consul 2.1.0 modernizes transparent-proxy redirection with atomic nftables, adds localized DNS resilience, expands API Gateway HTTP/2/gRPC support, and introduces Agentic Runtime Fabric.
 
 ## Linkerd Service Mesh
 
