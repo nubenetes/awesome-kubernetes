@@ -12995,8 +12995,8 @@
           "url": "https://github.com/andronaft/jvm-fit",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 2,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[EMERGING]"

@@ -129,7 +129,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **Verified Online Links**: 12,867 / 16,944 (75.9%)
     - **Fresh Ecosystem Signal (2025–2026)**: 4,056 recently published or actively maintained resources.
     - **Deep AI Architectural Summaries**: 11,731 / 16,944 (69.2%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 1,941 / 1,944 (99.8%) repositories tracked (1,483 with verified open-source licenses)
+    - **GitHub Metadata & SPDX Licenses**: 1,943 / 1,944 (99.9%) repositories tracked (1,485 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)
 
