@@ -45,6 +45,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BACKUP_FILE: ${{ github.event.inputs.backup_file }}
           HISTORICAL_MODE: ${{ github.event.inputs.historical_mode }}
+          GEMINI_MAX_COST_EUR: '1.50'
+          GEMINI_MAX_CALLS: '400'
+          GEMINI_MAX_GROUNDED_CALLS: '20'
+          GEMINI_FAST_THINKING_BUDGET: '0'
+          CURATOR_USE_GROUNDING: 'false'
+          CURATION_MAX_LINKS: '400'
           PYTHONPATH: .
           PYTHONUNBUFFERED: "1"
         run: |

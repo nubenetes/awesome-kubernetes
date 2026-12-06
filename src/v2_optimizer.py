@@ -21,6 +21,8 @@ from src.gemini_utils import (
     fetch_youtube_metadata,
     sanitize_trailing_slashes,
     is_invalid_or_generic_redirect,
+    SESSION_TRACKER,
+    GeminiBudgetExceeded,
 )
 from src.logger import log_event
 from src.inventory_manager import update_inventory_entry
@@ -835,8 +837,8 @@ class V2VisionEngine:
         special_files = [sa["file"] for sa in self.special_assets_rules.get("special_assets", [])]
         
         # Mandate 47: Zero-Redundancy & Smart Grounding
-        from src.mandate_ingestor import get_system_mandates
-        dynamic_mandates = get_system_mandates()
+        from src.mandate_ingestor import get_scoring_mandates
+        dynamic_mandates = get_scoring_mandates()
 
         # Mandate 15: Proactive Enrichment for V2 (GitHub metadata is critical for tags)
         # Optimized: Parallel fetching with Semaphore to avoid sequential bottleneck
@@ -1013,6 +1015,8 @@ class V2VisionEngine:
             fast_tasks = []
 
             async def _process_fast_batch(batch_links, batch_idx, total_b):
+                if SESSION_TRACKER.is_budget_exceeded():
+                    return batch_links
                 log_event(f"    [>] Fast-Track: Queuing Batch {batch_idx}/{total_b}...")
                 prompt = (
                     f"You are the Nubenetes Technical Analyst (2026).\n"
@@ -1052,6 +1056,9 @@ class V2VisionEngine:
                             new_data["title"] = item.get("title") or "Resource"
                             update_inventory_entry(self.inventory, norm_url, new_data)
                     return batch_results
+                except GeminiBudgetExceeded as be:
+                    log_event(f"    [BUDGET] Fast-Batch {batch_idx} stopped at budget cap: {be}")
+                    return batch_links
                 except Exception as e:
                     log_event(f"    [!] Error in Fast-Batch {batch_idx}: {e}")
                     return batch_links # Fallback to original links (standard layer)
@@ -1089,6 +1096,9 @@ class V2VisionEngine:
             BATCH_SIZE_GROUNDED = 15 # Increased from 5
             total_grounded = len(grounded_track)
             for i in range(0, total_grounded, BATCH_SIZE_GROUNDED):
+                if SESSION_TRACKER.is_budget_exceeded():
+                    log_event("    [BUDGET] Stopping Grounded-Track loop due to budget cap.")
+                    break
                 batch = grounded_track[i:i+BATCH_SIZE_GROUNDED]
                 batch_num = (i // BATCH_SIZE_GROUNDED) + 1
                 total_batches = (total_grounded + BATCH_SIZE_GROUNDED - 1) // BATCH_SIZE_GROUNDED
@@ -1134,6 +1144,13 @@ class V2VisionEngine:
                                 eval_data["discovered_at"] = existing_entry["discovered_at"]
                             item.update(eval_data)
                             analyst_results.append(item)
+                except GeminiBudgetExceeded as be:
+                    log_event(f"    [BUDGET] Grounded-Batch {batch_num} stopped at budget cap: {be}")
+                    from src.inventory_manager import save_inventory
+                    save_inventory(self.inventory)
+                    for rem in grounded_track[i:]:
+                        analyst_results.append(rem)
+                    break
                 except Exception as e:
                     log_event(f"[WARN] Grounded-Batch {batch_num} failed: {str(e)[:100]}")
                     for l in batch: analyst_results.append(l)
@@ -1153,6 +1170,9 @@ class V2VisionEngine:
                 log_event(f"[*] Agent Phase 2: Multi-Agent Consensus & Debate Protocol ({len(debate_candidates)} candidates)...")
                 from src.v2_debate import run_debate_protocol
                 for item in debate_candidates:
+                    if SESSION_TRACKER.is_budget_exceeded():
+                        log_event("    [BUDGET] Stopping Phase 2 Debate loop due to budget cap.")
+                        break
                     try:
                         # Map current stars (0-5) to initial score (0-100)
                         if item.get("impact_score") is None:
@@ -1166,6 +1186,9 @@ class V2VisionEngine:
                         item["tags"] = final_tags
                         item["ai_summary"] = refined_summary
                         item["debate_log"] = debate_data
+                    except GeminiBudgetExceeded:
+                        log_event("    [BUDGET] Phase 2 Debate stopped at budget cap.")
+                        break
                     except Exception as e:
                         log_event(f"    [!] Debate failed for '{item.get('title')}': {e}")
                     await asyncio.sleep(0.01 if os.environ.get("MOCK_DEBATE") == "true" else 0.5)

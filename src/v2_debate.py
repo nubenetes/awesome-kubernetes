@@ -4,12 +4,19 @@ import json
 import os
 import re
 from typing import Dict, List, Tuple
-from src.gemini_utils import call_gemini_with_retry, normalize_url
+from src.gemini_utils import call_gemini_with_retry, normalize_url, SESSION_TRACKER, GeminiBudgetExceeded
 from src.logger import log_event
-from src.mandate_ingestor import get_system_mandates
+from src.mandate_ingestor import get_scoring_mandates
 
 # Memory file to store resolved debates
 DEBATE_MEMORY_FILE = "src/memory/health_learning.json"
+_FULL_DEBATES_EXECUTED = 0
+
+
+def reset_debate_counter() -> None:
+    """Reset the per-run full debate counter (used between runs or unit tests)."""
+    global _FULL_DEBATES_EXECUTED
+    _FULL_DEBATES_EXECUTED = 0
 
 async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[int, List[str], str, Dict]:
     """
@@ -179,7 +186,12 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
 
         return final_score, sorted(list(final_tags)), refined_summary, debate_data
 
-    system_mandates = get_system_mandates()
+    global _FULL_DEBATES_EXECUTED
+    system_mandates = get_scoring_mandates()
+
+    if SESSION_TRACKER.is_budget_exceeded():
+        log_event(f"    [BUDGET] Skipping debate for '{title}' (budget cap reached).")
+        return int(initial_score), tags, desc, {"budget_skipped": True}
     
     # Fast-Pass Evaluator call (Recommendation #3)
     fast_pass_prompt = (
@@ -204,18 +216,35 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
     fast_pass_tags = tags
     
     try:
-        res = await call_gemini_with_retry(fast_pass_prompt, prefer_flash=True, use_grounding=False, role="FastPass-Evaluator")
+        res = await call_gemini_with_retry(
+            fast_pass_prompt,
+            prefer_flash=True,
+            prefer_lite=True,
+            use_grounding=False,
+            role="FastPass-Evaluator",
+        )
         fast_pass_score = min(max(int(res.get("score", 50)), 0), 100)
         fast_pass_justification = res.get("justification", "No justification provided.")
         fast_pass_summary = res.get("summary", desc)
         fast_pass_tags = res.get("tags", tags)
         log_event(f"    [🔍] Fast-Pass Evaluator rated score: {fast_pass_score}")
+    except GeminiBudgetExceeded:
+        log_event(f"    [BUDGET] Fast-Pass skipped for '{title}' due to budget cap.")
+        return int(initial_score), tags, desc, {"budget_skipped": True}
     except Exception as e:
         log_event(f"    [!] Fast-Pass Evaluator failed: {e}")
         
-    # Check if the score falls outside the borderline uncertainty margin [60, 75]
-    if fast_pass_score >= 76 or fast_pass_score <= 59:
-        log_event(f"    [⚡] Fast-Pass Consensus reached ({fast_pass_score}). Skipping full debate panel!")
+    max_debates = int(os.getenv("GEMINI_MAX_DEBATES_PER_RUN", "25"))
+    # Escalate to full multi-agent panel ONLY for narrow borderline scores around the 80 cutoff [76, 82]
+    is_fast_pass_consensus = fast_pass_score >= 83 or fast_pass_score <= 75
+    debate_capped = (not is_fast_pass_consensus) and (
+        _FULL_DEBATES_EXECUTED >= max_debates or SESSION_TRACKER.is_budget_exceeded()
+    )
+    if is_fast_pass_consensus or debate_capped:
+        if debate_capped:
+            log_event(f"    [BUDGET] Debate cap ({_FULL_DEBATES_EXECUTED}/{max_debates}) or cost cap reached. Using Fast-Pass score ({fast_pass_score}).")
+        else:
+            log_event(f"    [⚡] Fast-Pass Consensus reached ({fast_pass_score}). Skipping full debate panel!")
         
         debate_data = {
             "url": url,
@@ -223,6 +252,7 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
             "initial_score": initial_score,
             "final_consensus_score": fast_pass_score,
             "fast_pass": True,
+            "debate_capped": debate_capped,
             "justification": fast_pass_justification,
             "timestamp": datetime.now().isoformat(),
             "final_tags": fast_pass_tags,
@@ -245,7 +275,8 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
 
         return fast_pass_score, fast_pass_tags, fast_pass_summary, debate_data
         
-    log_event(f"    [⚖️] Borderline score detected ({fast_pass_score}). Escalating to full Multi-Agent Debate Panel...")
+    _FULL_DEBATES_EXECUTED += 1
+    log_event(f"    [⚖️] Borderline score detected ({fast_pass_score}). Escalating to full Multi-Agent Debate Panel ({_FULL_DEBATES_EXECUTED}/{max_debates})...")
 
     # 1. Independent Evaluation Round
     personas = {
@@ -271,10 +302,12 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
             "Respond ONLY in valid JSON format: {\"score\": int, \"justification\": \"string\"}"
         )
         try:
-            res = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=True, role=f"Debater-{name.replace(' ', '')}")
+            res = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=False, role=f"Debater-{name.replace(' ', '')}")
             score = min(max(int(res.get("score", 50)), 0), 100)
             justification = res.get("justification", "No justification provided.")
             return score, justification
+        except GeminiBudgetExceeded:
+            return int(initial_score), "Budget cap reached."
         except Exception as e:
             log_event(f"    [!] Persona {name} evaluation failed: {e}")
             return int(initial_score), "Failed to evaluate."
@@ -294,7 +327,7 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
     
     debate_transcript = []
     
-    if divergence >= 15:
+    if divergence >= 15 and not SESSION_TRACKER.is_budget_exceeded():
         log_event(f"    [⚖️] Divergence detected ({divergence} points). Starting Debate Round...")
         
         async def run_rebuttal(name: str, focus: str) -> Tuple[int, str]:
@@ -312,10 +345,12 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
                 "Respond ONLY in valid JSON format: {\"score\": int, \"rebuttal\": \"1-2 sentence response to other experts\"}"
             )
             try:
-                res = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=False, role=f"Debate-Rebuttal-{name.replace(' ', '')}")
+                res = await call_gemini_with_retry(prompt, prefer_flash=True, prefer_lite=True, use_grounding=False, role=f"Debate-Rebuttal-{name.replace(' ', '')}")
                 new_score = min(max(int(res.get("score", scores[name])), 0), 100)
                 rebuttal = res.get("rebuttal", "No rebuttal provided.")
                 return new_score, rebuttal
+            except GeminiBudgetExceeded:
+                return scores[name], "Budget cap reached."
             except Exception as e:
                 log_event(f"    [!] Persona {name} rebuttal failed: {e}")
                 return scores[name], "No rebuttal provided."
@@ -332,31 +367,41 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
     final_score = int(sum(scores.values()) / len(scores))
     log_event(f"    [🏁] Consensus Score reached: {final_score}")
     
-    # 2. Refined Curation/Tags Round
-    refine_prompt = (
-        "You are the Nubenetes Curation Synthesis Agent (2026).\n"
-        f"Combine the following multi-agent expert reviews into a final technical decision.\n\n"
-        f"Resource Title: {title}\n"
-        f"URL: {url}\n"
-        f"Consensus Score: {final_score}\n"
-        f"Security Architect Score: {scores['Security Architect']} | Justification: {justifications['Security Architect']}\n"
-        f"Cloud Native SRE Score: {scores['Cloud Native SRE']} | Justification: {justifications['Cloud Native SRE']}\n"
-        f"AI Platform Engineer Score: {scores['AI Platform Engineer']} | Justification: {justifications['AI Platform Engineer']}\n\n"
-        "Generate a final, high-density, professional technical summary (2-5 sentences, O'Reilly style covering Architectural Role, Production Trade-offs/Alternatives, and Kubernetes Compatibility).\n"
-        "Select the appropriate subset of tags. You MUST include:\n"
-        "1. Standard maturity tags from: [DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING], [GUIDE], [CASE STUDY], [COMMUNITY-TOOL], [LEGACY].\n"
-        "2. Any relevant fine-grained technology stack tags from the content (e.g., [EBPF], [WASM], [GITOPS], [IAC], [SERVICE-MESH], [SERVERLESS], [MLOPS], [CLOUD-AI], [GPU], [LLM], [MCP], [AI], [DB]). Keep them uppercase and wrapped in brackets.\n"
-        "Respond ONLY in valid JSON format: {\"summary\": \"refined summary...\", \"tags\": [\"...\"]}"
-    )
-    
+    # 2. Refined Curation/Tags Round (skip synthesis for rejected new links or when budget is exceeded)
     refined_summary = desc
     final_tags = tags
-    try:
-        res = await call_gemini_with_retry(refine_prompt, prefer_flash=False, use_grounding=False, role="Debate-Synthesis")
-        refined_summary = res.get("summary", desc)
-        final_tags = res.get("tags", tags)
-    except Exception as e:
-        log_event(f"    [!] Error during debate synthesis: {e}")
+    if (is_new_link and final_score < 80) or SESSION_TRACKER.is_budget_exceeded():
+        log_event(f"    [⚡] Skipping Debate-Synthesis (score={final_score}, is_new_link={is_new_link}, budget_exceeded={SESSION_TRACKER.is_budget_exceeded()}).")
+    else:
+        refine_prompt = (
+            "You are the Nubenetes Curation Synthesis Agent (2026).\n"
+            f"Combine the following multi-agent expert reviews into a final technical decision.\n\n"
+            f"Resource Title: {title}\n"
+            f"URL: {url}\n"
+            f"Consensus Score: {final_score}\n"
+            f"Security Architect Score: {scores['Security Architect']} | Justification: {justifications['Security Architect']}\n"
+            f"Cloud Native SRE Score: {scores['Cloud Native SRE']} | Justification: {justifications['Cloud Native SRE']}\n"
+            f"AI Platform Engineer Score: {scores['AI Platform Engineer']} | Justification: {justifications['AI Platform Engineer']}\n\n"
+            "Generate a final, high-density, professional technical summary (2-5 sentences, O'Reilly style covering Architectural Role, Production Trade-offs/Alternatives, and Kubernetes Compatibility).\n"
+            "Select the appropriate subset of tags. You MUST include:\n"
+            "1. Standard maturity tags from: [DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING], [GUIDE], [CASE STUDY], [COMMUNITY-TOOL], [LEGACY].\n"
+            "2. Any relevant fine-grained technology stack tags from the content (e.g., [EBPF], [WASM], [GITOPS], [IAC], [SERVICE-MESH], [SERVERLESS], [MLOPS], [CLOUD-AI], [GPU], [LLM], [MCP], [AI], [DB]). Keep them uppercase and wrapped in brackets.\n"
+            "Respond ONLY in valid JSON format: {\"summary\": \"refined summary...\", \"tags\": [\"...\"]}"
+        )
+        use_frontier_synth = os.getenv("DEBATE_SYNTHESIS_FRONTIER", "false").lower() == "true"
+        try:
+            res = await call_gemini_with_retry(
+                refine_prompt,
+                prefer_flash=not use_frontier_synth,
+                use_grounding=False,
+                role="Debate-Synthesis",
+            )
+            refined_summary = res.get("summary", desc)
+            final_tags = res.get("tags", tags)
+        except GeminiBudgetExceeded:
+            log_event("    [BUDGET] Debate synthesis skipped due to budget cap.")
+        except Exception as e:
+            log_event(f"    [!] Error during debate synthesis: {e}")
         
     debate_data = {
         "url": url,

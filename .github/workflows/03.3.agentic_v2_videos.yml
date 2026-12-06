@@ -133,6 +133,10 @@ jobs:
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           FORCE_ENRICH: ${{ github.event.inputs.force_enrich || 'false' }}
+          GEMINI_MAX_COST_EUR: '0.50'
+          GEMINI_MAX_CALLS: '100'
+          GEMINI_MAX_GROUNDED_CALLS: '10'
+          GEMINI_FAST_THINKING_BUDGET: '0'
         run: |
           set +e
           python src/enrich_videos.py

@@ -9,7 +9,14 @@ from datetime import datetime
 from typing import List, Dict, Optional, Tuple
 from src.config import GH_TOKEN, TARGET_REPO, GEMINI_API_KEY, NUBENETES_CATEGORIES, MADRID_TZ, INVENTORY_DIR
 from src.gitops_manager import RepositoryController
-from src.gemini_utils import call_gemini_with_retry, normalize_url, clean_toc_text, fetch_youtube_metadata
+from src.gemini_utils import (
+    call_gemini_with_retry,
+    normalize_url,
+    clean_toc_text,
+    fetch_youtube_metadata,
+    SESSION_TRACKER,
+    GeminiBudgetExceeded,
+)
 from src.logger import log_event
 
 # Configuration
@@ -103,11 +110,15 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
     if not to_evaluate: return evaluations
 
     # 2. SMART BATCHING WITH REPUTATION FILTER (Mandate 32)
-    BATCH_SIZE = 10
-    from src.mandate_ingestor import get_system_mandates
-    dynamic_mandates = get_system_mandates()
+    BATCH_SIZE = 20
+    curator_grounding = os.getenv("CURATOR_USE_GROUNDING", "false").lower() == "true"
+    from src.mandate_ingestor import get_scoring_mandates
+    dynamic_mandates = get_scoring_mandates()
 
     async def process_sub_batch(batch):
+        if SESSION_TRACKER.is_budget_exceeded():
+            return
+
         batch_data = []
         for asset in batch:
             web_content, rich_meta = await _deep_fetch_content(asset["url"])
@@ -128,11 +139,16 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
                 "mvq_penalty": mvq_penalty, "gh_meta": gh_meta, "rich_meta": rich_meta
             })
 
+        reputation_instr = (
+            "- Perform a real-time web search for each resource.\n"
+            if curator_grounding
+            else "- Evaluate reputation and maturity from the fetched page content, GitHub activity, and technical context.\n"
+        )
         prompt = (
             "You act as a Senior Technical Librarian in 2026.\n" + dynamic_mandates +
             "Analyze these resources and provide high-density metadata.\n"
             "PHASE 1: SOCIAL PROOF & REPUTATION (Mandate 32)\n"
-            "- Perform a real-time web search for each resource.\n"
+            f"{reputation_instr}"
             "- If the community (Reddit, Hacker News) reports the tool as 'unstable', 'abandoned', or 'vaporware', set reputation_penalty: true.\n"
             "PHASE 2: LINGUISTIC DIVERSITY & CLASSIFICATION\n"
             "- Calculate 'impact_score' (0-100) based on architectural value, innovation, and technical depth (>= 80 is required for inclusion). Prioritize Public Cloud & Enterprise AI Platforms (Azure AI Foundry, Amazon Bedrock & AgentCore, Google Cloud Vertex AI & ADK, Red Hat OpenShift AI, IBM watsonx, Databricks Mosaic AI), AI Knowledge & Retrieval architectures (RAG, Open Knowledge Format / OKF, LLM Wikis, GraphRAG, LightRAG, vectorless reasoning RAG / PageIndex, Cache-Augmented Generation / CAG, Contextual Retrieval, persistent agent memory like Mem0/Graphiti/Letta/Cognee, vector databases), Red Hat OpenShift 5 (OCP 5, OpenShift Lightspeed agentic ops, MCP, OLM v1, HyperShift, OpenShift Virtualization 5, OKD 5), and Kubernetes-native AI/GPU operators.\n"
@@ -158,8 +174,12 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
         )
 
         try:
-            # ENABLE GROUNDING FOR REPUTATION FILTER
-            results = await call_gemini_with_retry(prompt, use_grounding=True, prefer_flash=True, role="Curator")
+            results = await call_gemini_with_retry(
+                prompt,
+                use_grounding=curator_grounding,
+                prefer_flash=True,
+                role="Curator",
+            )
             if isinstance(results, list):
                 res_map = {normalize_url(r.get("url", "")): r for r in results}
                 for d in batch_data:
@@ -189,11 +209,11 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
                         log_event(f"  [!] REPUTATION ALERT: {data['title']} flagged.")
                         score = max(score - 30, 10)
                     
-                    # Consensus Debate Protocol trigger for borderline scores (70-85)
+                    # Consensus Debate Protocol trigger for borderline scores around 80 (76-84)
                     final_tags = data.get("tags", [])
                     refined_summary = data.get("en_summary", data["desc"])
                     
-                    if 70 <= score <= 85:
+                    if 76 <= score <= 84 and not SESSION_TRACKER.is_budget_exceeded():
                         from src.v2_debate import run_debate_protocol
                         # Build a temporary item representation to feed the debate engine
                         temp_item = {
@@ -245,10 +265,17 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
                         from src.inventory_manager import update_inventory_entry
                         update_inventory_entry(curator.inventory, norm_url, {"status": "FILTERED", "score": score, "last_checked": datetime.now().timestamp()})
                 curator._save_inventory()
+        except GeminiBudgetExceeded:
+            log_event("  [BUDGET] Stopping Curator batch due to budget cap.")
+            curator._save_inventory()
+            raise
         except Exception as e: log_event(f"  [!] Batch AI Error: {e}")
 
     sub_batches = [to_evaluate[i:i+BATCH_SIZE] for i in range(0, len(to_evaluate), BATCH_SIZE)]
-    await asyncio.gather(*(process_sub_batch(b) for b in sub_batches))
+    for b in sub_batches:
+        if SESSION_TRACKER.is_budget_exceeded():
+            break
+        await process_sub_batch(b)
             
     return evaluations
 
@@ -297,14 +324,26 @@ class AgenticCurator:
         )
         
         selected_header = "APPEND"
-        try:
-            # We use Flash 3.5 (prefer_flash=True) to avoid 429 rate limits and reduce cost
-            ai_res = await call_gemini_with_retry(prompt, response_format="text", prefer_flash=True, role="General")
-            if ai_res:
-                selected_header = ai_res.strip().strip("'\"")
-        except Exception as e:
-            log_event(f"  [!] LLM injection decision failed: {e}. Defaulting to APPEND.")
-            selected_header = "APPEND"
+        if SESSION_TRACKER.is_budget_exceeded():
+            log_event("  [BUDGET] Budget cap reached; skipping LLM heading selection and defaulting to APPEND.")
+        else:
+            try:
+                # Use Lite/Fast tier to minimize heading-classification cost
+                ai_res = await call_gemini_with_retry(
+                    prompt,
+                    response_format="text",
+                    prefer_flash=True,
+                    prefer_lite=True,
+                    role="General",
+                )
+                if ai_res:
+                    selected_header = ai_res.strip().strip("'\"")
+            except GeminiBudgetExceeded:
+                log_event("  [BUDGET] LLM injection decision skipped due to budget cap. Defaulting to APPEND.")
+                selected_header = "APPEND"
+            except Exception as e:
+                log_event(f"  [!] LLM injection decision failed: {e}. Defaulting to APPEND.")
+                selected_header = "APPEND"
 
         # Format the link line according to Mandate 17
         year = asset.get("year")

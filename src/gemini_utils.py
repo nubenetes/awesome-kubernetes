@@ -18,7 +18,11 @@ DISCOVERED_MODEL_METADATA: Dict[str, Dict[str, Any]] = {}
 _DISCOVERY_USED_FALLBACK = False
 GLOBAL_COOLDOWN_UNTIL = 0
 THROTTLED_MODELS = {} # {model_name: timestamp}
+NO_THINKING_CONFIG_MODELS: set = set()
 GLOBAL_AI_SEMAPHORE = asyncio.Semaphore(15) # Increased to 15 for high-tier processing
+
+TIER_RATES_EUR = {"lite": (0.08, 0.30), "fast": (0.28, 1.60), "frontier": (1.25, 10.00)}
+DEFAULT_GROUNDING_EUR_PER_1K = 32.0
 
 PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "ultra")
 FAST_TOKENS = ("flash", "hydrogen", "turbo", "workhorse", "fast")
@@ -123,8 +127,14 @@ def is_flash_model(model_name: str) -> bool:
     tokens = _tokenize_model_text(model_name)
     return bool(tokens & (set(FAST_TOKENS) | set(LITE_TOKENS)))
 
+class GeminiBudgetExceeded(Exception):
+    pass
+
 class GeminiSessionTracker:
     def __init__(self):
+        self.reset()
+
+    def reset(self):
         self.model_usage = {} # {model_name: count}
         self.key_stats = {i: {"calls": 0, "429s": 0, "404s": 0, "type": GEMINI_API_KEYS_DATA[i]["type"], "label": GEMINI_API_KEYS_DATA[i]["label"]} for i in range(len(GEMINI_API_KEYS))}
         self.discovery_log = []
@@ -132,8 +142,13 @@ class GeminiSessionTracker:
         self.total_throttles = 0
         self.total_tokens_prompt = 0
         self.total_tokens_completion = 0
+        self.total_tokens_thoughts = 0
         self.tier_tokens = {"frontier": [0, 0], "fast": [0, 0], "lite": [0, 0]}
+        self.tier_thought_tokens = {"frontier": 0, "fast": 0, "lite": 0}
         self.grounded_calls = 0
+        self.grounded_queries = 0
+        self.total_successful_calls = 0
+        self.budget_tripped_reason: Optional[str] = None
         self.cache_hits = 0
         self.est_tokens_saved = 0
 
@@ -151,29 +166,83 @@ class GeminiSessionTracker:
             return "lite"
         return "fast"
 
-    def track_call(self, key_idx: int, model: str, status: int, usage: Dict = None, role: str = "General", use_grounding: bool = False):
+    def track_call(self, key_idx: int, model: str, status: int, usage: Dict = None, role: str = "General", use_grounding: bool = False, grounding_queries: int = 0):
         if status == 200:
             self.model_usage[model] = self.model_usage.get(model, 0) + 1
+            self.total_successful_calls += 1
             # Track by Role for Agentic Observability
+            if key_idx not in self.key_stats:
+                key_meta = GEMINI_API_KEYS_DATA[key_idx] if key_idx < len(GEMINI_API_KEYS_DATA) else {"type": "UNKNOWN", "label": f"Key {key_idx+1}"}
+                self.key_stats[key_idx] = {"calls": 0, "429s": 0, "404s": 0, "type": key_meta["type"], "label": key_meta["label"]}
             self.key_stats[key_idx].setdefault("roles", {})
             self.key_stats[key_idx]["roles"][role] = self.key_stats[key_idx]["roles"].get(role, 0) + 1
             if use_grounding:
                 self.grounded_calls += 1
+                self.grounded_queries += max(int(grounding_queries or 0), 1)
 
             if usage:
-                prompt_tokens = usage.get("promptTokenCount", 0)
-                completion_tokens = usage.get("candidatesTokenCount", 0)
+                prompt_tokens = int(usage.get("promptTokenCount", 0) or 0)
+                completion_tokens = int(usage.get("candidatesTokenCount", 0) or 0)
+                thought_tokens = int(usage.get("thoughtsTokenCount", 0) or 0)
                 self.total_tokens_prompt += prompt_tokens
                 self.total_tokens_completion += completion_tokens
+                self.total_tokens_thoughts += thought_tokens
                 tier = self._resolve_model_tier(model)
                 self.tier_tokens[tier][0] += prompt_tokens
-                self.tier_tokens[tier][1] += completion_tokens
+                # Google bills thinking tokens at output token rates.
+                self.tier_tokens[tier][1] += (completion_tokens + thought_tokens)
+                self.tier_thought_tokens[tier] += thought_tokens
         
+        if key_idx not in self.key_stats:
+            key_meta = GEMINI_API_KEYS_DATA[key_idx] if key_idx < len(GEMINI_API_KEYS_DATA) else {"type": "UNKNOWN", "label": f"Key {key_idx+1}"}
+            self.key_stats[key_idx] = {"calls": 0, "429s": 0, "404s": 0, "type": key_meta["type"], "label": key_meta["label"]}
         self.key_stats[key_idx]["calls"] += 1
         if status == 429: 
             self.key_stats[key_idx]["429s"] += 1
             self.total_throttles += 1
         if status == 404: self.key_stats[key_idx]["404s"] += 1
+
+    def token_cost_eur(self) -> float:
+        return sum(
+            (self.tier_tokens[t][0] * p_rate / 1_000_000) + (self.tier_tokens[t][1] * c_rate / 1_000_000)
+            for t, (p_rate, c_rate) in TIER_RATES_EUR.items()
+        )
+
+    def grounding_cost_eur(self) -> float:
+        rate = float(os.getenv("GEMINI_GROUNDING_EUR_PER_1K", str(DEFAULT_GROUNDING_EUR_PER_1K)))
+        return self.grounded_queries * rate / 1000.0
+
+    def estimated_cost_eur(self) -> float:
+        return self.token_cost_eur() + self.grounding_cost_eur()
+
+    def get_max_cost_eur(self) -> float:
+        raw = os.getenv("GEMINI_MAX_COST_EUR") or os.getenv("CURATION_MAX_COST_EUR") or "2.00"
+        return float(raw)
+
+    def get_max_calls(self) -> int:
+        return int(os.getenv("GEMINI_MAX_CALLS", "500"))
+
+    def get_max_grounded_calls(self) -> int:
+        return int(os.getenv("GEMINI_MAX_GROUNDED_CALLS", "60"))
+
+    def is_budget_exceeded(self) -> bool:
+        est_cost = self.estimated_cost_eur()
+        max_cost = self.get_max_cost_eur()
+        if est_cost >= max_cost:
+            if not self.budget_tripped_reason:
+                self.budget_tripped_reason = f"Estimated cost €{est_cost:.2f} reached cap €{max_cost:.2f}"
+            return True
+        max_calls = self.get_max_calls()
+        if self.total_successful_calls >= max_calls:
+            if not self.budget_tripped_reason:
+                self.budget_tripped_reason = f"Successful AI calls {self.total_successful_calls} reached cap {max_calls}"
+            return True
+        return False
+
+    def assert_within_budget(self) -> None:
+        if self.is_budget_exceeded():
+            log_event(f"  [🚨] BUDGET GUARD TRIPPED: {self.budget_tripped_reason}")
+            raise GeminiBudgetExceeded(self.budget_tripped_reason)
 
     def get_intelligence_report(self) -> str:
         report = "\n### 🧠 AI Intelligence & Observability Report\n\n"
@@ -206,19 +275,21 @@ class GeminiSessionTracker:
         report += f"\n#### 📊 Consumption and Efficiency Metrics (2026 Units)\n"
         report += f"- **Total Prompt Tokens**: {self.total_tokens_prompt:,}\n"
         report += f"- **Total Completion Tokens**: {self.total_tokens_completion:,}\n"
+        report += f"- **Thinking Tokens (billed as Output)**: {self.total_tokens_thoughts:,}\n"
         report += f"- **Grounded Search Calls**: {self.grounded_calls}\n"
+        report += f"- **Grounded Search Queries**: {self.grounded_queries}\n"
         f_p, f_c = self.tier_tokens["frontier"]
         fa_p, fa_c = self.tier_tokens["fast"]
         l_p, l_c = self.tier_tokens["lite"]
         report += f"- **Tier Token Breakdown**: Frontier ({f_p:,} P / {f_c:,} C) | Fast ({fa_p:,} P / {fa_c:,} C) | Lite ({l_p:,} P / {l_c:,} C)\n"
         
-        # Tier-specific EUR/1M-token rates
-        tier_rates = {"lite": (0.08, 0.30), "fast": (0.28, 1.60), "frontier": (1.25, 10.00)}
-        est_cost_eur = sum(
-            (self.tier_tokens[t][0] * p_rate / 1_000_000) + (self.tier_tokens[t][1] * c_rate / 1_000_000)
-            for t, (p_rate, c_rate) in tier_rates.items()
-        )
-        report += f"- **💰 Estimated Cost**: **{est_cost_eur:.4f} €**\n"
+        tok_cost = self.token_cost_eur()
+        grd_cost = self.grounding_cost_eur()
+        est_cost_eur = tok_cost + grd_cost
+        max_cost = self.get_max_cost_eur()
+        report += f"- **💰 Estimated Cost**: **€{est_cost_eur:.2f}** (Tokens: €{tok_cost:.2f} + Grounding est.: €{grd_cost:.2f} | Cap: €{max_cost:.2f})\n"
+        if self.budget_tripped_reason:
+            report += f"- **🛑 Budget Guard Status**: Triggered ({self.budget_tripped_reason})\n"
         
         # Cache-First Metrics
         hit_ratio = (self.cache_hits / (self.cache_hits + sum(self.model_usage.values())) * 100) if (self.cache_hits + sum(self.model_usage.values())) > 0 else 0
@@ -265,18 +336,40 @@ def _fast_sort_key(meta: Dict[str, Any]) -> tuple:
     )
 
 
+def _lite_sort_key(meta: Dict[str, Any]) -> tuple:
+    """Lexicographic ranking for lightweight classification/heading tasks (Lite > Fast > unknown)."""
+    tier_rank = {"lite": 3, "fast": 2, "unknown": 1}.get(meta["tier"], -1)
+    return (
+        1 if not meta["is_omni"] else 0,
+        1 if not meta["is_evergreen"] else 0,
+        tier_rank,
+        meta["major"],
+        meta["minor"],
+        meta["stability"],
+        meta["output_limit"],
+        meta["input_limit"],
+    )
+
+
 def select_models_for_task(
     models_pool: List[str],
     metadata_map: Optional[Dict[str, Dict[str, Any]]] = None,
     prefer_flash: bool = False,
     use_grounding: bool = False,
+    prefer_lite: bool = False,
 ) -> List[str]:
     """Select and order candidate models using version-first tuple ranking and tier inference."""
     meta_by_name = metadata_map or {}
     candidates = [meta_by_name.get(m) or classify_model_metadata({"name": m}) for m in models_pool]
 
-    wants_frontier = not prefer_flash
-    if wants_frontier:
+    if prefer_lite:
+        override = os.getenv("GEMINI_LITE_MODEL", "").strip()
+        selected = [c for c in candidates if c["tier"] in ("lite", "fast", "unknown")]
+        if not selected:
+            selected = candidates
+        ordered = [c["name"] for c in sorted(selected, key=_lite_sort_key, reverse=True)]
+        default_fallbacks = ["gemini-3.8-flash-lite", "gemini-2.5-flash-lite", "gemini-4-hydrogen", "gemini-flash-latest"]
+    elif not prefer_flash:
         override = os.getenv("GEMINI_PRO_MODEL", "").strip()
         frontier_known = [c for c in candidates if c["tier"] == "frontier" and not c["is_evergreen"]]
         max_frontier_major = max((c["major"] for c in frontier_known), default=0)
@@ -637,7 +730,16 @@ def handle_retry_error(retry_state):
     retry=retry_if_exception_type(GeminiQuotaExhausted),
     retry_error_callback=handle_retry_error
 )
-async def call_gemini_with_retry(prompt: str, response_format: str = "json", max_retries: int = 3, prefer_flash: bool = False, use_grounding: bool = False, role: str = "General"):
+async def call_gemini_with_retry(
+    prompt: str,
+    response_format: str = "json",
+    max_retries: int = 3,
+    prefer_flash: bool = False,
+    use_grounding: bool = False,
+    role: str = "General",
+    prefer_lite: bool = False,
+    thinking_budget: Optional[int] = None,
+):
     global CURRENT_KEY_INDEX, GLOBAL_COOLDOWN_UNTIL
     
     if os.environ.get("MOCK_DEBATE") == "true":
@@ -720,7 +822,15 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
             return "APPROVED"
 
     if not GEMINI_API_KEYS: raise ValueError("No GEMINI_API_KEYS configured.")
-    
+
+    SESSION_TRACKER.assert_within_budget()
+    if use_grounding and SESSION_TRACKER.grounded_calls >= SESSION_TRACKER.get_max_grounded_calls():
+        log_event(
+            f"  [BUDGET] Grounded search cap ({SESSION_TRACKER.get_max_grounded_calls()}) reached; "
+            f"downgrading {role} to non-grounded."
+        )
+        use_grounding = False
+
     models_pool = await discover_optimal_models()
     diagnostics = GeminiDiagnostics()
     consecutive_429s = 0
@@ -732,18 +842,41 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
         DISCOVERED_MODEL_METADATA,
         prefer_flash=prefer_flash,
         use_grounding=use_grounding,
+        prefer_lite=prefer_lite,
     )
     candidate_models = list(models[:5])
-    fallback_tier = select_models_for_task(
-        models_pool,
-        DISCOVERED_MODEL_METADATA,
-        prefer_flash=not prefer_flash,
-        use_grounding=use_grounding,
-    )
-    for m in fallback_tier:
-        if m not in candidate_models:
-            candidate_models.append(m)
-            break
+    if prefer_lite:
+        fallback_tier = select_models_for_task(
+            models_pool,
+            DISCOVERED_MODEL_METADATA,
+            prefer_flash=True,
+            use_grounding=use_grounding,
+            prefer_lite=False,
+        )
+        for m in fallback_tier:
+            if m not in candidate_models:
+                candidate_models.append(m)
+                break
+    elif not prefer_flash or use_grounding:
+        fallback_tier = select_models_for_task(
+            models_pool,
+            DISCOVERED_MODEL_METADATA,
+            prefer_flash=not prefer_flash,
+            use_grounding=use_grounding,
+        )
+        for m in fallback_tier:
+            if m not in candidate_models:
+                candidate_models.append(m)
+                break
+
+    if thinking_budget is not None:
+        effective_thinking_budget: Optional[int] = thinking_budget
+    elif prefer_lite or prefer_flash:
+        raw_budget = os.getenv("GEMINI_FAST_THINKING_BUDGET", "0").strip()
+        effective_thinking_budget = int(raw_budget) if raw_budget and int(raw_budget) >= 0 else None
+    else:
+        raw_budget = os.getenv("GEMINI_FRONTIER_THINKING_BUDGET", "512").strip()
+        effective_thinking_budget = int(raw_budget) if raw_budget and int(raw_budget) >= 0 else None
 
     total_keys = len(GEMINI_API_KEYS)
     
@@ -761,6 +894,7 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                 async with httpx.AsyncClient() as client:
                     # Limit the number of models to try per key to avoid excessive timeouts
                     for model in candidate_models:
+                        SESSION_TRACKER.assert_within_budget()
                         now_ts = time.time()
                         if THROTTLED_MODELS.get(f"{current_idx}_{model}", 0) > now_ts or THROTTLED_MODELS.get(f"global_{model}", 0) > now_ts:
                             continue
@@ -777,6 +911,8 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                 "contents": [{"parts": [{"text": prompt}]}],
                                 "tools": [{"google_search": {}}] if use_grounding else []
                             }
+                            if effective_thinking_budget is not None and model not in NO_THINKING_CONFIG_MODELS:
+                                payload["generationConfig"] = {"thinkingConfig": {"thinkingBudget": effective_thinking_budget}}
                             
                             # TELEMETRY: Log Payload Size
                             payload_size = len(json.dumps(payload))
@@ -784,6 +920,15 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                             
                             request_timeout = 90.0 if use_grounding else 45.0
                             response = await client.post(api_url, json=payload, timeout=request_timeout)
+                            if (
+                                response.status_code == 400
+                                and "thinking" in (response.text or "").lower()
+                                and "generationConfig" in payload
+                            ):
+                                NO_THINKING_CONFIG_MODELS.add(model)
+                                payload.pop("generationConfig", None)
+                                log_event(f"  [WARN] Model {model} rejected thinkingConfig (HTTP 400); retrying without it.")
+                                response = await client.post(api_url, json=payload, timeout=request_timeout)
                             
                             resp_json = {}
                             try: resp_json = response.json()
@@ -791,10 +936,29 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                 log_event(f"[WARN] parse Gemini response JSON: {str(e)[:100]}")
                             
                             usage = resp_json.get("usageMetadata", {})
-                            SESSION_TRACKER.track_call(current_idx, model, response.status_code, usage, role=role, use_grounding=use_grounding)
+                            grounding_queries = 0
+                            if response.status_code == 200 and use_grounding:
+                                cands = resp_json.get("candidates") or []
+                                if cands and isinstance(cands[0], dict):
+                                    gm = cands[0].get("groundingMetadata") or {}
+                                    queries = gm.get("webSearchQueries") or []
+                                    grounding_queries = len(queries) if isinstance(queries, list) else 0
+                                grounding_queries = max(grounding_queries, 1)
+                            SESSION_TRACKER.track_call(
+                                current_idx,
+                                model,
+                                response.status_code,
+                                usage,
+                                role=role,
+                                use_grounding=use_grounding,
+                                grounding_queries=grounding_queries,
+                            )
                             
                             if response.status_code == 200:
-                                log_event(f"    [AI] Success: Key {current_idx+1} | Model: {model} | Role: {role} | Tokens: P={usage.get('promptTokenCount',0)} C={usage.get('candidatesTokenCount',0)}")
+                                log_event(
+                                    f"    [AI] Success: Key {current_idx+1} | Model: {model} | Role: {role} | "
+                                    f"Tokens: P={usage.get('promptTokenCount',0)} C={usage.get('candidatesTokenCount',0)} T={usage.get('thoughtsTokenCount',0)}"
+                                )
                                 CURRENT_KEY_INDEX = current_idx
                                 if 'candidates' in resp_json and resp_json['candidates']:
                                     parts = resp_json['candidates'][0].get('content', {}).get('parts', [])

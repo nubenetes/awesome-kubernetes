@@ -14,7 +14,7 @@ from src.gitops_manager import RepositoryController
 from src.markdown_ast import MarkdownSanitizer
 from src.agentic_curator import AgenticCurator
 from src.logger import log_event
-from src.gemini_utils import call_gemini_with_retry, normalize_url
+from src.gemini_utils import call_gemini_with_retry, normalize_url, SESSION_TRACKER, GeminiBudgetExceeded
 from src.inventory_manager import load_inventory, get_shard_name, TOTAL_SHARDS
 
 # Configuración de Excepciones
@@ -216,6 +216,9 @@ class IntelligentLinkCleaner:
         if to_rescue:
             AI_BATCH_SIZE = 10
             for i in range(0, len(to_rescue), AI_BATCH_SIZE):
+                if SESSION_TRACKER.is_budget_exceeded():
+                    log_event("  [BUDGET] Stopping AI Link-Rescue loop due to budget cap.")
+                    break
                 batch = to_rescue[i:i+AI_BATCH_SIZE]
                 batch_info = []
                 for u in batch:
@@ -259,6 +262,9 @@ class IntelligentLinkCleaner:
                                         log_event(f"[WARN] verify rescued URL {new_loc[:50]}: {str(e)[:100]}")
                             
                             self._save_checkpoint()
+                except GeminiBudgetExceeded as be:
+                    log_event(f"  [BUDGET] Stopping AI Link-Rescue at budget cap: {be}")
+                    break
                 except Exception as e:
                     log_event(f"[WARN] AI rescue batch: {str(e)[:100]}")
 
