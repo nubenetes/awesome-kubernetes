@@ -83,3 +83,24 @@
   - **(2026)** [Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)](https://openai.com/index/scaling-storage-one-billion-users-part-two) 🌟 - Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.
 
   - **(2026)** [TimeSeries Tiered Storage Journey: Kafka/Flink streams to Native Cassandra cold reads](https://netflixtechblog.com/timeseries-tiered-storage-journey-kafka-flink-streams-to-native-cassandra-cold-reads-e59d597c9d60?source=rss----2615bd06b42e---4) 🌟 - Netflix explores the evolution of its TimeSeries Abstraction platform, transitioning from Kafka and Flink for high-throughput streaming to native Cassandra for tiered cold reads.
+
+  - **(2026)** [Keeping your databases up to date: From upstream release to you](https://blog.ovhcloud.com/en/posts/managed-database-image-updates) 🌟 - Engineering deep-dive into OVHcloud's 'Emile' automated factory for building, rehearsing, and promoting immutable managed database container images.
+  - **(2026)** [Catching Account Takeovers Mid-Attack with FastPath](https://neo4j.com/blog/graph-data-science/catching-account-takeovers-mid-attack-with-fastpath) 🌟 - Hands-on technical walkthrough using Neo4j Aura Graph Analytics' FastPath temporal node embeddings to detect multi-step account takeovers in real time.
+  - **(2026)** [A Walkthrough of Neo4j Virtual Graph on Amazon S3 Tables](https://neo4j.com/blog/auradb/a-walkthrough-of-neo4j-virtual-graph-on-amazon-s3-tables) 🌟 - Detailed technical walkthrough of querying Apache Iceberg tables in Amazon S3 Tables via zero-ETL Neo4j Virtual Graph deterministic Cypher-to-SQL translation.
+  - **(2026)** [Neo4j Virtual Graph is now generally available](https://neo4j.com/blog/news/neo4j-virtual-graph-is-now-generally-available) 🌟 - General availability announcement for Neo4j Virtual Graph on Aura across AWS, Azure, and GCP, enabling zero-ETL Cypher/GQL queries over cloud data warehouses.
+  - **(2026)** [Euler meets Codd](https://neo4j.com/blog/developer/euler-meets-codd) 🌟 - Technical walkthrough of querying relational tables in Databricks, Snowflake, and BigQuery using Cypher/GQL via Neo4j Virtual Graph, with a fraud-detection example.
+
+## ClickHouse
+  - **(2026)** [How Reflect Energy scaled real-time analytics with ClickHouse®](https://www.scaleway.com/en/blog/how-reflect-energy-went-from-seconds-to-milliseconds-with-scaleway-data-warehouse-for-clickhouser) 🌟 - Production case study on migrating multi-billion-row energy time-series aggregations from PostgreSQL to Scaleway Data Warehouse for ClickHouse®.
+
+## DuckDB
+  - **(2026)** [Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension) 🌟 - Hands-on guide to installing and running the open-source Sirius DuckDB 2.0 core extension for transparent GPU-accelerated SQL analytics.
+
+## Google Data Cloud
+  - **(2026)** [What's new with Google Data Cloud](https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud) 🌟 - Comprehensive Google Data Cloud release roundup featuring BigQuery SQL-native RAG, Apache Iceberg FGAC, AlloyDB BM25 hybrid search, and ADK/LangGraph agent observability.
+
+## Datasette
+  - **(2026)** [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite) 🌟 - Technical walkthrough of running the full server-side Datasette Python web app inside the browser via WebAssembly, Pyodide, and a Service Worker architecture.
+
+## SQLite
+  - **(2026)** [sqlite3_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync) 🌟 - Technical overview of SQLite's sqlite3_rsync utility for live, space-efficient incremental database replication and snapshots over SSH.
