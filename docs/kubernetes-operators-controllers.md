@@ -267,3 +267,37 @@
 
     </center>
   - [Sharing a NVIDIA GPU Between Pods in Kubernetes](https://www.cloudnativedeepdive.com/sharing-a-nvidia-gpu-between-pods-in-kubernetes) - *(Related to kubernetes-tools topic)*
+
+## Kuadrant Operator
+  - **(2026)** [Kuadrant/kuadrant-operator v1.6.1-rc4](https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc4) 🌟 - Release candidate rc4 for Kuadrant Operator v1.6.1, managing Kubernetes Gateway API policy controllers across single and multi-cluster environments.
+  - **(2026)** [Kuadrant/kuadrant-operator v1.6.1-rc3](https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc3) 🌟 - Release candidate rc3 for Kuadrant Operator v1.6.1, automating lifecycle management of Authorino, Limitador, and Gateway policy CRDs.
+
+## Cluster API Providers
+  - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.14](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14) 🌟 - Declarative Kubernetes Cluster API infrastructure provider for Hetzner Cloud and bare-metal Robot servers, featuring v1.1.14 remediation and cloud-init stability fixes.
+  - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.12](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12) 🌟 - Patch release for Cluster API Provider Hetzner (v1.1.12) supporting CAPI v1beta2 contract upgrades.
+  - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.11](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.11) 🌟 - Maintenance patch release for CAPH improving bare-metal Robot server power cycling and hardware reset handling.
+  - **(2026)** [Kubernetes Cluster API Provider OpenStack (CAPO) v0.15.2](https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v0.15.2) 🌟 - Official Kubernetes SIGs Cluster API provider for OpenStack (v0.15.2), implementing the CAPI v1beta2 contract alongside v1beta1 compatibility.
+  - **(2026)** [Kubernetes Cluster API Provider OpenStack (CAPO) v0.14.10](https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v0.14.10) 🌟 - Official Kubernetes SIGs CAPO v0.14.x maintenance release providing bug fixes and CAPI v1.14 compatibility for OpenStack clusters.
+
+## CloudNativePG
+  - **(2026)** [CloudNativePG v1.31.0-rc2](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2) 🌟 - Second release candidate for CloudNativePG 1.31 introducing ECDSA P-384 default cluster certificates, 5-second liveness probe termination grace periods, and stricter synchronous failover quorum checks.
+  - **(2026)** [CloudNativePG v1.31.0-rc1](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc1) 🌟 - First release candidate for CloudNativePG 1.31 adding Lease-based switchover safety, native OpenTelemetry log export, PostgreSQL 19 support, and tightened database privilege defaults.
+  - **(2026)** [CloudNativePG v1.30.2](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.30.2) 🌟 - Recommended GA maintenance and security release defaulting to PostgreSQL 18.7, retiring PostgreSQL 14 support, and adding S3 SSE-C encryption and WAL streaming retry resilience.
+
+## NVIDIA GPU Operator
+  - **(2026)** [Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One](https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one) 🌟 - Deep dive into NVIDIA AI Cluster Runtime (AICR) recipes for configuring, bundling, and validating Kubernetes GPU Operator and DRA stacks on Vera Rubin NVL72 clusters.
+  - **(2026)** [NVIDIA GPU Operator v26.7.3](https://github.com/NVIDIA/gpu-operator/releases/tag/v26.7.3) 🌟 - Signed, FedRAMP High Gov-Ready patch release of NVIDIA's Kubernetes operator for automating GPU drivers, Container Toolkit, device plugins, MIG, and DCGM monitoring.
+
+## NVIDIA Workload Map
+  - **(2026)** [Support New AI Frameworks Faster Using NVIDIA Workload Map](https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map) 🌟 - Overview of NVIDIA Workload Map (formerly Karta), an Apache 2.0 Kubernetes CRD and Go library standardizing structural parsing across 13+ distributed AI workload frameworks.
+
+## KAI Scheduler
+  - **(2026)** [KAI Scheduler v0.14.13](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13) 🌟 - Maintenance release of the CNCF Sandbox Kubernetes-native GPU scheduler enabling gang scheduling, topology-aware placement, and fractional GPU sharing for AI workloads.
+
+## LeaderWorkerSet
+  - **(2026)** [Kubernetes LeaderWorkerSet & DisaggregatedSet v1.1.0](https://github.com/kubernetes-sigs/lws/releases/tag/v1.1.0) 🌟 - Kubernetes SIG Apps API and controller managing tightly coupled multi-host pod groups and disaggregated prefill/decode roles for large-scale distributed AI inference.
+
+## Kueue
+  - **(2026)** [Kubernetes SIGs Kueue v0.21.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.0) 🌟 - Major Kueue release removing deprecated v1beta1 CRDs/APIs in favor of v1beta2, graduating DRA integration and fair-sharing controls to Beta, and adding Helm structuredOverrides.
+  - **(2026)** [Kubernetes SIGs Kueue v0.20.9](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.9) 🌟 - Maintenance patch release in the Kueue v0.20.x line resolving kueuectl workload deletion bugs and stabilizing production job-queueing clusters.
+  - **(2026)** [Kubernetes SIGs Kueue v0.19.16](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.19.16) 🌟 - Patch release for Kubernetes-native job queueing controller fixing Cohort quota retry, FairSharing preemption tie-breaking, DRA extended resource checks, and CustomMetricLabels gauges.
