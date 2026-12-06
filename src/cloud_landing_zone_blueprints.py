@@ -681,4 +681,63 @@ module "virtual_network" {
 
 </center>
 """,
+    "message-queue.md": """## Architectural Blueprint: Modern Apache Kafka 4.x on Kubernetes
+
+!!! info "KRaft-Only Consensus, Tiered Object Storage, Share Groups (KIP-932) and Agentic AI Backbone"
+    Modern **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** removes Apache ZooKeeper permanently in favor of native **[KRaft consensus](https://kafka.apache.org/documentation/#kraft)**, decouples hot NVMe compute from low-cost **[Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage)** (S3, GCS, Azure Blob), and adds **Queues for Kafka (Share Groups / KIP-932)** so one backbone supports both ordered log replay and competitive point-to-point worker queues. On Kubernetes, the **[Strimzi Operator](https://strimzi.io/documentation/)** orchestrates KRaft controllers, broker `KafkaNodePool` CRDs, mTLS/OAuth security, and smart Cruise Control rebalancing alongside **[Debezium CDC](https://debezium.io/documentation/)**, **[Apicurio Schema Registry](https://www.apicur.io/registry/)**, **[Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/)**, and **[CNCF CloudEvents](https://cloudevents.io/)** to power both Lakehouse tables and asynchronous **Agentic AI / RAG** pipelines.
+
+### Four-Stage Modern Kafka Pipeline Architecture
+
+1. **Ingestion & Schema Governance ([Debezium](https://debezium.io/documentation/), [Apicurio Registry](https://www.apicur.io/registry/), [CloudEvents](https://cloudevents.io/))**:
+    - Microservices emit standardized [CloudEvents](https://cloudevents.io/) envelopes with idempotent producers while **[Debezium](https://debezium.io/documentation/)** captures PostgreSQL, MySQL, and MongoDB write-ahead logs with sub-second Change Data Capture (CDC) and **[Apicurio Schema Registry](https://www.apicur.io/registry/)** enforces Avro, Protobuf, and JSON Schema compatibility.
+2. **KRaft Core & Kubernetes Operations ([Apache Kafka](https://kafka.apache.org/documentation/), [KRaft](https://kafka.apache.org/documentation/#kraft), [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage), [Strimzi](https://strimzi.io/documentation/))**:
+    - **[Strimzi](https://strimzi.io/documentation/)** reconciles dedicated `controller` and `broker` `KafkaNodePool` pods via GitOps CRDs, automates certificate rotation, and delegates cold partition segments via **[Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage)** to cloud object storage for bounded local disks and infinite replay.
+3. **Stream Processing & Real-Time AI Backbone ([Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/))**:
+    - **[Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/)** executes stateful event-time windows, stream joins, and exactly-once enrichments, while downstream pipelines feed **real-time RAG vector indexes** (chunking/embedding live CDC updates) and decouple slow multi-agent tool workflows with durable retries and human-in-the-loop checkpoints.
+4. **Lakehouse Sinks & Lag-Driven Autoscaling**:
+    - Streams land into zero-copy Apache Iceberg/Parquet lakehouse tables, vector stores, transactional microservices, and OpenTelemetry SLO dashboards while **KEDA** scales Kubernetes consumer and Flink pods from real-time topic lag.
+
+| Evolution Axis | Legacy Kafka (2.x / 3.x) | Modern Kafka 4.x on Kubernetes |
+| :--- | :--- | :--- |
+| **Metadata Quorum** | External ZooKeeper ensemble + dual upgrade path | Built-in **[KRaft](https://kafka.apache.org/documentation/#kraft)** Raft quorum (zero ZooKeeper) |
+| **Storage Economics** | Expensive attached EBS/NVMe sized for retention | **[Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage)** (hot NVMe cache + cold S3/GCS/Blob) |
+| **Consumption Model** | Strict partition-count concurrency limits | Consumer Groups + **Share Groups (KIP-932)** for queues |
+| **Kubernetes Lifecycle** | StatefulSet scripts & manual cruise rebalancing | **[Strimzi](https://strimzi.io/documentation/)** GitOps CRDs, `KafkaNodePool`, mTLS, KEDA |
+
+<center markdown="1">
+
+[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](/images/nubenetes_kafka_4x_kubernetes_architecture.svg)](/images/nubenetes_kafka_4x_kubernetes_architecture.svg)
+
+</center>
+
+## Architectural Blueprint: Apache Kafka vs. Modern Messaging and Streaming Alternatives
+
+!!! info "Choose by Workload Semantics, Tail Latency and Cross-AZ Cloud FinOps — Not Hype"
+    No single broker fits every Cloud Native workload. Teams should choose among **Apache Kafka 4.x**, **[Redpanda](https://docs.redpanda.com/current/home/)**, **Diskless S3-Native Kafka** (**[WarpStream](https://docs.warpstream.com/)** and **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and managed cloud platforms (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[Google Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**) based on wire-protocol ecosystem, p99 tail latency, cross-AZ replication costs, and Kubernetes operational budget.
+
+### Comparing the 6 Architectural Archetypes Plus Managed Cloud Services
+
+- **Enterprise Log Standard — [Apache Kafka 4.x](https://kafka.apache.org/documentation/) + [Strimzi](https://strimzi.io/documentation/)**: Unmatched connector and stream-processing ecosystem (Debezium CDC, Kafka Connect, Apache Flink), Apache 2.0 governance, KRaft, Tiered Storage, and KIP-932 queues; requires JVM memory/GC discipline and attention to inter-AZ traffic unless tiered or diskless.
+- **Zero-JVM Ultra-Low Latency — [Redpanda](https://docs.redpanda.com/current/home/)**: Re-implements the Kafka protocol in C++/Seastar thread-per-core architecture with zero JVM garbage-collection pauses, a single binary, and built-in schema registry and tiered storage (core binary plus BSL source-available enterprise features).
+- **Diskless S3-Native Kafka FinOps — [WarpStream](https://docs.warpstream.com/) and [AutoMQ](https://docs.automq.com/)**: Eliminates local broker disks and expensive multi-AZ synchronous broker replication by writing batches directly to S3/GCS/Blob—cutting cloud data-transfer bills sharply while trading local NVMe sub-10ms writes for higher object-store latency (~100–400ms on WarpStream).
+- **CNCF Lightweight Microservices, Edge and Agent Bus — [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**: Tiny ~20MB Go binary offering sub-millisecond subject-based pub/sub, JetStream Raft persistence, Key-Value/Object buckets, and leaf-node federation for edge/IoT fleets and lightweight AI agent eventing.
+- **Smart Exchange Routing and Work Queues — [RabbitMQ 4.x](https://www.rabbitmq.com/docs) & [Streams](https://www.rabbitmq.com/docs/streams)**: Erlang/OTP smart broker with native AMQP 1.0/0-9-1 exchange routing, per-message TTL/dead-letter queues, Khepri Raft metadata, Quorum Queues, and append-only RabbitMQ Streams.
+- **Decoupled Storage and Strict Multi-Tenancy — [Apache Pulsar](https://pulsar.apache.org/docs/)**: Separates stateless serving brokers from Apache BookKeeper storage ledgers with native tenant namespaces, built-in geo-replication, and tiered offloading, at the cost of managing more cluster components.
+- **Managed Cloud Streaming Tier — [Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about) & [Google Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**: Ideal when eliminating Kubernetes stateful operator overhead outweighs open-source portability.
+
+| Platform | Protocol & Runtime | Storage & Cross-AZ Model | Sweet Spot Workload | Key Tradeoff |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** | Kafka protocol · JVM + KRaft | Local NVMe/EBS + Tiered Object Storage | Enterprise CDC, Flink, Lakehouse, K8s Strimzi | Cross-AZ replication fees without tiered/diskless tuning |
+| **[Redpanda](https://docs.redpanda.com/current/home/)** | Kafka protocol · C++ Seastar | Local NVMe Raft + Tiered Object Storage | Low p99 tail latency, trading, real-time ML | BSL license for enterprise governance features |
+| **[WarpStream](https://docs.warpstream.com/) / [AutoMQ](https://docs.automq.com/)** | Kafka protocol · Stateless agents | Direct S3/GCS/Blob (zero local disks) | High-volume logs/OTel cutting cloud AZ bills | Higher commit latency vs. local NVMe brokers |
+| **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** | NATS wire · Single Go binary | Embedded Raft file/memory + Leaf Nodes | Microservices, Edge/IoT, fast agent control bus | Not Kafka-API native or PB historical log store |
+| **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** | AMQP 1.0 / MQTT · Erlang + Khepri | Quorum Queues + append-only [Streams](https://www.rabbitmq.com/docs/streams) | Complex routing topologies, RPC & task queues | Lower multi-TB log replay throughput than Kafka |
+| **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Pulsar/Kafka-on-Pulsar · JVM | Stateless Brokers + BookKeeper ledgers | Strict multi-tenant isolation & geo-replication | Higher component count for self-managed K8s ops |
+
+<center markdown="1">
+
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](/images/nubenetes_kafka_vs_alternatives_matrix.svg)](/images/nubenetes_kafka_vs_alternatives_matrix.svg)
+
+</center>
+""",
 }

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrKafka" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="bannerKafka" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#F0FDFA"/>
+    </linearGradient>
+    <linearGradient id="darkCardKafka" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369A1"/>
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#312E81"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrKafka)"/>
+  <text x="44" y="45" fill="#7DD3FC" font-size="13" font-weight="700" letter-spacing="2.2">NUBENETES ARCHITECTURE BLUEPRINT</text>
+  <text x="44" y="83" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.4">Modern Apache Kafka 4.x on Kubernetes</text>
+  <rect x="1084" y="39" width="472" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1320" y="66" text-anchor="middle" fill="#E0F2FE" font-size="13" font-weight="700" letter-spacing="0.8">KRAFT · TIERED STORAGE · STRIMZI · AI BACKBONE</text>
+  <rect x="36" y="120" width="1528" height="46" rx="10" fill="url(#bannerKafka)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="154" height="28" rx="6" fill="#312E81"/>
+  <text x="125" y="147.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8">KAFKA 4.X SHIFT</text>
+  <text x="218" y="148" fill="#1E293B" font-size="15" font-weight="700">Zero ZooKeeper (KRaft-Only)  ·  Infinite Tiered Object Storage  ·  Share Groups (Queues KIP-932)  ·  Real-Time CDC &amp; AI Spine</text>
+  <rect x="36" y="180" width="296" height="586" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 36 194 Q 36 180 50 180 L 318 180 Q 332 180 332 194 L 332 242 L 36 242 Z" fill="#0369A1"/>
+  <text x="52" y="207" fill="#BAE6FD" font-size="11" font-weight="800" letter-spacing="1.2">1. EVENT INGESTION</text>
+  <text x="52" y="230" fill="#FFFFFF" font-size="18.5" font-weight="800">Producers &amp; CDC</text>
+  <rect x="52" y="258" width="264" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="52" y="258" width="6" height="108" rx="3" fill="#0284C7"/>
+  <text x="70" y="289" fill="#0F172A" font-size="15.5" font-weight="800">Microservices &amp; APIs</text>
+  <text x="70" y="316" fill="#334155" font-size="13" font-weight="500">CNCF CloudEvents envelopes,</text>
+  <text x="70" y="338" fill="#475569" font-size="13" font-weight="500">idempotent producer retries</text>
+  <rect x="52" y="382" width="264" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="52" y="382" width="6" height="108" rx="3" fill="#0284C7"/>
+  <text x="70" y="413" fill="#0F172A" font-size="15.5" font-weight="800">Debezium CDC</text>
+  <text x="70" y="440" fill="#334155" font-size="13" font-weight="500">Postgres / MySQL / Mongo</text>
+  <text x="70" y="462" fill="#475569" font-size="13" font-weight="500">WAL capture at sub-second</text>
+  <rect x="52" y="506" width="264" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="52" y="506" width="6" height="108" rx="3" fill="#0284C7"/>
+  <text x="70" y="537" fill="#0F172A" font-size="15.5" font-weight="800">Telemetry &amp; AI Agents</text>
+  <text x="70" y="564" fill="#334155" font-size="13" font-weight="500">OTel logs/traces, prompt</text>
+  <text x="70" y="586" fill="#475569" font-size="13" font-weight="500">events, async task triggers</text>
+  <rect x="52" y="630" width="264" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="52" y="630" width="6" height="108" rx="3" fill="#0284C7"/>
+  <text x="70" y="661" fill="#0F172A" font-size="15.5" font-weight="800">Apicurio Schema Registry</text>
+  <text x="70" y="688" fill="#334155" font-size="13" font-weight="500">Avro / Protobuf / JSON schema</text>
+  <text x="70" y="710" fill="#475569" font-size="13" font-weight="500">evolution &amp; compatibility gates</text>
+  <rect x="356" y="180" width="508" height="586" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="1.8"/>
+  <path d="M 356 194 Q 356 180 370 180 L 850 180 Q 864 180 864 194 L 864 242 L 356 242 Z" fill="#312E81"/>
+  <text x="376" y="207" fill="#C7D2FE" font-size="11" font-weight="800" letter-spacing="1.2">2. KUBERNETES EVENT BACKBONE (STRIMZI OPERATOR)</text>
+  <text x="376" y="230" fill="#FFFFFF" font-size="18.5" font-weight="800">Apache Kafka 4.x Core Cluster</text>
+  <rect x="374" y="256" width="472" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="388" y="279" width="40" height="40" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="408" y="304" text-anchor="middle" fill="#3730A3" font-size="14" font-weight="800">K1</text>
+  <text x="442" y="292" fill="#0F172A" font-size="15.5" font-weight="800">KRaft Controller Quorum (Zero ZooKeeper)</text>
+  <text x="442" y="317" fill="#475569" font-size="13" font-weight="500">Embedded Raft metadata consensus; fast controller failover</text>
+  <rect x="374" y="355" width="472" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="388" y="378" width="40" height="40" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="408" y="403" text-anchor="middle" fill="#3730A3" font-size="14" font-weight="800">K2</text>
+  <text x="442" y="391" fill="#0F172A" font-size="15.5" font-weight="800">KafkaNodePool Brokers (Immutable Log)</text>
+  <text x="442" y="416" fill="#475569" font-size="13" font-weight="500">Partitioned topics, RF=3 min-ISR durability, mTLS &amp; OAuth</text>
+  <rect x="374" y="454" width="472" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="388" y="477" width="40" height="40" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="408" y="502" text-anchor="middle" fill="#3730A3" font-size="14" font-weight="800">K3</text>
+  <text x="442" y="490" fill="#0F172A" font-size="15.5" font-weight="800">Tiered Storage (Hot NVMe → S3 / GCS / Blob)</text>
+  <text x="442" y="515" fill="#475569" font-size="13" font-weight="500">Bounded local disk + infinite low-cost object log replay</text>
+  <rect x="374" y="553" width="472" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="388" y="576" width="40" height="40" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="408" y="601" text-anchor="middle" fill="#3730A3" font-size="14" font-weight="800">K4</text>
+  <text x="442" y="589" fill="#0F172A" font-size="15.5" font-weight="800">Consumer Groups + Share Groups (KIP-932)</text>
+  <text x="442" y="614" fill="#475569" font-size="13" font-weight="500">Ordered pub/sub streaming AND queue worker scaling</text>
+  <rect x="374" y="652" width="472" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="388" y="675" width="40" height="40" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="408" y="700" text-anchor="middle" fill="#3730A3" font-size="14" font-weight="800">K5</text>
+  <text x="442" y="688" fill="#0F172A" font-size="15.5" font-weight="800">Strimzi GitOps &amp; Cruise Control Automation</text>
+  <text x="442" y="713" fill="#475569" font-size="13" font-weight="500">Declarative CRDs, rolling upgrades, smart rebalancing</text>
+  <rect x="888" y="180" width="336" height="586" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.8"/>
+  <path d="M 888 194 Q 888 180 902 180 L 1210 180 Q 1224 180 1224 194 L 1224 242 L 888 242 Z" fill="#0F766E"/>
+  <text x="906" y="207" fill="#CCFBF1" font-size="11" font-weight="800" letter-spacing="1.2">3. PROCESSING &amp; AGENTS</text>
+  <text x="906" y="230" fill="#FFFFFF" font-size="18.5" font-weight="800">Streams, Flink &amp; AI</text>
+  <rect x="904" y="258" width="304" height="108" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="904" y="258" width="6" height="108" rx="3" fill="#0D9488"/>
+  <text x="922" y="289" fill="#0F172A" font-size="15.5" font-weight="800">Apache Flink (Kubernetes)</text>
+  <text x="922" y="316" fill="#334155" font-size="13" font-weight="500">Stateful event-time windows,</text>
+  <text x="922" y="338" fill="#475569" font-size="13" font-weight="500">complex joins &amp; exactly-once</text>
+  <rect x="904" y="382" width="304" height="108" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="904" y="382" width="6" height="108" rx="3" fill="#0D9488"/>
+  <text x="922" y="413" fill="#0F172A" font-size="15.5" font-weight="800">Kafka Connect &amp; Streams</text>
+  <text x="922" y="440" fill="#334155" font-size="13" font-weight="500">Declarative source/sink pods,</text>
+  <text x="922" y="462" fill="#475569" font-size="13" font-weight="500">lightweight topology filtering</text>
+  <rect x="904" y="506" width="304" height="108" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="904" y="506" width="6" height="108" rx="3" fill="#0D9488"/>
+  <text x="922" y="537" fill="#0F172A" font-size="15.5" font-weight="800">Real-Time RAG Pipeline</text>
+  <text x="922" y="564" fill="#334155" font-size="13" font-weight="500">CDC changes → chunk &amp; embed</text>
+  <text x="922" y="586" fill="#475569" font-size="13" font-weight="500">→ live vector index updates</text>
+  <rect x="904" y="630" width="304" height="108" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="904" y="630" width="6" height="108" rx="3" fill="#0D9488"/>
+  <text x="922" y="661" fill="#0F172A" font-size="15.5" font-weight="800">Async Agent Backbone</text>
+  <text x="922" y="688" fill="#334155" font-size="13" font-weight="500">Decouples multi-step AI tasks,</text>
+  <text x="922" y="710" fill="#475569" font-size="13" font-weight="500">human approvals &amp; retries</text>
+  <rect x="1248" y="180" width="316" height="586" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 1248 194 Q 1248 180 1262 180 L 1550 180 Q 1564 180 1564 194 L 1564 242 L 1248 242 Z" fill="#0284C7"/>
+  <text x="1266" y="207" fill="#BAE6FD" font-size="11" font-weight="800" letter-spacing="1.2">4. CONSUMERS &amp; STORAGE</text>
+  <text x="1266" y="230" fill="#FFFFFF" font-size="18.5" font-weight="800">Sinks &amp; Observability</text>
+  <rect x="1264" y="258" width="284" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1264" y="258" width="6" height="108" rx="3" fill="#0369A1"/>
+  <text x="1282" y="289" fill="#0F172A" font-size="15.5" font-weight="800">Lakehouse &amp; Iceberg</text>
+  <text x="1282" y="316" fill="#334155" font-size="13" font-weight="500">Zero-copy streaming ingestion</text>
+  <text x="1282" y="338" fill="#475569" font-size="13" font-weight="500">into open Parquet/Iceberg</text>
+  <rect x="1264" y="382" width="284" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1264" y="382" width="6" height="108" rx="3" fill="#0369A1"/>
+  <text x="1282" y="413" fill="#0F172A" font-size="15.5" font-weight="800">Vector Databases</text>
+  <text x="1282" y="440" fill="#334155" font-size="13" font-weight="500">Fresh embeddings synced to</text>
+  <text x="1282" y="462" fill="#475569" font-size="13" font-weight="500">Qdrant, pgvector or AI Search</text>
+  <rect x="1264" y="506" width="284" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1264" y="506" width="6" height="108" rx="3" fill="#0369A1"/>
+  <text x="1282" y="537" fill="#0F172A" font-size="15.5" font-weight="800">Microservice Actions</text>
+  <text x="1282" y="564" fill="#334155" font-size="13" font-weight="500">Saga choreography, webhooks</text>
+  <text x="1282" y="586" fill="#475569" font-size="13" font-weight="500">&amp; transactional notifications</text>
+  <rect x="1264" y="630" width="284" height="108" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1264" y="630" width="6" height="108" rx="3" fill="#0369A1"/>
+  <text x="1282" y="661" fill="#0F172A" font-size="15.5" font-weight="800">Telemetry &amp; Lag SLOs</text>
+  <text x="1282" y="688" fill="#334155" font-size="13" font-weight="500">Strimzi metrics + OTel spans</text>
+  <text x="1282" y="710" fill="#475569" font-size="13" font-weight="500">+ KEDA consumer autoscaling</text>
+  <line x1="334" y1="312" x2="353" y2="312" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="866" y1="312" x2="885" y2="312" stroke="#312E81" stroke-width="2" marker-end="url(#arrIndigo)"/>
+  <line x1="1226" y1="312" x2="1245" y2="312" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <line x1="334" y1="436" x2="353" y2="436" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="866" y1="436" x2="885" y2="436" stroke="#312E81" stroke-width="2" marker-end="url(#arrIndigo)"/>
+  <line x1="1226" y1="436" x2="1245" y2="436" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <line x1="334" y1="560" x2="353" y2="560" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="866" y1="560" x2="885" y2="560" stroke="#312E81" stroke-width="2" marker-end="url(#arrIndigo)"/>
+  <line x1="1226" y1="560" x2="1245" y2="560" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <line x1="334" y1="684" x2="353" y2="684" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <line x1="866" y1="684" x2="885" y2="684" stroke="#312E81" stroke-width="2" marker-end="url(#arrIndigo)"/>
+  <line x1="1226" y1="684" x2="1245" y2="684" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <rect x="36" y="784" width="798" height="172" rx="14" fill="url(#darkCardKafka)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="54" y="800" width="346" height="24" rx="12" fill="#312E81"/>
+  <text x="227" y="816.5" text-anchor="middle" fill="#E0E7FF" font-size="11.5" font-weight="800" letter-spacing="0.9">KUBERNETES OPERATIONS · STRIMZI + KEDA</text>
+  <text x="54" y="852" fill="#FFFFFF" font-size="18.5" font-weight="800">Why Strimzi + Kubernetes Defines Modern Kafka Operations</text>
+  <text x="54" y="880" fill="#E2E8F0" font-size="13.2" font-weight="500">• GitOps CRDs manage Kafka, KafkaNodePool, KafkaTopic, KafkaUser, and mTLS certificates declaratively.</text>
+  <text x="54" y="905" fill="#E2E8F0" font-size="13.2" font-weight="500">• Separate controller vs. broker node pools allow independent scaling, fast restarts, and NVMe/EBS isolation.</text>
+  <text x="54" y="930" fill="#93C5FD" font-size="13" font-weight="600">• KEDA ScaledObjects autoscale consumer &amp; Flink worker pods dynamically from real-time partition lag.</text>
+  <rect x="852" y="784" width="712" height="172" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="874" y="814" fill="#0F172A" font-size="14.5" font-weight="800" letter-spacing="0.4">APACHE KAFKA 4.X ARCHITECTURAL EVOLUTION</text>
+  <rect x="872" y="826" width="672" height="28" rx="6" fill="#F1F5F9"/>
+  <text x="886" y="844" fill="#475569" font-size="12" font-weight="800">CAPABILITY</text>
+  <text x="1044" y="844" fill="#64748B" font-size="12" font-weight="800">LEGACY KAFKA (2.X / 3.X)</text>
+  <text x="1286" y="844" fill="#312E81" font-size="12" font-weight="800">MODERN KAFKA 4.X + STRIMZI</text>
+  <line x1="872" y1="886" x2="1544" y2="886" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="886" y="878" fill="#0F172A" font-size="12.5" font-weight="700">Metadata Quorum</text>
+  <text x="1044" y="878" fill="#64748B" font-size="12.5" font-weight="500">External ZooKeeper ensemble</text>
+  <text x="1286" y="878" fill="#1E1B4B" font-size="12.5" font-weight="700">KRaft-only Raft quorum (zero ZK)</text>
+  <line x1="872" y1="916" x2="1544" y2="916" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="886" y="908" fill="#0F172A" font-size="12.5" font-weight="700">Log Retention Cost</text>
+  <text x="1044" y="908" fill="#64748B" font-size="12.5" font-weight="500">Expensive attached NVMe / EBS</text>
+  <text x="1286" y="908" fill="#1E1B4B" font-size="12.5" font-weight="700">Tiered Storage → S3 / GCS / Azure Blob</text>
+  <text x="886" y="938" fill="#0F172A" font-size="12.5" font-weight="700">Queue Semantics</text>
+  <text x="1044" y="938" fill="#64748B" font-size="12.5" font-weight="500">Strict partition-per-consumer</text>
+  <text x="1286" y="938" fill="#1E1B4B" font-size="12.5" font-weight="700">Consumer Groups + Share Groups (KIP-932)</text>
+  <line x1="36" y1="972" x2="1564" y2="972" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="992" fill="#475569" font-size="12.5" font-weight="800" letter-spacing="1.2">NUBENETES.COM</text>
+  <text x="1564" y="992" text-anchor="end" fill="#64748B" font-size="12.5" font-weight="700" letter-spacing="0.8">EVENT STREAMING  |  APACHE KAFKA 4.X ON KUBERNETES</text>
+</svg>
