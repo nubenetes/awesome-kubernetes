@@ -153,6 +153,8 @@
 - [Rook](https://rook.io)
 - [itnext.io: Using Rook On A K3s Cluster](https://itnext.io/using-rook-on-a-k3s-cluster-8a97a75ba25e?gi=7dd9bf1069e5)
 - [medium.com/@abdulfayis: storage Orchestration for Kubernetes](https://medium.com/@abdulfayis/storage-orchestration-for-kubernetes-c6370f943e23)
+  - **(2026)** [Rook v1.21.3 (Ceph Operator for Kubernetes)](https://github.com/rook/rook/releases/tag/v1.21.3) 🌟 - Latest patch release of the CNCF Graduated Rook storage orchestrator for Ceph on Kubernetes, adding failure-domain OSD update controls and security hardening.
+  - **(2026)** [Rook v1.20.10 (Ceph Operator Maintenance Release)](https://github.com/rook/rook/releases/tag/v1.20.10) 🌟 - Maintenance patch release for Rook v1.20 adding Kubernetes 1.37 compatibility, Go security dependency bumps, and extensive secret log redaction.
 
 ### Robin
 
@@ -190,6 +192,8 @@
 - [containerjournal.com: Rancher Labs Adds Support for Longhorn Storage on Kubernetes Clusters](https://cloudnativenow.com/topics/cloudnativeplatforms/rancher-labs-adds-support-for-longhorn-storage-on-kubernetes-clusters)
 - [aesher9o1.medium.com: Autoscale large images faster using Longhorn (distributed storage)](https://aesher9o1.medium.com/autoscale-large-images-faster-using-longhorn-distributed-storage-618d0cf01ba2)
 - [medium.com/@abdelrhmanahmed131: Longhorn — Distributed Block Storage for K8s](https://medium.com/@abdelrhmanahmed131/longhorn-distributed-block-storage-for-k8s-2ea11df400d1)
+  - **(2026)** [Longhorn v1.10.5 GA Maintenance Release](https://github.com/longhorn/longhorn/releases/tag/v1.10.5) 🌟 - Production GA patch release for Longhorn v1.10.x resolving volume expansion and support bundle image-pull bugs with HIP-0015 Helm annotations.
+  - **(2026)** [Longhorn v1.12.2](https://github.com/longhorn/longhorn/releases/tag/v1.12.2) 🌟 - Maintenance release of Longhorn distributed block storage for Kubernetes providing critical V2 Data Engine rebuild stability, spdk_tgt crash fixes, CVE remediations, and the supported live-upgrade baseline for v1.13.1+.
 
 ### IBM Spectrum Storage Suite
 
