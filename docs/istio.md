@@ -197,3 +197,9 @@ IstioMesh, PrometheusIO, Flux v2 & Flagger.
 
 </center>
 </details>
+  - **(2026)** [Istio 1.32.1 Security Patch Release](https://github.com/istio/istio/releases/tag/1.32.1) 🌟 - Critical Istio 1.32.1 security patch resolving CVSS 8.6 control-plane DoS and workload impersonation flaws, tightening ambient ztunnel AuthorizationPolicy enforcement, and updating Gateway API to 1.7.0.
+
+## Releases
+  - **(2026)** [Istio 1.31.5 Release (Security Patch)](https://github.com/istio/istio/releases/tag/1.31.5) 🌟 - Istio 1.31.5 patch release addressing critical security vulnerabilities (ISTIO-SECURITY-2026-010) and control-plane robustness issues.
+  - **(2026)** [Istio 1.30.9 Release (Security Patch)](https://github.com/istio/istio/releases/tag/1.30.9) 🌟 - Istio 1.30.9 patch release delivering critical ISTIO-SECURITY-2026-010 control-plane and ambient mode security fixes for the 1.30.x branch.
+  - **(2026)** [Istio 1.32.0 Release](https://github.com/istio/istio/releases/tag/1.32.0) 🌟 - Major Istio 1.32.0 release introducing delta xDS memory optimizations, unified ambient/sidecar east-west gateways, and Gateway API authorization targeting.
