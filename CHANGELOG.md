@@ -5,6 +5,38 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.18.0]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.18.0) - 2026-12-06
+
+### Added
+- **6-Lever FinOps AI Cost Overhaul & Hard EUR Budget Guards ([PR #707](https://github.com/nubenetes/awesome-kubernetes/pull/707), [PR #708](https://github.com/nubenetes/awesome-kubernetes/pull/708), [PR #698](https://github.com/nubenetes/awesome-kubernetes/pull/698))**:
+  - Enforced hard per-run EUR spend caps (`€0.25–€1.00`), AI call caps, and grounded-search caps in `src/gemini_utils.py` (`GeminiBudgetExceeded`) across all scheduled workflows (`01.1`, `01.2`, `02.1`, `03.2`, `03.3`, `09`) so no run can ever exceed monthly budget limits.
+  - Calibrated December 2026 per-model EUR pricing (`get_model_rates_eur`), full token/grounding telemetry (`thoughtsTokenCount`, `toolUsePromptTokenCount`, `totalTokenCount` delta safety net, `webSearchQueries` at `€14.00/1k`, cached input `-90%`, and Batch API `-50%`), and fail-closed frontier rates for unknown models.
+  - Added a **Free-First AI Cascade** (`GEMINI_FREE_FIRST=true`: `GitHub Models €0.00` → `GEMINI_FREE_PR_KEY €0.00` → paid Gemini fallback), **2-Stage Fast Triage** (`_triage_assets_fast` in `src/agentic_curator.py` before HTML fetch), plus explicit Gemini Context Caching (`create_gemini_context_cache`) and Batch API (`run_gemini_batch_job`) helpers.
+  - Documented the December 2026 incident audit, active/disabled/pinned controls, and before/after cost comparison (`~€47.75` → `€0.00–€0.12`/run) in `README.md` Section `7.7`.
+- **12+ New Production Architectural Blueprints & Nubenetes Vector SVGs (V1, V2 & V2 Homepage)**:
+  - **Messaging & Event Streaming**: *Modern Kafka 4.x* and *Kafka vs Alternatives* ([PR #704](https://github.com/nubenetes/awesome-kubernetes/pull/704)).
+  - **AI Engineering & Agentic Systems**: *AI Engineer vs ML Engineer* ([PR #703](https://github.com/nubenetes/awesome-kubernetes/pull/703)), *Kubeflow MCP Server v0.2 Agentic MLOps* ([PR #699](https://github.com/nubenetes/awesome-kubernetes/pull/699)), *Permission-Aware Enterprise RAG (Foundry IQ)* ([PR #692](https://github.com/nubenetes/awesome-kubernetes/pull/692)), and *9-Layer Production Agentic AI System Design* ([PR #688](https://github.com/nubenetes/awesome-kubernetes/pull/688)).
+  - **Observability & GitOps**: *7 Pillars of Observability* with Datadog, LLM/GPU Obs & Bits AI ([PR #702](https://github.com/nubenetes/awesome-kubernetes/pull/702)), *7 Pillars of Observability* with Grafana 13.3.2 OSS & Cloud AI ([PR #701](https://github.com/nubenetes/awesome-kubernetes/pull/701)), *Argo CD v3.6 Enterprise GitOps* ([PR #700](https://github.com/nubenetes/awesome-kubernetes/pull/700)), and *AVM + Terraform + GitHub Actions* ([PR #691](https://github.com/nubenetes/awesome-kubernetes/pull/691)).
+  - **Cloud Landing Zones & Core vs Platform**: Linked *Core vs Platform vs Workload Landing Zones* blueprints and SVGs for Azure, AWS, GCP, OCI, IBM Cloud, DigitalOcean, Edge Computing, Serverless, and FinOps ([PR #683](https://github.com/nubenetes/awesome-kubernetes/pull/683)–[PR #687](https://github.com/nubenetes/awesome-kubernetes/pull/687)).
+- **V2 Video Hub, Quick-Hit Shorts Strip & SEO Overhaul ([PR #672](https://github.com/nubenetes/awesome-kubernetes/pull/672), [PR #674](https://github.com/nubenetes/awesome-kubernetes/pull/674)–[PR #679](https://github.com/nubenetes/awesome-kubernetes/pull/679))**:
+  - Added the vertical Quick-Hit Shorts strip (expandable up to 15 Shorts across 3 rows with Spanish `ES` badges and direct YouTube Shorts links), hybrid YouTube impact ranking, 5 folded Top-15 drawers (Nubenetes EN/ES Shorts & Deep Dives + External), automated `@nubenetes/shorts` discovery & dead-video pruning, `VideoObject` JSON-LD emission, pin `expires_at` expiration, weekly YouTube stats cron, and the *2026 AI Knowledge Stack* playlist.
+- **PR Gatekeeper Anti-Abuse Quotas & Editorial Policy ([PR #669](https://github.com/nubenetes/awesome-kubernetes/pull/669), [PR #670](https://github.com/nubenetes/awesome-kubernetes/pull/670))**:
+  - Added contributor velocity quotas, per-domain editorial balance caps, prominence locks, and documented the OPSEC-safe editorial policy in `README.md`.
+
+### Changed
+- **Curation Source Pruning, Model Pinning & Debate Governance ([PR #708](https://github.com/nubenetes/awesome-kubernetes/pull/708))**:
+  - Pruned 117 redundant/noisy RSS feeds from `data/curation_sources.yaml`, capped `RSS_MAX_PER_FEED=5` and `CURATION_MAX_LINKS=150`, pinned `GEMINI_FAST_MODEL=gemini-2.5-flash` and `GEMINI_LITE_MODEL=gemini-2.5-flash-lite`, and set `ENABLE_DEBATE=false` across scheduled curation workflows.
+- **CI & PR Guardian Efficiency ([PR #671](https://github.com/nubenetes/awesome-kubernetes/pull/671), [PR #694](https://github.com/nubenetes/awesome-kubernetes/pull/694), [PR #695](https://github.com/nubenetes/awesome-kubernetes/pull/695))**:
+  - Isolated the external PR Gatekeeper strictly to `€0.00` free-tier keys, reduced the PR Guardian scheduled finisher from hourly to daily (`06:23 UTC`), and scoped `07.2. Markdown Linter` to `pull_request` events only.
+- **Knowledge Curation & Community Additions ([PR #705](https://github.com/nubenetes/awesome-kubernetes/pull/705), [PR #693](https://github.com/nubenetes/awesome-kubernetes/pull/693), [PR #690](https://github.com/nubenetes/awesome-kubernetes/pull/690), [PR #667](https://github.com/nubenetes/awesome-kubernetes/pull/667), [PR #666](https://github.com/nubenetes/awesome-kubernetes/pull/666))**:
+  - Merged the December 6, 2026 automated knowledge update alongside community contributions (`NoctHost LLM VRAM Calculator`, `jvm-fit`, `EnvMap`, and desktop Kubernetes client comparisons).
+
+### Fixed
+- **AI Resilience & Undated RSS Ingestion ([PR #696](https://github.com/nubenetes/awesome-kubernetes/pull/696), [PR #708](https://github.com/nubenetes/awesome-kubernetes/pull/708))**:
+  - Raised Gemini HTTP timeouts to `90s` (grounded) / `45s` (ungrounded), prevented `ReadTimeout` from triggering 600s global key bans, fixed round cooldown indentation, and fixed `src/ingestion_rss.py` to skip undated RSS items instead of stamping them with `datetime.now()`.
+- **Markdown Linting & V2 Rendering Safeguards ([PR #708](https://github.com/nubenetes/awesome-kubernetes/pull/708), [PR #689](https://github.com/nubenetes/awesome-kubernetes/pull/689), [PR #673](https://github.com/nubenetes/awesome-kubernetes/pull/673), [PR #665](https://github.com/nubenetes/awesome-kubernetes/pull/665))**:
+  - Added deterministic ATX heading deduplication (`deduplicate_markdown_headings`, `MD024`) in `src/v2_optimizer.py` and table-to-bullet blank-line enforcement (`MD058`) in `src/agentic_curator.py`, fixed `md_in_html` DOM leaks in Video Spotlight, added content-hash CSS/JS cache busting, and eliminated SVG vertical letterbox whitespace on the V2 homepage.
+
 ## [[2.17.3]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.17.3) - 2026-11-30
 
 ### Added
