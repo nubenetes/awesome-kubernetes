@@ -938,6 +938,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Agentic MLOps Blueprint: Kubeflow MCP Server v0.2
+
+!!! info "One Conversational MCP Control Plane Across Kubernetes MLOps (59 Tools)"
+    **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) unifies [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and Agent Skills behind one governed [MCP](https://modelcontextprotocol.io/introduction) server with token-efficient Progressive/Semantic tool discovery, mutation confirmation, and [OpenTelemetry](https://opentelemetry.io/docs/) tracing. Expand the blueprint below or explore the full guide in [MLOps](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🤖 Expand Kubeflow MCP Server v0.2 Agentic MLOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Unified MLOps Components (59 Tools)**
+    - [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/) (plan/train/monitor), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/) (build/run/inspect), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/) (submit/manage), [Katib](https://www.kubeflow.org/docs/components/katib/) (tune/optimize), and Agent Skills Catalog.
+2. **Token-Efficient Discovery &amp; Shared Controls**
+    - Exposes just **3 tools** (Progressive) or **2 tools** (Semantic) upfront instead of all 59, while enforcing auth/RBAC, mutation confirmation, resilience controls, and optional [OpenTelemetry](https://opentelemetry.io/docs/) tracing.
+3. **Kubernetes Deployment &amp; Open Governance**
+    - Supports local `stdio` and in-cluster **Streamable HTTP** with [kagent](https://kagent.dev/) and [agentgateway](https://agentgateway.dev/) across [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), and [Google GKE](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), governed by the [Kubeflow Agents WG](https://github.com/kubeflow/community/tree/master/wg-agents) and [Linux Foundation AAIF](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation).
+
+👉 [**Explore the full Kubeflow MCP v0.2 blueprint and mode matrix in MLOps →**](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">

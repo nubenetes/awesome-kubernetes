@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1520" height="92" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#7DD3FC">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">Kubeflow MCP Server v0.2</text>
+  <text x="1528" y="85" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">One Conversational MLOps Control Plane (59 Tools)</text>
+
+  <!-- Client Bar -->
+  <rect x="40" y="132" width="1520" height="50" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="66" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1" fill="#1D4ED8">AI AGENTS &amp; MCP CLIENTS</text>
+  <rect x="930" y="143" width="185" height="28" rx="7" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <text x="1022" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Agentic IDEs</text>
+  <rect x="1130" y="143" width="200" height="28" rx="7" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <text x="1230" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Agent Frameworks</text>
+  <rect x="1345" y="143" width="195" height="28" rx="7" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <text x="1442" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Custom MCP Clients</text>
+
+  <!-- Arrow Clients -> MCP Server -->
+  <line x1="800" y1="182" x2="800" y2="202" stroke="#1D4ED8" stroke-width="2.2"/>
+  <polygon points="800,204 794,195 806,195" fill="#1D4ED8"/>
+
+  <!-- KUBEFLOW MCP SERVER MAIN BOX -->
+  <rect x="40" y="204" width="1520" height="138" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <path d="M40,218 Q40,204 54,204 L1546,204 Q1560,204 1560,218 L1560,248 L40,248 Z" fill="#1D4ED8"/>
+  <text x="800" y="232" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">KUBEFLOW MCP SERVER  —  SHARED CONTROLS FOR EVERY TOOL CALL</text>
+
+  <rect x="64" y="264" width="348" height="60" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="238" y="290" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Auth &amp; Policy RBAC</text>
+  <text x="238" y="311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Cluster auth &amp; policy-based access</text>
+
+  <rect x="434" y="264" width="356" height="60" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="612" y="290" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Mutation Confirmation</text>
+  <text x="612" y="311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Explicit gate before write/delete actions</text>
+
+  <rect x="812" y="264" width="356" height="60" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="990" y="290" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Resilience Controls</text>
+  <text x="990" y="311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Timeouts, retries &amp; safe operational limits</text>
+
+  <rect x="1190" y="264" width="346" height="60" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="1363" y="290" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">OpenTelemetry Tracing</text>
+  <text x="1363" y="311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Optional end-to-end tool-call telemetry</text>
+
+  <!-- Bus down to 5 components -->
+  <line x1="800" y1="342" x2="800" y2="364" stroke="#2563EB" stroke-width="2.2"/>
+  <line x1="186" y1="364" x2="1414" y2="364" stroke="#2563EB" stroke-width="2.2"/>
+  
+  <rect x="40" y="388" width="292" height="148" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.6"/>
+  <path d="M40,400 Q40,388 52,388 L320,388 Q332,388 332,400 L332,428 L40,428 Z" fill="#059669"/>
+  <text x="186" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Kubeflow Trainer</text>
+  <text x="186" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Plan · Train · Monitor</text>
+  <text x="186" y="498" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Distributed LLM &amp; ML jobs</text>
+  <line x1="186" y1="364" x2="186" y2="386" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="186,388 181,380 191,380" fill="#2563EB"/>
+  <rect x="347" y="388" width="292" height="148" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.6"/>
+  <path d="M347,400 Q347,388 359,388 L627,388 Q639,388 639,400 L639,428 L347,428 Z" fill="#2563EB"/>
+  <text x="493" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Kubeflow Pipelines</text>
+  <text x="493" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Build · Run · Inspect</text>
+  <text x="493" y="498" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Reproducible ML DAGs</text>
+  <line x1="493" y1="364" x2="493" y2="386" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="493,388 488,380 498,380" fill="#2563EB"/>
+  <rect x="654" y="388" width="292" height="148" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.6"/>
+  <path d="M654,400 Q654,388 666,388 L934,388 Q946,388 946,400 L946,428 L654,428 Z" fill="#D97706"/>
+  <text x="800" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Spark Operator</text>
+  <text x="800" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Submit · Monitor · Manage</text>
+  <text x="800" y="498" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Large-scale data prep</text>
+  <line x1="800" y1="364" x2="800" y2="386" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="800,388 795,380 805,380" fill="#2563EB"/>
+  <rect x="961" y="388" width="292" height="148" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.6"/>
+  <path d="M961,400 Q961,388 973,388 L1241,388 Q1253,388 1253,400 L1253,428 L961,428 Z" fill="#7C3AED"/>
+  <text x="1107" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Katib</text>
+  <text x="1107" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Tune · Compare · Optimize</text>
+  <text x="1107" y="498" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Hyperparameter &amp; NAS</text>
+  <line x1="1107" y1="364" x2="1107" y2="386" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="1107,388 1102,380 1112,380" fill="#2563EB"/>
+  <rect x="1268" y="388" width="292" height="148" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M1268,400 Q1268,388 1280,388 L1548,388 Q1560,388 1560,400 L1560,428 L1268,428 Z" fill="#0F172A"/>
+  <text x="1414" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Agent Skills Catalog</text>
+  <text x="1414" y="468" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Discover · Learn · Contribute</text>
+  <text x="1414" y="498" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Reusable MLOps skills</text>
+  <line x1="1414" y1="364" x2="1414" y2="386" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="1414,388 1409,380 1419,380" fill="#2563EB"/>
+
+  <!-- ARCHITECTURE CONTROL ROWS (Bottom Panel) -->
+  <rect x="40" y="558" width="1520" height="394" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+
+  <!-- Row 1: Run Options -->
+  <text x="68" y="608" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#475569">RUN OPTIONS</text>
+  <rect x="330" y="578" width="580" height="48" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="620" y="607" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Local Process  ·  stdio (IDE / CLI agents)</text>
+  <rect x="930" y="578" width="602" height="48" rx="9" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="1231" y="607" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E3A8A">Kubernetes Cluster Service  ·  Streamable HTTP</text>
+
+  <line x1="68" y1="644" x2="1532" y2="644" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Row 2: Platform Guidance -->
+  <text x="68" y="690" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#475569">PLATFORM GUIDANCE</text>
+  <rect x="330" y="660" width="286" height="48" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="473" y="689" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Local Clusters (kind / k3d)</text>
+  <rect x="634" y="660" width="286" height="48" rx="9" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="777" y="689" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#991B1B">Red Hat OpenShift</text>
+  <rect x="938" y="660" width="286" height="48" rx="9" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="1081" y="689" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92400E">Amazon EKS</text>
+  <rect x="1242" y="660" width="290" height="48" rx="9" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="1387" y="689" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">Google GKE</text>
+
+  <line x1="68" y1="726" x2="1532" y2="726" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Row 3: Deployment & Ecosystem -->
+  <text x="68" y="772" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#475569">DEPLOYMENT &amp; GOV</text>
+  <rect x="330" y="742" width="286" height="48" rx="9" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2"/>
+  <text x="473" y="771" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#5B21B6">kagent Integration</text>
+  <rect x="634" y="742" width="286" height="48" rx="9" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="777" y="771" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F766E">agentgateway</text>
+  <rect x="938" y="742" width="286" height="48" rx="9" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="1081" y="771" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">OpenTelemetry Tracing</text>
+  <rect x="1242" y="742" width="290" height="48" rx="9" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="1387" y="771" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065F46">Kubeflow Agents WG · AAIF</text>
+
+  <line x1="68" y1="808" x2="1532" y2="808" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Row 4: Token-Efficient Modes -->
+  <text x="68" y="866" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#475569">TOKEN-EFFICIENT</text>
+  <text x="68" y="886" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#475569">DISCOVERY MODES</text>
+  <text x="330" y="838" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#64748B">Expose fewer tool schemas up front to reduce LLM context window overhead vs. loading all 59 tools:</text>
+
+  <rect x="330" y="852" width="388" height="72" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="524" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Full Mode  (59 Tools)</text>
+  <text x="524" y="906" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#475569">Loads complete Kubeflow tool catalog</text>
+
+  <rect x="736" y="852" width="388" height="72" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="930" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#1D4ED8">Progressive Mode  (3 Tools)</text>
+  <text x="930" y="906" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1E40AF">Discovers domain tools on demand</text>
+
+  <rect x="1142" y="852" width="390" height="72" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1337" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#065F46">Semantic Mode  (2 Tools)</text>
+  <text x="1337" y="906" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#047857">Searches tools dynamically by intent</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">KUBEFLOW / MCP / AGENTIC MLOPS ON KUBERNETES</text>
+</svg>
