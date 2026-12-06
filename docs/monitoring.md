@@ -52,6 +52,38 @@
 27. [Tweets](#tweets)
 
 ## Monitoring and Observability
+
+**[Datadog](https://docs.datadoghq.com/)** consolidates all **7 modern Cloud Native observability pillars** behind a single DaemonSet Agent and native [OpenTelemetry (OTLP)](https://docs.datadoghq.com/opentelemetry/) pipeline—pairing deep eBPF runtime telemetry with full-stack **Observability *for* AI** ([LLM Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/)) and **AI *for* Observability** ([Bits AI](https://docs.datadoghq.com/bits_ai/) + [Watchdog](https://docs.datadoghq.com/watchdog/) + [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/)).
+
+**The 7 Pillars of Observability on Datadog**:
+
+1. **Metrics (`Infrastructure & Kubernetes`)** — Real-time host, container, pod, and custom SLO telemetry across multi-cloud fleets via [Datadog Infrastructure](https://docs.datadoghq.com/infrastructure/) and [Kubernetes Monitoring](https://docs.datadoghq.com/containers/kubernetes/).
+2. **Logs (`Log Management`)** — Decoupled ingest and dynamic indexing correlated seamlessly with traces and host tags via [Datadog Log Management](https://docs.datadoghq.com/logs/).
+3. **Traces (`APM & Distributed Tracing`)** — Full end-to-end distributed traces combining Datadog APM and [OpenTelemetry](https://docs.datadoghq.com/opentelemetry/) spans across microservices in [Datadog APM](https://docs.datadoghq.com/tracing/).
+4. **Continuous Profiling (`Always-On Flamegraphs`)** — Low-overhead production CPU, heap, lock, and runtime profiling across services and AI workloads in [Datadog Continuous Profiler](https://docs.datadoghq.com/profiler/).
+5. **Frontend RUM and Synthetics (`User Experience`)** — End-user browser/mobile telemetry via [Real User Monitoring (RUM)](https://docs.datadoghq.com/real_user_monitoring/) paired with API and browser tests in [Synthetic Monitoring](https://docs.datadoghq.com/synthetics/).
+6. **eBPF Kernel Telemetry & Runtime Security (`USM, NPM & CWS`)** — Zero-code [Universal Service Monitoring (USM)](https://docs.datadoghq.com/universal_service_monitoring/), [Network Performance Monitoring (NPM)](https://docs.datadoghq.com/network_monitoring/performance/), and eBPF threat detection in [Cloud Workload Security (CWS)](https://docs.datadoghq.com/security/workload_protection/).
+7. **AI, Agent and GPU Telemetry (`LLM & Hardware Stack`)** — Full-stack visibility tying multi-step AI agents, MCP tool executions, token spend, and hallucination checks in [LLM Observability](https://docs.datadoghq.com/llm_observability/) directly to cluster utilization and zombie-process waste in [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/).
+
+**Dual AI Plane — Observability *for* AI vs. AI *for* Observability**:
+
+- **Observability *for* AI**: Traces multi-agent reasoning loops, MCP tool invocations, token unit costs, and automated quality/drift evaluations alongside cloud/on-prem/neocloud GPU fleet efficiency ([LLM Observability](https://docs.datadoghq.com/llm_observability/) · [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/)).
+- **AI *for* Observability**: Powered by Scout 1.0, **[Bits AI](https://docs.datadoghq.com/bits_ai/)** autonomously triages and remediates incidents with central guardrails, working alongside **[Watchdog](https://docs.datadoghq.com/watchdog/)** anomaly detection and the **[Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/)**.
+
+| Layer / Capability | Datadog Unified Platform | Operational Value |
+| :--- | :--- | :--- |
+| **Telemetry Ingestion** | Single DaemonSet Agent + native [OpenTelemetry OTLP](https://docs.datadoghq.com/opentelemetry/) | Zero fragmented collectors across hosts, pods, and serverless |
+| **eBPF & Security** | [USM](https://docs.datadoghq.com/universal_service_monitoring/), [NPM](https://docs.datadoghq.com/network_monitoring/performance/), and [Cloud Workload Security](https://docs.datadoghq.com/security/workload_protection/) | Zero-code service dependency discovery + kernel threat detection |
+| **Observability *for* AI** | [LLM & Agent Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/) | Links agent reasoning/token cost directly to GPU fleet health |
+| **AI *for* Observability** | [Bits AI](https://docs.datadoghq.com/bits_ai/) (Scout 1.0) + [Watchdog](https://docs.datadoghq.com/watchdog/) + [MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/) | Autonomous incident triage, remediation, and agentic IDE context |
+| **SaaS vs. Grafana LGTM+** | Managed turnkey SaaS vs. Grafana OSS/Cloud flexibility | Faster zero-ops correlation vs. self-hosted OSS/vendor control |
+
+<center markdown="1">
+
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg)](https://docs.datadoghq.com/llm_observability/)
+
+</center>
+
   - [Monitoring Distributed Systems - Google SRE Book](https://sre.google/sre-book/monitoring-distributed-systems) 🌟 - This chapter from the Google SRE book provides fundamental principles and best practices for building robust monitoring and alerting systems within distributed environments. It outlines guidelines on what constitutes an actionable alert that should interrupt a human and strategies for handling less critical issues.
   - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor) - *(Related to azure topic)*
 

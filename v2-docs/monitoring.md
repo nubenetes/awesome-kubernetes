@@ -18,6 +18,41 @@ description: "Top Monitoring resources for 2026, AI-ranked: Awesome Sysadmin, Gl
 !!! info "Architectural Context"
     Detailed reference for Monitoring and Performance. Prometheus, Grafana, APMs and more in the context of Architectural Foundations.
 
+## Architectural Blueprint: 7 Pillars of Observability with Datadog, LLM Observability and Bits AI
+
+!!! info "Turnkey Unified SaaS Observability — From eBPF and Kubernetes to GPU Fleets and Autonomous SRE"
+    **[Datadog](https://docs.datadoghq.com/)** consolidates all **7 modern Cloud Native observability pillars** behind a single DaemonSet Agent and native [OpenTelemetry (OTLP)](https://docs.datadoghq.com/opentelemetry/) pipeline—pairing deep eBPF runtime telemetry with full-stack **Observability *for* AI** ([LLM Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/)) and **AI *for* Observability** ([Bits AI](https://docs.datadoghq.com/bits_ai/) + [Watchdog](https://docs.datadoghq.com/watchdog/) + [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/)).
+
+### The 7 Pillars of Observability on Datadog
+
+1. **Metrics (`Infrastructure & Kubernetes`)** — Real-time host, container, pod, and custom SLO telemetry across multi-cloud fleets via [Datadog Infrastructure](https://docs.datadoghq.com/infrastructure/) and [Kubernetes Monitoring](https://docs.datadoghq.com/containers/kubernetes/).
+2. **Logs (`Log Management`)** — Decoupled ingest and dynamic indexing (`Logging without Limits`) correlated seamlessly with traces and host tags via [Datadog Log Management](https://docs.datadoghq.com/logs/).
+3. **Traces (`APM & Distributed Tracing`)** — Full end-to-end distributed traces combining Datadog APM and [OpenTelemetry](https://docs.datadoghq.com/opentelemetry/) spans across microservices in [Datadog APM](https://docs.datadoghq.com/tracing/).
+4. **Continuous Profiling (`Always-On Flamegraphs`)** — Low-overhead production CPU, heap, lock, and runtime profiling across services and AI workloads in [Datadog Continuous Profiler](https://docs.datadoghq.com/profiler/).
+5. **Frontend RUM and Synthetics (`User Experience`)** — End-user browser/mobile telemetry via [Real User Monitoring (RUM)](https://docs.datadoghq.com/real_user_monitoring/) paired with API and browser tests in [Synthetic Monitoring](https://docs.datadoghq.com/synthetics/).
+6. **eBPF Kernel Telemetry & Runtime Security (`USM, NPM & CWS`)** — Zero-code [Universal Service Monitoring (USM)](https://docs.datadoghq.com/universal_service_monitoring/), [Network Performance Monitoring (NPM)](https://docs.datadoghq.com/network_monitoring/performance/), and eBPF threat detection in [Cloud Workload Security (CWS)](https://docs.datadoghq.com/security/workload_protection/).
+7. **AI, Agent and GPU Telemetry (`LLM & Hardware Stack`)** — Full-stack visibility tying multi-step AI agents, MCP tool executions, token spend, and hallucination checks in [LLM Observability](https://docs.datadoghq.com/llm_observability/) directly to cluster utilization and zombie-process waste in [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/).
+
+### Dual AI Plane: Observability for AI vs. AI for Observability
+
+- **Observability *for* AI ([LLM Observability](https://docs.datadoghq.com/llm_observability/) & [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/))**: Traces multi-agent reasoning loops, MCP tool invocations, prompt/completion latency, and token unit costs alongside automated quality evaluations (accuracy, drift, hallucinations, AI Guard), while surfacing idle GPU capacity and cost allocation across cloud, on-prem, and neocloud fleets.
+- **AI *for* Observability ([Bits AI](https://docs.datadoghq.com/bits_ai/), [Watchdog](https://docs.datadoghq.com/watchdog/) & [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/))**: Powered by Datadog's specialized Scout 1.0 model, **Bits AI** acts as an autonomous SRE agent that investigates alerts, identifies root causes across the 7 pillars, proposes remediations in Slack with central guardrails, and exposes live observability context to external coding agents via the Datadog MCP Server.
+
+| Layer / Capability | Datadog Unified Platform | Operational Value |
+| :--- | :--- | :--- |
+| **Telemetry Ingestion** | Single DaemonSet Agent + native [OpenTelemetry OTLP](https://docs.datadoghq.com/opentelemetry/) | Zero fragmented collectors across hosts, pods, and serverless |
+| **eBPF & Security** | [USM](https://docs.datadoghq.com/universal_service_monitoring/), [NPM](https://docs.datadoghq.com/network_monitoring/performance/), and [Cloud Workload Security](https://docs.datadoghq.com/security/workload_protection/) | Zero-code service dependency discovery + kernel threat detection |
+| **Observability *for* AI** | [LLM & Agent Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/) | Links agent reasoning/token cost directly to GPU fleet health |
+| **AI *for* Observability** | [Bits AI](https://docs.datadoghq.com/bits_ai/) (Scout 1.0) + [Watchdog](https://docs.datadoghq.com/watchdog/) + [MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/) | Autonomous incident triage, remediation, and agentic IDE context |
+| **SaaS vs. Grafana LGTM+** | Managed turnkey SaaS vs. Grafana OSS/Cloud flexibility | Faster zero-ops correlation vs. self-hosted OSS/vendor control |
+
+<center markdown="1">
+
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](/images/nubenetes_observability_7_pillars_datadog.svg)](https://docs.datadoghq.com/llm_observability/)
+
+</center>
+
+
 ## Application Performance Management APM
 
   - **(2026)** [savecost/datav 🌟](https://github.com/origin-brain/deepops) <span class='md-tag md-tag--info'>⭐ 3961</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-07eaa648" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 10 L 10 13 L 20 7 L 30 4 L 40 4 L 50 2" fill="none" stroke="url(#spark-grad-07eaa648)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="2" r="2" fill="var(--md-accent-fg-color)" /></svg> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A modern APM for metrics,traces and logs, also datav is a lightweight alternative to Grafana. It has fully native support for open-telemetry, is an open-source alternative to DataDog, NewRelic.
