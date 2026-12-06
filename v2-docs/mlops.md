@@ -21,6 +21,39 @@ description: "Top MLOps resources for 2026, AI-ranked: AI on EKS (AWS Labs), Dat
 !!! abstract "Deep-Dive Topic Pages"
     [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI Courses & E-Learning](elearning.md) · [Neoclouds & GPU AI Clouds](neoclouds.md) · [GPU Fabrics, Slurm vs K8s & Storage](neoclouds-architecture-stack.md) · [K8s Autoscaling](kubernetes-autoscaling.md) · [K8s Operators](kubernetes-operators-controllers.md)
 
+## Architectural Blueprint: Agentic MLOps with Kubeflow MCP Server v0.2
+
+!!! info "One Conversational Control Plane Across the Kubernetes ML Lifecycle"
+    **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) expands agentic Kubernetes operations far beyond isolated training jobs, exposing **59 standardized [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) tools** across [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Kubeflow Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and an Agent Skills Catalog. Governed under the [Kubeflow Agents Working Group](https://github.com/kubeflow/community/tree/master/wg-agents) alongside the Linux Foundation's [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation), it brings reproducibility, policy enforcement, and token-efficient tool discovery to production MLOps on Kubernetes.
+
+### Key Architectural Capabilities
+
+1. **Unified MLOps Lifecycle (59 Tools Across 5 Pillars)**:
+    - **[Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/)**: Plan, launch, and monitor distributed ML and LLM training jobs.
+    - **[Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/)**: Build, run, and inspect reproducible ML workflow DAGs.
+    - **[Kubeflow Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/)**: Submit, monitor, and manage large-scale distributed Spark data processing jobs.
+    - **[Katib](https://www.kubeflow.org/docs/components/katib/)**: Tune, compare, and optimize hyperparameter sweeps and neural architecture search.
+    - **Agent Skills Catalog**: Discover, learn, and contribute reusable operational MLOps skills.
+2. **Token-Efficient Dynamic Tool Discovery**:
+    - Instead of flooding an LLM's context window with all 59 tool schemas upfront, v0.2 introduces **Progressive mode** (exposing 3 discovery tools upfront) and **Semantic mode** (exposing 2 intent-search tools upfront) alongside **Full mode** (all 59 tools).
+3. **Shared Governance, Safety and Observability Controls**:
+    - Every tool invocation passes through cluster authentication and policy-based RBAC, explicit confirmation gates before mutating actions, resilience controls (timeouts/retries), and optional [OpenTelemetry](https://opentelemetry.io/docs/) distributed tracing.
+4. **Flexible Deployment and Multi-Cluster Portability**:
+    - Runs locally over `stdio` for agentic IDEs/CLIs or as an in-cluster Kubernetes service over **Streamable HTTP**, with native integrations for [kagent](https://kagent.dev/) and [agentgateway](https://agentgateway.dev/) and platform guidance for local clusters, [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), and [Google GKE](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview).
+
+| Discovery Mode | Upfront Tools Exposed | Best-Fit Scenario | Context Overhead |
+| :--- | :--- | :--- | :--- |
+| **Full Mode** | All 59 tools | Dedicated single-purpose MLOps agents with large context windows | Highest |
+| **Progressive Mode** | 3 tools (discover on demand) | Multi-domain agents exploring Kubeflow components step by step | Low |
+| **Semantic Mode** | 2 tools (search by intent) | High-scale enterprise agents minimizing prompt token cost and latency | Minimal |
+
+<center markdown="1">
+
+[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](/images/nubenetes_kubeflow_mcp_v02.svg)](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)
+
+</center>
+
+
 ## AI and ML
 
 ### MLOps
