@@ -21,3 +21,7 @@
 - [pulumi.com: Convert Your Terraform to Pulumi](https://www.pulumi.com/docs/iac/guides/migration/migrating-to-pulumi/from-terraform)
 - [==pulumi/kube2pulumi==](https://github.com/pulumi/kube2pulumi) Upgrade your Kubernetes YAML to a modern language
 - [packetswitch.co.uk: Terraform is Good, but I Like Pulumi](https://www.packetswitch.co.uk/terraform-is-good-but-i-like-pulumi)
+
+## Security & Compliance
+  - **(2026)** [How FIPS led to leaner container images for everyone](https://www.pulumi.com/blog/fips-images-ga) 🌟 - Engineering deep-dive on shipping four generally available FIPS 140 container images for self-hosted Pulumi Cloud and runners by migrating to Go cryptographic modules and distroless bases.
+  - **(2026)** [Least privilege by default: what's new in Pulumi Cloud RBAC](https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default) 🌟 - Overhaul of Pulumi Cloud access control introducing restricted-by-default permission mode, dedicated service principals for automation, single-stack sharing, and three built-in roles.
