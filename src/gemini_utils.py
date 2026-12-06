@@ -817,17 +817,23 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                 diagnostics.add_attempt(model, response.status_code, "API Error", response.text)
                                 continue 
                                 
+                        except httpx.TimeoutException as e:
+                            log_event(f"    [TELEMETRY] Timeout during request on `{model}` ({request_timeout}s): {type(e).__name__}")
+                            SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role)
+                            THROTTLED_MODELS[f"{current_idx}_{model}"] = time.time() + 20
+                            diagnostics.add_attempt(model, 0, f"Timeout: {type(e).__name__}")
+                            continue
                         except Exception as e:
                             log_event(f"    [TELEMETRY] Exception during request on `{model}`: {type(e).__name__} - {e}")
                             SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role)
-                            THROTTLED_MODELS[f"global_{model}"] = time.time() + 600
+                            THROTTLED_MODELS[f"global_{model}"] = time.time() + 120
                             diagnostics.add_attempt(model, 0, str(e))
-                            continue 
-        
-        if attempt_round < max_retries:
-            wait_round = base_wait_time * (2 ** attempt_round)
-            log_event(f"  [!] Exhausted tier options in round {attempt_round+1}. Cooling down {wait_round}s...")
-            await asyncio.sleep(wait_round)
+                            continue
+
+            if attempt_round < max_retries:
+                wait_round = base_wait_time * (2 ** attempt_round)
+                log_event(f"  [!] Exhausted tier options in round {attempt_round+1}. Cooling down {wait_round}s...")
+                await asyncio.sleep(wait_round)
 
     log_event("  [!] QUOTA EXHAUSTED: All keys and models rate-limited. Triggering Tenacity backoff...")
     raise GeminiQuotaExhausted(f"Critical Gemini failure after adaptive tiering.\n{diagnostics.get_report()}")

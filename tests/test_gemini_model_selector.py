@@ -1,10 +1,15 @@
 import asyncio
+import json
 import os
+import time
 import unittest
 from unittest.mock import patch
 
+import httpx
+
 import src.gemini_utils as gemini_utils
 from src.gemini_utils import (
+    call_gemini_with_retry,
     classify_model_metadata,
     discover_optimal_models,
     is_flash_model,
@@ -186,6 +191,115 @@ class TestGeminiModelSelector(unittest.TestCase):
             self.assertIn("gemini-4-hydrogen", first)
             second = asyncio.run(discover_optimal_models())
             self.assertEqual(second, ["gemini-5-photon"])
+
+
+class TestGeminiRetryResilience(unittest.TestCase):
+    def setUp(self):
+        gemini_utils.THROTTLED_MODELS.clear()
+
+    def tearDown(self):
+        gemini_utils.THROTTLED_MODELS.clear()
+
+    def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1):
+        pool, meta = _build_catalog([
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+            {"name": "models/gemini-4-argon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+        ])
+        fake_keys_data = [{"key": "k1", "type": "PAY-AS-YOU-GO", "label": "Test Key"}]
+
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, *args, **kwargs):
+                res = post_side_effect(*args, **kwargs)
+                if isinstance(res, Exception):
+                    raise res
+                return _FakeResp(*res)
+
+        async def _invoke():
+            with patch.object(gemini_utils, "GLOBAL_AI_SEMAPHORE", asyncio.Semaphore(5)), \
+                 patch.object(gemini_utils, "GEMINI_API_KEYS", ["k1"]), \
+                 patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", fake_keys_data), \
+                 patch.object(gemini_utils, "CURRENT_KEY_INDEX", 0), \
+                 patch.object(gemini_utils, "GLOBAL_COOLDOWN_UNTIL", 0), \
+                 patch.object(gemini_utils, "DISCOVERED_MODELS", pool), \
+                 patch.object(gemini_utils, "DISCOVERED_MODEL_METADATA", meta), \
+                 patch.object(gemini_utils, "_DISCOVERY_USED_FALLBACK", False), \
+                 patch.object(gemini_utils.SESSION_TRACKER, "track_call"), \
+                 patch("src.gemini_utils.httpx.AsyncClient", return_value=_FakeClient()):
+                if sleep_side_effect is not None:
+                    with patch("src.gemini_utils.asyncio.sleep", side_effect=sleep_side_effect) as sleep_mock:
+                        result = await call_gemini_with_retry.__wrapped__(
+                            "test prompt",
+                            response_format="json",
+                            max_retries=max_retries,
+                            use_grounding=True,
+                            role="Curator",
+                        )
+                        return result, sleep_mock
+                result = await call_gemini_with_retry.__wrapped__(
+                    "test prompt",
+                    response_format="json",
+                    max_retries=max_retries,
+                    use_grounding=True,
+                    role="Curator",
+                )
+                return result, None
+
+        return asyncio.run(_invoke())
+
+    def test_read_timeout_uses_short_per_key_cooldown_not_global_ban(self):
+        attempts = []
+        ok_payload = {"candidates": [{"content": {"parts": [{"text": '[{"ok": true}]'}]}}]}
+
+        def _post(url, **kwargs):
+            attempts.append(url)
+            if len(attempts) == 1:
+                return httpx.ReadTimeout("timed out")
+            return (200, ok_payload)
+
+        before = time.time()
+        result, _ = self._run_call(_post, max_retries=1)
+        self.assertEqual(result, [{"ok": True}])
+        self.assertNotIn("global_gemini-4-carbon", gemini_utils.THROTTLED_MODELS)
+        self.assertIn("0_gemini-4-carbon", gemini_utils.THROTTLED_MODELS)
+        cooldown_remaining = gemini_utils.THROTTLED_MODELS["0_gemini-4-carbon"] - before
+        self.assertGreater(cooldown_remaining, 0)
+        self.assertLessEqual(cooldown_remaining, 30)
+
+    def test_between_round_cooldown_runs_inside_attempt_loop(self):
+        attempts = []
+        sleep_calls = []
+        ok_payload = {"candidates": [{"content": {"parts": [{"text": '[{"ok": true}]'}]}}]}
+
+        def _post(url, **kwargs):
+            attempts.append(url)
+            # Fail both models in round 0, succeed on first call of round 1
+            if len(attempts) <= 2:
+                return httpx.ReadTimeout("timed out")
+            return (200, ok_payload)
+
+        async def _fake_sleep(delay):
+            sleep_calls.append(delay)
+            gemini_utils.THROTTLED_MODELS.clear()
+
+        result, _ = self._run_call(_post, sleep_side_effect=_fake_sleep, max_retries=1)
+        self.assertEqual(result, [{"ok": True}])
+        self.assertEqual(len(attempts), 3)
+        self.assertIn(2.0, sleep_calls)
 
 
 if __name__ == "__main__":
