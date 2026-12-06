@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Service Mesh"
 dimension: "Networking & Service Mesh"
-resource_count: 68
-fresh_2025_2026_count: 10
+resource_count: 69
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/servicemesh.md"
@@ -194,6 +194,9 @@ description: "Top Service Mesh resources for 2026, AI-ranked: Linkerd, Kubernete
 #### Integration Tools
 
   - **(2020)** [ekglue - Envoy/Kubernetes glue](https://github.com/jrockway/ekglue) <span class='md-tag md-tag--info'>⭐ 29</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-ff1d5b3c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 13 L 10 4 L 20 2 L 30 5 L 40 2 L 50 5" fill="none" stroke="url(#spark-grad-ff1d5b3c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight utility developed to bridge Envoy configuration directly with Kubernetes API endpoints. It parses Kubernetes services and endpoints to dynamically construct Envoy-compatible bootstrap configurations. While highly illustrative of early custom control plane mechanics, it has largely been superseded by native Kubernetes Gateway API and modern Envoy-based ingress controllers.
+## Consul Connect
+
+  - **(2026)** [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Consul 2.1.0 modernizes transparent-proxy redirection with atomic nftables, adds localized DNS resilience, expands API Gateway HTTP/2/gRPC support, and introduces Agentic Runtime Fabric.
 ## Infrastructure
 
 ### Networking
@@ -253,7 +256,7 @@ description: "Top Service Mesh resources for 2026, AI-ranked: Linkerd, Kubernete
   - **(2023)** [Kourier: A lightweight Knative Serving ingress](https://developers.redhat.com/blog/2020/06/30/kourier-a-lightweight-knative-serving-ingress) <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Kourier is a lightweight Ingress implementation specifically designed for Knative Serving, utilizing Envoy as the underlying data plane. It serves as an alternative to large service mesh deployments, providing fast route configurations, cold start mitigation, and scale-to-zero capabilities for serverless containers inside Kubernetes. It is heavily utilized in simplified enterprise serverless setups.
 ## Servicemesh
 
-### Consul Connect
+### Consul Connect (1)
 
   - [consul Connect](https://developer.hashicorp.com/consul/docs/connect)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for consul Connect covering Consul Connect in Servicemesh (developer.hashicorp.com).
 ### Introduction
@@ -270,5 +273,5 @@ description: "Top Service Mesh resources for 2026, AI-ranked: Linkerd, Kubernete
 ---
 💡 **Explore Related:** [Networking](./networking.md) | [Kubernetes Networking](./kubernetes-networking.md) | [Istio](./istio.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Azure](./azure.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

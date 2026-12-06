@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "European Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 15
-fresh_2025_2026_count: 15
+resource_count: 17
+fresh_2025_2026_count: 17
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-sovereign-cloud.md"
@@ -302,6 +302,7 @@ flowchart LR
 ## Pan-european Sovereign Cloud Initiatives And Standards
 
   - **(2026)** [CISPE: Cloud Infrastructure Services Providers in Europe](https://cispe.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards.
+  - **(2026)** [Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions](https://gaia-x.eu/data-transfer-agent-dta-the-open-source-software-component-enabling-the-implementation-of-the-harmonised-european-standard-en-18235-on-trusted-data-transactions-tdt) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Gaia-X releases the Apache 2.0 Data Transfer Agent (DTA), a lightweight open-source data plane implementing the European EN 18235 Trusted Data Transactions standard.
   - **(2026)** [European Alternatives](https://european-alternatives.eu) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Curated directory cataloging EU-owned, GDPR-compliant alternatives to non-European cloud hosting, SaaS, object storage, and managed Kubernetes platforms.
   - **(2026)** [EuroStack: European Digital Sovereignty Blueprint](https://eurostack.eu) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Cross-industry European sovereignty initiative mapping strategic dependencies across chips, sovereign cloud IaaS/PaaS, AI models, and open-source software alternatives.
   - **(2026)** [Sovereign Cloud Stack (SCS)](https://scs.community) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Open-source European reference stack (OpenStack, Kubernetes, Ceph, IaC standards) backed by OSBA and adopted by German and European sovereign providers such as PlusServer, STACKIT partners, and Cleura to prevent vendor lock-in.
@@ -310,9 +311,12 @@ flowchart LR
 ### Spanish National Compliance And Supercomputing
 
   - **(2026)** [CCN-CERT Esquema Nacional de Seguridad (ENS)](https://ens.ccn.cni.es/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain.
+## US Hyperscaler Sovereign Cloud Programs Comparison Baseline
+
+  - **(2026)** [Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Architectural breakdown of Production Touch Ledger (PTL), an append-only tamper-evident audit pipeline for remote operator access in EU and EFTA Azure Sovereign Public Cloud regions.
 
 ---
 💡 **Explore Related:** [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md) | [France Sovereign Cloud & Private DCs](./eu-cloud-france.md)
 
-🔗 **See Also:** [Ansible](./ansible.md) | [Container Managers](./container-managers.md)
+🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

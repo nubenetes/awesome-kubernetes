@@ -316,5 +316,5 @@ description: "Top OpenShift resources for 2026, AI-ranked: Amazon Red Hat OpenSh
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Azure](./azure.md)
 

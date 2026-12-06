@@ -29,6 +29,8 @@
 - [MLOps](https://nubenetes.com/mlops/)
 
 ### Architectural Foundations
+- [Infrastructure As Code](https://nubenetes.com/Infrastructure as Code/)
+- [Security And Compliance](https://nubenetes.com/Security and Compliance/)
 - [About](https://nubenetes.com/about/)
 - [Cheatsheets](https://nubenetes.com/cheatsheets/)
 - [Cloud Architecture Diagrams](https://nubenetes.com/cloud-arch-diagrams/)

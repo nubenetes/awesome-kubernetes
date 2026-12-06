@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Digital Ocean"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 11
-fresh_2025_2026_count: 5
+resource_count: 12
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/digitalocean.md"
@@ -62,6 +62,9 @@ Ultimately, a DigitalOcean cloud foundation is not merely a collection of Drople
 </center>
 
 
+## AI And Machine Learning
+
+  - **(2026)** [Enterprise-ready Generative APIs: Control your costs, keep your data, pick your model](https://www.scaleway.com/en/blog/enterprise-ready-generative-apis) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Scaleway's technical roadmap for agentic-scale LLM inference featuring KV-cache pricing, budget guardrails, MCP compatibility, and sub-200ms EU-sovereign serving.
 ## Architecture
 
 ### Saas
@@ -121,5 +124,5 @@ Ultimately, a DigitalOcean cloud foundation is not merely a collection of Drople
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [AI](./ai.md) | [ChatGPT](./chatgpt.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

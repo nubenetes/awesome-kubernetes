@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Hashicorp Terraform and Packer. Kubernetes Boilerplates"
 dimension: "Hardened Infrastructure"
-resource_count: 433
-fresh_2025_2026_count: 112
+resource_count: 435
+fresh_2025_2026_count: 114
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md"
@@ -529,6 +529,9 @@ module "virtual_network" {
 ## General Reference
 
   - [cloudbuild.co.uk: Part 8: Terraform with Azure - Deploy terraform.tfvars' file](https://cloudbuild.co.uk/part-8-terraform-with-azure-deploy-a-terraform-tfvars-file)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cloudbuild.co.uk: Part 8: Terraform with Azure - Deploy terraform.tfvars' file in the Terraform ecosystem (cloudbuild.co.uk).
+## Gruntwork Terragrunt
+
+  - **(2026)** [Terragrunt v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Latest Gruntwork Terragrunt release expanding configuration tips, validation, offline caching, Azure auth, and OpenTofu/Terraform compatibility.
 ## Hashicorp Cloud Terraform Cloud
 
   - [levelup.gitconnected.com: Continuous Integration and Continuous Deployment with Terraform Cloud](https://levelup.gitconnected.com/continuous-integration-continuous-deployment-with-terraform-cloud-ad384f29d7a0?gi=f72400898afd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Continuous Integration and Continuous Deployment with Terraform Cloud covering HashiCorp Cloud Terraform Cloud in Terraform (levelup.gitconnected.com).
@@ -1269,6 +1272,9 @@ module "virtual_network" {
 ## Terraform Associate Certification
 
   - [itnext.io: My Journey to HashiCorp Certified: Terraform Associate](https://itnext.io/my-journey-to-hashicorp-certified-terraform-associate-f91f397a01e0?gi=60cc921e4714) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: My Journey to HashiCorp Certified: Terraform Associate covering Terraform Associate Certification in Terraform (itnext.io).
+## Terraform Cloud HCP Terraform
+
+  - **(2026)** [Terraform introduces tfpolicy support for Stacks, SCIM support, and more](https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — HCP Terraform and Terraform Enterprise announce GA of HCL-native tfpolicy for Terraform Stacks, multi-deployment orchestration, agent-ready JSON CLI workflows, and SCIM 2.0.
 ## Terraform EKS Boilerplates
 
   - [==itnext.io: Build EKS cluster with Terraform 🌟==](https://itnext.io/build-an-eks-cluster-with-terraform-d35db8005963?gi=0ff5e22cd287) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Build EKS cluster with Terraform 🌟 covering Terraform EKS Boilerplates in Terraform (itnext.io).

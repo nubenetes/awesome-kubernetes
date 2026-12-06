@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloudflare Public Cloud"
 dimension: "Networking & Service Mesh"
-resource_count: 33
-fresh_2025_2026_count: 32
+resource_count: 34
+fresh_2025_2026_count: 33
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloudflare.md"
@@ -117,6 +117,7 @@ description: "Curated, AI-ranked Cloudflare resources for the 2026 Cloud Native 
 #### Transaction Detection
 
   - **(2026)** [**Introducing full transaction detection for Cloudflare WAF**](https://blog.cloudflare.com/full-transaction-waf) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUDFLARE]</span> <span class='md-tag md-tag--primary'>[CYBERSECURITY]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[WAF]</span> — Cloudflare has expanded its Web Application Firewall (WAF) capabilities by introducing full transaction detection and response rules. This feature evaluates HTTP requests alongside their corresponding responses, allowing defenders to confirm if an exploit succeeded and block sensitive data exfiltration before it reaches the requester. This dual-phase inspection is crucial for mitigating complex threats like the recent php2shell vulnerability where an application's response can reveal the success of an attack. It represents a significant architectural shift from traditional request-only inspection towards state-aware boundary security.
+  - **(2026)** [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Cloudflare accelerates its end-to-end post-quantum cryptography migration deadline from 2029 to the end of 2027, spanning WebPKI Merkle Tree Certificates, JWTs, and SSH.
   - **(2026)** [BotBase for Operators: A clearer path to joining Cloudflare's directory of bots and agents](https://blog.cloudflare.com/botbase-for-operators) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for BotBase for Operators: A clearer path to joining Cloudflare's directory of bots and agents covering Security in Cloudflare (blog.cloudflare.com).
   - **(2026)** [Celebrating 12 years of Project Galileo](https://blog.cloudflare.com/celebrating-12-years-of-project-galileo) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Celebrating 12 years of Project Galileo covering Security in Cloudflare (blog.cloudflare.com).
   - **(2026)** [Enforce positive security with Cloudflare Application Profiles](https://blog.cloudflare.com/application-profiles) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Enforce positive security with Cloudflare Application Profiles covering Security in Cloudflare (blog.cloudflare.com).

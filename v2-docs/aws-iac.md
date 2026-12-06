@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS IaC"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 20
-fresh_2025_2026_count: 2
+resource_count: 21
+fresh_2025_2026_count: 3
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-iac.md"
@@ -20,6 +20,7 @@ description: "Curated, AI-ranked AWS IaC resources for the 2026 Cloud Native arc
 
 ## AWS Cloudformation
 
+  - **(2026)** [Everything after code, as code](https://www.pulumi.com/blog/everything-after-code-as-code) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural synthesis by Joe Duffy introducing Pulumi Delivery and Pulumi Agents to unify post-merge release pipelines and production-to-PR agentic remediation under code.
   - **(2026)** [Accelerate your infrastructure deployments by up to 4x with AWS CloudFormation Express mode](https://aws.amazon.com/blogs/aws/accelerate-your-infrastructure-deployments-by-up-to-4x-with-aws-cloudformation-express-mode) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Accelerate your infrastructure deployments by up to 4x with AWS CloudFormation Express mode covering AWS CloudFormation in AWS IaC (aws.amazon.com).
 ## AWS Cloudformation. Free Templates
 

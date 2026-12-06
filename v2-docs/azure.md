@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Microsoft Azure"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 402
-fresh_2025_2026_count: 122
+resource_count: 414
+fresh_2025_2026_count: 134
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md"
@@ -175,6 +175,9 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ## Azure API Management
 
   - [azure.microsoft.com: Azure API Management](https://azure.microsoft.com/en-us/products/api-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure API Management covering Azure API Management in Azure (azure.microsoft.com).
+## Azure Agentic Operations
+
+  - **(2026)** [Advancing Agentic Operations on Azure at Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Overview of Azure agentic cloud operations updates at Ignite 2026, spanning Azure SRE Agent, Entra Agent ID, ARM MCP Server, Azure Copilot, and Azure Monitor health models.
 ## Azure Arc. Azures Hybrid And Multi-cloud Platform. Gitops With Azure Arc
 
   - [Azure Arc overview](https://learn.microsoft.com/en-us/azure/azure-arc/overview) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Arc overview covering Azure Arc. Azures Hybrid And Multi-Cloud Platform. GitOps with Azure Arc in Azure (learn.microsoft.com).
@@ -184,9 +187,11 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - [faun.pub: From Terraform to Azure Bicep: What You Need to Know about syntax](https://camargo-wes.medium.com/from-terraform-to-azure-bicep-what-you-need-to-know-bb1c404b7603) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: From Terraform to Azure Bicep: What You Need to Know about syntax covering Azure Bicep in Azure (camargo-wes.medium.com).
 ## Azure CLI. AZ CLI
 
+  - **(2026)** [Announcing Public Preview of the next generation of Azure CLI and Azure PowerShell](https://techcommunity.microsoft.com/blog/-/announcing-public-preview-of-the-next-generation-of-azure-cli/4573824) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Public preview announcement of Microsoft's next-generation Azure CLI and Azure PowerShell (azclips) built on a unified command engine with named profiles and agent-ready design.
   - [docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/expand-disks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI covering Azure CLI. AZ CLI in Azure (learn.microsoft.com).
 ## Azure Container Apps
 
+  - **(2026)** [Deploying an AI Application on Azure Container Apps](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deploying-an-ai-application-on-azure-container-apps/ba-p/4572612) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Incremental production-readiness blueprint for packaging and securing AI applications such as Streamlit prototypes on Azure Container Apps.
   - [Azure Container Apps](https://azure.microsoft.com/en-us/products/container-apps)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Container Apps covering Azure Container Apps in Azure (azure.microsoft.com).
 ## Azure Container Instances
 
@@ -202,6 +207,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - [Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads](https://learn.microsoft.com/en-us/azure/extended-zones) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads covering Azure Extended Zones in Azure (learn.microsoft.com).
 ## Azure Functions
 
+  - **(2026)** [No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline](https://techcommunity.microsoft.com/blog/-/no-public-doors-shipping-containerized-azure-functions-through-a/4577800) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Step-by-step security architecture for building, pushing, and deploying containerized Azure Functions into locked-down VNets with zero public PaaS endpoints.
   - **(2021)** [azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟](https://blog.azurebrains.com/2021/03/25/despliega-azure-function-terraform-azuredevops) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟 covering Azure Functions in Azure (blog.azurebrains.com).
 ## Azure Landing Zones
 
@@ -210,6 +216,10 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
   - [Azure Load Testing](https://azure.microsoft.com/en-us/products/load-testing) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Load Testing covering Azure Load Testing in Azure (azure.microsoft.com).
   - [azure.microsoft.com: Microsoft Azure Load Testing is now generally available](https://azure.microsoft.com/en-us/blog/microsoft-azure-load-testing-is-now-generally-available) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Microsoft Azure Load Testing is now generally available covering Azure Load Testing in Azure (azure.microsoft.com).
+## Azure Local And Sovereign Cloud
+
+  - **(2026)** [Azure Local: 10 mistakes that can derail your deployment before it starts](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-mistakes-that-can-derail-your-deployment-before/ba-p/4569922) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Field-tested architectural review of 10 planning, design, and Day-2 operational pitfalls in Azure Local (formerly Azure Stack HCI) deployments.
+  - **(2026)** [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Microsoft Ignite 2026 overview of Azure Local and Sovereign Cloud capabilities enabling disconnected AI inference, local GitHub Enterprise DevOps, confidential VMs, and industrial IoT operations.
 ## Azure Naming Convention
 
   - [docs.microsoft.com: Define your naming convention](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [seifbassem.com: Azure Naming Tool](https://blog.seifbassem.com/blogs/posts/azure-naming-tool)
@@ -220,8 +230,13 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ## Azure Run Command
 
   - [docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands covering Azure Run Command in Azure (learn.microsoft.com).
+## Azure Virtual Machines
+
+  - **(2026)** [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — General availability announcement for Azure Cobalt 200 VMs built on custom 132-core TSMC 3nm Arm Neoverse CSS V3 silicon, delivering up to 50% higher CPU performance and native AKS node pool support.
+  - **(2026)** [Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200](https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Performance evaluation of electronic design automation (EDA) simulation, verification, and static timing analysis workloads running on Arm Neoverse CSS V3-based Azure Cobalt 200 VMs.
 ## Azure Virtual WAN. Vwan
 
+  - **(2026)** [Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/designing-github-actions-runners-on-private-aks-with-a-secured/ba-p/4574649) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reference architecture for hosting ephemeral GitHub Actions Runner Controller (ARC) runners on a private AKS cluster behind a secured Azure Virtual WAN hub and Azure Firewall.
   - [Azure Virtual WAN introduces its first SaaS offering](https://azure.microsoft.com/en-us/blog/azure-virtual-wan-introduces-its-first-saas-offering)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Virtual WAN introduces its first SaaS offering covering Azure Virtual WAN. vWAN in Azure (azure.microsoft.com).
 ## CICD (1)
 
@@ -1505,6 +1520,9 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
   - [==techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API==](https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API covering Microsoft Graph PowerShell SDK in Azure (techtarget.com).
   - [docs.microsoft.com: Microsoft Graph migration](https://learn.microsoft.com/en-us/cli/azure/microsoft-graph-migration?view=azure-cli-latest&tabs=powershell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Microsoft Graph migration covering Microsoft Graph PowerShell SDK in Azure (learn.microsoft.com).
+## Microsoft Sentinel
+
+  - **(2026)** [Autonomous AI Cyberattacks: Architecting Cyber Defense with Azure](https://techcommunity.microsoft.com/blog/-/autonomous-ai-cyberattacks-architecting-cyber-defense-with-azure/4574658) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reference architecture for a human-governed Autonomous Cyber Defense Framework integrating Microsoft Sentinel, Defender XDR, Security Copilot, Entra, and Foundry agents.
 ## Modern Workplace
 
 ### Endpoint Management
@@ -1569,6 +1587,8 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
   - [==azure.microsoft.com: Azure Virtual Network Manager topology view now generally available==](https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topology-view-now-generally-available) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure Virtual Network Manager topology view now generally available covering New Features in Azure (azure.microsoft.com).
   - [==azure.microsoft.com: General availability: Azure Bastion native client support==](https://azure.microsoft.com/en-us/updates?id=general-availability-azure-bastion-native-client-support) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for azure.microsoft.com: General availability: Azure Bastion native client support covering New Features in Azure (azure.microsoft.com).
+  - **(2026)** [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Introduces Azure Catalyst for agent-led estate modernization alongside AKS Agent Sandbox VM isolation, Agent Grid authenticated networking, and AKS AI Manager for GPU scheduling.
+  - **(2026)** [Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Executive architectural overview of Azure's Ignite 2026 AI stack, covering Azure Catalyst, Azure HorizonDB and Fabric HorizonDB for PostgreSQL, Cobalt 200 silicon, Microsoft Foundry, and Microsoft IQ.
   - [azure.microsoft.com: Generally Available: Durable Functions support of managed identity for Azure Storage](https://azure.microsoft.com/en-us/updates?id=generally-available-durable-functions-support-of-managed-identity-for-azure-storage) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Generally Available: Durable Functions support of managed identity for Azure Storage covering New Features in Azure (azure.microsoft.com).
   - [azure.microsoft.com: Generally available: SFTP support for Azure Blob Storage](https://azure.microsoft.com/en-us/updates/sftp-support-for-azure-blob-storage-now-generally-available)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Generally available: SFTP support for Azure Blob Storage covering New Features in Azure (azure.microsoft.com).
 ## Operating Systems (1)
@@ -1772,5 +1792,5 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md) | [IBM Cloud](./ibm_cloud.md)
 
-🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Kubernetes Tools](./kubernetes-tools.md)
 

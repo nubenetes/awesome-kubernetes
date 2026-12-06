@@ -1068,5 +1068,5 @@ description: "Top DevOps resources for 2026, AI-ranked: IaC Infrastructure as Co
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [Developer Portals](./developerportals.md) | [Scaffolding](./scaffolding.md)
 
-🔗 **See Also:** [MLOps](./mlops.md) | [AWS](./aws.md)
+🔗 **See Also:** [AWS](./aws.md) | [MLOps](./mlops.md)
 

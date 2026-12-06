@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Microsoft .NET"
 dimension: "Developer Ecosystem"
-resource_count: 25
-fresh_2025_2026_count: 5
+resource_count: 26
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/dotnet.md"
@@ -18,6 +18,9 @@ description: "Top .NET resources for 2026, AI-ranked: Lamar, Oakton and more —
 !!! info "Architectural Context"
     Detailed reference for Microsoft .NET in the context of Developer Ecosystem.
 
+## .NET In Containers
+
+  - **(2026)** [Your .NET parallel loop can become serial in a one-CPU container](https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural analysis and benchmark demonstrating how Environment.ProcessorCount caps Parallel.ForEachAsync concurrency to 1 in single-CPU containers, plus concurrency budgeting strategies using Little's law.
 ## Application Development
 
 ### .NET Framework

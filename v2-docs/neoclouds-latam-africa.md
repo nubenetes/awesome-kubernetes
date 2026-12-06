@@ -78,5 +78,5 @@ Enterprise AI deployments across **Latin America** and **Africa** historically e
 ---
 💡 **Explore Related:** [Neoclouds Overview, Sovereign Overlap & TCO](./neoclouds.md) | [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [North America Neoclouds (US & Canada)](./neoclouds-north-america.md)
 
-🔗 **See Also:** [Netherlands & Benelux Cloud & DCs](./eu-cloud-benelux.md) | [IaC Automation & Maturity vs Hyperscalers](./eu-cloud-iac-maturity.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

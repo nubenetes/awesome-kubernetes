@@ -133,5 +133,5 @@ terraform {
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [Demos](./demos.md)
+🔗 **See Also:** [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

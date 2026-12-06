@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Prometheus"
 dimension: "Architectural Foundations"
-resource_count: 138
-fresh_2025_2026_count: 39
+resource_count: 139
+fresh_2025_2026_count: 40
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md"
@@ -427,6 +427,9 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 ## Prometheus Saas Solutions
 
   - [logz.io](https://logz.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [logz.io: Logz.io’s Prometheus-as-a-Service is Generally Available 🌟](https://logz.io/blog/prometheus-as-a-service-launch)
+## Scalability High Availability HA And Long-term Storage
+
+  - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.
 ## Systems Design
 
 ### Observability (2)
@@ -440,5 +443,5 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap"
 dimension: "AI"
-resource_count: 9
-fresh_2025_2026_count: 9
+resource_count: 10
+fresh_2025_2026_count: 10
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md"
@@ -333,6 +333,9 @@ flowchart LR
 | **Cloud AI and Kubernetes Runtime** | [Azure AI Foundry](https://ai.azure.com), [Amazon Bedrock](https://aws.amazon.com/bedrock), [Google Vertex AI](https://cloud.google.com/vertex-ai), [Red Hat OpenShift AI](https://www.redhat.com/en/products/ai/openshift-ai), [KServe](https://github.com/kserve/kserve), [KAITO](https://github.com/kaito-project/kaito) |
 
 
+## 2026 Industry Market Data And Macro Trends
+
+  - **(2026)** [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Hugging Face ecosystem telemetry report analyzing 3M+ public models, 1M+ datasets, and 1.5M+ Spaces, documenting open-weight cost parity, agentic shifts, and sovereign AI trends.
 ## Curated References Benchmarks And Learning Resources
 
   - **(2026)** [AI Engineering: Building Applications with Foundation Models (Chip Huyen, O'Reilly)](https://www.oreilly.com/library/view/ai-engineering/9781098166298) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Definitive engineering blueprint covering the modern AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization.

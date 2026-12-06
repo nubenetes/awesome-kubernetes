@@ -132,5 +132,5 @@ description: "Top Freelancing resources for 2026, AI-ranked: adeva, arc - former
 ---
 💡 **Explore Related:** [Recruitment](./recruitment.md) | [HR](./hr.md) | [FinOps](./finops.md)
 
-🔗 **See Also:** [AI](./ai.md) | [Ansible](./ansible.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "APIs with SOAP, REST and gRPC"
 dimension: "Developer Ecosystem"
-resource_count: 115
-fresh_2025_2026_count: 20
+resource_count: 116
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md"
@@ -92,6 +92,9 @@ description: "Top API resources for 2026, AI-ranked: AsyncAPI, GraphQL and more 
 
   - **(2021)** [**blog.bitsrc.io: Deep Dive into WebSockets**](https://blog.bitsrc.io/deep-dive-into-websockets-e6c4c7622423) <span class='md-tag md-tag--warning'>[AGNOSTIC CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A deep-dive technical investigation into the underlying RFC 6455 WebSocket protocol. Discusses the initial HTTP upgrade handshake, state management, full-duplex TCP framing, and high-frequency stream performance.
   - **(2021)** [**spring.io: YMNNALFT: Websockets**](https://spring.io/blog/2021/01/25/ymnnalft-websockets) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An in-depth guide on native WebSocket support within the Spring framework ecosystem. Showcases how to set up robust, bidirectional real-time channels using Spring's out-of-the-box streaming components.
+## API Design
+
+  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.
 ## API Management
 
 ### API Discovery
@@ -194,7 +197,7 @@ description: "Top API resources for 2026, AI-ranked: AsyncAPI, GraphQL and more 
   - [dzone: API Throttling Strategies When Clients Exceed Their Limit](https://dzone.com/articles/api-throttling-strategies)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: API Throttling Strategies When Clients Exceed Their Limit covering APIs in API (dzone.com).
 ## Application Integration
 
-### API Design
+### API Design (1)
 
 #### API Lifecycle
 
@@ -360,7 +363,7 @@ description: "Top API resources for 2026, AI-ranked: AsyncAPI, GraphQL and more 
   - [==blog.devgenius.io: REST APIs with Python 🌟==](https://blog.devgenius.io/rest-apis-with-python-f330c7ffc6ab?gi=a705bdfc1aff) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for blog.devgenius.io: REST APIs with Python 🌟 covering Python REST APIs with flask in API (blog.devgenius.io).
 ## Quality Assurance
 
-### API Design (1)
+### API Design (2)
 
 #### Network Debugging
 
@@ -393,7 +396,7 @@ description: "Top API resources for 2026, AI-ranked: AsyncAPI, GraphQL and more 
   - **(2018)** [Creando un API REST en Java (parte 1)](https://www.oscarblancarteblog.com/2018/06/25/creando-un-api-rest-en-java-parte-1) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A fundamental Spanish-language walkthrough on implementing RESTful endpoints using Java JAX-RS or Spring Boot. Details the structural setup, HTTP method mapping, and architectural guidelines for request-response serialization.
 ## Software Engineering
 
-### API Design (2)
+### API Design (3)
 
 #### Industry Surveys
 

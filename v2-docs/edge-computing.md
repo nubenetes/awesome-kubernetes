@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Edge Computing"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 15
-fresh_2025_2026_count: 8
+resource_count: 19
+fresh_2025_2026_count: 12
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/edge-computing.md"
@@ -78,6 +78,12 @@ Ultimately, an enterprise edge architecture is not merely distributed hardware�
 ### Embedded Systems
 
   - **(2026)** [**Run AI Models for Edge Application Development with Just a Few Commands**](https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-PLATFORM]</span> <span class='md-tag md-tag--primary'>[EDGE-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[TENSORRT]</span> — This NVIDIA engineering guide accelerates edge AI prototyping by utilizing TensorRT Edge-LLM on high-memory platforms like the 64GB Jetson Orin. It reduces the operational friction of compiling and serving quantized models at the edge by abstracting complex GPU memory management and engine building into a few declarative commands. For Cloud-Native platform teams, orchestrating these pre-optimized inference containers via Kubernetes (using the NVIDIA GPU Operator) ensures high-performance, localized agentic AI capabilities, though it inherently couples the architecture to a proprietary hardware and software stack.
+## Edge AI (1)
+
+  - **(2026)** [Choosing QuePaxa, an unusual consensus algorithm](https://blog.cloudflare.com/choosing-quepaxa) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Why Cloudflare Research selected the QuePaxa consensus algorithm over Raft or Paxos to power Meerkat, its experimental global control-plane service.
+  - **(2026)** [Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition](https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical overview of NVIDIA DAQIRI for GPUDirect network packet ingestion, hardware reordering on ConnectX-7 NICs, and sub-5-microsecond real-time instrument inference.
+  - **(2026)** [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Joint NVIDIA and Meta workflow combining Torch-TensorRT 2.15 and ExecuTorch 1.6 to compile and run 3B+ parameter robotics policies on edge Jetson hardware without loading PyTorch at runtime.
+  - **(2026)** [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Full-stack orbital AI infrastructure combining space-qualified Vera Rubin NVL72 (Kyber Galaxy), Jetson onboard compute, and the open GeoNeMo geospatial agent toolkit.
 ## Edge Hardware
 
   - **(2026)** [How Meta Engineered Ultra-Narrow Batteries for AI Glasses](https://engineering.fb.com/2026/06/23/production-engineering/how-meta-built-ultra-narrow-batteries-for-ai-glasses-meta-tech-podcast) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How Meta Engineered Ultra-Narrow Batteries for AI Glasses covering Edge Hardware in Edge Computing (engineering.fb.com).

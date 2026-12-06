@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Site Reliability Engineering (SRE)"
 dimension: "Platform & Site Reliability"
-resource_count: 56
-fresh_2025_2026_count: 9
+resource_count: 59
+fresh_2025_2026_count: 12
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sre.md"
@@ -20,6 +20,8 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 
 ## Standard Reference
 
+  - **(2026)** [A Reboot Is Still a Deployment](https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — SRE analysis explaining why host reboots alter kernel, mount, and concurrency boundaries and therefore require functional work verification rather than simple process uptime checks.
+  - **(2026)** [How OpenAI's Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production engineering breakdown of OpenAI's Codex-powered autonomous system that investigates latency regressions, validates root causes, and verifies post-deploy recovery.
   - **(2026)** [Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned](https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8?source=rss----2615bd06b42e---4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned in the SRE ecosystem (netflixtechblog.com).
   - **(2026)** [The August 17 outage, and the work ahead](https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for The August 17 outage, and the work ahead in the SRE ecosystem (github.blog).
   - [cncf.io: DevOps vs. SRE](https://www.cncf.io/blog/2020/07/17/site-reliability-engineering-sre-101-with-devops-vs-sre)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: DevOps vs. SRE in the SRE ecosystem (cncf.io).
@@ -181,6 +183,9 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 #### Platform Democracy
 
   - **(2023)** [Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform](https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements.
+## Post-mortems
+
+  - **(2026)** [GitHub availability report: October 2026](https://blog.github.com/news-insights/company-news/github-availability-report-october-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Monthly SRE postmortem analyzing eight October 2026 service degradations alongside GitHub's large-scale Kubernetes and MySQL migration metrics into Azure Central US.
 ## Reliability Engineering (1)
 
 ### Cloud Native Paradigms
@@ -239,5 +244,5 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 ---
 💡 **Explore Related:** [DevOps](./devops.md) | [Developer Portals](./developerportals.md) | [Scaffolding](./scaffolding.md)
 
-🔗 **See Also:** [MLOps](./mlops.md) | [FinOps](./finops.md)
+🔗 **See Also:** [MLOps](./mlops.md) | [AWS](./aws.md)
 

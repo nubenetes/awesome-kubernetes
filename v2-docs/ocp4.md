@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "OCP 4"
 dimension: "The Container Stack"
-resource_count: 193
-fresh_2025_2026_count: 25
+resource_count: 194
+fresh_2025_2026_count: 26
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ocp4.md"
@@ -610,6 +610,9 @@ description: "Top OCP 4 resources for 2026, AI-ranked: AWS Account Set Up, Devel
 ## Openshift Hive Cluster-as-a-service. Easily Provision New Paas Environments For Developers
 
   - [blog.openshift.com: openshift hive cluster as a service](https://www.redhat.com/en/blog/openshift-hive-cluster-as-a-service) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.openshift.com: openshift hive cluster as a service covering OpenShift Hive Cluster-as-a-Service. Easily provision new PaaS environments for developers in OCP 4 (redhat.com).
+## Openshift Microshift
+
+  - **(2026)** [OpenShift MicroShift 4.21.44-202612010846.p0](https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Maintenance and security release of MicroShift 4.21 (RHSA-2026:104055) delivering edge-optimized OpenShift 4.21 for RHEL 9 across x86_64 and aarch64.
 ## Operations
 
 ### Benchmarking

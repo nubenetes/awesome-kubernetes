@@ -918,5 +918,5 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [Kubernetes](./kubernetes.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Kubernetes Tools](./kubernetes-tools.md)
 

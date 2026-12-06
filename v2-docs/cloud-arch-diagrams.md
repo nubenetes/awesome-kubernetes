@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloud Architecture Diagram Tools"
 dimension: "Architectural Foundations"
-resource_count: 45
-fresh_2025_2026_count: 21
+resource_count: 46
+fresh_2025_2026_count: 22
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-arch-diagrams.md"
@@ -18,6 +18,9 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
 !!! info "Architectural Context"
     Detailed reference for Cloud Architecture Diagram Tools in the context of Architectural Foundations.
 
+## AI Diagramming Tools
+
+  - **(2026)** [drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams](https://github.com/Agents365-ai/drawio-skill) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams.
 ## Architecture and Design
 
 ### Diagrams-as-code

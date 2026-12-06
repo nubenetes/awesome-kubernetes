@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "WSL: Linux Dev Environment on Windows"
 dimension: "Developer Ecosystem"
-resource_count: 18
-fresh_2025_2026_count: 5
+resource_count: 19
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/linux-dev-env.md"
@@ -18,6 +18,9 @@ description: "Top Linux Dev Environment resources for 2026, AI-ranked: ASDF, Win
 !!! info "Architectural Context"
     Detailed reference for WSL: Linux Dev Environment on Windows in the context of Developer Ecosystem.
 
+## Alternatives To WSL On Windows
+
+  - **(2026)** [Red Hat Satellite 6.20 limited availability is here for accepted program participants](https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduces the Limited Availability release of Red Hat Satellite 6.20 featuring Podman Quadlet containerization on RHEL 10 and ML-DSA post-quantum cryptography supply chain support.
 ## Developer Experience
 
 ### Package Management
@@ -56,7 +59,7 @@ description: "Top Linux Dev Environment resources for 2026, AI-ranked: ASDF, Win
   - **(2020)** [Microsoft Makes it Easier to Install WSL on Windows 10 🌟](https://www.omgubuntu.co.uk/2020/06/microsoft-wsl-install-command)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An overview of Microsoft's streamlined WSL installation process, highlighting the creation of the unified `wsl --install` command. This enhancement automates feature enablement and default distribution retrieval, lowering the onboarding barrier for DevOps engineers. This simplification is highly beneficial for enterprise-wide developer environment standardization.
 ## Linux Dev Env
 
-### Alternatives To WSL On Windows
+### Alternatives To WSL On Windows (1)
 
   - **(2026)** [Modernizing the Meta Ads Service With an Open-Source Kernel Scheduler](https://engineering.fb.com/2026/07/13/ml-applications/modernizing-the-meta-ads-service-with-an-open-source-kernel-scheduler) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An in-depth look at how Meta modernized its ad-serving infrastructure by integrating an open-source, extensible Linux kernel scheduler.
 ### General Reference
@@ -82,5 +85,5 @@ description: "Top Linux Dev Environment resources for 2026, AI-ranked: ASDF, Win
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
 

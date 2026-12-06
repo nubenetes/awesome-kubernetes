@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Client Libraries for Kubernetes"
 dimension: "The Container Stack"
-resource_count: 35
-fresh_2025_2026_count: 11
+resource_count: 36
+fresh_2025_2026_count: 12
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-client-libraries.md"
@@ -122,6 +122,9 @@ description: "Top Kubernetes Client Libraries resources for 2026, AI-ranked: cdk
 ## Java Clients For Kubernetes
 
   - [==itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟==](https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟 covering Java Clients for Kubernetes in Kubernetes Client Libraries (itnext.io).
+## Java Operator SDK
+
+  - **(2026)** [Talos pkg/machinery v1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1.
 ## Kubernetes Development
 
 ### Code Generation

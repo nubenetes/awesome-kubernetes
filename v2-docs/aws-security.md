@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS Security"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 87
-fresh_2025_2026_count: 17
+resource_count: 89
+fresh_2025_2026_count: 19
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-security.md"
@@ -20,6 +20,8 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 
 ## AI Security
 
+  - **(2026)** [AWS is making a higher standard of security possible](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Expands AWS Continuum autonomous security across supply chain, threats, and agents, launches AWS Assurance for continuous compliance, and adds AWS WAF AI Security rules for MCP and A2A protocols.
+  - **(2026)** [Daybreak Red is now available in AWS GovCloud (US-East)](https://openai.com/index/daybreak-red-aws-govcloud) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — OpenAI deploys Daybreak Red (GPT-5.6 Cyber) on Amazon Bedrock in AWS GovCloud (US-East) for authorized federal and regulated vulnerability research and exploit validation.
   - **(2026)** [Daybreak models are now available on AWS](https://openai.com/index/daybreak-models-are-now-available-on-aws) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Daybreak models are now available on AWS covering AI Security in AWS Security (openai.com).
 ## AWS
 
@@ -251,5 +253,5 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [DevSecOps](./devsecops.md) | [Demos](./demos.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

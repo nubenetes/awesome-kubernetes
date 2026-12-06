@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Public Cloud Provider. Amazon Web Services"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 373
-fresh_2025_2026_count: 149
+resource_count: 396
+fresh_2025_2026_count: 172
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md"
@@ -103,8 +103,12 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 ## AWS Codedeploy
 
   - [AWS CodeDeploy: Deploying from a Development Account to a Production Account](https://aws.amazon.com/blogs/devops/aws-codedeploy-deploying-from-a-development-account-to-a-production-account)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS CodeDeploy: Deploying from a Development Account to a Production Account covering AWS CodeDeploy in AWS (aws.amazon.com).
+## AWS Data And AI Agents
+
+  - **(2026)** [AWS helps agents do more with your data](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — AWS re:Invent 2026 launch introducing AWS Context enterprise context graphs, Aurora PostgreSQL branching/data groups, zero-ETL S3 Tables Iceberg replication, and Athena powered by DuckDB.
 ## AWS Data Lake
 
+  - **(2026)** [Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg](https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — API-driven managed migration (`s3tables:StartTableMigration`) converting AWS Glue Parquet Hive tables into Apache Iceberg tables in Amazon S3 Tables with zero ETL pipelines or provisioned compute.
   - **(2026)** [Amazon Aurora PostgreSQL now supports direct querying of Apache Iceberg and Parquet data in your data lake](https://aws.amazon.com/blogs/aws/amazon-aurora-postgresql-now-supports-direct-querying-of-apache-iceberg-and-parquet-data-in-your-data-lake) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon Aurora PostgreSQL now supports direct querying of Apache Iceberg and Parquet data in your data lake covering AWS Data Lake in AWS (aws.amazon.com).
   - [Building a Data Lake on AWS](https://aws.amazon.com/solutions/guidance/data-lakes-on-aws) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Building a Data Lake on AWS covering AWS Data Lake in AWS (aws.amazon.com).
 ## AWS Data Mesh And Batch Data Processing
@@ -116,6 +120,9 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 ## AWS Developer Blog
 
   - [Create an API Using the Swagger Specification and the API Gateway Extensions](https://docs.aws.amazon.com/apigateway/latest/developerguide) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Create an API Using the Swagger Specification and the API Gateway Extensions covering AWS Developer Blog in AWS (docs.aws.amazon.com).
+## AWS Developer Tools
+
+  - **(2026)** [AWS builds new paths from idea to app for developers](https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Recaps 2026 AWS developer and coding-agent launches including AWS Amplify Gen 3, shared Kiro Crew for Teams, Strands harness & Strands Box, AWS Emulator, and Lambda Web Functions.
 ## AWS EC2 Container Registry ECR Docker
 
   - [Amazon EC2 Container Registry Documentation](https://docs.aws.amazon.com/es_es/AmazonECR/latest/userguide) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon EC2 Container Registry Documentation covering AWS EC2 Container Registry ECR Docker in AWS (docs.aws.amazon.com).
@@ -153,6 +160,9 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
   - **(2026)** [Core Dump Epidemiology: Fixing an 18-Year-Old Bug](https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — OpenAI engineers utilize large-scale stack-trace signatures to isolate a silent hardware error and an 18-year-old GNU libunwind race condition.
   - **(2026)** [OpenAI and Broadcom Unveil LLM-Optimized Inference Chip](https://openai.com/index/openai-broadcom-jalapeno-inference-chip) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — OpenAI and Broadcom debut Jalapeño, a custom Intelligence Processor ASIC built specifically for LLM inference workloads.
+## Amazon Athena
+
+  - **(2026)** [AWS integra DuckDB en Athena para acelerar hasta el doble las consultas de datos para IA](https://www.datacentermarket.es/inteligencia-artificial/aws-integra-duckdb-en-athena-para-acelerar-hasta-el-doble-las-consultas-de-datos-para-ia) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — AWS presenta Amazon Athena impulsado por DuckDB en versión preview para cargas de trabajo agénticas, logrando consultas hasta 2 veces más rápidas y un 50% más económicas en conjuntos de datos de más de 100 GB, junto a DuckDB Scales, soporte para Apache Arrow/ADBC, Iceberg v3 y futura integración en EMR y Redshift.
 ## Amazon Dynamodb
 
   - **(2026)** [Amazon DynamoDB now supports real-time vector search at any scale](https://aws.amazon.com/blogs/aws/amazon-dynamodb-now-supports-real-time-vector-search-at-any-scale) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon DynamoDB now supports real-time vector search at any scale covering Amazon DynamoDB in AWS (aws.amazon.com).
@@ -196,6 +206,12 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
   - [aws.plainenglish.io](https://aws.plainenglish.io/?gi=30861b9c7fb9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io covering Blogs in AWS (aws.plainenglish.io).
   - [AWStip.com](https://awstip.com/?gi=84ab3bb4f49a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWStip.com covering Blogs in AWS (awstip.com).
+## CICD
+
+  - **(2026)** [Test your applications against AWS locally with AWS Emulator](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Launches AWS Emulator, a free CC0-1.0 open-source local AWS API emulator written in Rust from official SDK API models for offline CI/CD and coding-agent test loops.
+## Clickhouse
+
+  - **(2026)** [How Reflect Energy scaled real-time analytics with ClickHouse®](https://www.scaleway.com/en/blog/how-reflect-energy-went-from-seconds-to-milliseconds-with-scaleway-data-warehouse-for-clickhouser) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Production case study on migrating multi-billion-row energy time-series aggregations from PostgreSQL to Scaleway Data Warehouse for ClickHouse®.
 ## Cloud Architecture
 
 ### AWS
@@ -725,7 +741,7 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
   - **(2025)** [==github.com/infrahouse/infrahouse-toolkit==](https://github.com/infrahouse/infrahouse-toolkit) <span class='md-tag md-tag--info'>⭐ 75</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-2a1af8c8" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 4 L 10 3 L 20 8 L 30 2 L 40 8 L 50 11" fill="none" stroke="url(#spark-grad-2a1af8c8)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="11" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The Infrahouse Toolkit provides operational automation helpers specifically engineered to simplify AWS infrastructure deployment pipelines. It streamlines actions such as dynamic DNS configurations, instance lifecycle hooks, and local environment bootstrapping. Useful for platform teams standardizing custom deployment policies.
   - **(2024)** [github.com/Levi-Michael/boto3-ec2-s3-management: A python tools base on' AWS boto3 for manage ec2 and s3 buckets](https://github.com/Levi-Michael/boto3-ec2-s3-management) <span class='md-tag md-tag--info'>⭐ 2</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-80350a54" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 5 L 10 12 L 20 3 L 30 4 L 40 13 L 50 6" fill="none" stroke="url(#spark-grad-80350a54)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="6" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight Python-based tool leveraging Boto3 to programmatically manage EC2 instances and S3 bucket lifecycles. It provides system administrators with an alternative to the heavy AWS Management Console for quick resource termination, tag filtering, and volume audits. Its clean syntax serves as an educational base for custom infrastructure engineering scripts.
-#### CICD
+#### CICD (1)
 
   - **(2025)** [==saml-to/assume-aws-role-action==](https://github.com/saml-to/assume-aws-role-action) <span class='md-tag md-tag--info'>⭐ 182</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-0db452d5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 6 L 20 9 L 30 12 L 40 11 L 50 9" fill="none" stroke="url(#spark-grad-0db452d5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="9" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A dedicated GitHub Action designed to securely assume AWS IAM roles using OpenID Connect (OIDC) federation, eliminating the need to store long-lived static AWS credentials inside GitHub secrets. It dynamically exchanges short-lived JWT tokens to gain secure role access. This standard is strongly recommended in modern dev-sec-ops architectures to enforce the principle of least privilege.
   - **(2026)** [Amazon CodeCatalyst](https://codecatalyst.aws/explore)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon CodeCatalyst is an enterprise-grade cloud development service that streamlines software delivery on AWS. It integrates team collaboration, CI/CD, issue tracking, and cloud development environments (CDEs) under a unified SaaS framework. Crucial for software engineering directors establishing rapid, compliant application delivery loops.
@@ -834,7 +850,7 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
   - **(2006)** [status.aws.amazon.com: Service Health Dashboard](https://health.aws.amazon.com/health/status)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — AWS’s central status console reporting operational health of active regions and services, allowing platform engineers to quickly cross-examine deployment anomalies with provider incidents.
 ## Cloud-native Provisioning
 
-### CICD (1)
+### CICD (2)
 
 #### AWS Codedeploy (1)
 
@@ -893,6 +909,9 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 ## Data Engineering  Data Lakehouse  Unified SQL Query Interfaces
 
   - **(2026)** [**How we built Cloudflare's data platform and an AI agent on top of it**](https://blog.cloudflare.com/our-unified-data-platform) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Cloudflare addresses corporate data sprawl by engineering Town Lake, a centralized data platform that unifies access to disparate ClickHouse clusters, Kafka streams, R2 buckets, and PostgreSQL instances. On top of this single SQL interface, they implemented Skipper, an LLM-powered natural language database agent that allows teams to perform complex, auditable ad-hoc queries. This architecture significantly improves developer productivity, reduces cross-organizational data silos, and avoids the cost of querying raw sampled data logs.
+## Datasette
+
+  - **(2026)** [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical walkthrough of running the full server-side Datasette Python web app inside the browser via WebAssembly, Pyodide, and a Service Worker architecture.
 ## Distributed Systems
 
 ### Data Storage
@@ -900,6 +919,9 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 #### Tiered Timeseries Architecture
 
   - **(2026)** [**TimeSeries Tiered Storage Journey: Kafka/Flink streams to Native Cassandra cold reads**](https://netflixtechblog.com/timeseries-tiered-storage-journey-kafka-flink-streams-to-native-cassandra-cold-reads-e59d597c9d60?source=rss----2615bd06b42e---4) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CASSANDRA]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FLINK]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[KAFKA]</span> <span class='md-tag md-tag--primary'>[STREAMING]</span> <span class='md-tag md-tag--primary'>[TIME-SERIES]</span> — This architectural deep-dive details Netflix's evolution of its TimeSeries Abstraction platform, transitioning toward a tiered storage model to handle massive data scales efficiently. The implementation leverages Apache Kafka and Flink for low-latency, high-throughput stream processing, while intelligently offloading cold data reads to native Apache Cassandra. It serves as a definitive enterprise reference for designing cost-effective, hybrid streaming and batch storage systems.
+## Duckdb
+
+  - **(2026)** [Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Hands-on guide to installing and running the open-source Sirius DuckDB 2.0 core extension for transparent GPU-accelerated SQL analytics.
 ## Ecosystem (1)
 
 ### Github
@@ -961,8 +983,16 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 #### Forums
 
   - **(2023)** [AWS Forums](https://repost.aws) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy discussion forum resource for AWS developers troubleshooting infrastructure configurations and billing queries. Note: The platform has largely migrated to AWS Re:Post for community support.
+## Google Data Cloud
+
+  - **(2026)** [What's new with Google Data Cloud](https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Comprehensive Google Data Cloud release roundup featuring BigQuery SQL-native RAG, Apache Iceberg FGAC, AlloyDB BM25 hybrid search, and ADK/LangGraph agent observability.
 ## Graph Databases
 
+  - **(2026)** [A Walkthrough of Neo4j Virtual Graph on Amazon S3 Tables](https://neo4j.com/blog/auradb/a-walkthrough-of-neo4j-virtual-graph-on-amazon-s3-tables) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Detailed technical walkthrough of querying Apache Iceberg tables in Amazon S3 Tables via zero-ETL Neo4j Virtual Graph deterministic Cypher-to-SQL translation.
+  - **(2026)** [Catching Account Takeovers Mid-Attack with FastPath](https://neo4j.com/blog/graph-data-science/catching-account-takeovers-mid-attack-with-fastpath) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hands-on technical walkthrough using Neo4j Aura Graph Analytics' FastPath temporal node embeddings to detect multi-step account takeovers in real time.
+  - **(2026)** [Euler meets Codd](https://neo4j.com/blog/developer/euler-meets-codd) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical walkthrough of querying relational tables in Databricks, Snowflake, and BigQuery using Cypher/GQL via Neo4j Virtual Graph, with a fraud-detection example.
+  - **(2026)** [Keeping your databases up to date: From upstream release to you](https://blog.ovhcloud.com/en/posts/managed-database-image-updates) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Engineering deep-dive into OVHcloud's 'Emile' automated factory for building, rehearsing, and promoting immutable managed database container images.
+  - **(2026)** [Neo4j Virtual Graph is now generally available](https://neo4j.com/blog/news/neo4j-virtual-graph-is-now-generally-available) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — General availability announcement for Neo4j Virtual Graph on Aura across AWS, Azure, and GCP, enabling zero-ETL Cypher/GQL queries over cloud data warehouses.
   - **(2026)** [Supabase](https://github.com/supabase/supabase) <span class='md-tag md-tag--info'>⭐ 114445</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-846afa38" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 13 L 20 9 L 30 12 L 40 5 L 50 5" fill="none" stroke="url(#spark-grad-846afa38)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for Supabase covering Graph Databases in AWS (github.com).
   - **(2026)** [How and Why Netflix Built a Real-Time Distributed Graph: Part 3 — Querying the graph with gRPC execution API](https://netflixtechblog.com/how-and-why-netflix-built-a-real-time-distributed-graph-part-3-querying-the-graph-with-grpc-0f3468349607?source=rss----2615bd06b42e---4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How and Why Netflix Built a Real-Time Distributed Graph: Part 3 — Querying the graph with gRPC execution API covering Graph Databases in AWS (netflixtechblog.com).
   - **(2026)** [ZGateway: Learnings from Putting a Proxy in Front of ZippyDB](https://engineering.fb.com/2026/09/03/core-infra/zgateway-proxy-zippydb-meta) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for ZGateway: Learnings from Putting a Proxy in Front of ZippyDB covering Graph Databases in AWS (engineering.fb.com).
@@ -996,7 +1026,7 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 #### AWS Templates
 
   - **(2024)** [AWS Samples (Boilerplates)](https://nubenetes.com/demos/#aws-samples-boilerplates) <span class='md-tag md-tag--warning'>[MULTI-LANGUAGE CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A consolidated hub of official and community AWS deployment samples. Houses structured patterns and CloudFormation/Terraform codebases to fast-track prototype development in compliance with AWS architecture standards.
-### CICD (2)
+### CICD (3)
 
 #### Self-hosted Runners
 
@@ -1037,6 +1067,7 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
   - **(2023)** [Let’s Architect! Architecting microservices with containers](https://aws.amazon.com/blogs/architecture/lets-architect-architecting-microservices-with-containers)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A foundational guide for decoupling large legacy applications. Explores container hosting options on ECS and EKS, microservice discovery patterns, and inter-service security standards.
 ## Metrics
 
+  - **(2026)** [VictoriaMetrics v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Feature release adding selective stream aggregation hot-reloads, CPU throttling metrics, vmagent persistent queue path controls, and resumable vmctl migrations.
   - [logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io](https://logz.io/blog/aws-lambda-metrics-monitoring-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io covering Metrics in AWS (logz.io).
   - [logz.io: What are AWS EC2 Instances? A Tutorial for EC2 Metrics Shipping' with Logz.io](https://logz.io/blog/aws-ec2-metrics)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: What are AWS EC2 Instances? A Tutorial for EC2 Metrics Shipping' with Logz.io covering Metrics in AWS (logz.io).
 ## Multi-cluster and Edge
@@ -1103,6 +1134,17 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 #### Grafana
 
   - **(2024)** [Amazon Managed Service for Grafana](https://aws.amazon.com/grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Managed visualization console offering direct enterprise integrations with SSO and IAM setups. Allows telemetry aggregation from diverse cloud datasources (S3, Prometheus, CloudWatch, Opensearch) under unified dynamic views.
+## Observability Dashboards
+
+  - **(2026)** [Connecting Energy Use to Scientific Output with Science per Joule](https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Methodology and NVIDIA DCGM telemetry analysis measuring domain-specific scientific work per joule across HGX H100 and GB200 NVL72 clusters.
+  - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Security and maintenance patch release for the CNCF Perses open-source observability dashboard platform, enforcing link URL scheme allowlists and updating Go 1.27.3 and OpenTelemetry dependencies.
+## Opentelemetry
+
+  - **(2026)** [Announcing the OpenTelemetry JavaScript SDK 3.0](https://opentelemetry.io/blog/2026/otel-js-sdk-3-0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Release overview of OpenTelemetry JS SDK 3.0 and API 1.10.0 featuring stable Logs, Node.js >=22.15.0 support, dual ESM/CJS exports, and OTEP 4485 complex attributes.
+  - **(2026)** [Deprecating the Collector Batch Processor](https://opentelemetry.io/blog/2026/collector-batching-migration) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural migration guide detailing the deprecation of the OpenTelemetry Collector batch processor in favor of exporter-level sending_queue batching and the queue_batch processor.
+  - **(2026)** [Keycloak's observability journey: a guide for project maintainers](https://opentelemetry.io/blog/2026/devex-keycloak) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — DevEx SIG case study examining how Keycloak maintainers integrated native, batteries-included OpenTelemetry tracing and telemetry into a CNCF IAM platform.
+  - **(2026)** [Only include resource detectors you need by building your own Collector](https://opentelemetry.io/blog/2026/collector-with-less-dependencies) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Guide to minimizing OpenTelemetry Collector binary size, Go module dependencies, and CVE attack surface via ocb v0.163.1+ resource detector filtering.
+  - **(2026)** [When Missing Telemetry Is the Signal](https://opentelemetry.io/blog/2026/when-missing-telemetry-is-the-signal) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural patterns for detecting silent telemetry pipeline failures versus genuine low-traffic intervals using synthetic probes and cross-stage OpenTelemetry metric reconciliation.
 ## Operations (2)
 
 ### Local Environment Setup
@@ -1151,6 +1193,9 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
   - **(2026)** [Introducing Radar Researcher: An AI tool for exploring Internet data in plain language](https://blog.cloudflare.com/introducing-radar-researcher) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Introducing Radar Researcher: An AI tool for exploring Internet data in plain language covering Service Topology and Dependency Mapping in AWS (blog.cloudflare.com).
   - **(2026)** [Is your domain using post-quantum encryption? Now you can see for yourself](https://blog.cloudflare.com/post-quantum-visibility) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Is your domain using post-quantum encryption? Now you can see for yourself covering Service Topology and Dependency Mapping in AWS (blog.cloudflare.com).
+## Sqlite
+
+  - **(2026)** [sqlite3_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical overview of SQLite's sqlite3_rsync utility for live, space-efficient incremental database replication and snapshots over SSH.
 ## Testing and Chaos
 
 ### Chaos Engineering

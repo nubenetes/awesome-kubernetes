@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Operators and Controllers"
 dimension: "The Container Stack"
-resource_count: 132
-fresh_2025_2026_count: 62
+resource_count: 138
+fresh_2025_2026_count: 68
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md"
@@ -18,13 +18,6 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Operators and Controllers in the context of The Container Stack.
 
-## AI Infrastructure
-
-### Hardware Orchestration
-
-#### NVIDIA Operators
-
-  - **(2025)** [NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator) <span class='md-tag md-tag--info'>⭐ 2739</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-6c3bb734" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 12 L 10 6 L 20 4 L 30 8 L 40 4 L 50 5" fill="none" stroke="url(#spark-grad-6c3bb734)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Curator Insight: Kubernetes operator designed to automate the management of NVIDIA software components on nodes. Live Grounding: Provisions GPU drivers, container runtimes, device plug-ins, and monitoring tools automatically, ensuring consistent access to hardware acceleration.
 ## Application Delivery
 
 ### Continuous Deployment
@@ -103,6 +96,9 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 #### Tool Comparison
 
   - **(2021)** [openshift.com: Build Your Kubernetes Operator With the Right Tool 🌟](https://www.redhat.com/en/blog/build-your-kubernetes-operator-with-the-right-tool)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comparative guide highlighting the tradeoffs between different operator developer tools like Helm, Ansible, and Go. It establishes a maturity model to help teams choose tools based on their application's lifecycle complexity. Essential reference for migration strategies from simple manifest templates to active state-reconciliation loops.
+## Cloudnativepg
+
+  - **(2026)** [CloudNativePG v1.31.0-rc2](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Second release candidate for CloudNativePG 1.31 introducing ECDSA P-384 default cluster certificates, 5-second liveness probe termination grace periods, and stricter synchronous failover quorum checks.
 ## Data and AI
 
 ### Batch Scheduling
@@ -310,6 +306,12 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 #### Gitops (1)
 
   - **(2024)** [==github.com/flux-iac/tofu-controller==](https://github.com/flux-iac/tofu-controller) <span class='md-tag md-tag--info'>⭐ 1720</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-616acf68" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 9 L 10 6 L 20 9 L 30 7 L 40 6 L 50 5" fill="none" stroke="url(#spark-grad-616acf68)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The successor to the TF-controller, this project provides a Kubernetes custom controller designed to reconcile OpenTofu and Terraform resources natively using GitOps principles. Live Grounding indicates that in 2026, the Tofu-Controller is highly valued across enterprise systems, allowing teams to seamlessly declare infrastructure dependencies directly in Git alongside their Kubernetes applications.
+## KAI Scheduler
+
+  - **(2026)** [KAI Scheduler v0.14.13](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Maintenance release of the CNCF Sandbox Kubernetes-native GPU scheduler enabling gang scheduling, topology-aware placement, and fractional GPU sharing for AI workloads.
+## Kuadrant Operator
+
+  - **(2026)** [Kuadrant/kuadrant-operator v1.6.1-rc4](https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc4) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Release candidate rc4 for Kuadrant Operator v1.6.1, managing Kubernetes Gateway API policy controllers across single and multi-cluster environments.
 ## Kubernetes (1)
 
 ### Troubleshooting
@@ -342,6 +344,9 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 ### Writing Kubernetes Operators And Controllers
 
   - [itnext.io: Testing the Operator SDK and making a prefetch mechanism for Kubernetes](https://itnext.io/testing-the-operator-sdk-and-making-a-prefetch-mechanism-for-kubernetes-7508577efdd7?gi=2a2cd854cb68) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Testing the Operator SDK and making a prefetch mechanism for Kubernetes covering Writing Kubernetes Operators and Controllers in Kubernetes Operators Controllers (itnext.io).
+## Leaderworkerset
+
+  - **(2026)** [Kubernetes LeaderWorkerSet & DisaggregatedSet v1.1.0](https://github.com/kubernetes-sigs/lws/releases/tag/v1.1.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kubernetes SIG Apps API and controller managing tightly coupled multi-host pod groups and disaggregated prefill/decode roles for large-scale distributed AI inference.
 ## Media
 
 ### Streaming
@@ -351,6 +356,13 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 ##### Operators (16)
 
   - **(2023)** [==gst-pipeline-operator: A Kubernetes operator for running audio/video processing' pipelines==](https://github.com/tinyzimmer/gst-pipeline-operator) <span class='md-tag md-tag--info'>⭐ 24</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-1f15f54a" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 7 L 20 6 L 30 9 L 40 10 L 50 7" fill="none" stroke="url(#spark-grad-1f15f54a)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="7" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly specialized operator configured to execute GStreamer audio/video pipelines inside clusters, scaling media ingestion, processing topologies, and delivery channels dynamically.
+## NVIDIA GPU Operator
+
+  - **(2026)** [Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One](https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Deep dive into NVIDIA AI Cluster Runtime (AICR) recipes for configuring, bundling, and validating Kubernetes GPU Operator and DRA stacks on Vera Rubin NVL72 clusters.
+  - **(2026)** [NVIDIA GPU Operator v26.7.3](https://github.com/NVIDIA/gpu-operator/releases/tag/v26.7.3) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Signed, FedRAMP High Gov-Ready patch release of NVIDIA's Kubernetes operator for automating GPU drivers, Container Toolkit, device plugins, MIG, and DCGM monitoring.
+## NVIDIA Workload Map
+
+  - **(2026)** [Support New AI Frameworks Faster Using NVIDIA Workload Map](https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Overview of NVIDIA Workload Map (formerly Karta), an Apache 2.0 Kubernetes CRD and Go library standardizing structural parsing across 13+ distributed AI workload frameworks.
 ## Networking (1)
 
 ### DNS
@@ -680,5 +692,5 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [DevOps](./devops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

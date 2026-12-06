@@ -285,5 +285,5 @@ description: "Top Kubernetes Storage resources for 2026, AI-ranked: Kadalu, Long
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [MLOps](./mlops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Kubernetes Security](./kubernetes-security.md)
 

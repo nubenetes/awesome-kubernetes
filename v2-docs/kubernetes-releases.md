@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Releases"
 dimension: "The Container Stack"
-resource_count: 69
-fresh_2025_2026_count: 12
+resource_count: 71
+fresh_2025_2026_count: 14
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-releases.md"
@@ -48,6 +48,9 @@ description: "Top Kubernetes Releases resources for 2026, AI-ranked: Announcing 
 #### Scheduling
 
   - **(2026)** [**Kubernetes v1.37: Advancing Workload-Aware Scheduling**](https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[DRA]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SCHEDULING]</span> — The release of Kubernetes v1.37 marks a definitive architectural shift from pod-centric placement to holistic workload-aware scheduling, specifically targeting the complexities of distributed AI/ML training and batch processing. Live web grounding confirms that foundational primitives—such as Dynamic Resource Allocation (DRA) Extended Resources, `PodGroup`, and the new `CompositePodGroup` API—have matured, enabling hierarchical gang scheduling and native GPU topology constraints directly within the upstream scheduler. While this native integration reduces the need for external batch schedulers like Volcano, it introduces a transition cost, requiring platform teams to adopt new workload APIs and update legacy deployment patterns. Ultimately, by natively combining HPA scale-to-zero capabilities with advanced DRA device taints, v1.37 establishes a highly efficient, enterprise-stable control plane for modern agentic and LLM inference workloads.
+## Etcd Releases
+
+  - **(2026)** [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kubernetes v1.38 Release Team preview detailing breaking removals, CRI cgroup driver discovery, mandatory WebSockets, and key KEP graduations.
 ## Kubernetes (1)
 
 ### Control Plane Architecture
@@ -249,6 +252,9 @@ description: "Top Kubernetes Releases resources for 2026, AI-ranked: Announcing 
 #### Volume Mounts
 
   - **(2022)** [kubernetes.io: Kubernetes 1.26: Support for Passing Pod fsGroup to CSI Drivers At Mount Time](https://kubernetes.io/blog/2022/12/23/kubernetes-12-06-fsgroup-on-mount) <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details the Kubernetes 1.26 enhancement enabling Pod fsGroup parameters to be passed directly to CSI drivers during volume mounting operations. By delegating directory permissions and ownership shifts to the underlying storage provider rather than executing local chown recursions, this update dramatically speeds up pod boot times on massive datasets. This optimization represents a major advancement in storage management efficiency.
+## Kubevirt Releases
+
+  - **(2026)** [KubeVirt v1.10.0 Release Changelog](https://kubevirt.io//2026/changelog-v1.10.0.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Official release notes for KubeVirt v1.10.0 featuring Beta promotion of IncrementalBackup, UtilityVolumes, and NetworkDevicesWithDRA, external VM snapshots, and rolling-upgrade fixes.
 ## Managed Kubernetes
 
 ### AWS EKS

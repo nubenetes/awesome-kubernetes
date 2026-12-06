@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Docker"
 dimension: "The Container Stack"
-resource_count: 179
-fresh_2025_2026_count: 53
+resource_count: 180
+fresh_2025_2026_count: 54
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md"
@@ -383,6 +383,7 @@ description: "Top Docker resources for 2026, AI-ranked: Awesome Compose, buildah
   - [docker.com: Docker Compose for Amazon ECS Now Available](https://www.docker.com/blog/docker-compose-for-amazon-ecs-now-available)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: Docker Compose for Amazon ECS Now Available covering Docker Compose in Docker (docker.com).
 ## Docker Security (1)
 
+  - **(2026)** [Building Guarded Entrypoint for Chainguard Containers](https://www.chainguard.dev/unchained/building-guarded-entrypoint-for-chainguard-containers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Chainguard introduces Guarded Entrypoint for Custom Assembly, enabling declarative container startup secret injection, preflight checks, and Java truststore setup without derived Dockerfiles.
   - [infosecwriteups.com: Attacking and securing Docker containers](https://infosecwriteups.com/attacking-and-securing-docker-containers-cc8c80f05b5b?gi=4977f2479f36) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for infosecwriteups.com: Attacking and securing Docker containers covering Docker Security in Docker (infosecwriteups.com).
   - [Docker Hardened Images for Every Developer](https://www.docker.com/blog/docker-hardened-images-for-every-developer)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Docker Hardened Images for Every Developer covering Docker Security in Docker (docker.com).
 ## How To Build A Smaller Docker Image And Write Dockerfiles Efficiently

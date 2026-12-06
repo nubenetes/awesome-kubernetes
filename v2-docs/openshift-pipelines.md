@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "OpenShift Pipelines"
 dimension: "Engineering Pipeline"
-resource_count: 41
-fresh_2025_2026_count: 8
+resource_count: 45
+fresh_2025_2026_count: 12
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/openshift-pipelines.md"
@@ -128,6 +128,12 @@ description: "Top OpenShift Pipelines resources for 2026, AI-ranked: JKube, GitH
 #### Security Automation
 
   - **(2022)** [openshift.com: Using OpenShift Pipelines to Automate Red Hat Advanced Cluster Security for Kubernetes](https://www.redhat.com/en/blog/using-openshift-pipelines-to-automate-red-hat-advanced-cluster-security-for-kubernetes) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This architectural resource focuses on integrating container security scans directly into OpenShift Pipelines (Tekton) using Red Hat Advanced Cluster Security (RHACS). It provides continuous security analysis by scanning build environments and deployment configurations, automatically blocking vulnerable code prior to final deployment phases.
+## Slides
+
+  - **(2026)** [Maximizing Cost Efficiency with Red Hat OpenShift Service on AWS (ROSA)](https://www.redhat.com/en/blog/maximizing-cost-efficiency-red-hat-openshift-service-aws) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Five FinOps and infrastructure strategies for reducing ROSA spend using Hosted Control Planes, Red Hat build of Karpenter, AWS Graviton, and OpenShift Virtualization.
+  - **(2026)** [Migrating Virtual Machines to Red Hat OpenShift Service on AWS (ROSA)](https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Architectural guide to migrating legacy VMs onto managed ROSA clusters using Migration Toolkit for Virtualization, virtiofs IAM identity, and BGP networking.
+  - **(2026)** [NVIDIA Spectrum-X Ethernet Support on Red Hat OpenShift 4.22 for AI Factories](https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — GA announcement of single-plane NVIDIA Spectrum-X Ethernet fabric support on Red Hat OpenShift 4.22 via the NVIDIA Network Operator and Spectrum-X CNI.
+  - **(2026)** [Red Hat and Microsoft Expand Enterprise Virtualization on Azure Red Hat OpenShift](https://www.redhat.com/en/about/press-releases/red-hat-deepens-collaboration-microsoft-power-future-enterprise-virtualization) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Joint engineering milestone introducing non-KVM hypervisor support in upstream KubeVirt, Microsoft Direct Virtualization on ARO, Hosted Control Planes GA, and BGP cloud connector.
 ## Software Engineering
 
 ### Build Systems
@@ -139,5 +145,5 @@ description: "Top OpenShift Pipelines resources for 2026, AI-ranked: JKube, GitH
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Argo](./argo.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)
 

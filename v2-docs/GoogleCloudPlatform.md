@@ -408,5 +408,5 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [IBM Cloud](./ibm_cloud.md)
 
-🔗 **See Also:** [Enterprise AI Platforms](./enterprise-ai-platforms.md) | [MLOps](./mlops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Enterprise AI Platforms](./enterprise-ai-platforms.md)
 

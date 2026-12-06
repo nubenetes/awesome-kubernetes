@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Security"
 dimension: "Hardened Infrastructure"
-resource_count: 201
-fresh_2025_2026_count: 26
+resource_count: 208
+fresh_2025_2026_count: 33
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-security.md"
@@ -25,7 +25,12 @@ description: "Top Kubernetes Security resources for 2026, AI-ranked: kube-bench,
   - **(2021)** [goteleport.com: Kubernetes API Access Security Hardening](https://goteleport.com/blog/kubernetes-api-access-security) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Assesses security postures for Kube-API exposure, outlining standard secure practices including zero-trust access, bastions, detailed telemetry streams, and short-lived credentials.
 ## Admission Control
 
+  - **(2026)** [Kyverno v1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation.
+  - **(2026)** [Optimizing Kubernetes Admission Control: Where Kyverno's CEL Admission Cost Actually Goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering deep-dive into profiling Kyverno's CEL-based admission engines and eliminating redundant per-policy object marshaling in Kyverno 1.19.2.
   - [probityai/agent-evidence-admission](https://github.com/probityai/agent-evidence-admission) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for probityai/agent-evidence-admission covering Admission Control in Kubernetes Security (github.com).
+## Bare-metal Kubernetes Security
+
+  - **(2026)** [Security Engineered by Design](https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Architectural breakdown of CoreWeave's hypervisor-free, single-tenant bare-metal security model for Kubernetes and AI workloads.
 ## CKS Certification Study Guides
 
 ### Cluster Lifecycle Security
@@ -116,6 +121,11 @@ description: "Top Kubernetes Security resources for 2026, AI-ranked: kube-bench,
 ### Security Frameworks
 
   - **(2021)** [armosec.io: A Practical Guide to the Different Compliance Kubernetes Security Frameworks and How They Fit Together 🌟🌟](https://www.armosec.io/blog/kubernetes-security-frameworks-and-guidance) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compares CIS Benchmarks, NSA-CISA profiles, and PCI-DSS requirements for Kubernetes workloads, showing how to cross-map validation controls for audit readiness.
+## Container Runtime Security
+
+  - **(2026)** [CRI-O ended support for container-level restore](https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — CRI-O maintainers end support for container-level checkpoint restore across all supported versions due to security-context boundary risks, shifting focus toward Pod-level restore.
+  - **(2026)** [From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno](https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reference GitOps security workflow connecting Falco runtime detections, deterministic noise filters, and a read-only AI agent to generate Kyverno policies via GitLab merge requests.
+  - **(2026)** [Tetragon v1.8: Stateful eBPF Policies, Uprobe Function Replacement & Policy Domains](https://isovalent.com/blog/post/tetragon-v1.8-release?utm_medium=referral&utm_campaign=cilium-blog) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Landmark release of Isovalent/Cilium Tetragon introducing stateful cross-hook policies, command-line argument filtering, in-place uprobe function replacement, and least-privilege agent isolation.
 ## Defense In Depth
 
 ### Cluster Hardening (1)
@@ -184,6 +194,7 @@ description: "Top Kubernetes Security resources for 2026, AI-ranked: kube-bench,
 ## Kubernetes Secrets
 
   - [==faun.pub: Secrets | Kubernetes==](https://faun.pub/secrets-kubernetes-298ea8dd9911?gi=306bc120679c) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for faun.pub: Secrets | Kubernetes covering Kubernetes Secrets in Kubernetes Security (faun.pub).
+  - **(2026)** [Building a secure foundation for AI on Kubernetes with HashiCorp Vault](https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical overview of four Vault 2.2 Kubernetes integrations covering KMS v2 etcd encryption, cert-manager PKI signing, event-driven secret sync, and lightweight clients for AI workloads.
   - [itnext.io: Effective Secrets with Vault and Kubernetes](https://itnext.io/effective-secrets-with-vault-and-kubernetes-9af5f5c04d06?gi=ddbcf25514cf) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Effective Secrets with Vault and Kubernetes covering Kubernetes Secrets in Kubernetes Security (itnext.io).
   - [itnext.io: Vault cluster with auto unseal on Kubernetes](https://itnext.io/vault-cluster-with-auto-unseal-on-kubernetes-8e469f9cdcfd?gi=bd6c25a31d81) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Vault cluster with auto unseal on Kubernetes covering Kubernetes Secrets in Kubernetes Security (itnext.io).
   - [cncf.io: Revealing the secrets of Kubernetes secrets 🌟](https://www.cncf.io/blog/2021/04/22/revealing-the-secrets-of-kubernetes-secrets)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Revealing the secrets of Kubernetes secrets 🌟 covering Kubernetes Secrets in Kubernetes Security (cncf.io).
