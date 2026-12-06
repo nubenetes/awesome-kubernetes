@@ -52,19 +52,6 @@
 
 ## Message Queue in Kubernetes. Event-driven Messaging. Real-Time Data Streaming
 
-<center markdown="1">
-
-[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg)](images/nubenetes_kafka_vs_alternatives_matrix.svg)
-
-</center>
-
-**Choosing Between Kafka and Modern Messaging Alternatives (2026 Decision Summary)**:
-
-- **Durable Distributed Log ([Apache Kafka 4.x](https://kafka.apache.org/documentation/) + [Strimzi](https://strimzi.io/documentation/))**: Best when you need the broadest CDC/stream ecosystem ([Debezium](https://debezium.io/documentation/), [Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/), Lakehouse sinks) plus KRaft, Tiered Storage, and KIP-932 Share Groups.
-- **Zero-JVM Ultra-Low Latency ([Redpanda](https://docs.redpanda.com/current/home/))**: Drop-in C++/Seastar Kafka-API replacement eliminating JVM GC pauses for low p99 latency and single-binary simplicity (mind BSL licensing on enterprise features).
-- **Diskless S3-Native Kafka FinOps ([WarpStream](https://docs.warpstream.com/), [AutoMQ](https://docs.automq.com/))**: Stateless agents writing directly to S3/GCS/Azure Blob to eliminate inter-AZ replication charges at multi-TB/day scale.
-- **Lightweight CNCF, Smart Broker & Multi-Tenant Alternatives**: Pick **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** for tiny-footprint microservices, Edge/IoT, and AI agent messaging; **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** ([Streams](https://www.rabbitmq.com/docs/streams)) for AMQP 1.0 routing, RPC, and work queues; **[Apache Pulsar](https://pulsar.apache.org/docs/)** for strict BookKeeper multi-tenancy; or cloud-managed **[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, and **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)** for zero-ops broker management.
-
 - [Wikipedia: Message Broker](https://en.wikipedia.org/wiki/Message_broker)
 - [Wikipedia: Event-driven messaging](https://en.wikipedia.org/wiki/Event-driven_messaging)
 - [Wikipedia: Streaming Data](https://en.wikipedia.org/wiki/Streaming_data)
@@ -261,18 +248,6 @@ comsysto about their usage of Debezium, touching on many details like outbox pat
 
 ### Apache Kafka
 
-<center markdown="1">
-
-[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg)](images/nubenetes_kafka_4x_kubernetes_architecture.svg)
-
-</center>
-
-**Modern Apache Kafka 4.x on Kubernetes (KRaft, Tiered Storage, Share Groups and Agentic AI Backbone)**:
-
-- **KRaft-Only Consensus & Kubernetes Operations**: [Apache Kafka 4.x](https://kafka.apache.org/documentation/) retires ZooKeeper completely in favor of built-in [KRaft](https://kafka.apache.org/documentation/#kraft) metadata consensus; on Kubernetes, the [Strimzi Operator](https://strimzi.io/documentation/) declaratively manages separated `controller` and `broker` `KafkaNodePool` CRDs, mTLS/OAuth security, and Cruise Control partition rebalancing.
-- **Tiered Object Storage & Queues for Kafka (KIP-932)**: [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage) keeps hot NVMe disks small while offloading historical segments to S3/GCS/Azure Blob, and **Share Groups** unlock point-to-point queue scaling alongside ordered pub/sub consumer groups.
-- **CDC, Stream Processing & Async Agentic AI**: Combine [Debezium CDC](https://debezium.io/documentation/), [Apicurio Schema Registry](https://www.apicur.io/registry/), [CNCF CloudEvents](https://cloudevents.io/), and [Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/) to stream live database changes into Iceberg lakehouses, real-time RAG vector indexes, and asynchronous multi-agent workflows scaled by KEDA lag metrics.
-
 - [Apache Kafka](https://kafka.apache.org)
 - [developers.redhat.com: Using secrets in Kafka Connect configuration](https://developers.redhat.com/blog/2020/02/14/using-secrets-in-apache-kafka-connect-configuration)
 - [developers.redhat.com: Capture database changes with Debezium Apache Kafka connectors](https://developers.redhat.com/blog/2020/04/14/capture-database-changes-with-debezium-apache-kafka-connectors)
@@ -425,6 +400,7 @@ comsysto about their usage of Debezium, touching on many details like outbox pat
 #### Apache Kafka Desktop Clients
 
 - [conduktor.io 🌟](https://www.conduktor.io) Apache Kafka Desktop Client. We created Conduktor, the all-in-one friendly interface to work with the Kafka ecosystem. Develop and manage Apache Kafka with confidence.
+  - **(2026)** [Neo4j Connector for Apache Kafka and Confluent v6](https://neo4j.com/blog/developer/neo4j-connector-for-apache-kafka-and-confluent-v6) 🌟 - Major v6 release of the Neo4j Kafka and Confluent connector introducing a unified CDC event schema, OIDC authentication, native UUIDs, and strict exactly-once guarantees.
 
 ### AWS Kinesis
 
