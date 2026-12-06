@@ -1112,7 +1112,15 @@ The heart of the new Nubenetes is a suite of AI Agents that operate on our `mast
 
 ### 8.3. Multi-Agent Consensus and Debate Protocol
 
-To eliminate individual LLM rating bias, resolve borderline cases, and prevent architectural rating drift, Nubenetes employs a structured multi-agent debate process. This ensures that resources included in the V2 Elite portal meet the high-density requirements of a 2026 Cloud Architect.
+> [!NOTE]
+> **Operational Status (December 2026 FinOps Update): Disabled by default in scheduled crons (`ENABLE_DEBATE=false`) — Opt-in on demand via `ENABLE_DEBATE=true`.**
+>
+> Disabling the debate panel in unattended workflows (`01.1`, `01.2`, and `03.2`) **does not affect pipeline reliability or portal quality**:
+> - **Primary Evaluation Remains Intact**: Both [`src/agentic_curator.py`](src/agentic_curator.py) (`Curator` / `Fast-Pass`) and [`src/v2_optimizer.py`](src/v2_optimizer.py) (`Analyst`) already compute `impact_score`, `stars`, `tags`, and high-density `ai_summary` fields and persist them directly to `data/inventory.yaml`. The debate panel is strictly an optional second-opinion tie-breaker for borderline items; when `ENABLE_DEBATE=false`, workflows log `[BUDGET] Phase 2 Multi-Agent Debate disabled` and continue normally with zero broken steps or tests.
+> - **Empirical Cost-Benefit Audit (December 6, 2026 — Run `47670889931` / PR `#705`)**: During the December 6, 2026 monthly curation run, the debate protocol triggered **197 times**, consuming **`~41%` of total run spend** (multiplying API calls across the 3 expert personas, rebuttal rounds, and synthesis), while yielding **`0 / 197` accepted resources** — a high token and grounding cost for zero practical improvement in final portal curation quality.
+> - **What Is Omitted in Crons vs. Available On-Demand**: Scheduled crons skip only the 3-persona borderline tie-breaker (*Security Architect*, *Cloud Native SRE*, *AI Platform Engineer*) and appending new examples to `resolved_debates` in `src/memory/health_learning.json`. The full implementation in [`src/v2_debate.py`](src/v2_debate.py) remains intact and hardened (tightened borderline band `76–82` and hard cap `GEMINI_MAX_DEBATES_PER_RUN=25`) and can be enabled anytime for manual runs with `ENABLE_DEBATE=true`. See [Section 7.7](#77-december-2026-finops-overhaul-incident-audit-cost-controls-and-active-configuration) for the complete incident audit and before/after EUR cost comparison.
+
+To eliminate individual LLM rating bias, resolve borderline cases, and prevent architectural rating drift when enabled, Nubenetes provides a structured multi-agent debate process. This ensures that resources included in the V2 Elite portal meet the high-density requirements of a 2026 Cloud Architect.
 
 ```mermaid
 graph TD
