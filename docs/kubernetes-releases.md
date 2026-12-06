@@ -90,3 +90,22 @@
 ## etcd Releases
   - **(2026)** [Announcing etcd v3.7.0](https://kubernetes.io/blog/2026/07/08/announcing-etcd-3.7) 🌟 - Official announcement detailing the release of etcd v3.7.0, featuring performance improvements and enhanced operational stability for Kubernetes data stores.
   - **(2026)** [Kubernetes v1.36: Mixed Version Proxy Graduates to Beta](https://kubernetes.io/blog/2026/05/15/kubernetes-1-36-feature-mixed-version-proxy-beta) 🌟 - Overview of the Mixed Version Proxy feature graduating to Beta in Kubernetes 1.36 to secure mixed-version control plane upgrades.
+  - **(2026)** [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek) 🌟 - Official Kubernetes v1.38 Release Team preview detailing breaking removals, CRI cgroup driver discovery, mandatory WebSockets, and key KEP graduations.
+  - **(2026)** [Kubernetes v1.38.0-rc.0 Release Candidate](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0) 🌟 - First release candidate for Kubernetes v1.38 built on Go 1.27.4, featuring CRI-driven cgroup driver discovery, graduated DRA/kuberc APIs, and admission webhook metrics.
+  - **(2026)** [Kubernetes v1.37.3 Patch Release](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3) 🌟 - Production patch release for Kubernetes 1.37 delivering Go 1.26.11 security updates, kubelet user-namespace ID mapping fixes, and scheduler/probe stability patches.
+  - **(2026)** [Kubernetes v1.36.7 Patch Release](https://github.com/kubernetes/kubernetes/releases/tag/v1.36.7) 🌟 - Maintenance patch for Kubernetes 1.36 built with Go 1.26.11, backporting security remediations and critical kubelet, CSI, and scheduler fixes.
+  - **(2026)** [Kubernetes v1.35.11 Patch Release](https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11) 🌟 - Security and bug-fix patch for Kubernetes 1.35 incorporating Go 1.26.11 vulnerability patches and node, CSI, and probe regression fixes.
+  - **(2026)** [Kubernetes v1.38.0-beta.0 Pre-Release](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-beta.0) 🌟 - First beta pre-release of Kubernetes v1.38 introducing signed SLSA build provenance, runtime cgroup driver enforcement, and updated etcd 3.7.3 defaults.
+
+## KubeVirt Releases
+  - **(2026)** [KubeVirt v1.10.0 Release Changelog](https://kubevirt.io//2026/changelog-v1.10.0.html) 🌟 - Official release notes for KubeVirt v1.10.0 featuring Beta promotion of IncrementalBackup, UtilityVolumes, and NetworkDevicesWithDRA, external VM snapshots, and rolling-upgrade fixes.
+
+## Gardener Releases
+  - **(2026)** [Gardener v1.155.2 Release](https://github.com/gardener/gardener/releases/tag/v1.155.2) 🌟 - Gardener v1.155.2 patch release fixing garden cluster CA rotation token renewals, Shoot status OSC error deduplication, and in-place worker pool status updates.
+  - **(2026)** [Gardener v1.153.6 Release](https://github.com/gardener/gardener/releases/tag/v1.153.6) 🌟 - Gardener v1.153.6 maintenance backport fixing Shoot status updates for pending manual in-place worker pools.
+  - **(2026)** [Gardener v1.155.1](https://github.com/gardener/gardener/releases/tag/v1.155.1) 🌟 - Maintenance release of Gardener, the Kubernetes-native multi-cloud fleet orchestrator using hosted control planes.
+
+## Talos Linux Releases
+  - **(2026)** [Talos Linux v1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/v1.15.0-beta.1) 🌟 - Beta pre-release of Talos Linux 1.15 introducing granular link-level ingress packet filtering and next-generation Kubernetes support.
+  - **(2026)** [Talos Linux v1.13.13](https://github.com/siderolabs/talos/releases/tag/v1.13.13) 🌟 - Maintenance patch release for the Talos Linux 1.13 series with Linux kernel 6.18.65, Go 1.26.11, and security and stability fixes.
+  - **(2026)** [Talos Linux v1.14.7](https://github.com/siderolabs/talos/releases/tag/v1.14.7) 🌟 - Latest stable production release of Talos Linux 1.14, updating Linux to 6.18.65, etcd to 3.7.4, and Flannel to 0.28.11.
