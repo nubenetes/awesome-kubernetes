@@ -59,3 +59,27 @@
   - **(2026)** [CUDA Toolkit 13.4 Adds Windows on Arm Support and Greater Control over Shared GPUs](https://developer.nvidia.com/blog/cuda-toolkit-13-4-adds-windows-on-arm-support-and-greater-control-over-shared-gpus) 🌟 - Highlights the release of CUDA Toolkit 13.4, featuring native Windows on Arm compatibility and memory-enforced GPU sharing mechanisms for Kubernetes environments.
 
   - **(2014)** [Kubernetes](https://github.com/kubernetes/kubernetes) 🌟 - Production-Grade Container Scheduling and Management.
+
+## Secure CI/CD Runners
+  - **(2026)** [Dogfooding Checks and Workspaces: Hard lessons from 3,000 repos](https://www.chainguard.dev/unchained/dogfooding-checks-and-workspaces-hard-lessons-from-3-000-repos) 🌟 - Production architecture lessons from migrating 3,000 container repositories off GitHub Actions onto microVM-isolated Workspaces with gVisor egress MITM and cryptographic test attestations.
+
+  - **(2026)** [This Shit is Hard: Shipping upstream releases at Factory scale](https://www.chainguard.dev/unchained/this-shit-is-hard-shipping-upstream-releases-at-factory-scale) 🌟 - Engineering deep-dive on automating upstream release discovery, rebuilds, and AI-assisted triage across 30,000+ packages and 200+ daily updates.
+  - **(2026)** [GitHub Actions down? No problem. Green with Chainguard Checks.](https://www.chainguard.dev/unchained/github-actions-down-no-problem-green-with-chainguard-checks) 🌟 - Case study detailing Chainguard's migration of its busiest repository (~2,000 merges/day) from GitHub Actions to Chainguard Checks for isolated microVM builds and faster PR turnaround.
+
+## AI-Native CI/CD
+  - **(2026)** [CI in 2027: Why the future of coding needs instant back-pressure](https://www.chainguard.dev/unchained/ci-in-2027-why-the-future-of-coding-needs-instant-back-pressure) 🌟 - Chainguard CTO Matt Moore explains why asynchronous PR-based CI queues fail AI coding agents and outlines a microVM-backed architecture for instant, isolated machine-speed feedback.
+
+  - **(2026)** [10 Years of KubeVirt: Maintainer Retrospective and CNCF Graduation Era](https://kubevirt.io//2026/10-Years-of-KubeVirt.html) 🌟 - Decade retrospective with KubeVirt maintainers detailing the project's evolution to CNCF Graduation, DRA hardware orchestration, confidential VMs, and ecosystem integrations.
+
+  - **(2026)** [kubevirt/kubevirt v1.10.0](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0) 🌟 - Major GA release of CNCF Graduated KubeVirt built for Kubernetes v1.37, featuring DRA-backed network devices, virtio-scsi IOThread mapping, and server-side apply CRD updates.
+
+  - **(2026)** [kubevirt/kubevirt v1.10.0-rc.1](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0-rc.1) 🌟 - Final release candidate for KubeVirt v1.10.0, directly promoted to v1.10.0 GA on 2026-11-18.
+
+  - **(2026)** [KubeVirt v1.10.0-rc.0 Release](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0-rc.0) 🌟 - Release candidate for KubeVirt v1.10 targeting Kubernetes v1.37 with Beta IncrementalBackup, External-mode VM snapshots, DRA CPU/network support, and rolling-upgrade migration safety fixes.
+
+  - **(2026)** [VSHN at TalosCon 2026: Why we started all over](https://www.vshn.ch/en/blog/vshn-at-taloscon-2026-why-we-started-all-over) 🌟 - Architectural case study from TalosCon 2026 detailing why VSHN built a Talos Linux-based managed Kubernetes platform alongside OpenShift, plus takeaways on Talos 1.14, Talos Hypervisor, and TOPF.
+
+  - **(2026)** [Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine](https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine) 🌟 - Announces open-source NVIDIA Kubernetes Engine (NVKE) and NVIDIA Kubernetes Recipes (NVKR) for provisioning and operating multi-tenant managed Kubernetes on bare-metal GPU fleets.
+
+## Release Pipelines
+  - **(2026)** [Introducing Pulumi Delivery: your release pipeline as code](https://www.pulumi.com/blog/introducing-pulumi-delivery) 🌟 - Public preview of Pulumi Delivery for authoring multi-stack promotion pipelines in TypeScript, Python, Go, C#, Java, YAML, or HCL with approval gates and AI risk review.
