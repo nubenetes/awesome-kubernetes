@@ -96,6 +96,10 @@ on:
         description: 'Activate Identity B (Subscription) as backup/rotation'
         type: boolean
         default: false
+      max_cost_eur:
+        description: 'Hard AI cost cap in EUR (default 1.50)'
+        required: false
+        default: '1.50'
 
 permissions:
   contents: write
@@ -172,7 +176,15 @@ jobs:
           HISTORICAL_UNTIL_DATE: ${{ github.event.inputs.historical_until_date || '' }}
           CURATION_START_DATE: ${{ github.event.inputs.start_date || '2026-05-15' }}
           CURATION_DAYS_BACK: ${{ github.event_name == 'schedule' && '35' || github.event.inputs.days_back }}
-          CURATION_MAX_MINUTES: '240'
+          CURATION_MAX_MINUTES: '120'
+          CURATION_MAX_LINKS: '400'
+          GEMINI_MAX_COST_EUR: ${{ github.event.inputs.max_cost_eur || '1.50' }}
+          GEMINI_MAX_CALLS: '400'
+          GEMINI_MAX_GROUNDED_CALLS: '20'
+          GEMINI_MAX_DEBATES_PER_RUN: '25'
+          GEMINI_FAST_THINKING_BUDGET: '0'
+          GEMINI_FRONTIER_THINKING_BUDGET: '512'
+          CURATOR_USE_GROUNDING: 'false'
           EXCLUDE_ACCOUNTS: ${{ github.event.inputs.exclude_accounts || '' }}
           INCLUDE_K8S: ${{ github.event.inputs.include_k8s || 'true' }}
           INCLUDE_NETWORKING: ${{ github.event.inputs.include_networking || 'true' }}

@@ -40,6 +40,10 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_MAX_COST_EUR: '0.50'
+          GEMINI_MAX_CALLS: '80'
+          GEMINI_MAX_GROUNDED_CALLS: '0'
+          GEMINI_FAST_THINKING_BUDGET: '0'
         run: |
           # Incremental engine: reuses stored results for unchanged categories.
           # On Monday, only categories with new entries since the last run

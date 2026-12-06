@@ -12,6 +12,7 @@ except ImportError:
 import httpx
 from urllib.parse import urlparse
 from datetime import datetime, timedelta
+from typing import List, Dict, Tuple
 from src.config import TARGET_REPO, MADRID_TZ, GH_TOKEN, NUBENETES_CATEGORIES
 from src.ingestion_twikit import SocialDataExtractor
 from src.markdown_ast import MarkdownSanitizer
@@ -19,8 +20,58 @@ from src.agentic_curator import evaluate_extracted_assets, AgenticCurator
 from src.autonomous_discovery import discover_trending_assets, fetch_watched_github_releases
 from src.gitops_manager import RepositoryController
 from src.logger import log_event
-from src.gemini_utils import call_gemini_with_retry, resolve_url, normalize_url, sanitize_trailing_slashes
+from src.gemini_utils import (
+    call_gemini_with_retry,
+    resolve_url,
+    normalize_url,
+    sanitize_trailing_slashes,
+    SESSION_TRACKER,
+    GeminiBudgetExceeded,
+)
 from src.state_manager import get_last_date, save_state
+
+_PRERELEASE_TAG_RE = re.compile(
+    r"/releases/tag/[^?#]*(?:alpha|beta|rc[\.\-]?\d*|dev\d*|nightly|canary|snapshot)",
+    re.IGNORECASE,
+)
+_GH_RELEASE_REPO_RE = re.compile(r"github\.com/([^/]+/[^/]+)/releases/tag/", re.IGNORECASE)
+
+
+def filter_noisy_assets(assets: List[Dict], max_links: int = 0) -> Tuple[List[Dict], int, int]:
+    """Deterministically drop pre-release tags, duplicate releases per repo, and cap total volume (0 tokens)."""
+    prerelease_dropped = 0
+    non_prerelease: List[Dict] = []
+    for asset in assets:
+        url = str(asset.get("url") or "")
+        if _PRERELEASE_TAG_RE.search(url):
+            prerelease_dropped += 1
+            continue
+        non_prerelease.append(asset)
+
+    # Sort newest-first when timestamps exist so per-repo dedup keeps the freshest release
+    def _ts_key(a: Dict) -> Tuple[int, str]:
+        ts = str(a.get("timestamp") or "")
+        return (1, ts) if ts else (0, "")
+
+    ordered = sorted(non_prerelease, key=_ts_key, reverse=True)
+    seen_release_repos = set()
+    dup_repo_releases_dropped = 0
+    filtered: List[Dict] = []
+    for asset in ordered:
+        url = str(asset.get("url") or "")
+        m = _GH_RELEASE_REPO_RE.search(url)
+        if m:
+            repo_key = m.group(1).lower()
+            if repo_key in seen_release_repos:
+                dup_repo_releases_dropped += 1
+                continue
+            seen_release_repos.add(repo_key)
+        filtered.append(asset)
+
+    if max_links > 0 and len(filtered) > max_links:
+        filtered = filtered[:max_links]
+
+    return filtered, prerelease_dropped, dup_repo_releases_dropped
 
 async def master_orchestrator():
     run_start_ts = time.monotonic()
@@ -314,6 +365,14 @@ async def master_orchestrator():
     all_raw_assets = list(unique_assets_map.values())
     log_event(f"[*] Total after initial deduplication: {len(all_raw_assets)} unique links.")
 
+    max_links = int(os.getenv("CURATION_MAX_LINKS", "400"))
+    all_raw_assets, pre_dropped, rel_deduped = filter_noisy_assets(all_raw_assets, max_links=max_links)
+    if pre_dropped or rel_deduped or (max_links > 0 and len(all_raw_assets) == max_links):
+        log_event(
+            f"[*] Deterministic Noise Pre-Filter (0 tokens): dropped {pre_dropped} pre-releases, "
+            f"{rel_deduped} older per-repo releases; {len(all_raw_assets)} links queued (cap={max_links})."
+        )
+
     # 5. Evaluation and Registration
     from src.gemini_utils import is_fuzzy_duplicate
     existing_urls = set()
@@ -342,12 +401,20 @@ async def master_orchestrator():
     all_unique_new_assets = []
     all_evaluations = {}
     hit_time_budget = False
+    hit_cost_budget = False
 
     for batch_index, batch_assets in enumerate(all_raw_assets_batches):
         elapsed_min = (time.monotonic() - run_start_ts) / 60.0
         if elapsed_min >= max_minutes:
             log_event(f"[!] TIME BUDGET REACHED ({elapsed_min:.1f}m / {max_minutes}m): Stopping batch loop gracefully to persist inventory and open partial PR.")
             hit_time_budget = True
+            break
+        if SESSION_TRACKER.is_budget_exceeded():
+            log_event(
+                f"[!] COST BUDGET REACHED (€{SESSION_TRACKER.estimated_cost_eur():.2f} / "
+                f"€{SESSION_TRACKER.get_max_cost_eur():.2f}): Stopping batch loop gracefully to persist inventory and open partial PR."
+            )
+            hit_cost_budget = True
             break
 
         log_event(f">>> STARTING BATCH {batch_index + 1}/{len(all_raw_assets_batches)} ({len(batch_assets)} links)", section_break=True)
@@ -387,7 +454,14 @@ async def master_orchestrator():
 
         if not assets_to_evaluate: continue
 
-        evaluations = await evaluate_extracted_assets(assets_to_evaluate)
+        try:
+            evaluations = await evaluate_extracted_assets(assets_to_evaluate)
+        except GeminiBudgetExceeded as be:
+            log_event(
+                f"[!] COST BUDGET REACHED mid-batch ({be}): Stopping batch loop gracefully to persist inventory and open partial PR."
+            )
+            hit_cost_budget = True
+            break
         all_evaluations.update(evaluations)
         unique_new_assets = []
         
@@ -504,7 +578,7 @@ async def master_orchestrator():
 
     await curator_agent.suggest_reorganization()
 
-    if not hit_time_budget and max_tweet_date > since_date:
+    if not hit_time_budget and not hit_cost_budget and max_tweet_date > since_date:
         save_state(max_tweet_date + timedelta(seconds=1))
 
     if is_historical and is_chunked and since_date > final_stop_date:

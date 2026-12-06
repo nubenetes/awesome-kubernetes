@@ -200,9 +200,13 @@ class TestGeminiModelSelector(unittest.TestCase):
 class TestGeminiRetryResilience(unittest.TestCase):
     def setUp(self):
         gemini_utils.THROTTLED_MODELS.clear()
+        gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils.SESSION_TRACKER.reset()
 
     def tearDown(self):
         gemini_utils.THROTTLED_MODELS.clear()
+        gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils.SESSION_TRACKER.reset()
 
     def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1, prefer_flash=False, catalog_entries=None):
         pool, meta = _build_catalog(catalog_entries or [
@@ -340,8 +344,8 @@ class TestGeminiRetryResilience(unittest.TestCase):
             tracker = gemini_utils.GeminiSessionTracker()
             tracker.track_call(
                 0, "gemini-4-hydrogen", 200,
-                {"promptTokenCount": 1_000_000, "candidatesTokenCount": 0},
-                role="Curator", use_grounding=True,
+                {"promptTokenCount": 1_000_000, "candidatesTokenCount": 0, "thoughtsTokenCount": 500_000},
+                role="Curator", use_grounding=True, grounding_queries=1,
             )
             tracker.track_call(
                 0, "gemini-4-carbon", 200,
@@ -354,14 +358,87 @@ class TestGeminiRetryResilience(unittest.TestCase):
                 role="General", use_grounding=False,
             )
             self.assertEqual(tracker.grounded_calls, 1)
-            self.assertEqual(tracker.tier_tokens["fast"], [1_000_000, 0])
+            self.assertEqual(tracker.grounded_queries, 1)
+            self.assertEqual(tracker.total_tokens_thoughts, 500_000)
+            self.assertEqual(tracker.tier_tokens["fast"], [1_000_000, 500_000])
             self.assertEqual(tracker.tier_tokens["frontier"], [0, 1_000_000])
             self.assertEqual(tracker.tier_tokens["lite"], [1_000_000, 1_000_000])
             report = tracker.get_intelligence_report()
+            self.assertIn("**Thinking Tokens (billed as Output)**: 500,000", report)
             self.assertIn("**Grounded Search Calls**: 1", report)
+            self.assertIn("**Grounded Search Queries**: 1", report)
             self.assertIn("**Tier Token Breakdown**:", report)
-            # 0.28 + 10.00 + (0.08 + 0.30) = 10.6600 EUR
-            self.assertIn("10.6600 €", report)
+            # Token cost: (0.28 + 0.5*1.60) + 10.00 + (0.08 + 0.30) = 11.46 EUR
+            # Grounding cost: 1 query * 32.00 / 1000 = 0.032 EUR -> Total = 11.492 -> €11.49
+            self.assertAlmostEqual(tracker.token_cost_eur(), 11.46, places=4)
+            self.assertAlmostEqual(tracker.grounding_cost_eur(), 0.032, places=4)
+            self.assertIn("€11.49", report)
+
+    def test_prefer_lite_routing_and_no_frontier_escalation(self):
+        pool, meta = _build_catalog([
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-3.8-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+        ])
+        lite_models = select_models_for_task(pool, meta, prefer_flash=True, prefer_lite=True)
+        self.assertEqual(lite_models[0], "gemini-3.8-flash-lite")
+        self.assertEqual(lite_models[1], "gemini-4-hydrogen")
+        self.assertNotIn("gemini-4-carbon", lite_models)
+
+        # Fallback to fast if no lite model exists
+        pool_no_lite, meta_no_lite = _build_catalog([
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+        ])
+        lite_fallback = select_models_for_task(pool_no_lite, meta_no_lite, prefer_flash=True, prefer_lite=True)
+        self.assertEqual(lite_fallback, ["gemini-4-hydrogen"])
+
+    def test_budget_guard_blocks_calls_after_cost_or_call_cap(self):
+        attempts = []
+
+        def _post(url, **kwargs):
+            attempts.append(url)
+            return (200, {"candidates": [{"content": {"parts": [{"text": '{"ok": true}'}]}}]})
+
+        with patch.dict(os.environ, {"GEMINI_MAX_COST_EUR": "0.01", "GEMINI_MAX_CALLS": "500"}):
+            gemini_utils.SESSION_TRACKER.tier_tokens["fast"] = [100_000, 0]  # 0.028 EUR > 0.01 EUR
+            with self.assertRaises(gemini_utils.GeminiBudgetExceeded):
+                self._run_call(_post, max_retries=0, prefer_flash=True)
+        self.assertEqual(len(attempts), 0)
+
+        gemini_utils.SESSION_TRACKER.reset()
+        with patch.dict(os.environ, {"GEMINI_MAX_COST_EUR": "10.00", "GEMINI_MAX_CALLS": "2"}):
+            gemini_utils.SESSION_TRACKER.total_successful_calls = 2
+            with self.assertRaises(gemini_utils.GeminiBudgetExceeded):
+                self._run_call(_post, max_retries=0, prefer_flash=True)
+        self.assertEqual(len(attempts), 0)
+
+    def test_grounded_cap_downgrades_to_non_grounded_and_thinking_budget_400_fallback(self):
+        captured_payloads = []
+        ok_payload = {"candidates": [{"content": {"parts": [{"text": '[{"ok": true}]'}]}}]}
+
+        def _post(url, **kwargs):
+            payload = kwargs.get("json", {})
+            captured_payloads.append(json.loads(json.dumps(payload)))
+            if "generationConfig" in payload:
+                return (400, {"error": {"message": "thinkingConfig is not supported on this model"}})
+            return (200, ok_payload)
+
+        catalog = [
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+        ]
+        gemini_utils.SESSION_TRACKER.grounded_calls = 5
+        with patch.dict(os.environ, {"GEMINI_MAX_GROUNDED_CALLS": "5", "GEMINI_FAST_THINKING_BUDGET": "0"}):
+            result, _ = self._run_call(_post, max_retries=0, prefer_flash=True, catalog_entries=catalog)
+
+        self.assertEqual(result, [{"ok": True}])
+        self.assertEqual(len(captured_payloads), 2)
+        # Grounding downgraded to empty tools list because cap (5) was already reached
+        self.assertEqual(captured_payloads[0]["tools"], [])
+        self.assertEqual(captured_payloads[0]["generationConfig"]["thinkingConfig"]["thinkingBudget"], 0)
+        # Second attempt retried without generationConfig and cached model
+        self.assertNotIn("generationConfig", captured_payloads[1])
+        self.assertIn("gemini-4-hydrogen", gemini_utils.NO_THINKING_CONFIG_MODELS)
 
 
 if __name__ == "__main__":

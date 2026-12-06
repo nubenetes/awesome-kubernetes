@@ -584,6 +584,125 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIsInstance(tags, list)
         self.assertIsInstance(summary, str)
 
+    def test_all_gemini_workflows_enforce_hard_cost_budget(self):
+        import glob
+
+        wf_dir = os.path.join(REPO_ROOT, ".github/workflows")
+        for wf_path in sorted(glob.glob(os.path.join(wf_dir, "*.yml"))):
+            with open(wf_path, "r", encoding="utf-8") as f:
+                txt = f.read()
+            wf_name = os.path.basename(wf_path)
+            if wf_name == "04.2.agentic_v2_pr_only.yml":
+                self.assertNotIn("GEMINI_API_KEY", txt, "04.2 render-only workflow must not expose GEMINI_API_KEY")
+            if "GEMINI_API_KEY_1" in txt:
+                self.assertIn(
+                    "GEMINI_MAX_COST_EUR",
+                    txt,
+                    f"{wf_name} uses GEMINI_API_KEY_1 without GEMINI_MAX_COST_EUR hard cap",
+                )
+                m = re.search(r"GEMINI_MAX_COST_EUR:\s*(?:\$\{\{[^}]*\|\|\s*)?'([0-9.]+)'", txt)
+                self.assertIsNotNone(m, f"Could not parse GEMINI_MAX_COST_EUR default in {wf_name}")
+                self.assertLessEqual(float(m.group(1)), 2.00, f"{wf_name} cost cap exceeds 2.00 EUR")
+
+    def test_scoring_mandates_compact_and_debate_guardrails(self):
+        import asyncio
+        import tempfile
+        from unittest.mock import patch
+        import src.v2_debate as v2_debate
+        from src.gemini_utils import SESSION_TRACKER
+        from src.mandate_ingestor import get_scoring_mandates, get_system_mandates
+
+        compact = get_scoring_mandates()
+        full = get_system_mandates()
+        self.assertGreater(len(compact), 100)
+        self.assertLess(len(compact), 3000)
+        if full:
+            self.assertLess(len(compact), len(full) / 4)
+
+        SESSION_TRACKER.reset()
+        v2_debate.reset_debate_counter()
+
+        # 1. Fast-pass score 75 must NOT escalate to full debate (only [76, 82] escalates)
+        calls_75 = []
+
+        async def _mock_gemini_75(prompt, **kwargs):
+            calls_75.append(kwargs)
+            return {"score": 75, "justification": "Below 80.", "summary": "Summary", "tags": ["[GUIDE]"]}
+
+        item_75 = {
+            "url": "https://example.com/score-75",
+            "title": "Score 75 Item",
+            "description": "Desc",
+            "tags": ["[GUIDE]"],
+            "impact_score": 75,
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_mem = os.path.join(tmpdir, "health_learning.json")
+            with (
+                patch.object(v2_debate, "DEBATE_MEMORY_FILE", tmp_mem),
+                patch("src.v2_debate.call_gemini_with_retry", side_effect=_mock_gemini_75),
+                patch.dict(os.environ, {"MOCK_DEBATE": "false"}),
+            ):
+                score, _, _, _ = asyncio.run(v2_debate.run_debate_protocol(item_75, is_new_link=True))
+        self.assertEqual(score, 75)
+        self.assertEqual(len(calls_75), 1)
+        self.assertEqual(calls_75[0]["role"], "FastPass-Evaluator")
+        self.assertTrue(calls_75[0].get("prefer_lite"))
+
+        # 2. Borderline score 78 escalates to 3 debaters (NO grounding) and skips Debate-Synthesis if final < 80
+        v2_debate.reset_debate_counter()
+        calls_78 = []
+
+        async def _mock_gemini_78(prompt, **kwargs):
+            calls_78.append(kwargs)
+            role = kwargs.get("role", "")
+            if role == "FastPass-Evaluator":
+                return {"score": 78, "justification": "Borderline.", "summary": "FP summary", "tags": ["[GUIDE]"]}
+            if role.startswith("Debater-"):
+                return {"score": 72, "justification": "Moderate."}
+            raise AssertionError(f"Unexpected role {role} called")
+
+        item_78 = {
+            "url": "https://example.com/score-78",
+            "title": "Score 78 Item",
+            "description": "Desc",
+            "tags": ["[GUIDE]"],
+            "impact_score": 78,
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_mem = os.path.join(tmpdir, "health_learning.json")
+            with (
+                patch.object(v2_debate, "DEBATE_MEMORY_FILE", tmp_mem),
+                patch("src.v2_debate.call_gemini_with_retry", side_effect=_mock_gemini_78),
+                patch.dict(os.environ, {"MOCK_DEBATE": "false"}),
+            ):
+                score, _, _, _ = asyncio.run(v2_debate.run_debate_protocol(item_78, is_new_link=True))
+        self.assertEqual(score, 72)
+        roles_called = [c["role"] for c in calls_78]
+        self.assertEqual(len(roles_called), 4)
+        self.assertNotIn("Debate-Synthesis", roles_called)
+        for c in calls_78:
+            if c["role"].startswith("Debater-"):
+                self.assertFalse(c["use_grounding"], f"{c['role']} must not use grounding")
+
+    def test_main_noise_prefilter_drops_prereleases_and_dedups_repo_releases(self):
+        from src.main import filter_noisy_assets
+
+        assets = [
+            {"url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.39.0-alpha.0", "timestamp": "2026-12-04T00:00:00Z"},
+            {"url": "https://github.com/crossplane/crossplane/releases/tag/v2.5.0-rc.1", "timestamp": "2026-12-03T00:00:00Z"},
+            {"url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2", "timestamp": "2026-11-11T00:00:00Z"},
+            {"url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3", "timestamp": "2026-12-02T00:00:00Z"},
+            {"url": "https://example.com/post-1", "timestamp": "2026-12-01T00:00:00Z"},
+            {"url": "https://example.com/post-2", "timestamp": "2026-11-20T00:00:00Z"},
+        ]
+        filtered, pre_dropped, rel_deduped = filter_noisy_assets(assets, max_links=2)
+        self.assertEqual(pre_dropped, 2)
+        self.assertEqual(rel_deduped, 1)
+        self.assertEqual(len(filtered), 2)
+        self.assertEqual(filtered[0]["url"], "https://github.com/hashicorp/terraform/releases/tag/v1.17.3")
+        self.assertEqual(filtered[1]["url"], "https://example.com/post-1")
+
 
 if __name__ == "__main__":
     unittest.main()

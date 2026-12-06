@@ -71,6 +71,10 @@ jobs:
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_FULL_CHECK: ${{ github.event.inputs.force_full_check || 'false' }}
+          GEMINI_MAX_COST_EUR: '1.00'
+          GEMINI_MAX_CALLS: '150'
+          GEMINI_MAX_GROUNDED_CALLS: '25'
+          GEMINI_FAST_THINKING_BUDGET: '0'
           PYTHONPATH: ${{ github.workspace }}
           PYTHONUNBUFFERED: 1
         run: |
