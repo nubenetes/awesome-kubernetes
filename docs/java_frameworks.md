@@ -292,6 +292,7 @@ optimizing Enterprise Java for the microservices architecture.
 [![microservice arch](images/microservice_arch.png)](https://medium.com/javarevisited/10-free-spring-boot-tutorials-and-courses-for-java-developers-53dfe084587e)
 
 </center>
+  - **(2026)** [Project Theseus: Thwart removes template injection from Java web apps](https://www.chainguard.dev/unchained/project-theseus-thwart-removes-template-injection-from-java-web-apps) 🌟 - Introduction of Thwart, a build-time Java template compiler for Spring applications that eliminates Server-Side Template Injection by design while improving rendering throughput.
 
 ## Quarkus
 
