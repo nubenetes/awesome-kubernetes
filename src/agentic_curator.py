@@ -507,6 +507,11 @@ class AgenticCurator:
         while insert_idx > header_idx + 1 and lines[insert_idx - 1].strip() == "":
             insert_idx -= 1
 
+        # MD058: Ensure a blank line separates a preceding Markdown table row from the new bullet
+        if insert_idx > 0 and lines[insert_idx - 1].lstrip().startswith("|"):
+            lines.insert(insert_idx, "")
+            insert_idx += 1
+
         lines.insert(insert_idx, link_line)
         return "\n".join(lines) + "\n"
 

@@ -20,7 +20,7 @@ description: "Top GitOps resources for 2026, AI-ranked: Helm, openshift-applier 
 
 ## API Management
 
-### Gitops
+### Gitops (1)
 
 #### Declarative Apis
 
@@ -29,7 +29,7 @@ description: "Top GitOps resources for 2026, AI-ranked: Helm, openshift-applier 
 
 ### Continuous Deployment
 
-#### Gitops (1)
+#### Gitops (1) (1)
 
 ##### Business Value
 

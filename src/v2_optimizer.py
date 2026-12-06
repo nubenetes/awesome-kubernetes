@@ -53,6 +53,73 @@ def nuclear_strip(text: str) -> str:
     return text.replace("==", "")
 
 
+def deduplicate_markdown_headings(md: str) -> str:
+    """Ensure every ATX heading in a rendered Markdown document is case-insensitively unique (MD024)."""
+    if not md:
+        return md
+    lines = md.splitlines()
+    out = []
+    seen: Set[str] = set()
+    idx = 0
+
+    # Preserve leading YAML frontmatter untouched
+    if lines and lines[0].strip() == "---":
+        out.append(lines[0])
+        idx = 1
+        while idx < len(lines):
+            out.append(lines[idx])
+            if lines[idx].strip() in ("---", "..."):
+                idx += 1
+                break
+            idx += 1
+
+    fence_char = ""
+    fence_len = 0
+    heading_re = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
+    fence_re = re.compile(r"^\s*(`{3,}|~{3,})(.*)$")
+
+    while idx < len(lines):
+        line = lines[idx]
+        idx += 1
+        fm = fence_re.match(line)
+        if fm:
+            marker, rest = fm.group(1), fm.group(2)
+            if not fence_char:
+                fence_char, fence_len = marker[0], len(marker)
+            elif marker[0] == fence_char and len(marker) >= fence_len and not rest.strip():
+                fence_char, fence_len = "", 0
+            out.append(line)
+            continue
+
+        if fence_char:
+            out.append(line)
+            continue
+
+        hm = heading_re.match(line)
+        if not hm:
+            out.append(line)
+            continue
+
+        hashes, raw_title = hm.group(1), hm.group(2)
+        clean_title = re.sub(r"\s+#+$", "", raw_title).strip()
+        norm = clean_title.lower()
+        if norm not in seen:
+            seen.add(norm)
+            out.append(f"{hashes} {clean_title}")
+            continue
+
+        counter = 1
+        candidate = f"{clean_title} ({counter})"
+        while candidate.lower() in seen:
+            counter += 1
+            candidate = f"{clean_title} ({counter})"
+        seen.add(candidate.lower())
+        out.append(f"{hashes} {candidate}")
+
+    trailing_nl = "\n" if md.endswith("\n") else ""
+    return "\n".join(out) + trailing_nl
+
+
 def clean_hierarchy_section_name(name: str) -> str:
     """Normalizes hierarchy names to standard canonical versions to avoid redundant sections."""
     if not name: return ""
@@ -3317,6 +3384,8 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 if cross:
                     md += f"🔗 **See Also:** {' | '.join(cross)}\n\n"
             
+            md = deduplicate_markdown_headings(md)
+
             # Smart Write: Only update disk if content changed
             target_path = os.path.join(V2_DIR, f_name)
             existing_content = ""

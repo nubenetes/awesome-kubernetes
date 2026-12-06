@@ -803,6 +803,61 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertTrue(triage_calls[0]["allow_free_tier"])
         self.assertTrue(triage_calls[0]["prefer_lite"])
 
+    def test_deduplicate_markdown_headings_preserves_frontmatter_and_fences(self):
+        from src.v2_optimizer import deduplicate_markdown_headings
+
+        raw = (
+            "---\n"
+            "title: RAG & OKF\n"
+            "description: \"# Test\"\n"
+            "---\n\n"
+            "# Title\n\n"
+            "### The 2026 Hybrid Knowledge Stack Decision Framework\n\n"
+            "```bash\n"
+            "# The 2026 Hybrid Knowledge Stack Decision Framework\n"
+            "echo ok\n"
+            "```\n\n"
+            "## The 2026 Hybrid Knowledge Stack Decision Framework\n"
+            "## The 2026 Hybrid Knowledge Stack Decision Framework\n"
+        )
+        out = deduplicate_markdown_headings(raw)
+        self.assertIn('description: "# Test"', out)
+        self.assertIn("# The 2026 Hybrid Knowledge Stack Decision Framework\necho ok", out)
+        self.assertIn("### The 2026 Hybrid Knowledge Stack Decision Framework", out)
+        self.assertIn("## The 2026 Hybrid Knowledge Stack Decision Framework (1)", out)
+        self.assertIn("## The 2026 Hybrid Knowledge Stack Decision Framework (2)", out)
+
+    def test_decide_smart_injection_adds_blank_line_after_table(self):
+        import asyncio
+        from unittest.mock import patch
+        from src.agentic_curator import AgenticCurator
+
+        curator = AgenticCurator()
+        content = (
+            "## Evaluations\n\n"
+            "| Tool | Notes |\n"
+            "| :--- | :--- |\n"
+            "| LangSmith | Tracing |\n\n"
+            "## Tracing\n"
+        )
+        asset = {
+            "url": "https://example.com/eval-guide",
+            "title": "Eval Guide",
+            "year": "2026",
+            "description": "Practical evaluation guide.",
+        }
+
+        async def _fake_call(*args, **kwargs):
+            return "## Evaluations"
+
+        with patch("src.agentic_curator.call_gemini_with_retry", side_effect=_fake_call):
+            updated = asyncio.run(curator.decide_smart_injection(content, asset))
+
+        self.assertIn(
+            "| LangSmith | Tracing |\n\n  - **(2026)** [Eval Guide](https://example.com/eval-guide)",
+            updated,
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

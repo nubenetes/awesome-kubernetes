@@ -80,7 +80,7 @@ description: "Top kubectl Commands resources for 2026, AI-ranked: complete-alias
 #### Gradle Reference
 
   - **(2026)** [==Gradle Cheat Sheets==](https://nubenetes.com/cheatsheets) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — High-density command syntax cheatsheet for Gradle, highlighting Kotlin/Groovy DSL setups, caching options, task graphs management, and daemon management to significantly improve build execution times.
-## Kubectl Commands
+## Kubectl Commands (1)
 
 ### Copy Secrets In Kubernetes Between Namespaces
 

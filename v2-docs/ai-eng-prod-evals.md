@@ -101,7 +101,7 @@ AI Observability (`13.3%`) captures semantic spans via **[OpenTelemetry GenAI Se
 Integrating AI into **CI/CD (`16.7%`)** means running automated golden-dataset evals on every PR touching prompts, chunking logic, or model versions, while tracking **cost per task** and prompt-cache hit rates.
 
 
-## AI Evaluation Harnesses And Metrics Matrix
+## AI Evaluation Harnesses And Metrics Matrix (1)
 
   - **(2026)** [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — ServiceNow AI's multilingual extension of EVA-Bench testing enterprise voice agents across 213 scenarios in nine languages, exposing significant non-English accuracy and cross-script regressions.
   - **(2026)** [How to Choose Open Models for Coding Agents](https://wf.coreweave.com/blog/how-to-choose-open-models-for-coding-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Evaluation framework for comparing open-weight LLMs in coding agent workflows across task success, tool-call accuracy, latency, and cost per task.
@@ -133,7 +133,7 @@ Integrating AI into **CI/CD (`16.7%`)** means running automated golden-dataset e
   - **(2026)** [Turn Human Feedback into a Reusable Quality Bar for AI Agents](https://techcommunity.microsoft.com/blog/-/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Guide to Microsoft Foundry's human-in-the-loop evaluation workflow for converting reviewed production conversations into reusable golden test cases and rubrics.
   - **(2026)** [Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes](https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical guide to automating AI agent reliability improvements using NeMo Relay traces, NeMo Compass issue prioritization, and NeMo Eval Author for automated harness optimization.
   - **(2026)** [Your coding agent shouldn't grade its own homework](https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Empirical study by Momentic's CTO demonstrating why self-verifying coding agents fail and advocating decoupled multi-model QA verification.
-## Distributed LLM Tracing And Observability Stack
+## Distributed LLM Tracing And Observability Stack (1)
 
   - **(2026)** [Arize Phoenix v22.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics.
   - **(2026)** [Building an Agent Harness for OTel Instrumentation with GenAI Semantic Conventions and Weaver](https://opentelemetry.io/blog/2026/agent-harness-genai-instrumentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Multi-agent orchestration architecture that automates OpenTelemetry GenAI framework instrumentation using semantic conventions and OpenTelemetry Weaver live-check validation.

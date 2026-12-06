@@ -1258,7 +1258,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ##### B2B Collaboration
 
   - **(2024)** [**learn.microsoft.com: Multi-tenant user management introduction**](https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-user-management-introduction) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An architectural guide covering multi-tenant identity lifecycle planning, cross-tenant synchronization, and B2B guest access policies. Modern 2026 integrations use native Multi-Tenant Organization (MTO) configurations within Entra ID to simplify cross-tenant discovery and cooperation.
-## Identity And Access
+## Identity And Access (2)
 
 ### Active Directory
 
@@ -1657,7 +1657,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2026)** [Azure Sandbox](https://learn.microsoft.com/en-us/azure/architecture/guide/azure-sandbox/azure-sandbox) <span class='md-tag md-tag--warning'>[BICEP CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly structured framework for rapidly spinning up isolated, secure development environments (sandboxes) on Azure. The architecture features pre-configured networking, automated lifecycle policies to prevent cost overrun, and mock workloads. It is perfect for developers to safely test cloud-native architectures and PoCs.
 ## Security (2)
 
-### Identity and Access (2)
+### Identity and Access (2) (1)
 
 #### AKS
 
