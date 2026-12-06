@@ -1,5 +1,6 @@
 import feedparser
 import asyncio
+import os
 import re
 import httpx
 from fake_useragent import UserAgent
@@ -21,6 +22,7 @@ class RSSDataExtractor:
     async def fetch_links_since(self, since_date: datetime, feeds: List[str]) -> List[Dict]:
         all_articles = []
         ua = UserAgent()
+        max_per_feed = int(os.getenv("RSS_MAX_PER_FEED", "5"))
         for url in feeds:
             self.log_audit("Discovery", None, f"Parsing feed: {url}")
             try:
@@ -37,8 +39,9 @@ class RSSDataExtractor:
                     self.log_audit("Parsing", False, f"Malformed feed: {url}")
                     continue
 
+                feed_articles = []
                 for entry in feed.entries:
-                    # Parse published date
+                    # Parse published date; skip undated items instead of stamping now()
                     published = None
                     if hasattr(entry, 'published_parsed') and entry.published_parsed:
                         published = datetime(*entry.published_parsed[:6]).replace(tzinfo=MADRID_TZ)
@@ -46,18 +49,26 @@ class RSSDataExtractor:
                         published = datetime(*entry.updated_parsed[:6]).replace(tzinfo=MADRID_TZ)
                     
                     if not published:
-                        published = datetime.now(MADRID_TZ)
+                        continue
 
                     if published >= since_date:
-                        all_articles.append({
-                            "url": entry.link,
-                            "title": entry.title,
-                            "text": str(entry.get("summary") or "")[:500],
-                            "timestamp": published.isoformat(),
-                            "source_type": f"RSS Feed ({feed.feed.get('title', 'Unknown')})"
-                        })
+                        feed_articles.append((
+                            published,
+                            {
+                                "url": entry.link,
+                                "title": entry.title,
+                                "text": str(entry.get("summary") or "")[:500],
+                                "timestamp": published.isoformat(),
+                                "source_type": f"RSS Feed ({feed.feed.get('title', 'Unknown')})"
+                            },
+                        ))
+
+                feed_articles.sort(key=lambda pair: pair[0], reverse=True)
+                if max_per_feed > 0:
+                    feed_articles = feed_articles[:max_per_feed]
+                all_articles.extend(article for _, article in feed_articles)
                 
-                self.log_audit("Parsing", True, f"Extracted {len(feed.entries)} entries from {url}")
+                self.log_audit("Parsing", True, f"Extracted {len(feed_articles)}/{len(feed.entries)} entries from {url}")
             except Exception as e:
                 self.log_audit("Error", False, f"Feed error {url}: {str(e)[:50]}")
         

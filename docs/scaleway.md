@@ -4,7 +4,7 @@
 - [SaaS Solutions - What is the difference between a multi-instance and a multi-tenant architecture](https://www.scaleway.com/en/blog/saas-multi-tenant-vs-multi-instance-architectures/)
 - [scaleway.com: Kubernetes Kapsule](https://www.scaleway.com/en/kubernetes-kapsule/)
 
-## AI & Machine Learning
+## AI and Machine Learning
   - **(2026)** [Enterprise-ready Generative APIs: Control your costs, keep your data, pick your model](https://www.scaleway.com/en/blog/enterprise-ready-generative-apis) 🌟 - Scaleway's technical roadmap for agentic-scale LLM inference featuring KV-cache pricing, budget guardrails, MCP compatibility, and sub-200ms EU-sovereign serving.
 
 ## Infrastructure as Code

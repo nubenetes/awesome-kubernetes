@@ -97,15 +97,16 @@ on:
         type: boolean
         default: false
       max_cost_eur:
-        description: 'Hard AI cost cap in EUR (default 1.50)'
+        description: 'Hard AI cost cap in EUR (default 1.00)'
         required: false
-        default: '1.50'
+        default: '1.00'
 
 permissions:
   contents: write
   pull-requests: write
   actions: write
   issues: write
+  models: read
 
 concurrency:
   group: curation-${{ github.ref }}
@@ -166,6 +167,8 @@ jobs:
           TWITTER_PASSWORD: ${{ secrets.TWITTER_PASSWORD }}
           TWITTER_COOKIES: ${{ secrets.TWITTER_COOKIES }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -177,14 +180,22 @@ jobs:
           CURATION_START_DATE: ${{ github.event.inputs.start_date || '2026-05-15' }}
           CURATION_DAYS_BACK: ${{ github.event_name == 'schedule' && '35' || github.event.inputs.days_back }}
           CURATION_MAX_MINUTES: '120'
-          CURATION_MAX_LINKS: '400'
-          GEMINI_MAX_COST_EUR: ${{ github.event.inputs.max_cost_eur || '1.50' }}
-          GEMINI_MAX_CALLS: '400'
-          GEMINI_MAX_GROUNDED_CALLS: '20'
+          CURATION_MAX_LINKS: '150'
+          RSS_MAX_PER_FEED: '5'
+          CURATION_TWO_STAGE_TRIAGE: 'true'
+          ENABLE_DEBATE: 'false'
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_MAX_COST_EUR: ${{ github.event.inputs.max_cost_eur || '1.00' }}
+          GEMINI_MAX_CALLS: '250'
+          GEMINI_MAX_GROUNDED_CALLS: '10'
           GEMINI_MAX_DEBATES_PER_RUN: '25'
           GEMINI_FAST_THINKING_BUDGET: '0'
           GEMINI_FRONTIER_THINKING_BUDGET: '512'
           CURATOR_USE_GROUNDING: 'false'
+          GEMINI_USE_BATCH_API: 'false'
+          GEMINI_ENABLE_CONTEXT_CACHE: 'false'
           EXCLUDE_ACCOUNTS: ${{ github.event.inputs.exclude_accounts || '' }}
           INCLUDE_K8S: ${{ github.event.inputs.include_k8s || 'true' }}
           INCLUDE_NETWORKING: ${{ github.event.inputs.include_networking || 'true' }}

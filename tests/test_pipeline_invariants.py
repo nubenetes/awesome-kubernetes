@@ -602,7 +602,9 @@ class TestPipelineInvariants(unittest.TestCase):
                 )
                 m = re.search(r"GEMINI_MAX_COST_EUR:\s*(?:\$\{\{[^}]*\|\|\s*)?'([0-9.]+)'", txt)
                 self.assertIsNotNone(m, f"Could not parse GEMINI_MAX_COST_EUR default in {wf_name}")
-                self.assertLessEqual(float(m.group(1)), 2.00, f"{wf_name} cost cap exceeds 2.00 EUR")
+                self.assertLessEqual(float(m.group(1)), 1.00, f"{wf_name} cost cap exceeds 1.00 EUR")
+                if wf_name in ("01.1.agentic_cron.yml", "03.2.agentic_v2_ai.yml", "03.3.agentic_v2_videos.yml", "09.weekly_digest.yml"):
+                    self.assertIn("GEMINI_FAST_MODEL: 'gemini-2.5-flash'", txt, f"{wf_name} must pin gemini-2.5-flash")
 
     def test_scoring_mandates_compact_and_debate_guardrails(self):
         import asyncio
@@ -702,6 +704,104 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertEqual(len(filtered), 2)
         self.assertEqual(filtered[0]["url"], "https://github.com/hashicorp/terraform/releases/tag/v1.17.3")
         self.assertEqual(filtered[1]["url"], "https://example.com/post-1")
+
+    def test_curation_sources_no_duplicate_releases_or_commit_feeds(self):
+        sources_path = os.path.join(REPO_ROOT, "data/curation_sources.yaml")
+        with open(sources_path, "r", encoding="utf-8") as f:
+            data = yaml.safe_load(f)
+        feeds = [u for s in data.get("sources", []) for u in s.get("feeds", [])]
+        watch = {r.lower() for s in data.get("sources", []) for r in s.get("github_repos_watch", [])}
+        self.assertEqual([u for u in feeds if "/commits/" in u], [])
+        dup_rel = []
+        for u in feeds:
+            m = re.search(r"github\.com/([^/]+/[^/]+)/releases\.atom", u)
+            if m and m.group(1).lower() in watch:
+                dup_rel.append(u)
+        self.assertEqual(dup_rel, [])
+
+    def test_rss_extractor_skips_undated_and_caps_per_feed(self):
+        import asyncio
+        import sys
+        from datetime import datetime, timedelta
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        from src.config import MADRID_TZ
+
+        class _FakeEntry(SimpleNamespace):
+            def get(self, key, default=None):
+                return getattr(self, key, default)
+
+        now = datetime.now(MADRID_TZ)
+        fake_feed = SimpleNamespace(
+            bozo=False,
+            feed={"title": "Test Feed"},
+            entries=[
+                _FakeEntry(link="https://example.com/undated", title="Undated", summary="No date"),
+                _FakeEntry(link="https://example.com/old", title="Old", summary="Old", published_parsed=(now - timedelta(days=60)).timetuple()),
+                _FakeEntry(link="https://example.com/new-1", title="New 1", summary="N1", published_parsed=(now - timedelta(days=3)).timetuple()),
+                _FakeEntry(link="https://example.com/new-2", title="New 2", summary="N2", published_parsed=(now - timedelta(days=1)).timetuple()),
+                _FakeEntry(link="https://example.com/new-3", title="New 3", summary="N3", published_parsed=(now - timedelta(days=2)).timetuple()),
+            ],
+        )
+
+        class _FakeResp:
+            content = b"<rss/>"
+
+            def raise_for_status(self):
+                return None
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def get(self, *args, **kwargs):
+                return _FakeResp()
+
+        fake_fp = SimpleNamespace(parse=lambda *args, **kwargs: fake_feed)
+        with (
+            patch.dict(sys.modules, {"feedparser": fake_fp}),
+            patch.dict(os.environ, {"RSS_MAX_PER_FEED": "2"}),
+            patch("httpx.AsyncClient", return_value=_FakeClient()),
+        ):
+            from src.ingestion_rss import RSSDataExtractor
+
+            extractor = RSSDataExtractor()
+            items = asyncio.run(extractor.fetch_links_since(now - timedelta(days=10), ["https://example.com/rss"]))
+
+        self.assertEqual([i["url"] for i in items], ["https://example.com/new-2", "https://example.com/new-3"])
+
+    def test_two_stage_triage_filters_before_deep_fetch(self):
+        import asyncio
+        from unittest.mock import patch
+        from src.agentic_curator import _triage_assets_fast
+        from src.gemini_utils import SESSION_TRACKER
+
+        SESSION_TRACKER.reset()
+        triage_calls = []
+
+        async def _mock_triage(prompt, **kwargs):
+            triage_calls.append(kwargs)
+            return [
+                {"idx": 0, "keep": True, "reason": "Core K8s operator"},
+                {"idx": 1, "keep": False, "reason": "Corporate press release"},
+            ]
+
+        assets = [
+            {"url": "https://nubenetes.com/videos/demo", "title": "Nubenetes Video", "source_type": "nubenetes"},
+            {"url": "https://example.com/k8s-operator", "title": "K8s Operator Deep Dive", "source_type": "rss", "text": "CRD architecture"},
+            {"url": "https://example.com/press", "title": "Press Release", "source_type": "rss", "text": "Quarterly news"},
+        ]
+        with patch("src.agentic_curator.call_gemini_with_retry", side_effect=_mock_triage):
+            kept, filtered = asyncio.run(_triage_assets_fast(assets))
+
+        self.assertEqual([a["url"] for a in kept], ["https://nubenetes.com/videos/demo", "https://example.com/k8s-operator"])
+        self.assertIn("https://example.com/press", filtered)
+        self.assertEqual(len(triage_calls), 1)
+        self.assertTrue(triage_calls[0]["allow_free_tier"])
+        self.assertTrue(triage_calls[0]["prefer_lite"])
 
 
 if __name__ == "__main__":

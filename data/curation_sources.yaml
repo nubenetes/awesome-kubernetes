@@ -13,10 +13,6 @@ sources:
       - "https://www.youtube.com/feeds/videos.xml?channel_id=UCnrc0CFnNJSG2Kt4Ohdr3UA" # Official @nubenetes YouTube Channel (NotebookLM Deep-Dives)
       - "https://kubernetes.io/feed.xml"
       - "https://www.cncf.io/blog/feed/"
-      - "https://github.com/kubernetes/kubernetes/releases.atom"     # Official Kubernetes Releases
-      - "https://github.com/helm/helm/releases.atom"                 # Helm Releases
-      - "https://github.com/cert-manager/cert-manager/releases.atom" # cert-manager Releases
-      - "https://github.com/backstage/backstage/releases.atom"       # Backstage Internal Developer Portal Releases
     github_repos_watch:
       - "kubernetes/kubernetes"
       - "helm/helm"
@@ -30,10 +26,6 @@ sources:
     feeds:
       - "https://cilium.io/blog/rss.xml"                              # Cilium & Tetragon Official Blog
       - "https://istio.io/latest/blog/feed.xml"                       # Istio Official Blog
-      - "https://github.com/cilium/cilium/releases.atom"              # Cilium eBPF CNI Releases
-      - "https://github.com/kubernetes-sigs/gateway-api/releases.atom" # Kubernetes Gateway API Releases
-      - "https://github.com/istio/istio/releases.atom"                # Istio Releases
-      - "https://github.com/envoyproxy/gateway/releases.atom"         # Envoy Gateway Releases
     github_repos_watch:
       - "cilium/cilium"
       - "kubernetes-sigs/gateway-api"
@@ -51,15 +43,6 @@ sources:
       - "https://prometheus.io/blog/feed.xml"                                          # Prometheus Official Blog
       - "https://www.chainguard.dev/unchained/rss.xml"                                 # Chainguard Engineering & Supply-Chain Security Blog
       - "https://www.finops.org/feed/"                                                 # FinOps Foundation Blog
-      - "https://github.com/open-telemetry/opentelemetry-collector/releases.atom"      # OpenTelemetry Collector Releases
-      - "https://github.com/prometheus/prometheus/releases.atom"                       # Prometheus Releases
-      - "https://github.com/VictoriaMetrics/VictoriaMetrics/releases.atom"             # VictoriaMetrics Releases
-      - "https://github.com/kyverno/kyverno/releases.atom"                             # Kyverno Policy Engine Releases
-      - "https://github.com/falcosecurity/falco/releases.atom"                         # Falco Runtime Security Releases
-      - "https://github.com/sigstore/cosign/releases.atom"                             # Sigstore Cosign Artifact Signing Releases
-      - "https://github.com/opencost/opencost/releases.atom"                           # OpenCost K8s FinOps Releases
-      - "https://github.com/kubernetes-sigs/karpenter/releases.atom"                   # Karpenter K8s Node Autoscaling Releases
-      - "https://github.com/kedacore/keda/releases.atom"                               # KEDA Event-Driven Autoscaling Releases
     github_repos_watch:
       - "open-telemetry/opentelemetry-collector"
       - "prometheus/prometheus"
@@ -81,17 +64,7 @@ sources:
     feeds:
       - "https://www.redhat.com/en/rss/blog/channel/red-hat-openshift"            # Red Hat OpenShift Official Blog Channel (OCP 5)
       - "https://www.redhat.com/en/rss/blog/channel/hybrid-cloud-infrastructure"  # Red Hat Hybrid Cloud & OpenShift Infrastructure Blog
-      - "https://www.redhat.com/en/rss/press-releases"                            # Red Hat Official Press Releases
       - "https://kubevirt.io/feed.xml"                                            # KubeVirt Official Blog (OpenShift Virtualization 5 upstream)
-      - "https://github.com/okd-project/okd/releases.atom"                        # OKD 5 Upstream Releases
-      - "https://github.com/openshift/hypershift/releases.atom"                   # HyperShift (Hosted Control Planes) Releases
-      - "https://github.com/openshift/microshift/releases.atom"                   # MicroShift 5 Edge Releases
-      - "https://github.com/openshift/rosa/releases.atom"                         # ROSA (OpenShift on AWS / HCP) CLI Releases
-      - "https://github.com/operator-framework/operator-controller/releases.atom" # OLM v1 Operator Controller Releases
-      - "https://github.com/containers/kubernetes-mcp-server/releases.atom"       # Kubernetes & OpenShift MCP Server Releases
-      - "https://github.com/Kuadrant/kuadrant-operator/releases.atom"             # Red Hat Connectivity Link (Kuadrant) MCP/Gateway Releases
-      - "https://github.com/kubevirt/kubevirt/releases.atom"                      # KubeVirt Releases
-      - "https://github.com/perses/perses/releases.atom"                          # Perses Native OCP 5 Dashboards Releases
     github_repos_watch:
       - "okd-project/okd"                         # OKD 5 Upstream Distribution
       - "openshift/hypershift"                    # Hosted Control Planes (HCP) for OCP 5
@@ -124,7 +97,6 @@ sources:
       - "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog" # Azure AI Foundry TechCommunity Blog
       - "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureToolsBlog"
       - "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog"
-      - "https://devblogs.microsoft.com/devops/feed/"
       - "https://aws.amazon.com/blogs/machine-learning/feed/" # AWS AI, Amazon Bedrock & SageMaker AI Blog
       - "https://www.redhat.com/en/rss/blog" # Red Hat OpenShift & OpenShift AI Official Blog
     github_repos_watch:
@@ -170,7 +142,6 @@ sources:
       - "https://www.scaleway.com/en/blog/rss.xml"
       - "https://www.stackscale.com/blog/feed/"
       - "https://alhambrait.com/feed/"
-      - "https://spaindc.com/feed/"
       - "https://www.datacentermarket.es/feed/"
       - "https://blog.seeweb.it/feed/"
       - "https://www.wiit.cloud/en/feed/"
@@ -183,43 +154,6 @@ sources:
       - "https://cleura.com/feed/"
       - "https://gaia-x.eu/feed/"
       - "https://cispe.cloud/feed/"
-      - "https://github.com/ovh/terraform-provider-ovh/releases.atom"
-      - "https://github.com/scaleway/terraform-provider-scaleway/releases.atom"
-      - "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases.atom"
-      - "https://github.com/stackitcloud/terraform-provider-stackit/releases.atom"
-      - "https://github.com/hetznercloud/terraform-provider-hcloud/releases.atom"
-      - "https://github.com/outscale/terraform-provider-outscale/releases.atom"
-      - "https://github.com/exoscale/terraform-provider-exoscale/releases.atom"
-      - "https://github.com/cloudscale-ch/terraform-provider-cloudscale/releases.atom"
-      - "https://github.com/leaseweb/terraform-provider-leaseweb/releases.atom"
-      - "https://github.com/anexia-it/terraform-provider-anxcloud/releases.atom"
-      - "https://github.com/brightbox/terraform-provider-brightbox/releases.atom"
-      - "https://github.com/gridscale/terraform-provider-gridscale/releases.atom"
-      - "https://github.com/UpCloudLtd/terraform-provider-upcloud/releases.atom"
-      - "https://github.com/civo/terraform-provider-civo/releases.atom"
-      - "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/releases.atom"
-      - "https://github.com/nebius/terraform-provider-nebius/releases.atom"
-      - "https://github.com/bpg/terraform-provider-proxmox/releases.atom"
-      - "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases.atom"
-      - "https://github.com/vmware/terraform-provider-vcd/releases.atom"
-      - "https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner/releases.atom"
-      - "https://github.com/syself/cluster-api-provider-hetzner/releases.atom"
-      - "https://github.com/ionos-cloud/cluster-api-provider-proxmox/releases.atom"
-      - "https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases.atom"
-      - "https://github.com/kubernetes-sigs/cluster-api-provider-cloudstack/releases.atom"
-      - "https://github.com/vmware/cluster-api-provider-cloud-director/releases.atom"
-      - "https://github.com/ionos-cloud/crossplane-provider-ionoscloud/releases.atom"
-      - "https://github.com/scaleway/crossplane-provider-scaleway/releases.atom"
-      - "https://github.com/vshn/appcat/releases.atom"
-      - "https://github.com/SovereignCloudStack/standards/commits/main.atom"
-      - "https://github.com/apache/cloudstack/releases.atom"
-      - "https://github.com/gardener/gardener/releases.atom"
-      - "https://github.com/siderolabs/talos/releases.atom"
-      - "https://github.com/harvester/harvester/releases.atom"
-      - "https://github.com/cloudnative-pg/cloudnative-pg/releases.atom"
-      - "https://github.com/vmware-tanzu/velero/releases.atom"
-      - "https://github.com/longhorn/longhorn/releases.atom"
-      - "https://github.com/rook/rook/releases.atom"
     github_repos_watch:
       - "ovh/terraform-provider-ovh"
       - "scaleway/terraform-provider-scaleway"
@@ -289,20 +223,6 @@ sources:
       - "https://blog.seeweb.it/feed/"
       - "https://developer.nvidia.com/blog/feed/"
       - "https://huggingface.co/blog/feed.xml"
-      - "https://github.com/skypilot-org/skypilot/releases.atom"
-      - "https://github.com/nebius/terraform-provider-nebius/releases.atom"
-      - "https://github.com/nscaledev/terraform-provider-nscale/releases.atom"
-      - "https://github.com/crusoecloud/terraform-provider-crusoe/releases.atom"
-      - "https://github.com/vultr/terraform-provider-vultr/releases.atom"
-      - "https://github.com/runpod/terraform-provider-runpod/releases.atom"
-      - "https://github.com/NVIDIA/gpu-operator/releases.atom"
-      - "https://github.com/NVIDIA/KAI-Scheduler/releases.atom"
-      - "https://github.com/NVIDIA/dcgm-exporter/releases.atom"
-      - "https://github.com/kubernetes-sigs/lws/releases.atom"
-      - "https://github.com/kubernetes-sigs/gateway-api-inference-extension/releases.atom"
-      - "https://github.com/sgl-project/sglang/releases.atom"
-      - "https://github.com/BerriAI/litellm/releases.atom"
-      - "https://github.com/coreweave/sunk-anywhere/commits/main.atom"
     github_repos_watch:
       - "skypilot-org/skypilot"
       - "nebius/terraform-provider-nebius"
@@ -370,23 +290,9 @@ sources:
       - "neo4j"            # Neo4j GraphRAG & Enterprise Knowledge Graphs
     feeds:
       - "https://cloudblog.withgoogle.com/rss/"                                         # Google Cloud Data & AI Blog (OKF v0.x announcements)
-      - "https://github.com/open-knowledge-format/open-knowledge-format/commits/main.atom" # Open Knowledge Format (OKF) Official Spec Updates
       - "https://qdrant.tech/blog/index.xml"                                            # Qdrant Vector & Hybrid Search Engineering Blog
       - "https://weaviate.io/blog/rss.xml"                                              # Weaviate AI Retrieval & Agent Engineering Blog
       - "https://neo4j.com/blog/feed/"                                                  # Neo4j GraphRAG & Knowledge Graph Blog
-      - "https://github.com/VectifyAI/PageIndex/releases.atom"                          # PageIndex Vectorless Reasoning RAG Releases
-      - "https://github.com/microsoft/graphrag/releases.atom"                           # Microsoft GraphRAG Releases
-      - "https://github.com/HKUDS/LightRAG/releases.atom"                               # LightRAG Releases
-      - "https://github.com/infiniflow/ragflow/releases.atom"                           # RAGFlow Deep Document RAG Releases
-      - "https://github.com/run-llama/llama_index/releases.atom"                        # LlamaIndex Releases
-      - "https://github.com/deepset-ai/haystack/releases.atom"                          # Haystack Releases
-      - "https://github.com/mem0ai/mem0/releases.atom"                                  # Mem0 Agent Memory Releases
-      - "https://github.com/getzep/graphiti/releases.atom"                              # Zep Graphiti Temporal KG Releases
-      - "https://github.com/letta-ai/letta/releases.atom"                               # Letta (MemGPT) Releases
-      - "https://github.com/qdrant/qdrant/releases.atom"                                # Qdrant Releases
-      - "https://github.com/weaviate/weaviate/releases.atom"                            # Weaviate Releases
-      - "https://github.com/pgvector/pgvector/releases.atom"                            # pgvector Releases
-      - "https://github.com/explodinggradients/ragas/releases.atom"                     # Ragas RAG Evaluation Releases
     github_repos_watch:
       - "VectifyAI/PageIndex"             # Vectorless Reasoning-Based RAG
       - "microsoft/graphrag"              # Microsoft GraphRAG
@@ -421,16 +327,6 @@ sources:
       - "https://pytorch.org/blog/feed/"                                   # PyTorch Official Blog
       - "https://stackoverflow.blog/feed/"                                 # Stack Overflow Blog & Developer Survey
       - "https://hai.stanford.edu/news/rss.xml"                            # Stanford HAI (AI Index & Policy/Market Research)
-      - "https://github.com/langchain-ai/langchain/releases.atom"          # LangChain Releases
-      - "https://github.com/langchain-ai/langgraph/releases.atom"          # LangGraph Releases
-      - "https://github.com/pydantic/pydantic-ai/releases.atom"            # PydanticAI Releases
-      - "https://github.com/fastapi/fastapi/releases.atom"                 # FastAPI Releases
-      - "https://github.com/pytorch/pytorch/releases.atom"                 # PyTorch Releases
-      - "https://github.com/Arize-ai/phoenix/releases.atom"                # Arize Phoenix LLM Observability & Evals Releases
-      - "https://github.com/promptfoo/promptfoo/releases.atom"             # Promptfoo LLM Eval & Red-Teaming Releases
-      - "https://github.com/confident-ai/deepeval/releases.atom"           # DeepEval LLM Evaluation Framework Releases
-      - "https://github.com/kamranahmedse/developer-roadmap/releases.atom" # roadmap.sh Updates
-      - "https://github.com/rasbt/LLMs-from-scratch/commits/main.atom"     # LLMs from Scratch (PyTorch) Updates
     github_repos_watch:
       - "langchain-ai/langchain"
       - "langchain-ai/langgraph"
@@ -487,19 +383,6 @@ sources:
       - "https://mattias.engineer/index.xml"
       - "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureToolsBlog"
       - "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog"
-      - "https://devblogs.microsoft.com/devops/feed/"
-      - "https://github.com/hashicorp/terraform/releases.atom"
-      - "https://github.com/opentofu/opentofu/releases.atom"
-      - "https://github.com/hashicorp/terraform-provider-azurerm/releases.atom"
-      - "https://github.com/Azure/terraform-provider-azapi/releases.atom"
-      - "https://github.com/Azure/alz-terraform-accelerator/releases.atom"
-      - "https://github.com/Azure/aztfexport/releases.atom"
-      - "https://github.com/gruntwork-io/terragrunt/releases.atom"
-      - "https://github.com/terramate-io/terramate/releases.atom"
-      - "https://github.com/terraform-linters/tflint/releases.atom"
-      - "https://github.com/argoproj/argo-cd/releases.atom"
-      - "https://github.com/fluxcd/flux2/releases.atom"
-      - "https://github.com/crossplane/crossplane/releases.atom"
       - "https://netflixtechblog.com/feed"
       - "https://blog.cloudflare.com/rss/"
       - "https://engineering.fb.com/feed/"

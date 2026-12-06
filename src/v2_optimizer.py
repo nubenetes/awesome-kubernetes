@@ -1166,7 +1166,10 @@ class V2VisionEngine:
                 or (l.get("stars") or 0) in (3, 4)
             ]
             
-            if debate_candidates:
+            enable_debate = os.getenv("ENABLE_DEBATE", "true").lower() == "true"
+            if debate_candidates and not enable_debate:
+                log_event("[BUDGET] Phase 2 Multi-Agent Debate disabled (ENABLE_DEBATE=false).")
+            elif debate_candidates:
                 log_event(f"[*] Agent Phase 2: Multi-Agent Consensus & Debate Protocol ({len(debate_candidates)} candidates)...")
                 from src.v2_debate import run_debate_protocol
                 for item in debate_candidates:

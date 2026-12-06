@@ -56,6 +56,7 @@
     *   [7.4. Strategic Selection: Pay-As-You-Go vs. Subscription](#74-strategic-selection-pay-as-you-go-vs-subscription)
     *   [7.5. Agentic Data Flow](#75-agentic-data-flow)
     *   [7.6. Strategic Benefits](#76-strategic-benefits)
+    *   [7.7. December 2026 FinOps Overhaul: Incident Audit, Cost Controls, and Active Configuration](#77-december-2026-finops-overhaul-incident-audit-cost-controls-and-active-configuration)
 8.  [8. The Agentic AI Engine](#8-the-agentic-ai-engine)
 9.  [9. GitHub Workflows and Automation](#9-github-workflows-and-automation)
     *   [9.1. Workflow Inventory and Manual Control Matrix](#91-workflow-inventory-and-manual-control-matrix)
@@ -878,24 +879,24 @@ Nubenetes utilizes a **Performance-First / Cost-Optimized** hybrid model.
 | **Economy** | 100% Gemini Flash | 2.2k | 37.6M | **€2.60** | **$2.82** |
 
 #### 2. Standard Pipeline Execution (Incremental)
-Cost per automated workflow run on the `master` trunk branch.
+Cost per automated workflow run on the `master` trunk branch (post-December 2026 FinOps overhaul).
 
 | Execution Type | Frequency | New Links | Model Tier | Cost per Run (EUR) |
 | :--- | :--- | :---: | :--- | :---: |
-| **Daily Curation** | 1/day | 25-50 | Flash + Pro | **€0.07** |
-| **Weekly Discovery** | 1/week | 100-200 | Pro Elite | **€0.41** |
-| **Monthly Health Pass** | 2/month | 17,110 | Local Cache | **€0.00** |
-| **V2 Elite Sync** | On demand | 0-100 | Flash (Upgraded) | **€0.02** |
-| **Safe PR Gatekeeper** | Per PR event | 1-10 | GitHub Models / Flash-Lite | **€0.00** |
+| **Monthly Agentic Curation (`01.1`)** | 1/month | Up to 150 | Free-First (GitHub Models / Free Key) -> `gemini-2.5-flash` / `lite` | **€0.00–€0.12** (Hard cap **€1.00**) |
+| **Weekly Intelligence Digest (`09`)** | 1/week | Incremental | Free-First -> `gemini-2.5-flash` | **€0.00–€0.04** (Hard cap **€0.25**) |
+| **Quarterly Link Cleaner (`02.1`)** | 1/quarter | 17,000+ health | Local Cache + `gemini-2.5-flash` (capped rescue) | **€0.00–€0.20** (Hard cap **€0.75**) |
+| **V2 Elite Sync (`04.1` / `04.2`)** | Per merge | Derived V2 | Deterministic `--render-only` | **€0.00** (Zero AI tokens) |
+| **Safe PR Gatekeeper (`07.1`)** | Per PR event | 1-3 | GitHub Models / `GEMINI_FREE_PR_KEY` | **€0.00** |
 
 #### 3. Monthly Operational Footprint (OPEX)
-Projected monthly budget for 24/7 autonomous maintenance.
+Projected monthly budget for 24/7 autonomous maintenance with December 2026 FinOps controls active.
 
-| Monthly Load | Est. Pipelines | Total New Links | Est. Monthly Cost (EUR) | ROI (Manual vs AI) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Standard** | 35 | 1,200 | **€4.46** | ~160 hrs saved |
-| **Aggressive Surge** | 60 | 3,500 | **€11.32** | ~450 hrs saved |
-| **Maintenance** | 10 | 100 | **€0.51** | ~20 hrs saved |
+| Monthly Load | Est. Pipelines | Total New Links | Est. Monthly Cost (EUR) | Est. Cost (USD) | ROI (Manual vs AI) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Standard (6-Lever FinOps)** | 10 | 150 | **€0.00–€0.30** | **$0.00–$0.32** | ~80 hrs saved |
+| **Hard Ceiling (All Crons Hit Max Cap)** | 10 | 400+ | **<= €5.50** | **<= $5.79** | Mathematical ceiling |
+| **Pre-FinOps Legacy Incident (`PR #705`)** | 1 | 1,262 | **~€47.75** real (`€25.70–€35.74+` tokens/grounding) | **~$50.26** | Eliminated |
 
 ### 7.2. Efficiency and Performance Metrics
 Achieves **>90% cost reduction** compared to full-Pro architectures and restores the **30-minute execution standard** by utilizing the **Zero-Redundancy Pipeline**, multi-tier caching, global concurrency semaphores, and structured batching.
@@ -988,6 +989,60 @@ graph TD
 - **Linguistic Diversity and Global Access**: V1 preserves native language descriptions, while the V2 Portal provides professional English summaries and language tagging.
 - **License & Compliance Guard**: Automated monitoring of repository licenses (Mandate 33). Transitions to restrictive models trigger penalties and review flags.
 - **Social Proof & Reputation Filter**: Real-time community vetting (Reddit, Hacker News) to eliminate unstable tools or "vaporware".
+
+### 7.7. December 2026 FinOps Overhaul: Incident Audit, Cost Controls, and Active Configuration
+
+Following a December 2026 cost-spike incident, Nubenetes underwent a full FinOps hardening overhaul to guarantee that automated runs never trigger unexpected billing spikes and always report true EUR costs.
+
+#### 1. Root-Cause Audit of the 06 December 2026 Incident (Run `47670889931` / PR `#705`)
+- **Volume Processed:** `1,262` unique links (`687` included, `572` filtered = **45.3% noise**), consuming `2,481` paid Gemini calls (`11.61M` prompt tokens, `1.12M` visible completion tokens, and `717` Google Search Grounding calls).
+- **Why the Legacy Estimator Underreported (`€5.50` vs. Real Spend):**
+  1. Legacy rates assumed obsolete 2025 pricing (`€0.28/€1.60` for Fast instead of December 2026 `gemini-4-hydrogen` rates of `$1.50/$7.50` per 1M = `€1.45/€7.15`).
+  2. `thoughtsTokenCount` (internal reasoning tokens, billed by Google at full output token rates) and `toolUsePromptTokenCount` were ignored by `GeminiSessionTracker`.
+  3. All `717` Google Search Grounding calls (`$14.00 / 1,000` queries overage) were omitted from the PR cost figure.
+- **True Cost vs. Observed Google AI Studio Billing:**
+  - **Recalculated Visible Tokens Only:** **`€25.70`** (~`$27.05`).
+  - **Recalculated Tokens + Min Grounding (`717` calls):** **`€35.74+`** (~`$37.62+`).
+  - **Real Observed Google AI Studio `/spend` Delta:** **`~€47.75`** (~`$50.26`; monthly spend counter jumped from `€7.82` to `€55.57 / €75.00`), driven by unlogged `thoughtsTokenCount` (~`5M` additional output tokens) plus Grounding queries.
+- **Three Largest Cost Leaks Identified:**
+  1. **Broken Debate Band (`0 / 197` Accepted):** `src/v2_debate.py` escalated scores `[60, 75]` into 3-persona grounded debates + Frontier (`gemini-4-carbon`, `€19.00/1M` output) synthesis, even though `Curator` required `>= 80`. Result: `591` redundant grounded searches and **0** accepted links out of `197` debates (`~41%` of total token cost).
+  2. **Prompt Bloat (`~8,838` tokens per call):** Injecting all 61 mandates from `GEMINI.md` into `1,219` scoring/debate prompts consumed `~9.7M` prompt tokens.
+  3. **Source Duplication & Lack of Triage:** `108` `releases.atom` feeds duplicated `github_repos_watch`, `4` `commits/main.atom` feeds ingested raw commits, undated RSS posts were stamped `now()`, single feeds injected up to `104` items, and `0%`-yield feeds consumed full HTML scraping + LLM evaluation.
+
+#### 2. Before vs. After Cost Comparison (EUR Primary, USD Reference)
+
+| Architecture Stage | Typical Cost per Monthly Run | Worst-Case Ceiling per Run | Typical Monthly OPEX (All Crons) | Cost Reduction vs. Incident |
+| :--- | :---: | :---: | :---: | :---: |
+| **Baseline Incident (`PR #705`, pre-FinOps)** | **~€47.75** real (~`$50.26`) / `€25.70–€35.74+` logged | Unbounded (time-only `240m`) | **€55.57+** (`~$58.49+`) | Baseline (0%) |
+| **Phase 1 (`PR #707`, Hard EUR Guard + Calibrated Rates)** | **€0.60–€1.10** (`~$0.63–$1.16`) | **€1.50** (`~$1.58`) | **<= €9.00** (`<= $9.47`) | **~98% reduction** |
+| **Phase 2 (6-Lever FinOps Architecture — Current)** | **€0.00–€0.12** (`~$0.00–$0.13`) | **€1.00** (`~$1.05`) | **€0.00–€0.30** (`<= €5.50` hard sum) | **>99% reduction** |
+
+#### 3. Active Configuration and Disabled Features Matrix (Justified by Cost)
+
+| FinOps Lever / Feature | Status | Exact Setting / Location | Cost Justification |
+| :--- | :--- | :--- | :--- |
+| **1. Free-First AI Cascade** | **Enabled** | `GEMINI_FREE_FIRST=true` (`models: read` + `GEMINI_FREE_PR_KEY`) in `01.1`, `01.2`, `03.2`, `03.3`, `09` | Routes non-grounded calls through GitHub Models (`€0.00`) and `GEMINI_FREE_PR_KEY` (`€0.00`) before touching Pay-As-You-Go (`GEMINI_API_KEY_1`). |
+| **2. Cheaper Model Pinning** | **Pinned** | `GEMINI_FAST_MODEL=gemini-2.5-flash` (`€0.30/€2.40`) and `GEMINI_LITE_MODEL=gemini-2.5-flash-lite` (`€0.12/€0.45`) | Replaces `gemini-4-hydrogen` (`€1.45/€7.15`) and `gemini-4-carbon` (`€3.80/€19.00`), cutting unit token prices by **3x–15x**; Lite handles triage, FastPass, rebuttals, and heading placement. |
+| **3. Two-Stage Triage Funnel** | **Enabled** | `CURATION_TWO_STAGE_TRIAGE=true` (`_triage_assets_fast` in `src/agentic_curator.py`, batch 50) | Filters Title + URL + 200-char snippet via Free/Lite **before** downloading full HTML or running Stage-2 `Curator` (eliminates ~50–70% noise at near-zero cost). |
+| **4. Source and Volume Selectivity** | **Enabled** | `RSS_MAX_PER_FEED=5`, `CURATION_MAX_LINKS=150`, undated RSS skipped, `117` redundant/0%-yield feeds removed from `data/curation_sources.yaml` | Eliminated `108` duplicate `releases.atom` feeds, `4` `commits/main.atom` feeds, `3` press/0%-yield feeds, pre-releases (`alpha`/`beta`/`rc`), roundup/hiring noise, and repeated repo releases. |
+| **5. Compact Scoring Mandates** | **Enabled** | `get_scoring_mandates()` in `src/mandate_ingestor.py` | Compresses injected mandates from `~8,838` tokens (all 61 mandates) to `~450` tokens (8 evaluation mandates), saving **~94% input tokens** per call. |
+| **6. Multi-Agent Debate Panel** | **Disabled in Crons** | `ENABLE_DEBATE=false` in `01.1`, `01.2`, `03.2` (opt-in `true` for manual runs; band tightened to `76–82`, cap `GEMINI_MAX_DEBATES_PER_RUN=25`) | Eliminated the `0/197` accepted debate loop (`~41%` of PR `#705` cost); `Curator` + `FastPass` scores suffice for automated runs. |
+| **7. Google Search Grounding** | **Disabled in Curator/Debaters** | `CURATOR_USE_GROUNDING=false`, `Debater-* use_grounding=False`, capped by `GEMINI_MAX_GROUNDED_CALLS` (`10–25`) | Avoids `$14.00 / 1,000` query search fees by relying on direct HTTP page scraping + GitHub REST API metadata; reserved strictly for link rescue and uncontextualized V2 URLs. |
+| **8. Thinking Token Budget Cap** | **Capped** | `GEMINI_FAST_THINKING_BUDGET=0`, `GEMINI_FRONTIER_THINKING_BUDGET=512` in `src/gemini_utils.py` | Prevents hidden chain-of-thought tokens (`thoughtsTokenCount`) from inflating output bills 4x–5x; includes automatic HTTP 400 fallback cache. |
+| **9. Batch API and Context Caching** | **Implemented (Opt-In)** | `GEMINI_USE_BATCH_API=false`, `GEMINI_ENABLE_CONTEXT_CACHE=false`; `cachedContentTokenCount` (90% off) always tracked | Batch API (`-50%`) and explicit Context Cache (`-90%`) are disabled in routine crons because Free-First (`€0.00`) is cheaper; available via env flag for large paid backfills. |
+| **10. Hard EUR Circuit Breaker** | **Enabled** | `GeminiBudgetExceeded` + `GEMINI_MAX_COST_EUR` + `GEMINI_MAX_CALLS` in `src/gemini_utils.py` | Enforces pre-call EUR accounting (including `thoughtsTokenCount`, `toolUsePromptTokenCount`, `totalTokenCount` delta, and `€14/1K` grounding worst-case); exits cleanly saving partial inventory without disabling workflows (`exit 0`, never `exit 42`). |
+
+#### 4. Per-Workflow Hard EUR Ceilings
+
+| Workflow | Trigger | Hard Cost Cap (`GEMINI_MAX_COST_EUR`) | Call Cap (`GEMINI_MAX_CALLS`) | Grounded Cap (`GEMINI_MAX_GROUNDED_CALLS`) |
+| :--- | :--- | :---: | :---: | :---: |
+| `01.1. Automated Agentic Curation` | Monthly 1st / Manual | **€1.00** (configurable) | `250` | `10` |
+| `01.2. Backup-based Curation` | Manual | **€1.00** | `250` | `10` |
+| `02.1. Intelligent Link Cleaner` | Quarterly 1st | **€0.75** | `150` | `25` |
+| `03.2. V2 AI Curator` | Weekly Sun / Post-03.1 | **€0.75** | `200` | `20` |
+| `03.3. V2 Video Hub Builder` | Monthly 1st (weekly stats = €0.00) | **€0.50** | `100` | `10` |
+| `09. Weekly Intelligence Digest` | Weekly Mon | **€0.25** | `80` | `0` |
+| `04.1` / `04.2` / `07.1` | Publish / PR Gatekeeper | **€0.00** (`04.1`/`04.2` zero-AI; `07.1` Free Tier only) | `0` paid | `0` |
 
 ---
 

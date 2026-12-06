@@ -32,6 +32,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  models: read
 
 jobs:
   precheck:
@@ -131,8 +132,13 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           FORCE_ENRICH: ${{ github.event.inputs.force_enrich || 'false' }}
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
           GEMINI_MAX_COST_EUR: '0.50'
           GEMINI_MAX_CALLS: '100'
           GEMINI_MAX_GROUNDED_CALLS: '10'
