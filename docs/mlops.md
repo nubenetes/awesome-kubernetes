@@ -99,6 +99,7 @@
   - **(2026)** [GPU-Accelerated Clustering for Financial Instruments at Scale](https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale) 🌟 - A case study detailing how high-frequency algorithmic finance platforms leverage CUDA-optimized clustering to process millions of complex instruments in real-time.
   - **(2026)** [Measuring the Impact of Personalized Recommendations](https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96?source=rss----2615bd06b42e---4) 🌟 - Netflix outlines its hybrid methodology for causally measuring the value of its personalized recommendation system, using behavioral models and small-scale A/B tests.
   - **(2026)** [GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary](https://engineering.fb.com/2026/10/19/ml-applications/genrecs-tokenization-transforming-ads-recommendation-at-meta-with-stable-model-vocabulary) 🌟 - GenRecs Tokenization marks a paradigm shift in Meta's ads recommendation systems by establishing a stable model vocabulary across diverse feature sets.
+  - **(2026)** [Transformers Model Integration Contracts (MIC)](https://huggingface.co/blog/transformers-mic) 🌟 - Hugging Face's proposed CI standard pairing shrunk CPU-runnable model fixtures with human-reviewed baselines to catch silent framework regressions.
 
 ## ML Infra
 
@@ -125,6 +126,12 @@
   - **(2026)** [Integrating Netflix's Foundation Model into Personalization applications](https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4) 🌟 - An architectural deep-dive into how Netflix integrates large-scale foundation models into personalization applications using embeddings, subgraphs, and fine-tuning to meet strict latency constraints.
   - **(2026)** [Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design) 🌟 - Meta Andromeda represents a significant leap in ads retrieval architecture by leveraging deep model-system co-design optimized for GPU execution.
   - **(2026)** [Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster](https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster) 🌟 - Meta shares the engineering journey behind Prometheus, an unprecedented gigawatt-scale supercluster designed to train massive foundational models.
+  - **(2024)** [4 MLOps Best Practices for Building AI Training Clusters](https://wf.coreweave.com/blog/mlops-best-practices-for-ai-training-clusters) 🌟 - Operational guide covering node health checks, continuous performance benchmarking, Slurm/Kubernetes workload orchestration, and lifecycle automation for GPU training clusters.
+  - **(2026)** [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization) 🌟 - Introduces Tensor Flop Utilization (TFU), a model-agnostic DCGM telemetry proxy for Model FLOPs Utilization (MFU) validated on 6,144 GB200 GPUs and 54.8M GPU-hours.
+  - **(2026)** [Accelerating Reinforcement Learning Weight Refit with the Reshard Collective](https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective) 🌟 - Introduces NVIDIA's open-source NCCL M2N Reshard collective to eliminate redundant data movement when synchronizing weights between disaggregated RL training and inference GPUs.
+  - **(2026)** [Keep Distributed Training Running with Automated Workload Recovery](https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery) 🌟 - Architectural overview of NVIDIA Recovery, an Apache 2.0 control-plane service automating detection, node isolation, and checkpoint restarts for distributed AI training.
+  - **(2026)** [Why your fine-tuning job takes longer than the FLOPs say](https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time) 🌟 - Empirical study of 272 production H200 SFT runs showing analytical FLOP estimates fail (R² = 0.31) while a pre-dispatch CatBoost predictor reaches R² = 0.98 for GPU scheduling.
+  - **(2026)** [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem) 🌟 - Meta's Standard Model Templates modularize production ML configurations, cutting per-model engineering time by 92% across more than 5,000 technique-model deployments.
 
 ## Object Detection Libraries
 
@@ -137,32 +144,6 @@
 - [pypi.org/project/airflow-provider-mlflow](https://pypi.org/project/airflow-provider-mlflow) An Apache Airflow provider to interact with MLflow using Operators and Hooks
 
 ## Kubeflow
-
-**[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) expands agentic Kubernetes operations beyond isolated training jobs, exposing **59 standardized [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) tools** across [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Kubeflow Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and an Agent Skills Catalog. Governed under the [Kubeflow Agents Working Group](https://github.com/kubeflow/community/tree/master/wg-agents) alongside the Linux Foundation's [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation), it brings reproducibility, policy enforcement, and token-efficient tool discovery to production MLOps on Kubernetes.
-
-1. **Unified MLOps Lifecycle (59 Tools Across 5 Pillars)**:
-    - **[Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/)**: Plan, launch, and monitor distributed ML and LLM training jobs.
-    - **[Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/)**: Build, run, and inspect reproducible ML workflow DAGs.
-    - **[Kubeflow Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/)**: Submit, monitor, and manage large-scale distributed Spark data processing jobs.
-    - **[Katib](https://www.kubeflow.org/docs/components/katib/)**: Tune, compare, and optimize hyperparameter sweeps and neural architecture search.
-    - **Agent Skills Catalog**: Discover, learn, and contribute reusable operational MLOps skills.
-2. **Token-Efficient Dynamic Tool Discovery**:
-    - Instead of flooding an LLM's context window with all 59 tool schemas upfront, v0.2 introduces **Progressive mode** (3 discovery tools upfront) and **Semantic mode** (2 intent-search tools upfront) alongside **Full mode** (all 59 tools).
-3. **Shared Controls and Multi-Cluster Portability**:
-    - Enforces cluster auth and policy-based RBAC, explicit confirmation before mutating actions, resilience controls, and optional [OpenTelemetry](https://opentelemetry.io/docs/) tracing.
-    - Runs locally over `stdio` or as a Kubernetes cluster service over **Streamable HTTP**, with [kagent](https://kagent.dev/) and [agentgateway](https://agentgateway.dev/) integrations and platform guidance for local clusters, [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), and [Google GKE](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview).
-
-| Discovery Mode | Upfront Tools Exposed | Best-Fit Scenario | Context Overhead |
-| :--- | :--- | :--- | :--- |
-| **Full Mode** | All 59 tools | Dedicated single-purpose MLOps agents with large context windows | Highest |
-| **Progressive Mode** | 3 tools (discover on demand) | Multi-domain agents exploring Kubeflow components step by step | Low |
-| **Semantic Mode** | 2 tools (search by intent) | High-scale enterprise agents minimizing prompt token cost and latency | Minimal |
-
-<center markdown="1">
-
-[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg)](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)
-
-</center>
 
 - [kubeflow](https://www.kubeflow.org) The Machine Learning Toolkit for Kubernetes
 - [infracloud.io: Machine Learning Orchestration on Kubernetes using Kubeflow](https://www.infracloud.io/blogs/machine-learning-orchestration-kubernetes-kubeflow)
@@ -205,6 +186,8 @@
   - **(2026)** [From Hugging Face to Amazon SageMaker Studio in one click](https://huggingface.co/blog/amazon/one-click-to-sagemaker-studio) 🌟 - Seamlessly deploy open-weight models from the Hugging Face Hub directly into Amazon SageMaker Studio.
   - **(2026)** [Amazon SageMaker AI](https://aws.amazon.com/sagemaker/ai) 🌟 - Fully managed machine learning and foundation model platform featuring SageMaker Unified Studio and SageMaker HyperPod for resilient distributed GPU training on Amazon EKS.
   - **(2026)** [AI on Amazon EKS Blueprints](https://github.com/awslabs/ai-on-eks) 🌟 - Tested production blueprints, Terraform modules, and Helm stacks for running distributed AI/ML training and vLLM/Ray inference workloads on Amazon Elastic Kubernetes Service (EKS).
+  - **(2026)** [Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm](https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm) 🌟 - Replace brittle Slurm lifecycle scripts with declarative, schema-validated cluster extensions for GPU/EFA observability and Active Directory user management on SageMaker HyperPod.
+  - **(2026)** [Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod](https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues) 🌟 - Pinpoint straggler GPUs, XID/ECC faults, and EFA network bottlenecks across EKS and Slurm training clusters using CloudWatch DetectGroupOutliers and DCGM telemetry.
 
 ## Azure ML
 
@@ -283,6 +266,7 @@
 - [zenml.io: ZenML](https://www.zenml.io)
     - [zenml.io/integrations: Explore the MLOps Landscape with ZenML](https://www.zenml.io/integrations) ZenML integrates with many different third-party tools. Once code is organized into a ZenML pipeline, you can supercharge your ML workflows with the best-in-class solutions from various MLOps areas.
     - [registry.terraform.io/modules/zenml-io/zenml-stack](https://registry.terraform.io/modules/zenml-io/zenml-stack)
+  - **(2026)** [Run Forking Now Available in Weights and Biases Models](https://wf.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center) 🌟 - General availability of step-level experiment branching in W&B Models for non-destructive hyperparameter exploration and training recovery.
 
 ## Debugging ML Jobs
 
@@ -290,6 +274,7 @@
     - As machine learning models grow in size and complexity, cloud resources are more and more often required for training. However, debugging training jobs running in the cloud can be time-consuming and challenging. In this blog post, we’ll explore how to attach a visual debugger in VSCode to a remote deep learning training environment, making debugging simpler and more efficient.
     - you'll deploy a local Kubernetes cluster with k3d, install the MLOps workflow orchestration engine Flyte, create a simple training workflow, and finally visually debug it using VSCode and debugpy
   - **(2026)** [Making Failure Diagnosis Reliable with Pensive AI](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4) 🌟 - Netflix's Pensive system automatically diagnoses failed data and ML workloads, recommending retries or code fixes at scale.
+  - **(2026)** [Diagnose Distributed AI Workload Failures with NVIDIA Attribution](https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution) 🌟 - Introduction to NVIDIA Attribution, an open-source diagnostic engine that correlates distributed GPU logs, telemetry, and scheduler state into structured root-cause verdicts.
 
 ## Samples
 
@@ -352,3 +337,8 @@
 </center>
 </details>
 
+## NVIDIA Nemotron
+  - **(2026)** [Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain](https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain) 🌟 - End-to-end post-training recipe using NeMo Gym and NeMo RL to adapt Nemotron models for scientific domains via distillation warm-starts and experimental-data RL.
+
+## NVIDIA Cosmos
+  - **(2026)** [Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos](https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos) 🌟 - Guide to orchestrating synthetic physical AI dataset curation, augmentation, and labeling via coding agents using NVIDIA Cosmos Data Factory blueprints and Apache 2.0 Cosmos Dataset Search.
