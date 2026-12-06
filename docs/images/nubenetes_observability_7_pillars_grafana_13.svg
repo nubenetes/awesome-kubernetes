@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1520" height="92" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#FDBA74">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.5" font-weight="800" fill="#FFFFFF">7 Pillars of Observability: Grafana 13.3.2 OSS &amp; Cloud</text>
+  <text x="1528" y="85" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E2E8F0">Dual AI Plane: Observability for AI + AI for Observability</text>
+
+  <!-- TOP ROW: 7 PILLARS -->
+  
+  <rect x="40" y="134" width="204" height="196" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <path d="M40,146 Q40,134 52,134 L232,134 Q244,134 244,146 L244,176 L40,176 Z" fill="#2563EB"/>
+  <circle cx="64" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="64" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#2563EB">01</text>
+  <text x="154" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Metrics</text>
+  <rect x="52" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="142" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Prometheus &amp;</text>
+  <text x="142" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana Mimir</text>
+  <rect x="58" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="142" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">High-cardinality</text>
+  <rect x="259" y="134" width="204" height="196" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <path d="M259,146 Q259,134 271,134 L451,134 Q463,134 463,146 L463,176 L259,176 Z" fill="#059669"/>
+  <circle cx="283" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="283" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#059669">02</text>
+  <text x="373" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Logs</text>
+  <rect x="271" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="361" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana Loki &amp;</text>
+  <text x="361" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">OTel Logs</text>
+  <rect x="277" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="361" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Indexed streams</text>
+  <rect x="478" y="134" width="204" height="196" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <path d="M478,146 Q478,134 490,134 L670,134 Q682,134 682,146 L682,176 L478,176 Z" fill="#7C3AED"/>
+  <circle cx="502" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="502" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#7C3AED">03</text>
+  <text x="592" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Traces</text>
+  <rect x="490" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.2"/>
+  <text x="580" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana Tempo &amp;</text>
+  <text x="580" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">OTel Traces</text>
+  <rect x="496" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="580" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">End-to-end spans</text>
+  <rect x="697" y="134" width="204" height="196" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <path d="M697,146 Q697,134 709,134 L889,134 Q901,134 901,146 L901,176 L697,176 Z" fill="#D97706"/>
+  <circle cx="721" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="721" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#D97706">04</text>
+  <text x="811" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Profiling</text>
+  <rect x="709" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="799" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana</text>
+  <text x="799" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Pyroscope</text>
+  <rect x="715" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="799" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">CPU / GPU flames</text>
+  <rect x="916" y="134" width="204" height="196" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.6"/>
+  <path d="M916,146 Q916,134 928,134 L1108,134 Q1120,134 1120,146 L1120,176 L916,176 Z" fill="#0284C7"/>
+  <circle cx="940" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="940" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0284C7">05</text>
+  <text x="1030" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">RUM &amp; Synth</text>
+  <rect x="928" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1018" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana Faro &amp;</text>
+  <text x="1018" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana k6</text>
+  <rect x="934" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1018" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">UX &amp; probes</text>
+  <rect x="1135" y="134" width="204" height="196" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <path d="M1135,146 Q1135,134 1147,134 L1327,134 Q1339,134 1339,146 L1339,176 L1135,176 Z" fill="#0F766E"/>
+  <circle cx="1159" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="1159" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0F766E">06</text>
+  <text x="1249" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">eBPF Kernel</text>
+  <rect x="1147" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="1237" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Grafana Beyla &amp;</text>
+  <text x="1237" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">OTel eBPF</text>
+  <rect x="1153" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1237" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Zero-code L4/L7</text>
+  <rect x="1354" y="134" width="204" height="196" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.6"/>
+  <path d="M1354,146 Q1354,134 1366,134 L1546,134 Q1558,134 1558,146 L1558,176 L1354,176 Z" fill="#C2410C"/>
+  <circle cx="1378" cy="155" r="12" fill="#FFFFFF"/>
+  <text x="1378" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#C2410C">07</text>
+  <text x="1468" y="160" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">AI &amp; Agentic</text>
+  <rect x="1366" y="190" width="180" height="58" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="1456" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">OTel GenAI &amp;</text>
+  <text x="1456" y="234" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">OpenLIT / Evals</text>
+  <rect x="1372" y="264" width="168" height="44" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1456" y="291" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Tokens, RAG &amp; cost</text>
+
+  <!-- Collector Convergence Bar -->
+  <rect x="40" y="348" width="1520" height="46" rx="10" fill="#0F172A"/>
+  <text x="800" y="376" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Unified Collection &amp; OTLP Pipeline:  Grafana Alloy  ·  OpenTelemetry Collector  ·  OpenLIT GenAI SDKs  ·  eBPF Probes</text>
+
+  <!-- MIDDLE LEFT: Grafana 13.3.2 OSS (Self-Managed Core) (y=414..852, w=745) -->
+  <rect x="40" y="414" width="745" height="438" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <path d="M40,428 Q40,414 54,414 L771,414 Q785,414 785,428 L785,462 L40,462 Z" fill="#C2410C"/>
+  <text x="412" y="444" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">Grafana 13.3.2 OSS  (Self-Managed Core &amp; LGTM+)</text>
+
+  <rect x="62" y="480" width="701" height="78" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="82" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Cross-Dashboard Variables</text>
+  <text x="82" y="535" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Preserve shared filter state &amp; template context cleanly when navigating across dashboards.</text>
+
+  <rect x="62" y="572" width="701" height="78" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="82" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Notebooks for Live Investigations</text>
+  <text x="82" y="627" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Capture panels, PromQL/LogQL/TraceQL queries &amp; incident notes in collaborative timelines.</text>
+
+  <rect x="62" y="664" width="701" height="78" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="82" y="694" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">v13.3.2 Security &amp; Folder Provisioning Hardening</text>
+  <text x="82" y="719" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Includes refreshed visual UI, targeted CVE security patches &amp; folder provisioning fixes.</text>
+
+  <rect x="62" y="756" width="701" height="78" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="82" y="786" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Kubernetes LGTM+ Stack Integration</text>
+  <text x="82" y="811" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Deploy self-hosted Mimir, Loki, Tempo, Pyroscope &amp; Beyla via Helm on AKS / EKS / GKE.</text>
+
+  <!-- MIDDLE RIGHT: Grafana Cloud Dual AI Plane (y=414..852, w=745) -->
+  <rect x="815" y="414" width="745" height="438" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+  <path d="M815,428 Q815,414 829,414 L1546,414 Q1560,414 1560,428 L1560,462 L815,462 Z" fill="#0F766E"/>
+  <text x="1187" y="444" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">Grafana Cloud  —  Dual AI Plane (Managed Ecosystem)</text>
+
+  <!-- Subcard 1: Observability FOR AI -->
+  <rect x="837" y="480" width="701" height="172" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="837" y="480" width="8" height="172" rx="4" fill="#2563EB"/>
+  <text x="862" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#1E3A8A">1. Observability FOR AI  (Monitoring GenAI &amp; Agents)</text>
+  <text x="862" y="542" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• LLM &amp; Multi-Agent Trace Chains: inspect tool calls, prompts &amp; reasoning spans</text>
+  <text x="862" y="568" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Token &amp; Unit-Cost Economics: real-time input/output token spend per model/route</text>
+  <text x="862" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Online Evaluations &amp; Drift Guards: LLM-as-a-judge checks for hallucinations</text>
+  <text x="862" y="624" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">Stack: OTel GenAI Semantic Conventions + OpenLIT -&gt; Grafana OTLP Gateway</text>
+
+  <!-- Subcard 2: AI FOR Observability -->
+  <rect x="837" y="668" width="701" height="166" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="837" y="668" width="8" height="166" rx="4" fill="#0D9488"/>
+  <text x="862" y="700" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#065F46">2. AI FOR Observability  (Grafana Assistant &amp; Watchers)</text>
+  <text x="862" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Root-Cause Investigation: summarize massive distributed traces &amp; latency spikes</text>
+  <text x="862" y="756" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Assistant Dashboard Plans: generate &amp; refine dashboards via natural language</text>
+  <text x="862" y="782" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1E293B">• Proactive Watchers &amp; Notebooks: pull automated AI findings into Notebooks</text>
+  <text x="862" y="812" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">Tight integration between Grafana 13.3 UI workflows and Grafana Cloud AI</text>
+
+  <!-- Bottom OSS vs Cloud Boundary Bar -->
+  <rect x="40" y="870" width="1520" height="82" rx="12" fill="#0F172A"/>
+  <text x="800" y="902" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#FDBA74">Architectural Boundary: Grafana 13.3.2 OSS vs. Grafana Cloud AI</text>
+  <text x="800" y="929" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#E2E8F0">Self-managed Grafana 13.3.2 OSS provides UI, Variables, Notebooks &amp; CVE patches  |  Managed Grafana Cloud adds full Agent/LLM AI Observability &amp; Assistant Watchers</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">7 PILLARS OF OBSERVABILITY / GRAFANA 13.3.2 OSS &amp; CLOUD / AI OBSERVABILITY</text>
+</svg>
