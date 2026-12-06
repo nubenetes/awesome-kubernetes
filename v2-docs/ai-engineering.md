@@ -21,6 +21,42 @@ description: "Curated, AI-ranked AI Engineering Roadmap resources for the 2026 C
 !!! abstract "Deep-Dive Topic Pages"
     [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
 
+## Architectural Blueprint: AI Engineer vs. ML Engineer — Model Layer vs. Product Layer
+
+!!! info "Core Framing: ML Engineers Build and Optimize Models; AI Engineers Build Agentic Products"
+    Industry job postings frequently conflate **ML Engineers** and **AI Engineers**, yet their primary engineering layers differ sharply. **ML Engineers** operate at the **model and GPU compute layer** (training, fine-tuning, quantization, inference latency, and cluster scheduling), whereas **AI Engineers** operate at the **product and agentic application layer** (foundation model orchestration, RAG, vector databases, MCP tools, guardrails, automated evals, and context design). Always evaluate the role by its architectural layer rather than job title alone.
+
+### ML Engineer (Model and Compute Layer) vs. AI Engineer (Product and Agentic Layer)
+
+1. **ML Engineer — Model Training, Fine-Tuning and Serving Runtime**:
+    - **Model Development & Fine-Tuning**: Trains architectures from scratch or adapts open weights (LoRA, QLoRA, SFT, RLHF/DPO) using **[PyTorch](https://pytorch.org/docs/stable/index.html)**, **[Hugging Face Transformers](https://huggingface.co/docs/transformers/index)**, and experiment/model registries such as **[MLflow](https://mlflow.org/docs/latest/index.html)**.
+    - **Distributed GPU Pipelines & Scheduling**: Runs multi-node training and hyperparameter sweeps on Kubernetes GPU fleets orchestrated by **[Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/)**, **[KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html)**, and quota-aware batch queueing via **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)**.
+    - **Inference Latency & Model Monitoring**: Owns deployment throughput, KV-cache efficiency, quantization (FP8/AWQ), time-to-first-token (TTFT) / tokens-per-second via **[vLLM](https://docs.vllm.ai/en/latest/)** and **[KServe](https://kserve.github.io/website/)**, plus data/model drift monitoring.
+2. **AI Engineer — Foundation Model Products, RAG and Agent Systems**:
+    - **Prompts, Retrieval & Vector Memory**: Designs production systems atop frontier and open-weight models using structured outputs, prompt engineering, hybrid search, chunking, and embeddings backed by **[LlamaIndex](https://docs.llamaindex.ai/en/stable/)** and vector engines like **[Qdrant](https://qdrant.tech/documentation/)**.
+    - **Agent Orchestration, Tools & Context Design**: Builds stateful multi-step workflows, durable memory, tool-calling APIs, and context window budgets with **[LangGraph](https://langchain-ai.github.io/langgraph/)**, **[Google ADK](https://google.github.io/adk-docs/)**, **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)**, and the **[Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction)**.
+    - **Guardrails & Automated Evals**: Enforces input/output policy safety and regression gates in CI/CD via **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)**, **[Ragas](https://docs.ragas.io/en/stable/)**, and end-to-end tracing via **[OpenTelemetry](https://opentelemetry.io/docs/)**.
+
+### Role Overlap, Hiring Caveats and Career On-Ramp
+
+- **Two Critical Industry Caveats**: First, the boundary is a spectrum rather than a hard wall — both roles evaluate outputs, ship containerized services, and collaborate on targeted fine-tuning vs. prompt/RAG tradeoffs. Second, role definitions vary widely between startups and enterprises, so always read the technical stack in the job description instead of relying solely on the title.
+- **On-Ramp for Software, IT, DevOps and SRE Engineers**: Engineers transitioning from software engineering, cloud operations, DevOps, or SRE typically find **AI Engineering** the smoother entry point because it leans heavily on APIs, async state, containers, CI/CD, security, and observability rather than research mathematics — while Kubernetes platform engineers naturally bridge both worlds via GPU scheduling and inference gateways.
+
+| Dimension | ML Engineer (Model Layer) | Shared Overlap Bridge | AI Engineer (Product Layer) |
+| :--- | :--- | :--- | :--- |
+| **Primary Artifact** | Trained weights, LoRA adapters, quantized runtimes | Golden eval suites, containerized microservices | Prompt systems, RAG pipelines, MCP tools, agents |
+| **Core Bottleneck** | VRAM headroom, TTFT/TPOT latency, training convergence | Quality vs. latency vs. unit-cost tradeoffs | Context fidelity, tool reliability, hallucination rate |
+| **Primary Stack** | [PyTorch](https://pytorch.org/docs/stable/index.html), [HF Transformers](https://huggingface.co/docs/transformers/index), [vLLM](https://docs.vllm.ai/en/latest/), [MLflow](https://mlflow.org/docs/latest/index.html) | [OpenTelemetry](https://opentelemetry.io/docs/), CI/CD, Containers, Targeted Fine-Tuning | [LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [LlamaIndex](https://docs.llamaindex.ai/en/stable/), [MCP](https://modelcontextprotocol.io/introduction), [Qdrant](https://qdrant.tech/documentation/) |
+| **Safety and Quality** | Bias/drift checks, benchmark perplexity, GPU SLOs | Online/offline evals, canary rollouts, rollback gates | [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), [Ragas](https://docs.ragas.io/en/stable/), PII/injection filters |
+| **Kubernetes Touchpoint** | [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html), [Kueue](https://kueue.sigs.k8s.io/docs/overview/), [KServe](https://kserve.github.io/website/) | Serving gateways, autoscaling, OTel FinOps telemetry | Agent pods, async queues, MCP servers, eval CI jobs |
+
+<center markdown="1">
+
+[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](/images/nubenetes_ai_engineer_vs_ml_engineer.svg)](/images/nubenetes_ai_engineer_vs_ml_engineer.svg)
+
+</center>
+
+
 ## Executive Summary: Why Python Alone Is Not Enough in 2026
 
 1. [Specialized Deep-Dive Pillar Hubs](#specialized-deep-dive-pillar-hubs)

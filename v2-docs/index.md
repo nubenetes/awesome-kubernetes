@@ -1090,6 +1090,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Career and Architecture Blueprint: AI Engineer vs. ML Engineer
+
+!!! info "Model Layer vs. Product Layer — Shared Overlap Bridge and Engineering On-Ramp"
+    **ML Engineers** build and optimize the **model and GPU compute layer** ([PyTorch](https://pytorch.org/docs/stable/index.html), [Hugging Face Transformers](https://huggingface.co/docs/transformers/index), [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html), [vLLM](https://docs.vllm.ai/en/latest/), [KServe](https://kserve.github.io/website/)), whereas **AI Engineers** build the **product and agentic layer** ([LlamaIndex](https://docs.llamaindex.ai/en/stable/), [Qdrant](https://qdrant.tech/documentation/), [LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [MCP](https://modelcontextprotocol.io/introduction), [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), [Ragas](https://docs.ragas.io/en/stable/)). Both share CI/CD, evals, and [OpenTelemetry](https://opentelemetry.io/docs/) on Kubernetes. Expand below or read the full comparison in [AI Engineering](ai-engineering.md#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Model Layer · Product Layer · Shared Bridge · RAG &amp; MCP · vLLM &amp; KServe · Career On-Ramp</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧭 Expand AI Engineer vs. ML Engineer Architectural Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **ML Engineer — Model &amp; Compute Layer ([PyTorch](https://pytorch.org/docs/stable/index.html), [HF Transformers](https://huggingface.co/docs/transformers/index), [vLLM](https://docs.vllm.ai/en/latest/), [MLflow](https://mlflow.org/docs/latest/index.html))**
+    - Owns training, LoRA/QLoRA fine-tuning, quantization, distributed GPU pipelines ([Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html), [Kueue](https://kueue.sigs.k8s.io/docs/overview/)), serving via [KServe](https://kserve.github.io/website/), latency SLOs, and drift monitoring.
+2. **AI Engineer — Product &amp; Agentic Layer ([LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [MS Agent Framework](https://github.com/microsoft/agent-framework), [MCP](https://modelcontextprotocol.io/introduction))**
+    - Owns foundation model orchestration, hybrid RAG &amp; vector stores ([LlamaIndex](https://docs.llamaindex.ai/en/stable/), [Qdrant](https://qdrant.tech/documentation/)), context budgeting, durable state, safety guardrails ([NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)), and automated evals ([Ragas](https://docs.ragas.io/en/stable/)).
+3. **Shared Overlap Bridge &amp; Career On-Ramp ([OpenTelemetry](https://opentelemetry.io/docs/), Kubernetes)**
+    - Roles overlap across evals, containers, targeted fine-tuning, and FinOps telemetry—always read the JD beyond the title; engineers from Software, IT, DevOps, and SRE backgrounds enter fastest via AI Engineering.
+
+👉 [**Explore the full AI Engineer vs. ML Engineer matrix and blueprint in AI Engineering →**](ai-engineering.md#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
