@@ -11,9 +11,9 @@ on:
         required: true
         default: '2026-05-15'
       days_back:
-        description: 'Last N days (e.g. 7). Overrides start date if filled'
+        description: 'Last N days (default 35; clear for full historical mode)'
         required: false
-        default: ''
+        default: '35'
       exclude_accounts:
         description: 'Accounts to exclude (comma separated, e.g. nubenetes,OpenAI)'
         required: false
@@ -81,7 +81,7 @@ on:
       historical_mode:
         description: 'Activate Historical Mode'
         required: false
-        default: 'true'
+        default: 'false'
         type: boolean
       historical_chunked:
         description: 'Chunk execution (multiple PRs)'
@@ -110,6 +110,7 @@ concurrency:
 jobs:
   agentic-curation-process:
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     # This job can now be triggered from any branch but will always checkout 'master' (trunk)
     steps:
       - name: Repository Synchronization
@@ -170,7 +171,8 @@ jobs:
           HISTORICAL_CHUNKED: ${{ github.event.inputs.historical_chunked || 'false' }}
           HISTORICAL_UNTIL_DATE: ${{ github.event.inputs.historical_until_date || '' }}
           CURATION_START_DATE: ${{ github.event.inputs.start_date || '2026-05-15' }}
-          CURATION_DAYS_BACK: ${{ github.event.inputs.days_back || '' }}
+          CURATION_DAYS_BACK: ${{ github.event_name == 'schedule' && '35' || github.event.inputs.days_back }}
+          CURATION_MAX_MINUTES: '240'
           EXCLUDE_ACCOUNTS: ${{ github.event.inputs.exclude_accounts || '' }}
           INCLUDE_K8S: ${{ github.event.inputs.include_k8s || 'true' }}
           INCLUDE_NETWORKING: ${{ github.event.inputs.include_networking || 'true' }}

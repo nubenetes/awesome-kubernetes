@@ -135,7 +135,7 @@ class TestGeminiModelSelector(unittest.TestCase):
         self.assertEqual(meta["gemini-4-ultra-lite"]["tier"], "lite")
         self.assertEqual(select_models_for_task(pool, meta, prefer_flash=True)[0], "gemini-4-ultra-fast")
 
-    def test_unversioned_aliases_and_grounding_override(self):
+    def test_unversioned_aliases_and_grounding_respects_prefer_flash(self):
         pool, meta = _build_catalog([
             {"name": "models/gemini-pro"},
             {"name": "models/gemini-pro-latest"},
@@ -144,10 +144,14 @@ class TestGeminiModelSelector(unittest.TestCase):
         ])
         self.assertTrue(meta["gemini-pro"]["is_evergreen"])
         self.assertTrue(meta["gemini-pro-latest"]["is_evergreen"])
-        # use_grounding=True must force frontier path even when prefer_flash=True
-        grounding = select_models_for_task(pool, meta, prefer_flash=True, use_grounding=True)
-        self.assertEqual(grounding[0], "gemini-4-carbon")
-        self.assertNotIn("gemini-4-hydrogen", grounding)
+        # prefer_flash=True with use_grounding=True stays on Fast tier for cost control
+        fast_grounded = select_models_for_task(pool, meta, prefer_flash=True, use_grounding=True)
+        self.assertEqual(fast_grounded[0], "gemini-4-hydrogen")
+        self.assertNotIn("gemini-4-carbon", fast_grounded)
+        # prefer_flash=False with use_grounding=True selects Frontier tier
+        frontier_grounded = select_models_for_task(pool, meta, prefer_flash=False, use_grounding=True)
+        self.assertEqual(frontier_grounded[0], "gemini-4-carbon")
+        self.assertNotIn("gemini-4-hydrogen", frontier_grounded)
 
     def test_discovery_fallback_is_not_sticky(self):
         class _FakeResp:
@@ -200,8 +204,8 @@ class TestGeminiRetryResilience(unittest.TestCase):
     def tearDown(self):
         gemini_utils.THROTTLED_MODELS.clear()
 
-    def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1):
-        pool, meta = _build_catalog([
+    def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1, prefer_flash=False, catalog_entries=None):
+        pool, meta = _build_catalog(catalog_entries or [
             {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
             {"name": "models/gemini-4-argon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
         ])
@@ -246,6 +250,7 @@ class TestGeminiRetryResilience(unittest.TestCase):
                             "test prompt",
                             response_format="json",
                             max_retries=max_retries,
+                            prefer_flash=prefer_flash,
                             use_grounding=True,
                             role="Curator",
                         )
@@ -254,6 +259,7 @@ class TestGeminiRetryResilience(unittest.TestCase):
                     "test prompt",
                     response_format="json",
                     max_retries=max_retries,
+                    prefer_flash=prefer_flash,
                     use_grounding=True,
                     role="Curator",
                 )
@@ -300,6 +306,62 @@ class TestGeminiRetryResilience(unittest.TestCase):
         self.assertEqual(result, [{"ok": True}])
         self.assertEqual(len(attempts), 3)
         self.assertIn(2.0, sleep_calls)
+
+    def test_fast_grounded_call_escalates_to_frontier_only_on_failure(self):
+        attempts = []
+        ok_payload = {"candidates": [{"content": {"parts": [{"text": '[{"ok": true}]'}]}}]}
+
+        def _post(url, **kwargs):
+            attempts.append(url)
+            if "gemini-4-hydrogen" in url:
+                return (503, {})
+            return (200, ok_payload)
+
+        catalog = [
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+        ]
+        result, _ = self._run_call(_post, max_retries=0, prefer_flash=True, catalog_entries=catalog)
+        self.assertEqual(result, [{"ok": True}])
+        self.assertEqual(len(attempts), 2)
+        self.assertIn("models/gemini-4-hydrogen:", attempts[0])
+        self.assertIn("models/gemini-4-carbon:", attempts[1])
+
+    def test_session_tracker_tier_cost_and_grounding_accounting(self):
+        fake_keys = [{"key": "k1", "type": "PAY-AS-YOU-GO", "label": "Test Key"}]
+        _, meta = _build_catalog([
+            {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+            {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+            {"name": "models/gemini-3.8-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+        ])
+        with patch.object(gemini_utils, "GEMINI_API_KEYS", ["k1"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", fake_keys), \
+             patch.object(gemini_utils, "DISCOVERED_MODEL_METADATA", meta):
+            tracker = gemini_utils.GeminiSessionTracker()
+            tracker.track_call(
+                0, "gemini-4-hydrogen", 200,
+                {"promptTokenCount": 1_000_000, "candidatesTokenCount": 0},
+                role="Curator", use_grounding=True,
+            )
+            tracker.track_call(
+                0, "gemini-4-carbon", 200,
+                {"promptTokenCount": 0, "candidatesTokenCount": 1_000_000},
+                role="Debate-Synthesis", use_grounding=False,
+            )
+            tracker.track_call(
+                0, "gemini-3.8-flash-lite", 200,
+                {"promptTokenCount": 1_000_000, "candidatesTokenCount": 1_000_000},
+                role="General", use_grounding=False,
+            )
+            self.assertEqual(tracker.grounded_calls, 1)
+            self.assertEqual(tracker.tier_tokens["fast"], [1_000_000, 0])
+            self.assertEqual(tracker.tier_tokens["frontier"], [0, 1_000_000])
+            self.assertEqual(tracker.tier_tokens["lite"], [1_000_000, 1_000_000])
+            report = tracker.get_intelligence_report()
+            self.assertIn("**Grounded Search Calls**: 1", report)
+            self.assertIn("**Tier Token Breakdown**:", report)
+            # 0.28 + 10.00 + (0.08 + 0.30) = 10.6600 EUR
+            self.assertIn("10.6600 €", report)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ import sys
 import os
 import json
 import re
+import time
 import yaml
 try:
     from yaml import CSafeLoader as Loader
@@ -22,6 +23,8 @@ from src.gemini_utils import call_gemini_with_retry, resolve_url, normalize_url,
 from src.state_manager import get_last_date, save_state
 
 async def master_orchestrator():
+    run_start_ts = time.monotonic()
+    max_minutes = int(os.getenv("CURATION_MAX_MINUTES", "240"))
     # Load domain health history (Recommendation #2)
     health_learning_path = "src/memory/health_learning.json"
     health_learning = {}
@@ -336,8 +339,17 @@ async def master_orchestrator():
     max_tweet_date = since_date
     full_report_metrics = []
     modified_files_content = {}
+    all_unique_new_assets = []
+    all_evaluations = {}
+    hit_time_budget = False
 
     for batch_index, batch_assets in enumerate(all_raw_assets_batches):
+        elapsed_min = (time.monotonic() - run_start_ts) / 60.0
+        if elapsed_min >= max_minutes:
+            log_event(f"[!] TIME BUDGET REACHED ({elapsed_min:.1f}m / {max_minutes}m): Stopping batch loop gracefully to persist inventory and open partial PR.")
+            hit_time_budget = True
+            break
+
         log_event(f">>> STARTING BATCH {batch_index + 1}/{len(all_raw_assets_batches)} ({len(batch_assets)} links)", section_break=True)
         assets_to_evaluate = []
         for asset in batch_assets:
@@ -376,6 +388,7 @@ async def master_orchestrator():
         if not assets_to_evaluate: continue
 
         evaluations = await evaluate_extracted_assets(assets_to_evaluate)
+        all_evaluations.update(evaluations)
         unique_new_assets = []
         
         for asset in assets_to_evaluate:
@@ -415,6 +428,7 @@ async def master_orchestrator():
                     unique_new_assets.append(interlink_asset)
 
         if unique_new_assets:
+            all_unique_new_assets.extend(unique_new_assets)
             for asset in unique_new_assets:
                 category = asset["category"]
                 file_path = f"docs/{category}.md"
@@ -442,9 +456,9 @@ async def master_orchestrator():
             await asyncio.sleep(5)
 
     # 5. Semantic Interlinking (Mandate 5)
-    if unique_new_assets:
+    if all_unique_new_assets:
         try:
-            await curator_agent.apply_semantic_interlinking(evaluations)
+            await curator_agent.apply_semantic_interlinking(all_evaluations)
         except Exception as e:
             log_event(f"  [!] Interlinking Error: {e}")
 
@@ -490,7 +504,7 @@ async def master_orchestrator():
 
     await curator_agent.suggest_reorganization()
 
-    if max_tweet_date > since_date:
+    if not hit_time_budget and max_tweet_date > since_date:
         save_state(max_tweet_date + timedelta(seconds=1))
 
     if is_historical and is_chunked and since_date > final_stop_date:
