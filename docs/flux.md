@@ -58,3 +58,6 @@
 ## Templates
 
 - [github.com/onedr0p/flux-cluster-template: Template for deploying k3s backed by Flux](https://github.com/onedr0p/cluster-template) Highly opinionated template for deploying a single Kubernetes (k3s) cluster with Ansible and Terraform backed by Flux, SOPS, GitHub Actions, Renovate and more!
+
+## Releases
+  - **(2026)** [Flux CD v2.10.1 Patch Release](https://github.com/fluxcd/flux2/releases/tag/v2.10.1) 🌟 - Patch release for Flux v2.10 fixing cross-controller credential caching, lazy decryption ServiceAccount resolution, and registry token authentication.

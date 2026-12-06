@@ -56,3 +56,7 @@ If you meet the requirements and wish to claim a specific inactive handle, you c
   - **(2026)** [DataJunction as Netflix's answer to the missing piece of the modern data stack](https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5?source=rss----2615bd06b42e---4) 🌟 - Netflix introduces DataJunction (DJ), a semantic layer that centralizes metric definitions and bridges the gap between raw data storage and business dashboarding.
 
   - **(2026)** [Behind the Scenes: Evolving Netflix's Ads Event Pipeline for Live — Part II](https://netflixtechblog.com/behind-the-scenes-evolving-netflixs-ads-event-pipeline-for-live-part-ii-826ebf9ad9fb?source=rss----2615bd06b42e---4) 🌟 - Netflix details the evolution and scaling of its Ads Event pipeline to support massive live broadcasting workloads by replacing fragmented, legacy pipelines with a unified architecture.
+
+  - **(2026)** [What's new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud) 🌟 - Canonical weekly engineering changelog detailing new capabilities across Google Cloud AI, managed MCP servers, Dataflow, GKE, and cloud security.
+
+  - **(2026)** [Google Cloud Foundation Fabric v60.0.0](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/releases/tag/v60.0.0) 🌟 - Major release of Google Cloud's Terraform landing zone toolkit (FAST) bumping provider minimum to 8.10.0, adding AI/agent VPC-SC & GKE capabilities, and modernizing secret/IAM v3 schemas.

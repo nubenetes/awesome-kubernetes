@@ -37,3 +37,5 @@
 - [cmder 🌟](https://cmder.net)
 
   - **(2026)** [Modernizing the Meta Ads Service With an Open-Source Kernel Scheduler](https://engineering.fb.com/2026/07/13/ml-applications/modernizing-the-meta-ads-service-with-an-open-source-kernel-scheduler) 🌟 - An in-depth look at how Meta modernized its ad-serving infrastructure by integrating an open-source, extensible Linux kernel scheduler.
+
+  - **(2026)** [Red Hat Satellite 6.20 limited availability is here for accepted program participants](https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants) 🌟 - Introduces the Limited Availability release of Red Hat Satellite 6.20 featuring Podman Quadlet containerization on RHEL 10 and ML-DSA post-quantum cryptography supply chain support.

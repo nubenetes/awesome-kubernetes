@@ -127,6 +127,8 @@
 - [medium.com/geekculture: Helm Chart Wait for All Dependencies Before Starting Kubernetes Pods](https://medium.com/geekculture/helm-chart-wait-for-all-dependencies-before-starting-kubernetes-pods-cc0a3ddbf02b) Improve the quality of your helm charts by supporting wait for dependencies feature
 - [blog.knell.it: Making your Helm Chart observable for Prometheus](https://christianhuth.de/making-your-helm-chart-observable-for-prometheus) In this blog post, I walk you through the various steps required to make an existing Helm chart observable by Prometheus.
 - [==mattias.engineer/courses/kubernetes/helm: Kubernetes-101: Helm== 🌟](https://mattias.engineer/courses/kubernetes/helm)
+  - **(2026)** [Helm v4.3.2 Patch Release](https://github.com/helm/helm/releases/tag/v4.3.2) 🌟 - Patch release for Helm 4 fixing custom OCI registry HTTP transport conflicts with APM instrumentation, CLI help text, and Go/Kubernetes dependency bumps.
+  - **(2026)** [Helm v4.3.1 Patch Release](https://github.com/helm/helm/releases/tag/v4.3.1) 🌟 - Patch release for Helm 4 resolving CRD wait hook behavior and updating Go 1.27.2 and oras-go v2 dependencies to remediate critical CVEs.
 
 ## Helm Plugins
 

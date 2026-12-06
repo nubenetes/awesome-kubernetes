@@ -72,6 +72,7 @@ Cross-referencing the job-posting breakdown with major 2026 industry reports rev
 | **LinkedIn Workforce Insights and Tech Hiring Reports** | General AI/ML engineering roles show **142%–143% YoY growth** (with **Agentic AI Engineer** niches surging ~280% YoY) and a **3.2:1 open-role-to-qualified-candidate gap**. | Most successful AI Engineers transition from backend, full-stack, or data engineering with 3+ years of software fundamentals. |
 | **[GitHub Octoverse](https://github.blog/news-insights/octoverse/)** | Over **40% of pull requests** in agent-enabled workflows start from AI-generated drafts; strongly typed languages (**TypeScript**, **Python** with **Pydantic**) act as guardrails for LLM code generation. | Developers are shifting from manual syntax writers to **architects, orchestrators, and verifiers**. |
 | **[Stack Overflow Developer Survey](https://survey.stackoverflow.co/)** | High daily AI tool adoption coexists with a persistent **AI Trust Gap** — *"almost right, but not quite"* code creates verification bottlenecks. | Deep debugging, system design, and automated CI/CD testing remain irreplaceable human skills. |
+  - **(2026)** [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) 🌟 - Authoritative Hugging Face ecosystem telemetry report analyzing 3M+ public models, 1M+ datasets, and 1.5M+ Spaces, documenting open-weight cost parity, agentic shifts, and sovereign AI trends.
 
 ## The 2026 AI Engineering Skill Stack (4 Pillars and 20 Core Competencies)
 
@@ -99,26 +100,6 @@ Understanding where the **AI Engineer** sits relative to adjacent roles prevents
 | **Core Stack** | Python (`FastAPI`, `Pydantic`), TypeScript, RAG, Vector DBs, LangGraph, Evals | PyTorch, CUDA, LoRA/QLoRA, DeepSpeed, Ray, Triton, Feature Stores | Kubernetes, Docker, Terraform/OpenTofu, GPU Operator, vLLM, `llm-d`, OpenTelemetry |
 | **Model Interaction** | Frontier APIs + open-weight endpoints + prompt/tool orchestration | Custom training, pre-training, RLHF/DPO, model compression | Multi-tenant model serving gateways, autoscaling, KV-cache routing |
 | **Observability Focus** | Token cost, latency, agent trace steps, hallucination/eval scores | Model drift, data drift, GPU memory, throughput (tokens/sec) | Cluster SLOs, GPU utilization/goodput, FinOps, pod reliability |
-
-<center markdown="1">
-
-[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](images/nubenetes_ai_engineer_vs_ml_engineer.svg)](images/nubenetes_ai_engineer_vs_ml_engineer.svg)
-
-</center>
-
-**Model Layer vs. Product Layer Framing**: In short, the **ML Engineer** builds and optimizes the model and compute layer, while the **AI Engineer** builds the product and agentic application layer on top of foundation models:
-
-- **ML Engineer (Model and Compute Layer)**: Develops, fine-tunes (LoRA/QLoRA, RLHF/DPO), and quantizes neural architectures with [PyTorch](https://pytorch.org/docs/stable/index.html) and [Hugging Face Transformers](https://huggingface.co/docs/transformers/index); orchestrates distributed GPU training pipelines using [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html), [Kueue](https://kueue.sigs.k8s.io/docs/overview/), and [MLflow](https://mlflow.org/docs/latest/index.html); and owns serving throughput, KV-cache efficiency, and tail latency via [vLLM](https://docs.vllm.ai/en/latest/) and [KServe](https://kserve.github.io/website/).
-- **AI Engineer (Product and Agentic Layer)**: Ships user-facing LLM products by combining prompt systems, hybrid RAG and vector databases ([LlamaIndex](https://docs.llamaindex.ai/en/stable/), [Qdrant](https://qdrant.tech/documentation/)), stateful agent workflows ([LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)), standardized [MCP](https://modelcontextprotocol.io/introduction) tools, context window budgeting, safety guardrails ([NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)), and automated evals ([Ragas](https://docs.ragas.io/en/stable/), [OpenTelemetry](https://opentelemetry.io/docs/)).
-
-**Key Overlap and Hiring Caveats**:
-
-1. **Significant Shared Bridge**: Both roles evaluate model behavior, containerize workloads on Kubernetes, instrument traces, and collaborate on targeted fine-tuning versus RAG/prompt routing decisions.
-2. **Company-Specific Definitions**: Job titles diverge sharply across organizations—inspect the required architectural layer and daily deliverables in the job description rather than relying on the title alone.
-
-**Career On-Ramp for Software, IT, DevOps and SRE Engineers**:
-
-- Engineers moving into AI from software engineering, cloud operations, DevOps, or SRE typically find **AI Engineering** the most direct on-ramp because production agentic applications depend primarily on APIs, distributed state, containers, security guardrails, CI/CD eval gates, and telemetry rather than research mathematics—while Kubernetes platform skills naturally bridge into both serving gateways and MLOps infrastructure.
 
 ## 7-Step AI Engineering Learning Roadmap (Learn, Build, Ship)
 

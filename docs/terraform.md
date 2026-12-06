@@ -498,6 +498,7 @@ module "virtual_network" {
 - [spacelift.io: Terraform Cloud – Overview, Key Features & Tutorial](https://spacelift.io/blog/what-is-terraform-cloud)
 - [hashicorp.com: Terraform Cloud adds aggregated VCS reviews](https://www.hashicorp.com/blog/terraform-cloud-adds-aggregated-vcs-reviews)
 - [hashicorp.com: 7 ways to optimize cloud spend with Terraform](https://www.hashicorp.com/blog/7-ways-to-optimize-cloud-spend-with-terraform) Learn about Terraform features that can optimize cloud spending at every stage of growth.
+  - **(2026)** [Terraform introduces tfpolicy support for Stacks, SCIM support, and more](https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more) 🌟 - HCP Terraform and Terraform Enterprise announce GA of HCL-native tfpolicy for Terraform Stacks, multi-deployment orchestration, agent-ready JSON CLI workflows, and SCIM 2.0.
 
 ## Hashicorp Infrastructure Cloud
 
@@ -905,6 +906,7 @@ module "virtual_network" {
 - [learn.microsoft.com: Overview of Azure Export for Terraform](https://learn.microsoft.com/en-us/azure/developer/terraform/azure-export-for-terraform/export-terraform-overview)
 - [learn.microsoft.com: Using Azure Export for Terraform in advanced scenarios](https://learn.microsoft.com/en-us/azure/developer/terraform/azure-export-for-terraform/export-advanced-scenarios)
 - [spacelift.io: Azure Terraform Export: Importing Resources with Aztfexport](https://spacelift.io/blog/azure-terraform-export)
+  - **(2026)** [Azure Export for Terraform (aztfexport) v0.21.0](https://github.com/Azure/aztfexport/releases/tag/v0.21.0) 🌟 - Microsoft's official CLI utility for exporting existing Azure infrastructure into Terraform HCL configurations and state files, updated for azurerm v5.11.0 and azapi v2.13.0.
 
 #### Azure Landing Zones with Terraform. Azure Network Architecture
 
@@ -923,6 +925,7 @@ module "virtual_network" {
 - [techcommunity.microsoft.com: Azure Terrafy – Import your existing Azure infrastructure into Terraform HCL](https://techcommunity.microsoft.com/blog/itopstalkblog/azure-terrafy-%e2%80%93-import-your-existing-azure-infrastructure-into-terraform-hcl/3357653)
 - [techcommunity.microsoft.com: Announcing AzAPI Dynamic Properties](https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-azapi-dynamic-properties/4121855)
 - [build5nines.com: Using AzAPI Terraform Provider Dynamic Properties Feature instead of jsonencode](https://build5nines.com/using-azapi-terraform-provider-dynamic-properties-feature-instead-of-jsonencode)
+  - **(2026)** [Azure AzAPI Terraform Provider v2.14.0](https://github.com/Azure/terraform-provider-azapi/releases/tag/v2.14.0) 🌟 - Latest AzAPI provider release adding Azure SRE Agent examples, sovereign cloud AI Search data-plane auth, and Table Storage data-plane support.
 
 #### Terraform in Azure DevOps. Azure DevOps with terraform
 
@@ -1116,6 +1119,19 @@ network_plugin = "kubenet"  # use Azure CNI network plugin when windows node poo
 - [hashicorp.com: Terraform AzureRM 3.0 Brings Enhanced Azure Function Support](https://www.hashicorp.com/blog/terraform-azurerm-3-0-brings-enhanced-azure-function-support)
 - [registry.terraform.io: Data Source: azurerm_ip_groups (new)](https://registry.terraform.io/providers/hashicorp/Azurerm/latest/docs/data-sources/ip_groups)
 - [registry.terraform.io/modules/hlokensgard/rbac-administrator](https://registry.terraform.io/modules/hlokensgard/rbac-administrator/azure/latest) A Terraform module that will help you create role assignment for the role Role Based Access Control Administrator.
+  - **(2026)** [Civo Terraform Provider v1.4.3 Release](https://github.com/civo/terraform-provider-civo/releases/tag/v1.4.3) 🌟 - Latest patch release of the official MPL-2.0 Terraform provider for Civo Cloud, supporting managed Kubernetes, NVIDIA GPU workloads, VPC networking, and DNS.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.125.1](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.1) 🌟 - Patch release for the BPG Proxmox VE Terraform and OpenTofu provider refining state-removal safety checks and documentation.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.125.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.0) 🌟 - Feature release enabling live disk moves on running Proxmox VMs without shutdown alongside in-place LXC storage resizing.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.124.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.124.0) 🌟 - Release introducing the proxmox_cloudinit_bootstrap resource and expanded node firewall conntrack options.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.123.1](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.1) 🌟 - Security and stability patch blocking HTTP downgrade redirects, redacting file payloads from debug logs, and fixing cloned VM crashes.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.123.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0) 🌟 - Release enabling in-place LXC mount point volume swaps alongside drift-detection fixes for users, HA groups, and VM CD-ROMs.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.122.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.122.0) 🌟 - Release adding Ceph Metadata Server (MDS) management, firewall alias imports, and corrected LXC rootfs replication defaults.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.121.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.121.0) 🌟 - Feature release introducing CephFS filesystem and storage resources, LXC IP readiness polling, and strict ACL conflict checks.
+  - **(2026)** [BPG Proxmox Terraform Provider v0.120.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.120.0) 🌟 - Release adding CIDR/interface filters to wait_for_ip, richer hardware import fidelity for VMs, and optimized disk-update API calls.
+  - **(2026)** [Terraform Provider AzureRM v5.16.0](https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0) 🌟 - Latest AzureRM Terraform provider release adding full lifecycle management for Azure Machine Learning Registries and updated Azure SDK dependencies.
+  - **(2026)** [Terraform Provider AzureRM v5.15.0](https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0) 🌟 - Feature-rich AzureRM provider release introducing HorizonDB clusters, Front Door Edge Actions, and Azure AI Search Blob datasources.
+  - **(2026)** [Terraform Provider AzureRM v5.14.0](https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0) 🌟 - AzureRM provider release adding native Entra ID project connection resources for Azure Cognitive Services and AI Foundry.
+  - **(2026)** [Terraform Provider AzureRM v5.13.0](https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.13.0) 🌟 - AzureRM provider release adding Cosmos DB backup instance management and Azure Automation runtime environment package support.
 
 ## Terraform Code Quality. Terraform Quality Checks. Terraform Linters
 
@@ -1125,6 +1141,7 @@ network_plugin = "kubenet"  # use Azure CNI network plugin when windows node poo
 - **(2026)** [terraform-docs/terraform-docs: Automated Documentation Generator for Terraform Modules](https://github.com/terraform-docs/terraform-docs) 🌟 - CLI and GitHub Action utility that automatically generates Markdown, JSON, and YAML documentation tables of inputs, outputs, providers, and requirements from Terraform modules.
 - [==prcode.co.uk: Terraform Code Quality==](https://prcode.co.uk/2022/02/08/terraform-code-quality)
 - [github.com/terraform-linters/tflint](https://github.com/terraform-linters/tflint/releases/tag/v0.51.0)
+  - **(2026)** [TFLint v0.66.0](https://github.com/terraform-linters/tflint/releases/tag/v0.66.0) 🌟 - Maintenance release of the pluggable Terraform linter adding support for Terraform v1.17 and SARIF formatter fixes.
 
 ## Enforce Policy with Sentinel
 
@@ -1202,10 +1219,14 @@ network_plugin = "kubenet"  # use Azure CNI network plugin when windows node poo
 - [==medium.com/predictivehire: Why we should use Terraform and Terragrunt to manage Kubernetes (with example code)==](https://medium.com/predictivehire/why-we-should-use-terraform-and-terragrunt-to-manage-kubernetes-with-example-code-d96aac2ff25a)
 - [medium.com/@nanditasahu031: How to Start with Terragrunt 🌟](https://medium.com/@nanditasahu031/how-to-start-with-terragrunt-5cd1a842088a)
 - [infoq.com: Patcher, a Tool to Keep Updating Infrastructure as a Code](https://www.infoq.com/news/2023/04/patcher-iac-upgrade)
+  - **(2026)** [Terragrunt v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) 🌟 - Latest Gruntwork Terragrunt release expanding configuration tips, validation, offline caching, Azure auth, and OpenTofu/Terraform compatibility.
+  - **(2026)** [Terragrunt v1.2.3](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3) 🌟 - Major Terragrunt performance release cutting `run --all plan` runtime by up to 63%, dependent filter latency by up to 99%, and shared-config discovery memory by 89%.
+  - **(2026)** [Terragrunt v1.2.2](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.2) 🌟 - Terragrunt release improving dependency discovery and memory usage, expanding interactive scaffolding, and adding Model Context Protocol (MCP) tools.
 
 ### Terraspace
 
 - [Terraspace.cloud](https://terraspace.cloud) Terraspace is a Terraform Framework that optimizes for infrastructure-as-code happiness. It provides an organized structure, conventions over configurations, keeps your code DRY, and adds convenient tooling. Terraspace makes working with Terraform easier and more fun.
+  - **(2026)** [Terramate CLI v0.17.4](https://github.com/terramate-io/terramate/releases/tag/v0.17.4) 🌟 - Maintenance release for the open-source IaC orchestration and code-generation platform supporting Terraform, OpenTofu, and Terragrunt stacks.
 
 ## Terraform Associate Certification
 

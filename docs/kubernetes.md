@@ -2024,3 +2024,6 @@ will dive into the details of how they work
   gtag('config', 'UA-168051035-1');
 </script>
   - [KEP-2837: Especificaciones de Recursos a Nivel de Pod](https://github.com/kubernetes/enhancements/blob/ddf7d2a8c098e97b0714f31e88abad3b3e0e706c/keps/sig-node/2837-pod-level-resource-spec/README.md) 🌟 - Este KEP propone la especificación de recursos de CPU y memoria a nivel de pod en Kubernetes para mejorar la gestión de recursos y el aislamiento.
+
+## Azure Kubernetes Service (AKS)
+  - **(2026)** [Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/introducing-new-experiences-in-kubernetes-center-at-microsoft/ba-p/4569688) 🌟 - Enhancements to Azure Kubernetes Center introducing unified multi-cluster fleet updates and Kubernetes Gateway API lifecycle visibility.

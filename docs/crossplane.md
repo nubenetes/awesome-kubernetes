@@ -32,3 +32,11 @@
     <iframe width="560" height="315" src="https://www.youtube.com/embed/AVHyltqgmSU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
     </center>
+
+## Releases
+  - **(2026)** [Crossplane v2.4.4 Security and Patch Release](https://github.com/crossplane/crossplane/releases/tag/v2.4.4) 🌟 - Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies.
+  - **(2026)** [Crossplane v2.3.8 Security and Patch Release](https://github.com/crossplane/crossplane/releases/tag/v2.3.8) 🌟 - Patch release for Crossplane v2.3 fixing namespaced XR composition scope enforcement, provider RBAC binding, and upstream dependency CVEs.
+  - **(2026)** [Crossplane v1.20.15 Final EOL and Security Release](https://github.com/crossplane/crossplane/releases/tag/v1.20.15) 🌟 - Final End-of-Life (EOL) maintenance and security release for the Crossplane v1.20 series, fixing 4 RBAC security issues ahead of v2 migration.
+  - **(2026)** [Crossplane v2.5.0 Release](https://github.com/crossplane/crossplane/releases/tag/v2.5.0) 🌟 - Quarterly feature release introducing function-controlled deletion, OCI digest function pinning, CompositionRevision garbage collection, and v1.20 EOL.
+  - **(2026)** [Crossplane APIs v2.5.0 Release](https://github.com/crossplane/crossplane/releases/tag/apis%2Fv2.5.0) 🌟 - Go API module release for Crossplane v2.5.0, exposing updated XRD, Composition, and modern XR schema types.
+  - **(2026)** [Crossplane v2.6.0-rc.0 Pre-Release](https://github.com/crossplane/crossplane/releases/tag/v2.6.0-rc.0) 🌟 - Initial release candidate for the upcoming Crossplane v2.6.0 quarterly cycle for non-production validation.

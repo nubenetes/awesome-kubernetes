@@ -83,3 +83,6 @@
 
 ## OpenAI Codex
   - **(2026)** [1Password increases engineering productivity 21% with Codex](https://openai.com/index/1password) 🌟 - 1Password engineers leverage OpenAI Codex to rapidly build production-ready features while maintaining rigorous security.
+
+## LLDB
+  - **(2026)** [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus) 🌟 - Meta upstreamed a vendor-neutral accelerator plugin architecture in LLVM's lldb-server to debug heterogeneous CPU and GPU AI workloads within a unified debugging session.

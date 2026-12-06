@@ -124,6 +124,13 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 - [infoworld.com: 5 steps to bringing Kubernetes costs in line](https://www.infoworld.com/article/2338303/5-steps-to-bringing-kubernetes-costs-in-line.html)
 - [medium.com/@suleimanabualrob: Kubernetes cost optimisation](https://medium.com/@suleimanabualrob/kubernetes-cost-optimisation-9e81b76814f6) you'll discuss resource over-provisioning in Kubernetes and learn some tips to improve utilisation to save money and have a well-architected workload
 - [thenewstack.io: Grafana Wants to Help You Avoid Getting Dinged by Kubernetes Costs](https://thenewstack.io/grafana-wants-to-help-you-avoid-getting-dinged-by-kubernetes-costs) Grafana introduces new infrastructure and cost monitoring capabilities in Grafana Cloud.
+  - **(2026)** [OpenCost v1.121.5](https://github.com/opencost/opencost/releases/tag/v1.121.5) 🌟 - Latest stable CNCF OpenCost release remedying CVE-2025-30204 by updating golang-jwt/jwt/v4 to v4.5.2.
+  - **(2026)** [OpenCost Collector Source Module v1.121.5](https://github.com/opencost/opencost/releases/tag/modules%2Fcollector-source%2Fv1.121.5) 🌟 - Go submodule release for OpenCost's lightweight Collector Datasource enabling Promless Kubernetes cost monitoring.
+  - **(2026)** [OpenCost Core Module v1.121.5](https://github.com/opencost/opencost/releases/tag/core%2Fv1.121.5) 🌟 - Go module release for OpenCost's core cost-model, allocation, and cloud billing abstractions.
+  - **(2026)** [OpenCost v1.121.4 Release](https://github.com/opencost/opencost/releases/tag/v1.121.4) 🌟 - CNCF Incubating Kubernetes and multi-cloud cost allocation and FinOps monitoring release.
+  - **(2026)** [OpenCost Prometheus Source Module v1.121.4](https://github.com/opencost/opencost/releases/tag/modules%2Fprometheus-source%2Fv1.121.4) 🌟 - Decoupled Go module providing Prometheus metric ingestion and query abstractions for OpenCost.
+  - **(2026)** [OpenCost Public Pricing Module v1.0.10 (CVE-2026-111943 Fix)](https://github.com/opencost/opencost/releases/tag/modules%2Fpricing%2Fpublic%2Fv1.0.10) 🌟 - OpenCost public cloud pricing Go module updated to Go 1.26.10 to remediate CVE-2026-111943.
+  - **(2026)** [OpenCost Core Go Module v1.121.4](https://github.com/opencost/opencost/releases/tag/core%2Fv1.121.4) 🌟 - Foundational Go domain models and cost-allocation calculation primitives for OpenCost v1.121.4.
 
 ## Licence Managers
 
@@ -156,6 +163,7 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
     - Cost history is not monitored on a regular basis
     - Basic cost optimization best practices are not setup
 - [thenewstack.io: Finout Gets a Handle on Kubernetes Costs](https://thenewstack.io/finout-gets-a-handle-on-kubernetes-costs) Finout has expanded its cost analysis platform for enterprise software to Kubernetes, providing a way to understand the costs of running the open source orchestration tool.
+  - **(2026)** [Infracost v0.10.52 Security Patch Release (CVE-2026-144570)](https://github.com/infracost/infracost/releases/tag/v0.10.52) 🌟 - Mandatory security release of Infracost remediating CVE-2026-144570, an app-mode path traversal vulnerability via Terraform variable files and local module sources.
 
 ## Tweets
 
@@ -179,3 +187,14 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
   - **(2026)** [Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need.](https://github.blog/news-insights/research/developers-want-more-efficient-software-heres-what-over-1000-github-users-told-us-they-need) 🌟 - New research from GitHub and Yale Program on Climate Change Communication finds strong demand for guidance that can help developers reduce wasted compute.
   - **(2026)** [GPU Management: Why Idle GPUs Are the New Grounded Aircraft](https://huggingface.co/blog/Dharma-AI/gpu-management) 🌟 - Explores why idle compute clusters waste significant capacity, arguing that specialization and strict orchestration must replace raw scale to solve modern bottleneck challenges.
   - **(2026)** [How to Size GPUs for AI Inference and TCO Without Overspending](https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending) 🌟 - Strategic guidance on properly sizing GPU allocations for AI inference workloads to optimize Total Cost of Ownership (TCO) and maximize throughput.
+  - **(2026)** [When You Can't Cancel the GPU Reservations, Put Them to Work](https://www.finops.org/insights/put-ai-gpu-reservations-to-work) 🌟 - A FinOps Foundation practitioner case study on monetizing and scheduling idle CPU and memory on reserved GPU nodes for secondary internal workloads without distorting team billing.
+  - **(2026)** [CoreWeave Tops NVIDIA Blackwell Inference Throughput, Cuts TCO Up to 65%](https://wf.coreweave.com/blog/coreweave-tops-nvidia-blackwell-inference-throughput-cuts-tco-up-to-65) 🌟 - Signal65 economic and throughput analysis of a 5,000-GPU NVIDIA Blackwell deployment comparing CoreWeave against traditional hyperscalers.
+
+  - **(2026)** [Terraform Provider for Nscale v1.8.0](https://github.com/nscaledev/terraform-provider-nscale/releases/tag/v1.8.0) 🌟 - Official Terraform provider release v1.8.0 for Nscale, enabling automated management of European GPU instances, AI networking, and S3-compatible storage endpoints.
+
+  - **(2026)** [Terraform Provider for Crusoe Cloud v1.9.1](https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.1) 🌟 - Patch release v1.9.1 for the Crusoe Cloud Terraform provider, delivering bug fixes for GPU VM management and API communication reliability.
+
+  - **(2026)** [Terraform Provider for Crusoe Cloud v1.9.0](https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.0) 🌟 - Minor feature release v1.9.0 for the Crusoe Cloud Terraform provider, expanding resource schema coverage and Kubernetes integration support.
+
+  - **(2026)** [Terraform Provider for Vultr v2.34.0](https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0) 🌟 - Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes.
+  - **(2026)** [Introducing Spend Management: Spending limits and alerts for Cloudflare](https://blog.cloudflare.com/spend-management) 🌟 - Architecture of Cloudflare's opt-in spending caps for Workers and Durable Objects, powered by a two-stage streaming metering pipeline.

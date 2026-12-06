@@ -78,6 +78,8 @@
   - **(2026)** [How we reduced core unit boot time from hours to minutes](https://blog.cloudflare.com/optimizing-core-unit-boot-time) 🌟 - Cloudflare outlines how they debugged and resolved UEFI firmware boot bottlenecks on their Gen12 core bare-metal servers, reducing boot times from four hours to under a minute.
   - **(2026)** [The August 17 outage, and the work ahead](https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead) 🌟 - An update on the August 17 outage and the steps GitHub is taking to improve reliability.
   - **(2026)** [Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned](https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8?source=rss----2615bd06b42e---4) 🌟 - A deep dive into the engineering challenges of building a real-time service dependency map at Netflix scale.
+  - **(2026)** [How OpenAI's Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) 🌟 - Production engineering breakdown of OpenAI's Codex-powered autonomous system that investigates latency regressions, validates root causes, and verifies post-deploy recovery.
+  - **(2026)** [A Reboot Is Still a Deployment](https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment) 🌟 - SRE analysis explaining why host reboots alter kernel, mount, and concurrency boundaries and therefore require functional work verification rather than simple process uptime checks.
 
 ## SRE Tools
   - [Monitoring Distributed Systems - Google SRE Book](https://sre.google/sre-book/monitoring-distributed-systems) - *(Related to monitoring topic)*
@@ -158,3 +160,4 @@
 
 ## Post-Mortems
   - **(2026)** [GitHub availability report: September 2026](https://github.blog/news-insights/company-news/github-availability-report-september-2026) 🌟 - GitHub's monthly availability report detailing September 2026 incidents and ongoing Azure infrastructure migrations.
+  - **(2026)** [GitHub availability report: October 2026](https://blog.github.com/news-insights/company-news/github-availability-report-october-2026) 🌟 - Monthly SRE postmortem analyzing eight October 2026 service degradations alongside GitHub's large-scale Kubernetes and MySQL migration metrics into Azure Central US.

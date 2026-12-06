@@ -53,6 +53,7 @@
 ### AWS CI/CD Tools
 
 - [==dev.to: Continuous Integration and Deployment on AWS - and a wishlist for CI/CD Tools on AWS==](https://dev.to/aws-builders/continuous-integration-and-deployment-on-aws-and-a-wishlist-for-cicd-tools-on-aws-5a13)
+  - **(2026)** [Test your applications against AWS locally with AWS Emulator](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator) 🌟 - Launches AWS Emulator, a free CC0-1.0 open-source local AWS API emulator written in Rust from official SDK API models for offline CI/CD and coding-agent test loops.
 
 ## AWS Toolkits
 

@@ -874,3 +874,6 @@ oc login
 
 </center>
 </details>
+
+## OpenShift MicroShift
+  - **(2026)** [OpenShift MicroShift 4.21.44-202612010846.p0](https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0) 🌟 - Maintenance and security release of MicroShift 4.21 (RHSA-2026:104055) delivering edge-optimized OpenShift 4.21 for RHEL 9 across x86_64 and aarch64.

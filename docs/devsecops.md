@@ -403,6 +403,8 @@
   - **(2026)** [Tame Dependabot: Group your updates, slow the cadence, keep security fast](https://github.blog/security/supply-chain-security/tame-dependabot-group-your-updates-slow-the-cadence-keep-security-fast) 🌟 - Here's how grouping updates, slowing the cadence, and keeping security fixes fast cut the noise on a Microsoft open source project.
   - **(2026)** [AI-powered fuzzing with the GitHub Security Lab Taskflow Agent](https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent) 🌟 - In this blog post, I explain how to use the new fuzzing taskflow based on the GitHub Security Lab Taskflow Agent AI framework.
   - **(2026)** [Staying Evergreen: How we automated secure access and repo hygiene in a shared org](https://github.blog/engineering/platform-security/staying-evergreen-how-we-automated-secure-access-and-repo-hygiene-in-a-shared-org) 🌟 - A technical deep-dive into Evergreen, a GitHub App built to automate outside collaborator access reviews and archive stale repositories.
+  - **(2026)** [wfx-loot: Stolen GitHub tokens pushed a CI secret stealer into 60,000+ repositories (November 2026)](https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026) 🌟 - Analysis of the November 2026 wfx-loot supply chain attack in which hijacked GitHub tokens were used to probe over 60,000 repositories and deploy self-erasing CI/CD secret stealers.
+  - **(2026)** [The wfx CI secret stealer: how it works, how to check your repos, and how to make it fail next time](https://www.vshn.ch/en/blog/the-wfx-ci-secret-stealer-how-it-works-how-to-check-your-repos-and-how-to-make-it-fail-next-time) 🌟 - Forensic breakdown of the November 2026 wfx-loot supply-chain attack across 61,000+ GitHub repositories, detailing its probe PRs, three payload injection variants, automated log-deletion traces, custom repository scanning (e.g., K8up), and preventative GitHub Actions hardening.
 
 ## Databases in DMZ and Intranet
 
@@ -415,6 +417,7 @@
 ## Pentesting
 
 - [forbes.com: DevOps Drives Pentesting Delivered As A Service](https://www.forbes.com/sites/chenxiwang/2020/06/17/devops-drives-pentesting-delivered-as-a-service)
+  - **(2026)** [Adapting to AI penetration testing orchestrators: The Modern Security Model](https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators) 🌟 - Cloudforce One incident response analysis of LLM-driven penetration testing frameworks like ARTEX and recommended countermeasures for cloud infrastructure.
 
 ## SQL Injection
 
@@ -606,6 +609,7 @@
 
 - [thenewstack.io: Walkthrough: Bitwarden’s New Secrets Manager](https://thenewstack.io/walkthrough-bitwardens-new-secrets-manager)
 - [morey.tech: Bitwarden and External Secrets](https://morey.tech/technical%20blog/Bitwarden-And-External-Secrets)
+  - **(2026)** [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare) 🌟 - Cloudflare acquires MIT-licensed Varlock to standardize declarative .env.schema secrets validation and integrate with Cloudflare Secrets Store across local, production, and AI agent workflows.
 
 ## Serverless Security Best Practices
 
@@ -634,11 +638,17 @@
 - [==sigstore.dev==](https://www.sigstore.dev) A new standard for signing, verifying and protecting software. Making sure your software’s what it claims to be.
     - [youtube: Hands-on Introduction to sigstore | Rawkode Live](https://www.youtube.com/watch?v=fZfd4orrn8Y&ab_channel=RawkodeAcademy) you’ll learn how to sign and verify container images with co-sign, with and without a private key.
 - [==opensource.com: Sign and verify container images with this open source tool (sigstore)==](https://opensource.com/article/21/12/sigstore-container-images) The sigstore project aims at securing supply chain technology.
+  - **(2026)** [No, not RSA-2048: The small-order Ed25519 bug that made Sigstore certificates last forever](https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever) 🌟 - Post-mortem of CWE-347/GHSA-2j42-fv92-333f in Sigstore Go, Rust, and Python verifiers where missing Ed25519 key validation broke keyless certificate expiration.
+  - **(2026)** [Sigstore Cosign v2.6.6 Security Release](https://github.com/sigstore/cosign/releases/tag/v2.6.6) 🌟 - Critical security maintenance release for the Cosign v2.6.x branch addressing GHSA-vv3j-mww7-7h5p and GHSA-m887-h3mp-ww97.
+  - **(2026)** [Sigstore Cosign v3.1.6](https://github.com/sigstore/cosign/releases/tag/v3.1.6) 🌟 - Latest stable Cosign v3.1.x release enforcing strict sign/v1 predicate verification and local manifest digest validation.
+  - **(2026)** [Sigstore Cosign v3.1.5](https://github.com/sigstore/cosign/releases/tag/v3.1.5) 🌟 - Maintenance release for Cosign v3.1.x updating the core sigstore/sigstore SDK dependency to v1.11.4.
 
 ### Container security best practices
 
 - [sysdig.com: Container security best practices: Ultimate guide 🌟](https://www.sysdig.com/learn-cloud-native/container-security-best-practices)
 - [dzone: A Practical Guide for Container Security](https://dzone.com/articles/a-practical-guide-for-container-security) Explore container security's fundamental principles and strategies, learn 2 specific methods, and examine tools and techniques for securing keys, tokens, and passwords.
+  - **(2026)** [Chainguard is now self-serve and free to start](https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start) 🌟 - Introduction of Chainguard Starter (free) and Team ($500/month) self-serve plans for hardened containers, screened libraries, and agent sandboxes.
+  - **(2026)** [Run GitLab-certified hardened images for GitLab Enterprise Edition with the security of Chainguard](https://www.chainguard.dev/unchained/run-gitlab-certified-hardened-images-for-gitlab-enterprise-edition-with-the-security-of-chainguard) 🌟 - Chainguard and GitLab partner to deliver SLSA Level 3 minimal hardened container images for self-managed GitLab Enterprise Edition with signed SBOMs and FIPS-ready options.
 
 ## Pod Security Policies
 
@@ -740,6 +750,9 @@ to restrict any unwanted, malicious behavior of cloud-native workloads at runtim
 - [==google/log4jscanner==](https://github.com/google/log4jscanner) A log4j vulnerability filesystem scanner and Go package for analyzing JAR files.
 - [thehackernews.com: Microsoft Warns of Continued Attacks Exploiting Apache Log4j Vulnerabilities](https://thehackernews.com/2022/01/microsoft-warns-of-continued-attacks.html)
 - [zdnet.com: Log4j: Google and IBM call for list of critical open source projects](https://www.zdnet.com/article/log4j-after-white-house-meeting-google-calls-for-list-of-critical-open-source-projects) After attending a meeting at the White House, Google also proposed creating an organization to serve as a marketplace for open source maintenance.
+  - **(2026)** [React2STEAL: What it is and what to check](https://www.chainguard.dev/unchained/react2steal-what-it-is-and-what-to-check) 🌟 - Threat analysis and detection guide for the React2STEAL campaign abusing hijacked GitHub Actions runners to exploit React and Next.js CVEs.
+  - **(2026)** [Java4Shell: How a malformed Base64 string breaks the JVM on AVX-512](https://www.chainguard.dev/unchained/java4shell-how-a-malformed-base64-string-breaks-the-jvm-on-avx-512) 🌟 - Technical root-cause analysis and JVM mitigation guide for CVE-2026-114938, a heap buffer overflow in OpenJDK's AVX-512 Base64 decoder intrinsic.
+  - **(2026)** [nginx2root: five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root) 🌟 - Analysis of five nginx memory-corruption CVEs (including an 11-year-old HTTP/2 integer underflow) and how reverse-proxy edge termination isolates origin servers.
 
 ## Powershell
 
@@ -758,6 +771,7 @@ to restrict any unwanted, malicious behavior of cloud-native workloads at runtim
 - [thenewstack.io: WAF: Securing Applications at the Edge](https://thenewstack.io/waf-securing-applications-at-the-edge)
   - **(2026)** [Turning Cloudflare's threat indicators into real-time WAF rules](https://blog.cloudflare.com/realtime-threat-intel-waf-rules) 🌟 - Cloudflare announces the integration of Cloudforce One threat indicators natively within WAF rules, enabling high-performance, real-time threat blocking.
   - **(2026)** [Introducing Threat Signals: agentic skills for open-source threat intelligence](https://blog.cloudflare.com/threat-signals) 🌟 - Cloudflare is introducing Threat Signals, utilizing AI agents to automatically ingest, parse, and map open-source threat intelligence to WAF rules.
+  - **(2026)** [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection) 🌟 - Technical analysis of the OpenJDK AVX-512 Base64 decoder heap overflow (CVE-2026-114938) and Cloudflare's six managed WAF detection rules.
 
 ## More Security Tools
 
@@ -815,13 +829,43 @@ to restrict any unwanted, malicious behavior of cloud-native workloads at runtim
   - **(2026)** [Sophos cuts threat investigation time by 96% with OpenAI Daybreak](https://openai.com/index/sophos) 🌟 - Sophos applies OpenAI's Daybreak models across its Managed Detection and Response (MDR) services to significantly accelerate threat investigations.
   - **(2026)** [Enabling Private High-Performance Production AI Inference with NVIDIA Confidential Computing](https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing) 🌟 - A technical guide on utilizing NVIDIA Confidential Computing and TensorRT LLM to secure sensitive AI inference workloads on Blackwell GPUs.
   - **(2026)** [Building an Adaptive Agentic Cybersecurity System with NVIDIA Nemotron](https://developer.nvidia.com/blog/building-an-adaptive-agentic-cybersecurity-system-with-nvidia-nemotron) 🌟 - Creating a validation-first, offensive-defensive agentic cybersecurity system combining Nemotron models, CrowdStrike Falcon telemetry, and specialized agent harnesses.
+  - **(2026)** [Low-severity isn't low-risk anymore](https://www.chainguard.dev/unchained/low-severity-isnt-low-risk-anymore) 🌟 - Empirical security experiment showing frontier AI models chaining isolated low-severity SARIF findings into full CI and build-pipeline compromises in ~30 minutes.
+  - **(2026)** [What CISOs and CTOs need to do to minimize agentic risk in 2027](https://www.chainguard.dev/unchained/what-cisos-and-ctos-need-to-do-to-minimize-agentic-risk-in-2027) 🌟 - Seven-layer security blueprint for containing autonomous coding agents, hardening CI/CD runners, and securing software supply chains.
+  - **(2026)** [How Chainguard's frontier AI harness keeps your code safe](https://www.chainguard.dev/unchained/how-chainguards-frontier-ai-harness-keeps-your-code-safe) 🌟 - Architectural breakdown of Chainguard Harness using isolated microVMs and frontier AI agent swarms to discover, reproduce, and patch runtime zero-days.
+  - **(2026)** [Insights from ai-PULSE 2026: From Agent Vulnerabilities to AI-Powered Defenses](https://www.scaleway.com/en/blog/ai-pulse-2026-insights-security) 🌟 - Cybersecurity architectural takeaways from Giskard, YesWeHack, and ESET on testing tool-enabled AI agents, AI-assisted vulnerability research, and model-interaction defenses.
+  - **(2026)** [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) 🌟 - Open-source multi-agent security review harness co-developed by Intuit and OpenAI to detect cross-service business-logic and authorization vulnerabilities.
+  - **(2026)** [Deploying Daybreak Red](https://openai.com/business/learn/deploying-daybreak-red) 🌟 - OpenAI reference architecture for running supervised cybersecurity investigations using Daybreak Red models and Codex inside isolated VPC agent VMs.
+  - **(2026)** [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) 🌟 - Enterprise case study detailing how Cogent Security uses OpenAI models (GPT-6.1 Sol, GPT-5.6, Codex, and Daybreak) to build autonomous vulnerability remediation pipelines.
+  - **(2026)** [Partnering with Hacktron to find vulnerabilities in OpenAI's systems](https://openai.com/index/partnering-with-hacktron) 🌟 - Security collaboration between OpenAI and agentic red-teaming firm Hacktron targeting third-party service integrations, cloud infrastructure, and identity system boundaries using Daybreak Red.
+  - **(2026)** [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root) 🌟 - Technical report on OpenAI's autonomous vulnerability discovery, exploitation, and patching pipeline that validated 948 Linux kernel local privilege-escalation bugs at $1.2M API cost.
 
 ## Open Source Security
   - **(2026)** [Patch the Planet: a Daybreak initiative to support open source maintainers](https://openai.com/index/patch-the-planet) 🌟 - Collaboration between OpenAI, Trail of Bits, HackerOne, and Calif to deliver automated security patches for open-source software.
   - **(2026)** [What 50 open source projects taught us about security in the AI era](https://github.blog/open-source/maintainers/what-50-open-source-projects-taught-us-about-security-in-the-ai-era) 🌟 - Insights from the GitHub Secure Open Source Fund on combining AI workflows with maintainer expertise to harden project security.
+  - **(2026)** [Microsoft agent-framework compromised on PyPI: 1.26.1 and 1.26.2 ship a credential stealer that runs on every Python start (November 2026)](https://www.chainguard.dev/unchained/microsoft-agent-framework-compromised-on-pypi-november-2026) 🌟 - Forensic breakdown of the malicious PyPI releases of Microsoft's agent-framework using a .pth startup hook to exfiltrate cloud and AI API credentials.
+  - **(2026)** [Introducing Project Theseus, starting with challoc](https://www.chainguard.dev/unchained/introducing-project-theseus-starting-with-challoc) 🌟 - Chainguard launches Project Theseus to rebuild foundational open-source components to eliminate entire bug classes, debuting challoc, an open-source Rust C-ABI memory allocator.
+  - **(2026)** [Athena's second wave](https://www.chainguard.dev/unchained/athenas-second-wave) 🌟 - Chainguard's Project Athena discloses 12 previously unannounced 'silent' Java vulnerabilities across nine libraries, delivering remediated artifacts and public VEX advisories.
+  - **(2026)** [Maintainers don’t need more AI bug reports. They need fixes.](https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes) 🌟 - Case study of the GitHub and Microsoft Codename MDASH pilot that distilled 9,791 raw AI security findings into 99 human-verified private reports with patches.
 
 ## Web Application Security and Scanning
   - **(2026)** [Scaling Security Insights: how we achieved a 10x increase in global scanning capacity](https://blog.cloudflare.com/scaling-security-scans) 🌟 - Cloudflare details how it scaled its Security Insights automated scanner system by 10x to handle 120 scans per second without increasing hardware footprints.
 
 ## FedRAMP
   - **(2026)** [Serving the most critical missions- Cloudflare for Government achieves FedRAMP Class D (High) Certified status](https://blog.cloudflare.com/fedramp-class-d-certification) 🌟 - Cloudflare secures FedRAMP High certification, enabling support for the most sensitive unclassified government workloads.
+
+## Runtime Security
+  - **(2026)** [Cisco and OpenAI Introduce Shirudo: Self-Defending Linux Runtime via eBPF & AI Agents](https://isovalent.com/blog/post/cisco-openai-shirudo/?utm_medium=referral&utm_campaign=cilium-blog) 🌟 - Open-source runtime security platform rooted in Tetragon that pairs AI-generated exploit shields (upatches) with cryptographic signing and TPM 2.0 attestation to mitigate vulnerabilities without restarts.
+  - **(2026)** [MicroVMs, Egress MITM, and sealed tokens: Sandboxing untrusted code at scale](https://www.chainguard.dev/unchained/microvms-egress-mitm-and-sealed-tokens-sandboxing-untrusted-code-at-scale) 🌟 - Low-level systems architecture for isolating untrusted AI agent and CI workloads using hardware microVMs, gVisor egress MITM, and sealed credential injection.
+  - **(2026)** [OpenAI and Cisco Introduce Shirudo](https://openai.com/index/introducing-shirudo) 🌟 - Open-source eBPF-based Linux security runtime (rooted in Tetragon) co-developed by OpenAI and Cisco to deploy AI-generated, operator-approved exploit shields without service restarts.
+
+## Azure Security
+  - **(2026)** [From Exposure to Fix: Connecting Microsoft Perception to Your Image Pipeline](https://techcommunity.microsoft.com/blog/-/from-exposure-to-fix-connecting-microsoft-perception-to-your/4574765) 🌟 - Part 2 implementation guide wiring Microsoft Perception security playbooks and Defender Advanced Hunting to Azure Resource Graph and Azure Compute Gallery golden image rebuild pipelines.
+  - **(2026)** [Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/microsoft-perception-for-azure-platform-teams-how-multi-agent/ba-p/4574740) 🌟 - Part 1 architectural overview of Microsoft Perception (GA), detailing how red, blue, and green security agent teams, Defender URBAC, and scoped agent identities operate for Azure infrastructure teams.
+
+## Post-Quantum Cryptography
+  - **(2026)** [RSA and ECC are no longer safe: it's time to move to Post-AI Cryptography (PAIC)](https://blog.ovhcloud.com/en/posts/rsa-ecc-switch-paic-encryption) 🌟 - Technical migration guide for transitioning web, mail, SSH, VPN, and database session key negotiation from RSA/ECC to NIST ML-KEM and ML-DSA.
+  - **(2026)** [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) 🌟 - Coalition statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backing urgent migration to NIST post-quantum cryptography standards.
+  - **(2026)** [Moving to post-quantum cryptography: How enterprises can prepare now](https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now) 🌟 - Enterprise cryptographic agility roadmap covering Cryptographic Bills of Materials (CBOM), TLS 1.3 hybrid key exchange (X25519MLKEM768), and Google Tink key rotation.
+  - **(2026)** [NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now — Latent Space](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n) 🌟 - Analysis of the joint NSA, CISA, frontier AI lab, and cloud hyperscaler advisory urging immediate enterprise migration to CNSA 2.0 post-quantum cryptography.
+  - **(2026)** [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe) 🌟 - Technical analysis of Anthropic's lattice research confirming that NIST post-quantum algorithms ML-KEM and ML-DSA remain cryptographically secure in practice.
+  - **(2026)** [The post-quantum future of web privacy](https://blog.cloudflare.com/vole-mole) 🌟 - Cloudflare Research introduces post-quantum anonymous credentials (PoMFRIT, VOLE-IHAT, VOLE-ACT) built from UOV signatures and VOLE-in-the-Head to replace RSA/ECC Privacy Pass.

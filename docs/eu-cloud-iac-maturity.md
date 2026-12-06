@@ -25,6 +25,10 @@ Technical reference comparing Infrastructure-as-Code (IaC) automation maturity, 
 - **(2026)** [Gcore Official Terraform Provider](https://github.com/G-Core/terraform-provider-gcore) 🌟 - Official Luxembourg-HQ cloud and Edge AI provider managing bare metal, VMs, Managed Kubernetes, CDN, and European GPU instances.
 - **(2026)** [Clever Cloud Official Terraform Provider](https://github.com/CleverCloud/terraform-provider-clevercloud) 🌟 - Official French PaaS Terraform provider managing zero-ops runtimes, PostgreSQL/Redis/Materia databases, and Keycloak add-ons.
 - **(2026)** [Brightbox Official Terraform Provider](https://github.com/brightbox/terraform-provider-brightbox) 🌟 - Official British IaaS provider automating UK cloud servers, cloud IPs, load balancers, firewall policies, and Orbit storage.
+  - **(2026)** [OVHcloud Terraform Provider v2.26.0](https://github.com/ovh/terraform-provider-ovh/releases/tag/v2.26.0) 🌟 - Release v2.26.0 of the official OVHcloud Terraform provider introducing Cloud Databases API v2 managed analytics resources for ClickHouse, Kafka, OpenSearch, and Grafana.
+  - **(2026)** [IONOS Cloud Terraform Provider v6.7.44](https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/tag/v6.7.44) 🌟 - Latest December 2026 release of the official Apache-2.0 IONOS Cloud Terraform provider for automating German and European sovereign cloud infrastructure.
+  - **(2026)** [Hetzner Cloud Terraform Provider v1.71.0](https://github.com/hetznercloud/terraform-provider-hcloud/releases/tag/v1.71.0) 🌟 - Latest official Hetzner Cloud Terraform and OpenTofu provider release (v1.71.0) under MPL-2.0.
+  - **(2026)** [3DS OUTSCALE Terraform Provider v1.9.0](https://github.com/outscale/terraform-provider-outscale/releases/tag/v1.9.0) 🌟 - Major minor release (v1.9.0) introducing Terraform Plugin Protocol v6 server support, OOS object storage, and SDKv2-to-Plugin-Framework migrations.
 
 ## Portable Hypervisor and Private Cloud IaC Providers
 

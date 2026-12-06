@@ -214,6 +214,7 @@ Thanos Metrics with prometheus in Kubernetes environments.
     -	¿Es necesaria la Alta Disponibilidad (HA)?
     -	¿Durante cuánto tiempo es necesario mantener las métricas y con qué resolución?
 - La implementación de HA es laboriosa porque la funcionalidad de cluster requiere añadir plugins de terceros al servidor Prometheus. Es necesario tratar con "backups" y "restores", y el almacenamiento de métricas por un periodo de tiempo extendido hará que la base de datos crezca exponencialmente. Los servidores Prometheus proporcionan almacenamiento persistente, pero Prometheus no fue creado para el almacenamiento distribuido de métricas a lo largo de múltiples nodos de un cluster con replicación y capacidad curativa (como es el caso de Kubernetes).  Esto es conocido como **"almacenamiento a largo-plazo" (Long-Term)** y actualmente es un requisito en unos pocos casos de uso, por ejemplo en la planificación de la capacidad para monitorizar cómo la infraestructura necesita evolucionar, contracargos para facturar diferentes equipos ó departamentos para un caso específico que han hecho de la infraestructura, análisis de tendencias de uso, o adherirse a regulaciones para verticales específicos como banca, seguros, etc.
+  - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟 - Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.
 
 ### Storage Solutions for Prometheus
 
@@ -814,3 +815,10 @@ JMeter|Artemis Grafana|Artemis Dashboard
 
 </center>
 </details>
+
+## Releases
+  - **(2026)** [Prometheus v3.13.6 (Security & Maintenance Patch)](https://github.com/prometheus/prometheus/releases/tag/v3.13.6) 🌟 - Security-focused patch release for the Prometheus 3.13 branch fixing Go runtime, HTTP/HTML, OpenTelemetry, gRPC, and compression CVEs.
+  - **(2026)** [Prometheus Go Module v0.313.6](https://github.com/prometheus/prometheus/releases/tag/v0.313.6) 🌟 - Go module compatibility release tag corresponding to Prometheus v3.13.6 for downstream Go library consumers.
+  - **(2026)** [Prometheus v3.17.0-rc.0 (Release Candidate)](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0) 🌟 - Major release candidate spanning 188 PRs with Remote Write 2.0 readiness, metadata relabeling, OpenMetrics 2.0-rc scraping, and PromQL performance gains.
+  - **(2026)** [Prometheus v3.16.0](https://github.com/prometheus/prometheus/releases/tag/v3.16.0) 🌟 - Stable feature release introducing experimental PromQL query cost estimation, integral(), smoothed/anchored selectors as stable, and Remote Write 2.0 Agent support.
+  - **(2026)** [Prometheus Go Module v0.316.0](https://github.com/prometheus/prometheus/releases/tag/v0.316.0) 🌟 - Go module compatibility release corresponding to Prometheus v3.16.0, consumed by Thanos, Volcano, and promtool-based rule testers.

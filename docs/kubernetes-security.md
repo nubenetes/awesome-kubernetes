@@ -306,6 +306,7 @@
 - [piotrminkowski.com: Sealed Secrets on Kubernetes with ArgoCD and Terraform](https://piotrminkowski.com/2022/12/14/sealed-secrets-on-kubernetes-with-argocd-and-terraform) how to manage secrets securely on Kubernetes in the GitOps approach using Sealed Secrets, ArgoCD, and Terraform
 - [medium.com/google-cloud: Handle Kubernetes Secrets the GitOps Way — Part 1](https://medium.com/google-cloud/handle-kubernetes-secrets-the-gitops-way-part-1-7079bd8221f3)
 - [dev.to: A Detailed Talk about K8S Cluster Security from the Perspective of Attackers (Part 1)](https://dev.to/tutorialboy/a-detailed-talk-about-k8s-cluster-security-from-the-perspective-of-attackers-part-1-3mm5) This 2-part series summarizes the methods and experience of attacking Kubernetes components, external services of nodes, business pods, and container escaping, including lateral attacks, as well as attacks on the Kubernetes management platform
+  - **(2026)** [Building a secure foundation for AI on Kubernetes with HashiCorp Vault](https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault) 🌟 - Technical overview of four Vault 2.2 Kubernetes integrations covering KMS v2 etcd encryption, cert-manager PKI signing, event-driven secret sync, and lightweight clients for AI workloads.
 
 ## Kubernetes Cert-Manager. Encrypting the certificate for Kubernetes. SSL certificates with Let's Encrypt in Kubernetes Ingress via cert-manager
 
@@ -325,6 +326,7 @@
 - [==faun.pub: Let’s encrypt and CertManager==](https://faun.pub/lets-encrypt-and-certmanager-aa88775730b8?gi=20af4e9518a2) How to use CertManager and Let’s encrypt in Kubernetes
 - [armin.su: SSL certificates from Let’s Encrypt for Kubernetes Private Ingress via Terraform](https://armin.su/ssl-certificates-from-lets-encrypt-for-kubernetes-private-ingress-via-terraform-c9f595ee65fa?gi=ecd2a2a50148)
 - [==dev.to: Kubernetes TLS, Demystified== 🌟](https://dev.to/otomato_io/possible-paths-2hfc)
+  - **(2026)** [cert-manager v1.22.0-alpha.0 Pre-Release](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0-alpha.0) 🌟 - First alpha release of the cert-manager v1.22 cycle featuring OpenSSL ECDSA key parameter parsing fixes, DigitalOcean DNS-01 pagination, and OCI chart publishing.
 
 ## Kubernetes OpenID Connect OIDC
 
@@ -418,6 +420,13 @@ Each of these alternatives provides different features and may be more suitable 
 - [trstringer.com: Create a Basic Kubernetes Validating Webhook](https://trstringer.com/kubernetes-validating-webhook)
 - [box/kube-exec-controller](https://github.com/box/kube-exec-controller) An admission controller service and kubectl plugin to handle container drift in K8s clusters
 - [probityai/agent-evidence-admission](https://github.com/probityai/agent-evidence-admission) Admission policies for OPA/Rego, Kyverno and sigstore policy-controller that admit or refuse a workload on the in-toto agent execution evidence attached to its image
+  - **(2026)** [Optimizing Kubernetes Admission Control: Where Kyverno's CEL Admission Cost Actually Goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes) 🌟 - Engineering deep-dive into profiling Kyverno's CEL-based admission engines and eliminating redundant per-policy object marshaling in Kyverno 1.19.2.
+  - **(2026)** [Kyverno v1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0) 🌟 - Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation.
+  - **(2026)** [Kyverno v1.20.0-rc.5 (Release Candidate)](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.5) 🌟 - Final release candidate prior to Kyverno v1.20.0 GA with updated 3.10.0-rc.5 Helm charts and remote verification.
+  - **(2026)** [Kyverno v1.20.0-rc.4 (Release Candidate)](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.4) 🌟 - Pre-release candidate for Kyverno v1.20.0 bumping Helm chart packaging to 3.10.0-rc.4.
+  - **(2026)** [Kyverno v1.20.0-rc.3 (Release Candidate)](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3) 🌟 - Pre-release candidate for Kyverno v1.20.0 resolving ValidatingPolicy WebhookConfigured status reporting and bumping Helm charts to 3.10.0-rc.3.
+  - **(2026)** [Kyverno v1.20.0-rc.2 Release Candidate](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2) 🌟 - Second release candidate for Kyverno 1.20, finalizing the transition to a CEL-only Kubernetes policy engine.
+  - **(2026)** [Kyverno v1.20.0-rc.1 Release Candidate](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.1) 🌟 - Initial release candidate for Kyverno 1.20 introducing the unified CEL-only policy architecture and streamlined test APIs.
 
 ## Kubernetes Security Best Practices
   - [Building a DDoS Response Plan with Azure DDoS Protection](https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/building-a-ddos-response-plan/4372256) - *(Related to azure topic)*
@@ -585,3 +594,11 @@ Kubernetes supports several authentication methods out-of-the-box, such as X.509
 ## Kubernetes Security Incidents
   - **(2026)** [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](https://huggingface.co/blog/agent-intrusion-technical-timeline) 🌟 - A detailed timeline and technical breakdown of an autonomous AI agent intrusion that compromised a production Kubernetes cluster via supply-chain and configuration vulnerabilities.
   - **(2026)** [Security incident disclosure — July 2026](https://huggingface.co/blog/security-incident-july-2026) 🌟 - The initial disclosure of an autonomous agent-driven cybersecurity breach targeting dataset processing pipelines to harvest credentials and traverse networks.
+
+## Container Runtime Security
+  - **(2026)** [CRI-O ended support for container-level restore](https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore) 🌟 - CRI-O maintainers end support for container-level checkpoint restore across all supported versions due to security-context boundary risks, shifting focus toward Pod-level restore.
+  - **(2026)** [From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno](https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno) 🌟 - Reference GitOps security workflow connecting Falco runtime detections, deterministic noise filters, and a read-only AI agent to generate Kyverno policies via GitLab merge requests.
+  - **(2026)** [Tetragon v1.8: Stateful eBPF Policies, Uprobe Function Replacement & Policy Domains](https://isovalent.com/blog/post/tetragon-v1.8-release?utm_medium=referral&utm_campaign=cilium-blog) 🌟 - Landmark release of Isovalent/Cilium Tetragon introducing stateful cross-hook policies, command-line argument filtering, in-place uprobe function replacement, and least-privilege agent isolation.
+
+## Bare-Metal Kubernetes Security
+  - **(2025)** [Security Engineered by Design](https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai) 🌟 - Architectural breakdown of CoreWeave's hypervisor-free, single-tenant bare-metal security model for Kubernetes and AI workloads.

@@ -471,3 +471,4 @@
 
 ## API Design
   - **(2026)** [From 2,500 requests to 24: Rebuilding star history without the stargazers](https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) 🌟 - How GitHub redesigned its repository star history API to provide trends without requiring unbounded database queries.
+  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟 - Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.

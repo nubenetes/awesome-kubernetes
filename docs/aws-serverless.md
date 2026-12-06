@@ -80,3 +80,4 @@
 
   - **(2026)** [Run a vLLM Server on HF Jobs in One Command](https://huggingface.co/blog/vllm-jobs) 🌟 - A technical guide to spinning up private, OpenAI-compatible LLM endpoints seamlessly using Hugging Face Jobs.
   - **(2026)** [Announcing AWS Lambda Web Functions](https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere) 🌟 - AWS announces Lambda Web Functions, an architecture designed for ultra-low latency HTTP request processing.
+  - **(2026)** [AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances](https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances) 🌟 - Introduces serverless EC2 G-series GPU execution (G4dn, G5, G6, G6e) for OCI-packaged AWS Lambda Event Functions with curated vLLM/PyTorch/CUDA images and multi-request GPU sharing.

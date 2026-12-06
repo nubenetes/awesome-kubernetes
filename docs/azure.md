@@ -302,6 +302,8 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [theregister.com: Microsoft has made Azure Linux generally available. Repeat, Azure Linux](https://www.theregister.com/software/2023/05/26/microsofts-azure-linux-distro-is-now-generally-available/568359) Come for the Kubernetes, stay for the containers
 - [==azure.microsoft.com: Azure Virtual Network Manager topology view now generally available==](https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topology-view-now-generally-available) AVNM is a highly scalable and available network management solution that allows you to simplify network management across subscriptions globally. Azure Resource Topology (ART) allows you to visualize the resources in your network – collaborating with AVNM results in a topology view contextualized by your AVNM connectivity configurations. [==Connectivity configuration in Azure Virtual Network Manager==](https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-connectivity-configuration)
 - [hlokensgard.no: Azure Virtual Network Manager – A game changer or just a costly upgrade?](https://hlokensgard.no/2024/07/01/azure-virtual-network-manager-a-game-changer-or-just-a-costly-upgrade)
+  - **(2026)** [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations) 🌟 - Introduces Azure Catalyst for agent-led estate modernization alongside AKS Agent Sandbox VM isolation, Agent Grid authenticated networking, and AKS AI Manager for GPU scheduling.
+  - **(2026)** [Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai) 🌟 - Executive architectural overview of Azure's Ignite 2026 AI stack, covering Azure Catalyst, Azure HorizonDB and Fabric HorizonDB for PostgreSQL, Cobalt 200 silicon, Microsoft Foundry, and Microsoft IQ.
 
 ## Blogs
   - [Announcing Azure MCP Server 2.0 Stable Release for Self-Hosted Agentic Cloud Automation](https://devblogs.microsoft.com/azure-sdk/announcing-azure-mcp-server-2-0-stable-release) - *(Related to ai-agents-mcp topic)*
@@ -580,6 +582,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - [Azure Functions Cost Considerations and Optimization](https://build5nines.com/azure-functions-cost-considerations-and-optimization) - *(Related to serverless topic)*
 
 - [azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟](https://blog.azurebrains.com/2021/03/25/despliega-azure-function-terraform-azuredevops)
+  - **(2026)** [No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline](https://techcommunity.microsoft.com/blog/-/no-public-doors-shipping-containerized-azure-functions-through-a/4577800) 🌟 - Step-by-step security architecture for building, pushing, and deploying containerized Azure Functions into locked-down VNets with zero public PaaS endpoints.
 
 ## Azure Monitor
   - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor) - This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues.
@@ -706,6 +709,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [techcommunity.microsoft.com: Announcing template-based previews of Azure CLI and Azure PowerShell for Key Vault deployments](https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-template-based-previews-of-azure-cli-and-azure-powershell-for-key-vau/3933802)
 - [build5nines.com: Azure Resource Tags: Important Organization Strategies and Tips 🌟](https://build5nines.com/azure-resource-tags-important-organization-strategies-and-tips)
 - [build5nines.com: Azure CLI: Check if Blob Exists in Azure Storage](https://build5nines.com/azure-cli-check-if-blob-exists-in-azure-storage)
+  - **(2026)** [Announcing Public Preview of the next generation of Azure CLI and Azure PowerShell](https://techcommunity.microsoft.com/blog/-/announcing-public-preview-of-the-next-generation-of-azure-cli/4573824) 🌟 - Public preview announcement of Microsoft's next-generation Azure CLI and Azure PowerShell (azclips) built on a unified command engine with named profiles and agent-ready design.
 
 ## Azure Run Command
 
@@ -784,6 +788,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ### Microsoft Sentinel
 
 - [techcommunity.microsoft.com: Monitoring Microsoft Sentinel Reports with Dashboard Hub & Power BI](https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/monitoring-microsoft-sentinel-reports-with-dashboard-hub--power-bi/4203870)
+  - **(2026)** [Autonomous AI Cyberattacks: Architecting Cyber Defense with Azure](https://techcommunity.microsoft.com/blog/-/autonomous-ai-cyberattacks-architecting-cyber-defense-with-azure/4574658) 🌟 - Reference architecture for a human-governed Autonomous Cyber Defense Framework integrating Microsoft Sentinel, Defender XDR, Security Copilot, Entra, and Foundry agents.
 
 ## Microsoft Copilot for Azure
 
@@ -792,6 +797,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ## Azure Virtual WAN. vWAN
 
 - [Azure Virtual WAN introduces its first SaaS offering](https://azure.microsoft.com/en-us/blog/azure-virtual-wan-introduces-its-first-saas-offering)
+  - **(2026)** [Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/designing-github-actions-runners-on-private-aks-with-a-secured/ba-p/4574649) 🌟 - Reference architecture for hosting ephemeral GitHub Actions Runner Controller (ARC) runners on a private AKS cluster behind a secured Azure Virtual WAN hub and Azure Firewall.
 
 ## Azure Fleet
 
@@ -841,6 +847,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [techcommunity.microsoft.com: Introducing Azure Container Apps: a serverless container service for running modern apps at scale](https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-container-apps-a-serverless-container-service-for-running-mode/2867265)
 - [techcommunity.microsoft.com: Azure Policy for Azure Container Apps? Yes, please](https://techcommunity.microsoft.com/blog/fasttrackforazureblog/azure-policy-for-azure-container-apps-yes-please/3775200)
 - [denniszielke.medium.com: Using Azure Container Apps at scale instead of your building your own NaaS on top of K8s?](https://denniszielke.medium.com/using-azure-container-apps-at-scale-instead-of-your-building-your-own-naas-on-top-of-k8s-7c4760c2511f)
+  - **(2026)** [Deploying an AI Application on Azure Container Apps](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deploying-an-ai-application-on-azure-container-apps/ba-p/4572612) 🌟 - Incremental production-readiness blueprint for packaging and securing AI applications such as Streamlit prototypes on Azure Container Apps.
 
 ## Azure Container Instances
 
@@ -962,3 +969,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2026)** [Azure AI Search and Azure OpenAI RAG Demo](https://github.com/Azure-Samples/azure-search-openai-demo) 🌟 - Enterprise reference implementation for Retrieval-Augmented Generation (RAG) running on Azure using Azure AI Search, Azure AI Foundry, and Azure OpenAI models.
   - **(2026)** [KAITO: Kubernetes AI Toolchain Operator](https://github.com/kaito-project/kaito) 🌟 - CNCF Sandbox operator originated by Microsoft Azure that automates open-weight LLM inference, fine-tuning, and GPU node provisioning on AKS and upstream Kubernetes.
   - **(2026)** [FinOps for Agentic-AI Architectures on Azure](https://github.com/nubenetes/finops-agentic-ai-architectures) 🌟 - Vendor-neutral FinOps engineering study, decision framework, and reproducible Python TCO calculator comparing Azure Functions Flex Consumption, Microsoft Foundry Agent Service, AKS Automatic, Container Apps + Service Bus Premium + APIM, and SaaS across P1–P3 security profiles and 16 EU/US regions.
+
+## Azure Local and Sovereign Cloud
+  - **(2026)** [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026) 🌟 - Microsoft Ignite 2026 overview of Azure Local and Sovereign Cloud capabilities enabling disconnected AI inference, local GitHub Enterprise DevOps, confidential VMs, and industrial IoT operations.
+  - **(2026)** [Azure Local: 10 mistakes that can derail your deployment before it starts](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-mistakes-that-can-derail-your-deployment-before/ba-p/4569922) 🌟 - Field-tested architectural review of 10 planning, design, and Day-2 operational pitfalls in Azure Local (formerly Azure Stack HCI) deployments.
+
+## Azure Virtual Machines
+  - **(2026)** [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era) 🌟 - General availability announcement for Azure Cobalt 200 VMs built on custom 132-core TSMC 3nm Arm Neoverse CSS V3 silicon, delivering up to 50% higher CPU performance and native AKS node pool support.
+  - **(2026)** [Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200](https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200) 🌟 - Performance evaluation of electronic design automation (EDA) simulation, verification, and static timing analysis workloads running on Arm Neoverse CSS V3-based Azure Cobalt 200 VMs.
+
+## Azure Agentic Operations
+  - **(2026)** [Advancing Agentic Operations on Azure at Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831) 🌟 - Overview of Azure agentic cloud operations updates at Ignite 2026, spanning Azure SRE Agent, Entra Agent ID, ARM MCP Server, Azure Copilot, and Azure Monitor health models.

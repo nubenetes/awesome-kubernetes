@@ -245,6 +245,7 @@
 - [clickittech.com: The Ultimate Docker Security Best Practices for Your Node.js Application](https://www.clickittech.com/devops/docker-security-best-practices) Top 12 Docker Security Best Practices
 - [infosecwriteups.com: Attacking and securing Docker containers](https://infosecwriteups.com/attacking-and-securing-docker-containers-cc8c80f05b5b?gi=4977f2479f36)
 - [securitylabs.datadoghq.com: Container security fundamentals: Exploring containers as processes](https://securitylabs.datadoghq.com/articles/container-security-fundamentals-part-1)
+  - **(2026)** [Building Guarded Entrypoint for Chainguard Containers](https://www.chainguard.dev/unchained/building-guarded-entrypoint-for-chainguard-containers) 🌟 - Chainguard introduces Guarded Entrypoint for Custom Assembly, enabling declarative container startup secret injection, preflight checks, and Java truststore setup without derived Dockerfiles.
 
 ## How To Build a Smaller Docker Image and write dockerfiles efficiently
 

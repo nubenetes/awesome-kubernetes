@@ -14,36 +14,6 @@
 - [Why and when do you need Argo CD?](https://mkdev.me/posts/why-and-when-do-you-need-argo-cd) High-level explanation of in which cases Argo CD makes sense and what you should keep in mind if you want to use it.
 
 ## Argo CD
-
-Released in November 2026, **[Argo CD v3.6.0](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** ([official docs](https://argo-cd.readthedocs.io/en/stable/)) delivers major controller memory savings (~70% reduction under heavy multi-cluster load), removes legacy Structured-Merge Diff in favor of [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) by default, expands native CRD health checks across AI and data operators, and ships [Cosign](https://github.com/sigstore/cosign)-signed container images and CLI binaries with end-to-end [SLSA Level 3](https://slsa.dev/) provenance.
-
-1. **Core Engine — Server-Side Diff by Default and ~70% Lower Controller RAM**:
-    - Structured-Merge Diff has been removed; [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) now runs by default for `ServerSideApply=true` Applications (or controller-wide configuration), delegating dry-run diffing to the Kubernetes API server so validating admission webhooks catch invalid manifests at diff time rather than failing mid-sync.
-    - Reconciler memory optimizations reduce application-controller memory footprint by up to ~70% in large multi-cluster fleets.
-2. **ApplicationSet and Progressive Sync Observability**:
-    - The [ApplicationSet Controller](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/) adds [Prometheus rollout metrics](https://argo-cd.readthedocs.io/en/stable/operator-manual/metrics/) for [Progressive Syncs](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/), explicit status conditions (`ApplicationSetRolloutError`, `InvalidRolloutConfig`), forced pre-stage reconciliation annotations, and tunable workqueue rate-limiter flags.
-3. **Expanded Built-In Resource Health Checks (Zero Custom Lua)**:
-    - Out-of-the-box [resource health checks](https://argo-cd.readthedocs.io/en/stable/operator-manual/health/) now cover **AI Infrastructure** ([KServe](https://kserve.github.io/website/) `LLMInferenceService`), **Data & Backup** ([CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/) Backup/Restore/Schedule), **Security & Policy** ([Kyverno](https://kyverno.io/docs/introduction/), [cert-manager](https://cert-manager.io/docs/), `TLSRoute`), and **Platform Operators** (AWS ACK, Tekton `PipelineRun`/`TaskRun`, Prometheus Operator, [Kro](https://kro.run/)).
-4. **Next-Gen Web UI and Scale Optimizations**:
-    - Introduces a redesigned **Resources Explorer** view for clearer parent-child manifest visibility, paired with virtual scrolling and lazy loading for fast rendering across thousands of applications.
-5. **Supply Chain Hardening, Dex TLS and Upgrade Lifecycle**:
-    - Container images and CLI binaries are signed with [Cosign](https://github.com/sigstore/cosign) with verifiable [SLSA Level 3](https://slsa.dev/) provenance; [Dex SSO](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/) gains granular TLS cipher, curve, and minimum version controls in `argocd-cm`.
-    - v3.6 marks official **End of Life (EOL) for Argo CD v3.3**; follow the [upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/) and migrate legacy `SIGNATURE-KEYS` parameters to `SOURCE-INTEGRITY`.
-
-| Capability Area | What Changed in v3.6 | Operational Impact |
-| :--- | :--- | :--- |
-| **Diff & Controller RAM** | Server-Side Diff by default; ~70% controller memory reduction | Catches webhook rejections early and shrinks cluster footprint |
-| **Progressive Syncs** | Prometheus rollout metrics, failure conditions, workqueue flags | Deterministic multi-cluster canary visibility and throttling |
-| **Built-In CRD Health** | KServe, CloudNativePG, Velero, Kyverno, cert-manager, Kro, ACK | Eliminates brittle custom Lua health scripts across AI and data stacks |
-| **Web UI at Scale** | Resources Explorer, virtual scrolling, lazy loading | Fast navigation on enterprise instances with thousands of apps |
-| **Security & EOL** | Cosign + SLSA L3, Dex TLS hardening, `SOURCE-INTEGRITY`, v3.3 EOL | Verifiable supply chain and clean upgrade path from v3.3/v3.4/v3.5 |
-
-<center markdown="1">
-
-[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg)](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)
-
-</center>
-
   - [feat(ui): Add AppSet to Application Resource Tree in Argo CD](https://github.com/argoproj/argo-cd/pull/26601) 🌟 - This pull request introduces the ability to display the ApplicationSet resource as a parent in the Application Resource Tree within the Argo CD UI. This enhancement, now merged and part of Argo CD v3.5, allows users to see which ApplicationSet created or manages an application, providing a clearer understanding of application relationships.
 
 - [argoproj.github.io: Argo CD - Declarative GitOps for Kubernetes](https://argoproj.github.io/argo-cd)
@@ -134,6 +104,16 @@ Released in November 2026, **[Argo CD v3.6.0](https://github.com/argoproj/argo-c
 - [developers.redhat.com: Enhance Kubernetes deployment efficiency with Argo CD and ApplicationSet](https://developers.redhat.com/articles/2024/06/06/enhance-kubernetes-deployment-efficiency-argo-cd-and-applicationset)
 - [==dev.to: Extending GitOps: Effortless continuous integration and deployment on Kubernetes==](https://dev.to/amplication/extending-gitops-effortless-continuous-integration-and-deployment-on-kubernetes-1oem) This article discusses using GitOps and Argo CD Image Updater for effortless continuous integration and deployment on Kubernetes
 - [dev.to/devsatasurion: Deploying Applications with GitHub Actions and ArgoCD to EKS: Best Practices and Techniques](https://dev.to/devsatasurion/deploying-applications-with-github-actions-and-argocd-to-eks-best-practices-and-techniques-4epc)
+  - **(2026)** [When a sync window closes: How Argo CD self-heal skipped the migration hook](https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook) 🌟 - Reproducible root-cause analysis of an Argo CD race condition where self-heal drift remediation bypassed Sync migration hooks after a deny sync window closed, reporting Synced and Healthy.
+  - **(2026)** [Argo CD v3.6.4](https://github.com/argoproj/argo-cd/releases/tag/v3.6.4) 🌟 - Latest v3.6 patch release for the declarative Kubernetes GitOps continuous delivery engine, delivering controller resource-selector fixes and UI/Git stability updates.
+  - **(2026)** [Argo CD v3.5.10](https://github.com/argoproj/argo-cd/releases/tag/v3.5.10) 🌟 - Maintenance release for Argo CD 3.5 featuring FIPS 140-3 cryptographic updates, OCI connectivity fallbacks, and JWT/UI improvements.
+  - **(2026)** [Argo CD v3.4.16](https://github.com/argoproj/argo-cd/releases/tag/v3.4.16) 🌟 - Bug-fix patch release on the Argo CD 3.4 branch initializing Git LFS filters and improving OCI registry pings, JWT parsing, and UI sorting.
+  - **(2026)** [Argo CD Stable Release Pointer](https://github.com/argoproj/argo-cd/releases/tag/stable) 🌟 - Official GitHub rolling release tag tracking Argo CD's latest General Availability (GA) Kubernetes GitOps manifests and signed artifacts.
+  - **(2026)** [Argo CD gitops-engine v3.6.4 Release](https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.4) 🌟 - Synchronized Go submodule release of gitops-engine accompanying Argo CD v3.6.4 for Kubernetes state reconciliation and resource caching.
+  - **(2026)** [Argo CD v3.6.3 Security and Stability Release](https://github.com/argoproj/argo-cd/releases/tag/v3.6.3) 🌟 - Critical security and maintenance release for Argo CD v3.6 addressing 12 security advisories and 3 breaking changes.
+  - **(2026)** [Argo CD v3.4.15 Security and Bug-Fix Release](https://github.com/argoproj/argo-cd/releases/tag/v3.4.15) 🌟 - Long-term maintenance patch for Argo CD v3.4 incorporating 10 security fixes and 7 controller, Git, and Helm fixes.
+  - **(2026)** [Argo CD gitops-engine v3.6.3 Release](https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.3) 🌟 - Go module release of Argo CD's gitops-engine library tagged in lockstep with the Argo CD v3.6.3 security release.
+  - **(2026)** [Argo CD v3.6.2 Patch Release](https://github.com/argoproj/argo-cd/releases/tag/v3.6.2) 🌟 - Maintenance release for Argo CD v3.6 introducing UI refinements, bug fixes, and a regex dependency security patch.
 
 ## Argo CD Vulnerabilities
 
@@ -147,6 +127,7 @@ Released in November 2026, **[Argo CD v3.6.0](https://github.com/argoproj/argo-c
     - Argo resources are for Argo admins only
     - ...
     - Have a CVE response plan ready
+  - **(2026)** [Argo CD v3.5.9 Security Patch Release](https://github.com/argoproj/argo-cd/releases/tag/v3.5.9) 🌟 - Security and bug-fix release for the Argo CD v3.5 branch resolving 10 security vulnerabilities and 11 controller, Helm, and webhook defects.
 
 ## Argo CD Tools and Plugins
   - [AWS EKS Argo CD Terraform Component](https://github.com/cloudposse-terraform-components/aws-eks-argocd) - *(Related to gitops topic)*

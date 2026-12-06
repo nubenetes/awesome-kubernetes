@@ -93,3 +93,6 @@
 
 - [feluelle/airflow-diagrams](https://github.com/feluelle/airflow-diagrams) Auto-generated Diagrams from Airflow DAGs
 - [medium.com/contino-engineering: Data Pipeline Orchestration - Using Amazon Managed Workflows for Apache Airflow (MWAA)](https://medium.com/contino-engineering/data-pipeline-orchestration-using-amazon-managed-workflows-for-apache-airflow-mwaa-60e5b213a0a7)
+
+## AI Diagramming Tools
+  - **(2026)** [drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams](https://github.com/Agents365-ai/drawio-skill) 🌟 - MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams.

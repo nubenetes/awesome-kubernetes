@@ -87,3 +87,9 @@
 ## Java Operator SDK
 
 - [javaoperatorsdk.io: Build Kubernetes Operators in Java without hassle](https://javaoperatorsdk.io) Whether you want to build applications that operate themselves or provision infrastructure from Java code, Kubernetes Operators are the way to go. This SDK will make it easy for Java developers to embrace this new way of automation. The java-operator-sdk is based on the fabric8 Kubernetes client.
+
+  - **(2026)** [Talos pkg/machinery v1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.1) 🌟 - Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1.
+
+  - **(2026)** [Talos pkg/machinery v1.14.6 Go Module](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.14.6) 🌟 - Versioned Go machinery SDK for Talos Linux v1.14.6 exposing multi-document machine configuration schemas, validators, and client API types.
+
+  - **(2026)** [Talos pkg/machinery v1.15.0-beta.0 Go Module](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.0) 🌟 - Pre-release Go machinery SDK for Talos Linux v1.15.0-beta.0 containing API types for Talos Hypervisor, BGP MD5 auth, and NetworkLinkIngressConfig.

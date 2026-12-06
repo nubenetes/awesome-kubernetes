@@ -40,3 +40,19 @@
 
 ## AWS CloudFormation
   - **(2026)** [Accelerate your infrastructure deployments by up to 4x with AWS CloudFormation Express mode](https://aws.amazon.com/blogs/aws/accelerate-your-infrastructure-deployments-by-up-to-4x-with-aws-cloudformation-express-mode) 🌟 - AWS introduces CloudFormation Express Mode, a new deployment mode that bypasses full stabilization checks to accelerate iterative resource delivery by up to 4x.
+
+  - **(2026)** [Everything after code, as code](https://www.pulumi.com/blog/everything-after-code-as-code) 🌟 - Architectural synthesis by Joe Duffy introducing Pulumi Delivery and Pulumi Agents to unify post-merge release pipelines and production-to-PR agentic remediation under code.
+
+  - **(2026)** [OpenTofu v1.13.11](https://github.com/opentofu/opentofu/releases/tag/v1.13.11) 🌟 - Latest OpenTofu 1.13.x security and reliability release fixing SSH bastion host key validation, bounding network mirror metadata reads, and resolving provider parallelization regressions.
+
+## OpenTofu
+  - **(2026)** [OpenTofu v1.12.13](https://github.com/opentofu/opentofu/releases/tag/v1.12.13) 🌟 - Security backport release for OpenTofu 1.12.x upgrading the Go toolchain for GO-2026-6859, fixing SSH bastion host key handling, and hardening network mirror downloads.
+  - **(2026)** [OpenTofu v1.13.10](https://github.com/opentofu/opentofu/releases/tag/v1.13.10) 🌟 - Security and bug-fix patch for OpenTofu 1.13.x upgrading Go to 1.27.4 (GO-2026-6859), fixing tofu test module overrides, and stabilizing experimental Symbol Libraries.
+  - **(2026)** [OpenTofu v1.13.9](https://github.com/opentofu/opentofu/releases/tag/v1.13.9) 🌟 - Targeted patch release for OpenTofu 1.13.x fixing a local backend state persistence bug when an initial apply crashes.
+  - **(2026)** [OpenTofu v1.12.12 Release](https://github.com/opentofu/opentofu/releases/tag/v1.12.12) 🌟 - Patch release in the OpenTofu v1.12 series resolving a local backend state persistence bug after an initial apply crash.
+  - **(2026)** [OpenTofu v1.13.8 Release](https://github.com/opentofu/opentofu/releases/tag/v1.13.8) 🌟 - Bugfix release in the OpenTofu v1.13 series fixing a state encryption panic and restoring the -v CLI version alias.
+
+## Terraform
+  - **(2026)** [terraform-aws-eks v21.30.2](https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.2) 🌟 - Patch release guarding cluster resource references with local.create and simplifying ami_type null checks when conditional EKS cluster creation is disabled.
+  - **(2026)** [terraform-aws-eks v21.30.1](https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.1) 🌟 - Patch release adding Bottlerocket NVIDIA FIPS AMI types to EKS node group user data and AWS SSM parameter lookup maps.
+  - **(2026)** [terraform-aws-eks v21.30.0](https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.0) 🌟 - Minor feature release adding support for EC2 placement.group_id on EKS node group launch templates for low-latency and distributed workloads.

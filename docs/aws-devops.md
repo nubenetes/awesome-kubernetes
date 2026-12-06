@@ -47,3 +47,6 @@
   - **(2026)** [The cost of saying yes has changed](https://github.blog/engineering/the-cost-of-saying-yes-has-changed) 🌟 - The cost of writing code dropped; the cost of owning it didn't. A framework for deciding which changes are actually cheap in the AI era.
 
   - **(2026)** [GitHub Universe 2026: Evolving Every Layer of the Stack](https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack) 🌟 - Official recap of GitHub Universe 2026, outlining the strategic evolution of the platform to support agentic AI workflows and automated software delivery at scale.
+
+## AWS Developer Tools
+  - **(2026)** [AWS builds new paths from idea to app for developers](https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers) 🌟 - Recaps 2026 AWS developer and coding-agent launches including AWS Amplify Gen 3, shared Kiro Crew for Teams, Strands harness & Strands Box, AWS Emulator, and Lambda Web Functions.

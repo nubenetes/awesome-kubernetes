@@ -80,6 +80,10 @@
 - [medium.com/@firat.yasar: Backup & Restore Kubernetes resources with VELERO](https://medium.com/@firat.yasar/backup-restore-kubernetes-resources-with-velero-b7fee14e7664)
 - [skildops.medium.com: Backup an entire Kubernetes cluster using Velero to AWS S3](https://skildops.medium.com/backup-an-entire-kubernetes-cluster-using-velero-to-aws-s3-73d76d51d4bc) Maintaining backup is always rewarding. Learn how to backup and restore an entire K8s cluster in this detailed article
 - [blog.devgenius.io: Backup, Restore and Migrate Kubernetes Cluster resources using Velero](https://blog.devgenius.io/backup-restore-and-migrate-kubernetes-cluster-resources-using-velero-a9b6997e4b54?gi=9264b52f5513) you'll learn how to take a backup of resources running in a Kubernetes cluster and migrate them to another cluster using Velero
+  - **(2026)** [Velero v1.18.5](https://github.com/velero-io/velero/releases/tag/v1.18.5) 🌟 - GA patch release for Velero 1.18 improving VolumeGroupSnapshot API compatibility, hardening backup sync against incomplete PVBs, and patching OpenSSL CVEs.
+  - **(2026)** [Velero v1.19.0](https://github.com/velero-io/velero/releases/tag/v1.19.0) 🌟 - Major GA release introducing the velero-block data mover with Kubernetes CSI Changed Block Tracking (CBT) support and completing the removal of the legacy Restic fs-backup path.
+  - **(2026)** [Velero v1.19.0-rc.2](https://github.com/velero-io/velero/releases/tag/v1.19.0-rc.2) 🌟 - Second release candidate for Velero v1.19.0 validating the CSI CBT block data mover and Restic removal prior to GA.
+  - **(2026)** [Velero v1.19.0-rc.1 Release Candidate](https://github.com/velero-io/velero/releases/tag/v1.19.0-rc.1) 🌟 - Pre-release candidate for Velero v1.19 introducing block-level incremental backup and restore, in-place volume recovery, and Restic removal.
 
 ## Backup with Portworx PX-Backup
 

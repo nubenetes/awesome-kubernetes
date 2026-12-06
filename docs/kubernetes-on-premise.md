@@ -145,6 +145,7 @@ $ sudo mv kops-linux-amd64 /usr/local/bin/kops
 - [cncf.io: Kubernetes Cluster API reaches production readiness with version 1.0](https://www.cncf.io/blog/2021/10/06/kubernetes-cluster-api-reaches-production-readiness-with-version-1-0)
 - [weaveworks/cluster-api-provider-existinginfra](https://github.com/weaveworks/cluster-api-provider-existinginfra) Manage existing infrastructure with Cluster API using this provider. A Cluster API v1alpha3 Infrastructure Provider for already-provisioned hosts running Linux. This controller is split out from and used by weaveworks/wksctl.
 - [==piotrminkowski.com: Create and Manage Kubernetes Clusters with Cluster API and ArgoCD==](https://piotrminkowski.com/2021/12/03/create-kubernetes-clusters-with-cluster-api-and-argocd)
+  - **(2026)** [Cluster API Provider for Proxmox VE (CAPMOX) v0.9.2](https://github.com/ionos-cloud/cluster-api-provider-proxmox/releases/tag/v0.9.2) 🌟 - Cluster API infrastructure provider release (v0.9.2) by IONOS Cloud for declarative Kubernetes cluster provisioning on Proxmox VE.
 
 ## Microk8s
 
@@ -168,6 +169,8 @@ $ sudo mv kops-linux-amd64 /usr/local/bin/kops
 ## Kubernetes Operating Systems
 
 - [kubedex.com: Kubernetes Operating Systems 🌟](https://kubedex.com/kubernetes-operating-systems)
+  - **(2026)** [Talos Linux v1.14.6 Release](https://github.com/siderolabs/talos/releases/tag/v1.14.6) 🌟 - Maintenance release of Sidero Labs' immutable, API-driven Kubernetes OS featuring Linux 6.18.63, Go 1.26.11, Kubernetes v1.37.1 images, and security/networking fixes.
+  - **(2026)** [Talos Linux v1.15.0-beta.0 Release](https://github.com/siderolabs/talos/releases/tag/v1.15.0-beta.0) 🌟 - Pre-release beta of Talos Linux 1.15 introducing Talos Hypervisor VM management, BGP TCP MD5 authentication, containerd v4 configuration, and disk SMART monitoring.
 
 ## Kubernetes Distributions
 
@@ -264,3 +267,7 @@ $ sudo mv kops-linux-amd64 /usr/local/bin/kops
 ### kurl
 
 - [kurl.sh](https://kurl.sh) kURL is a Kubernetes installer for air-gapped and online clusters. kURL relies on kubeadm but automates tasks such as installing the container runtime, configuring pod networking, etc., so any user can deploy a Kubernetes cluster with a single script.
+
+## KubeVirt and Bare Metal
+  - **(2026)** [Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC](https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt) 🌟 - Production case study detailing an in-place migration of 2,500 test VMs across 300 physical hosts from VMware vSphere to KubeVirt, Metal3, Forklift, and KubeVirtBMC.
+  - **(2026)** [Harvester v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) 🌟 - Production release of Harvester HCI featuring GA Local Storage (LVM), VM Auto Balance, bare-metal container workloads, an MCP server for Rancher Liz integration, and critical BaseOS/CA security patches.
