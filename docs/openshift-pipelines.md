@@ -170,3 +170,13 @@
 
 </center>
 </details>
+
+  - **(2026)** [Migrating Virtual Machines to Red Hat OpenShift Service on AWS (ROSA)](https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws) 🌟 - Architectural guide to migrating legacy VMs onto managed ROSA clusters using Migration Toolkit for Virtualization, virtiofs IAM identity, and BGP networking.
+
+  - **(2026)** [Maximizing Cost Efficiency with Red Hat OpenShift Service on AWS (ROSA)](https://www.redhat.com/en/blog/maximizing-cost-efficiency-red-hat-openshift-service-aws) 🌟 - Five FinOps and infrastructure strategies for reducing ROSA spend using Hosted Control Planes, Red Hat build of Karpenter, AWS Graviton, and OpenShift Virtualization.
+
+  - **(2026)** [NVIDIA Spectrum-X Ethernet Support on Red Hat OpenShift 4.22 for AI Factories](https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift) 🌟 - GA announcement of single-plane NVIDIA Spectrum-X Ethernet fabric support on Red Hat OpenShift 4.22 via the NVIDIA Network Operator and Spectrum-X CNI.
+
+  - **(2026)** [Red Hat and Microsoft Expand Enterprise Virtualization on Azure Red Hat OpenShift](https://www.redhat.com/en/about/press-releases/red-hat-deepens-collaboration-microsoft-power-future-enterprise-virtualization) 🌟 - Joint engineering milestone introducing non-KVM hypervisor support in upstream KubeVirt, Microsoft Direct Virtualization on ARO, Hosted Control Planes GA, and BGP cloud connector.
+
+  - **(2026)** [ROSA CLI v1.2.68 Release](https://github.com/openshift/rosa/releases/tag/v1.2.68) 🌟 - General Availability release of the Red Hat OpenShift Service on AWS (ROSA) CLI featuring version reporting fixes, HCP defaults, and E2E reliability updates.
