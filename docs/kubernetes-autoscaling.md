@@ -148,6 +148,7 @@
 - [github.com/kedacore/keda/issues/2214](https://github.com/kedacore/keda/issues/2214) Scaler for Amazon managed service for Prometheus
 - [opcito.com: A guide to mastering autoscaling in Kubernetes with KEDA](https://www.opcito.com/blogs/a-guide-to-mastering-autoscaling-in-kubernetes-with-keda)
 - [dev.to/vinod827: Scale your apps using KEDA in Kubernetes](https://dev.to/vinod827/scale-your-apps-using-keda-in-kubernetes-4i3h)
+  - **(2026)** [KEDA v2.21.1 (Kubernetes Event-Driven Autoscaling)](https://github.com/kedacore/keda/releases/tag/v2.21.1) 🌟 - Maintenance release of CNCF Graduated KEDA skipping unchanged streamed metric specs and updating Go to v1.27.3; subject to CVE-2026-142246 advisory.
 
 ## Cluster Autoscaler and DockerHub
 
@@ -160,6 +161,7 @@
 - [Azure: AKS Cluster Autoscaler](https://learn.microsoft.com/en-us/azure/aks/cluster-autoscaler)
 - [Google Cloud Platform: GKE Cluster Autoscaler](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cluster-autoscaler)
 - [DigitalOcean Kubernetes: DOKS Cluster Autoscaler](https://docs.digitalocean.com/products/kubernetes/how-to/autoscale)
+  - **(2026)** [Fast, self-service GKE scaling to 5,000 nodes](https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes) 🌟 - GKE control-plane and Cluster Autoscaler engineering enhancements enabling self-service burst scaling to 5,000 nodes in under five minutes without support tickets.
 
 ## Cluster Autoscaler in OpenShift
 
@@ -203,3 +205,12 @@
 
 ## Apache Flink Autoscaling
   - **(2026)** [A Tale of Two Flink Autoscalers](https://netflixtechblog.com/a-tale-of-two-flink-autoscalers-e9f6a1b1492b?source=rss----2615bd06b42e---4) 🌟 - Netflix explains why it now runs two Apache Flink autoscalers and how it is converging on the open-source one across 30,000+ jobs.
+
+## Karpenter
+  - **(2026)** [Karpenter v1.15.2 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2) 🌟 - Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs.
+  - **(2026)** [Karpenter v1.14.4 (LTS) Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4) 🌟 - Long-Term Support patch release for Karpenter v1.14.x backporting NodeClaim state healing and Go security patches.
+  - **(2026)** [Karpenter v1.15.1 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1) 🌟 - Minimal chores cherry-pick patch release on the Karpenter v1.15 minor branch.
+  - **(2026)** [Karpenter v1.14.3 (LTS) Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3) 🌟 - LTS maintenance release for Karpenter v1.14.x upgrading Go 1.26.10 and golang.org/x/net v0.60.0.
+  - **(2026)** [Karpenter v1.15.0 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0) 🌟 - Major Karpenter minor release redesigning Node Auto Repair as a voluntary disruption and adding GPU in-place reboot and pod-deletion-cost management.
+  - **(2026)** [Karpenter v1.14.2 (LTS Patch Release)](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2) 🌟 - Patch release on the Karpenter v1.14 Long-Term Support line fixing NodeRepair enqueue handling and capacity buffer workload watching.
+  - **(2026)** [Karpenter v1.14.0 (LTS): DRA Support, CapacityBuffer API, and Balanced Consolidation](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.0) 🌟 - Major Karpenter LTS minor release adding Dynamic Resource Allocation (DRA) GPU scheduling support, CapacityBuffer spare capacity reservation, and Balanced consolidation.
