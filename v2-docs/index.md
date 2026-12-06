@@ -1014,6 +1014,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
+
+!!! info "Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability"
+    Modern Cloud Native monitoring spans **7 unified pillars** via [Grafana Alloy](https://grafana.com/docs/alloy/latest/) and [OpenTelemetry](https://opentelemetry.io/docs/): Metrics ([Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and AI Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)). Pair self-managed **[Grafana 13.3.2 OSS](https://github.com/grafana/grafana/releases/tag/v13.3.2)** (Cross-Dashboard Variables, Notebooks, CVE hardening) with **[Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)** and Assistant Watchers. Expand below or read the full guide in [Grafana Observability](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📈 Expand 7 Pillars of Observability &amp; Grafana 13.3.2 / Cloud AI Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **The 7 Unified Telemetry Pillars (Collected via [Grafana Alloy](https://grafana.com/docs/alloy/latest/))**
+    - Metrics ([Prometheus](https://prometheus.io/docs/introduction/overview/) / [Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Continuous Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), Frontend RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), Zero-Code eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and GenAI/Agentic Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)).
+2. **Grafana 13.3.2 OSS (Self-Managed Core &amp; Hardening)**
+    - Delivers refreshed visual UX, **Cross-Dashboard Variables**, collaborative **Notebooks**, folder provisioning fixes, and [v13.3.2 security patches](https://github.com/grafana/grafana/releases/tag/v13.3.2) ([What's New](https://grafana.com/docs/grafana/latest/whatsnew/)).
+3. **Grafana Cloud Dual AI Plane (Obs *for* AI + AI *for* Obs)**
+    - **Observability *for* AI**: Full LLM/agent trace chains, token spend, and online LLM-as-a-judge evaluations in [Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/); **AI *for* Observability**: Grafana Assistant &amp; Watchers summarizing traces, investigating latency spikes, and drafting dashboard plans into Notebooks.
+
+👉 [**Explore the full 7-Pillar Observability blueprint and OSS vs. Cloud matrix in Grafana →**](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">

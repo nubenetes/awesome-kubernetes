@@ -18,6 +18,41 @@ description: "Top Grafana resources for 2026, AI-ranked: Grafana Loki, Grafana F
 !!! info "Architectural Context"
     Detailed reference for Grafana in the context of Architectural Foundations.
 
+## Architectural Blueprint: 7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud
+
+!!! info "From 3 Signals to 7 Pillars — Separating Grafana 13.3.2 OSS from Grafana Cloud AI Observability"
+    Modern Cloud Native observability extends well beyond classic metrics, logs, and traces into **7 unified pillars** powered by OpenTelemetry and the Grafana LGTM+ ecosystem. Crucially, **[Grafana v13.3.2 OSS](https://github.com/grafana/grafana/releases/tag/v13.3.2)** ([What's New](https://grafana.com/docs/grafana/latest/whatsnew/)) focuses on self-managed core visualization, Cross-Dashboard Variables, collaborative Notebooks, a refreshed UI, CVE security patches, and folder provisioning fixes, whereas full managed **Agent and GenAI Observability** runs as part of **[Grafana Cloud](https://grafana.com/docs/grafana-cloud/)** ([AI Observability docs](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)).
+
+### The 7 Pillars of Modern Cloud Native Observability
+
+1. **Metrics (`Time-Series`)** — High-cardinality infrastructure, cluster, and SLO aggregation via [Prometheus](https://prometheus.io/docs/introduction/overview/) and [Grafana Mimir](https://grafana.com/oss/mimir/).
+2. **Logs (`Event Streams`)** — Label-indexed, cost-efficient log aggregation and correlation using [Grafana Loki](https://grafana.com/oss/loki/) and [OpenTelemetry](https://opentelemetry.io/docs/) Logs.
+3. **Traces (`Distributed Spans`)** — End-to-end microservice and multi-agent request propagation backed by [Grafana Tempo](https://grafana.com/oss/tempo/).
+4. **Continuous Profiling (`Flamegraphs`)** — Always-on CPU, memory, and runtime allocation flamegraphs via [Grafana Pyroscope](https://grafana.com/oss/pyroscope/).
+5. **Frontend RUM and Synthetics (`User Experience`)** — Real-user telemetry with [Grafana Faro](https://grafana.com/oss/faro/) paired with synthetic probes and load testing in [Grafana k6](https://grafana.com/docs/k6/latest/).
+6. **eBPF Kernel Telemetry (`Zero-Code Instrumentation`)** — Kernel-level HTTP, gRPC, database, and service-map capture without SDK changes via [Grafana Beyla](https://grafana.com/oss/beyla-ebpf/).
+7. **AI and Agentic Telemetry (`GenAI Standards`)** — Token accounting, prompt/completion spans, vector DB latency, and automated online evaluations standardized via [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) and [OpenLIT](https://github.com/openlit/openlit), collected through [Grafana Alloy](https://grafana.com/docs/alloy/latest/).
+
+### Dual AI Plane: Observability for AI vs. AI for Observability
+
+- **Observability *for* AI (Monitoring GenAI and Agents)**: Captures multi-agent tool-calling chains, input/output token spend per route, reasoning latency, and online LLM-as-a-judge evaluations in [Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/) so hallucinations, prompt drift, and runaway token costs are surfaced immediately.
+- **AI *for* Observability (Grafana Assistant and Watchers)**: Accelerates operator troubleshooting inside Grafana by summarizing dense distributed traces, isolating latency regressions, generating natural-language queries and Assistant dashboard plans, and capturing findings into **Notebooks**.
+
+| Layer / Capability | Grafana 13.3.2 OSS (Self-Managed) | Grafana Cloud (Managed Platform) |
+| :--- | :--- | :--- |
+| **Core UX & Exploration** | Refreshed UI, Cross-Dashboard Variables, collaborative Notebooks | Full OSS UX plus managed multi-tenant workspaces |
+| **Release & Hardening** | [v13.3.2](https://github.com/grafana/grafana/releases/tag/v13.3.2) CVE patches and folder provisioning fixes | Continuous zero-ops managed upgrades and SLAs |
+| **LGTM+ Telemetry Store** | Self-hosted Mimir, Loki, Tempo, Pyroscope, Faro, k6, Beyla | Fully managed LGTM+ petabyte-scale storage and OTLP Gateway |
+| **Observability *for* AI** | OpenTelemetry GenAI + OpenLIT ingest into Tempo/Mimir/Loki | Dedicated [AI/Agent Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/), token/cost attribution, online evals |
+| **AI *for* Observability** | Bring-your-own plugins or Assistant preview integrations | Managed Grafana Assistant, Assistant Watchers & automated RCA |
+
+<center markdown="1">
+
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](/images/nubenetes_observability_7_pillars_grafana_13.svg)](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)
+
+</center>
+
+
 ## Grafana Agent
 
   - [levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters](https://levelup.gitconnected.com/exploring-grafana-agent-flow-simplifying-monitoring-for-kubernetes-2a06a92614?gi=0d8c1bb2c762) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters covering Grafana Agent in Grafana (levelup.gitconnected.com).
