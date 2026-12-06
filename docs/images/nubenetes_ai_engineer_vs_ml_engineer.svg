@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="onrampGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4338CA"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrGrad)"/>
+  <text x="44" y="45" fill="#7DD3FC" font-size="13" font-weight="700" letter-spacing="2.2">NUBENETES ARCHITECTURE BLUEPRINT</text>
+  <text x="44" y="83" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.4">AI Engineer vs. ML Engineer: Model Layer vs. Product Layer</text>
+  <rect x="1088" y="39" width="468" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1322" y="66" text-anchor="middle" fill="#E0F2FE" font-size="13.5" font-weight="700" letter-spacing="0.9">ROLE SPECTRUM · SHARED BRIDGE · CAREER ON-RAMP</text>
+  <rect x="36" y="120" width="1528" height="46" rx="10" fill="url(#bannerGrad)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="142" height="28" rx="6" fill="#1E1B4B"/>
+  <text x="119" y="147.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8">CORE FRAMING</text>
+  <text x="208" y="148" fill="#1E293B" font-size="15.5" font-weight="700"><tspan fill="#3730A3">ML Engineer</tspan> builds, trains, and optimizes the model &amp; GPU compute layer   <tspan fill="#0F766E" font-weight="800">⇄</tspan>   <tspan fill="#0369A1">AI Engineer</tspan> builds the agentic product, RAG, tools, and guardrail layer</text>
+  <rect x="36" y="180" width="516" height="598" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="1.8"/>
+  <path d="M 36 194 Q 36 180 50 180 L 538 180 Q 552 180 552 194 L 552 246 L 36 246 Z" fill="#312E81"/>
+  <text x="58" y="210" fill="#C7D2FE" font-size="11.5" font-weight="800" letter-spacing="1.4">MODEL LAYER · BUILDS &amp; OPTIMIZES MODELS</text>
+  <text x="58" y="234" fill="#FFFFFF" font-size="21" font-weight="800">ML Engineer (Model &amp; Compute)</text>
+  <rect x="54" y="262" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="68" y="286" width="38" height="38" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="87" y="310" text-anchor="middle" fill="#3730A3" font-size="15" font-weight="800">01</text>
+  <text x="120" y="298" fill="#0F172A" font-size="16" font-weight="800">Neural Architectures &amp; Training</text>
+  <text x="120" y="323" fill="#475569" font-size="13" font-weight="500">PyTorch, HF Transformers, Loss Curves, Pre-Training</text>
+  <rect x="54" y="363" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="68" y="387" width="38" height="38" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="87" y="411" text-anchor="middle" fill="#3730A3" font-size="15" font-weight="800">02</text>
+  <text x="120" y="399" fill="#0F172A" font-size="16" font-weight="800">Fine-Tuning &amp; Alignment</text>
+  <text x="120" y="424" fill="#475569" font-size="13" font-weight="500">LoRA / QLoRA, SFT, RLHF / DPO, Quantization (FP8 / AWQ)</text>
+  <rect x="54" y="464" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="68" y="488" width="38" height="38" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="87" y="512" text-anchor="middle" fill="#3730A3" font-size="15" font-weight="800">03</text>
+  <text x="120" y="500" fill="#0F172A" font-size="16" font-weight="800">GPU Clusters &amp; Training Pipelines</text>
+  <text x="120" y="525" fill="#475569" font-size="13" font-weight="500">CUDA, Kubeflow Trainer, KubeRay, Kueue, MLflow</text>
+  <rect x="54" y="565" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="68" y="589" width="38" height="38" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="87" y="613" text-anchor="middle" fill="#3730A3" font-size="15" font-weight="800">04</text>
+  <text x="120" y="601" fill="#0F172A" font-size="16" font-weight="800">Model Serving &amp; Inference Latency</text>
+  <text x="120" y="626" fill="#475569" font-size="13" font-weight="500">vLLM, KServe, KV-Cache, TTFT / TPOT &amp; Throughput</text>
+  <rect x="54" y="666" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/>
+  <rect x="68" y="690" width="38" height="38" rx="9" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="87" y="714" text-anchor="middle" fill="#3730A3" font-size="15" font-weight="800">05</text>
+  <text x="120" y="702" fill="#0F172A" font-size="16" font-weight="800">Model &amp; Data Drift Monitoring</text>
+  <text x="120" y="727" fill="#475569" font-size="13" font-weight="500">Feature Drift, Training Skew, GPU Goodput, Latency SLOs</text>
+  <rect x="600" y="180" width="400" height="598" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.8"/>
+  <path d="M 600 194 Q 600 180 614 180 L 986 180 Q 1000 180 1000 194 L 1000 246 L 600 246 Z" fill="#0F766E"/>
+  <text x="800" y="210" text-anchor="middle" fill="#CCFBF1" font-size="11.5" font-weight="800" letter-spacing="1.4">SHARED OVERLAP · READ THE JOB DESCRIPTION</text>
+  <text x="800" y="234" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="800">Shared Overlap Bridge</text>
+  <rect x="620" y="264" width="360" height="94" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="620" y="264" width="7" height="94" rx="3.5" fill="#0D9488"/>
+  <text x="642" y="293" fill="#0F172A" font-size="15.5" font-weight="800">Evaluation &amp; Benchmarks</text>
+  <text x="642" y="317" fill="#334155" font-size="13" font-weight="500">Offline/online evals, golden datasets,</text>
+  <text x="642" y="337" fill="#475569" font-size="13" font-weight="500">quality vs. latency &amp; cost tradeoffs</text>
+  <rect x="620" y="371" width="360" height="94" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="620" y="371" width="7" height="94" rx="3.5" fill="#0D9488"/>
+  <text x="642" y="400" fill="#0F172A" font-size="15.5" font-weight="800">Production Deploy &amp; CI/CD</text>
+  <text x="642" y="424" fill="#334155" font-size="13" font-weight="500">Containers, Kubernetes, canary rollouts,</text>
+  <text x="642" y="444" fill="#475569" font-size="13" font-weight="500">artifact versioning &amp; safe rollbacks</text>
+  <rect x="620" y="478" width="360" height="94" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="620" y="478" width="7" height="94" rx="3.5" fill="#0D9488"/>
+  <text x="642" y="507" fill="#0F172A" font-size="15.5" font-weight="800">Domain Adaptation &amp; Routing</text>
+  <text x="642" y="531" fill="#334155" font-size="13" font-weight="500">Targeted fine-tuning vs. RAG tradeoffs,</text>
+  <text x="642" y="551" fill="#475569" font-size="13" font-weight="500">small specialist vs. frontier routing</text>
+  <rect x="620" y="585" width="360" height="94" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <rect x="620" y="585" width="7" height="94" rx="3.5" fill="#0D9488"/>
+  <text x="642" y="614" fill="#0F172A" font-size="15.5" font-weight="800">Unified Telemetry &amp; FinOps</text>
+  <text x="642" y="638" fill="#334155" font-size="13" font-weight="500">OpenTelemetry spans, token unit cost,</text>
+  <text x="642" y="658" fill="#475569" font-size="13" font-weight="500">end-to-end latency &amp; GPU utilization</text>
+  <rect x="620" y="694" width="360" height="68" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="800" y="718" text-anchor="middle" fill="#115E59" font-size="13" font-weight="800">HIRING CAVEAT: TWO REALITIES</text>
+  <text x="800" y="738" text-anchor="middle" fill="#134E4A" font-size="12.5" font-weight="600">Roles overlap heavily &amp; titles vary by company —</text>
+  <text x="800" y="754" text-anchor="middle" fill="#134E4A" font-size="12.5" font-weight="600">evaluate the job description by architectural layer.</text>
+  <rect x="1048" y="180" width="516" height="598" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 1048 194 Q 1048 180 1062 180 L 1550 180 Q 1564 180 1564 194 L 1564 246 L 1048 246 Z" fill="#0369A1"/>
+  <text x="1070" y="210" fill="#BAE6FD" font-size="11.5" font-weight="800" letter-spacing="1.4">PRODUCT LAYER · BUILDS AGENTIC APPS</text>
+  <text x="1070" y="234" fill="#FFFFFF" font-size="21" font-weight="800">AI Engineer (Product &amp; Agentic)</text>
+  <rect x="1066" y="262" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1080" y="286" width="38" height="38" rx="9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1099" y="310" text-anchor="middle" fill="#0369A1" font-size="15" font-weight="800">01</text>
+  <text x="1132" y="298" fill="#0F172A" font-size="16" font-weight="800">Foundation Models &amp; Prompt Systems</text>
+  <text x="1132" y="323" fill="#475569" font-size="13" font-weight="500">Frontier &amp; Open APIs, System Prompts, Structured JSON</text>
+  <rect x="1066" y="363" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1080" y="387" width="38" height="38" rx="9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1099" y="411" text-anchor="middle" fill="#0369A1" font-size="15" font-weight="800">02</text>
+  <text x="1132" y="399" fill="#0F172A" font-size="16" font-weight="800">RAG &amp; Vector Databases</text>
+  <text x="1132" y="424" fill="#475569" font-size="13" font-weight="500">Hybrid Search, Chunking, Embeddings, LlamaIndex &amp; Qdrant</text>
+  <rect x="1066" y="464" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1080" y="488" width="38" height="38" rx="9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1099" y="512" text-anchor="middle" fill="#0369A1" font-size="15" font-weight="800">03</text>
+  <text x="1132" y="500" fill="#0F172A" font-size="16" font-weight="800">Agent Orchestration &amp; State</text>
+  <text x="1132" y="525" fill="#475569" font-size="13" font-weight="500">LangGraph, Google ADK, MS Agent Framework, Memory</text>
+  <rect x="1066" y="565" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1080" y="589" width="38" height="38" rx="9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1099" y="613" text-anchor="middle" fill="#0369A1" font-size="15" font-weight="800">04</text>
+  <text x="1132" y="601" fill="#0F172A" font-size="16" font-weight="800">Tools, APIs &amp; Context Design</text>
+  <text x="1132" y="626" fill="#475569" font-size="13" font-weight="500">MCP Servers, Function Calling, Context Window Budgeting</text>
+  <rect x="1066" y="666" width="480" height="87" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <rect x="1080" y="690" width="38" height="38" rx="9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1099" y="714" text-anchor="middle" fill="#0369A1" font-size="15" font-weight="800">05</text>
+  <text x="1132" y="702" fill="#0F172A" font-size="16" font-weight="800">Guardrails &amp; Automated Evals</text>
+  <text x="1132" y="727" fill="#475569" font-size="13" font-weight="500">NeMo Guardrails, Ragas Metrics, PII Safety &amp; CI Gates</text>
+  <line x1="556" y1="311" x2="596" y2="311" stroke="#0F766E" stroke-width="2" marker-start="url(#arrowIndigo)" marker-end="url(#arrowTeal)"/>
+  <line x1="1004" y1="311" x2="1044" y2="311" stroke="#0284C7" stroke-width="2" marker-start="url(#arrowTeal)" marker-end="url(#arrowBlue)"/>
+  <line x1="556" y1="418" x2="596" y2="418" stroke="#0F766E" stroke-width="2" marker-start="url(#arrowIndigo)" marker-end="url(#arrowTeal)"/>
+  <line x1="1004" y1="418" x2="1044" y2="418" stroke="#0284C7" stroke-width="2" marker-start="url(#arrowTeal)" marker-end="url(#arrowBlue)"/>
+  <line x1="556" y1="525" x2="596" y2="525" stroke="#0F766E" stroke-width="2" marker-start="url(#arrowIndigo)" marker-end="url(#arrowTeal)"/>
+  <line x1="1004" y1="525" x2="1044" y2="525" stroke="#0284C7" stroke-width="2" marker-start="url(#arrowTeal)" marker-end="url(#arrowBlue)"/>
+  <line x1="556" y1="632" x2="596" y2="632" stroke="#0F766E" stroke-width="2" marker-start="url(#arrowIndigo)" marker-end="url(#arrowTeal)"/>
+  <line x1="1004" y1="632" x2="1044" y2="632" stroke="#0284C7" stroke-width="2" marker-start="url(#arrowTeal)" marker-end="url(#arrowBlue)"/>
+  <rect x="36" y="794" width="798" height="162" rx="14" fill="url(#onrampGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="54" y="810" width="330" height="24" rx="12" fill="#0369A1"/>
+  <text x="219" y="826.5" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-weight="800" letter-spacing="0.9">CAREER ON-RAMP · SOFTWARE / IT / DEVOPS / SRE</text>
+  <text x="54" y="860" fill="#FFFFFF" font-size="18.5" font-weight="800">Why Software, Cloud &amp; SRE Engineers Enter Faster via AI Engineering</text>
+  <text x="54" y="886" fill="#E2E8F0" font-size="13.2" font-weight="500">• Product &amp; Agent Layer leans on APIs, async state, containers, CI/CD, and observability — not research math.</text>
+  <text x="54" y="910" fill="#E2E8F0" font-size="13.2" font-weight="500">• Kubernetes platform engineers sit at the bridge: GPU scheduling (Kueue/KubeRay) + gateways (vLLM/KServe).</text>
+  <text x="54" y="934" fill="#93C5FD" font-size="13" font-weight="600">• Natural path: Software / DevOps / SRE  →  AI Engineer (Product &amp; Ops)  →  Hybrid AI/ML Systems Architect.</text>
+  <rect x="852" y="794" width="712" height="162" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="872" y="822" fill="#0F172A" font-size="14.5" font-weight="800" letter-spacing="0.4">OPERATING FOCUS MATRIX (PRODUCTION REALITY)</text>
+  <rect x="870" y="833" width="676" height="28" rx="6" fill="#F1F5F9"/>
+  <text x="884" y="851" fill="#475569" font-size="12" font-weight="800">DIMENSION</text>
+  <text x="1028" y="851" fill="#3730A3" font-size="12" font-weight="800">ML ENGINEER (MODEL LAYER)</text>
+  <text x="1296" y="851" fill="#0369A1" font-size="12" font-weight="800">AI ENGINEER (PRODUCT LAYER)</text>
+  <line x1="870" y1="890" x2="1546" y2="890" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="884" y="883" fill="#0F172A" font-size="12.2" font-weight="700">Primary Artifact</text>
+  <text x="1028" y="883" fill="#334155" font-size="12.2" font-weight="500">Trained weights, adapters &amp; runtimes</text>
+  <text x="1296" y="883" fill="#334155" font-size="12.2" font-weight="500">Grounded RAG, MCP tools &amp; agent workflows</text>
+  <line x1="870" y1="918" x2="1546" y2="918" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="884" y="911" fill="#0F172A" font-size="12.2" font-weight="700">Core Bottleneck</text>
+  <text x="1028" y="911" fill="#334155" font-size="12.2" font-weight="500">VRAM, TTFT/TPOT latency &amp; train loss</text>
+  <text x="1296" y="911" fill="#334155" font-size="12.2" font-weight="500">Context fidelity, tool reliability &amp; token cost</text>
+  <text x="884" y="939" fill="#0F172A" font-size="12.2" font-weight="700">Kubernetes Role</text>
+  <text x="1028" y="939" fill="#334155" font-size="12.2" font-weight="500">Kubeflow Trainer, KubeRay, Kueue, vLLM</text>
+  <text x="1296" y="939" fill="#334155" font-size="12.2" font-weight="500">Agent pods, OTel tracing, evals, gateways</text>
+  <line x1="36" y1="972" x2="1564" y2="972" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="992" fill="#475569" font-size="12.5" font-weight="800" letter-spacing="1.2">NUBENETES.COM</text>
+  <text x="1564" y="992" text-anchor="end" fill="#64748B" font-size="12.5" font-weight="700" letter-spacing="0.8">AI ENGINEERING  |  MODEL LAYER VS. PRODUCT LAYER</text>
+</svg>
