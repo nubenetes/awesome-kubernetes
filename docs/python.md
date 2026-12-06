@@ -483,3 +483,4 @@
 
 ## Python Typing
   - **(2026)** [Python Typing Survey 2026: AI Tools and the Shifting Checker Landscape](https://engineering.fb.com/2026/10/27/developer-tools/python-typing-survey-2026-ai-tools-checker-landscape) 🌟 - Meta's 2026 Python Typing Survey provides a comprehensive analysis of how AI-assisted tools and evolving type checkers are reshaping Python development.
+  - **(2026)** [ty 1.0](https://simonwillison.net/2026/Dec/1/ty) 🌟 - Production 1.0 release of Astral's Rust-based Python type checker and language server delivering massive speedups at scale.
