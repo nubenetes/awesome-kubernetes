@@ -1052,6 +1052,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI
+
+!!! info "Turnkey SaaS Telemetry, eBPF Runtime Security, LLM/GPU Observability and Autonomous Bits AI"
+    **[Datadog](https://docs.datadoghq.com/)** unifies all **7 Cloud Native observability pillars** via a single DaemonSet Agent and native [OpenTelemetry OTLP](https://docs.datadoghq.com/opentelemetry/) pipeline: [Metrics](https://docs.datadoghq.com/infrastructure/), [Logs](https://docs.datadoghq.com/logs/), [APM Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiling](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) &amp; [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM/NPM/CWS](https://docs.datadoghq.com/universal_service_monitoring/), and full-stack [LLM Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/) paired with autonomous **[Bits AI](https://docs.datadoghq.com/bits_ai/)** SRE. Expand below or read the full guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">7 Pillars · Datadog · eBPF USM/CWS · LLM &amp; GPU Obs · Bits AI · Datadog MCP</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🐶 Expand 7 Pillars of Observability &amp; Datadog AI / Bits AI Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **The 7 Pillars via Single Agent + OTel ([Kubernetes Monitoring](https://docs.datadoghq.com/containers/kubernetes/))**
+    - Combines [Infrastructure Metrics](https://docs.datadoghq.com/infrastructure/), [Log Management](https://docs.datadoghq.com/logs/), [APM &amp; OTel Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiler](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) / [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM](https://docs.datadoghq.com/universal_service_monitoring/) / [NPM](https://docs.datadoghq.com/network_monitoring/performance/) / [CWS](https://docs.datadoghq.com/security/workload_protection/), and [LLM &amp; GPU Telemetry](https://docs.datadoghq.com/llm_observability/).
+2. **Observability *for* AI (Agents, Tokens, Guardrails &amp; GPUs)**
+    - Captures multi-agent reasoning &amp; MCP tool spans, token costs, and hallucination/drift checks in [LLM Observability](https://docs.datadoghq.com/llm_observability/), linked directly to neocloud/cluster GPU utilization and zombie-process waste in [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/).
+3. **AI *for* Observability (Autonomous SRE with [Bits AI](https://docs.datadoghq.com/bits_ai/))**
+    - Powered by Scout 1.0, Bits AI and [Watchdog](https://docs.datadoghq.com/watchdog/) automate alert triage, root-cause analysis, and governed Slack remediations while exposing telemetry to coding agents via the [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/).
+
+👉 [**Explore the full 7-Pillar Datadog blueprint and comparison matrix in Monitoring →**](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
