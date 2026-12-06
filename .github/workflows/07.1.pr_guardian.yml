@@ -12,8 +12,8 @@ on:
     types:
       - completed
   schedule:
-    # Zero-PAT auto-merge finisher & brand-new contributor sweep (runs with actor=inafev, 0 AI tokens on pre-verified PRs)
-    - cron: '23 * * * *'
+    # Daily zero-PAT auto-merge finisher & brand-new contributor sweep (06:23 UTC, 0 AI tokens on pre-verified/idle runs)
+    - cron: '23 6 * * *'
   workflow_dispatch:
     inputs:
       pr_number:
