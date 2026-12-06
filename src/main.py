@@ -35,15 +35,20 @@ _PRERELEASE_TAG_RE = re.compile(
     re.IGNORECASE,
 )
 _GH_RELEASE_REPO_RE = re.compile(r"github\.com/([^/]+/[^/]+)/releases/tag/", re.IGNORECASE)
+_NOISY_TITLE_RE = re.compile(
+    r"\b(weekly roundup|press release|quarterly results|earnings call|we['’]?re hiring|job opening)\b",
+    re.IGNORECASE,
+)
 
 
 def filter_noisy_assets(assets: List[Dict], max_links: int = 0) -> Tuple[List[Dict], int, int]:
-    """Deterministically drop pre-release tags, duplicate releases per repo, and cap total volume (0 tokens)."""
+    """Deterministically drop pre-release tags, noisy PR titles, duplicate releases per repo, and cap total volume (0 tokens)."""
     prerelease_dropped = 0
     non_prerelease: List[Dict] = []
     for asset in assets:
         url = str(asset.get("url") or "")
-        if _PRERELEASE_TAG_RE.search(url):
+        title = str(asset.get("title") or "")
+        if _PRERELEASE_TAG_RE.search(url) or _NOISY_TITLE_RE.search(title):
             prerelease_dropped += 1
             continue
         non_prerelease.append(asset)
@@ -365,7 +370,7 @@ async def master_orchestrator():
     all_raw_assets = list(unique_assets_map.values())
     log_event(f"[*] Total after initial deduplication: {len(all_raw_assets)} unique links.")
 
-    max_links = int(os.getenv("CURATION_MAX_LINKS", "400"))
+    max_links = int(os.getenv("CURATION_MAX_LINKS", "150"))
     all_raw_assets, pre_dropped, rel_deduped = filter_noisy_assets(all_raw_assets, max_links=max_links)
     if pre_dropped or rel_deduped or (max_links > 0 and len(all_raw_assets) == max_links):
         log_event(

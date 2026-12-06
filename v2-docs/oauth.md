@@ -35,7 +35,7 @@ description: "Curated, AI-ranked Oauth resources for the 2026 Cloud Native archi
   - **(2022)** [curity.io: OpenID Connect Overview](https://curity.io/resources/learn/openid-connect-overview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides a comprehensive architecture overview of OpenID Connect (OIDC) acting as the authentication layer on top of OAuth 2.0. Analyzes ID token syntax, discovery endpoints, and flows for multi-tenant systems. Essential background knowledge for implementing cloud-native federated identities.
 ### Identity and Access
 
-#### Oauth2
+#### Oauth2 (1)
 
   - **(2022)** [rapidapi.com:What is OAuth2.0?](https://rapidapi.com/guides/oath2-0)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive foundational guide breaking down the OAuth 2.0 authorization framework. It delineates core concepts including authentication flows, grant types, token lifecycles, and security delegation mechanics.
 #### Spring Security

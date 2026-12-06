@@ -632,7 +632,7 @@ description: "Top Linux resources for 2026, AI-ranked: termshark, neovim and mor
 ### XML Parsing
 
   - **(2021)** [opensource.com: Use XMLStarlet to parse XML in the Linux terminal](https://opensource.com/article/21/7/parse-xml-linux) <span class='md-tag md-tag--warning'>[C CONTENT]</span>  <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This guide details utilizing `XMLStarlet` to execute XPath queries, transformations, and schema validations directly within command-line pipelines. Curator insight notes it is a valuable asset for processing legacy enterprise structures; live grounding emphasizes its continued efficiency over general-purpose Python parsing scripts for rapid terminal queries.
-## VIM
+## VIM (1)
 
   - [levelup.gitconnected.com: Vim: A How-To Guide](https://levelup.gitconnected.com/vim-a-how-to-guide-55f63bfdcff?gi=18e4902246b6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Vim: A How-To Guide covering VIM in Linux (levelup.gitconnected.com).
 ## Virtualization (1)

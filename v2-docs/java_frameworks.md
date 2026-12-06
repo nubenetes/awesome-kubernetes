@@ -22,7 +22,7 @@ description: "Top Java Frameworks resources for 2026, AI-ranked: jfrunit, logboo
 
 ### Faq
 
-#### FAQ
+#### FAQ (1)
 
   - [Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟](https://dzone.com/articles/programming-styles-spring-boot-vis-a-vis-with-ecli)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟 in the Faq ecosystem (dzone.com).
 ## Cloud Native

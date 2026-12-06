@@ -466,7 +466,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
 
   - **(2024)** [**Robot Framework**](https://plugins.jenkins.io/robot) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Integrates Robot Framework test results within Jenkins pipelines. Captures HTML test outputs, generates interactive charts showing trends, and allows granular compliance and build quality gate integration based on test run metrics.
   - **(2023)** [QF-Test](https://plugins.jenkins.io/qftest) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Integrates QF-Test GUI automation results directly into Jenkins build pipelines. Tracks test execution metrics, outputs comprehensive reports, and generates quality pass/fail gates for Java Swing, JavaFX, and web applications.
-### SCM Integration
+### SCM Integration (1)
 
 #### Bitbucket
 

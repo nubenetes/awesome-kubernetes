@@ -689,7 +689,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Private Endpoints
 
   - **(2021)** [carlos.mendible.com: AKS: Persistent Volume Claim with an Azure File Storage protected with a Private Endpoint](https://carlos.mendible.com/2021/08/02/aks-persistent-volume-claim-with-an-azure-file-storage-protected-with-a-private-endpoint) <span class='md-tag md-tag--warning'>[YAML/TERRAFORM CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines configuring a Persistent Volume Claim (PVC) using Azure Files storage secured with a Private Endpoint in AKS. Prevents the storage accounts from being exposed to the public internet. Grounding confirms this is a critical enterprise pattern for storage layer hardening.
-## Managed Kubernetes In Public Cloud
+## Managed Kubernetes In Public Cloud (1)
 
 ### AKS Azure Kubernetes Service
 

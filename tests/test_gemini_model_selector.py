@@ -201,11 +201,13 @@ class TestGeminiRetryResilience(unittest.TestCase):
     def setUp(self):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils._FREE_TIER_COOLDOWN.clear()
         gemini_utils.SESSION_TRACKER.reset()
 
     def tearDown(self):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils._FREE_TIER_COOLDOWN.clear()
         gemini_utils.SESSION_TRACKER.reset()
 
     def _run_call(self, post_side_effect, sleep_side_effect=None, max_retries=1, prefer_flash=False, catalog_entries=None):
@@ -335,16 +337,29 @@ class TestGeminiRetryResilience(unittest.TestCase):
         fake_keys = [{"key": "k1", "type": "PAY-AS-YOU-GO", "label": "Test Key"}]
         _, meta = _build_catalog([
             {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
+            {"name": "models/gemini-4-neon", "inputTokenLimit": 1048576, "outputTokenLimit": 32768},
             {"name": "models/gemini-4-hydrogen", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
             {"name": "models/gemini-3.8-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
         ])
         with patch.object(gemini_utils, "GEMINI_API_KEYS", ["k1"]), \
              patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", fake_keys), \
              patch.object(gemini_utils, "DISCOVERED_MODEL_METADATA", meta):
+            self.assertTrue(is_pro_frontier_model("gemini-4-neon"))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-4-neon"), (2.85, 14.25))
+            self.assertEqual(gemini_utils.get_model_rates_eur("gemini-5-mystery"), (3.80, 19.00))
+            self.assertEqual(gemini_utils.get_model_rates_eur("github-models/openai/gpt-4.1-mini"), (0.0, 0.0))
+
             tracker = gemini_utils.GeminiSessionTracker()
+            # Includes toolUsePromptTokenCount (500k) + totalTokenCount delta safety net (100k unaccounted -> output)
             tracker.track_call(
                 0, "gemini-4-hydrogen", 200,
-                {"promptTokenCount": 1_000_000, "candidatesTokenCount": 0, "thoughtsTokenCount": 500_000},
+                {
+                    "promptTokenCount": 500_000,
+                    "toolUsePromptTokenCount": 500_000,
+                    "candidatesTokenCount": 0,
+                    "thoughtsTokenCount": 400_000,
+                    "totalTokenCount": 1_500_000,
+                },
                 role="Curator", use_grounding=True, grounding_queries=1,
             )
             tracker.track_call(
@@ -368,11 +383,145 @@ class TestGeminiRetryResilience(unittest.TestCase):
             self.assertIn("**Grounded Search Calls**: 1", report)
             self.assertIn("**Grounded Search Queries**: 1", report)
             self.assertIn("**Tier Token Breakdown**:", report)
-            # Token cost: (0.28 + 0.5*1.60) + 10.00 + (0.08 + 0.30) = 11.46 EUR
-            # Grounding cost: 1 query * 32.00 / 1000 = 0.032 EUR -> Total = 11.492 -> €11.49
-            self.assertAlmostEqual(tracker.token_cost_eur(), 11.46, places=4)
-            self.assertAlmostEqual(tracker.grounding_cost_eur(), 0.032, places=4)
-            self.assertIn("€11.49", report)
+            self.assertIn("Est. Cost (EUR)", report)
+            # Token cost: (1.45 + 0.5*7.15) + 19.00 + (0.12 + 0.45) = 5.025 + 19.00 + 0.57 = 24.595 EUR
+            # Grounding cost: 1 query * 14.00 / 1000 = 0.014 EUR -> Total = 24.609 -> €24.61
+            self.assertAlmostEqual(tracker.token_cost_eur(), 24.595, places=4)
+            self.assertAlmostEqual(tracker.grounding_cost_eur(), 0.014, places=4)
+            self.assertIn("€5.03", report)
+            self.assertIn("€19.00", report)
+            self.assertIn("€24.61", report)
+
+    def test_cached_input_and_batch_discounts(self):
+        fake_keys = [{"key": "k1", "type": "PAY-AS-YOU-GO", "label": "Test Key"}]
+        with patch.object(gemini_utils, "GEMINI_API_KEYS", ["k1"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", fake_keys):
+            tracker = gemini_utils.GeminiSessionTracker()
+            # 1M input (900k cached at 90% off -> 0.145*0.1? Wait: 100k*1.45 + 900k*0.145 = 0.145 + 0.1305 = 0.2755)
+            # + 0 output, with is_batch=True (-50%) -> 0.13775 EUR
+            tracker.track_call(
+                0, "gemini-2.5-flash", 200,
+                {"promptTokenCount": 1_000_000, "cachedContentTokenCount": 900_000, "candidatesTokenCount": 0},
+                role="Batch-Curator", is_batch=True,
+            )
+            # gemini-2.5-flash rate = (0.30, 2.40):
+            # non-cached = 0.1 * 0.30 = 0.03; cached = 0.9 * 0.03 = 0.027 -> sum = 0.057 -> batch 50% = 0.0285 EUR
+            self.assertEqual(tracker.total_tokens_cached, 900_000)
+            self.assertEqual(tracker.batch_calls, 1)
+            self.assertAlmostEqual(tracker.token_cost_eur(), 0.0285, places=5)
+            report = tracker.get_intelligence_report()
+            self.assertIn("**Cached Input Tokens (90% off)**: 900,000", report)
+            self.assertIn("**Batch API Calls (-50% discount)**: 1", report)
+
+    def test_free_first_cascade_github_models_then_free_key_then_paid(self):
+        calls = []
+
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        def _make_client(post_fn):
+            class _FakeClient:
+                async def __aenter__(self):
+                    return self
+
+                async def __aexit__(self, *args):
+                    return False
+
+                async def post(self, url, **kwargs):
+                    return post_fn(url, **kwargs)
+
+            return _FakeClient()
+
+        # Case 1: GitHub Models succeeds at €0.00, paid Gemini never called
+        def _post_gh_ok(url, **kwargs):
+            calls.append(url)
+            if "models.github.ai" in url:
+                return _FakeResp(200, {"choices": [{"message": {"content": '{"ok": "gh"}'}}]})
+            raise AssertionError(f"Unexpected paid call {url}")
+
+        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+             patch("src.gemini_utils.httpx.AsyncClient", side_effect=lambda *a, **kw: _make_client(_post_gh_ok)):
+            res = asyncio.run(call_gemini_with_retry.__wrapped__("hello", response_format="json", prefer_flash=True, role="Triage-Lite"))
+        self.assertEqual(res, {"ok": "gh"})
+        self.assertEqual(gemini_utils.SESSION_TRACKER.free_tier_calls, 1)
+        self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
+
+        # Case 2: GitHub Models returns 429 -> cascades to GEMINI_FREE_PR_KEY at €0.00
+        gemini_utils.SESSION_TRACKER.reset()
+        gemini_utils._FREE_TIER_COOLDOWN.clear()
+        calls.clear()
+
+        def _post_free_key_ok(url, **kwargs):
+            calls.append(url)
+            if "models.github.ai" in url:
+                return _FakeResp(429, {"error": "rate limit"})
+            if "key=free_k" in url:
+                return _FakeResp(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": "free_gemini"}'}]}}], "usageMetadata": {"promptTokenCount": 100, "candidatesTokenCount": 10}})
+            raise AssertionError(f"Unexpected paid call {url}")
+
+        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "GITHUB_MODELS_TOKEN": "gh_tok", "GEMINI_FREE_PR_KEY": "free_k"}), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+             patch("src.gemini_utils.httpx.AsyncClient", side_effect=lambda *a, **kw: _make_client(_post_free_key_ok)):
+            res = asyncio.run(call_gemini_with_retry.__wrapped__("hello", response_format="json", prefer_flash=True, role="Triage-Lite"))
+        self.assertEqual(res, {"ok": "free_gemini"})
+        self.assertEqual(gemini_utils.SESSION_TRACKER.free_tier_calls, 1)
+        self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
+
+    def test_run_gemini_batch_job_submits_polls_and_tracks_discount(self):
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, **kwargs):
+                return _FakeResp(200, {"name": "batches/123", "done": False})
+
+            async def get(self, url, **kwargs):
+                return _FakeResp(
+                    200,
+                    {
+                        "name": "batches/123",
+                        "done": True,
+                        "metadata": {"state": "JOB_STATE_SUCCEEDED"},
+                        "response": {
+                            "inlinedResponses": {
+                                "inlinedResponses": [
+                                    {"response": {"candidates": [{"content": {"parts": [{"text": '{"a": 1}'}]}}], "usageMetadata": {"promptTokenCount": 1_000_000, "candidatesTokenCount": 0}}},
+                                ]
+                            }
+                        },
+                    },
+                )
+
+        with patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+             patch("src.gemini_utils.httpx.AsyncClient", return_value=_FakeClient()):
+            res = asyncio.run(gemini_utils.run_gemini_batch_job(["prompt 1"], model="gemini-2.5-flash", poll_interval=0.0))
+
+        self.assertEqual(res, [{"a": 1}])
+        self.assertEqual(gemini_utils.SESSION_TRACKER.batch_calls, 1)
+        # 1M input on gemini-2.5-flash = 0.30 EUR, 50% batch discount -> 0.15 EUR
+        self.assertAlmostEqual(gemini_utils.SESSION_TRACKER.token_cost_eur(), 0.15, places=4)
 
     def test_prefer_lite_routing_and_no_frontier_escalation(self):
         pool, meta = _build_catalog([

@@ -410,7 +410,7 @@ description: "Top Monitoring resources for 2026, AI-ranked: Awesome Sysadmin, Gl
 ## Microservice Observability With Distributed Tracing. Opentelemetry.io
 
   - [Dzone: Zipkin vs. Jaeger: Getting Started With Tracing](https://dzone.com/articles/zipkin-vs-jaeger-getting-started-with-tracing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Zipkin vs. Jaeger: Getting Started With Tracing covering Microservice Observability with Distributed Tracing. OpenTelemetry.io in Monitoring (dzone.com).
-## Monitoring And Observability
+## Monitoring And Observability (1)
 
   - [faun.pub: DevOps Meets Observability 🌟](https://faun.pub/devops-meets-observability-78775c021b0e?gi=6a51a4ccf392) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: DevOps Meets Observability 🌟 covering Monitoring and Observability in Monitoring (faun.pub).
   - [faun.pub: Getting started with Observability](https://faun.pub/getting-started-with-observability-657d57aab1c7?gi=c65fd54d4e35) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Getting started with Observability covering Monitoring and Observability in Monitoring (faun.pub).

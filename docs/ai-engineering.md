@@ -72,6 +72,7 @@ Cross-referencing the job-posting breakdown with major 2026 industry reports rev
 | **LinkedIn Workforce Insights and Tech Hiring Reports** | General AI/ML engineering roles show **142%–143% YoY growth** (with **Agentic AI Engineer** niches surging ~280% YoY) and a **3.2:1 open-role-to-qualified-candidate gap**. | Most successful AI Engineers transition from backend, full-stack, or data engineering with 3+ years of software fundamentals. |
 | **[GitHub Octoverse](https://github.blog/news-insights/octoverse/)** | Over **40% of pull requests** in agent-enabled workflows start from AI-generated drafts; strongly typed languages (**TypeScript**, **Python** with **Pydantic**) act as guardrails for LLM code generation. | Developers are shifting from manual syntax writers to **architects, orchestrators, and verifiers**. |
 | **[Stack Overflow Developer Survey](https://survey.stackoverflow.co/)** | High daily AI tool adoption coexists with a persistent **AI Trust Gap** — *"almost right, but not quite"* code creates verification bottlenecks. | Deep debugging, system design, and automated CI/CD testing remain irreplaceable human skills. |
+
   - **(2026)** [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) 🌟 - Authoritative Hugging Face ecosystem telemetry report analyzing 3M+ public models, 1M+ datasets, and 1.5M+ Spaces, documenting open-weight cost parity, agentic shifts, and sovereign AI trends.
 
 ## The 2026 AI Engineering Skill Stack (4 Pillars and 20 Core Competencies)

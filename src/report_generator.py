@@ -74,6 +74,7 @@ def generate_visual_report(metrics: list) -> str:
                         <ul style="list-style: none; padding: 0;">
                             {''.join([f"<li><code>{m}</code>: <b>{c}</b> calls</li>" for m, c in SESSION_TRACKER.model_usage.items()]) or "<li>No AI calls recorded</li>"}
                         </ul>
+                        <p><strong>Estimated Cost (EUR):</strong> €{SESSION_TRACKER.estimated_cost_eur():.2f} (Tokens: €{SESSION_TRACKER.token_cost_eur():.2f} + Grounding: €{SESSION_TRACKER.grounding_cost_eur():.2f} | Cap: €{SESSION_TRACKER.get_max_cost_eur():.2f})</p>
                     </div>
                     <div style="flex: 2; min-width: 300px;">
                         <h4>🔑 API Key Health</h4>

@@ -26,6 +26,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  models: read
 
 jobs:
   run-ai:
@@ -64,13 +65,19 @@ jobs:
       - name: Run V2 AI Curator
         env:
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_EVAL: ${{ github.event.inputs.force_reevaluate || 'false' }}
-          GEMINI_MAX_COST_EUR: '1.00'
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_MAX_COST_EUR: '0.75'
           GEMINI_MAX_CALLS: '200'
           GEMINI_MAX_GROUNDED_CALLS: '20'
           GEMINI_MAX_DEBATES_PER_RUN: '15'
+          ENABLE_DEBATE: 'false'
           GEMINI_FAST_THINKING_BUDGET: '0'
           PYTHONPATH: ${{ github.workspace }}
           PYTHONUNBUFFERED: "1"

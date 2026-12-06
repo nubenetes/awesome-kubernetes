@@ -158,7 +158,7 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 
 ### AWS (2)
 
-#### Security and Compliance
+#### Security and Compliance (1)
 
   - **(2026)** [**AWS Continuum for code vulnerabilities is now generally available**](https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[DEVSECOPS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[SECURITY-SCANNING]</span> <span class='md-tag md-tag--primary'>[VULNERABILITY-MANAGEMENT]</span> — Curator Insight: Integrating vulnerability scanning directly into the developer workflow is critical for DevSecOps maturity. Live Grounding: AWS Continuum transitions to General Availability, providing automated, continuous code vulnerability analysis natively within the AWS ecosystem. This service reduces mean time to remediation (MTTR) by shifting security left without requiring third-party tooling integration.
 ## Devsecops (1)
@@ -189,7 +189,7 @@ description: "Top AWS Security resources for 2026, AI-ranked: AWS WAF sample rul
 #### AWS IAM (1)
 
   - **(2022)** [ermetic.com: Diving Deeply into IAM Policy Evaluation – Highlights from AWS re:Inforce IAM433](https://www.tenable.com/blog/diving-deeply-into-iam-policy-evaluation-highlights-from-aws-reinforce-iam433) <span class='md-tag md-tag--warning'>[JSON CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An in-depth analysis of AWS Identity and Access Management policy logic based on re:Inforce insights. Decodes complex interaction flows between implicit and explicit denies, SCP policies, permissions boundaries, and resource-based rules.
-## Security and Compliance (1)
+## Security and Compliance (1) (1)
 
 ### Linux Hardening
 

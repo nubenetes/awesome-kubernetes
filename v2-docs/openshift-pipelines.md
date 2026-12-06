@@ -92,7 +92,7 @@ description: "Top OpenShift Pipelines resources for 2026, AI-ranked: JKube, GitH
 #### Tekton Pipelines
 
   - **(2023)** [Tekton](https://nubenetes.com/tekton) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Deep-dive review of Tekton, a Kubernetes-native open-source framework for building continuous integration and delivery (CI/CD) pipelines. It structures pipeline blocks using standard CRDs (Tasks, Pipelines, PipelineRuns), eliminating VM-based runner dependencies. Live validation establishes Tekton as the standard engine powering modern cloud-native container build environments like OpenShift Pipelines.
-## Openshift Pipelines
+## Openshift Pipelines (1)
 
 ### Openshift Deployments With Deployment Descriptor
 

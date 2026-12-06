@@ -1017,7 +1017,7 @@ graph TD
 
   - [levelup.gitconnected.com: 5 Tips To Design For Multi-Tenancy Architecture](https://levelup.gitconnected.com/5-tips-to-design-for-multi-tenancy-architecture-5f7d55657d77?gi=a73b5126a88c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 5 Tips To Design For Multi-Tenancy Architecture covering Multi-Tenancy Architecture in Introduction (levelup.gitconnected.com).
   - [levelup.gitconnected.com: Multi-Tenant Application](https://levelup.gitconnected.com/multi-tenant-application-a29153d31c5a?gi=c824c9cfb45d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Multi-Tenant Application covering Multi-Tenancy Architecture in Introduction (levelup.gitconnected.com).
-## Openshift VS Kubernetes
+## Openshift VS Kubernetes (1)
 
   - [levelup.gitconnected.com: OpenShift — The Next Level of Kubernetes](https://levelup.gitconnected.com/openshift-the-next-level-of-kubernetes-6d58ad722b26?gi=8ddc418d382d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: OpenShift — The Next Level of Kubernetes covering Openshift VS Kubernetes in Introduction (levelup.gitconnected.com).
   - [Dzone.com: 4 Cluster Management Tools to Compare](https://dzone.com/articles/4-cluster-management-tools-to-compare)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone.com: 4 Cluster Management Tools to Compare covering Openshift VS Kubernetes in Introduction (dzone.com).

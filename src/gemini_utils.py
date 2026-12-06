@@ -19,16 +19,18 @@ _DISCOVERY_USED_FALLBACK = False
 GLOBAL_COOLDOWN_UNTIL = 0
 THROTTLED_MODELS = {} # {model_name: timestamp}
 NO_THINKING_CONFIG_MODELS: set = set()
+_FREE_TIER_COOLDOWN: Dict[str, float] = {}
 GLOBAL_AI_SEMAPHORE = asyncio.Semaphore(15) # Increased to 15 for high-tier processing
 
-TIER_RATES_EUR = {"lite": (0.08, 0.30), "fast": (0.28, 1.60), "frontier": (1.25, 10.00)}
-DEFAULT_GROUNDING_EUR_PER_1K = 32.0
+# Conservative Dec 2026 / 2027 EUR per 1M token rates (1 USD ~ 0.95 EUR safety margin)
+TIER_RATES_EUR = {"lite": (0.12, 0.45), "fast": (1.45, 7.15), "frontier": (3.80, 19.00)}
+DEFAULT_GROUNDING_EUR_PER_1K = 14.0
 
-PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "ultra")
+PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "neon", "ultra")
 FAST_TOKENS = ("flash", "hydrogen", "turbo", "workhorse", "fast")
 LITE_TOKENS = ("lite", "nano", "micro", "tiny")
 
-_FRONTIER_SUBRANK = {"ultra": 4, "carbon": 3, "argon": 2, "pro": 1}
+_FRONTIER_SUBRANK = {"ultra": 4, "carbon": 3, "argon": 2, "neon": 2, "pro": 1}
 _EXCLUDED_MODEL_SUBSTRINGS = (
     "tts", "image", "transcribe", "robotics", "computer-use",
     "banana", "customtools", "embedding", "aqa", "imagen",
@@ -127,6 +129,37 @@ def is_flash_model(model_name: str) -> bool:
     tokens = _tokenize_model_text(model_name)
     return bool(tokens & (set(FAST_TOKENS) | set(LITE_TOKENS)))
 
+def get_model_rates_eur(model: str) -> Tuple[float, float]:
+    """Return conservative (input_eur_per_1m, output_eur_per_1m) rates for a Gemini or free-tier model."""
+    name_lower = (model or "").lower()
+    if name_lower.startswith(("github-models/", "free:")):
+        return (0.0, 0.0)
+    tokens = _tokenize_model_text(name_lower)
+    if tokens & set(LITE_TOKENS):
+        return TIER_RATES_EUR["lite"]
+    if tokens & {"carbon", "argon", "ultra"}:
+        return (3.80, 19.00)
+    if "neon" in tokens:
+        return (2.85, 14.25)
+    if "pro" in tokens:
+        ver_match = re.search(r"gemini-(\d+)", name_lower)
+        major = int(ver_match.group(1)) if ver_match else 0
+        return (3.80, 19.00) if major >= 4 else (2.00, 12.00)
+    if "hydrogen" in tokens:
+        return (1.45, 7.15)
+    if "flash" in tokens:
+        if "gemini-2." in name_lower:
+            return (0.30, 2.40)
+        return (1.45, 7.15)
+    meta_tier = DISCOVERED_MODEL_METADATA.get(model, {}).get("tier")
+    if meta_tier == "lite":
+        return TIER_RATES_EUR["lite"]
+    if meta_tier == "fast":
+        return TIER_RATES_EUR["fast"]
+    # Fail-closed: unknown future models default to conservative frontier rates
+    return TIER_RATES_EUR["frontier"]
+
+
 class GeminiBudgetExceeded(Exception):
     pass
 
@@ -136,17 +169,24 @@ class GeminiSessionTracker:
 
     def reset(self):
         self.model_usage = {} # {model_name: count}
+        self.model_tokens: Dict[str, List[int]] = {} # {model_name: [input_tokens, output_incl_thinking]}
+        self.model_cached_tokens: Dict[str, int] = {}
+        self.model_batch_discount_eur: float = 0.0
         self.key_stats = {i: {"calls": 0, "429s": 0, "404s": 0, "type": GEMINI_API_KEYS_DATA[i]["type"], "label": GEMINI_API_KEYS_DATA[i]["label"]} for i in range(len(GEMINI_API_KEYS))}
         self.discovery_log = []
         self.start_time = datetime.now()
         self.total_throttles = 0
         self.total_tokens_prompt = 0
+        self.total_tokens_tool_prompt = 0
+        self.total_tokens_cached = 0
         self.total_tokens_completion = 0
         self.total_tokens_thoughts = 0
         self.tier_tokens = {"frontier": [0, 0], "fast": [0, 0], "lite": [0, 0]}
         self.tier_thought_tokens = {"frontier": 0, "fast": 0, "lite": 0}
         self.grounded_calls = 0
         self.grounded_queries = 0
+        self.free_tier_calls = 0
+        self.batch_calls = 0
         self.total_successful_calls = 0
         self.budget_tripped_reason: Optional[str] = None
         self.cache_hits = 0
@@ -166,10 +206,25 @@ class GeminiSessionTracker:
             return "lite"
         return "fast"
 
-    def track_call(self, key_idx: int, model: str, status: int, usage: Dict = None, role: str = "General", use_grounding: bool = False, grounding_queries: int = 0):
+    def track_call(
+        self,
+        key_idx: int,
+        model: str,
+        status: int,
+        usage: Dict = None,
+        role: str = "General",
+        use_grounding: bool = False,
+        grounding_queries: int = 0,
+        is_free_tier: bool = False,
+        is_batch: bool = False,
+    ):
         if status == 200:
             self.model_usage[model] = self.model_usage.get(model, 0) + 1
             self.total_successful_calls += 1
+            if is_free_tier:
+                self.free_tier_calls += 1
+            if is_batch:
+                self.batch_calls += 1
             # Track by Role for Agentic Observability
             if key_idx not in self.key_stats:
                 key_meta = GEMINI_API_KEYS_DATA[key_idx] if key_idx < len(GEMINI_API_KEYS_DATA) else {"type": "UNKNOWN", "label": f"Key {key_idx+1}"}
@@ -182,16 +237,40 @@ class GeminiSessionTracker:
 
             if usage:
                 prompt_tokens = int(usage.get("promptTokenCount", 0) or 0)
+                tool_prompt_tokens = int(usage.get("toolUsePromptTokenCount", 0) or 0)
                 completion_tokens = int(usage.get("candidatesTokenCount", 0) or 0)
                 thought_tokens = int(usage.get("thoughtsTokenCount", 0) or 0)
-                self.total_tokens_prompt += prompt_tokens
+                total_tokens = int(usage.get("totalTokenCount", 0) or 0)
+                accounted = prompt_tokens + tool_prompt_tokens + completion_tokens + thought_tokens
+                unaccounted_out = max(0, total_tokens - accounted)
+                billable_input = prompt_tokens + tool_prompt_tokens
+                cached_tokens = min(int(usage.get("cachedContentTokenCount", 0) or 0), billable_input)
+                billable_thoughts = thought_tokens + unaccounted_out
+                billable_output = completion_tokens + billable_thoughts
+
+                self.total_tokens_prompt += billable_input
+                self.total_tokens_tool_prompt += tool_prompt_tokens
+                self.total_tokens_cached += cached_tokens
                 self.total_tokens_completion += completion_tokens
-                self.total_tokens_thoughts += thought_tokens
+                self.total_tokens_thoughts += billable_thoughts
                 tier = self._resolve_model_tier(model)
-                self.tier_tokens[tier][0] += prompt_tokens
+                self.tier_tokens[tier][0] += billable_input
                 # Google bills thinking tokens at output token rates.
-                self.tier_tokens[tier][1] += (completion_tokens + thought_tokens)
-                self.tier_thought_tokens[tier] += thought_tokens
+                self.tier_tokens[tier][1] += billable_output
+                self.tier_thought_tokens[tier] += billable_thoughts
+                mt = self.model_tokens.setdefault(model, [0, 0])
+                mt[0] += billable_input
+                mt[1] += billable_output
+                if cached_tokens > 0:
+                    self.model_cached_tokens[model] = self.model_cached_tokens.get(model, 0) + cached_tokens
+                if is_batch:
+                    p_rate, c_rate = get_model_rates_eur(model)
+                    non_cached = max(0, billable_input - cached_tokens)
+                    call_cost = (
+                        ((non_cached * p_rate) + (cached_tokens * p_rate * 0.10) + (billable_output * c_rate))
+                        / 1_000_000
+                    )
+                    self.model_batch_discount_eur += call_cost * 0.50
         
         if key_idx not in self.key_stats:
             key_meta = GEMINI_API_KEYS_DATA[key_idx] if key_idx < len(GEMINI_API_KEYS_DATA) else {"type": "UNKNOWN", "label": f"Key {key_idx+1}"}
@@ -203,6 +282,18 @@ class GeminiSessionTracker:
         if status == 404: self.key_stats[key_idx]["404s"] += 1
 
     def token_cost_eur(self) -> float:
+        if self.model_tokens:
+            total = 0.0
+            for m, (inp, out) in self.model_tokens.items():
+                p_rate, c_rate = get_model_rates_eur(m)
+                cached = min(self.model_cached_tokens.get(m, 0), inp)
+                non_cached = max(0, inp - cached)
+                total += (
+                    (non_cached * p_rate / 1_000_000)
+                    + (cached * p_rate * 0.10 / 1_000_000)
+                    + (out * c_rate / 1_000_000)
+                )
+            return max(0.0, total - self.model_batch_discount_eur)
         return sum(
             (self.tier_tokens[t][0] * p_rate / 1_000_000) + (self.tier_tokens[t][1] * c_rate / 1_000_000)
             for t, (p_rate, c_rate) in TIER_RATES_EUR.items()
@@ -259,12 +350,17 @@ class GeminiSessionTracker:
             report += f"| **{role}** | Dynamic Selection | **{count}** |\n"
         
         report += "\n#### 🤖 Model Performance Matrix\n"
-        report += "| Model Used | Successful Calls | Hierarchy Logic |\n| :--- | :---: | :--- |\n"
+        report += "| Model Used | Successful Calls | Est. Cost (EUR) | Hierarchy Logic |\n| :--- | :---: | :---: | :--- |\n"
         usage_items = sorted(self.model_usage.items(), key=lambda x: x[1], reverse=True)
         for model, count in usage_items:
             logic = "Elite Auditor (High Reasoning)" if is_pro_frontier_model(model) else "Fast Analyst (High Speed)"
-            report += f"| `{model}` | **{count}** | {logic} |\n"
-        if not self.model_usage: report += "| No AI calls | 0 | N/A |\n"
+            inp, out = self.model_tokens.get(model, (0, 0))
+            p_rate, c_rate = get_model_rates_eur(model)
+            cached = min(self.model_cached_tokens.get(model, 0), inp)
+            non_cached = max(0, inp - cached)
+            m_cost = (non_cached * p_rate / 1_000_000) + (cached * p_rate * 0.10 / 1_000_000) + (out * c_rate / 1_000_000)
+            report += f"| `{model}` | **{count}** | €{m_cost:.2f} | {logic} |\n"
+        if not self.model_usage: report += "| No AI calls | 0 | €0.00 | N/A |\n"
         
         report += "\n#### 🔑 API Infrastructure & Quota Management\n"
         report += "| Key Index | Type | Provider Label | Usage | Errors (429/404) |\n| :--- | :--- | :--- | :---: | :---: |\n"
@@ -276,6 +372,9 @@ class GeminiSessionTracker:
         report += f"- **Total Prompt Tokens**: {self.total_tokens_prompt:,}\n"
         report += f"- **Total Completion Tokens**: {self.total_tokens_completion:,}\n"
         report += f"- **Thinking Tokens (billed as Output)**: {self.total_tokens_thoughts:,}\n"
+        report += f"- **Cached Input Tokens (90% off)**: {self.total_tokens_cached:,}\n"
+        report += f"- **Free-Tier Calls (€0.00)**: {self.free_tier_calls}\n"
+        report += f"- **Batch API Calls (-50% discount)**: {self.batch_calls}\n"
         report += f"- **Grounded Search Calls**: {self.grounded_calls}\n"
         report += f"- **Grounded Search Queries**: {self.grounded_queries}\n"
         f_p, f_c = self.tier_tokens["frontier"]
@@ -287,7 +386,7 @@ class GeminiSessionTracker:
         grd_cost = self.grounding_cost_eur()
         est_cost_eur = tok_cost + grd_cost
         max_cost = self.get_max_cost_eur()
-        report += f"- **💰 Estimated Cost**: **€{est_cost_eur:.2f}** (Tokens: €{tok_cost:.2f} + Grounding est.: €{grd_cost:.2f} | Cap: €{max_cost:.2f})\n"
+        report += f"- **💰 Estimated Cost (EUR)**: **€{est_cost_eur:.2f}** (Tokens: €{tok_cost:.2f} + Grounding worst-case: €{grd_cost:.2f} | Hard Cap: €{max_cost:.2f})\n"
         if self.budget_tripped_reason:
             report += f"- **🛑 Budget Guard Status**: Triggered ({self.budget_tripped_reason})\n"
         
@@ -724,6 +823,206 @@ def handle_retry_error(retry_state):
     log_event("  Emitting exit code 42.")
     sys.exit(42)
 
+def _parse_json_or_text(text_resp: str, response_format: str) -> Optional[Any]:
+    """Extract JSON payload when requested, otherwise return stripped text."""
+    if response_format == "json":
+        match = re.search(r"\{.*\}|\[.*\]", text_resp or "", re.DOTALL)
+        if match:
+            try:
+                return json.loads(match.group(0))
+            except Exception as e:
+                log_event(f"[WARN] parse JSON response: {str(e)[:100]}")
+        return None
+    return (text_resp or "").strip()
+
+
+async def _try_github_models_free(prompt: str, response_format: str, role: str) -> Optional[Any]:
+    """Tier 0 (€0.00): GitHub Models inference using GITHUB_TOKEN (`models: read`)."""
+    if os.getenv("DISABLE_GITHUB_MODELS", "false").lower() == "true":
+        return None
+    token = (os.getenv("GITHUB_MODELS_TOKEN") or os.getenv("GH_TOKEN") or "").strip()
+    if not token or len(prompt) > 28000:
+        return None
+    if _FREE_TIER_COOLDOWN.get("github_models", 0) > time.time():
+        return None
+
+    env_model = (os.getenv("GITHUB_MODELS_ID") or "").strip()
+    candidate_models: List[str] = []
+    for m in (env_model, "openai/gpt-4.1-mini", "openai/gpt-4o-mini"):
+        if m and m not in candidate_models:
+            candidate_models.append(m)
+
+    async with httpx.AsyncClient(timeout=25.0) as client:
+        for model_id in candidate_models:
+            try:
+                resp = await client.post(
+                    "https://models.github.ai/inference/chat/completions",
+                    headers={
+                        "Authorization": f"Bearer {token}",
+                        "Accept": "application/vnd.github+json",
+                        "X-GitHub-Api-Version": "2022-11-28",
+                        "Content-Type": "application/json",
+                    },
+                    json={
+                        "model": model_id,
+                        "temperature": 0.0,
+                        "messages": [
+                            {"role": "system", "content": "You are a precise technical curator. Follow output format strictly."},
+                            {"role": "user", "content": prompt},
+                        ],
+                    },
+                )
+                if resp.status_code == 200 and (resp.text or "").strip():
+                    content = (resp.json().get("choices", [{}])[0].get("message", {}).get("content", ""))
+                    parsed = _parse_json_or_text(content, response_format)
+                    if parsed is not None:
+                        SESSION_TRACKER.track_call(
+                            0, f"github-models/{model_id}", 200, {}, role=role, use_grounding=False, is_free_tier=True
+                        )
+                        log_event(f"    [FREE-AI] Success: GitHub Models ({model_id}, €0.00) | Role: {role}")
+                        return parsed
+                elif resp.status_code in (401, 403, 429):
+                    _FREE_TIER_COOLDOWN["github_models"] = time.time() + 120
+                    log_event(f"  [FREE-AI] GitHub Models HTTP {resp.status_code}; cooling down 120s.")
+                    break
+            except Exception as e:
+                log_event(f"[WARN] GitHub Models ({model_id}) unavailable: {str(e)[:100]}")
+    return None
+
+
+async def _try_gemini_free_key(prompt: str, response_format: str, role: str) -> Optional[Any]:
+    """Tier 1a (€0.00): Dedicated Google AI Studio Free-Tier API key (`GEMINI_FREE_PR_KEY`)."""
+    free_key = (os.getenv("GEMINI_FREE_PR_KEY") or "").strip()
+    if not free_key or _FREE_TIER_COOLDOWN.get("gemini_free", 0) > time.time():
+        return None
+    model_id = os.getenv("GEMINI_FREE_MODEL", "gemini-2.5-flash-lite").strip() or "gemini-2.5-flash-lite"
+    url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{model_id}:generateContent?key={free_key}"
+    payload: Dict[str, Any] = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"thinkingConfig": {"thinkingBudget": 0}},
+    }
+    try:
+        async with httpx.AsyncClient(timeout=30.0) as client:
+            resp = await client.post(url, json=payload)
+            if resp.status_code == 400 and "thinking" in (resp.text or "").lower():
+                payload.pop("generationConfig", None)
+                resp = await client.post(url, json=payload)
+            if resp.status_code == 200:
+                data = resp.json()
+                parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
+                parsed = _parse_json_or_text(text, response_format)
+                if parsed is not None:
+                    usage = data.get("usageMetadata", {})
+                    SESSION_TRACKER.track_call(
+                        0, f"free:{model_id}", 200, usage, role=role, use_grounding=False, is_free_tier=True
+                    )
+                    log_event(f"    [FREE-AI] Success: GEMINI_FREE_PR_KEY ({model_id}, €0.00) | Role: {role}")
+                    return parsed
+            elif resp.status_code == 429:
+                _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 60
+                log_event("  [FREE-AI] GEMINI_FREE_PR_KEY rate-limited (429); cooling down 60s.")
+    except Exception as e:
+        log_event(f"[WARN] GEMINI_FREE_PR_KEY call failed: {str(e)[:100]}")
+    return None
+
+
+async def create_gemini_context_cache(system_instruction: str, model: str, ttl_seconds: int = 1800) -> Optional[str]:
+    """Opt-in explicit Gemini Context Cache (90% input discount) for large shared instructions (>=12k chars)."""
+    if os.getenv("GEMINI_ENABLE_CONTEXT_CACHE", "false").lower() != "true":
+        return None
+    if not GEMINI_API_KEYS or len(system_instruction or "") < 12000:
+        return None
+    url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/cachedContents?key={GEMINI_API_KEYS[0]}"
+    payload = {
+        "model": f"models/{model}",
+        "systemInstruction": {"parts": [{"text": system_instruction}]},
+        "ttl": f"{ttl_seconds}s",
+    }
+    try:
+        async with httpx.AsyncClient(timeout=20.0) as client:
+            resp = await client.post(url, json=payload)
+            if resp.status_code == 200:
+                return resp.json().get("name")
+            log_event(f"[WARN] Context cache creation returned HTTP {resp.status_code}: {resp.text[:120]}")
+    except Exception as e:
+        log_event(f"[WARN] create_gemini_context_cache failed: {str(e)[:100]}")
+    return None
+
+
+async def run_gemini_batch_job(
+    prompts: List[str],
+    model: str = "",
+    response_format: str = "json",
+    role: str = "Batch-Curator",
+    poll_interval: float = 15.0,
+    max_wait_seconds: int = 1800,
+) -> Optional[List[Any]]:
+    """Submit an asynchronous Gemini Batch API job (-50% official token rate) and return parsed results."""
+    if not prompts or not GEMINI_API_KEYS:
+        return None
+    SESSION_TRACKER.assert_within_budget()
+    target_model = (model or os.getenv("GEMINI_FAST_MODEL", "gemini-2.5-flash")).strip()
+    api_key = GEMINI_API_KEYS[0]
+    submit_url = (
+        f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/models/{target_model}:batchGenerateContent?key={api_key}"
+    )
+    requests_payload = [
+        {
+            "request": {
+                "contents": [{"parts": [{"text": p}]}],
+                "generationConfig": {"thinkingConfig": {"thinkingBudget": 0}},
+            }
+        }
+        for p in prompts
+    ]
+    try:
+        async with httpx.AsyncClient(timeout=45.0) as client:
+            submit_resp = await client.post(submit_url, json={"batch": {"displayName": role, "inputConfig": {"requests": {"requests": requests_payload}}}})
+            if submit_resp.status_code != 200:
+                log_event(f"[WARN] Batch submit HTTP {submit_resp.status_code}: {submit_resp.text[:150]}")
+                return None
+            op_data = submit_resp.json()
+            op_name = op_data.get("name")
+            if not op_name:
+                return None
+
+            deadline = time.monotonic() + max_wait_seconds
+            while not op_data.get("done"):
+                if time.monotonic() >= deadline:
+                    log_event(f"[WARN] Batch job {op_name} timed out after {max_wait_seconds}s.")
+                    return None
+                await asyncio.sleep(poll_interval)
+                poll_url = f"https://generativelanguage.googleapis.com/{GEMINI_API_VERSION}/{op_name}?key={api_key}"
+                poll_resp = await client.get(poll_url)
+                if poll_resp.status_code == 200:
+                    op_data = poll_resp.json()
+                    state = (op_data.get("metadata") or {}).get("state", "")
+                    if state in ("JOB_STATE_FAILED", "JOB_STATE_CANCELLED"):
+                        log_event(f"[WARN] Batch job {op_name} ended with state {state}")
+                        return None
+
+            inlined = (
+                ((op_data.get("response") or {}).get("inlinedResponses") or {}).get("inlinedResponses")
+                or op_data.get("inlinedResponses")
+                or []
+            )
+            results: List[Any] = []
+            for item in inlined:
+                resp_obj = item.get("response") if isinstance(item, dict) else {}
+                usage = (resp_obj or {}).get("usageMetadata", {})
+                SESSION_TRACKER.track_call(
+                    0, target_model, 200, usage, role=role, use_grounding=False, is_batch=True
+                )
+                parts = ((resp_obj or {}).get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought", False))
+                results.append(_parse_json_or_text(text, response_format))
+            return results if len(results) == len(prompts) else None
+    except Exception as e:
+        log_event(f"[WARN] run_gemini_batch_job failed: {str(e)[:120]}")
+        return None
+
+
 @retry(
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=2, min=4, max=60),
@@ -739,6 +1038,8 @@ async def call_gemini_with_retry(
     role: str = "General",
     prefer_lite: bool = False,
     thinking_budget: Optional[int] = None,
+    allow_free_tier: bool = False,
+    cached_content: Optional[str] = None,
 ):
     global CURRENT_KEY_INDEX, GLOBAL_COOLDOWN_UNTIL
     
@@ -821,9 +1122,16 @@ async def call_gemini_with_retry(
         else:
             return "APPROVED"
 
-    if not GEMINI_API_KEYS: raise ValueError("No GEMINI_API_KEYS configured.")
-
     SESSION_TRACKER.assert_within_budget()
+    if (allow_free_tier or os.getenv("GEMINI_FREE_FIRST", "false").lower() == "true") and not use_grounding:
+        free_res = await _try_github_models_free(prompt, response_format, role)
+        if free_res is not None:
+            return free_res
+        free_res = await _try_gemini_free_key(prompt, response_format, role)
+        if free_res is not None:
+            return free_res
+
+    if not GEMINI_API_KEYS: raise ValueError("No GEMINI_API_KEYS configured.")
     if use_grounding and SESSION_TRACKER.grounded_calls >= SESSION_TRACKER.get_max_grounded_calls():
         log_event(
             f"  [BUDGET] Grounded search cap ({SESSION_TRACKER.get_max_grounded_calls()}) reached; "
@@ -911,6 +1219,8 @@ async def call_gemini_with_retry(
                                 "contents": [{"parts": [{"text": prompt}]}],
                                 "tools": [{"google_search": {}}] if use_grounding else []
                             }
+                            if cached_content:
+                                payload["cachedContent"] = cached_content
                             if effective_thinking_budget is not None and model not in NO_THINKING_CONFIG_MODELS:
                                 payload["generationConfig"] = {"thinkingConfig": {"thinkingBudget": effective_thinking_budget}}
                             

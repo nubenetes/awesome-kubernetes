@@ -32,5 +32,5 @@
 ## Amazon Athena
   - **(2026)** [AWS integra DuckDB en Athena para acelerar hasta el doble las consultas de datos para IA](https://www.datacentermarket.es/inteligencia-artificial/aws-integra-duckdb-en-athena-para-acelerar-hasta-el-doble-las-consultas-de-datos-para-ia) 🌟 - AWS presenta Amazon Athena impulsado por DuckDB en versión preview para cargas de trabajo agénticas, logrando consultas hasta 2 veces más rápidas y un 50% más económicas en conjuntos de datos de más de 100 GB, junto a DuckDB Scales, soporte para Apache Arrow/ADBC, Iceberg v3 y futura integración en EMR y Redshift.
 
-## AWS Data & AI Agents
+## AWS Data and AI Agents
   - **(2026)** [AWS helps agents do more with your data](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data) 🌟 - AWS re:Invent 2026 launch introducing AWS Context enterprise context graphs, Aurora PostgreSQL branching/data groups, zero-ETL S3 Tables Iceberg replication, and Athena powered by DuckDB.

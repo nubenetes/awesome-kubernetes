@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  models: read
 
 jobs:
   weekly-digest:
@@ -40,7 +41,12 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
-          GEMINI_MAX_COST_EUR: '0.50'
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_MAX_COST_EUR: '0.25'
           GEMINI_MAX_CALLS: '80'
           GEMINI_MAX_GROUNDED_CALLS: '0'
           GEMINI_FAST_THINKING_BUDGET: '0'

@@ -71,7 +71,9 @@ jobs:
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_FULL_CHECK: ${{ github.event.inputs.force_full_check || 'false' }}
-          GEMINI_MAX_COST_EUR: '1.00'
+          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_MAX_COST_EUR: '0.75'
           GEMINI_MAX_CALLS: '150'
           GEMINI_MAX_GROUNDED_CALLS: '25'
           GEMINI_FAST_THINKING_BUDGET: '0'
