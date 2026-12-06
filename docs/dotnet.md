@@ -81,3 +81,6 @@
 
 </center>
 </details>
+
+## .NET in Containers
+  - **(2026)** [Your .NET parallel loop can become serial in a one-CPU container](https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container) 🌟 - Architectural analysis and benchmark demonstrating how Environment.ProcessorCount caps Parallel.ForEachAsync concurrency to 1 in single-CPU containers, plus concurrency budgeting strategies using Little's law.
