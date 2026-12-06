@@ -155,6 +155,12 @@
 - [medium.com/@_gdantas: Backstage and Terraform — A Powerful Combination for Ops, Wonderful for Devs](https://medium.com/@_gdantas/backstage-and-terraform-a-powerful-combination-for-ops-wonderful-for-devs-c04ebce849f0)
 - [piotrminkowski.com: Getting Started with Backstage](https://piotrminkowski.com/2024/06/13/getting-started-with-backstage)
 - [piotrminkowski.com: Backstage on Kubernetes](https://piotrminkowski.com/2024/06/28/backstage-on-kubernetes)
+  - **(2026)** [Backstage v1.57.4 Security & Maintenance Release](https://github.com/backstage/backstage/releases/tag/v1.57.4) 🌟 - Critical security and hardening patch for the Backstage 1.57.x line addressing SCM URL reader traversal/SSRF, auth cache scoping, and scaffolder protections.
+  - **(2026)** [Backstage v1.56.7 Security Backport Release](https://github.com/backstage/backstage/releases/tag/v1.56.7) 🌟 - Security patch backport for the Backstage 1.56.x release line fixing SCM URL reader validation, OIDC path matching, and scaffolder .git isolation.
+  - **(2026)** [Backstage v1.54.13 Security & Maintenance Release](https://github.com/backstage/backstage/releases/tag/v1.54.13) 🌟 - Maintenance release on the Backstage 1.54 line delivering three security remediations across URL readers, SCM validation, and Cloudflare Access caching.
+  - **(2026)** [Backstage v1.57.3 Patch Release](https://github.com/backstage/backstage/releases/tag/v1.57.3) 🌟 - Incremental patch release for the Backstage v1.57 branch following the New Frontend System 1.0 milestone.
+  - **(2026)** [Backstage v1.54.12 Scaffolder Security Patch](https://github.com/backstage/backstage/releases/tag/v1.54.12) 🌟 - Security patch on the Backstage 1.54 branch enforcing strict relative path validation in GitHub and GitLab scaffolder actions.
+  - **(2026)** [Backstage v1.57.0: New Frontend System 1.0 & Router-Independent Navigation](https://github.com/backstage/backstage/releases/tag/v1.57.0) 🌟 - Major Backstage release promoting the New Frontend System (NFS) APIs to 1.0 GA alongside router-independent navigation and core service hardening.
 
 ### APISIX
 
