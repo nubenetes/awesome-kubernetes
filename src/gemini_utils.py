@@ -21,14 +21,15 @@ THROTTLED_MODELS = {} # {model_name: timestamp}
 NO_THINKING_CONFIG_MODELS: set = set()
 GLOBAL_AI_SEMAPHORE = asyncio.Semaphore(15) # Increased to 15 for high-tier processing
 
-TIER_RATES_EUR = {"lite": (0.08, 0.30), "fast": (0.28, 1.60), "frontier": (1.25, 10.00)}
-DEFAULT_GROUNDING_EUR_PER_1K = 32.0
+# Conservative Dec 2026 / 2027 EUR per 1M token rates (1 USD ~ 0.95 EUR safety margin)
+TIER_RATES_EUR = {"lite": (0.12, 0.45), "fast": (1.45, 7.15), "frontier": (3.80, 19.00)}
+DEFAULT_GROUNDING_EUR_PER_1K = 14.0
 
-PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "ultra")
+PRO_FRONTIER_TOKENS = ("pro", "argon", "carbon", "neon", "ultra")
 FAST_TOKENS = ("flash", "hydrogen", "turbo", "workhorse", "fast")
 LITE_TOKENS = ("lite", "nano", "micro", "tiny")
 
-_FRONTIER_SUBRANK = {"ultra": 4, "carbon": 3, "argon": 2, "pro": 1}
+_FRONTIER_SUBRANK = {"ultra": 4, "carbon": 3, "argon": 2, "neon": 2, "pro": 1}
 _EXCLUDED_MODEL_SUBSTRINGS = (
     "tts", "image", "transcribe", "robotics", "computer-use",
     "banana", "customtools", "embedding", "aqa", "imagen",
@@ -127,6 +128,35 @@ def is_flash_model(model_name: str) -> bool:
     tokens = _tokenize_model_text(model_name)
     return bool(tokens & (set(FAST_TOKENS) | set(LITE_TOKENS)))
 
+def get_model_rates_eur(model: str) -> Tuple[float, float]:
+    """Return conservative (input_eur_per_1m, output_eur_per_1m) rates for a Gemini model."""
+    name_lower = (model or "").lower()
+    tokens = _tokenize_model_text(name_lower)
+    if tokens & set(LITE_TOKENS):
+        return TIER_RATES_EUR["lite"]
+    if tokens & {"carbon", "argon", "ultra"}:
+        return (3.80, 19.00)
+    if "neon" in tokens:
+        return (2.85, 14.25)
+    if "pro" in tokens:
+        ver_match = re.search(r"gemini-(\d+)", name_lower)
+        major = int(ver_match.group(1)) if ver_match else 0
+        return (3.80, 19.00) if major >= 4 else (2.00, 12.00)
+    if "hydrogen" in tokens:
+        return (1.45, 7.15)
+    if "flash" in tokens:
+        if "gemini-2." in name_lower:
+            return (0.30, 2.40)
+        return (1.45, 7.15)
+    meta_tier = DISCOVERED_MODEL_METADATA.get(model, {}).get("tier")
+    if meta_tier == "lite":
+        return TIER_RATES_EUR["lite"]
+    if meta_tier == "fast":
+        return TIER_RATES_EUR["fast"]
+    # Fail-closed: unknown future models default to conservative frontier rates
+    return TIER_RATES_EUR["frontier"]
+
+
 class GeminiBudgetExceeded(Exception):
     pass
 
@@ -136,11 +166,13 @@ class GeminiSessionTracker:
 
     def reset(self):
         self.model_usage = {} # {model_name: count}
+        self.model_tokens: Dict[str, List[int]] = {} # {model_name: [input_tokens, output_incl_thinking]}
         self.key_stats = {i: {"calls": 0, "429s": 0, "404s": 0, "type": GEMINI_API_KEYS_DATA[i]["type"], "label": GEMINI_API_KEYS_DATA[i]["label"]} for i in range(len(GEMINI_API_KEYS))}
         self.discovery_log = []
         self.start_time = datetime.now()
         self.total_throttles = 0
         self.total_tokens_prompt = 0
+        self.total_tokens_tool_prompt = 0
         self.total_tokens_completion = 0
         self.total_tokens_thoughts = 0
         self.tier_tokens = {"frontier": [0, 0], "fast": [0, 0], "lite": [0, 0]}
@@ -182,16 +214,28 @@ class GeminiSessionTracker:
 
             if usage:
                 prompt_tokens = int(usage.get("promptTokenCount", 0) or 0)
+                tool_prompt_tokens = int(usage.get("toolUsePromptTokenCount", 0) or 0)
                 completion_tokens = int(usage.get("candidatesTokenCount", 0) or 0)
                 thought_tokens = int(usage.get("thoughtsTokenCount", 0) or 0)
-                self.total_tokens_prompt += prompt_tokens
+                total_tokens = int(usage.get("totalTokenCount", 0) or 0)
+                accounted = prompt_tokens + tool_prompt_tokens + completion_tokens + thought_tokens
+                unaccounted_out = max(0, total_tokens - accounted)
+                billable_input = prompt_tokens + tool_prompt_tokens
+                billable_thoughts = thought_tokens + unaccounted_out
+                billable_output = completion_tokens + billable_thoughts
+
+                self.total_tokens_prompt += billable_input
+                self.total_tokens_tool_prompt += tool_prompt_tokens
                 self.total_tokens_completion += completion_tokens
-                self.total_tokens_thoughts += thought_tokens
+                self.total_tokens_thoughts += billable_thoughts
                 tier = self._resolve_model_tier(model)
-                self.tier_tokens[tier][0] += prompt_tokens
+                self.tier_tokens[tier][0] += billable_input
                 # Google bills thinking tokens at output token rates.
-                self.tier_tokens[tier][1] += (completion_tokens + thought_tokens)
-                self.tier_thought_tokens[tier] += thought_tokens
+                self.tier_tokens[tier][1] += billable_output
+                self.tier_thought_tokens[tier] += billable_thoughts
+                mt = self.model_tokens.setdefault(model, [0, 0])
+                mt[0] += billable_input
+                mt[1] += billable_output
         
         if key_idx not in self.key_stats:
             key_meta = GEMINI_API_KEYS_DATA[key_idx] if key_idx < len(GEMINI_API_KEYS_DATA) else {"type": "UNKNOWN", "label": f"Key {key_idx+1}"}
@@ -203,6 +247,12 @@ class GeminiSessionTracker:
         if status == 404: self.key_stats[key_idx]["404s"] += 1
 
     def token_cost_eur(self) -> float:
+        if self.model_tokens:
+            total = 0.0
+            for m, (inp, out) in self.model_tokens.items():
+                p_rate, c_rate = get_model_rates_eur(m)
+                total += (inp * p_rate / 1_000_000) + (out * c_rate / 1_000_000)
+            return total
         return sum(
             (self.tier_tokens[t][0] * p_rate / 1_000_000) + (self.tier_tokens[t][1] * c_rate / 1_000_000)
             for t, (p_rate, c_rate) in TIER_RATES_EUR.items()
@@ -259,12 +309,15 @@ class GeminiSessionTracker:
             report += f"| **{role}** | Dynamic Selection | **{count}** |\n"
         
         report += "\n#### 🤖 Model Performance Matrix\n"
-        report += "| Model Used | Successful Calls | Hierarchy Logic |\n| :--- | :---: | :--- |\n"
+        report += "| Model Used | Successful Calls | Est. Cost (EUR) | Hierarchy Logic |\n| :--- | :---: | :---: | :--- |\n"
         usage_items = sorted(self.model_usage.items(), key=lambda x: x[1], reverse=True)
         for model, count in usage_items:
             logic = "Elite Auditor (High Reasoning)" if is_pro_frontier_model(model) else "Fast Analyst (High Speed)"
-            report += f"| `{model}` | **{count}** | {logic} |\n"
-        if not self.model_usage: report += "| No AI calls | 0 | N/A |\n"
+            inp, out = self.model_tokens.get(model, (0, 0))
+            p_rate, c_rate = get_model_rates_eur(model)
+            m_cost = (inp * p_rate / 1_000_000) + (out * c_rate / 1_000_000)
+            report += f"| `{model}` | **{count}** | €{m_cost:.2f} | {logic} |\n"
+        if not self.model_usage: report += "| No AI calls | 0 | €0.00 | N/A |\n"
         
         report += "\n#### 🔑 API Infrastructure & Quota Management\n"
         report += "| Key Index | Type | Provider Label | Usage | Errors (429/404) |\n| :--- | :--- | :--- | :---: | :---: |\n"
@@ -287,7 +340,7 @@ class GeminiSessionTracker:
         grd_cost = self.grounding_cost_eur()
         est_cost_eur = tok_cost + grd_cost
         max_cost = self.get_max_cost_eur()
-        report += f"- **💰 Estimated Cost**: **€{est_cost_eur:.2f}** (Tokens: €{tok_cost:.2f} + Grounding est.: €{grd_cost:.2f} | Cap: €{max_cost:.2f})\n"
+        report += f"- **💰 Estimated Cost (EUR)**: **€{est_cost_eur:.2f}** (Tokens: €{tok_cost:.2f} + Grounding worst-case: €{grd_cost:.2f} | Hard Cap: €{max_cost:.2f})\n"
         if self.budget_tripped_reason:
             report += f"- **🛑 Budget Guard Status**: Triggered ({self.budget_tripped_reason})\n"
         
