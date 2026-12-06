@@ -65,6 +65,22 @@ Shipping a prototype AI agent requires an LLM, a prompt, and a few tool bindings
 
 </center>
 
+<center markdown="1">
+
+[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](images/nubenetes_agentic_request_path_and_autonomy.svg)](images/nubenetes_agentic_request_path_and_autonomy.svg)
+
+</center>
+
+**Zero-Trust Request Path, 2026 Enterprise Upgrades and Autonomy Spectrum**:
+
+While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](https://langchain-ai.github.io/langgraph/)** provides a clean stateful orchestration foundation, enterprise production systems upgrade the basic request path across five critical controls:
+
+- **Edge Security & Zero-Trust Dual Identity**: Enforce WAF, TLS, and rate limits through [Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/) and [Envoy AI Gateway](https://aigateway.envoyproxy.io/), combining end-user delegated OAuth2 OBO / RBAC tokens with cryptographic per-agent workload identity ([SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)).
+- **Defense-in-Depth Guardrails & Sandboxed Execution**: Filter PII, indirect prompt injection, and groundedness regressions at both ingress and egress with [NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), executing untrusted code/tools over [MCP](https://modelcontextprotocol.io/introduction) and [Agent2Agent (A2A)](https://a2a-protocol.org/latest/) inside isolated [gVisor](https://gvisor.dev/docs/) sandboxes.
+- **Vendor-Neutral Orchestration & Durable Async HITL**: Run graphs in **[FastAPI](https://fastapi.tiangolo.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/)** (or [Google ADK](https://google.github.io/adk-docs/) / [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)), offloading human-in-the-loop (HITL) approvals onto [Temporal](https://docs.temporal.io/) backed by [Redis](https://redis.io/docs/latest/) and [PostgreSQL](https://www.postgresql.org/docs/), with tiered caching and cost circuit breakers via [LiteLLM](https://docs.litellm.ai/docs/).
+- **Continuous Cross-Cutting Observability & Evals**: Correlate prompts, MCP tool calls, latency, and token unit costs via [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/), [LangSmith](https://docs.smith.langchain.com/), and [Datadog LLM Observability](https://docs.datadoghq.com/llm_observability/).
+- **Right-Sized Autonomy Decision Rule**: Not every problem justifies multiple agents — start with **Tier 1 (Deterministic Workflow)**, scale to **Tier 2 (Single Scoped Agent)** for ~80% of dynamic enterprise workloads, and reserve **Tier 3 (Multi-Agent Graph: Planner / Research / Validator)** for complex cross-domain tasks where separation of duties justifies higher token cost.
+
   - **(2026)** [==Securing Agents with NemoClaw and OpenShell (`S-FX-43` — NVIDIA DLI)==](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-43+V1) 🌟 - **Free (`$0` / `€0.00`)**, `4h`, Competency Certificate (EN/ES/PT-BR). Browser-based zero-GPU lab going from single LLM calls to multi-agent coordination, grounded retrieval, and OpenShell sandboxed security using NVIDIA NemoClaw.
     - **(2026)** [NVDLI: Securing Agents with NemoClaw and OpenShell (GitHub Lab)](https://github.com/NVDLI/NemoClawDLI) 🌟 - Open-source Apache-2.0 repository backing `S-FX-43`.
   - **(2026)** [==Hugging Face AI Agents Course==](https://huggingface.co/learn/agents-course/en/unit0/introduction) 🌟 - **Free (`$0` / `€0.00`)** with free verified certificate. Comprehensive open hands-on course covering `smolagents`, LangGraph, LlamaIndex, tool calling, and agentic evaluation benchmarks.

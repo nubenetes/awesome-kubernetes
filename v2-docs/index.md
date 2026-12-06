@@ -860,6 +860,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum
+
+!!! info "Complementing the 9-Layer Stack: End-to-End Request Lifecycle and Right-Sized Autonomy"
+    While **[FastAPI](https://fastapi.tiangolo.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/)** is a clean baseline for agent orchestration, production enterprise deployments harden every hop with **Zero-Trust dual identity** (OAuth2 OBO + [SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)), [Envoy AI Gateway](https://aigateway.envoyproxy.io/) / [Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/), [NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), [gVisor](https://gvisor.dev/docs/)-sandboxed [MCP](https://modelcontextprotocol.io/introduction) &amp; [A2A](https://a2a-protocol.org/latest/) tools, [Temporal](https://docs.temporal.io/) async HITL approvals, FinOps token circuit breakers, and explicit **Tier 1 → Tier 3 Autonomy Sizing**. Expand below or read the full upgrade guide in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Zero-Trust · Guardrails · FastAPI &amp; LangGraph · Sandboxed MCP · FinOps · Autonomy Spectrum</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🛡️ Expand Zero-Trust Agentic Request Path &amp; Autonomy Spectrum Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Edge Security, Dual Identity &amp; Guardrails ([K8s Gateway API](https://gateway-api.sigs.k8s.io/), [Envoy AI GW](https://aigateway.envoyproxy.io/), [SPIFFE](https://spiffe.io/docs/latest/spiffe-about/overview/), [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html))**
+    - Enforces WAF/rate limits, pairs delegated user OAuth2 OBO/RBAC with cryptographic per-agent workload IDs, and screens both inputs and grounded outputs for PII, prompt injection, and schema drift.
+2. **Orchestration, Sandboxed MCP/A2A Tools &amp; State ([FastAPI](https://fastapi.tiangolo.com/), [LangGraph](https://langchain-ai.github.io/langgraph/), [Temporal](https://docs.temporal.io/), [gVisor](https://gvisor.dev/docs/), [LiteLLM](https://docs.litellm.ai/docs/))**
+    - Supports Planner/Research/Validator topologies with [Temporal](https://docs.temporal.io/) async HITL approvals, permission-aware RAG, [gVisor](https://gvisor.dev/docs/)-isolated MCP/A2A execution, [Redis](https://redis.io/docs/latest/) cache, [PostgreSQL](https://www.postgresql.org/docs/) checkpoints, and token circuit breakers.
+3. **Right-Sized Autonomy &amp; Continuous Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/), [LangSmith](https://docs.smith.langchain.com/), [Datadog LLM Obs](https://docs.datadoghq.com/llm_observability/))**
+    - Start at **Tier 1 (Deterministic Workflow)**, use **Tier 2 (Single Scoped Agent)** for ~80% of dynamic enterprise tasks, and escalate to **Tier 3 (Multi-Agent Graph)** only when eval metrics justify the latency and token cost.
+
+👉 [**Explore the full Zero-Trust Request Path &amp; Autonomy matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum)
+
+</details>
+
+  </div>
+</div>
+
 ## Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
 
 !!! info "Standardize, Govern and Automate Azure Infrastructure"
