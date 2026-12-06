@@ -14,6 +14,36 @@
 - [Why and when do you need Argo CD?](https://mkdev.me/posts/why-and-when-do-you-need-argo-cd) High-level explanation of in which cases Argo CD makes sense and what you should keep in mind if you want to use it.
 
 ## Argo CD
+
+Released in November 2026, **[Argo CD v3.6.0](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** ([official docs](https://argo-cd.readthedocs.io/en/stable/)) delivers major controller memory savings (~70% reduction under heavy multi-cluster load), removes legacy Structured-Merge Diff in favor of [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) by default, expands native CRD health checks across AI and data operators, and ships [Cosign](https://github.com/sigstore/cosign)-signed container images and CLI binaries with end-to-end [SLSA Level 3](https://slsa.dev/) provenance.
+
+1. **Core Engine — Server-Side Diff by Default and ~70% Lower Controller RAM**:
+    - Structured-Merge Diff has been removed; [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) now runs by default for `ServerSideApply=true` Applications (or controller-wide configuration), delegating dry-run diffing to the Kubernetes API server so validating admission webhooks catch invalid manifests at diff time rather than failing mid-sync.
+    - Reconciler memory optimizations reduce application-controller memory footprint by up to ~70% in large multi-cluster fleets.
+2. **ApplicationSet and Progressive Sync Observability**:
+    - The [ApplicationSet Controller](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/) adds [Prometheus rollout metrics](https://argo-cd.readthedocs.io/en/stable/operator-manual/metrics/) for [Progressive Syncs](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/), explicit status conditions (`ApplicationSetRolloutError`, `InvalidRolloutConfig`), forced pre-stage reconciliation annotations, and tunable workqueue rate-limiter flags.
+3. **Expanded Built-In Resource Health Checks (Zero Custom Lua)**:
+    - Out-of-the-box [resource health checks](https://argo-cd.readthedocs.io/en/stable/operator-manual/health/) now cover **AI Infrastructure** ([KServe](https://kserve.github.io/website/) `LLMInferenceService`), **Data & Backup** ([CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/) Backup/Restore/Schedule), **Security & Policy** ([Kyverno](https://kyverno.io/docs/introduction/), [cert-manager](https://cert-manager.io/docs/), `TLSRoute`), and **Platform Operators** (AWS ACK, Tekton `PipelineRun`/`TaskRun`, Prometheus Operator, [Kro](https://kro.run/)).
+4. **Next-Gen Web UI and Scale Optimizations**:
+    - Introduces a redesigned **Resources Explorer** view for clearer parent-child manifest visibility, paired with virtual scrolling and lazy loading for fast rendering across thousands of applications.
+5. **Supply Chain Hardening, Dex TLS and Upgrade Lifecycle**:
+    - Container images and CLI binaries are signed with [Cosign](https://github.com/sigstore/cosign) with verifiable [SLSA Level 3](https://slsa.dev/) provenance; [Dex SSO](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/) gains granular TLS cipher, curve, and minimum version controls in `argocd-cm`.
+    - v3.6 marks official **End of Life (EOL) for Argo CD v3.3**; follow the [upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/) and migrate legacy `SIGNATURE-KEYS` parameters to `SOURCE-INTEGRITY`.
+
+| Capability Area | What Changed in v3.6 | Operational Impact |
+| :--- | :--- | :--- |
+| **Diff & Controller RAM** | Server-Side Diff by default; ~70% controller memory reduction | Catches webhook rejections early and shrinks cluster footprint |
+| **Progressive Syncs** | Prometheus rollout metrics, failure conditions, workqueue flags | Deterministic multi-cluster canary visibility and throttling |
+| **Built-In CRD Health** | KServe, CloudNativePG, Velero, Kyverno, cert-manager, Kro, ACK | Eliminates brittle custom Lua health scripts across AI and data stacks |
+| **Web UI at Scale** | Resources Explorer, virtual scrolling, lazy loading | Fast navigation on enterprise instances with thousands of apps |
+| **Security & EOL** | Cosign + SLSA L3, Dex TLS hardening, `SOURCE-INTEGRITY`, v3.3 EOL | Verifiable supply chain and clean upgrade path from v3.3/v3.4/v3.5 |
+
+<center markdown="1">
+
+[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg)](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)
+
+</center>
+
   - [feat(ui): Add AppSet to Application Resource Tree in Argo CD](https://github.com/argoproj/argo-cd/pull/26601) 🌟 - This pull request introduces the ability to display the ApplicationSet resource as a parent in the Application Resource Tree within the Argo CD UI. This enhancement, now merged and part of Argo CD v3.5, allows users to see which ApplicationSet created or manages an application, providing a clearer understanding of application relationships.
 
 - [argoproj.github.io: Argo CD - Declarative GitOps for Kubernetes](https://argoproj.github.io/argo-cd)
