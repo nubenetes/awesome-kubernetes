@@ -232,12 +232,15 @@
 - [medium.com/google-cloud: Security with Kubernetes Gateway API 🌟](https://medium.com/google-cloud/security-with-kubernetes-gateway-api-dcbb934ed2a4)
 - [navendu.me: Comparing Kubernetes Gateway and Ingress APIs](https://navendu.me/posts/gateway-vs-ingress-api) you will explore the new Kubernetes Gateway API and compare it with the existing Kubernetes Ingress API for handling external traffic
   - **(2026)** [Gateway API v1.6: TCPRoute and UDPRoute Graduate to Standard](https://kubernetes.io/blog/2026/08/03/gateway-api-v1-6-release) 🌟 - The Kubernetes SIG Network community is thrilled to share the release of Gateway API v1.6.0, which was recently released.
+  - **(2026)** [Envoy Gateway v1.9.4 Release](https://github.com/envoyproxy/gateway/releases/tag/v1.9.4) 🌟 - Maintenance patch release for the Envoy Gateway 1.9.x line (Envoy 1.39.6), providing stability fixes without v1.10.0's responseOverride access-log regression.
+  - **(2026)** [Envoy Gateway v1.10.0 Release](https://github.com/envoyproxy/gateway/releases/tag/v1.10.0) 🌟 - Feature and security release of Envoy Gateway introducing cosign keyless image signing, AES-256-GCM OIDC cookies, Lua allowlisting, and Gateway API v1.6.1 CRDs.
 
 ## Kube-proxy
   - [NFTables mode for kube-proxy in Kubernetes](https://kubernetes.io/blog/2025/02/28/nftables-kube-proxy) 🌟 -the new nftables mode for kube-proxy, an alpha feature in Kubernetes 1.29 that is currently in beta and expected to reach General Availability (GA) in version 1.33. The new mode addresses long-standing performance issues associated with the iptables mode, particularly for large Kubernetes clusters with numerous Services. It leverages the capabilities of nftables to improve data plane latency by providing a more scalable and efficient way to handle Service proxying compared to the traditional iptables approach. The article encourages users with recent kernels to try out this new mode.
 
 - [dustinspecker.com: iptables: How Kubernetes Services Direct Traffic to Pods](https://dustinspecker.com/posts/iptables-how-kubernetes-services-direct-traffic-to-pods)you will learn how Kubernetes's kube-proxy uses iptables to direct traffic to pods randomly. You'll focus on the ClusterIP type of Kubernetes services.
 - [arthurchiao.art: Cracking kubernetes node proxy (aka kube-proxy)](https://arthurchiao.art/blog/cracking-k8s-node-proxy) This post analyzes the Kubernetes node proxy model, and provides 5 demo implementations (within couples of lines of code) of the model, each based on different tech-stacks (userspace/iptables/ipvs/tc-ebpf/sock-ebpf).
+  - **(2026)** [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal) 🌟 - Kubernetes SIG Network details the deprecation of the kube-proxy IPVS backend in 1.35, scheduled removal in 1.40, and migration guidance toward nftables or iptables.
 
 ## Multicloud communication for Kubernetes
   - [Introducing Subnet Peering in Azure](https://techcommunity.microsoft.com/blog/azurenetworkingblog/introducing-subnet-peering-in-azure/4383841) - *(Related to azure topic)*
@@ -290,6 +293,16 @@ Cilium allows users to specify an egress NAT policy
 <script async class="speakerdeck-embed" data-host="speakerdeck.com" data-id="9251193501114da199d70b2a679c552f" data-ratio="1.77777777777778" src="https://speakerdeck.com/assets/embed.js"></script>
 
 </center>
+  - **(2026)** [Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs](https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5) 🌟 - Pre-release milestone for Cilium 1.21 enabling Kubernetes ClusterNetworkPolicy by default, adding AWS ENA Express IPAM support, and introducing alpha Network QoS APIs.
+  - **(2026)** [Cilium v1.21.0-pre.5 Release](https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5) 🌟 - Pre-release for Cilium 1.21 enabling Kubernetes ClusterNetworkPolicy by default, adding AWS ENI ENA Express support, alpha Network QoS CRDs, and stricter agent RBAC scoping.
+  - **(2026)** [Cilium 1.20.5 Release](https://github.com/cilium/cilium/releases/tag/1.20.5) 🌟 - Latest stable patch release on the Cilium 1.20 branch adding LoadBalancer ID allocator capacity metrics and fixing BPF map leaks, L7 proxy listener separation, and ClusterMesh MCS-API.
+  - **(2026)** [Cilium 1.19.11 Release](https://github.com/cilium/cilium/releases/tag/1.19.11) 🌟 - Supported maintenance patch release for the Cilium 1.19 branch featuring LoadBalancer ID allocator metrics backports and security/stability fixes.
+  - **(2026)** [Cilium 1.18.17 Release](https://github.com/cilium/cilium/releases/tag/1.18.17) 🌟 - Maintenance patch release for the Cilium 1.18 branch fixing egress policy bypasses with unresolved toServices, Hubble URL query redaction, and LRP agent panics.
+  - **(2026)** [Cilium v1.20.5 Release](https://github.com/cilium/cilium/releases/tag/v1.20.5) 🌟 - Signed tag for Cilium 1.20.5 introducing LoadBalancer control-plane ID allocator utilization metrics and critical BPF/L7 proxy fixes.
+  - **(2026)** [Cilium v1.19.11 Release](https://github.com/cilium/cilium/releases/tag/v1.19.11) 🌟 - Signed tag for Cilium 1.19.11 providing LoadBalancer ID allocator capacity metrics and maintenance bugfixes for 1.19 clusters.
+  - **(2026)** [Cilium v1.18.17 Release](https://github.com/cilium/cilium/releases/tag/v1.18.17) 🌟 - Signed tag for Cilium 1.18.17 resolving toServices egress policy edge cases, Hubble HTTP query redaction, and agent panics on empty LRP ports.
+  - **(2026)** [Cilium 1.21.0-pre.4 Release](https://github.com/cilium/cilium/releases/tag/1.21.0-pre.4) 🌟 - Cilium 1.21 pre-release introducing BPF masquerading by default, unnumbered BGP peering, Gateway API mTLS/Inference Extension support, and Multi-Pool Resource IPAM.
+  - **(2026)** [Cilium v1.21.0-pre.4 Release](https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.4) 🌟 - Signed tag for Cilium 1.21.0-pre.4 adding default BPF masquerading, BGP unnumbered peering, Gateway API Inference Extension, and frontend mTLS.
 
 ### Kubernetes Network Policy Samples
 
@@ -435,3 +448,12 @@ Cilium allows users to specify an egress NAT policy
 
 </center>
 </details>
+
+## BGP Routing
+  - **(2026)** [BGP cloud connector for Microsoft Azure Red Hat OpenShift now available](https://www.redhat.com/en/blog/bgp-cloud-connector-microsoft-azure-red-hat-openshift-now-available) 🌟 - Technical guide to the BGP cloud connector on ARO 4.22+, enabling direct non-NAT Layer 3 IP routing for OpenShift Virtualization guest VMs via Azure Route Server.
+
+## Traefik Ingress Controller
+  - **(2026)** [Implementing Traefik as an Ingress Controller on Azure Kubernetes Service (AKS)](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implementing-traefik-as-an-ingress-controller-on-azure/ba-p/4570088) 🌟 - Step-by-step architecture guide for deploying Traefik on AKS behind an internal Azure Load Balancer, Private Link Service, and Azure Front Door Premium.
+
+## Kubernetes Network Monitoring
+  - **(2026)** [Bridge app-to-network diagnostics with Network Services Monitoring](https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics) 🌟 - Google Cloud previews Network Services Monitoring for GKE ambient networking, unifying agentless L4 OpenTelemetry metrics, App Hub dependency maps, and VPC Flow Logs.
