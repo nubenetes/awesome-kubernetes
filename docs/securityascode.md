@@ -181,3 +181,5 @@
 
 ## PrivacyLib
   - **(2026)** [PrivacyLib: Privacy Controls at the Data Access Boundary](https://engineering.fb.com/2026/10/27/security/privacylib) 🌟 - PrivacyLib is Meta's foundational framework for enforcing privacy controls directly at the data access boundary.
+
+  - **(2026)** [Joint Statement from OpenAI and Anthropic on Recent Advances in Cryptography](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic) 🌟 - OpenAI and Anthropic disclose AI-assisted discovery of underlying mathematical weaknesses in internet cryptography and urge accelerated migration to NIST post-quantum standards.
