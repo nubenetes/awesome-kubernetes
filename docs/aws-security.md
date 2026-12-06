@@ -184,3 +184,5 @@
 
 ## AI Security
   - **(2026)** [Daybreak models are now available on AWS](https://openai.com/index/daybreak-models-are-now-available-on-aws) 🌟 - OpenAI brings frontier cybersecurity capabilities to Amazon Bedrock with the release of Daybreak Blue and Daybreak Red models.
+  - **(2026)** [Daybreak Red is now available in AWS GovCloud (US-East)](https://openai.com/index/daybreak-red-aws-govcloud) 🌟 - OpenAI deploys Daybreak Red (GPT-5.6 Cyber) on Amazon Bedrock in AWS GovCloud (US-East) for authorized federal and regulated vulnerability research and exploit validation.
+  - **(2026)** [AWS is making a higher standard of security possible](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible) 🌟 - Expands AWS Continuum autonomous security across supply chain, threats, and agents, launches AWS Assurance for continuous compliance, and adds AWS WAF AI Security rules for MCP and A2A protocols.
