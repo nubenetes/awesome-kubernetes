@@ -436,6 +436,38 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 [![Production Agentic AI System Design by Nubenetes showing the 9 Architectural Layers Beyond the LLM](/images/nubenetes_agentic_system_design_9_layers.svg)](https://modelcontextprotocol.io/introduction)
 
 </center>
+
+## Architectural Blueprint: Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum
+
+!!! info "Upgrading `FastAPI + LangGraph` to a 2026 Zero-Trust, Sandboxed and Budget-Governed Enterprise Architecture"
+    While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](https://langchain-ai.github.io/langgraph/)** is a clean, proven agent orchestration stack, production enterprise deployments require hardening every hop beyond a basic request pipeline: delegating **both** user identity (OAuth2 OBO / RBAC) and per-agent cryptographic workload identity (**[SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)**), enforcing dual-stage input/output guardrails, sandboxing untrusted tool execution in **[gVisor](https://gvisor.dev/docs/)**, isolating human-in-the-loop pauses onto **[Temporal](https://docs.temporal.io/)** async workers, standardizing agent communication via **[MCP](https://modelcontextprotocol.io/introduction)** and **[Agent2Agent (A2A)](https://a2a-protocol.org/latest/)**, and choosing the lowest **Autonomy Tier** that solves the business problem.
+
+### End-to-End Request Lifecycle and 2026 Enterprise Upgrades
+
+1. **Edge Security, AI Gateway and Dual Zero-Trust Identity ([Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/), [Envoy AI Gateway](https://aigateway.envoyproxy.io/), [SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/))**:
+    - Terminate TLS and enforce rate limits, WAF rules, and DDoS filtering at the ingress layer using [Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/) and [Envoy AI Gateway](https://aigateway.envoyproxy.io/), pairing end-user OAuth2/JWT On-Behalf-Of (OBO) tokens with per-agent workload attestation via [SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/) instead of shared bot credentials.
+2. **Input Guardrails and Policy Screening ([NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html))**:
+    - Screen every inbound prompt for PII leakage, indirect prompt injection hidden inside retrieved documents, tool-poisoning payloads, and strict JSON schema compliance before invoking expensive planner steps.
+3. **Orchestration, Specialist Roles and Async Durable Execution ([FastAPI](https://fastapi.tiangolo.com/), [LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [MS Agent Framework](https://github.com/microsoft/agent-framework), [Temporal](https://docs.temporal.io/))**:
+    - Implement stateful routing, loop caps, and planner/research/validator role separation using **[FastAPI](https://fastapi.tiangolo.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/)** (or **[Google ADK](https://google.github.io/adk-docs/)** / **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)**), offloading minutes-long tasks and human approvals to durable **[Temporal](https://docs.temporal.io/)** workflows instead of holding open synchronous HTTP connections.
+4. **Model Routing, Sandboxed MCP/A2A Tools and State ([LiteLLM](https://docs.litellm.ai/docs/), [MCP](https://modelcontextprotocol.io/introduction), [A2A](https://a2a-protocol.org/latest/), [gVisor](https://gvisor.dev/docs/), [Redis](https://redis.io/docs/latest/), [PostgreSQL](https://www.postgresql.org/docs/))**:
+    - Route tiered models with semantic/prefix caching and hard dollar circuit breakers via [LiteLLM](https://docs.litellm.ai/docs/) or [Envoy AI Gateway](https://aigateway.envoyproxy.io/); enforce document-level ACL/RBAC filtering in RAG and least-privilege tool scopes across [MCP](https://modelcontextprotocol.io/introduction) and [A2A](https://a2a-protocol.org/latest/) inside ephemeral [gVisor](https://gvisor.dev/docs/) micro-sandboxes; persist hot rate-limit cache in [Redis](https://redis.io/docs/latest/) and durable checkpoints/audit logs in [PostgreSQL](https://www.postgresql.org/docs/).
+5. **Output Guardrails, FinOps and Continuous Telemetry ([OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/), [LangSmith](https://docs.smith.langchain.com/), [Datadog LLM Observability](https://docs.datadoghq.com/llm_observability/))**:
+    - Validate citation groundedness, mask residual sensitive fields before returning responses, and emit vendor-neutral [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) correlated across [LangSmith](https://docs.smith.langchain.com/) and [Datadog LLM Observability](https://docs.datadoghq.com/llm_observability/) for continuous evaluation and cost governance.
+
+### Autonomy Spectrum: Workflow vs. Single Agent vs. Multi-Agent
+
+| Tier | Architecture Pattern | Best-Fit Business Complexity | Security, Cost and Ops Profile |
+| :--- | :--- | :--- | :--- |
+| **Tier 1** | **Deterministic Workflow (DAG + Bounded LLM)** | Repeatable SOPs, document extraction, classification, triage | Lowest token spend, deterministic paths, trivial auditability |
+| **Tier 2** | **Single Scoped Agent (Loop + Bounded MCP)** | ~80% of enterprise use cases requiring dynamic retrieval/tool choice | Fast p95 latency, tight step/budget caps, contained blast radius |
+| **Tier 3** | **Multi-Agent Graph (Planner / Research / Validator)** | Cross-domain research, code/infra remediation, formal sign-off | Highest token cost; demands durable state, HITL &amp; per-agent RBAC |
+
+<center markdown="1">
+
+[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](/images/nubenetes_agentic_request_path_and_autonomy.svg)](/images/nubenetes_agentic_request_path_and_autonomy.svg)
+
+</center>
 """,
     "terraform.md": """## Architectural Blueprint: AVM, Terraform and GitHub Actions for Azure
 
