@@ -94,5 +94,5 @@ Switzerland (*non-EU / non-EEA sovereign neutrality* with [**EU Adequacy**](http
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
 

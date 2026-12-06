@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Crossplane. A Universal Control Plane API for Cloud Computing. Crossplane Workloads Definitions"
 dimension: "Hardened Infrastructure"
-resource_count: 10
-fresh_2025_2026_count: 2
+resource_count: 11
+fresh_2025_2026_count: 3
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/crossplane.md"
@@ -50,6 +50,9 @@ description: "Curated, AI-ranked Crossplane resources for the 2026 Cloud Native 
 ##### Reference Architectures
 
   - **(2023)** [upbound/platform-ref-multi-k8s: Upbound's reference platform for multi-cloud' Kubernetes with Crossplane](https://github.com/upbound/platform-ref-multi-k8s) <span class='md-tag md-tag--info'>⭐ 66</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-cbef00ae" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 3 L 10 2 L 20 10 L 30 11 L 40 12 L 50 4" fill="none" stroke="url(#spark-grad-cbef00ae)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="4" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[YAML CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A blueprint repository illustrating standard compositions and platform-ref layouts for deploying multi-cloud Kubernetes clusters using Crossplane. Provides direct, working configurations for credential partitioning, identity federation, and modular configuration hierarchies that conform to the Upbound control plane architecture.
+## Releases
+
+  - **(2026)** [Crossplane v2.4.4 Security and Patch Release](https://github.com/crossplane/crossplane/releases/tag/v2.4.4) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies.
 
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Pulumi](./pulumi.md)

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloud Based Integration and Messaging. Data Processing and Streaming (aka Data Pipeline). Open Data Hub"
 dimension: "Data & Advanced Analytics"
-resource_count: 225
-fresh_2025_2026_count: 31
+resource_count: 226
+fresh_2025_2026_count: 32
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/message-queue.md"
@@ -97,6 +97,9 @@ description: "Top Message Queue resources for 2026, AI-ranked: **Debezium**, Apa
   - [towardsdev.com: Performance Testing Your Kubernetes Kafka Cluster](https://im-pratham.medium.com/performance-testing-your-kubernetes-kafka-cluster-95f6e7d8dfc5) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for towardsdev.com: Performance Testing Your Kubernetes Kafka Cluster covering Apache Kafka in Message Queue (im-pratham.medium.com).
   - [dzone.com: Microservices, Event-Driven Architecture and Kafka 🌟](https://dzone.com/articles/microservices-event-driven-architecture-and-kafka)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Microservices, Event-Driven Architecture and Kafka 🌟 covering Apache Kafka in Message Queue (dzone.com).
   - [dzone: Next-Gen Data Pipes With Spark, Kafka and k8s 🌟](https://dzone.com/articles/next-gen-data-pipes-with-spark-kafka-and-k8s)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Next-Gen Data Pipes With Spark, Kafka and k8s 🌟 covering Apache Kafka in Message Queue (dzone.com).
+## Apache Kafka Desktop Clients
+
+  - **(2026)** [Neo4j Connector for Apache Kafka and Confluent v6](https://neo4j.com/blog/developer/neo4j-connector-for-apache-kafka-and-confluent-v6) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Major v6 release of the Neo4j Kafka and Confluent connector introducing a unified CDC event schema, OIDC authentication, native UUIDs, and strict exactly-once guarantees.
 ## Architectural Foundations
 
 ### Kubernetes

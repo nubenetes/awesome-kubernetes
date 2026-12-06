@@ -93,5 +93,5 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [AI](./ai.md) | [AWS New Features](./aws-newfeatures.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

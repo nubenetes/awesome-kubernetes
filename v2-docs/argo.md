@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Argo Declarative GitOps for Kubernetes"
 dimension: "Engineering Pipeline"
-resource_count: 61
-fresh_2025_2026_count: 7
+resource_count: 62
+fresh_2025_2026_count: 8
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/argo.md"
@@ -55,6 +55,7 @@ description: "Curated, AI-ranked Argo resources for the 2026 Cloud Native archit
 
 ## Argo CD
 
+  - **(2026)** [When a sync window closes: How Argo CD self-heal skipped the migration hook](https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reproducible root-cause analysis of an Argo CD race condition where self-heal drift remediation bypassed Sync migration hooks after a deny sync window closed, reporting Synced and Healthy.
   - [blog.devgenius.io: Argo CD Introduction](https://blog.devgenius.io/argo-cd-introduction-4b16f50b0d56?gi=5752a4dc022b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Argo CD Introduction covering Argo CD in Argo (blog.devgenius.io).
   - [blog.devops.dev: GitOps at Scale](https://blog.devops.dev/gitops-at-scale-69639c9a3dd7?gi=a8c8622eda97) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: GitOps at Scale covering Argo CD in Argo (blog.devops.dev).
   - [faun.pub: ArgoCD Finalizer Shield: Protecting Your Production Clusters from Unintended Deletion](https://faun.pub/argocd-finalizer-shield-protecting-your-clusters-from-unintended-deletion-c7929a82d983?gi=47f1ab1ab79a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: ArgoCD Finalizer Shield: Protecting Your Production Clusters from Unintended Deletion covering Argo CD in Argo (faun.pub).

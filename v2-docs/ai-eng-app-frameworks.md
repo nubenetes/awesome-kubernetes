@@ -3,12 +3,12 @@ type: curation-hub
 okf_version: "0.3"
 name: "AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)"
 dimension: "AI"
-resource_count: 6
-fresh_2025_2026_count: 6
+resource_count: 8
+fresh_2025_2026_count: 8
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md"
-description: "Top AI Engineering: App Frameworks resources for 2026, AI-ranked: Haystack by deepset, LlamaIndex Documentation and more — curated Cloud Native tools, guides and."
+description: "Top AI Engineering: App Frameworks resources for 2026, AI-ranked: Haystack by deepset, LangGraph Runtime v1.2.25 and more — curated Cloud Native tools, guides."
 ---
 # AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)
 
@@ -101,13 +101,15 @@ REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract betwe
 
   - **(2026)** [Haystack by deepset](https://haystack.deepset.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines.
   - **(2026)** [LangChain and LangGraph Documentation](https://python.langchain.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
+  - **(2026)** [LangGraph Runtime v1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence.
   - **(2026)** [LlamaIndex Documentation](https://docs.llamaindex.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
   - **(2026)** [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Open standard connecting AI applications and agents to external tools, APIs, and data sources.
+  - **(2026)** [Pydantic AI v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes.
   - **(2026)** [PydanticAI Official Documentation](https://ai.pydantic.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
   - **(2026)** [Qdrant Vector Database Documentation](https://qdrant.tech/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering.
 
 ---
 💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 
-🔗 **See Also:** [E-Learning](./elearning.md) | [AWS](./aws.md)
+🔗 **See Also:** [E-Learning](./elearning.md) | [AWS New Features](./aws-newfeatures.md)
 

@@ -137,5 +137,5 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 ---
 💡 **Explore Related:** [Databases](./databases.md) | [Message Queue](./message-queue.md) | [Crunchy Data](./crunchydata.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
 

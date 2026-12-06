@@ -168,5 +168,5 @@ description: "Top ChatGPT resources for 2026, AI-ranked: LLMs-from-scratch, Intr
 ---
 💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
 
-🔗 **See Also:** [AWS New Features](./aws-newfeatures.md) | [Azure](./azure.md)
+🔗 **See Also:** [AWS New Features](./aws-newfeatures.md) | [AWS](./aws.md)
 

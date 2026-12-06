@@ -3,12 +3,12 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS Networking"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 57
-fresh_2025_2026_count: 15
+resource_count: 59
+fresh_2025_2026_count: 17
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-networking.md"
-description: "Top AWS Networking resources for 2026, AI-ranked: Application Load Balancer, Elastic Network Adapter and more — curated Cloud Native tools, guides and references."
+description: "Top AWS Networking resources for 2026, AI-ranked: Probing DNS at Cloudflare, Application Load Balancer and more — curated Cloud Native tools, guides and references."
 ---
 # AWS Networking
 
@@ -18,6 +18,9 @@ description: "Top AWS Networking resources for 2026, AI-ranked: Application Load
 !!! info "Architectural Context"
     Detailed reference for AWS Networking in the context of Cloud Providers (Hyperscalers).
 
+## AI Networking
+
+  - **(2026)** [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering overview of Google Cloud's self-healing global backbone featuring three-tier plane isolation, host-level Protective ReRoute, BwE, and multi-shard WANs.
 ## AWS API Gateway
 
   - [faun.pub: Using AWS API Gateway As Proxy To Our Internal Application](https://faun.pub/using-aws-api-gateway-as-proxy-to-our-internal-application-369eb115db70?gi=400bb82b0fc8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Using AWS API Gateway As Proxy To Our Internal Application covering AWS API Gateway in AWS Networking (faun.pub).
@@ -176,6 +179,9 @@ description: "Top AWS Networking resources for 2026, AI-ranked: Application Load
 #### Hybrid Connectivity
 
   - **(2025)** [Azure ExpressRoute Resiliency: Best Practices for Production-Critical Workloads](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/azure-expressroute-resiliency-best-practices-for-production-critical-workloads/4394842) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines best practices for designing resilient Azure ExpressRoute topologies to safeguard production-critical hybrid cloud environments. Architects are guided through configuring dual-homing, active-active paths, BFD (Bidirectional Forwarding Detection), and automated failover strategies to prevent network isolation.
+## DNS
+
+  - **(2026)** [Probing DNS at Cloudflare](https://blog.cloudflare.com/probing-dns-at-cloudflare) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How Cloudflare extended its Flamingo end-to-end testing framework with global DNS propagation probes tied to SLO burn-rate deployment gates.
 ## Ddos
 
   - **(2026)** [Cloudflare DDoS Threat Report H1 2026: 1 Tbps attacks soar as DNS floods and geopolitical tensions drive a new wave](https://blog.cloudflare.com/ddos-threat-report-2026-h1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Cloudflare DDoS Threat Report H1 2026: 1 Tbps attacks soar as DNS floods and geopolitical tensions drive a new wave covering DDoS in AWS Networking (blog.cloudflare.com).

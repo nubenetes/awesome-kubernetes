@@ -282,5 +282,5 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Kubernetes Autoscaling](./kubernetes-autoscaling.md)
 
-🔗 **See Also:** [AI](./ai.md) | [AWS New Features](./aws-newfeatures.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

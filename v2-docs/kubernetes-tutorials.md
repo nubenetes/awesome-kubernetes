@@ -262,5 +262,5 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [Kubernetes On Premise](./kubernetes-on-premise.md) | [Rancher](./rancher.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Kubernetes On Premise](./kubernetes-on-premise.md)
 

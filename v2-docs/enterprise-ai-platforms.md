@@ -165,5 +165,5 @@ description: "Top Enterprise AI Platforms resources for 2026, AI-ranked: AI on E
 ---
 💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [AWS](./aws.md)
+🔗 **See Also:** [AWS](./aws.md) | [Azure](./azure.md)
 

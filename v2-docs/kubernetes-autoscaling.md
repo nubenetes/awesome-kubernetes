@@ -3,12 +3,12 @@ type: curation-hub
 okf_version: "0.3"
 name: "Autoscaling"
 dimension: "The Container Stack"
-resource_count: 65
-fresh_2025_2026_count: 7
+resource_count: 67
+fresh_2025_2026_count: 9
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-autoscaling.md"
-description: "Curated, AI-ranked Kubernetes Autoscaling resources for the 2026 Cloud Native architect: top-tier tools, guides and references (The Container Stack)."
+description: "Top Kubernetes Autoscaling resources for 2026, AI-ranked: Karpenter v1.15.2 Release, kubectl-vpa and more — curated Cloud Native tools, guides and references."
 ---
 # Autoscaling
 
@@ -40,6 +40,9 @@ description: "Curated, AI-ranked Kubernetes Autoscaling resources for the 2026 C
   - **(2026)** [**Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha)**](https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOSCALING]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[RESOURCE-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[SCHEDULING]</span> — The Kubernetes v1.37 release introduces an Alpha feature enabling scheduler preemption for in-place Pod resizing, fundamentally altering legacy static resource allocation paradigms. By allowing kube-scheduler to preempt lower-priority workloads, the control plane can now satisfy increased CPU or memory requests for critical pods without triggering disruptive container restarts.
 * **Curator Insight**: This capability is particularly transformative for stateful operators and 2026-era AI/ML inference workloads, where pod termination incurs severe latency penalties due to prolonged model-weight loading into GPU memory.
 * **Architectural Trade-offs**: While providing seamless vertical autoscaling integration, cluster administrators must rigorously define `PriorityClass` hierarchies and resource quotas to prevent cascading eviction storms when system-wide node utilization peaks.
+## Cluster Autoscaler In GKE EKS AKS And DOKS
+
+  - **(2026)** [Fast, self-service GKE scaling to 5,000 nodes](https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GKE control-plane and Cluster Autoscaler engineering enhancements enabling self-service burst scaling to 5,000 nodes in under five minutes without support tickets.
 ## Cluster Autoscaler Kubernetes Tool
 
   - [==chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟==](https://chrisedwardrego.medium.com/kubernetes-autoscaling-series-cluster-autoscaler-5d60c10c3dc1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟 covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (chrisedwardrego.medium.com).
@@ -106,6 +109,9 @@ description: "Curated, AI-ranked Kubernetes Autoscaling resources for the 2026 C
   - [itnext.io: Event Driven Autoscaling](https://itnext.io/event-driven-autoscaling-503b5cefaa49?gi=0340cbf4dda5) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Event Driven Autoscaling covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (itnext.io).
   - [levelup.gitconnected.com: Scale your Apps using KEDA in Kubernetes](https://levelup.gitconnected.com/scale-your-apps-using-keda-in-kubernetes-a1f2142ecc20?gi=48ad6a07fba6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Scale your Apps using KEDA in Kubernetes covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (levelup.gitconnected.com).
   - [Dzone: Autoscaling Your Kubernetes Microservice with KEDA](https://dzone.com/articles/autoscaling-your-kubernetes-microservice-with-keda)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Autoscaling Your Kubernetes Microservice with KEDA covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (dzone.com).
+## Karpenter
+
+  - **(2026)** [Karpenter v1.15.2 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs.
 ## Kubernetes and Scaling
 
 ### Advanced Scaling

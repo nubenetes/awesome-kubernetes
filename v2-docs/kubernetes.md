@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes"
 dimension: "Architectural Foundations"
-resource_count: 667
-fresh_2025_2026_count: 94
+resource_count: 668
+fresh_2025_2026_count: 95
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md"
@@ -362,6 +362,9 @@ description: "Top Kubernetes resources for 2026, AI-ranked: Available kubectl pl
 #### Cluster Management
 
   - **(2022)** [==Kubernetes Scripts==](https://github.com/eldada/kubernetes-scripts) <span class='md-tag md-tag--info'>⭐ 419</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-c32c3152" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 3 L 10 11 L 20 3 L 30 9 L 40 11 L 50 2" fill="none" stroke="url(#spark-grad-c32c3152)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="2" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[SHELL CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A utility collection of bash and shell scripts designed to simplify day-to-day Kubernetes cluster administration, diagnostic queries, and resource debugging. These community-focused tools wrap kubectl commands to perform batch operations and log extractions quickly. Though useful for rapid command-line navigation, production operations typically encapsulate these processes into structured operator patterns.
+## Azure Kubernetes Service AKS
+
+  - **(2026)** [Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/introducing-new-experiences-in-kubernetes-center-at-microsoft/ba-p/4569688) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Enhancements to Azure Kubernetes Center introducing unified multi-cluster fleet updates and Kubernetes Gateway API lifecycle visibility.
 ## CICD
 
 ### Container Builds
@@ -2600,5 +2603,5 @@ description: "Top Kubernetes resources for 2026, AI-ranked: Available kubectl pl
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Linux](./linux.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

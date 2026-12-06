@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Monitoring and Logging"
 dimension: "The Container Stack"
-resource_count: 73
-fresh_2025_2026_count: 9
+resource_count: 78
+fresh_2025_2026_count: 14
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-monitoring.md"
@@ -150,6 +150,10 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - [itnext.io: Kubernetes Logging in Production](https://itnext.io/kubernetes-logging-in-production-545ea88d9a4a?gi=33ba823c959c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Logging in Production covering Kubernetes Logging in Kubernetes Monitoring (itnext.io).
   - [signoz.io: Kubernetes Audit Logs - Best Practices And Configuration](https://signoz.io/blog/kubectl-logs-tail) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for signoz.io: Kubernetes Audit Logs - Best Practices And Configuration covering Kubernetes Logging in Kubernetes Monitoring (signoz.io).
   - [cncf.io: Logging in Kubernetes: EFK vs PLG Stack](https://www.cncf.io/blog/2020/07/27/logging-in-kubernetes-efk-vs-plg-stack)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Logging in Kubernetes: EFK vs PLG Stack covering Kubernetes Logging in Kubernetes Monitoring (cncf.io).
+## Kubernetes Metrics
+
+  - **(2026)** [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kubernetes Blog guide demonstrating how Linux Pressure Stall Information (PSI) metrics expose hidden CPU contention and CFS throttling in latency-sensitive workloads.
+  - **(2026)** [NVIDIA DCGM Exporter 4.10.0](https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands.
 ## Kubeshark
 
   - [==kubeshark.co==](https://erp.immo-pop.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for kubeshark.co covering kubeshark in Kubernetes Monitoring (erp.immo-pop.com).
@@ -277,6 +281,10 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 #### Prometheus Operator
 
   - **(2024)** [==grafana.com: How to monitor Kubernetes clusters with the Prometheus Operator==](https://grafana.com/blog/how-to-monitor-kubernetes-clusters-with-the-prometheus-operator) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Comprehensive configuration guide for deploying and managing the Prometheus Operator on Kubernetes. Demonstrates configuring ServiceMonitor and PodMonitor custom resources to automate collection of dynamic microservice targets.
+## Opentelemetry
+
+  - **(2026)** [Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead](https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT.
+  - **(2026)** [OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo](https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural deep dive on how OpenChoreo's hexagonal Observer plane uses OpenTelemetry Collector for distributed tracing and persistent, enriched Kubernetes events.
 ## Practical Diagnostics
 
 ### Alert Engineering
@@ -300,6 +308,9 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 
   - **(2023)** [8 Best Kubernetes monitoring tools; Paid & open-source](https://middleware.io/blog/kubernetes-monitoring/tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compiles a curated comparison of eight high-performance paid and open-source monitoring platforms. Focuses on the trade-offs of using managed SaaS models versus self-hosted, cloud-native monitoring stacks with respect to total cost of ownership, alerting, and data retention.
   - **(2022)** [betterstack.com: 10 Best Kubernetes Monitoring Tools in 2022 🌟](https://betterstack.com/community/comparisons/kubernetes-monitoring-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comparative market review of ten leading commercial and open-source Kubernetes monitoring suites. Evaluates architecture models, scaling properties, out-of-the-box features, and implementation overheads across modern toolchains like Prometheus, Datadog, Dynatrace, and Better Stack.
+## Runtime AI Inventory And Validation
+
+  - **(2026)** [Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory](https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Integrates NVIDIA AI Cluster Runtime (AICR) with Google's open-source k8s-aibom to generate CycloneDX 1.6 runtime AI inventories for GPU-accelerated Kubernetes clusters.
 ## Site Reliability Engineering
 
 ### Observability (3)

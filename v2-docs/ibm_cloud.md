@@ -141,5 +141,5 @@ Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the e
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [Ansible](./ansible.md) | [Demos](./demos.md)
+🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

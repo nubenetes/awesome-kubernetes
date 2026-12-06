@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Java and Java Programming Models. Open Source Microservices Frameworks"
 dimension: "Developer Ecosystem"
-resource_count: 168
-fresh_2025_2026_count: 24
+resource_count: 169
+fresh_2025_2026_count: 25
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md"
@@ -518,6 +518,9 @@ description: "Top Java Frameworks resources for 2026, AI-ranked: jfrunit, logboo
 #### Code Generation
 
   - **(2021)** [reflectoring.io: When Should I Use Project Lombok?](https://reflectoring.io/when-to-use-lombok) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores Project Lombok's role in reducing Java boilerplate (getters, setters, builders) through compile-time annotation processing. While highly beneficial for clean data objects, it details architectural trade-offs such as IDE support dependencies, debugging difficulties, and potential issues with framework integration (e.g., Hibernate lazy loading).
+## Spring Cloud (3)
+
+  - **(2026)** [Project Theseus: Thwart removes template injection from Java web apps](https://www.chainguard.dev/unchained/project-theseus-thwart-removes-template-injection-from-java-web-apps) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduction of Thwart, a build-time Java template compiler for Spring applications that eliminates Server-Side Template Injection by design while improving rendering throughput.
 ## Spring Ecosystem
 
 ### Application Framework
@@ -608,5 +611,5 @@ description: "Top Java Frameworks resources for 2026, AI-ranked: jfrunit, logboo
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [Ansible](./ansible.md) | [Demos](./demos.md)
+🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

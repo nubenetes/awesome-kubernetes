@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Python"
 dimension: "Developer Ecosystem"
-resource_count: 249
-fresh_2025_2026_count: 28
+resource_count: 250
+fresh_2025_2026_count: 29
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/python.md"
@@ -452,6 +452,9 @@ Live Grounding: Explores system-level database hooks, mock execution paradigms, 
 ## Python Testing
 
   - [reddit: Real examples of unit testing](https://www.reddit.com/r/learnpython/comments/3zl0p6/real_examples_of_unit_testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for reddit: Real examples of unit testing covering Python testing in Python (reddit.com).
+## Python Typing
+
+  - **(2026)** [ty 1.0](https://simonwillison.net/2026/Dec/1/ty) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production 1.0 release of Astral's Rust-based Python type checker and language server delivering massive speedups at scale.
 ## Pytorch
 
 ### Profiling and Optimization

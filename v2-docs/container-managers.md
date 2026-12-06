@@ -292,5 +292,5 @@ description: "Top Container Managers resources for 2026, AI-ranked: buildah, pod
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Serverless](./serverless.md) | [Kubernetes Autoscaling](./kubernetes-autoscaling.md)
 
-🔗 **See Also:** [Ansible](./ansible.md) | [Demos](./demos.md)
+🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

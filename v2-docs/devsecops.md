@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "DevSecOps and Security. Container"
 dimension: "Hardened Infrastructure"
-resource_count: 330
-fresh_2025_2026_count: 78
+resource_count: 365
+fresh_2025_2026_count: 113
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devsecops.md"
@@ -18,6 +18,17 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 !!! info "Architectural Context"
     Detailed reference for DevSecOps and Security. Container in the context of Hardened Infrastructure.
 
+## AI Security And Standards
+
+  - **(2026)** [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical report on OpenAI's autonomous vulnerability discovery, exploitation, and patching pipeline that validated 948 Linux kernel local privilege-escalation bugs at $1.2M API cost.
+  - **(2026)** [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Enterprise case study detailing how Cogent Security uses OpenAI models (GPT-6.1 Sol, GPT-5.6, Codex, and Daybreak) to build autonomous vulnerability remediation pipelines.
+  - **(2026)** [Deploying Daybreak Red](https://openai.com/business/learn/deploying-daybreak-red) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — OpenAI reference architecture for running supervised cybersecurity investigations using Daybreak Red models and Codex inside isolated VPC agent VMs.
+  - **(2026)** [How Chainguard's frontier AI harness keeps your code safe](https://www.chainguard.dev/unchained/how-chainguards-frontier-ai-harness-keeps-your-code-safe) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural breakdown of Chainguard Harness using isolated microVMs and frontier AI agent swarms to discover, reproduce, and patch runtime zero-days.
+  - **(2026)** [Insights from ai-PULSE 2026: From Agent Vulnerabilities to AI-Powered Defenses](https://www.scaleway.com/en/blog/ai-pulse-2026-insights-security) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Cybersecurity architectural takeaways from Giskard, YesWeHack, and ESET on testing tool-enabled AI agents, AI-assisted vulnerability research, and model-interaction defenses.
+  - **(2026)** [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source multi-agent security review harness co-developed by Intuit and OpenAI to detect cross-service business-logic and authorization vulnerabilities.
+  - **(2026)** [Low-severity isn't low-risk anymore](https://www.chainguard.dev/unchained/low-severity-isnt-low-risk-anymore) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Empirical security experiment showing frontier AI models chaining isolated low-severity SARIF findings into full CI and build-pipeline compromises in ~30 minutes.
+  - **(2026)** [Partnering with Hacktron to find vulnerabilities in OpenAI's systems](https://openai.com/index/partnering-with-hacktron) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Security collaboration between OpenAI and agentic red-teaming firm Hacktron targeting third-party service integrations, cloud infrastructure, and identity system boundaries using Daybreak Red.
+  - **(2026)** [What CISOs and CTOs need to do to minimize agentic risk in 2027](https://www.chainguard.dev/unchained/what-cisos-and-ctos-need-to-do-to-minimize-agentic-risk-in-2027) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Seven-layer security blueprint for containing autonomous coding agents, hardening CI/CD runners, and securing software supply chains.
 ## Application Development
 
 ### Cloud-native Java
@@ -25,6 +36,13 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Tanzu Framework
 
   - **(2022)** [tanzu.vmware.com: Microservices with Spring Cloud Kubernetes Reference Architecture 🌟](https://www.vmware.com/products/app-platform/tanzu) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides the canonical reference architecture for running high-scale Spring Cloud applications natively on Kubernetes. Evaluates Spring Cloud Kubernetes integrations for service discovery, centralized configuration via ConfigMaps, and seamless external secrets management, aligning with 2026 Tanzu application platform standards.
+## Azure Security
+
+  - **(2026)** [From Exposure to Fix: Connecting Microsoft Perception to Your Image Pipeline](https://techcommunity.microsoft.com/blog/-/from-exposure-to-fix-connecting-microsoft-perception-to-your/4574765) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Part 2 implementation guide wiring Microsoft Perception security playbooks and Defender Advanced Hunting to Azure Resource Graph and Azure Compute Gallery golden image rebuild pipelines.
+  - **(2026)** [Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/microsoft-perception-for-azure-platform-teams-how-multi-agent/ba-p/4574740) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Part 1 architectural overview of Microsoft Perception (GA), detailing how red, blue, and green security agent teams, Defender URBAC, and scoped agent identities operate for Azure infrastructure teams.
+## Bitwarden
+
+  - **(2026)** [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Cloudflare acquires MIT-licensed Varlock to standardize declarative .env.schema secrets validation and integrate with Cloudflare Secrets Store across local, production, and AI agent workflows.
 ## Cloud Native Operations
 
 ### Kubernetes
@@ -44,6 +62,10 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Pipeline Security
 
   - **(2022)** [Build trusted pipelines/Guards with Podman containers](https://www.redhat.com/en/blog/using-container-technology-make-trusted-pipeline) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes how to design highly secure, isolated CI/CD pipelines using Podman container guards. By isolating execution steps within unprivileged container sandboxes, this architecture protects build systems and host servers from security compromises.
+## Container Security Best Practices
+
+  - **(2026)** [Chainguard is now self-serve and free to start](https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduction of Chainguard Starter (free) and Team ($500/month) self-serve plans for hardened containers, screened libraries, and agent sandboxes.
+  - **(2026)** [Run GitLab-certified hardened images for GitLab Enterprise Edition with the security of Chainguard](https://www.chainguard.dev/unchained/run-gitlab-certified-hardened-images-for-gitlab-enterprise-edition-with-the-security-of-chainguard) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Chainguard and GitLab partner to deliver SLSA Level 3 minimal hardened container images for self-managed GitLab Enterprise Edition with signed SBOMs and FIPS-ready options.
 ## Containers
 
 ### Security and Hardening
@@ -119,7 +141,7 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
   - **(2022)** [Neoteroi/essentials-configuration-keyvault](https://github.com/Neoteroi/essentials-configuration-keyvault) <span class='md-tag md-tag--info'>⭐ 1</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-bac04081" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 4 L 10 7 L 20 4 L 30 4 L 40 8 L 50 13" fill="none" stroke="url(#spark-grad-bac04081)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="13" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A specialized open-source Python package engineered to fetch and map configurations dynamically from Azure Key Vault into Python-based microservices. Standardizes token authentication patterns, drastically reducing boilerplate setup routines for backend frameworks.
 ## Devsecops
 
-### AI Security And Standards
+### AI Security And Standards (1)
 
   - **(2026)** [Adaptive application security for the AI era: how Cloudflare connects code, traffic, and intelligence to stop attacks](https://blog.cloudflare.com/ai-era-framework) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Adaptive application security for the AI era: how Cloudflare connects code, traffic, and intelligence to stop attacks covering AI Security and Standards in Devsecops (blog.cloudflare.com).
   - **(2026)** [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Build your own vulnerability harness covering AI Security and Standards in Devsecops (blog.cloudflare.com).
@@ -136,7 +158,7 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 ### CICD (2)
 
   - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) <span class='md-tag md-tag--info'>⭐ 1194</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-8ff6b22b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 12 L 10 6 L 20 8 L 30 2 L 40 10 L 50 5" fill="none" stroke="url(#spark-grad-8ff6b22b)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Darkmoon covering Secure Container Based CICD Workflows. Vulnerability Scanner for Container Images in Devsecops (github.com).
-### Container Security Best Practices
+### Container Security Best Practices (1)
 
   - [dzone: A Practical Guide for Container Security](https://dzone.com/articles/a-practical-guide-for-container-security)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: A Practical Guide for Container Security covering Container security best practices in Devsecops (dzone.com).
 ### Cyberark Conjur
@@ -218,6 +240,10 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 
   - [cncf.io: Seven zero trust rules for Kubernetes](https://www.cncf.io/blog/2022/11/04/seven-zero-trust-rules-for-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Seven zero trust rules for Kubernetes covering Zero Trust Security in Devsecops (cncf.io).
   - [dzone.com: What Is Zero Trust Security? 🌟](https://dzone.com/articles/what-is-zero-trust-security)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: What Is Zero Trust Security? 🌟 covering Zero Trust Security in Devsecops (dzone.com).
+## Github Security (1)
+
+  - **(2026)** [The wfx CI secret stealer: how it works, how to check your repos, and how to make it fail next time](https://www.vshn.ch/en/blog/the-wfx-ci-secret-stealer-how-it-works-how-to-check-your-repos-and-how-to-make-it-fail-next-time) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Forensic breakdown of the November 2026 wfx-loot supply-chain attack across 61,000+ GitHub repositories, detailing its probe PRs, three payload injection variants, automated log-deletion traces, custom repository scanning (e.g., K8up), and preventative GitHub Actions hardening.
+  - **(2026)** [wfx-loot: Stolen GitHub tokens pushed a CI secret stealer into 60,000+ repositories (November 2026)](https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Analysis of the November 2026 wfx-loot supply chain attack in which hijacked GitHub tokens were used to probe over 60,000 repositories and deploy self-erasing CI/CD secret stealers.
 ## Infrastructure
 
 ### Automation
@@ -276,6 +302,11 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Auditing
 
   - **(2021)** [sysadminxpert.com: How to do Security Auditing of CentOS System Using Lynis Tool](https://sysadminxpert.com/how-to-do-security-auditing-of-centos-system-using-lynis-tool) <span class='md-tag md-tag--warning'>[SHELL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Step-by-step tutorial on executing Lynis for systemic compliance checks, privilege audits, and vulnerability detection. Live grounding notes that while CentOS is deprecated, Lynis remains an enterprise-stable auditor on Rocky, Alma, and generic RHEL-family distributions.
+## Log4j Log4shell (1)
+
+  - **(2026)** [Java4Shell: How a malformed Base64 string breaks the JVM on AVX-512](https://www.chainguard.dev/unchained/java4shell-how-a-malformed-base64-string-breaks-the-jvm-on-avx-512) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical root-cause analysis and JVM mitigation guide for CVE-2026-114938, a heap buffer overflow in OpenJDK's AVX-512 Base64 decoder intrinsic.
+  - **(2026)** [nginx2root: five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Analysis of five nginx memory-corruption CVEs (including an 11-year-old HTTP/2 integer underflow) and how reverse-proxy edge termination isolates origin servers.
+  - **(2026)** [React2STEAL: What it is and what to check](https://www.chainguard.dev/unchained/react2steal-what-it-is-and-what-to-check) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Threat analysis and detection guide for the React2STEAL campaign abusing hijacked GitHub Actions runners to exploit React and Next.js CVEs.
 ## Networking and Security
 
 ### Kubernetes Networking
@@ -295,6 +326,15 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Security Operations
 
   - **(2021)** [datadoghq.com: Monitor HashiCorp Vault metrics and logs](https://www.datadoghq.com/blog/monitor-vault-metrics-and-logs) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Deep engineering guide detailing how to ingest, monitor, and alert on HashiCorp Vault logs and performance metrics using Datadog. Evaluates key health telemetry indicators including client token creation rates, lease expirations, system entropy, request latencies, and critical unseal events to ensure high availability and robust auditing.
+## Open Source Security (1)
+
+  - **(2026)** [Athena's second wave](https://www.chainguard.dev/unchained/athenas-second-wave) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Chainguard's Project Athena discloses 12 previously unannounced 'silent' Java vulnerabilities across nine libraries, delivering remediated artifacts and public VEX advisories.
+  - **(2026)** [Introducing Project Theseus, starting with challoc](https://www.chainguard.dev/unchained/introducing-project-theseus-starting-with-challoc) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Chainguard launches Project Theseus to rebuild foundational open-source components to eliminate entire bug classes, debuting challoc, an open-source Rust C-ABI memory allocator.
+  - **(2026)** [Maintainers don’t need more AI bug reports. They need fixes.](https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Case study of the GitHub and Microsoft Codename MDASH pilot that distilled 9,791 raw AI security findings into 99 human-verified private reports with patches.
+  - **(2026)** [Microsoft agent-framework compromised on PyPI: 1.26.1 and 1.26.2 ship a credential stealer that runs on every Python start (November 2026)](https://www.chainguard.dev/unchained/microsoft-agent-framework-compromised-on-pypi-november-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Forensic breakdown of the malicious PyPI releases of Microsoft's agent-framework using a .pth startup hook to exfiltrate cloud and AI API credentials.
+## Pentesting
+
+  - **(2026)** [Adapting to AI penetration testing orchestrators: The Modern Security Model](https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Cloudforce One incident response analysis of LLM-driven penetration testing frameworks like ARTEX and recommended countermeasures for cloud infrastructure.
 ## Platform Engineering
 
 ### Kubernetes Manifests
@@ -302,6 +342,19 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Validation and Linting
 
   - **(2025)** [==KubeLinter==](https://github.com/stackrox/kube-linter) <span class='md-tag md-tag--info'>⭐ 3527</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-99439a6f" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 5 L 20 2 L 30 9 L 40 9 L 50 5" fill="none" stroke="url(#spark-grad-99439a6f)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An enterprise-grade static analyzer for raw Kubernetes manifest files and Helm charts. Translates security benchmarks, privileged container checks, and missing resource limits into actionable DevOps signals.
+## Post-quantum Cryptography
+
+  - **(2026)** [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Coalition statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backing urgent migration to NIST post-quantum cryptography standards.
+  - **(2026)** [Moving to post-quantum cryptography: How enterprises can prepare now](https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Enterprise cryptographic agility roadmap covering Cryptographic Bills of Materials (CBOM), TLS 1.3 hybrid key exchange (X25519MLKEM768), and Google Tink key rotation.
+  - **(2026)** [NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now — Latent Space](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Analysis of the joint NSA, CISA, frontier AI lab, and cloud hyperscaler advisory urging immediate enterprise migration to CNSA 2.0 post-quantum cryptography.
+  - **(2026)** [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical analysis of Anthropic's lattice research confirming that NIST post-quantum algorithms ML-KEM and ML-DSA remain cryptographically secure in practice.
+  - **(2026)** [RSA and ECC are no longer safe: it's time to move to Post-AI Cryptography (PAIC)](https://blog.ovhcloud.com/en/posts/rsa-ecc-switch-paic-encryption) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical migration guide for transitioning web, mail, SSH, VPN, and database session key negotiation from RSA/ECC to NIST ML-KEM and ML-DSA.
+  - **(2026)** [The post-quantum future of web privacy](https://blog.cloudflare.com/vole-mole) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Cloudflare Research introduces post-quantum anonymous credentials (PoMFRIT, VOLE-IHAT, VOLE-ACT) built from UOV signatures and VOLE-in-the-Head to replace RSA/ECC Privacy Pass.
+## Runtime Security
+
+  - **(2026)** [Cisco and OpenAI Introduce Shirudo: Self-Defending Linux Runtime via eBPF & AI Agents](https://isovalent.com/blog/post/cisco-openai-shirudo/?utm_medium=referral&utm_campaign=cilium-blog) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source runtime security platform rooted in Tetragon that pairs AI-generated exploit shields (upatches) with cryptographic signing and TPM 2.0 attestation to mitigate vulnerabilities without restarts.
+  - **(2026)** [MicroVMs, Egress MITM, and sealed tokens: Sandboxing untrusted code at scale](https://www.chainguard.dev/unchained/microvms-egress-mitm-and-sealed-tokens-sandboxing-untrusted-code-at-scale) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Low-level systems architecture for isolating untrusted AI agent and CI workloads using hardware microVMs, gVisor egress MITM, and sealed credential injection.
+  - **(2026)** [OpenAI and Cisco Introduce Shirudo](https://openai.com/index/introducing-shirudo) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source eBPF-based Linux security runtime (rooted in Tetragon) co-developed by OpenAI and Cisco to deploy AI-generated, operator-approved exploit shields without service restarts.
 ## Security (1)
 
 ### AI and Secops
@@ -341,7 +394,7 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
   - **(2026)** [**Building an Adaptive Agentic Cybersecurity System with NVIDIA Nemotron**](https://developer.nvidia.com/blog/building-an-adaptive-agentic-cybersecurity-system-with-nvidia-nemotron) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[CYBERSECURITY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEMOTRON]</span> <span class='md-tag md-tag--primary'>[THREAT-HUNTING]</span> — **Curator Insight**: The integration of agentic AI into cybersecurity operations enables systems to pursue complex defensive objectives over extended temporal horizons. **Live Grounding**: NVIDIA and CrowdStrike have co-developed an adaptive cybersecurity system leveraging open Nemotron models and Falcon telemetry. This architecture implements a validation-first approach via specialized agent harnesses, empowering security teams to automate threat hunting, incident response, and continuous posture management against sophisticated adversarial attacks.
 ### Application Security
 
-#### Pentesting
+#### Pentesting (1)
 
   - **(2020)** [forbes.com: DevOps Drives Pentesting Delivered As A Service](https://www.forbes.com/sites/chenxiwang/2020/06/17/devops-drives-pentesting-delivered-as-a-service) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines how modern Agile and DevOps practices have driven the rise of continuous, API-driven Pen Testing as a Service (PTaaS). This model aligns offensive security scanning directly with microservice release cycles, preventing bottleneck delays. Highlights the integration of pentest results directly into developer ticketing systems.
 #### Secrets Detection
@@ -698,7 +751,7 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Azure Operations
 
   - **(2021)** [vcloud-lab.com: Create Azure Key Vault Certificates on Azure Portal and Powershell](https://vcloud-lab.com/entries/microsoft-azure/-create-azure-key-vault-certificates-on-azure-portal-and-powershell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An administrative manual for creating, exporting, and managing SSL/TLS certificates inside Azure Key Vault using both the Azure Portal and PowerShell. Solves critical orchestration patterns for managing enterprise certificate authority bounds.
-### Runtime Security
+### Runtime Security (1)
 
 #### LSM Enforcement
 
@@ -1070,7 +1123,7 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
   - **(2021)** [redhat.com: Balancing Linux security with usability](https://www.redhat.com/en/blog/linux-security-usability)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An informative Red Hat guide to balancing Linux container host security with platform usability. Focuses on orchestrating kernel-level mechanisms like SELinux, namespaces, and AppArmor profiles to insulate containers from host system takeovers.
 ### Vulnerability Management (2)
 
-#### Open Source Security (1)
+#### Open Source Security (2)
 
   - **(2020)** [snyk.io: The State of Open Source Security 2020](https://snyk.io/articles/open-source-security)  <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Snyk's comprehensive security report detailing open-source dependency risk profiles. Explores how transitive package vulnerabilities enter cloud applications, advocating for automated software composition analysis (SCA) inside developer inner loops.
 ### Web Security
@@ -1104,6 +1157,12 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 #### Artificial Intelligence  Specialized Models  Security Inference
 
   - **(2026)** [**How Block is building AI-powered security with OpenAI technology**](https://openai.com/index/block-ai-powered-security) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-DRIVEN-DEFENSE]</span> <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[VULNERABILITY-MANAGEMENT]</span> — Block utilizes the OpenAI Daybreak platform as the foundation of its Defense Factory, enabling AI-driven vulnerability discovery, detection, and autonomous hunting. The architecture routes tasks to specialized models, drastically reducing the time required to patch vulnerabilities from human intent to action. *Curator Insight:* By integrating AI directly into their security harness, Block effectively counters the traditional attacker advantage, demonstrating a highly optimized workflow that performs thousands of autonomous analyst-hours per quarter.
+## Sigstore
+
+  - **(2026)** [No, not RSA-2048: The small-order Ed25519 bug that made Sigstore certificates last forever](https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Post-mortem of CWE-347/GHSA-2j42-fv92-333f in Sigstore Go, Rust, and Python verifiers where missing Ed25519 key validation broke keyless certificate expiration.
+## WAF Web Application Firewall (1)
+
+  - **(2026)** [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical analysis of the OpenJDK AVX-512 Base64 decoder heap overflow (CVE-2026-114938) and Cloudflare's six managed WAF detection rules.
 
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Pulumi](./pulumi.md)

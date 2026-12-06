@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "CI/CD Kubernetes Plugins"
 dimension: "Engineering Pipeline"
-resource_count: 25
-fresh_2025_2026_count: 19
+resource_count: 33
+fresh_2025_2026_count: 27
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cicd-kubernetes-plugins.md"
@@ -49,6 +49,13 @@ description: "Top CI/CD Kubernetes Plugins resources for 2026, AI-ranked: GitLab
 #### Hugging Face Jobs
 
   - **(2026)** [**Migrating Your GitHub CI to Hugging Face Jobs**](https://huggingface.co/blog/github-ci-hf-jobs) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GITHUB-ACTIONS]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — **Curator Insight:** This infrastructure guide addresses the computational bottlenecks frequently encountered when running heavy machine learning tests in standard CI environments. **Live Grounding:** By modifying the `runs-on` directive and integrating a custom dispatcher, the tutorial shows how to seamlessly offload GitHub Actions workflows to Hugging Face Jobs. This allows CI/CD pipelines to leverage specialized GPU compute resources on-demand, significantly reducing test suite latency.
+  - **(2026)** [10 Years of KubeVirt: Maintainer Retrospective and CNCF Graduation Era](https://kubevirt.io//2026/10-Years-of-KubeVirt.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Decade retrospective with KubeVirt maintainers detailing the project's evolution to CNCF Graduation, DRA hardware orchestration, confidential VMs, and ecosystem integrations.
+  - **(2026)** [CI in 2027: Why the future of coding needs instant back-pressure](https://www.chainguard.dev/unchained/ci-in-2027-why-the-future-of-coding-needs-instant-back-pressure) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Chainguard CTO Matt Moore explains why asynchronous PR-based CI queues fail AI coding agents and outlines a microVM-backed architecture for instant, isolated machine-speed feedback.
+  - **(2026)** [Dogfooding Checks and Workspaces: Hard lessons from 3,000 repos](https://www.chainguard.dev/unchained/dogfooding-checks-and-workspaces-hard-lessons-from-3-000-repos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production architecture lessons from migrating 3,000 container repositories off GitHub Actions onto microVM-isolated Workspaces with gVisor egress MITM and cryptographic test attestations.
+  - **(2026)** [GitHub Actions down? No problem. Green with Chainguard Checks.](https://www.chainguard.dev/unchained/github-actions-down-no-problem-green-with-chainguard-checks) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Case study detailing Chainguard's migration of its busiest repository (~2,000 merges/day) from GitHub Actions to Chainguard Checks for isolated microVM builds and faster PR turnaround.
+  - **(2026)** [Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine](https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Announces open-source NVIDIA Kubernetes Engine (NVKE) and NVIDIA Kubernetes Recipes (NVKR) for provisioning and operating multi-tenant managed Kubernetes on bare-metal GPU fleets.
+  - **(2026)** [This Shit is Hard: Shipping upstream releases at Factory scale](https://www.chainguard.dev/unchained/this-shit-is-hard-shipping-upstream-releases-at-factory-scale) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering deep-dive on automating upstream release discovery, rebuilds, and AI-assisted triage across 30,000+ packages and 200+ daily updates.
+  - **(2026)** [VSHN at TalosCon 2026: Why we started all over](https://www.vshn.ch/en/blog/vshn-at-taloscon-2026-why-we-started-all-over) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Architectural case study from TalosCon 2026 detailing why VSHN built a Talos Linux-based managed Kubernetes platform alongside OpenShift, plus takeaways on Talos 1.14, Talos Hypervisor, and TOPF.
 ## Cloud Native
 
 ### Container Orchestration
@@ -150,6 +157,9 @@ description: "Top CI/CD Kubernetes Plugins resources for 2026, AI-ranked: GitLab
 ## Kubernetes Job Scheduling
 
   - **(2026)** [How Netflix Simplified Batch Compute with Kueue](https://netflixtechblog.com/how-netflix-simplified-batch-compute-with-kueue-87860682629c?gi=b7df13ef57ad&source=rss----2615bd06b42e---4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for How Netflix Simplified Batch Compute with Kueue covering Kubernetes Job Scheduling in CI/CD Kubernetes Plugins (netflixtechblog.com).
+## Release Pipelines
+
+  - **(2026)** [Introducing Pulumi Delivery: your release pipeline as code](https://www.pulumi.com/blog/introducing-pulumi-delivery) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Public preview of Pulumi Delivery for authoring multi-stack promotion pipelines in TypeScript, Python, Go, C#, Java, YAML, or HCL with approval gates and AI risk review.
 
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Argo](./argo.md)

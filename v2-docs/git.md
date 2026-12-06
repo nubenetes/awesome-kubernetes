@@ -1058,5 +1058,5 @@ Assists developers from specification to implementation, verification, and code 
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [DevSecOps](./devsecops.md) | [FinOps](./finops.md)
+🔗 **See Also:** [DevSecOps](./devsecops.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

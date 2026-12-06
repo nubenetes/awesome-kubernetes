@@ -1280,5 +1280,5 @@ graph TD
 ---
 💡 **Explore Related:** [FAQ](./faq.md) | [Kubernetes](./kubernetes.md) | [Linux](./linux.md)
 
-🔗 **See Also:** [Kubernetes On Premise](./kubernetes-on-premise.md) | [Rancher](./rancher.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Kubernetes On Premise](./kubernetes-on-premise.md)
 

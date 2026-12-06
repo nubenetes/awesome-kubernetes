@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Pulumi - Modern Infrastructure as Code"
 dimension: "Hardened Infrastructure"
-resource_count: 19
-fresh_2025_2026_count: 4
+resource_count: 21
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/pulumi.md"
@@ -81,6 +81,10 @@ description: "Top Pulumi resources for 2026, AI-ranked: Pulumi, Pulumi VS Terraf
 #### Pulumi Registry (1)
 
   - **(2021)** [siliconangle.com: Pulumi’s new registry aims to ease sharing and reusing cloud infrastructure building blocks](https://siliconangle.com/2021/10/18/pulumis-new-registry-makes-easy-share-reuse-cloud-infrastructure-building-blocks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed insight into the launch of the Pulumi Registry, a public marketplace supporting modular package sharing and reusability of multi-cloud components across diverse language boundaries.
+## Security And Compliance
+
+  - **(2026)** [How FIPS led to leaner container images for everyone](https://www.pulumi.com/blog/fips-images-ga) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering deep-dive on shipping four generally available FIPS 140 container images for self-hosted Pulumi Cloud and runners by migrating to Go cryptographic modules and distroless bases.
+  - **(2026)** [Least privilege by default: what's new in Pulumi Cloud RBAC](https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Overhaul of Pulumi Cloud access control introducing restricted-by-default permission mode, dedicated service principals for automation, single-stack sharing, and three built-in roles.
 
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Crossplane](./crossplane.md)

@@ -645,5 +645,5 @@ description: "Top Linux resources for 2026, AI-ranked: termshark, neovim and mor
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

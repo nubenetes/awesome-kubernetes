@@ -10,13 +10,13 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21111,
-    "v2_total_resources": 16944,
-    "v2_verified_online": 12867,
-    "v2_fresh_2025_2026": 4056,
-    "v2_deep_ai_summaries": 11731,
+    "v1_total_inventory": 21786,
+    "v2_total_resources": 17619,
+    "v2_verified_online": 13542,
+    "v2_fresh_2025_2026": 4731,
+    "v2_deep_ai_summaries": 12406,
     "v2_cncf_projects": 64,
-    "v2_categories": 164
+    "v2_categories": 166
   },
   "dimensions": [
     "AI",
@@ -42,14 +42,14 @@
       "url": "https://nubenetes.com/ai-agents-mcp/",
       "v1_url": "https://nubenetes.com/v1/ai-agents-mcp/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-agents-mcp.md",
-      "resource_count": 488,
-      "fresh_2025_2026_count": 486,
+      "resource_count": 556,
+      "fresh_2025_2026_count": 554,
       "freshness": "active",
       "top_tags": [
+        "[EMERGING]",
         "[MCP]",
         "[ENTERPRISE-STABLE]",
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[LLM]",
         "[GPU]",
         "[CASE STUDY]",
@@ -140,13 +140,13 @@
       "url": "https://nubenetes.com/ai-eng-app-frameworks/",
       "v1_url": "https://nubenetes.com/v1/ai-eng-app-frameworks/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md",
-      "resource_count": 6,
-      "fresh_2025_2026_count": 6,
+      "resource_count": 8,
+      "fresh_2025_2026_count": 8,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
-        "[RAG]",
-        "[MCP]"
+        "[MCP]",
+        "[RAG]"
       ],
       "top_resources": [
         {
@@ -176,6 +176,19 @@
           "summary": "Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines."
         },
         {
+          "title": "LangGraph Runtime v1.2.25",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
+        },
+        {
           "title": "LlamaIndex Documentation",
           "url": "https://docs.llamaindex.ai",
           "year": "2026",
@@ -202,19 +215,6 @@
             "[MCP]"
           ],
           "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
-        },
-        {
-          "title": "PydanticAI Official Documentation",
-          "url": "https://ai.pydantic.dev",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing."
         }
       ]
     },
@@ -226,13 +226,14 @@
       "url": "https://nubenetes.com/ai-eng-core-stack/",
       "v1_url": "https://nubenetes.com/v1/ai-eng-core-stack/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-core-stack.md",
-      "resource_count": 7,
-      "fresh_2025_2026_count": 7,
+      "resource_count": 15,
+      "fresh_2025_2026_count": 15,
       "freshness": "active",
       "top_tags": [
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
         "[LLM]",
+        "[GPU]",
+        "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
         "[GUIDE]"
       ],
@@ -293,8 +294,8 @@
           "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
         },
         {
-          "title": "Pydantic Documentation and Validation Guide",
-          "url": "https://docs.pydantic.dev",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -302,9 +303,9 @@
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
-            "[LLM]"
+            "[GPU]"
           ],
-          "summary": "Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs."
+          "summary": "Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel."
         }
       ]
     },
@@ -316,18 +317,18 @@
       "url": "https://nubenetes.com/ai-eng-infra-cloud/",
       "v1_url": "https://nubenetes.com/v1/ai-eng-infra-cloud/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-infra-cloud.md",
-      "resource_count": 6,
-      "fresh_2025_2026_count": 6,
+      "resource_count": 54,
+      "fresh_2025_2026_count": 54,
       "freshness": "active",
       "top_tags": [
-        "[LLM]",
         "[EMERGING]",
         "[GPU]",
+        "[LLM]",
+        "[NEOCLOUD]",
         "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
+        "[DRP-RESILIENCE]",
         "[MLOPS]",
-        "[DRP-RESILIENCE]"
+        "[DE FACTO STANDARD]"
       ],
       "top_resources": [
         {
@@ -370,22 +371,21 @@
           "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM,..."
         },
         {
-          "title": "Docker GenAI and LLM Guides",
-          "url": "https://www.docker.com/solutions/docker-for-ai",
+          "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+          "url": "https://huggingface.co/blog/moe-expert-streaming",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
-            "[LLM]"
+            "[EMERGING]"
           ],
-          "summary": "Official Docker patterns for containerizing LLM stacks, local Model Runner workflows, and Compose agent templates."
+          "summary": "Streaming Mixture-of-Experts weights from SSD using a preallocated LRU slot pool in Hugging Face Transformers to run a 180B-parameter model on 32GB unified memory."
         },
         {
-          "title": "Kubernetes Gateway API Inference Extension",
-          "url": "https://gateway-api-inference-extension.sigs.k8s.io",
+          "title": "AI training and KV Cache inference on GKE with Managed Lustre",
+          "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -393,13 +393,13 @@
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
-            "[LLM]"
+            "[GPU]"
           ],
-          "summary": "Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter selection, and KV-cache load balancing."
+          "summary": "Kubernetes AI infrastructure deep dive on eliminating GPU/TPU I/O stalls using Google Cloud Managed Lustre CSI for burst checkpointing and shared KV-cache offloading."
         },
         {
-          "title": "LiteLLM Proxy Documentation",
-          "url": "https://docs.litellm.ai",
+          "title": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky? — Latent Space",
+          "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -409,7 +409,7 @@
             "[EMERGING]",
             "[LLM]"
           ],
-          "summary": "Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks."
+          "summary": "Technical analysis of Amazon Ergo-1.0 (1.1T/55B active MoE, 1M context), Hugging Face MXFP4/MXFP8 checkpoints, vLLM/SGLang recipes, and Bedrock Trainium3 inference."
         }
       ]
     },
@@ -421,15 +421,33 @@
       "url": "https://nubenetes.com/ai-eng-prod-evals/",
       "v1_url": "https://nubenetes.com/v1/ai-eng-prod-evals/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md",
-      "resource_count": 6,
-      "fresh_2025_2026_count": 6,
+      "resource_count": 32,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[LLM]",
+        "[CLOUD-AI]",
+        "[NEOCLOUD]",
+        "[GPU]",
+        "[MCP]",
         "[RAG]"
       ],
       "top_resources": [
+        {
+          "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
+          "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[EMERGING]"
+          ],
+          "summary": "Walkthrough of Microsoft Foundry Agent Optimizer for automated evaluation-driven tuning of agent instructions, tool descriptions, and model selection."
+        },
         {
           "title": "Anthropic: Demystifying Evals for AI Agents",
           "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
@@ -457,22 +475,21 @@
           "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform."
         },
         {
-          "title": "DeepEval Documentation",
-          "url": "https://docs.confident-ai.com",
+          "title": "Arize Phoenix v22.1.0",
+          "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
-            "[LLM]"
+            "[EMERGING]"
           ],
-          "summary": "Pytest-compatible evaluation framework for unit-testing RAG and agentic LLM outputs."
+          "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
         },
         {
-          "title": "OpenTelemetry GenAI Semantic Conventions",
-          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -480,23 +497,9 @@
           "cncf_status": null,
           "tags": [
             "[EMERGING]",
-            "[LLM]"
+            "[GPU]"
           ],
-          "summary": "Vendor-neutral telemetry standard for LLM spans, token metrics, and agent traces."
-        },
-        {
-          "title": "Promptfoo Official Documentation",
-          "url": "https://www.promptfoo.dev/docs/intro",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[LLM]"
-          ],
-          "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
+          "summary": "NVIDIA's open-source evaluation diagnostic toolkit pairing a fixed taxonomy judge with an agentic coding loop that generates reusable Python detectors to uncover root-cause model and benchmark failures."
         }
       ]
     },
@@ -508,8 +511,8 @@
       "url": "https://nubenetes.com/ai-engineering/",
       "v1_url": "https://nubenetes.com/v1/ai-engineering/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md",
-      "resource_count": 9,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 10,
+      "fresh_2025_2026_count": 10,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -594,18 +597,18 @@
       "url": "https://nubenetes.com/ai-rag-okf/",
       "v1_url": "https://nubenetes.com/v1/ai-rag-okf/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-rag-okf.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 30,
+      "resource_count": 63,
+      "fresh_2025_2026_count": 63,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
-        "[DE FACTO STANDARD]",
         "[RAG]",
-        "[LLM]",
+        "[DE FACTO STANDARD]",
         "[GRAPHRAG]",
+        "[LLM]",
+        "[MCP]",
         "[OKF]",
-        "[GPU]",
-        "[GUIDE]"
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -698,18 +701,18 @@
       "url": "https://nubenetes.com/ai/",
       "v1_url": "https://nubenetes.com/v1/ai/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 94,
-      "fresh_2025_2026_count": 52,
+      "resource_count": 126,
+      "fresh_2025_2026_count": 84,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[LLM]",
-        "[DE FACTO STANDARD]",
-        "[GUIDE]",
         "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
         "[GPU]",
-        "[DRP-RESILIENCE]"
+        "[GUIDE]",
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -995,14 +998,14 @@
       "url": "https://nubenetes.com/mlops/",
       "v1_url": "https://nubenetes.com/v1/mlops/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mlops.md",
-      "resource_count": 134,
-      "fresh_2025_2026_count": 62,
+      "resource_count": 147,
+      "fresh_2025_2026_count": 75,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
         "[MLOPS]",
-        "[COMMUNITY-TOOL]",
         "[GPU]",
+        "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LLM]",
@@ -1089,6 +1092,70 @@
             "[GUIDE]"
           ],
           "summary": "Free video audit ($0 / €0.00); Pro membership $30/mo (~€27.60/mo) or $25/mo billed $300/yr (~€276.00/yr) for graded Jupyter labs and certificates across 100+ short AI engineering courses."
+        }
+      ]
+    },
+    {
+      "slug": "Infrastructure as Code",
+      "title": "Infrastructure As Code",
+      "long_title": "Infrastructure as code",
+      "dimension": "Architectural Foundations",
+      "url": "https://nubenetes.com/Infrastructure as Code/",
+      "v1_url": "https://nubenetes.com/v1/Infrastructure as Code/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/Infrastructure as Code.md",
+      "resource_count": 1,
+      "fresh_2025_2026_count": 1,
+      "freshness": "active",
+      "top_tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "top_resources": [
+        {
+          "title": "Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance",
+          "url": "https://www.youtube.com/watch?v=qj9KBFSyJRk",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies...."
+        }
+      ]
+    },
+    {
+      "slug": "Security and Compliance",
+      "title": "Security And Compliance",
+      "long_title": "Security and compliance",
+      "dimension": "Architectural Foundations",
+      "url": "https://nubenetes.com/Security and Compliance/",
+      "v1_url": "https://nubenetes.com/v1/Security and Compliance/",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/Security and Compliance.md",
+      "resource_count": 1,
+      "fresh_2025_2026_count": 1,
+      "freshness": "active",
+      "top_tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "top_resources": [
+        {
+          "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
+          "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes..."
         }
       ]
     },
@@ -1276,17 +1343,17 @@
       "url": "https://nubenetes.com/cloud-arch-diagrams/",
       "v1_url": "https://nubenetes.com/v1/cloud-arch-diagrams/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-arch-diagrams.md",
-      "resource_count": 45,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 46,
+      "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[MCP]",
         "[DRP-RESILIENCE]",
-        "[GUIDE]",
-        "[MCP]"
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -1633,18 +1700,18 @@
       "url": "https://nubenetes.com/devops-tools/",
       "v1_url": "https://nubenetes.com/v1/devops-tools/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops-tools.md",
-      "resource_count": 36,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 37,
+      "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[LLM]"
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -2343,8 +2410,8 @@
       "url": "https://nubenetes.com/kubernetes/",
       "v1_url": "https://nubenetes.com/v1/kubernetes/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md",
-      "resource_count": 667,
-      "fresh_2025_2026_count": 94,
+      "resource_count": 668,
+      "fresh_2025_2026_count": 95,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2352,8 +2419,8 @@
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
-        "[DRP-RESILIENCE]",
         "[EMERGING]",
+        "[DRP-RESILIENCE]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -2861,8 +2928,8 @@
       "url": "https://nubenetes.com/prometheus/",
       "v1_url": "https://nubenetes.com/v1/prometheus/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md",
-      "resource_count": 138,
-      "fresh_2025_2026_count": 39,
+      "resource_count": 139,
+      "fresh_2025_2026_count": 40,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -3656,14 +3723,14 @@
       "url": "https://nubenetes.com/sre/",
       "v1_url": "https://nubenetes.com/v1/sre/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sre.md",
-      "resource_count": 56,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 59,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[SRE]",
         "[AI-INFRASTRUCTURE]",
         "[AIOPS]",
@@ -4021,13 +4088,27 @@
       "url": "https://nubenetes.com/crossplane/",
       "v1_url": "https://nubenetes.com/v1/crossplane/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/crossplane.md",
-      "resource_count": 10,
-      "fresh_2025_2026_count": 2,
+      "resource_count": 11,
+      "fresh_2025_2026_count": 3,
       "freshness": "active",
       "top_tags": [
-        "[COMMUNITY-TOOL]"
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
       ],
       "top_resources": [
+        {
+          "title": "Crossplane v2.4.4 Security and Patch Release",
+          "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.4",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies."
+        },
         {
           "title": "upbound/platform-ref-multi-k8s: Upbound's reference platform for multi-cloud' Kubernetes with Crossplane",
           "url": "https://github.com/upbound/platform-ref-multi-k8s",
@@ -4079,19 +4160,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Technical documentation and implementation reference for itnext.io: Why do developers find Kubernetes so hard? covering Introduction in Crossplane (itnext.io)."
-        },
-        {
-          "title": "crossplane.io",
-          "url": "https://www.crossplane.io",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "The official portal for Crossplane, a CNCF incubating framework that extends the Kubernetes API to manage external cloud infrastructure. By transforming Kubernetes clusters into universal control planes, Crossplane..."
         }
       ]
     },
@@ -4103,14 +4171,14 @@
       "url": "https://nubenetes.com/devsecops/",
       "v1_url": "https://nubenetes.com/v1/devsecops/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devsecops.md",
-      "resource_count": 330,
-      "fresh_2025_2026_count": 78,
+      "resource_count": 365,
+      "fresh_2025_2026_count": 113,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[EBPF]",
@@ -4301,17 +4369,17 @@
       "url": "https://nubenetes.com/kubernetes-security/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-security/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-security.md",
-      "resource_count": 201,
-      "fresh_2025_2026_count": 26,
+      "resource_count": 208,
+      "fresh_2025_2026_count": 33,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[LEGACY]",
-        "[ENTERPRISE-STABLE]",
-        "[EBPF]",
         "[EMERGING]",
+        "[LEGACY]",
+        "[EBPF]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -4559,15 +4627,42 @@
       "url": "https://nubenetes.com/pulumi/",
       "v1_url": "https://nubenetes.com/v1/pulumi/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/pulumi.md",
-      "resource_count": 19,
-      "fresh_2025_2026_count": 4,
+      "resource_count": 21,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[EMERGING]"
       ],
       "top_resources": [
+        {
+          "title": "How FIPS led to leaner container images for everyone",
+          "url": "https://www.pulumi.com/blog/fips-images-ga",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Engineering deep-dive on shipping four generally available FIPS 140 container images for self-hosted Pulumi Cloud and runners by migrating to Go cryptographic modules and distroless bases."
+        },
+        {
+          "title": "Least privilege by default: what's new in Pulumi Cloud RBAC",
+          "url": "https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Overhaul of Pulumi Cloud access control introducing restricted-by-default permission mode, dedicated service principals for automation, single-stack sharing, and three built-in roles."
+        },
         {
           "title": "pulumi/kube2pulumi",
           "url": "https://github.com/pulumi/kube2pulumi",
@@ -4607,32 +4702,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Technical documentation and architectural reference for pulumi.com: Running Containers on ECS Fargate in the Pulumi ecosystem (pulumi.com)."
-        },
-        {
-          "title": "Pulumi",
-          "url": "https://www.pulumi.com",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Pulumi is an industry-leading infrastructure-as-code platform enabling multi-cloud resource provisioning through standard programming languages. It provides rich testing utilities, compiler-driven schema safety, and..."
-        },
-        {
-          "title": "Pulumi VS Terraform",
-          "url": "https://www.pulumi.com/docs/iac/comparisons/terraform",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "A granular comparison detailing architectural differences between Pulumi's language-native, dynamic resource instantiation model and Terraform's static, declarative HCL configurations."
         }
       ]
     },
@@ -4644,8 +4713,8 @@
       "url": "https://nubenetes.com/securityascode/",
       "v1_url": "https://nubenetes.com/v1/securityascode/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md",
-      "resource_count": 63,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 64,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4734,8 +4803,8 @@
       "url": "https://nubenetes.com/terraform/",
       "v1_url": "https://nubenetes.com/v1/terraform/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md",
-      "resource_count": 433,
-      "fresh_2025_2026_count": 112,
+      "resource_count": 435,
+      "fresh_2025_2026_count": 114,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5043,8 +5112,8 @@
       "url": "https://nubenetes.com/aws-iac/",
       "v1_url": "https://nubenetes.com/v1/aws-iac/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-iac.md",
-      "resource_count": 20,
-      "fresh_2025_2026_count": 2,
+      "resource_count": 21,
+      "fresh_2025_2026_count": 3,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5067,6 +5136,19 @@
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Former2 is an industry-standard open-source browser utility that imports active AWS configurations and outputs valid CloudFormation, Terraform, or AWS CDK structures. Running client-side to protect credentials, it..."
+        },
+        {
+          "title": "Everything after code, as code",
+          "url": "https://www.pulumi.com/blog/everything-after-code-as-code",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Architectural synthesis by Joe Duffy introducing Pulumi Delivery and Pulumi Agents to unify post-merge release pipelines and production-to-PR agentic remediation under code."
         },
         {
           "title": "onecloudplease.com: Console Recorder for AWS",
@@ -5106,19 +5188,6 @@
             "[LEGACY]"
           ],
           "summary": "This AWS updates overview introduces native tooling that scans active AWS infrastructures and outputs valid CloudFormation templates or CDK setups. It simplifies bringing legacy, manually configured environments..."
-        },
-        {
-          "title": "AWS CloudFormation introduces Git management of stacks",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-cloudformation-git-management-stacks",
-          "year": "2023",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "AWS CloudFormation native Git integration allows deployment stacks to synchronize directly with repositories in GitHub, GitLab, and Bitbucket. This feature simplifies continuous delivery of infrastructure, reducing..."
         }
       ]
     },
@@ -5130,14 +5199,14 @@
       "url": "https://nubenetes.com/aws-networking/",
       "v1_url": "https://nubenetes.com/v1/aws-networking/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-networking.md",
-      "resource_count": 57,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 59,
+      "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[NETWORKING]",
-        "[EMERGING]",
         "[GPU]",
         "[LEGACY]",
         "[AI-INFRASTRUCTURE]",
@@ -5247,16 +5316,16 @@
       "url": "https://nubenetes.com/aws-newfeatures/",
       "v1_url": "https://nubenetes.com/v1/aws-newfeatures/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-newfeatures.md",
-      "resource_count": 133,
-      "fresh_2025_2026_count": 24,
+      "resource_count": 136,
+      "fresh_2025_2026_count": 27,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[EMERGING]",
-        "[DRP-RESILIENCE]",
         "[CLOUD-AI]",
+        "[DRP-RESILIENCE]",
         "[LLM]",
         "[AMAZON-BEDROCK]"
       ],
@@ -5336,8 +5405,8 @@
       "url": "https://nubenetes.com/aws-security/",
       "v1_url": "https://nubenetes.com/v1/aws-security/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-security.md",
-      "resource_count": 87,
-      "fresh_2025_2026_count": 17,
+      "resource_count": 89,
+      "fresh_2025_2026_count": 19,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5345,9 +5414,9 @@
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[CI-CD]",
+        "[CLOUD-AI]",
         "[DEVSECOPS]",
-        "[GUIDE]",
-        "[HYPERVISOR]"
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -5426,8 +5495,8 @@
       "url": "https://nubenetes.com/aws-serverless/",
       "v1_url": "https://nubenetes.com/v1/aws-serverless/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-serverless.md",
-      "resource_count": 47,
-      "fresh_2025_2026_count": 5,
+      "resource_count": 48,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5437,7 +5506,7 @@
         "[SERVERLESS]",
         "[CASE STUDY]",
         "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]"
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -5625,14 +5694,14 @@
       "url": "https://nubenetes.com/aws/",
       "v1_url": "https://nubenetes.com/v1/aws/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md",
-      "resource_count": 373,
-      "fresh_2025_2026_count": 149,
+      "resource_count": 396,
+      "fresh_2025_2026_count": 172,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]",
         "[GUIDE]",
         "[CLOUD-AI]",
@@ -5725,16 +5794,16 @@
       "url": "https://nubenetes.com/azure/",
       "v1_url": "https://nubenetes.com/v1/azure/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md",
-      "resource_count": 402,
-      "fresh_2025_2026_count": 122,
+      "resource_count": 414,
+      "fresh_2025_2026_count": 134,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
-        "[LEGACY]",
         "[EMERGING]",
+        "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[CLOUD-AI]"
       ],
@@ -5831,17 +5900,35 @@
       "url": "https://nubenetes.com/digitalocean/",
       "v1_url": "https://nubenetes.com/v1/digitalocean/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/digitalocean.md",
-      "resource_count": 11,
-      "fresh_2025_2026_count": 5,
+      "resource_count": 12,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[SOVEREIGN-EU]",
+        "[LLM]",
+        "[EMERGING]",
         "[GPU]",
         "[GUIDE]",
-        "[LLM]"
+        "[MCP]"
       ],
       "top_resources": [
+        {
+          "title": "Enterprise-ready Generative APIs: Control your costs, keep your data, pick your model",
+          "url": "https://www.scaleway.com/en/blog/enterprise-ready-generative-apis",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]",
+            "[MCP]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Scaleway's technical roadmap for agentic-scale LLM inference featuring KV-cache pricing, budget guardrails, MCP compatibility, and sub-200ms EU-sovereign serving."
+        },
         {
           "title": "Digital Ocean",
           "url": "https://www.digitalocean.com",
@@ -5896,19 +5983,6 @@
             "[LLM]"
           ],
           "summary": "A cutting-edge deployment guide illustrating execution profiles of the revolutionary DeepSeek R1 reasoning models inside newly provisioned high-performance DigitalOcean GPU Droplets. Addresses architectural..."
-        },
-        {
-          "title": "NGINXConfig",
-          "url": "https://www.digitalocean.com/community/tools/nginx",
-          "year": "2025",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "An interactive visual web config builder for constructing highly secure and performant NGINX configuration templates. Addresses reverse proxy configurations, SSL parameters, caching limits, and security headers."
         }
       ]
     },
@@ -5920,15 +5994,15 @@
       "url": "https://nubenetes.com/edge-computing/",
       "v1_url": "https://nubenetes.com/v1/edge-computing/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/edge-computing.md",
-      "resource_count": 15,
-      "fresh_2025_2026_count": 8,
+      "resource_count": 19,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[ENTERPRISE-STABLE]",
-        "[GPU]",
-        "[EDGE-AI]",
         "[EMERGING]",
+        "[GPU]",
+        "[ENTERPRISE-STABLE]",
+        "[EDGE-AI]",
         "[LLM]",
         "[TENSORRT]",
         "[AI-PLATFORM]"
@@ -6012,17 +6086,17 @@
           "summary": "Delivering robust, multi-turn AI agent capabilities to edge devices requires aggressive inference optimization to handle long-context conversational histories within strict power envelopes. NVIDIA TensorRT Edge-LLM..."
         },
         {
-          "title": "A revisit of remote Spectre attacks on Cloudflare Workers",
-          "url": "https://blog.cloudflare.com/revisiting-spectre-attacks-on-workers",
+          "title": "Choosing QuePaxa, an unusual consensus algorithm",
+          "url": "https://blog.cloudflare.com/choosing-quepaxa",
           "year": "2026",
-          "stars": 1,
+          "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]"
+            "[EMERGING]"
           ],
-          "summary": "Technical documentation and implementation reference for A revisit of remote Spectre attacks on Cloudflare Workers covering Edge Security in Edge Computing (blog.cloudflare.com)."
+          "summary": "Why Cloudflare Research selected the QuePaxa consensus algorithm over Raft or Paxos to power Meerkat, its experimental global control-plane service."
         }
       ]
     },
@@ -7395,8 +7469,8 @@
       "url": "https://nubenetes.com/eu-sovereign-cloud/",
       "v1_url": "https://nubenetes.com/v1/eu-sovereign-cloud/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-sovereign-cloud.md",
-      "resource_count": 15,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 17,
+      "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7460,17 +7534,18 @@
           "summary": "Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards."
         },
         {
-          "title": "EU Artificial Intelligence Act Regulatory Framework",
-          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "title": "Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions",
+          "url": "https://gaia-x.eu/data-transfer-agent-dta-the-open-source-software-component-enabling-the-implementation-of-the-harmonised-european-standard-en-18235-on-trusted-data-transactions-tdt",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
+            "[EMERGING]",
+            "[SOVEREIGN-EU]"
           ],
-          "summary": "Binding European regulatory framework defining risk tiers, model transparency, training-data governance, and sovereign auditability for foundation models and enterprise AI workloads."
+          "summary": "Gaia-X releases the Apache 2.0 Data Transfer Agent (DTA), a lightweight open-source data plane implementing the European EN 18235 Trusted Data Transactions standard."
         }
       ]
     },
@@ -7576,8 +7651,8 @@
       "url": "https://nubenetes.com/neoclouds-architecture-stack/",
       "v1_url": "https://nubenetes.com/v1/neoclouds-architecture-stack/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-architecture-stack.md",
-      "resource_count": 26,
-      "fresh_2025_2026_count": 26,
+      "resource_count": 25,
+      "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7776,8 +7851,8 @@
       "url": "https://nubenetes.com/neoclouds-iac-finops-sla/",
       "v1_url": "https://nubenetes.com/v1/neoclouds-iac-finops-sla/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-iac-finops-sla.md",
-      "resource_count": 18,
-      "fresh_2025_2026_count": 18,
+      "resource_count": 10,
+      "fresh_2025_2026_count": 10,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7785,9 +7860,8 @@
         "[NEOCLOUD]",
         "[SOVEREIGN-EU]",
         "[LLM]",
-        "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "top_resources": [
         {
@@ -7804,70 +7878,61 @@
           "summary": "The official repository for OpenCost, the CNCF sandbox standard defining vendor-neutral APIs for cloud-native cost allocation. Operates as an open-source real-time metrics exporter for Prometheus, serving as the..."
         },
         {
-          "title": "LiteLLM Open-Source AI Gateway and Failover Proxy",
-          "url": "https://github.com/BerriAI/litellm",
+          "title": "Gateway API Inference Extension (Kubernetes SIG Network)",
+          "url": "https://github.com/kubernetes-sigs/gateway-api-inference-extension",
           "year": "2026",
           "stars": 3,
-          "gh_stars": 64125,
+          "gh_stars": 808,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[LLM]",
+            "[NEOCLOUD]"
+          ],
+          "summary": "Upstream Kubernetes L7 AI Gateway standard routing OpenAI-compatible prompts across multi-provider Neocloud vLLM backends using KV-cache pressure and LoRA adapter locality."
+        },
+        {
+          "title": "DigitalOcean Official Terraform Provider (`digitalocean/digitalocean`)",
+          "url": "https://github.com/digitalocean/terraform-provider-digitalocean",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 569,
+          "gh_license": "MPL-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[GPU]"
+          ],
+          "summary": "Mature Terraform/OpenTofu provider automating DigitalOcean GPU Droplets (H100/H200/MI300X), DOKS Kubernetes GPU node pools, VPCs, and Spaces S3 storage."
+        },
+        {
+          "title": "NVIDIA DCGM User Guide (Proactive Health Checks)",
+          "url": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[EMERGING]",
-            "[LLM]",
-            "[NEOCLOUD]",
+            "[GPU]"
+          ],
+          "summary": "Official reference for automated active diagnostics, XID hardware failure policy alerts, and node cordon/drain triggers before silent GPU hangs corrupt training checkpoints."
+        },
+        {
+          "title": "Scaleway Official Terraform Provider",
+          "url": "https://github.com/scaleway/terraform-provider-scaleway",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 264,
+          "gh_license": "MPL-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Unified OpenAI-format proxy routing inference traffic seamlessly across Neocloud vLLM endpoints (Nebius, Scaleway, Together, Fireworks, Regolo) and hyperscalers with latency/cost fallbacks."
-        },
-        {
-          "title": "SGLang: High-Performance Structured LLM Serving",
-          "url": "https://github.com/sgl-project/sglang",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": 39182,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[GPU]",
-            "[LLM]",
-            "[NEOCLOUD]"
-          ],
-          "summary": "Fast open-source LLM runtime leveraging RadixAttention prefix caching to slash Neocloud GPU compute requirements on agentic and multi-turn RAG workloads."
-        },
-        {
-          "title": "SkyPilot: Cross-Neocloud Compute Broker",
-          "url": "https://github.com/skypilot-org/skypilot",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": 10903,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
-            "[GPU]",
-            "[NEOCLOUD]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Single YAML abstraction automatically hunting cheapest available GPUs across Nebius, Lambda, RunPod, Fluidstack, Civo, AWS, Azure, and GCP with automatic spot recovery."
-        },
-        {
-          "title": "NVIDIA DCGM Exporter for Prometheus",
-          "url": "https://github.com/NVIDIA/dcgm-exporter",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": 1945,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]",
-            "[NEOCLOUD]"
-          ],
-          "summary": "Essential Kubernetes DaemonSet exporting per-GPU SM occupancy, NVLink errors, XID fault codes, memory bandwidth, and power telemetry for goodput SLA enforcement."
+          "summary": "High-coverage IaC provider automating Scaleway Instances, Kapsule/Kosmos Kubernetes, Managed PostgreSQL/Redis, IAM/RBAC, Serverless Containers/Functions, and AI Endpoints."
         }
       ]
     },
@@ -8159,17 +8224,33 @@
       "url": "https://nubenetes.com/neoclouds/",
       "v1_url": "https://nubenetes.com/v1/neoclouds/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds.md",
-      "resource_count": 16,
-      "fresh_2025_2026_count": 16,
+      "resource_count": 24,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[GPU]",
         "[NEOCLOUD]",
         "[SOVEREIGN-EU]",
-        "[LLM]"
+        "[LLM]",
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
+        {
+          "title": "A Slurm on Kubernetes Implementation for HPC and Large Scale AI",
+          "url": "https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[GPU]",
+            "[NEOCLOUD]"
+          ],
+          "summary": "Architectural overview of SUNK, CoreWeave's implementation uniting Slurm batch scheduling with Kubernetes container orchestration on a single GPU fleet."
+        },
         {
           "title": "Baseten: High-Performance Model Inference Infrastructure",
           "url": "https://www.baseten.co",
@@ -8216,34 +8297,20 @@
           "summary": "Pioneer US Neocloud engineered around non-blocking InfiniBand fabrics, Kubernetes-native GPU scheduling (CKS), Slurm on Kubernetes (SUNK), and multi-thousand-GPU NVIDIA Blackwell pods."
         },
         {
-          "title": "CoreWeave: Specialized GPU Hyperscaler",
-          "url": "https://coreweave.com",
+          "title": "CoreWeave Database: Managed PostgreSQL Where Your AI Runs",
+          "url": "https://wf.coreweave.com/blog/coreweave-database-is-here-managed-postgresql-where-your-ai-runs",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
+            "[DRP-RESILIENCE]",
             "[EMERGING]",
             "[GPU]",
             "[NEOCLOUD]"
           ],
-          "summary": "Flagship North American NVIDIA Exemplar Cloud Partner operating bare-metal Kubernetes, SUNK (Slurm on Kubernetes), and InfiniBand NDR/X800 GPU fabrics across the US, UK, and Europe."
-        },
-        {
-          "title": "Crusoe Cloud: Clean-Energy AI Infrastructure",
-          "url": "https://crusoe.ai",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]",
-            "[NEOCLOUD]"
-          ],
-          "summary": "Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland."
+          "summary": "GA release of CoreWeave Database, a CloudNativePG-based managed PostgreSQL service running on CPU nodes inside CKS clusters alongside GPU workloads."
         }
       ]
     },
@@ -8350,8 +8417,8 @@
       "url": "https://nubenetes.com/cloudflare/",
       "v1_url": "https://nubenetes.com/v1/cloudflare/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloudflare.md",
-      "resource_count": 33,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 34,
+      "fresh_2025_2026_count": 33,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8558,8 +8625,8 @@
       "url": "https://nubenetes.com/kubernetes-networking/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-networking/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md",
-      "resource_count": 140,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 145,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8567,9 +8634,9 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[EBPF]",
+        "[EMERGING]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]",
-        "[LEGACY]"
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -8733,16 +8800,16 @@
       "url": "https://nubenetes.com/servicemesh/",
       "v1_url": "https://nubenetes.com/v1/servicemesh/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/servicemesh.md",
-      "resource_count": 68,
-      "fresh_2025_2026_count": 10,
+      "resource_count": 69,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EBPF]",
         "[EMERGING]",
+        "[EBPF]",
         "[GUIDE]"
       ],
       "top_resources": [
@@ -8996,8 +9063,8 @@
       "url": "https://nubenetes.com/docker/",
       "v1_url": "https://nubenetes.com/v1/docker/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md",
-      "resource_count": 179,
-      "fresh_2025_2026_count": 53,
+      "resource_count": 180,
+      "fresh_2025_2026_count": 54,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9267,14 +9334,14 @@
       "url": "https://nubenetes.com/kubernetes-autoscaling/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-autoscaling/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-autoscaling.md",
-      "resource_count": 65,
-      "fresh_2025_2026_count": 7,
+      "resource_count": 67,
+      "fresh_2025_2026_count": 9,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[AUTOSCALING]",
         "[EMERGING]",
+        "[AUTOSCALING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -9634,8 +9701,8 @@
       "url": "https://nubenetes.com/kubernetes-client-libraries/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-client-libraries/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-client-libraries.md",
-      "resource_count": 35,
-      "fresh_2025_2026_count": 11,
+      "resource_count": 36,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9723,18 +9790,18 @@
       "url": "https://nubenetes.com/kubernetes-monitoring/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-monitoring/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-monitoring.md",
-      "resource_count": 73,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 78,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[EBPF]",
-        "[EMERGING]",
-        "[METRICS]",
-        "[AUTOSCALING]"
+        "[GPU]",
+        "[METRICS]"
       ],
       "top_resources": [
         {
@@ -9812,8 +9879,8 @@
       "url": "https://nubenetes.com/kubernetes-on-premise/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-on-premise/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md",
-      "resource_count": 74,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 75,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -9903,15 +9970,15 @@
       "url": "https://nubenetes.com/kubernetes-operators-controllers/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-operators-controllers/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md",
-      "resource_count": 132,
-      "fresh_2025_2026_count": 62,
+      "resource_count": 138,
+      "fresh_2025_2026_count": 68,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[EMERGING]",
-        "[LEGACY]",
         "[GPU]",
+        "[LEGACY]",
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
         "[DRP-RESILIENCE]"
@@ -9992,15 +10059,15 @@
       "url": "https://nubenetes.com/kubernetes-releases/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-releases/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-releases.md",
-      "resource_count": 69,
-      "fresh_2025_2026_count": 12,
+      "resource_count": 71,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[LEGACY]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[KUBERNETES]",
         "[GPU]",
         "[ARCHITECTURE]"
@@ -10444,8 +10511,8 @@
       "url": "https://nubenetes.com/ocp4/",
       "v1_url": "https://nubenetes.com/v1/ocp4/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ocp4.md",
-      "resource_count": 193,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 194,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10533,17 +10600,17 @@
       "url": "https://nubenetes.com/ocp5/",
       "v1_url": "https://nubenetes.com/v1/ocp5/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ocp5.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 30,
+      "resource_count": 26,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
-        "[MCP]",
         "[DE FACTO STANDARD]",
-        "[HYPERVISOR]",
         "[LEGACY]",
         "[CLOUD-AI]",
         "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[MCP]",
         "[SOVEREIGN-EU]"
       ],
       "top_resources": [
@@ -10578,34 +10645,6 @@
           "summary": "KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition..."
         },
         {
-          "title": "GitHub: containers/kubernetes-mcp-server",
-          "url": "https://github.com/containers/kubernetes-mcp-server",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": 2272,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[HYPERVISOR]",
-            "[MCP]"
-          ],
-          "summary": "High-velocity Model Context Protocol (MCP) server for Kubernetes and Red Hat OpenShift, allowing AI agents and coding assistants to securely inspect pods, logs, KubeVirt VMs, and cluster APIs."
-        },
-        {
-          "title": "GitHub: perses/perses",
-          "url": "https://github.com/perses/perses",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": 2550,
-          "gh_license": "Apache-2.0",
-          "cncf_status": "sandbox",
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "CNCF Sandbox open-source dashboarding and visualization engine integrated natively into OpenShift 5 for declarative GitOps-friendly metrics dashboards and AI-generated incident views."
-        },
-        {
           "title": "Announcing Red Hat OpenShift 5",
           "url": "https://www.redhat.com/en/blog/announcing-red-hat-openshift-5",
           "year": "2026",
@@ -10617,6 +10656,32 @@
             "[EMERGING]"
           ],
           "summary": "Official Red Hat engineering launch blog detailing the core architectural pillars of OCP 5.0, including Kubernetes 1.36, agentic Lightspeed workflows, OLM v1, RHCOS 10, and streamlined upgrades from OCP 4.22."
+        },
+        {
+          "title": "Guide to Observability in Red Hat OpenShift 5",
+          "url": "https://www.redhat.com/en/blog/guide-observability-red-hat-openshift-5",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Official technical guide to OpenShift 5 observability covering OpenTelemetry pipelines, Cluster Observability Operator, Perses native dashboards, and Lightspeed-assisted alert correlation."
+        },
+        {
+          "title": "How Red Hat OpenShift 5 Transforms ROSA Operations on AWS",
+          "url": "https://www.redhat.com/en/blog/how-red-hat-openshift-5-transforms-red-hat-openshift-service-aws-operations",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Architectural breakdown of Red Hat OpenShift Service on AWS (ROSA) on OCP 5 with Hosted Control Planes (HCP) as the default cloud topology for faster provisioning and reduced control-plane cost."
         }
       ]
     },
@@ -11078,8 +11143,8 @@
       "url": "https://nubenetes.com/message-queue/",
       "v1_url": "https://nubenetes.com/v1/message-queue/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/message-queue.md",
-      "resource_count": 225,
-      "fresh_2025_2026_count": 31,
+      "resource_count": 226,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11346,14 +11411,15 @@
       "url": "https://nubenetes.com/argo/",
       "v1_url": "https://nubenetes.com/v1/argo/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/argo.md",
-      "resource_count": 61,
-      "fresh_2025_2026_count": 7,
+      "resource_count": 62,
+      "fresh_2025_2026_count": 8,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -11432,13 +11498,13 @@
       "url": "https://nubenetes.com/cicd-kubernetes-plugins/",
       "v1_url": "https://nubenetes.com/v1/cicd-kubernetes-plugins/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cicd-kubernetes-plugins.md",
-      "resource_count": 25,
-      "fresh_2025_2026_count": 19,
+      "resource_count": 33,
+      "fresh_2025_2026_count": 27,
       "freshness": "active",
       "top_tags": [
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GPU]",
         "[KUBERNETES]",
         "[MLOPS]",
@@ -12062,8 +12128,8 @@
       "url": "https://nubenetes.com/openshift-pipelines/",
       "v1_url": "https://nubenetes.com/v1/openshift-pipelines/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/openshift-pipelines.md",
-      "resource_count": 41,
-      "fresh_2025_2026_count": 8,
+      "resource_count": 45,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12071,8 +12137,9 @@
         "[LEGACY]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]"
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -12567,8 +12634,8 @@
       "url": "https://nubenetes.com/api/",
       "v1_url": "https://nubenetes.com/v1/api/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md",
-      "resource_count": 115,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 116,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12576,8 +12643,8 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
-        "[CASE STUDY]",
         "[EMERGING]",
+        "[CASE STUDY]",
         "[API-DESIGN]"
       ],
       "top_resources": [
@@ -12742,8 +12809,8 @@
       "url": "https://nubenetes.com/dotnet/",
       "v1_url": "https://nubenetes.com/v1/dotnet/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/dotnet.md",
-      "resource_count": 25,
-      "fresh_2025_2026_count": 5,
+      "resource_count": 26,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12751,6 +12818,7 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
+        "[EMERGING]",
         "[LLM]"
       ],
       "top_resources": [
@@ -13141,8 +13209,8 @@
       "url": "https://nubenetes.com/java_frameworks/",
       "v1_url": "https://nubenetes.com/v1/java_frameworks/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md",
-      "resource_count": 168,
-      "fresh_2025_2026_count": 24,
+      "resource_count": 169,
+      "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13327,8 +13395,8 @@
       "url": "https://nubenetes.com/linux-dev-env/",
       "v1_url": "https://nubenetes.com/v1/linux-dev-env/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/linux-dev-env.md",
-      "resource_count": 18,
-      "fresh_2025_2026_count": 5,
+      "resource_count": 19,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13380,6 +13448,19 @@
           "summary": "An in-depth look at how Meta modernized its ad-serving infrastructure by integrating an open-source, extensible Linux kernel scheduler."
         },
         {
+          "title": "Red Hat Satellite 6.20 limited availability is here for accepted program participants",
+          "url": "https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]"
+          ],
+          "summary": "Introduces the Limited Availability release of Red Hat Satellite 6.20 featuring Podman Quadlet containerization on RHEL 10 and ML-DSA post-quantum cryptography supply chain support."
+        },
+        {
           "title": "itnext.io: WSL2 Tips: Limit CPU/Memory When using Docker",
           "url": "https://itnext.io/wsl2-tips-limit-cpu-memory-when-using-docker-c022535faf6f?gi=02b235b13c45",
           "year": "N/A",
@@ -13391,19 +13472,6 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "Technical documentation and architectural reference for itnext.io: WSL2 Tips: Limit CPU/Memory When using Docker in the Linux Dev Env ecosystem (itnext.io)."
-        },
-        {
-          "title": "9elements.com: Developing on Windows with WSL2",
-          "url": "https://9elements.com/blog/developing-on-windows-with-wsl2",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "A developer-focused guide optimizing local Windows workflows with WSL2. Provides performance instructions on using WSL2 backends alongside Docker Desktop, configuring VS Code remote-containers, and mitigating..."
         }
       ]
     },
@@ -13677,8 +13745,8 @@
       "url": "https://nubenetes.com/python/",
       "v1_url": "https://nubenetes.com/v1/python/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/python.md",
-      "resource_count": 249,
-      "fresh_2025_2026_count": 28,
+      "resource_count": 250,
+      "fresh_2025_2026_count": 29,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13687,8 +13755,8 @@
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[LLM]",
-        "[EMERGING]"
+        "[EMERGING]",
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -14179,14 +14247,14 @@
       "url": "https://nubenetes.com/finops/",
       "v1_url": "https://nubenetes.com/v1/finops/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/finops.md",
-      "resource_count": 63,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 71,
+      "fresh_2025_2026_count": 31,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
         "[GPU]",
         "[FINOPS]",
         "[DRP-RESILIENCE]",

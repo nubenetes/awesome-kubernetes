@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Securing Rare and Inactive Usernames on X"
 dimension: "Architectural Foundations"
-resource_count: 19
-fresh_2025_2026_count: 19
+resource_count: 20
+fresh_2025_2026_count: 20
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/uncategorized.md"
@@ -27,6 +27,7 @@ description: "Curated, AI-ranked Uncategorized resources for the 2026 Cloud Nati
   - **(2026)** [**Expanding AI Storage Access with NVIDIA cuObject and the NVIDIA SCADA Server SDK**](https://developer.nvidia.com/blog/expanding-ai-storage-access-with-nvidia-cuobject-and-the-nvidia-scada-server-sdk) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU-IO]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[OBJECT-STORAGE]</span> <span class='md-tag md-tag--primary'>[PERFORMANCE-OPTIMIZATION]</span> <span class='md-tag md-tag--primary'>[STORAGE]</span> — AI workloads demand fast and secure access to high-capacity file and object storage to prevent I/O bottlenecks during model training and inference. The NVIDIA cuObject library and SCADA Server SDK provide a scalable architectural solution for AI infrastructure engineers and cloud providers to integrate high-performance storage systems. This accelerates data movement directly to GPUs, ensuring that compute resources are fully saturated and system-wide throughput is maximized.
 ## Best Practices
 
+  - **(2026)** [What's new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Canonical weekly engineering changelog detailing new capabilities across Google Cloud AI, managed MCP servers, Dataflow, GKE, and cloud security.
   - **(2026)** [DevFest 2026: Google Developer Events](https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for DevFest 2026: Google Developer Events covering Best Practices in Uncategorized (blog.google).
   - **(2026)** [Don't stop early: Case-folding source code at memory speed](https://github.blog/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Don't stop early: Case-folding source code at memory speed covering Best Practices in Uncategorized (github.blog).
   - **(2026)** [From pledge to practice: Building a more inclusive open source ecosystem](https://github.blog/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for From pledge to practice: Building a more inclusive open source ecosystem covering Best Practices in Uncategorized (github.blog).

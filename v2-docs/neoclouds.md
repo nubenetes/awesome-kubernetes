@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Neoclouds Overview, Sovereign Overlap and Global GPU AI Clouds"
 dimension: "Neoclouds & GPU AI Clouds"
-resource_count: 16
-fresh_2025_2026_count: 16
+resource_count: 24
+fresh_2025_2026_count: 24
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds.md"
@@ -213,6 +213,11 @@ flowchart LR
 | **Bursty Agents, Batch Embeddings, or Frontier API Prototyping** | Keep [**AWS Bedrock**](https://aws.amazon.com/bedrock) / [**Azure AI Foundry**](https://azure.microsoft.com/en-us/products/ai-foundry) / [**Google Vertex AI**](https://cloud.google.com/vertex-ai) or serverless APIs ([**Together AI**](https://www.together.ai) / [**Fireworks**](https://fireworks.ai) / [**Baseten**](https://www.baseten.co) / [**Modal**](https://modal.com) / [**Scaleway Endpoints**](https://www.scaleway.com/en/generative-apis)) | Zero operational SRE burden for idle periods; pay strictly per active million tokens rather than idle 24x7 bare-metal GPU leases. | Never lock a startup with irregular traffic into a **12-month bare-metal reservation** before validating steady utilization above 55%. |
 
 
+## AI Data Center Reference Architectures
+
+  - **(2026)** [A Slurm on Kubernetes Implementation for HPC and Large Scale AI](https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Architectural overview of SUNK, CoreWeave's implementation uniting Slurm batch scheduling with Kubernetes container orchestration on a single GPU fleet.
+  - **(2026)** [Siemens, NVIDIA y STULZ presentan un diseño de referencia de 100 MW](https://www.datacentermarket.es/datacenter-infrastructure/siemens-nvidia-y-stulz-presentan-un-diseno-de-referencia-de-100-mw) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Arquitectura de referencia conjunta de 100 MW para centros de datos de IA a hiperescala en mercados IEC, integrando infraestructura eléctrica prefabricada y automatización de Siemens (EN 50600, EPMS, IDCMS), refrigeración líquida y por aire de STULZ y computación acelerada NVIDIA GB300/GB200 NVL72.
+  - **(2026)** [What are Civo's 40 UK edge data centres?](https://www.civo.com/blog/civo-40-uk-edge-data-centers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Architectural breakdown of Civo's 1 GW distributed network of 40 liquid-cooled UK edge AI data centers built for NVIDIA Vera Rubin inference workloads.
 ## European Neoclouds and Country AI Factories
 
 ### Netherlands Benelux And France Neoclouds
@@ -232,14 +237,23 @@ flowchart LR
 ## Global Neocloud Reference Leaders And Benchmarks
 
   - **(2026)** [ClusterMAX: GPU Cloud Rating and Cluster Benchmarks](https://www.clustermax.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Independent engineering scorecard evaluating global Neoclouds and hyperscalers on NCCL multi-node fabric efficiency, Slurm and Kubernetes readiness, lifecycle automation, and effective goodput SLA.
+  - **(2026)** [CoreWeave Mission Control: CoreWeave's AI Operating Standard](https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Fleet-scale AI cluster observability and reliability platform featuring Telemetry Relay, GPU Straggler Detection, and an AI remediation agent.
+  - **(2026)** [CoreWeave's Multi-Rack NVIDIA Vera Rubin MLPerf Training v6.1 Results](https://wf.coreweave.com/blog/coreweave-becomes-the-first-cloud-provider-to-deliver-multi-rack-nvidia-vera-rubin-results-in-mlperf-r-training-v6-1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — First cloud provider Closed-division MLPerf Training v6.1 submission on multi-rack NVIDIA Vera Rubin NVL72 clusters up to 256 GPUs.
   - **(2026)** [CoreWeave: Specialized GPU Hyperscaler](https://coreweave.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Flagship North American NVIDIA Exemplar Cloud Partner operating bare-metal Kubernetes, SUNK (Slurm on Kubernetes), and InfiniBand NDR/X800 GPU fabrics across the US, UK, and Europe.
   - **(2026)** [Epoch AI: Compute Trends and AI Factory Economics](https://epoch.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Research institute tracking frontier training cluster scaling, power envelopes, accelerator FLOP/watt ratios, and capital efficiency across global AI data centers.
   - **(2026)** [MLCommons: MLPerf Training and Inference Benchmarks](https://mlcommons.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Open engineering consortium publishing audited distributed training and LLM inference benchmarks across specialized AI clouds and hyperscalers.
   - **(2026)** [NVIDIA Cloud Partners (NCP) Ecosystem](https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/partners) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Official NVIDIA directory and reference program for specialized GPU cloud providers building validated HGX/DGX H100, H200, Blackwell B200, and GB200 NVL72 AI clusters worldwide.
+  - **(2026)** [Radical AI: 2.7M Atoms for Materials Discovery on CoreWeave](https://wf.coreweave.com/blog/how-radical-ai-simulated-2-7-million-atoms-on-coreweave) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Technical case study on scaling MLIP atomistic simulations to 2.7 million atoms across bare-metal NVIDIA Blackwell GPUs orchestrated by CoreWeave Kubernetes Service (CKS).
 ## Multi-cloud GPU Orchestration And Portability Reference
 
   - **(2026)** [Nebius AI Cloud Documentation and CLI](https://docs.nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Reference documentation for Nebius Managed Kubernetes (MK8s), Slurm GPU clusters, InfiniBand fabrics, Shared Filesystem, and Terraform automation.
   - **(2026)** [SkyPilot: Multi-Cloud and Neocloud AI Job Broker](https://skypilot.readthedocs.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers.
+## Neocloud AI Security And Confidential Computing
+
+  - **(2026)** [CoreWeave Zero Trust AI Framework](https://wf.coreweave.com/blog/coreweave-zero-trust-ai-framework-your-model-your-data-your-trust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Six-layer customer-controlled security architecture for sensitive and agentic AI workloads featuring RKE, SAM, attestation, and Confidential Computing.
+## Neocloud Managed Databases And Data Services
+
+  - **(2026)** [CoreWeave Database: Managed PostgreSQL Where Your AI Runs](https://wf.coreweave.com/blog/coreweave-database-is-here-managed-postgresql-where-your-ai-runs) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — GA release of CoreWeave Database, a CloudNativePG-based managed PostgreSQL service running on CPU nodes inside CKS clusters alongside GPU workloads.
 ## North America Neoclouds US and Canada
 
 ### Large-scale Bare-metal Training Neoclouds
@@ -257,5 +271,5 @@ flowchart LR
 ---
 💡 **Explore Related:** [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [North America Neoclouds (US & Canada)](./neoclouds-north-america.md) | [Asia-Pacific Neoclouds & AI Clouds](./neoclouds-apac.md)
 
-🔗 **See Also:** [Hypervisors, IaaS, K8s & Sovereign AI](./eu-cloud-workloads-stack.md) | [MLOps](./mlops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

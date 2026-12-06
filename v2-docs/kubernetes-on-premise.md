@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "On-Premise Production Kubernetes Cluster Installers"
 dimension: "The Container Stack"
-resource_count: 74
-fresh_2025_2026_count: 23
+resource_count: 75
+fresh_2025_2026_count: 24
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md"
@@ -181,6 +181,9 @@ description: "Top Kubernetes On Premise resources for 2026, AI-ranked: **Kubespr
 #### Enterprise (1)
 
   - **(2026)** [Openshift Container Platform](https://nubenetes.com/openshift) <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Red Hat OpenShift is a premier enterprise-grade hybrid cloud Kubernetes application platform. It adds out-of-the-box developer tooling, integrated security standards, cluster virtualization, internal registry configurations, and Operator-based life cycle management directly over raw Kubernetes.
+## Kubevirt And Bare Metal
+
+  - **(2026)** [Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC](https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Production case study detailing an in-place migration of 2,500 test VMs across 300 physical hosts from VMware vSphere to KubeVirt, Metal3, Forklift, and KubeVirtBMC.
 ## Networking
 
 ### CNI Plugins
@@ -316,5 +319,5 @@ description: "Top Kubernetes On Premise resources for 2026, AI-ranked: **Kubespr
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

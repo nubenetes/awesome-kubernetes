@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS New Features"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 133
-fresh_2025_2026_count: 24
+resource_count: 136
+fresh_2025_2026_count: 27
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-newfeatures.md"
@@ -408,6 +408,11 @@ description: "Curated, AI-ranked AWS New Features resources for the 2026 Cloud N
 #### RDS High Availability
 
   - **(2022)** [==infoq.com: Amazon RDS Introduces Readable Standby Instances in Multi-AZ Deployments==](https://www.infoq.com/news/2022/01/aws-rds-readable-standby) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Introduces Multi-AZ deployments with two readable standby instances, allowing read queries to be offloaded from the primary instance while offering sub-35 second automatic failovers. Architecturally, this maximizes utilization of standby infrastructure while scaling database read throughput significantly. It is highly beneficial for transaction-heavy workloads with strong analytics or reporting requirements.
+## General Announcements (1)
+
+  - **(2026)** [AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Covers Amazon Bedrock AgentCore Runtime V2 microVM snapshots, S3 Tables Hive-to-Iceberg migration, DynamoDB bulk put items from S3, AgentCore Web Answer, and Lambda Kafka queue mode.
+  - **(2026)** [AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Highlights AWS Nitro Sandboxes for hardware-isolated EKS pods/ECS tasks, AWS Emulator GA, AgentCore Runtime V2 becoming default, Claude Fable 5.2 on Bedrock, and Cognito token exchange.
+  - **(2026)** [AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as Agent Tools, and More (November 2, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Weekly AWS engineering roundup covering general availability of OpenAI GPT-6.1 Terra on Amazon Bedrock, AWS Step Functions exposed as MCP tools via Bedrock AgentCore Gateway, and post-quantum cryptography launches.
 ## Infrastructure As Code
 
 ### Cloudformation

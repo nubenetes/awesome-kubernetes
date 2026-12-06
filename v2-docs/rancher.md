@@ -295,5 +295,5 @@ description: "Top Rancher resources for 2026, AI-ranked: **k3s**, **k3d** and mo
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [Introduction](./introduction.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
 

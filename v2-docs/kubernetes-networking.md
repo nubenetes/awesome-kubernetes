@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Networking"
 dimension: "Networking & Service Mesh"
-resource_count: 140
-fresh_2025_2026_count: 21
+resource_count: 145
+fresh_2025_2026_count: 26
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md"
@@ -18,12 +18,16 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Networking in the context of Networking & Service Mesh.
 
+## BGP Routing
+
+  - **(2026)** [BGP cloud connector for Microsoft Azure Red Hat OpenShift now available](https://www.redhat.com/en/blog/bgp-cloud-connector-microsoft-azure-red-hat-openshift-now-available) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical guide to the BGP cloud connector on ARO 4.22+, enabling direct non-NAT Layer 3 IP routing for OpenShift Virtualization guest VMs via Azure Route Server.
 ## CNI Container Networking Interface
 
   - [itnext.io: Benchmark results of Kubernetes network plugins (CNI) over 10Gbit/s network (Updated: August 2020)](https://itnext.io/benchmark-results-of-kubernetes-network-plugins-cni-over-10gbit-s-network-updated-august-2020-6e1b757b9e49?gi=e00deab3da53) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Benchmark results of Kubernetes network plugins (CNI) over 10Gbit/s network (Updated: August 2020) covering CNI Container Networking Interface in Kubernetes Networking (itnext.io).
   - [dzone: How to Understand and Set Up Kubernetes Networking 🌟](https://dzone.com/articles/how-to-understand-and-setup-kubernetes-networking)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: How to Understand and Set Up Kubernetes Networking 🌟 covering CNI Container Networking Interface in Kubernetes Networking (dzone.com).
 ## Cilium
 
+  - **(2026)** [Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs](https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pre-release milestone for Cilium 1.21 enabling Kubernetes ClusterNetworkPolicy by default, adding AWS ENA Express IPAM support, and introducing alpha Network QoS APIs.
   - [itnext.io: Installing Cilium on Kubernetes in a fast and efficient way](https://itnext.io/installing-cilium-on-kubernetes-in-a-fast-and-efficient-way-dbcb79ce9699?gi=476b895748fa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Technical documentation and implementation reference for itnext.io: Installing Cilium on Kubernetes in a fast and efficient way covering Cilium in Kubernetes Networking (itnext.io).
 ## Cloud Infrastructure
 
@@ -73,7 +77,7 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
   - **(2021)** [dev.to: Tune up your Kubernetes Application Performance with a small DNS Configuration](https://dev.to/imjoseangel/tune-up-your-kubernetes-application-performance-with-a-small-dns-configuration-1o46) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Exposes performance flaws caused by default ndots:5 configurations triggering excess upstream DNS requests. Explains how to optimize custom search configurations inside pods to speed up microservice resolutions.
 #### Deep Dive
 
-##### BGP Routing
+##### BGP Routing (1)
 
   - **(2020)** [**dustinspecker.com: Kubernetes Networking from Scratch: Using BGP and BIRD to Advertise Pod Routes**](https://dustinspecker.com/posts/kubernetes-networking-from-scratch-bgp-bird-advertise-pod-routes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A hands-on, granular guide demonstrating how to build a fully functioning Kubernetes routing topology from scratch using BGP and BIRD. Explains how underlying CNIs interface with actual routing tables to advertise dynamic pod endpoints to outer networks.
 ##### Packet Flow
@@ -194,6 +198,9 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 ## K8gb
 
   - [blog.abaganon.com: Why you probably won’t use K8gb.io](https://blog.abaganon.com/going-global-with-kubernetes-490cf51e2bf8?gi=6e8b91addc94) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.abaganon.com: Why you probably won’t use K8gb.io covering k8gb in Kubernetes Networking (blog.abaganon.com).
+## Kube-proxy (1)
+
+  - **(2026)** [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Kubernetes SIG Network details the deprecation of the kube-proxy IPVS backend in 1.35, scheduled removal in 1.40, and migration guidance toward nftables or iptables.
 ## Kubernetes (1)
 
 ### Networking (1)
@@ -207,6 +214,9 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 ## Kubernetes Ingress Specification
 
   - [==itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic)==](https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=a262fce62ee7) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic) covering Kubernetes Ingress Specification in Kubernetes Networking (itnext.io).
+## Kubernetes Network Monitoring
+
+  - **(2026)** [Bridge app-to-network diagnostics with Network Services Monitoring](https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Google Cloud previews Network Services Monitoring for GKE ambient networking, unifying agentless L4 OpenTelemetry metrics, App Hub dependency maps, and VPC Flow Logs.
 ## Kubernetes Network Policy
 
   - [blog.devgenius.io: Simplify Kubernetes Network Policy Generation](https://blog.devgenius.io/kubernetes-namespace-wide-network-policy-1126fafdf221?gi=dbaacf6baf72) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Simplify Kubernetes Network Policy Generation covering Kubernetes Network Policy in Kubernetes Networking (blog.devgenius.io).
@@ -248,7 +258,7 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
   - **(2020)** [mhmxs.blogspot.com: Autoscaling Calico Route Reflector topology in Kubernetes](https://mhmxs.blogspot.com/2020/12/autoscaling-calico-route-reflector.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep engineering walkthrough for autoscaling Calico Route Reflector (RR) topologies in high-scale Kubernetes clusters. It addresses the routing table exhaustion and CPU bottlenecks associated with full-mesh node-to-node BGP routing by dynamically managing centralized Route Reflectors, maintaining high performance and operational stability as node counts grow.
 ### Core Services
 
-#### Kube-proxy (1)
+#### Kube-proxy (2)
 
   - **(2021)** [arthurchiao.art: Cracking kubernetes node proxy (aka kube-proxy)](https://arthurchiao.art/blog/cracking-k8s-node-proxy) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Deep-dive technical blog exploring the design principles of the node proxy. Compares user-space, iptables, and IPVS proxy modes with performance telemetry data.
   - **(2021)** [dustinspecker.com: iptables: How Kubernetes Services Direct Traffic to Pods](https://dustinspecker.com/posts/iptables-how-kubernetes-services-direct-traffic-to-pods) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Low-level diagnostic guide tracing the packet path through programmed iptables rules. Demonstrates exactly how kube-proxy routes cluster IP destination calls to dynamic backend endpoints.
@@ -433,9 +443,12 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 #### Etcd Storage Tuning
 
   - **(2021)** [ibm.com: Using Fio to Tell Whether Your Storage is Fast Enough for Etcd](https://www.ibm.com/think/cloud) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Practical benchmarking guide using the `fio` utility to measure disk write latency, specifically validating physical storage readiness for critical Kubernetes Etcd backends. Outlines how high write latency triggers cluster-wide instability and master-node leader election failures. Crucial reading for systems administrators configuring bare-metal or hypervisor storage fabrics.
+## Traefik Ingress Controller
+
+  - **(2026)** [Implementing Traefik as an Ingress Controller on Azure Kubernetes Service (AKS)](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implementing-traefik-as-an-ingress-controller-on-azure/ba-p/4570088) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Step-by-step architecture guide for deploying Traefik on AKS behind an internal Azure Load Balancer, Private Link Service, and Azure Front Door Premium.
 
 ---
 💡 **Explore Related:** [Networking](./networking.md) | [Service Mesh](./servicemesh.md) | [Istio](./istio.md)
 
-🔗 **See Also:** [Terraform](./terraform.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI](./ai.md) | [Terraform](./terraform.md)
 
