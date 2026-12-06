@@ -976,6 +976,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Enterprise GitOps Blueprint: Argo CD v3.6
+
+!!! info "Server-Side Diff by Default, ~70% Lower Controller Memory and SLSA Level 3"
+    **[Argo CD v3.6.0](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** ([docs](https://argo-cd.readthedocs.io/en/stable/)) removes legacy Structured-Merge Diff in favor of webhook-safe [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/), cuts controller RAM by up to ~70%, adds native CRD health checks for [KServe](https://kserve.github.io/website/), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), and [Kro](https://kro.run/), and ships [Cosign](https://github.com/sigstore/cosign) + [SLSA Level 3](https://slsa.dev/) signed artifacts. Expand below or read the full guide in [Argo GitOps](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🚀 Expand Argo CD v3.6 Enterprise GitOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Core Engine, ApplicationSets &amp; Scale UI**
+    - Defaults to [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) for `ServerSideApply=true`, reduces controller RAM by ~70%, adds [Progressive Syncs](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/) failure conditions and [Prometheus metrics](https://argo-cd.readthedocs.io/en/stable/operator-manual/metrics/), and ships a virtual-scrolling **Resources Explorer** UI.
+2. **Expanded Native Health Checks (Zero Custom Lua)**
+    - Built-in [health checks](https://argo-cd.readthedocs.io/en/stable/operator-manual/health/) now cover [KServe](https://kserve.github.io/website/) (`LLMInferenceService`), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), [cert-manager](https://cert-manager.io/docs/), AWS ACK, Tekton, Prometheus Operator, `TLSRoute`, and [Kro](https://kro.run/).
+3. **Supply Chain Security, Dex TLS &amp; v3.3 EOL**
+    - End-to-end [Cosign](https://github.com/sigstore/cosign) signatures with [SLSA Level 3](https://slsa.dev/) provenance, configurable [Dex TLS ciphers](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/), `SIGNATURE-KEYS` -> `SOURCE-INTEGRITY` migration, and official **EOL for v3.3** ([upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/)).
+
+👉 [**Explore the full Argo CD v3.6 blueprint and impact table in Argo GitOps →**](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1520" height="92" rx="16" fill="url(#bannerGrad)"/>
+  <text x="72" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#FDBA74">NUBENETES CLOUD ARCHITECTURE</text>
+  <text x="72" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">Argo CD v3.6: Enterprise GitOps Control Plane</text>
+  <text x="1528" y="85" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">Less Memory · Webhook-Safe Diffs · SLSA Level 3</text>
+
+  <!-- TOP 3 PILLAR CARDS (y=134..346, h=212) -->
+  <!-- Pillar 1: Core Engine & Memory -->
+  <rect x="40" y="134" width="490" height="212" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <path d="M40,148 Q40,134 54,134 L516,134 Q530,134 530,148 L530,180 L40,180 Z" fill="#C2410C"/>
+  <text x="285" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">1. Core Engine &amp; Memory Efficiency</text>
+
+  <rect x="58" y="196" width="454" height="62" rx="8" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="76" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Server-Side Diff by Default</text>
+  <text x="76" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Structured-Merge Diff removed; dry-run validates webhooks early</text>
+
+  <rect x="58" y="270" width="454" height="62" rx="8" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="76" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Up to ~70% Lower Controller RAM</text>
+  <text x="76" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Reconciler memory optimizations for massive multi-cluster fleets</text>
+
+  <!-- Pillar 2: ApplicationSet & Progressive Syncs -->
+  <rect x="555" y="134" width="490" height="212" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <path d="M555,148 Q555,134 569,134 L1031,134 Q1045,134 1045,148 L1045,180 L555,180 Z" fill="#1D4ED8"/>
+  <text x="800" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">2. ApplicationSet &amp; Progressive Syncs</text>
+
+  <rect x="573" y="196" width="454" height="62" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="591" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Progressive Sync Metrics &amp; Conditions</text>
+  <text x="591" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.3" fill="#475569">RolloutError / InvalidConfig conditions &amp; Prometheus metrics</text>
+
+  <rect x="573" y="270" width="454" height="62" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="591" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Forced Reconcile &amp; Workqueue Controls</text>
+  <text x="591" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Pre-stage force reconcile annotations &amp; controller rate-limiter flags</text>
+
+  <!-- Pillar 3: Supply Chain & SSO Hardening -->
+  <rect x="1070" y="134" width="490" height="212" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+  <path d="M1070,148 Q1070,134 1084,134 L1546,134 Q1560,134 1560,148 L1560,180 L1070,180 Z" fill="#0F766E"/>
+  <text x="1315" y="163" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">3. Supply Chain &amp; SSO Hardening</text>
+
+  <rect x="1088" y="196" width="454" height="62" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="1106" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Cosign + SLSA Level 3 Provenance</text>
+  <text x="1106" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Verifiable container image &amp; CLI binary provenance end-to-end</text>
+
+  <rect x="1088" y="270" width="454" height="62" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="1106" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Dex TLS Hardening &amp; SOURCE-INTEGRITY</text>
+  <text x="1106" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.3" fill="#475569">Dex TLS ciphers/curves in argocd-cm; SOURCE-INTEGRITY key</text>
+
+  <!-- MIDDLE LEFT: Expanded Built-In Resource Health Checks (y=364..772, w=780) -->
+  <rect x="40" y="364" width="780" height="408" rx="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  <path d="M40,378 Q40,364 54,364 L806,364 Q820,364 820,378 L820,410 L40,410 Z" fill="#0F172A"/>
+  <text x="430" y="393" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Expanded Built-In Resource Health Checks  (Zero Custom Lua Needed)</text>
+
+  <!-- 2x2 grid inside Middle Left -->
+  <!-- Card A: AI Infrastructure -->
+  <rect x="62" y="428" width="360" height="154" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="82" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#5B21B6">AI INFRASTRUCTURE</text>
+  <rect x="82" y="476" width="320" height="40" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.2"/>
+  <text x="242" y="501" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">KServe (LLMInferenceService)</text>
+  <text x="82" y="544" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Native rollout &amp; readiness health assessment</text>
+  <text x="82" y="562" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">for distributed LLM serving on Kubernetes</text>
+
+  <!-- Card B: Data & Backup Ops -->
+  <rect x="438" y="428" width="360" height="154" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="458" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">DATA &amp; BACKUP OPS</text>
+  <rect x="458" y="476" width="152" height="40" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="534" y="501" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">CloudNativePG</text>
+  <rect x="624" y="476" width="154" height="40" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="701" y="501" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Velero Ops</text>
+  <text x="458" y="544" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">PostgreSQL cluster status plus Velero</text>
+  <text x="458" y="562" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Backup, Restore &amp; Schedule health states</text>
+
+  <!-- Card C: Security & Policy -->
+  <rect x="62" y="598" width="360" height="154" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4"/>
+  <text x="82" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#065F46">SECURITY, POLICY &amp; TLS</text>
+  <rect x="82" y="646" width="98" height="40" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="131" y="671" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Kyverno</text>
+  <rect x="190" y="646" width="114" height="40" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="247" y="671" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">cert-manager</text>
+  <rect x="314" y="646" width="88" height="40" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="358" y="671" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">TLSRoute</text>
+  <text x="82" y="714" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">Out-of-the-box policy engine, certificate</text>
+  <text x="82" y="732" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">issuance &amp; Gateway API TLS health checks</text>
+
+  <!-- Card D: Cloud & Platform Operators -->
+  <rect x="438" y="598" width="360" height="154" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4"/>
+  <text x="458" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#92400E">CLOUD &amp; PLATFORM OPERATORS</text>
+  <rect x="458" y="646" width="152" height="36" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="534" y="669" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">AWS ACK Resources</text>
+  <rect x="622" y="646" width="156" height="36" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="700" y="669" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Tekton Runs</text>
+  <rect x="458" y="692" width="212" height="36" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="564" y="715" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Prometheus Operator</text>
+  <rect x="682" y="692" width="96" height="36" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="730" y="715" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Kro</text>
+
+  <!-- MIDDLE RIGHT: Next-Gen Web UI & Lifecycle (y=364..772, w=718) -->
+  <rect x="842" y="364" width="718" height="408" rx="14" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+  <path d="M842,378 Q842,364 856,364 L1546,364 Q1560,364 1560,378 L1560,410 L842,410 Z" fill="#1E293B"/>
+  <text x="1201" y="393" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Next-Gen Web UI, Enterprise Scale &amp; Upgrade Lifecycle</text>
+
+  <rect x="866" y="428" width="670" height="98" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="866" y="428" width="8" height="98" rx="4" fill="#2563EB"/>
+  <text x="892" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">New Resources Explorer View</text>
+  <text x="892" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Reimagined multi-resource hierarchy inspection giving GitOps operators</text>
+  <text x="892" y="504" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">clearer parent-child visibility across complex Kubernetes manifests.</text>
+
+  <rect x="866" y="542" width="670" height="98" rx="12" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.3"/>
+  <rect x="866" y="542" width="8" height="98" rx="4" fill="#0D9488"/>
+  <text x="892" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Virtual Scrolling &amp; Lazy Loading at Scale</text>
+  <text x="892" y="597" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">Accelerates UI rendering, search indexing, and responsiveness across</text>
+  <text x="892" y="618" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">enterprise control planes managing thousands of Argo CD Applications.</text>
+
+  <rect x="866" y="656" width="670" height="98" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <rect x="866" y="656" width="8" height="98" rx="4" fill="#DC2626"/>
+  <text x="892" y="686" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#991B1B">Lifecycle &amp; Upgrade Checklist (v3.3 EOL)</text>
+  <text x="892" y="711" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#7F1D1D">v3.6 marks End of Life for Argo CD v3.3 security patches. Before upgrading,</text>
+  <text x="892" y="732" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#7F1D1D">migrate ConfigMap SIGNATURE-KEYS to SOURCE-INTEGRITY and validate webhooks.</text>
+
+  <!-- BOTTOM IMPACT BAR (y=792..954) -->
+  <rect x="40" y="792" width="1520" height="160" rx="14" fill="#0F172A"/>
+  <text x="800" y="828" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.8" fill="#FDBA74">WHY UPGRADE TO ARGO CD V3.6 FOR PLATFORM ENGINEERING</text>
+
+  <rect x="64" y="848" width="352" height="82" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  <text x="240" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#38BDF8">~70% Less RAM</text>
+  <text x="240" y="908" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Leaner application controller under load</text>
+
+  <rect x="438" y="848" width="352" height="82" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  <text x="614" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#FDBA74">Server-Side Diff</text>
+  <text x="614" y="908" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Catches webhook rejections before sync</text>
+
+  <rect x="812" y="848" width="352" height="82" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  <text x="988" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#6EE7B7">SLSA Level 3</text>
+  <text x="988" y="908" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Cosign signatures &amp; build provenance</text>
+
+  <rect x="1186" y="848" width="350" height="82" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  <text x="1361" y="882" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#C4B5FD">AI &amp; Data CRDs</text>
+  <text x="1361" y="908" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">KServe, CNPG, Velero, Kyverno, Kro</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="976" x2="1560" y2="976" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="40" y="1002" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1" fill="#0F172A">NUBENETES.COM</text>
+  <text x="1560" y="1002" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" fill="#475569">ARGO CD V3.6 / GITOPS / KUBERNETES CONTINUOUS DELIVERY</text>
+</svg>
