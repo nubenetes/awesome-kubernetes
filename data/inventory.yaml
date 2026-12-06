@@ -766701,6 +766701,9 @@ https://github.com/ammar-hassoun/envmap:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  gh_stars: 4
+  gh_pushed: '2026-11-30T03:13:27Z'
+  gh_license: Apache-2.0
 https://www.youtube.com/shorts/D9r-SuzLuek:
   title: How Microsoft Entra Resource Policy Stops Rogue Admins [Short]
   description: "Prevent rogue or compromised administrators from bypassing organizational
@@ -769591,31 +769594,43 @@ https://github.com/andronaft/jvm-fit:
   v2_locations:
   - java-and-java-performance-optimization.md
   youtube_mosaic: {}
+  gh_stars: 2
+  gh_pushed: '2026-11-26T03:29:57Z'
+  gh_license: Apache-2.0
 https://nocthost.com/tools/llm-memory-calculator:
   title: NoctHost LLM VRAM and RAM Calculator
   description: '- Free web calculator that estimates the VRAM or RAM a local LLM needs
     from model size, quantization and context length, and which GPU or CPU servers
     fit it; inputs stay in the browser.'
+  year: '2026'
+  stars: 3
   ai_summary: Free web calculator that estimates the VRAM or RAM a local LLM needs
     from model size, quantization and context length, and which GPU or CPU servers
     fit it; inputs stay in the browser.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-05T09:36:03.407567+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - AI
   - LLMOps
-  v1_locations:
-  - docs/ai.md
-  v2_locations:
-  - ai.md
-  addition_method: manual
-  discovered_at: '2026-12-05T09:36:03.407567+01:00'
   tags:
   - '[EMERGING]'
   - '[GPU]'
   - '[LLM]'
+  v1_locations:
+  - docs/ai.md
+  v2_locations:
+  - ai.md
+  youtube_mosaic: {}
