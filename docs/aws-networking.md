@@ -155,3 +155,7 @@
 
 ## AI Networking
   - **(2026)** [Meta Networking at the 2026 OCP Global Summit: Open Innovation for Scale-Up, Scale-Out, and Scale-Across AI Networks](https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks) 🌟 - Meta details its latest networking innovations presented at the 2026 OCP Global Summit.
+  - **(2026)** [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era) 🌟 - Engineering overview of Google Cloud's self-healing global backbone featuring three-tier plane isolation, host-level Protective ReRoute, BwE, and multi-shard WANs.
+
+## DNS
+  - **(2026)** [Probing DNS at Cloudflare](https://blog.cloudflare.com/probing-dns-at-cloudflare) 🌟 - How Cloudflare extended its Flamingo end-to-end testing framework with global DNS propagation probes tied to SLO burn-rate deployment gates.
