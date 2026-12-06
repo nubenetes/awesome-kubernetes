@@ -132,6 +132,8 @@ class GeminiSessionTracker:
         self.total_throttles = 0
         self.total_tokens_prompt = 0
         self.total_tokens_completion = 0
+        self.tier_tokens = {"frontier": [0, 0], "fast": [0, 0], "lite": [0, 0]}
+        self.grounded_calls = 0
         self.cache_hits = 0
         self.est_tokens_saved = 0
 
@@ -139,16 +141,33 @@ class GeminiSessionTracker:
         self.cache_hits += 1
         self.est_tokens_saved += est_tokens
 
-    def track_call(self, key_idx: int, model: str, status: int, usage: Dict = None, role: str = "General"):
+    def _resolve_model_tier(self, model: str) -> str:
+        meta_tier = DISCOVERED_MODEL_METADATA.get(model, {}).get("tier")
+        if meta_tier in ("frontier", "fast", "lite"):
+            return meta_tier
+        if is_pro_frontier_model(model):
+            return "frontier"
+        if _tokenize_model_text(model) & set(LITE_TOKENS):
+            return "lite"
+        return "fast"
+
+    def track_call(self, key_idx: int, model: str, status: int, usage: Dict = None, role: str = "General", use_grounding: bool = False):
         if status == 200:
             self.model_usage[model] = self.model_usage.get(model, 0) + 1
             # Track by Role for Agentic Observability
             self.key_stats[key_idx].setdefault("roles", {})
             self.key_stats[key_idx]["roles"][role] = self.key_stats[key_idx]["roles"].get(role, 0) + 1
-            
+            if use_grounding:
+                self.grounded_calls += 1
+
             if usage:
-                self.total_tokens_prompt += usage.get("promptTokenCount", 0)
-                self.total_tokens_completion += usage.get("candidatesTokenCount", 0)
+                prompt_tokens = usage.get("promptTokenCount", 0)
+                completion_tokens = usage.get("candidatesTokenCount", 0)
+                self.total_tokens_prompt += prompt_tokens
+                self.total_tokens_completion += completion_tokens
+                tier = self._resolve_model_tier(model)
+                self.tier_tokens[tier][0] += prompt_tokens
+                self.tier_tokens[tier][1] += completion_tokens
         
         self.key_stats[key_idx]["calls"] += 1
         if status == 429: 
@@ -187,9 +206,18 @@ class GeminiSessionTracker:
         report += f"\n#### 📊 Consumption and Efficiency Metrics (2026 Units)\n"
         report += f"- **Total Prompt Tokens**: {self.total_tokens_prompt:,}\n"
         report += f"- **Total Completion Tokens**: {self.total_tokens_completion:,}\n"
+        report += f"- **Grounded Search Calls**: {self.grounded_calls}\n"
+        f_p, f_c = self.tier_tokens["frontier"]
+        fa_p, fa_c = self.tier_tokens["fast"]
+        l_p, l_c = self.tier_tokens["lite"]
+        report += f"- **Tier Token Breakdown**: Frontier ({f_p:,} P / {f_c:,} C) | Fast ({fa_p:,} P / {fa_c:,} C) | Lite ({l_p:,} P / {l_c:,} C)\n"
         
-        # Financial Cost (EUR) based on Gemini 1.5 Flash approx rates
-        est_cost_eur = (self.total_tokens_prompt * 0.075 / 1_000_000) + (self.total_tokens_completion * 0.30 / 1_000_000)
+        # Tier-specific EUR/1M-token rates
+        tier_rates = {"lite": (0.08, 0.30), "fast": (0.28, 1.60), "frontier": (1.25, 10.00)}
+        est_cost_eur = sum(
+            (self.tier_tokens[t][0] * p_rate / 1_000_000) + (self.tier_tokens[t][1] * c_rate / 1_000_000)
+            for t, (p_rate, c_rate) in tier_rates.items()
+        )
         report += f"- **💰 Estimated Cost**: **{est_cost_eur:.4f} €**\n"
         
         # Cache-First Metrics
@@ -247,7 +275,7 @@ def select_models_for_task(
     meta_by_name = metadata_map or {}
     candidates = [meta_by_name.get(m) or classify_model_metadata({"name": m}) for m in models_pool]
 
-    wants_frontier = use_grounding or not prefer_flash
+    wants_frontier = not prefer_flash
     if wants_frontier:
         override = os.getenv("GEMINI_PRO_MODEL", "").strip()
         frontier_known = [c for c in candidates if c["tier"] == "frontier" and not c["is_evergreen"]]
@@ -705,6 +733,17 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
         prefer_flash=prefer_flash,
         use_grounding=use_grounding,
     )
+    candidate_models = list(models[:5])
+    fallback_tier = select_models_for_task(
+        models_pool,
+        DISCOVERED_MODEL_METADATA,
+        prefer_flash=not prefer_flash,
+        use_grounding=use_grounding,
+    )
+    for m in fallback_tier:
+        if m not in candidate_models:
+            candidate_models.append(m)
+            break
 
     total_keys = len(GEMINI_API_KEYS)
     
@@ -721,7 +760,7 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                 
                 async with httpx.AsyncClient() as client:
                     # Limit the number of models to try per key to avoid excessive timeouts
-                    for model in models[:6]:
+                    for model in candidate_models:
                         now_ts = time.time()
                         if THROTTLED_MODELS.get(f"{current_idx}_{model}", 0) > now_ts or THROTTLED_MODELS.get(f"global_{model}", 0) > now_ts:
                             continue
@@ -752,7 +791,7 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                 log_event(f"[WARN] parse Gemini response JSON: {str(e)[:100]}")
                             
                             usage = resp_json.get("usageMetadata", {})
-                            SESSION_TRACKER.track_call(current_idx, model, response.status_code, usage, role=role)
+                            SESSION_TRACKER.track_call(current_idx, model, response.status_code, usage, role=role, use_grounding=use_grounding)
                             
                             if response.status_code == 200:
                                 log_event(f"    [AI] Success: Key {current_idx+1} | Model: {model} | Role: {role} | Tokens: P={usage.get('promptTokenCount',0)} C={usage.get('candidatesTokenCount',0)}")
@@ -770,7 +809,7 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                                 log_event(f"[WARN] parse Gemini content JSON for model {model}: {str(e)[:100]}")
                                         
                                         # QUALITY UPGRADE: If flash failed parsing, don't give up on the key, try a Pro/Frontier model
-                                        if is_flash_model(model) and any(is_pro_frontier_model(m) for m in models):
+                                        if is_flash_model(model) and any(is_pro_frontier_model(m) for m in candidate_models):
                                             diagnostics.add_attempt(model, 200, "Flash JSON error - Upgrading to Pro/Frontier...")
                                             continue 
                                             
@@ -819,13 +858,13 @@ async def call_gemini_with_retry(prompt: str, response_format: str = "json", max
                                 
                         except httpx.TimeoutException as e:
                             log_event(f"    [TELEMETRY] Timeout during request on `{model}` ({request_timeout}s): {type(e).__name__}")
-                            SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role)
+                            SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role, use_grounding=use_grounding)
                             THROTTLED_MODELS[f"{current_idx}_{model}"] = time.time() + 20
                             diagnostics.add_attempt(model, 0, f"Timeout: {type(e).__name__}")
                             continue
                         except Exception as e:
                             log_event(f"    [TELEMETRY] Exception during request on `{model}`: {type(e).__name__} - {e}")
-                            SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role)
+                            SESSION_TRACKER.track_call(current_idx, model, 0, {}, role=role, use_grounding=use_grounding)
                             THROTTLED_MODELS[f"global_{model}"] = time.time() + 120
                             diagnostics.add_attempt(model, 0, str(e))
                             continue

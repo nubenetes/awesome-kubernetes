@@ -204,7 +204,7 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
     fast_pass_tags = tags
     
     try:
-        res = await call_gemini_with_retry(fast_pass_prompt, prefer_flash=True, use_grounding=True, role="FastPass-Evaluator")
+        res = await call_gemini_with_retry(fast_pass_prompt, prefer_flash=True, use_grounding=False, role="FastPass-Evaluator")
         fast_pass_score = min(max(int(res.get("score", 50)), 0), 100)
         fast_pass_justification = res.get("justification", "No justification provided.")
         fast_pass_summary = res.get("summary", desc)
@@ -312,7 +312,7 @@ async def run_debate_protocol(item: Dict, is_new_link: bool = False) -> Tuple[in
                 "Respond ONLY in valid JSON format: {\"score\": int, \"rebuttal\": \"1-2 sentence response to other experts\"}"
             )
             try:
-                res = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=True, role=f"Debate-Rebuttal-{name.replace(' ', '')}")
+                res = await call_gemini_with_retry(prompt, prefer_flash=True, use_grounding=False, role=f"Debate-Rebuttal-{name.replace(' ', '')}")
                 new_score = min(max(int(res.get("score", scores[name])), 0), 100)
                 rebuttal = res.get("rebuttal", "No rebuttal provided.")
                 return new_score, rebuttal
