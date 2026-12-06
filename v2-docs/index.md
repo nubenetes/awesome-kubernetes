@@ -1128,6 +1128,82 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes
+
+!!! info "Zero ZooKeeper (KRaft-Only), Tiered Storage, Share Groups (KIP-932) and Real-Time AI Spine"
+    Modern **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** eliminates ZooKeeper via [KRaft](https://kafka.apache.org/documentation/#kraft), offloads cold segments to S3/GCS/Blob with [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage), adds queue-style **Share Groups (KIP-932)**, and runs declaratively on Kubernetes via [Strimzi](https://strimzi.io/documentation/) alongside [Debezium CDC](https://debezium.io/documentation/), [Apicurio Registry](https://www.apicur.io/registry/), [CloudEvents](https://cloudevents.io/), and [Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/). Expand below or read the full guide in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium &amp; Flink · AI Backbone</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🌊 Expand Modern Apache Kafka 4.x on Kubernetes Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **KRaft-Only Core &amp; Tiered Object Storage ([Kafka Docs](https://kafka.apache.org/documentation/), [KRaft](https://kafka.apache.org/documentation/#kraft), [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage))**
+    - Native Raft metadata quorum removes ZooKeeper operational complexity while [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage) bounds local NVMe costs by offloading older log segments to S3, GCS, or Azure Blob.
+2. **Kubernetes-Native Strimzi, CDC &amp; Flink ([Strimzi](https://strimzi.io/documentation/), [Debezium](https://debezium.io/documentation/), [Apicurio](https://www.apicur.io/registry/), [Flink](https://nightlies.apache.org/flink/flink-docs-stable/))**
+    - Declarative `KafkaNodePool` GitOps CRDs, automated mTLS certificates, Cruise Control partition rebalancing, and stateful event-time processing pipelines.
+3. **Queues for Kafka &amp; AI Agent Async Backbone ([CloudEvents](https://cloudevents.io/), KIP-932, KEDA)**
+    - Share Groups bridge pub/sub streaming with competitive worker queues while real-time CDC feeds live RAG vector indexes and decouples multi-step AI agent workflows.
+
+👉 [**Explore the full Modern Kafka 4.x blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes)
+
+</details>
+
+  </div>
+</div>
+
+## Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives
+
+!!! info "Durable Log vs. Zero-JVM Redpanda vs. Diskless S3-Native vs. Lightweight Cloud Native Messaging"
+    Compare **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** against **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3-native engines (**[WarpStream](https://docs.warpstream.com/)** and **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kafka 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS JetStream · RabbitMQ 4.x · Pulsar</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. Modern Streaming &amp; Messaging Alternatives</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Kafka-Compatible Engines ([Kafka 4.x](https://kafka.apache.org/documentation/), [Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/) &amp; [AutoMQ](https://docs.automq.com/))**
+    - Pick **Kafka 4.x + Strimzi** for maximum connector ecosystem and Apache 2.0 governance, **Redpanda** for zero-JVM C++ tail latency, or **Diskless S3** agents (`WarpStream` / `AutoMQ`) to cut cloud cross-AZ replication bills.
+2. **Cloud Native Messaging &amp; Multi-Tenant Brokers ([NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [RabbitMQ 4.x](https://www.rabbitmq.com/docs), [Apache Pulsar](https://pulsar.apache.org/docs/))**
+    - Pick **NATS JetStream** for lightweight Go microservices, Edge/IoT, and fast AI agent buses; **RabbitMQ 4.x** ([Streams](https://www.rabbitmq.com/docs/streams)) for AMQP routing &amp; task queues; and **Pulsar** for decoupled BookKeeper multi-tenancy.
+3. **Cloud-Managed Streaming Tier ([Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
+    - Managed serverless engines offload broker patching and cross-AZ operations when zero stateful Kubernetes overhead outweighs multi-cloud OSS portability.
+
+👉 [**Explore the full 6-archetype comparison matrix in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">

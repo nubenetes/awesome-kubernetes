@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAlt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="bannerAlt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#FEF2F2"/>
+    </linearGradient>
+    <linearGradient id="darkGuide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrAlt)"/>
+  <text x="44" y="45" fill="#99F6E4" font-size="13" font-weight="700" letter-spacing="2.2">NUBENETES ARCHITECTURE COMPARISON</text>
+  <text x="44" y="83" fill="#FFFFFF" font-size="29.5" font-weight="800" letter-spacing="-0.4">Apache Kafka vs. Modern Event Streaming &amp; Messaging Alternatives</text>
+  <rect x="1124" y="39" width="432" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1340" y="66" text-anchor="middle" fill="#CCFBF1" font-size="13" font-weight="700" letter-spacing="0.8">6 ARCHETYPES · DISKLESS S3 · DECISION GUIDE</text>
+  <rect x="36" y="120" width="1528" height="46" rx="10" fill="url(#bannerAlt)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="168" height="28" rx="6" fill="#0F766E"/>
+  <text x="132" y="147.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8">SELECTION PRINCIPLE</text>
+  <text x="232" y="148" fill="#1E293B" font-size="15" font-weight="700">Choose by workload semantics, tail latency, cross-AZ FinOps, and ops budget: Durable Log  ·  Diskless S3  ·  Lightweight Messaging</text>
+  <rect x="36" y="180" width="494" height="270" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="1.8"/>
+  <path d="M 36 194 Q 36 180 50 180 L 516 180 Q 530 180 530 194 L 530 242 L 36 242 Z" fill="#312E81"/>
+  <text x="56" y="205" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">ENTERPRISE STANDARD · JVM + KRAFT</text>
+  <text x="56" y="230" fill="#FFFFFF" font-size="20" font-weight="800">Apache Kafka 4.x (Strimzi)</text>
+  <rect x="52" y="256" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.1"/>
+  <text x="64" y="279.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#3730A3" font-weight="800">Engine:</tspan> KRaft quorum, local disk + Tiered Storage</text>
+  <rect x="52" y="302" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.1"/>
+  <text x="64" y="325.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#3730A3" font-weight="800">Best for:</tspan> Enterprise CDC, Flink pipelines, vast ecosystem</text>
+  <rect x="52" y="348" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.1"/>
+  <text x="64" y="371.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#3730A3" font-weight="800">Pros:</tspan> Broadest connector catalog, KIP-932 queues, Apache 2.0</text>
+  <rect x="52" y="394" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.1"/>
+  <text x="64" y="417.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> JVM ops tuning; inter-AZ traffic fees unless tiered</text>
+  <rect x="553" y="180" width="494" height="270" rx="14" fill="#FEF7F7" stroke="#FCA5A5" stroke-width="1.8"/>
+  <path d="M 553 194 Q 553 180 567 180 L 1033 180 Q 1047 180 1047 194 L 1047 242 L 553 242 Z" fill="#B91C1C"/>
+  <text x="573" y="205" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">ZERO JVM · THREAD-PER-CORE C++</text>
+  <text x="573" y="230" fill="#FFFFFF" font-size="20" font-weight="800">Redpanda</text>
+  <rect x="569" y="256" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="581" y="279.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Engine:</tspan> C++ / Seastar Kafka-API drop-in binary</text>
+  <rect x="569" y="302" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="581" y="325.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Best for:</tspan> Low p99 tail latency, trading, real-time ML</text>
+  <rect x="569" y="348" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="581" y="371.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Pros:</tspan> Zero GC pauses, built-in schema registry &amp; Raft</text>
+  <rect x="569" y="394" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="581" y="417.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> BSL source-available license for enterprise tiers</text>
+  <rect x="1070" y="180" width="494" height="270" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 1070 194 Q 1070 180 1084 180 L 1550 180 Q 1564 180 1564 194 L 1564 242 L 1070 242 Z" fill="#0369A1"/>
+  <text x="1090" y="205" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">DISKLESS S3-NATIVE · CLOUD FINOPS</text>
+  <text x="1090" y="230" fill="#FFFFFF" font-size="20" font-weight="800">WarpStream / AutoMQ</text>
+  <rect x="1086" y="256" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.1"/>
+  <text x="1098" y="279.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#0369A1" font-weight="800">Engine:</tspan> Stateless agents writing directly to S3/GCS/Blob</text>
+  <rect x="1086" y="302" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.1"/>
+  <text x="1098" y="325.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#0369A1" font-weight="800">Best for:</tspan> TB/day cloud logs &amp; telemetry (cut AZ cost)</text>
+  <rect x="1086" y="348" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.1"/>
+  <text x="1098" y="371.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#0369A1" font-weight="800">Pros:</tspan> Zero cross-AZ replication fees, instant autoscaling</text>
+  <rect x="1086" y="394" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.1"/>
+  <text x="1098" y="417.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> Object-store write latency (~100-400ms WarpStream)</text>
+  <rect x="36" y="468" width="494" height="270" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.8"/>
+  <path d="M 36 482 Q 36 468 50 468 L 516 468 Q 530 468 530 482 L 530 530 L 36 530 Z" fill="#0F766E"/>
+  <text x="56" y="493" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">CNCF LIGHTWEIGHT · EDGE &amp; AGENTS</text>
+  <text x="56" y="518" fill="#FFFFFF" font-size="20" font-weight="800">NATS JetStream</text>
+  <rect x="52" y="544" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="64" y="567.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#115E59" font-weight="800">Engine:</tspan> Single ~20MB Go binary + Raft streams + KV</text>
+  <rect x="52" y="590" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="64" y="613.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#115E59" font-weight="800">Best for:</tspan> Microservices, Edge/IoT fleets, AI agent bus</text>
+  <rect x="52" y="636" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="64" y="659.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#115E59" font-weight="800">Pros:</tspan> Sub-ms pub/sub, wildcard subjects, tiny RAM footprint</text>
+  <rect x="52" y="682" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="64" y="705.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> Non-Kafka wire protocol; less suited to PB analytics</text>
+  <rect x="553" y="468" width="494" height="270" rx="14" fill="#FFF8F3" stroke="#FDBA74" stroke-width="1.8"/>
+  <path d="M 553 482 Q 553 468 567 468 L 1033 468 Q 1047 468 1047 482 L 1047 530 L 553 530 Z" fill="#C2410C"/>
+  <text x="573" y="493" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">SMART BROKER · AMQP 1.0 &amp; STREAMS</text>
+  <text x="573" y="518" fill="#FFFFFF" font-size="20" font-weight="800">RabbitMQ 4.x</text>
+  <rect x="569" y="544" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.1"/>
+  <text x="581" y="567.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#9A3412" font-weight="800">Engine:</tspan> Erlang/OTP + Khepri Raft + Quorum Queues</text>
+  <rect x="569" y="590" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.1"/>
+  <text x="581" y="613.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#9A3412" font-weight="800">Best for:</tspan> Complex exchange routing, RPC &amp; task queues</text>
+  <rect x="569" y="636" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.1"/>
+  <text x="581" y="659.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#9A3412" font-weight="800">Pros:</tspan> Priority queues, TTL/DLQ, Streams append log mode</text>
+  <rect x="569" y="682" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.1"/>
+  <text x="581" y="705.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> Lower multi-TB historical log replay throughput</text>
+  <rect x="1070" y="468" width="494" height="270" rx="14" fill="#FBF7FF" stroke="#C4B5FD" stroke-width="1.8"/>
+  <path d="M 1070 482 Q 1070 468 1084 468 L 1550 468 Q 1564 468 1564 482 L 1564 530 L 1070 530 Z" fill="#6D28D9"/>
+  <text x="1090" y="493" fill="#FFFFFF" fill-opacity="0.82" font-size="11" font-weight="800" letter-spacing="1.2">DECOUPLED STORAGE · MULTI-TENANT</text>
+  <text x="1090" y="518" fill="#FFFFFF" font-size="20" font-weight="800">Apache Pulsar</text>
+  <rect x="1086" y="544" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="1098" y="567.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#5B21B6" font-weight="800">Engine:</tspan> Stateless Brokers + BookKeeper ledgers</text>
+  <rect x="1086" y="590" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="1098" y="613.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#5B21B6" font-weight="800">Best for:</tspan> Strict multi-tenant isolation &amp; geo-replication</text>
+  <rect x="1086" y="636" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="1098" y="659.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#5B21B6" font-weight="800">Pros:</tspan> Unified queue + stream, instant partition expansion</text>
+  <rect x="1086" y="682" width="462" height="38" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="1098" y="705.5" fill="#1E293B" font-size="12.8" font-weight="500"><tspan fill="#991B1B" font-weight="800">Tradeoff:</tspan> More moving components to run on self-managed K8s</text>
+  <rect x="36" y="756" width="654" height="200" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="786" fill="#0F172A" font-size="14.5" font-weight="800" letter-spacing="0.4">CLOUD-MANAGED STREAMING TIER (ZERO BROKER OPS)</text>
+  <rect x="56" y="800" width="614" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="819.5" fill="#0F766E" font-size="12.5" font-weight="800">Confluent Cloud</text>
+  <text x="234" y="819.5" fill="#334155" font-size="12.5" font-weight="500">Kora serverless Kafka engine, Flink SQL &amp; Governed Streams</text>
+  <rect x="56" y="836" width="614" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="855.5" fill="#0F766E" font-size="12.5" font-weight="800">AWS MSK / Kinesis</text>
+  <text x="234" y="855.5" fill="#334155" font-size="12.5" font-weight="500">Managed Apache Kafka + IAM / serverless VPC integration</text>
+  <rect x="56" y="872" width="614" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="891.5" fill="#0F766E" font-size="12.5" font-weight="800">Azure Event Hubs</text>
+  <text x="234" y="891.5" fill="#334155" font-size="12.5" font-weight="500">Native Kafka endpoint, Auto-Inflate &amp; Entra ID RBAC</text>
+  <rect x="56" y="908" width="614" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="927.5" fill="#0F766E" font-size="12.5" font-weight="800">Google Cloud Pub/Sub</text>
+  <text x="234" y="927.5" fill="#334155" font-size="12.5" font-weight="500">Global serverless ingestion &amp; push/pull replay topics</text>
+  <rect x="710" y="756" width="854" height="200" rx="14" fill="url(#darkGuide)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="730" y="772" width="320" height="24" rx="12" fill="#0F766E"/>
+  <text x="890" y="788.5" text-anchor="middle" fill="#CCFBF1" font-size="11.5" font-weight="800" letter-spacing="0.9">ARCHITECTURAL DECISION QUICK GUIDE</text>
+  <text x="730" y="822" fill="#FFFFFF" font-size="18" font-weight="800">Which Streaming or Messaging Engine Should You Pick?</text>
+  <text x="730" y="850" fill="#E2E8F0" font-size="13.2" font-weight="500">1. Need broad ecosystem (Debezium CDC, Flink, Iceberg sinks) → Apache Kafka 4.x (Strimzi / MSK / Confluent).</text>
+  <text x="730" y="876" fill="#E2E8F0" font-size="13.2" font-weight="500">2. Need Kafka API with minimal p99 tail latency &amp; no JVM GC → Redpanda.</text>
+  <text x="730" y="902" fill="#E2E8F0" font-size="13.2" font-weight="500">3. Want to cut cloud cross-AZ replication bills 50-80% at TB/day → Diskless S3 Kafka (WarpStream / AutoMQ).</text>
+  <text x="730" y="928" fill="#E2E8F0" font-size="13.2" font-weight="500">4. Building microservice RPC, Edge/IoT, or lightweight agent bus → NATS JetStream (or RabbitMQ 4.x for routing).</text>
+  <line x1="36" y1="972" x2="1564" y2="972" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="992" fill="#475569" font-size="12.5" font-weight="800" letter-spacing="1.2">NUBENETES.COM</text>
+  <text x="1564" y="992" text-anchor="end" fill="#64748B" font-size="12.5" font-weight="700" letter-spacing="0.8">EVENT STREAMING  |  KAFKA VS. MODERN ALTERNATIVES</text>
+</svg>
