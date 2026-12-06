@@ -31,6 +31,7 @@
   - **(2026)** [8 eMudhra certificates are compromised. Here's what you need to know](https://blog.cloudflare.com/emudhra-certificate-compromise) 🌟 - Cloudflare details the compromise of eight eMudhra intermediate certificates and outlines mitigation steps to prevent active exploitation across the Internet.
   - **(2026)** [Continuous accountability for Verified bots](https://blog.cloudflare.com/verified-bots-accountability) 🌟 - Cloudflare introduces a continuous evaluation system to ensure Verified bots strictly honor website preferences like robots.txt and HTTP 429s.
   - **(2026)** [A fully programmable secure web gateway](https://blog.cloudflare.com/programmable-gateway-dlp) 🌟 - Cloudflare integrates its Developer Platform with Gateway and Data Loss Prevention to enable programmable, custom inline security enforcement.
+  - **(2026)** [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap) 🌟 - Cloudflare accelerates its end-to-end post-quantum cryptography migration deadline from 2029 to the end of 2027, spanning WebPKI Merkle Tree Certificates, JWTs, and SSH.
 
 ## Networking
   - **(2026)** [How we found a bug in the hyper HTTP library](https://blog.cloudflare.com/hyper-bug) 🌟 - Cloudflare engineers isolate and patch an elusive, multi-version connection pooling bug in Rust's open-source hyper library.
