@@ -1253,6 +1253,9 @@ elastic quotas - Effortless optimization at its finest!
 
 - [kubetools.io: KoPylot: An AI-Powered Kubernetes Assistant for DevOps & Developers](https://kubetools.io/kopylot-an-ai-powered-kubernetes-assistant-for-devops-developers)
 - [chat.openai.com: Kube Debugger: A Kubernetes error debugger offering diagnostic and resolution guidance.](https://chatgpt.com/g/g-TCE8R7bcL-kube-debugger) You can copy and paste your Kubernetes error into the prompt, and the Kube debugger will give you step-by-step instructions to troubleshoot. This GPT will reduce the amount of time you spend troubleshooting Kubernetes errors. It requires the ChatGPT plus subscription.
+  - **(2026)** [KAI Scheduler v0.19.1](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.1) 🌟 - Latest patch release on the 0.19 line of the CNCF Sandbox Kubernetes-native AI/GPU workload scheduler featuring KWOK scale benchmarks and NvFraction resource limits.
+  - **(2026)** [KAI Scheduler v0.16.19](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.19) 🌟 - December 2026 maintenance patch for the KAI Scheduler 0.16 branch addressing DRA admin-access GPU claim counting.
+  - **(2026)** [LiteLLM Open-Source AI Gateway and Failover Proxy](https://github.com/BerriAI/litellm) 🌟 - 🌟 - Unified OpenAI-format proxy routing inference traffic seamlessly across Neocloud vLLM endpoints (Nebius, Scaleway, Together, Fireworks, Regolo) and hyperscalers with latency/cost fallbacks.
 
 ## Tweets
 
@@ -1318,3 +1321,11 @@ elastic quotas - Effortless optimization at its finest!
   - **(2026)** [Introducing the Cluster API plugin for Headlamp](https://kubernetes.io/blog/2026/06/25/headlamp-cluster-api-plugin) 🌟 - Launch of the official Cluster API (CAPI) plugin for Headlamp, providing a graphical interface for declarative cluster lifecycle management.
   - **(2026)** [Inspect Volcano workloads faster with Headlamp](https://kubernetes.io/blog/2026/06/25/visual-context-volcano-headlamp-plugin) 🌟 - Introduction of the Volcano plugin for Headlamp, allowing operators to visually manage high-performance batch scheduling for AI and ML.
   - **(2026)** [From Kubernetes Dashboard to Headlamp: Understanding the Transition](https://kubernetes.io/blog/2026/06/01/dashboard-to-headlamp) 🌟 - The official guide detailing the archival of the legacy Kubernetes Dashboard and the strategic migration to Headlamp for cluster visualization.
+
+## KAI Scheduler
+  - **(2026)** [KAI Scheduler v0.18.9](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.9) 🌟 - Patch release on the KAI Scheduler 0.18 line adding delete-protection finalizer hardening for production cluster safety.
+  - **(2026)** [KAI Scheduler v0.16.18](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.18) 🌟 - Maintenance release on the KAI Scheduler 0.16 branch delivering stability fixes and hardened image catalog alignment.
+  - **(2026)** [KAI Scheduler v0.14.14](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.14) 🌟 - Maintenance patch release on the KAI Scheduler 0.14 line used in NVIDIA Cloud Functions (NVCF) legacy compute plane integrations.
+  - **(2026)** [KAI Scheduler v0.18.8](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8) 🌟 - Maintenance release on the KAI Scheduler 0.18 branch qualified for NVIDIA Dynamo 1.6.2 and Grove disaggregated inference orchestration.
+  - **(2026)** [KAI Scheduler v0.19.0](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.0) 🌟 - Major feature release introducing NvFraction GPU memory/fraction limits, NUMA Memory Manager group modeling, Helm ServiceMonitor support, and a dependency-free fairshare package.
+  - **(2026)** [KAI Scheduler v0.16.17](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.17) 🌟 - Maintenance patch release on the KAI Scheduler 0.16 branch providing incremental reliability fixes for production GPU clusters.
