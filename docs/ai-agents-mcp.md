@@ -270,6 +270,15 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
     - **Architectural Comparison**: Managed Public Cloud AI vs Hybrid Turnkey K8s AI vs DIY Kubernetes AI Stack.
     - **Strategic Decision Framework**: When Cloud AI Platforms Beat DIY Kubernetes (and When Kubernetes Wins).
     - **Provider Hubs**: Seamless hybrid integration with AKS, EKS, GKE, and OpenShift.
+
+<center markdown="1">
+
+[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg)](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
+
+</center>
+
+> **Architectural Blueprint — Managed Hosted LangGraph Agents ([Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/))**: Takes a [LangGraph](https://langchain-ai.github.io/langgraph/) shopping assistant through a 6-lab **Use → Run → Improve** path on [Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) (`Lab 01`), pairing [Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview) tracing &amp; evals (`Lab 02`), a **Toolbox** over **Foundry IQ** ([Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)) + Inventory API/[MCP](https://modelcontextprotocol.io/introduction) (`Lab 03`), **Foundry Memory** (`Lab 04`), [Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis) RBAC (`Lab 05`), and streaming **Web Chat** latency tuning (`Lab 06`).
+
   - **(2026)** [Browser Automation Tool in Microsoft Foundry : Ignite'26 Announcements](https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite) 🌟 - Enterprise cloud browser capabilities for Foundry agents powered by Azure Playwright Workspaces, featuring MCP action batching, HITL Live View, session recording, and preview VNet injection.
   - **(2026)** [What's new in Foundry Agent Service at Ignite 2026](https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026) 🌟 - Ignite 2026 architecture update for Foundry Agent Service spanning Copilot harness preview, Voice/Computer Use/A2A GA, MCP Toolboxes, Microsoft IQ grounding, and production optimization loops.
   - **(2026)** [Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry](https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry) 🌟 - Architectural guide to Microsoft Foundry Toolboxes, exposing reusable, versioned MCP endpoints with centralized governance and runtime Tool Search across enterprise agent fleets.

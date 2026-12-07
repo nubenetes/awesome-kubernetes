@@ -160,6 +160,43 @@ description: "Top AI Agents & MCP resources for 2026, AI-ranked: Claude Academy 
 
 </center>
 
+## Architectural Blueprint: Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
+
+!!! info "From Laptop Prototype to Production Endpoint (6-Lab Reference Architecture)"
+    Building a [LangGraph](https://langchain-ai.github.io/langgraph/) agent on a laptop is the fun part — running it reliably for real customers requires enterprise hosting, grounded knowledge retrieval, governed tool routers, durable memory, zero-key identity controls, and continuous telemetry. The official **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** demonstrates this **Use → Run → Improve** lifecycle by taking a LangGraph shopping assistant from local code to a hardened endpoint inside **[Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)**.
+
+### The 6 Production Capabilities Around the Hosted LangGraph Agent
+
+1. **Hosted LangGraph Orchestration and Managed Inference (`Lab 01`)**:
+    - Deploys your existing **[LangGraph](https://langchain-ai.github.io/langgraph/)** state graph onto managed **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** runtime infrastructure paired with **[Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)**, eliminating custom container boilerplate.
+2. **Distributed Tracing, Evaluations and Latency Optimization (`Lab 02` and `Lab 06`)**:
+    - Emits **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** spans and structured logs to **[Azure Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** while running automated quality evaluations (`Improve` loop) to catch regressions and systematically cut end-to-end latency.
+3. **Foundry IQ Grounding, Inventory Web API and MCP Toolbox (`Lab 03`)**:
+    - Routes agent tool execution through a unified **Toolbox** connecting **Foundry IQ** on **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** for grounded enterprise catalog knowledge alongside live Inventory REST APIs and **[Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction)** servers.
+4. **Persistent Multi-Session Agent Memory (`Lab 04`)**:
+    - Attaches **Foundry Memory** so the assistant retains customer context, size/style preferences, and cross-turn history cleanly instead of resetting state on every request.
+5. **Entra ID Identity, RBAC and Least-Privilege Governance (`Lab 05`)**:
+    - Secures every user, agent, and downstream resource call with **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis)** role-based access control (`RBAC`) and managed identities rather than static API keys.
+6. **Production Web Chat UX and Foundry Portal Operations (`Lab 06`)**:
+    - Exposes the hosted shopping assistant through a streaming **Web Chat** client (`Use` stage) while letting platform engineers inspect traces, prompts, and eval scorecards directly in the **Foundry Portal**.
+
+| Workshop Lab and Capability | Microsoft Foundry Agent Service Stack | Self-Hosted Kubernetes / Open-Source Equivalents | Production Risk Mitigated |
+| :--- | :--- | :--- | :--- |
+| **Lab 01 — Hosted Agent** | [LangGraph](https://langchain-ai.github.io/langgraph/) on [Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) + Foundry Models | FastAPI + LangGraph on [AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) / EKS / GKE + [vLLM](https://docs.vllm.ai/en/latest/) / LiteLLM | Fragile single-process laptop runtime |
+| **Lab 02 — Tracing and Evals** | [Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview) + Foundry Evaluations | [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) + [Langfuse](https://langfuse.com/docs) + [Promptfoo](https://www.promptfoo.dev/docs/intro/) / [Ragas](https://docs.ragas.io/en/stable/) | Silent quality regressions and blind p95 spikes |
+| **Lab 03 — Knowledge and Tools** | Foundry IQ ([Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)) + Toolbox + API / [MCP](https://modelcontextprotocol.io/introduction) | [Qdrant](https://qdrant.tech/documentation/) / Hybrid RAG + gVisor-sandboxed MCP servers | Un-grounded hallucinations and ad-hoc API glue |
+| **Lab 04 — Memory** | Foundry Memory managed state | [Redis](https://redis.io/docs/latest/) session cache + [PostgreSQL](https://www.postgresql.org/docs/) / Mem0 episodic memory | Stateless conversations forgetting user preferences |
+| **Lab 05 — Identity and Access** | [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis) RBAC + Managed Identity | OAuth2 OBO + [SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/) + K8s RBAC | Static secret sprawl and excessive agent privilege |
+| **Lab 06 — Web Chat and Latency** | Streaming Web Chat + Hosted Agent latency tuning | SSE / WebSocket gateway + async [Temporal](https://docs.temporal.io/) / [KEDA](https://keda.sh/docs/latest/) workers | Sluggish multi-hop UX and broken feedback loops |
+
+<center markdown="1">
+
+[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes showing Users, Foundry Agent Service Labs 01-06, Foundry IQ, Inventory API/MCP, Entra ID and Application Insights](/images/nubenetes_foundry_langgraph_agent_architecture.svg)](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
+
+</center>
+
+*Official Workshop &amp; Cross-Linked Hubs: **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** · [Microsoft Azure](azure.md#azure-ai-foundry) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
+
 
 ## AI and Agents
 
