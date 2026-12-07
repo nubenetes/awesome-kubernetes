@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrVM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="48%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="bannerVM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="darkVM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <marker id="arrBlueVM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369A1"/>
+    </marker>
+    <marker id="arrIndigoVM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#312E81"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrVM)"/>
+  <text x="44" y="44" fill="#99F6E4" font-size="13" font-weight="700" letter-spacing="2.2">NUBENETES ARCHITECTURE &amp; FINOPS BLUEPRINT</text>
+  <text x="44" y="81" fill="#FFFFFF" font-size="28" font-weight="800" letter-spacing="-0.4">When to Switch: VMs + Docker/Podman vs. Serverless Containers vs. Kubernetes</text>
+  <rect x="1152" y="38" width="404" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1354" y="65" text-anchor="middle" fill="#CCFBF1" font-size="12.5" font-weight="700" letter-spacing="0.8">FINOPS · VOLUMETRY · HA · MIGRATION PATH</text>
+  <rect x="36" y="118" width="1528" height="42" rx="10" fill="url(#bannerVM)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="126" width="168" height="26" rx="6" fill="#0F172A"/>
+  <text x="132" y="143.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.8">GRADUATION PRINCIPLE</text>
+  <text x="232" y="144" fill="#1E293B" font-size="14.5" font-weight="700">Avoid premature K8s complexity: Respect the fixed K8s FinOps baseline tax, decouple stateful DB/Kafka first &amp; graduate by triggers</text>
+  <rect x="36" y="174" width="482" height="560" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.8"/>
+  <path d="M 36 188 Q 36 174 50 174 L 504 174 Q 518 174 518 188 L 518 236 L 36 236 Z" fill="#0F766E"/>
+  <text x="54" y="200" fill="#CCFBF1" font-size="10.8" font-weight="800" letter-spacing="1.0">STAGE 1 · MVP &amp; EARLY GROWTH · ~€40–€250 / MO</text>
+  <text x="54" y="224" fill="#FFFFFF" font-size="19.5" font-weight="800">1–2 VMs + Docker / Podman</text>
+  <rect x="52" y="252" width="450" height="122" rx="10" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="66" y="276" fill="#0F766E" font-size="11.5" font-weight="800" letter-spacing="0.6">ALL-IN-ONE HOST + PER-REPO CI/CD</text>
+  <text x="66" y="302" fill="#1E293B" font-size="12.8" font-weight="500">Stack: Nginx + App + AI Engine + Kafka + DB on 1–2 hosts</text>
+  <text x="66" y="327" fill="#1E293B" font-size="12.8" font-weight="500">Runtime: Docker Engine / Compose or rootless Podman</text>
+  <text x="66" y="352" fill="#1E293B" font-size="12.8" font-weight="500">CI/CD: 1 Bitbucket Pipeline YAML/repo → SSH / restart</text>
+  <rect x="52" y="390" width="450" height="122" rx="10" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="66" y="414" fill="#0F766E" font-size="11.5" font-weight="800" letter-spacing="0.6">SWEET SPOT &amp; VOLUMETRY</text>
+  <text x="66" y="440" fill="#1E293B" font-size="12.8" font-weight="500">1–8 services · 1 team (2–6 devs) · &lt;99.5% SLA tolerance</text>
+  <text x="66" y="465" fill="#1E293B" font-size="12.8" font-weight="500">Predictable low RPS (&lt;50–150 req/s) · Single AZ / node</text>
+  <text x="66" y="490" fill="#1E293B" font-size="12.8" font-weight="500">FinOps Win: Zero control-plane tax, zero cross-AZ fees</text>
+  <rect x="52" y="528" width="450" height="190" rx="10" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.5"/>
+  <text x="66" y="554" fill="#9F1239" font-size="11.3" font-weight="800" letter-spacing="0.5">TECHNICAL &amp; FINOPS BREAKING POINTS (SWITCH WHEN...)</text>
+  <text x="66" y="584" fill="#0F172A" font-size="12.7" font-weight="600">• Noisy-neighbor OOM: AI Engine / Kafka starves DB memory</text>
+  <text x="66" y="617" fill="#0F172A" font-size="12.7" font-weight="600">• Single-VM blast radius: OS patch or disk full kills all apps</text>
+  <text x="66" y="650" fill="#0F172A" font-size="12.7" font-weight="600">• Deployment lock: Concurrent Bitbucket runs overwrite state</text>
+  <text x="66" y="683" fill="#0F172A" font-size="12.7" font-weight="600">• Scaling mismatch: Must over-provision whole VM for 1 service</text>
+  <rect x="556" y="174" width="482" height="560" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 556 188 Q 556 174 570 174 L 1024 174 Q 1038 174 1038 188 L 1038 236 L 556 236 Z" fill="#0369A1"/>
+  <text x="574" y="200" fill="#BAE6FD" font-size="10.8" font-weight="800" letter-spacing="1.0">STAGE 2 · BURSTY &amp; LEAN TEAMS · ~€80–€600 / MO</text>
+  <text x="574" y="224" fill="#FFFFFF" font-size="19.5" font-weight="800">ACA / Cloud Run / Fargate</text>
+  <rect x="572" y="252" width="450" height="122" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.3"/>
+  <text x="586" y="276" fill="#0369A1" font-size="11.5" font-weight="800" letter-spacing="0.6">SERVERLESS K8S / CONTAINERS + MANAGED STATE</text>
+  <text x="586" y="302" fill="#1E293B" font-size="12.8" font-weight="500">Compute: Azure Container Apps, Cloud Run, AWS Fargate</text>
+  <text x="586" y="327" fill="#1E293B" font-size="12.8" font-weight="500">Data/Events: Managed Postgres + Managed Kafka/Event Hubs</text>
+  <text x="586" y="352" fill="#1E293B" font-size="12.8" font-weight="500">Deploy: Bitbucket pushes OCI image → API revision rollout</text>
+  <rect x="572" y="390" width="450" height="122" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.3"/>
+  <text x="586" y="414" fill="#0369A1" font-size="11.5" font-weight="800" letter-spacing="0.6">SWEET SPOT &amp; VOLUMETRY</text>
+  <text x="586" y="440" fill="#1E293B" font-size="12.8" font-weight="500">5–25 services · 1–3 teams · HTTP &amp; KEDA queue workers</text>
+  <text x="586" y="465" fill="#1E293B" font-size="12.8" font-weight="500">Bursty AI &amp; webhook traffic; scale-to-zero saves 40–70% idle</text>
+  <text x="586" y="490" fill="#1E293B" font-size="12.8" font-weight="500">FinOps Win: Zero VM patching &amp; zero dedicated SRE payroll</text>
+  <rect x="572" y="528" width="450" height="190" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="586" y="554" fill="#92400E" font-size="11.3" font-weight="800" letter-spacing="0.5">INFLECTION POINTS → GRADUATE TO FULL K8S WHEN...</text>
+  <text x="586" y="584" fill="#0F172A" font-size="12.7" font-weight="600">• Steady 24/7 load exceeds ~60–100 vCPU (per-sec premium)</text>
+  <text x="586" y="617" fill="#0F172A" font-size="12.7" font-weight="600">• Custom GPUs / CUDA drivers, MIG slicing, or eBPF / CNI needs</text>
+  <text x="586" y="650" fill="#0F172A" font-size="12.7" font-weight="600">• Strict hybrid / on-prem portability or air-gapped VPCs</text>
+  <text x="586" y="683" fill="#0F172A" font-size="12.7" font-weight="600">• Deep service mesh, multi-tenant namespaces &amp; custom CRDs</text>
+  <rect x="1076" y="174" width="488" height="560" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="1.8"/>
+  <path d="M 1076 188 Q 1076 174 1090 174 L 1550 174 Q 1564 174 1564 188 L 1564 236 L 1076 236 Z" fill="#312E81"/>
+  <text x="1094" y="200" fill="#C7D2FE" font-size="10.8" font-weight="800" letter-spacing="1.0">STAGE 3 · SCALE &amp; FINOPS CROSSOVER · ~€450+ BASE</text>
+  <text x="1094" y="224" fill="#FFFFFF" font-size="19.5" font-weight="800">AKS / EKS / GKE / OpenShift / K3s</text>
+  <rect x="1092" y="252" width="456" height="122" rx="10" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.3"/>
+  <text x="1106" y="276" fill="#312E81" font-size="11.5" font-weight="800" letter-spacing="0.6">DECLARATIVE GITOPS + BIN-PACKING PLATFORM</text>
+  <text x="1106" y="302" fill="#1E293B" font-size="12.8" font-weight="500">Platforms: AKS, EKS, GKE, OpenShift, or K3s (on-prem)</text>
+  <text x="1106" y="327" fill="#1E293B" font-size="12.8" font-weight="500">CD: Bitbucket builds image → Argo CD GitOps reconciles</text>
+  <text x="1106" y="352" fill="#1E293B" font-size="12.8" font-weight="500">State: Cloud DB/Kafka OR Strimzi + CloudNativePG</text>
+  <rect x="1092" y="390" width="456" height="122" rx="10" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.3"/>
+  <text x="1106" y="414" fill="#312E81" font-size="11.5" font-weight="800" letter-spacing="0.6">SWEET SPOT &amp; VOLUMETRY</text>
+  <text x="1106" y="440" fill="#1E293B" font-size="12.8" font-weight="500">15+ microservices · 3+ teams · ≥99.9% multi-AZ HA SLAs</text>
+  <text x="1106" y="465" fill="#1E293B" font-size="12.8" font-weight="500">High 24/7 compute (&gt;15–20 nodes) or multi-node GPU fleets</text>
+  <text x="1106" y="490" fill="#1E293B" font-size="12.8" font-weight="500">Governance: Zero-trust RBAC, NetworkPolicy, Kyverno</text>
+  <rect x="1092" y="528" width="456" height="190" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="1106" y="554" fill="#065F46" font-size="11.3" font-weight="800" letter-spacing="0.5">FINOPS CROSSOVER (WHY K8S WINS AT SCALE)</text>
+  <text x="1106" y="584" fill="#0F172A" font-size="12.7" font-weight="600">• Spot &amp; Karpenter bin-packing cuts node bills 30–55% vs VMs</text>
+  <text x="1106" y="617" fill="#0F172A" font-size="12.7" font-weight="600">• KEDA + HPA scale AI/Kafka consumers precisely by lag</text>
+  <text x="1106" y="650" fill="#0F172A" font-size="12.7" font-weight="600">• GPU time-slicing / MIG maximizes expensive AI VRAM yield</text>
+  <text x="1106" y="683" fill="#0F172A" font-size="12.7" font-weight="600">• OpenCost / Kubecost gives per-team &amp; per-repo chargeback</text>
+  <line x1="521" y1="454" x2="553" y2="454" stroke="#0369A1" stroke-width="2.6" marker-end="url(#arrBlueVM)"/>
+  <line x1="1041" y1="454" x2="1073" y2="454" stroke="#312E81" stroke-width="2.6" marker-end="url(#arrIndigoVM)"/>
+  <rect x="36" y="750" width="834" height="206" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="56" y="778" fill="#0F172A" font-size="14" font-weight="800" letter-spacing="0.4">FINOPS &amp; VOLUMETRY TRIGGER MATRIX (DECISION THRESHOLDS)</text>
+  <rect x="54" y="788" width="798" height="28" rx="6" fill="#F1F5F9"/>
+  <text x="68" y="806.5" fill="#475569" font-size="11.5" font-weight="800">TRIGGER AXIS</text>
+  <text x="234" y="806.5" fill="#0F766E" font-size="11.5" font-weight="800">STAGE 1 (1–2 VMs)</text>
+  <text x="444" y="806.5" fill="#0369A1" font-size="11.5" font-weight="800">STAGE 2 (SERVERLESS)</text>
+  <text x="656" y="806.5" fill="#312E81" font-size="11.5" font-weight="800">STAGE 3 (KUBERNETES)</text>
+  <line x1="54" y1="849" x2="852" y2="849" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="68" y="840" fill="#0F172A" font-size="12" font-weight="700">Monthly Fixed Tax</text>
+  <text x="234" y="840" fill="#334155" font-size="11.8" font-weight="500">€0 control plane; ~€40–€250 VM</text>
+  <text x="444" y="840" fill="#334155" font-size="11.8" font-weight="500">€0 control plane; pay-per-vCPU</text>
+  <text x="656" y="840" fill="#1E1B4B" font-size="11.8" font-weight="600">~€67 CP + NAT + LB + ≥3 AZ nodes</text>
+  <line x1="54" y1="881" x2="852" y2="881" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="68" y="872" fill="#0F172A" font-size="12" font-weight="700">Workloads &amp; Teams</text>
+  <text x="234" y="872" fill="#334155" font-size="11.8" font-weight="500">1–8 apps · 1 team · single host</text>
+  <text x="444" y="872" fill="#334155" font-size="11.8" font-weight="500">5–25 apps · spiky / scale-to-0</text>
+  <text x="656" y="872" fill="#1E1B4B" font-size="11.8" font-weight="600">15+ apps · 3+ teams · steady/GPU</text>
+  <line x1="54" y1="913" x2="852" y2="913" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="68" y="904" fill="#0F172A" font-size="12" font-weight="700">Availability SLA</text>
+  <text x="234" y="904" fill="#334155" font-size="11.8" font-weight="500">Best-effort / single-VM recovery</text>
+  <text x="444" y="904" fill="#334155" font-size="11.8" font-weight="500">99.9% managed multi-AZ revisions</text>
+  <text x="656" y="904" fill="#1E1B4B" font-size="11.8" font-weight="600">≥99.95% self-heal + multi-AZ HA</text>
+  <text x="68" y="936" fill="#0F172A" font-size="12" font-weight="700">CI/CD &amp; Data State</text>
+  <text x="234" y="936" fill="#334155" font-size="11.8" font-weight="500">Bitbucket SSH; DB/Kafka on VM</text>
+  <text x="444" y="936" fill="#334155" font-size="11.8" font-weight="500">Bitbucket → OCI; Managed DB</text>
+  <text x="656" y="936" fill="#1E1B4B" font-size="11.8" font-weight="600">Bitbucket CI + Argo CD; Decoupled</text>
+  <rect x="888" y="750" width="676" height="206" rx="14" fill="url(#darkVM)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="908" y="766" width="336" height="24" rx="12" fill="#312E81"/>
+  <text x="1076" y="782.5" text-anchor="middle" fill="#E0E7FF" font-size="11.3" font-weight="800" letter-spacing="0.9">SAFE 4-STEP MIGRATION PLAYBOOK</text>
+  <text x="908" y="814" fill="#FFFFFF" font-size="17" font-weight="800">How to Graduate Without a Big-Bang Outage</text>
+  <text x="908" y="844" fill="#E2E8F0" font-size="12.7" font-weight="500"><tspan fill="#7DD3FC" font-weight="800">1. Decouple State First:</tspan> Move PostgreSQL &amp; Kafka off the app VM to Managed DB/Kafka (or Strimzi) first.</text>
+  <text x="908" y="871" fill="#E2E8F0" font-size="12.7" font-weight="500"><tspan fill="#7DD3FC" font-weight="800">2. Split CI from CD:</tspan> Keep Bitbucket Pipelines building signed OCI images; move deploy to Argo CD.</text>
+  <text x="908" y="898" fill="#E2E8F0" font-size="12.7" font-weight="500"><tspan fill="#7DD3FC" font-weight="800">3. Evaluate Stage 2:</tspan> Test ACA / Cloud Run / Fargate before AKS/EKS if team &lt;2 platform engineers.</text>
+  <text x="908" y="925" fill="#E2E8F0" font-size="12.7" font-weight="500"><tspan fill="#7DD3FC" font-weight="800">4. Enforce FinOps Day 1:</tspan> Enable Karpenter Spot bin-packing, right-sized limits, KEDA &amp; OpenCost.</text>
+  <line x1="36" y1="972" x2="1564" y2="972" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="992" fill="#475569" font-size="12.5" font-weight="800" letter-spacing="1.2">NUBENETES.COM</text>
+  <text x="1564" y="992" text-anchor="end" fill="#64748B" font-size="12.5" font-weight="700" letter-spacing="0.8">CLOUD ARCHITECTURE &amp; FINOPS  |  VMS + DOCKER TO KUBERNETES</text>
+</svg>

@@ -29,6 +29,18 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_migration.svg)](images/nubenetes_vm_docker_to_kubernetes_migration.svg)
+
+</center>
+
+**When to Switch: 1–2 VMs + Docker/Podman vs. Serverless Containers vs. Managed Kubernetes**:
+
+- **Stage 1 — 1–2 VMs with [Docker Compose](https://docs.docker.com/compose/) / [Podman](https://podman.io/docs) (`~€40–€250/mo`)**: Running Nginx, application APIs, AI Engine, Kafka, and PostgreSQL on 1–2 VMs via per-repo [Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/) keeps control-plane overhead at `€0`. Graduate once **noisy-neighbor OOM** (AI/Kafka starving DBs), **single-VM blast radius**, **SSH deploy race conditions**, or **inability to scale individual services** threaten uptime.
+- **Stage 2 — Serverless Containers Stepping Stone (`~€80–€600/mo`)**: Before committing to full Kubernetes cluster ops, migrate stateless services and queue workers to **[Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)**, **[Google Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run)**, or **[AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)** with Managed DB/Kafka—capturing `40–70%` idle savings via **scale-to-zero** with zero node patching.
+- **Stage 3 — Managed Kubernetes & FinOps Crossover ([AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks), [EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), [GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [K3s](https://docs.k3s.io/))**: Managed Kubernetes carries a baseline infrastructure tax (`~€450+/mo` for control plane, NAT gateways, load balancers, and multi-AZ nodes), but once teams hit `15+` services, `3+` teams, `≥99.95%` HA SLAs, custom GPUs, or steady `60–100+` vCPU load, Spot bin-packing (**[Karpenter](https://karpenter.sh/docs/)**), lag autoscaling (**[KEDA](https://keda.sh/docs/latest/)**), and **[OpenCost](https://www.opencost.io/docs/)** ([FinOps Foundation](https://www.finops.org/framework/)) deliver `30–55%` lower unit compute cost. Always **decouple stateful DBs/Kafka first** and shift deployments from SSH scripts to declarative **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** GitOps.
+
 - [infoworld.com: 6 reasons to switch to managed Kubernetes](https://www.infoworld.com/article/2264256/6-reasons-to-switch-to-managed-kubernetes.html) Managed Kubernetes services have matured to the point where many enterprises are handing over the keys to their clusters. Here we identify some of the main drivers behind that trend.
 - [Allocatable memory and CPU in Kubernetes Nodes 🌟](https://learnkube.com/allocatable-resources) Not all CPU and memory in your Kubernetes nodes can be used to run Pods. how managed Kubernetes Services such AKS, EKS and GKE reserve resources for workloads, operating systems, daemons and Kubernetes agent.
 - [==armosec.io: Which Managed Kubernetes Is Right for Me?==](https://www.armosec.io/blog/which-managed-kubernetes-is-right-for-me) This blog will compare on-premises, or self-hosted,Kubernetes clusters to managed ones, as well as outline your options for Kubernetes in the cloud

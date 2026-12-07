@@ -783,6 +783,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes
+
+!!! info "When to Switch from 1–2 VMs + Docker/Podman to Serverless Containers or AKS / EKS / GKE / OpenShift"
+    Running `Nginx + App + AI Engine + Kafka + DB` on 1–2 VMs via **[Docker Compose](https://docs.docker.com/compose/) / [Podman](https://podman.io/docs)** and **[Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/)** minimizes early cost (`~€40–€250/mo`), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax (`~€450+/mo`). Know the exact **FinOps crossover**, **volumetry triggers**, when to use **Serverless Containers** ([ACA](https://learn.microsoft.com/en-us/azure/container-apps/overview) / [Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run) / [Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)), and how to decouple state first before migrating to **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)**, **[EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)**, **[GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview)**, **[OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)**, or **[K3s](https://docs.k3s.io/)**. Expand below or read the full playbook in [Managed Kubernetes in Public Cloud](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">FinOps · 1–2 VMs + Docker/Podman · ACA / Cloud Run / Fargate · AKS / EKS / GKE / OpenShift · GitOps</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">💶 Expand VMs + Docker to Serverless Containers &amp; Kubernetes FinOps Decision Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Stage 1 vs. Inflection Points ([Docker Compose](https://docs.docker.com/compose/), [Podman](https://podman.io/docs), [Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/))**
+    - Stay on 1–2 VMs (`~€40–€250/mo`) for 1–8 services and 1 team; graduate when AI/Kafka causes noisy-neighbor DB OOMs, SSH deploys race across repos, or single-host outages violate SLAs.
+2. **Serverless Stepping Stone vs. K8s FinOps Crossover ([ACA](https://learn.microsoft.com/en-us/azure/container-apps/overview), [Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run), [Karpenter](https://karpenter.sh/docs/), [KEDA](https://keda.sh/docs/latest/), [OpenCost](https://www.opencost.io/docs/))**
+    - Use Serverless Containers (`5–25` apps) for scale-to-zero burst savings; adopt **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)/[EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)/[GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview)/[OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** when `15+` services, GPU fleets, or `>60–100` steady vCPUs let Karpenter Spot bin-packing beat per-second premiums by `30–55%`.
+3. **Safe 4-Step Migration Path ([Argo CD](https://argo-cd.readthedocs.io/en/stable/), [FinOps Foundation](https://www.finops.org/framework/))**
+    - Decouple PostgreSQL &amp; Kafka off the app VM first, keep Bitbucket CI for signed OCI builds while moving CD to Argo CD GitOps, and enforce OpenCost + request limits from Day 1.
+
+👉 [**Explore the full FinOps thresholds and migration playbook in Managed Kubernetes →**](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"
