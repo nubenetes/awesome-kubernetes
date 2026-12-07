@@ -136,6 +136,7 @@ extra_css:
 
 extra_javascript:
   - static/v2_filter.js
+  - static/ai_atlas.js
 
 markdown_extensions:
   - admonition

@@ -852,13 +852,15 @@ module "virtual_network" {
 !!! info "Interactive Source and Vendor-Neutral Expansion (Inspired by Mapa de la IA)"
     This canonical reference adapts and expands the interactive 48-concept hexagonal atlas **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** into a **100% AI-agnostic, multi-cloud, and Kubernetes-ready architecture guide**. While the original artifact foregrounds selected Claude/Anthropic (`Contextual Retrieval`, `Skills`, `Claude Code`, `Prompt Caching`) and Microsoft Azure (`Azure Container Apps`, `Azure AI Foundry`) implementations, every layer below provides **vendor-neutral primitives alongside equivalents across OpenAI, Google Gemini, Mistral, open-weight models (`Llama`, `DeepSeek`, `Qwen`), AWS, GCP, and Kubernetes**. Watch the companion **[27-Part Video Masterclass on `@nubenetes`](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw)** or listen to the **[26-Minute Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA)**.
 
-<center markdown="1">
+<div class="ai-atlas-app" data-atlas-default="orq" data-svg-href="/images/nubenetes_ai_concept_atlas_48_hexagons.svg" markdown="1">
+  <div class="ai-atlas-fallback" markdown="1">
 
 [![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)
 
 *Interactive Inspiration: [Mapa de la IA (`#orq` Multi-Agent Orchestration)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq) · Expanded AI-Agnostic &amp; Cloud Native Synthesis by Nubenetes.*
 
-</center>
+  </div>
+</div>
 
 <center markdown="1">
 

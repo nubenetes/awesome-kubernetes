@@ -923,12 +923,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand the 48-Concept AI Atlas (8 Regions, 10-Step Route &amp; 27-Part Playlist + Podcast)</summary>
+<summary class="devops-stack-summary">🧭 Expand Interactive 48-Concept AI Atlas (Search, Region Filters, #orq &amp; 27 Videos)</summary>
 
-<div class="devops-stack-visual" markdown="1">
+<div class="ai-atlas-app" data-atlas-default="orq" data-svg-href="images/nubenetes_ai_concept_atlas_48_hexagons.svg" markdown="1">
+  <div class="ai-atlas-fallback devops-stack-visual" markdown="1">
 
 [![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
+  </div>
 </div>
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">

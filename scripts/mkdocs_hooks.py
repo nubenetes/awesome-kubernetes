@@ -20,7 +20,7 @@ from mkdocs.plugins import event_priority
 log = logging.getLogger("mkdocs.hooks")
 
 # Static assets whose URL should carry the release version as a cache-buster.
-_VERSIONED_ASSETS = ("v2_elite.css", "v2_filter.js")
+_VERSIONED_ASSETS = ("v2_elite.css", "v2_filter.js", "ai_atlas.js")
 
 
 def _resolve_version():
