@@ -729,6 +729,14 @@
 
 #### Kubernetes vs Docker
 
+<center markdown="1">
+
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](images/nubenetes_docker_plus_kubernetes_architecture.svg)](images/nubenetes_docker_plus_kubernetes_architecture.svg)
+
+</center>
+
+**Docker + Kubernetes (Not `vs.` — Packaging vs. Orchestration)**: **[Docker](https://docs.docker.com/)** acts as the *shipping container* that packages application code and dependencies into a portable **[OCI image](https://opencontainers.org/)** via `dockerd` → **[containerd](https://containerd.io/docs/)** → **[runc](https://github.com/opencontainers/runc)**, while **[Kubernetes](https://kubernetes.io/docs/concepts/overview/components/)** acts as the *cargo ship and port authority* that orchestrates clusters across nodes (`API Server`, `etcd`, `kube-scheduler`, `kubelet`), providing auto-scaling (**[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** / **[KEDA](https://keda.sh/docs/latest/)**), self-healing, **[Gateway API](https://gateway-api.sigs.k8s.io/)** load balancing, and zero-downtime rolling updates. Since Kubernetes removed `dockershim` in v1.24, cluster `kubelet` agents pull Docker-built OCI images from registries like **[Harbor](https://goharbor.io/docs/)** directly over the **[Container Runtime Interface (CRI)](https://kubernetes.io/docs/concepts/architecture/cri/)** via **[containerd](https://containerd.io/docs/)** or **[CRI-O](https://cri-o.io/)**.
+
 - [kinsta.com: Kubernetes vs Docker: The Difference Explained](https://kinsta.com/blog/kubernetes-vs-docker) If you’re trying to decide between Docker and #Kubernetes, you’re unlikely to reach a definitive answer. These two technologies are so fundamentally different that you can’t compare them directly.
 
 #### Kubernetes vs Docker Swarm

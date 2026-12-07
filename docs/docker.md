@@ -220,6 +220,26 @@
 
 ## Docker VS Kubernetes
 
+<center markdown="1">
+
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](images/nubenetes_docker_plus_kubernetes_architecture.svg)](images/nubenetes_docker_plus_kubernetes_architecture.svg)
+
+</center>
+
+**Not Competitors — Complementary Lifecycle Layers (`Docker + Kubernetes`)**:
+
+- **Docker = The Shipping Container (Build and Single-Host Runtime)**: Packages application code, libraries, and OS dependencies into a lightweight, portable OCI container image using **[Docker](https://docs.docker.com/)**, **[BuildKit](https://docs.docker.com/build/buildkit/)** (or **[Podman](https://podman.io/docs)**). Locally, the `Docker CLI` drives `dockerd` → **[containerd](https://containerd.io/docs/)** → **[runc](https://github.com/opencontainers/runc)** to guarantee consistent behavior from developer laptop to production.
+- **Kubernetes = The Cargo Ship and Port Authority (Multi-Node Orchestration)**: Once running dozens or hundreds of containers across servers, **[Kubernetes](https://kubernetes.io/docs/concepts/overview/components/)** schedules Pods onto clusters and continuously reconciles desired state (`Deployment`, `Service`, **[Gateway API](https://gateway-api.sigs.k8s.io/)**):
+    - **Auto-Scaling**: Dynamically scales replicas up or down under load via **[Horizontal Pod Autoscaler (HPA)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** and **[KEDA](https://keda.sh/docs/latest/)**.
+    - **Self-Healing**: Automatically restarts crashed containers, replaces failing Pods, and reschedules workloads off dead nodes.
+    - **Load Balancing & Zero-Downtime Updates**: Routes client traffic across healthy replicas with progressive rolling updates and instant rollbacks.
+
+**How They Work Together in 3 Steps (Plus the K8s v1.24+ CRI Reality)**:
+
+1. **Build**: Use [Docker](https://docs.docker.com/) / [BuildKit](https://docs.docker.com/build/buildkit/) to compile a deterministic **[OCI image](https://opencontainers.org/)** (`checkout:v2`).
+2. **Push & Sign**: Push the image to a container registry (such as **[Harbor](https://goharbor.io/docs/)**) and sign provenance with **[Sigstore Cosign](https://docs.sigstore.dev/)**.
+3. **Orchestrate via CRI**: Kubernetes nodes pull that standard OCI image directly via the **[Container Runtime Interface (CRI)](https://kubernetes.io/docs/concepts/architecture/cri/)** backed by **[containerd](https://containerd.io/docs/)** or **[CRI-O](https://cri-o.io/)** (`dockershim` was removed in Kubernetes v1.24 — `dockerd` is not required on cluster nodes).
+
 ## Docker for LLMs
   - [Docker for LLMs](https://www.docker.com/llm) - This page from Docker introduces how Docker can be leveraged to deploy and manage Large Language Models (LLMs), highlighting its capabilities in simplifying the LLM development lifecycle. It covers aspects like packaging models, managing dependencies, and scaling LLM applications.
 

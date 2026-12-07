@@ -745,6 +745,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)
+
+!!! info "Not Docker vs. Kubernetes — It Is Docker + Kubernetes Across the Delivery Lifecycle"
+    **[Docker](https://docs.docker.com/)** (*the shipping container*) packages application code and dependencies into deterministic **[OCI images](https://opencontainers.org/)** on a single host (`dockerd` → [containerd](https://containerd.io/docs/) → [runc](https://github.com/opencontainers/runc)), whereas **[Kubernetes](https://kubernetes.io/docs/concepts/overview/components/)** (*the cargo ship and port authority*) pulls those images through the **[CRI](https://kubernetes.io/docs/concepts/architecture/cri/)** ([containerd](https://containerd.io/docs/) / [CRI-O](https://cri-o.io/)) to deliver **auto-scaling** ([HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) / [KEDA](https://keda.sh/docs/latest/)), **self-healing**, **[Gateway API](https://gateway-api.sigs.k8s.io/)** load balancing, and zero-downtime updates. Expand below or read the full comparison in [Docker and Containers](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Docker + K8s · OCI Images · containerd &amp; CRI-O · Control Plane · HPA &amp; Self-Healing</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🐳 Expand Docker + Kubernetes Packaging vs. Orchestration Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Docker &amp; OCI Tooling — Single-Host Packaging ([Docker](https://docs.docker.com/), [BuildKit](https://docs.docker.com/build/buildkit/), [Podman](https://podman.io/docs))**
+    - Packages code, libraries, and dependencies into portable [OCI images](https://opencontainers.org/) (`dockerd` → [containerd](https://containerd.io/docs/) → [runc](https://github.com/opencontainers/runc)), pushed to registries like [Harbor](https://goharbor.io/docs/) and signed with [Sigstore Cosign](https://docs.sigstore.dev/).
+2. **Kubernetes Control Plane &amp; CRI — Fleet Orchestration ([K8s Components](https://kubernetes.io/docs/concepts/overview/components/), [CRI](https://kubernetes.io/docs/concepts/architecture/cri/), [CRI-O](https://cri-o.io/))**
+    - `kubectl apply` / GitOps reconciles [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) state via `API Server`, `etcd`, `Scheduler`, and `kubelet`, pulling Docker-built images natively via `containerd` or `CRI-O` (no `dockershim`).
+3. **The 4 Production Guarantees ([HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/), [KEDA](https://keda.sh/docs/latest/), [Gateway API](https://gateway-api.sigs.k8s.io/))**
+    - Combines replica **auto-scaling**, **self-healing** Pod restarts and node rescheduling, **load balancing** across healthy endpoints, and **zero-downtime** rolling updates with instant rollbacks.
+
+👉 [**Explore the full Docker + Kubernetes lifecycle blueprint in Docker →**](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"
