@@ -15,6 +15,7 @@ VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
 
 PLAYLIST_DATES = {
+    "PLfL-UbeVCZqs": "Dec 2026",
     "PLb6TCKk2t0DE": "Dec 2026",
     "PLIft90MRSSsI": "Nov 2026",
     "PLTnJqweOdjPU": "Nov 2026",
@@ -34,11 +35,11 @@ PLAYLIST_DATES = {
     "PLPshE-mkC590": "Nov 2026",
     "PLE9XanQNEMZs": "Dec 2026",
     "PLXDBfnEd7RX8": "Nov 2026",
-    "PLF-sI1t2ehbs": "Nov 2026",
+    "PLF-sI1t2ehbs": "Dec 2026",
     "PLIHPlQVunY48": "Dec 2026",
     "PLCvH88mzNLo8": "Nov 2026",
-    "PLUlxI33bzjWQ": "Nov 2026",
-    "PLAs2nHm8nh2A": "Nov 2026",
+    "PLUlxI33bzjWQ": "Dec 2026",
+    "PLAs2nHm8nh2A": "Dec 2026",
     "PLBZl7QsgYjrw": "Nov 2026",
     "PLNKD2Ya-t0zM": "Oct 2026",
     "PLCgDGrDt3kNU": "Oct 2026",
@@ -58,7 +59,7 @@ PLAYLIST_DATES = {
     "PLOb7y_S6Kcd8": "Sep 2026",
     "PLZ-bpd1sEISs": "Sep 2026",
     "PLR6nHneHUvqU": "Sep 2026",
-    "PLYbmzkhLGOtI": "Sep 2026",
+    "PLYbmzkhLGOtI": "Dec 2026",
     "PLMiMCcgzkPpw": "Sep 2026",
     "PLaqfcvWjZHso": "Sep 2026",
     "PLcgcGU_pGpv8": "Sep 2026",
@@ -72,7 +73,7 @@ PLAYLIST_DATES = {
     "PLMgCx_Yg_x48": "Sep 2026",
     "PLVaF5eQPP4Uc": "Sep 2026",
     "PLPVp_aWNumcM": "Sep 2026",
-    "PLBMAtCXWYfZA": "Nov 2026",
+    "PLBMAtCXWYfZA": "Dec 2026",
     "PLB-3xSV3dAoU": "Nov 2026",
 }
 
@@ -1505,7 +1506,7 @@ def generate_v2_videos():
     overview_content.extend([
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
-        '!!! info "59 Curated Architectural Tracks · Verified through December 2026"',
+        '!!! info "60 Curated Architectural Tracks · Verified through December 2026"',
         '    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across nine focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.',
         "",
         "### 🤖 Enterprise AI, Agents & Agentic SRE",
@@ -1528,12 +1529,13 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
+        '| **VMs & Docker to Kubernetes (FinOps & Migration)** | [Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) | `Dec 2026` | 27-part masterclass (6 deep dives + 21 Technical Shorts) companion to [`/managed-kubernetes-in-public-cloud/`](/managed-kubernetes-in-public-cloud/): when to stay on 1–2 VMs with Docker Engine / Podman and per-repo Bitbucket Pipelines, when to use Serverless Containers (ACA, Cloud Run, Fargate), and when to graduate to Managed Kubernetes (AKS, EKS, GKE, OpenShift, K3s & Talos Linux)—covering EUR FinOps crossover math, Cross-AZ/NAT taxes, blind CPU limits, stateful CDC/MirrorMaker 2 cutovers, OIDC/Cosign/Kyverno DevSecOps, AI GPUs, and the 10-point CTO Scorecard. |',
         '| **Azure Red Hat OpenShift (ARO HCP)** | [Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)](https://www.youtube.com/playlist?list=PLU_tovQ-veEc) | `Nov 2026` | 12-part engineering series (5 deep dives + 7 Shorts) on Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) GA: decoupled control-plane architecture, FinOps cost savings, workload isolation & governance, ARO vs AKS vs Container Apps, Isovalent eBPF/Cilium networking, and MCP AI integration. |',
         "| **NVIDIA Kubernetes Engine (NVKE)** | [Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide](https://www.youtube.com/playlist?list=PLPVDu1Q58BQM) | `Nov 2026` | Architectural deep dives and production engineering guide on NVIDIA Kubernetes Engine (NVKE) for self-hosted bare-metal GPU clouds: nvkectl kind-to-management-to-tenant cluster factory on Kubernetes 1.36.3 & Ubuntu 26.04/24.04 LTS, 13-module Go 1.27.4 workspace, PostgreSQL workflow_outbox + Temporal, CAPI v1.13.6 + CAPNICo v0.1.0, nvke-agent gRPC port 15005, TPM + SPIFFE/SPIRE 1.14.1, OVN-Kubernetes 2.4.2, and NVKR/AICR/CRE/NVSentinel DSX OS. |",
         "| **Red Hat OpenShift 5** | [Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide](https://www.youtube.com/playlist?list=PLXDBfnEd7RX8) | `Nov 2026` | Comprehensive architectural guide, technical deep dives, and production reference for Red Hat OpenShift 5: Kubernetes 1.36 and CRI-O 1.36 core, non-disruptive in-place updates from 4.22, 3-year release lifecycle, OpenShift Lightspeed autonomous AI triage, Model Context Protocol (MCP) server & gateway GA, OpenShift Virtualization 5 with QEMU Change Block Tracking (CBT) backups, Confidential Containers (CoCo) with hardware TEEs, and O-Cloud Manager edge deployments. |",
-        "| **Kubernetes Autoscaling Strategy** | [Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide](https://www.youtube.com/playlist?list=PLF-sI1t2ehbs) | `Nov 2026` | Comprehensive architectural guide, decision matrix, and production engineering reference for Kubernetes autoscaling across Layer 1 (Workload: HPA, VPA in-place resizing, KEDA, Knative KPA, predictive ML) and Layer 2 (Infrastructure: Cluster Autoscaler, Karpenter group-less provisioning, active consolidation, and PDB anti-conflict rules). |",
-        "| **Azure Container Strategy** | [Nubenetes Azure Container Strategy: ACI, Container Apps and AKS Architecture](https://www.youtube.com/playlist?list=PLUlxI33bzjWQ) | `Nov 2026` | Architectural decision guide and engineering deep dive on Azure Container Strategy: Azure Container Instances (ACI), Azure Container Apps (ACA), and Azure Kubernetes Service (AKS Standard and AKS Automatic). Covers the 5 decision dimensions (Control, Operations, Scale, Networking, Portability), KEDA queue scaling, Karpenter NAP, Envoy ingress, subnet delegation, persistent volumes, and FinOps idle-compute economics. |",
-        "| **Enterprise Kubernetes Platforms** | [Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu and Rancher](https://www.youtube.com/playlist?list=PLAs2nHm8nh2A) | `Nov 2026` | Strategic evaluation and multi-distribution matrix for enterprise Kubernetes platforms across cloud, hybrid on-premises, edge, and private data centers: AKS Standard/Automatic, AKS Local (Azure Arc / Azure Stack HCI), Red Hat OpenShift (ARO), VMware Tanzu (VKS), and SUSE Rancher (RKE2 fleet management). |",
+        "| **Kubernetes Autoscaling Strategy** | [Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide](https://www.youtube.com/playlist?list=PLF-sI1t2ehbs) | `Dec 2026` | Comprehensive architectural guide, decision matrix, and production engineering reference for Kubernetes autoscaling across Layer 1 (Workload: HPA, VPA in-place resizing, KEDA, Knative KPA, predictive ML) and Layer 2 (Infrastructure: Cluster Autoscaler, Karpenter group-less provisioning, active consolidation, and PDB anti-conflict rules). |",
+        "| **Azure Container Strategy** | [Nubenetes Azure Container Strategy: ACI, Container Apps and AKS Architecture](https://www.youtube.com/playlist?list=PLUlxI33bzjWQ) | `Dec 2026` | Architectural decision guide and engineering deep dive on Azure Container Strategy: Azure Container Instances (ACI), Azure Container Apps (ACA), and Azure Kubernetes Service (AKS Standard and AKS Automatic). Covers the 5 decision dimensions (Control, Operations, Scale, Networking, Portability), KEDA queue scaling, Karpenter NAP, Envoy ingress, subnet delegation, persistent volumes, and FinOps idle-compute economics. |",
+        "| **Enterprise Kubernetes Platforms** | [Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu and Rancher](https://www.youtube.com/playlist?list=PLAs2nHm8nh2A) | `Dec 2026` | Strategic evaluation and multi-distribution matrix for enterprise Kubernetes platforms across cloud, hybrid on-premises, edge, and private data centers: AKS Standard/Automatic, AKS Local (Azure Arc / Azure Stack HCI), Red Hat OpenShift (ARO), VMware Tanzu (VKS), and SUSE Rancher (RKE2 fleet management). |",
         "| **Red Hat OpenShift 4.20** | [Nubenetes OpenShift 4.20 Installation (Day 0 to Day 2)](https://www.youtube.com/playlist?list=PLDbL5Dh24a5g) | `Oct 2026` | End-to-end OpenShift 4.20 lifecycle across bare metal, VMware, Nutanix, and Hyper-V: ABI/IPI/UPI installers, SNO, HyperShift (HCP), ZTP, air-gapped mirroring, Day 1 hardening, etcd recovery, and OADP. |",
         "| **OpenShift Modernization** | [Nubenetes OpenShift Legacy Java and Air-Gapped Migration](https://www.youtube.com/playlist?list=PLOb7y_S6Kcd8) | `Sep 2026` | Air-gapped OpenShift architectures, legacy J2EE lift-and-shift container modernization, and zero-trust database routing in disconnected environments. |",
         "| **Multi-Distro Kubernetes** | [Nubenetes Multi-Distro Kubernetes and Portable Ingress](https://www.youtube.com/playlist?list=PLcgcGU_pGpv8) | `Sep 2026` | Portable Helm architecture across OpenShift, RKE2, K3s, kubeadm, and Tanzu with air-gapped ingress, MetalLB/Cilium networking, and HashiCorp Vault External Secrets. |",
@@ -1589,7 +1591,7 @@ def generate_v2_videos():
         "| :--- | :--- | :---: | :--- |",
         "| **Apache Kafka 4.x & Event Streaming** | [Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide](https://www.youtube.com/playlist?list=PLLNGug_lQ4z8) | `Nov 2026` | 14-part engineering track (7 architectural deep dives + 7 Shorts) covering Apache Kafka 4.0–4.4 internals: post-ZooKeeper KRaft `@metadata` consensus & Strimzi `KafkaNodePool` isolation, KIP-848 incremental consumer rebalancing & KIP-932 Share Groups (KIP-1222 lease renewal, KIP-1191 DLQs), Tiered Storage (KIP-405, KIP-1023, KIP-1241 delayed upload) to Diskless Kafka (KIP-1150, KIP-1163, AutoMQ, WarpStream, Redpanda Cloud Topics, Aiven Inkless), 5-byte Schema Registry wire contracts (Confluent, Karapace, Apicurio, AxonOps Go + MCP), MirrorMaker 2 multi-region DR & offset translation vs Cluster Linking, JMX P1 alerting (KIP-1291, KIP-714, Strimzi Drain Cleaner), and SRE broker benchmarks (Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS JetStream). |",
         "| **GitOps CI/CD (Jenkins, ArgoCD & Backstage)** | [Nubenetes GitOps CI/CD (Jenkins & ArgoCD)](https://www.youtube.com/playlist?list=PLPVp_aWNumcM) | `Sep 2026` | End-to-end declarative GitOps pipelines combining Jenkins, ArgoCD, Backstage Internal Developer Portals, Golden Path templates on GKE/OpenShift, and parameterized k6 load-testing validation gates. |",
-        "| **GitOps and ArgoCD** | [Nubenetes ArgoCD and GitOps Automation](https://www.youtube.com/playlist?list=PLYbmzkhLGOtI) | `Sep 2026` | Declarative GitOps deployments, ArgoCD ApplicationSets, sync waves, multi-cluster architectures, and progressive delivery on Kubernetes and OpenShift. |",
+        "| **GitOps and ArgoCD** | [Nubenetes ArgoCD and GitOps Automation](https://www.youtube.com/playlist?list=PLYbmzkhLGOtI) | `Dec 2026` | Declarative GitOps deployments, ArgoCD ApplicationSets, sync waves, multi-cluster architectures, and progressive delivery on Kubernetes and OpenShift. |",
         "| **Jenkins Pure GitOps** | [Nubenetes Jenkins Pure GitOps (Without Git Parameter)](https://www.youtube.com/playlist?list=PLMiMCcgzkPpw) | `Sep 2026` | Declarative pull-based GitOps architectures, multi-cluster delivery with ArgoCD, and automated canary rollouts eliminating manual Jenkins UI Git Parameter dropdowns. |",
         "| **Jenkins CI/CD Automation** | [Nubenetes Jenkins Git Parameter Automation](https://www.youtube.com/playlist?list=PLaqfcvWjZHso) | `Sep 2026` | Enterprise immutable promotion, SCM tagging, release validation, and CI/CD pipelines using the Jenkins Git Parameter plugin and GitOps delivery patterns. |",
         "| **Enterprise Modernization** | [Nubenetes TIBCO BWCE Modernization and GitOps](https://www.youtube.com/playlist?list=PLRz_DgUi73hc) | `Sep 2026` | Enterprise containerization, canary rollouts, Linux CFS CPU throttling tuning, and GitOps delivery pipelines for TIBCO BusinessWorks Container Edition (BWCE) on Kubernetes. |",
@@ -1605,7 +1607,7 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
-        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Nov 2026` | Curated deep-dive audio/video masterclasses covering AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
+        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
         "| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Nov 2026` | Masterclasses y análisis arquitectónicos en español: Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. [SPANISH CONTENT] |",
         "| **Awesome Kubernetes & Radar Guide** | [Nubenetes Awesome Kubernetes and Cloud Native Guide](https://www.youtube.com/playlist?list=PLH1sVn4CEfPY) | `Sep 2026` | Curated cloud-native architectural guides, 2026 Nubenetes V2 technology radars, Model Context Protocol (MCP) workflows, and production Kubernetes blueprints. |",
         "| **Cloud Native Tutorials** | [Nubenetes Cloud Native Architecture and Tutorials](https://www.youtube.com/playlist?list=PLQAXmE_Qq4bU) | `Sep 2026` | Foundational cloud-native architectures, split-brain DNS & FQDN routing, Jenkins/Traefik modernization tutorials, and platform engineering blueprints. |",
@@ -1615,6 +1617,7 @@ def generate_v2_videos():
 
     # Dynamically append any newly discovered @nubenetes playlists from inventory
     known_playlist_ids = {
+        "PLfL-UbeVCZqs",
         "PLb6TCKk2t0DE",
         "PLIft90MRSSsI",
         "PLTnJqweOdjPU",
