@@ -126,7 +126,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     **Verified Inventory & Trust Metrics:**
     - **V1 Base Archive**: 21,786 total resources indexed since 2018.
     - **V2 Elite Selection**: 17,619 curated references (80.9% density ratio).
-    - **Verified Online Links**: 13,542 / 17,619 (76.9%)
+    - **Verified Online Links**: 13,450 / 17,619 (76.3%)
     - **Fresh Ecosystem Signal (2025–2026)**: 4,731 recently published or actively maintained resources.
     - **Deep AI Architectural Summaries**: 12,406 / 17,619 (70.4%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 1,943 / 2,253 (86.2%) repositories tracked (1,485 with verified open-source licenses)
@@ -1512,7 +1512,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#claude" title="1 resources">Claude<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cli" title="1 resources">Cli<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#clojure-content" title="1 resources">Clojure<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#cloud-ai" title="92 resources">CLOUD-AI<span class="v2-heat-n">92</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="91 resources">CLOUD-AI<span class="v2-heat-n">91</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-native" title="1 resources">Cloud-Native<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-platform" title="1 resources">Cloud-Platform<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-posture" title="1 resources">Cloud-Posture<span class="v2-heat-n">1</span></a>
@@ -1624,7 +1624,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#elixir-content" title="1 resources">Elixir<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embodied-ai" title="1 resources">Embodied-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1694 resources">Emerging<span class="v2-heat-n">1694</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1690 resources">Emerging<span class="v2-heat-n">1690</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#emerging-architecture" title="1 resources">Emerging-Architecture<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#encoder" title="1 resources">Encoder<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#energy-efficiency" title="2 resources">Energy-Efficiency<span class="v2-heat-n">2</span></a>

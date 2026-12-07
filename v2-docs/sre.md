@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Site Reliability Engineering (SRE)"
 dimension: "Platform & Site Reliability"
-resource_count: 59
-fresh_2025_2026_count: 12
+resource_count: 58
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sre.md"
@@ -183,9 +183,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 #### Platform Democracy
 
   - **(2023)** [Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform](https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements.
-## Post-mortems
-
-  - **(2026)** [GitHub availability report: October 2026](https://blog.github.com/news-insights/company-news/github-availability-report-october-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Monthly SRE postmortem analyzing eight October 2026 service degradations alongside GitHub's large-scale Kubernetes and MySQL migration metrics into Azure Central US.
 ## Reliability Engineering (1)
 
 ### Cloud Native Paradigms

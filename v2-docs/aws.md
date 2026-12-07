@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Public Cloud Provider. Amazon Web Services"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 396
-fresh_2025_2026_count: 172
+resource_count: 395
+fresh_2025_2026_count: 171
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md"
@@ -983,9 +983,6 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 #### Forums
 
   - **(2023)** [AWS Forums](https://repost.aws) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy discussion forum resource for AWS developers troubleshooting infrastructure configurations and billing queries. Note: The platform has largely migrated to AWS Re:Post for community support.
-## Google Data Cloud
-
-  - **(2026)** [What's new with Google Data Cloud](https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Comprehensive Google Data Cloud release roundup featuring BigQuery SQL-native RAG, Apache Iceberg FGAC, AlloyDB BM25 hybrid search, and ADK/LangGraph agent observability.
 ## Graph Databases
 
   - **(2026)** [A Walkthrough of Neo4j Virtual Graph on Amazon S3 Tables](https://neo4j.com/blog/auradb/a-walkthrough-of-neo4j-virtual-graph-on-amazon-s3-tables) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Detailed technical walkthrough of querying Apache Iceberg tables in Amazon S3 Tables via zero-ETL Neo4j Virtual Graph deterministic Cypher-to-SQL translation.

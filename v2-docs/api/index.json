@@ -12,7 +12,7 @@
   "stats": {
     "v1_total_inventory": 21786,
     "v2_total_resources": 17619,
-    "v2_verified_online": 13542,
+    "v2_verified_online": 13450,
     "v2_fresh_2025_2026": 4731,
     "v2_deep_ai_summaries": 12406,
     "v2_cncf_projects": 64,
@@ -701,8 +701,8 @@
       "url": "https://nubenetes.com/ai/",
       "v1_url": "https://nubenetes.com/v1/ai/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 126,
-      "fresh_2025_2026_count": 84,
+      "resource_count": 125,
+      "fresh_2025_2026_count": 83,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2527,19 +2527,6 @@
           "summary": "A modern execution tool built by Google that lets developers write robust scripting pipelines using JavaScript or TypeScript. It automates child-process management, string escaping, and error checks. Live Grounding..."
         },
         {
-          "title": "How-To Secure A Linux Server",
-          "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 32006,
-          "gh_license": "CC-BY-SA-4.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user..."
-        },
-        {
           "title": "The Art of Command Line",
           "url": "https://github.com/jlevy/the-art-of-command-line",
           "year": "2015",
@@ -2577,6 +2564,19 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The premier journal for Linux kernel development, systems programming, and open-source community dynamics. Renowned for its unparalleled technical depth, LWN offers deep architectural analysis of kernel patches,..."
+        },
+        {
+          "title": "redhat.com: World domination with cgroups part 8: down and dirty with cgroup v2",
+          "url": "https://www.redhat.com/en/blog/world-domination-cgroups-part-8-down-and-dirty-cgroup-v2",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Deep architectural analysis of cgroup v2, detailing the unified resource hierarchy model, memory pressure stalls (PSI), and unified controllers. Essential reading for system engineers developing container..."
         }
       ]
     },
@@ -3234,19 +3234,6 @@
           "summary": "Backstage is an open-source framework created by Spotify for building customizable internal developer portals. It consolidates service catalogs, software templates, technical documentation, and observability plug-ins..."
         },
         {
-          "title": "How-To Secure A Linux Server",
-          "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 32006,
-          "gh_license": "CC-BY-SA-4.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user..."
-        },
-        {
           "title": "IaC Infrastructure as Code",
           "url": "https://nubenetes.com/iac",
           "year": "2026",
@@ -3258,6 +3245,19 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "Nubenetes architectural reference portal on Infrastructure as Code (IaC). Outlines fundamental philosophies, lifecycle management, and paradigm shifts of treating bare-metal, cloud, or cluster state as declarative,..."
+        },
+        {
+          "title": "How-To Secure A Linux Server",
+          "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 32006,
+          "gh_license": "CC-BY-SA-4.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user..."
         },
         {
           "title": "itnext.io: DevOps Big Picture (On-Premises)",
@@ -3723,8 +3723,8 @@
       "url": "https://nubenetes.com/sre/",
       "v1_url": "https://nubenetes.com/v1/sre/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sre.md",
-      "resource_count": 59,
-      "fresh_2025_2026_count": 12,
+      "resource_count": 58,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4713,8 +4713,8 @@
       "url": "https://nubenetes.com/securityascode/",
       "v1_url": "https://nubenetes.com/v1/securityascode/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md",
-      "resource_count": 64,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 63,
+      "fresh_2025_2026_count": 20,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5694,8 +5694,8 @@
       "url": "https://nubenetes.com/aws/",
       "v1_url": "https://nubenetes.com/v1/aws/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md",
-      "resource_count": 396,
-      "fresh_2025_2026_count": 172,
+      "resource_count": 395,
+      "fresh_2025_2026_count": 171,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",

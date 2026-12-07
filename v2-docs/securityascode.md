@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Security Policy as Code"
 dimension: "Hardened Infrastructure"
-resource_count: 64
-fresh_2025_2026_count: 21
+resource_count: 63
+fresh_2025_2026_count: 20
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md"
@@ -158,9 +158,6 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 #### State Of DevOps. Googles DevOps Research And Assessment DORA
 
   - [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com).
-## Privacylib
-
-  - **(2026)** [Joint Statement from OpenAI and Anthropic on Recent Advances in Cryptography](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — OpenAI and Anthropic disclose AI-assisted discovery of underlying mathematical weaknesses in internet cryptography and urge accelerated migration to NIST post-quantum standards.
 ## Public Cloud
 
 ### Azure Integration

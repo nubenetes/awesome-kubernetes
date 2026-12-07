@@ -770324,7 +770324,7 @@ https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -770344,6 +770344,7 @@ https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0:
   v2_locations:
   - ai-agents-mcp.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0
 https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0:
   title: Microsoft Agent Framework python-1.25.0
   description: "\U0001F31F - Python SDK release raising the minimum runtime to Python
@@ -770358,7 +770359,7 @@ https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -770378,6 +770379,7 @@ https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0:
   v2_locations:
   - ai-agents-mcp.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.28.0
 https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.28.0:
   title: Microsoft Agent Framework dotnet-1.28.0
   description: "\U0001F31F - .NET SDK release promoting the Microsoft Foundry computer-use
@@ -772331,7 +772333,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.24:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772351,6 +772353,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.24:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/langchain-ai/langgraph/releases/tag/1.2.25
 https://github.com/langchain-ai/langgraph/releases/tag/1.2.23:
   title: LangGraph Runtime v1.2.23
   description: "\U0001F31F - Aligns Send-dispatched tool-call state semantics with
@@ -772363,7 +772366,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.23:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772383,6 +772386,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.23:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/langchain-ai/langgraph/releases/tag/1.2.25
 https://github.com/langchain-ai/langgraph/releases/tag/1.2.22:
   title: LangGraph Runtime v1.2.22
   description: "\U0001F31F - Fixes thread-isolated child subgraph streaming and introduces
@@ -772395,7 +772399,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.22:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772415,6 +772419,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.22:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/langchain-ai/langgraph/releases/tag/1.2.25
 https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.2.1:
   title: LangGraph Checkpoint Postgres (v3.2.1)
   description: "\U0001F31F - PostgreSQL-backed checkpoint and storage saver release
@@ -772527,7 +772532,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772547,6 +772552,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0:
   title: Pydantic AI v2.77.0
   description: "\U0001F31F - Release improving Temporal retry semantics for FallbackModel
@@ -772561,7 +772567,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772581,6 +772587,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0:
   title: Pydantic AI v2.75.0
   description: "\U0001F31F - Security and control-flow release adding workspace authority
@@ -772594,7 +772601,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772614,6 +772621,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0:
   title: Pydantic AI v2.74.0
   description: "\U0001F31F - Major capability release adding core ComputerTool contracts
@@ -772628,7 +772636,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772648,6 +772656,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0:
   title: Pydantic AI v2.73.0
   description: "\U0001F31F - Release adding DeprecatedModelWarning diagnostics, OpenAI
@@ -772661,7 +772670,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772681,6 +772690,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0:
   title: Pydantic AI v2.71.0
   description: "\U0001F31F - Adds DeferredToolRequests.validated_args for accurate
@@ -772695,7 +772705,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772715,6 +772725,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0:
   v2_locations:
   - ai-eng-app-frameworks.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0
 https://github.com/fastapi/fastapi/releases/tag/0.165.2:
   title: FastAPI 0.165.2
   description: "\U0001F31F - Fixes OpenTelemetry 1.46 logging compatibility and documents
@@ -772760,7 +772771,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.165.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772780,6 +772791,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.165.0:
   v2_locations:
   - ai-eng-core-stack.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/fastapi/fastapi/releases/tag/0.165.2
 https://github.com/fastapi/fastapi/releases/tag/0.164.0:
   title: FastAPI 0.164.0
   description: "\U0001F31F - Adds configurable request body size limits (PR #16781),
@@ -772824,7 +772836,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.163.2:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772844,6 +772856,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.163.2:
   v2_locations:
   - ai-eng-core-stack.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/fastapi/fastapi/releases/tag/0.163.1
 https://github.com/fastapi/fastapi/releases/tag/0.163.1:
   title: FastAPI 0.163.1
   description: "\U0001F31F - Fixes OpenAPI schema generation for response models containing
@@ -772856,7 +772869,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.163.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -772876,6 +772889,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.163.1:
   v2_locations:
   - ai-eng-core-stack.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/fastapi/fastapi/releases/tag/0.163.0
 https://github.com/fastapi/fastapi/releases/tag/0.163.0:
   title: FastAPI 0.163.0
   description: "\U0001F31F - Introduces native dependency concurrency limits via Depends(max_concurrency=...)
@@ -773324,7 +773338,7 @@ https://github.com/rasbt/LLMs-from-scratch/commit/af6f1ca1b7f3b9b4f3f819ea976cf5
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -773344,6 +773358,7 @@ https://github.com/rasbt/LLMs-from-scratch/commit/af6f1ca1b7f3b9b4f3f819ea976cf5
   v2_locations:
   - ai-eng-core-stack.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/rasbt/LLMs-from-scratch/commit/af16e8a86fe950ba6d4cbd7f42a9d90506a948f7
 https://github.com/rasbt/LLMs-from-scratch/commit/edf9488fce0cab4762b877864e9c2a9a3ef6b5a5:
   title: 'LLMs-from-Scratch: Qwen3 From-Scratch Architecture Guide Update (edf9488)'
   description: "\U0001F31F - Late-November 2026 commit updating the Chapter 5 bonus
@@ -775335,7 +775350,7 @@ https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261125:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -775355,6 +775370,7 @@ https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261125:
   v2_locations:
   - ai-eng-infra-cloud.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124
 https://openai.com/index/control-room:
   title: 'Control Room: A central system to track and stop model workloads across
     our research infrastructure'
@@ -775825,7 +775841,7 @@ https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -775845,6 +775861,7 @@ https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0
 https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.0:
   title: Arize Phoenix v22.0.0
   description: "\U0001F31F - Major release introducing automated cost tracking for
@@ -775857,7 +775874,7 @@ https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -775877,6 +775894,7 @@ https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.0:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0
 https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-otel%403.1.1:
   title: '@arizeai/phoenix-otel v3.1.1'
   description: "\U0001F31F - Node.js OpenTelemetry tracing wrapper patch release built
@@ -776644,7 +776662,7 @@ https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -776664,6 +776682,7 @@ https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5
 https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5:
   title: DeepEval Python v4.3.5
   description: "\U0001F31F - Python release in the DeepEval v4.3 series supporting
@@ -776677,7 +776696,7 @@ https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -776697,6 +776716,7 @@ https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.4
 https://github.com/confident-ai/deepeval/releases/tag/typescript-v0.9.26:
   title: DeepEval TypeScript SDK (typescript-v0.9.26)
   description: "\U0001F31F - Open-source TypeScript SDK release bringing DeepEval's
@@ -778467,7 +778487,7 @@ https://github.com/topoteretes/cognee/releases/tag/v1.6.11:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -778487,6 +778507,7 @@ https://github.com/topoteretes/cognee/releases/tag/v1.6.11:
   v2_locations:
   - ai-rag-okf.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/topoteretes/cognee/releases/tag/v1.6.10
 https://github.com/topoteretes/cognee/releases/tag/v1.6.10:
   title: Cognee v1.6.10
   description: "\U0001F31F - Database connection-pooling and observability release
@@ -779049,7 +779070,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.41.0-rc.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -779069,6 +779090,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.41.0-rc.1:
   v2_locations:
   - ai-rag-okf.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/weaviate/weaviate/releases/tag/v1.41.0-rc.0
 https://github.com/weaviate/weaviate/releases/tag/v1.40.7:
   title: Weaviate v1.40.7
   description: "\U0001F31F - Production patch release for Weaviate v1.40 fixing 1M-tenant
@@ -779081,7 +779103,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.40.7:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -779101,6 +779123,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.40.7:
   v2_locations:
   - ai-rag-okf.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/weaviate/weaviate/releases/tag/v1.40.6
 https://github.com/weaviate/weaviate/releases/tag/v1.40.6:
   title: Weaviate v1.40.6
   description: "\U0001F31F - Patch release delivering security fixes, faster aggregations,
@@ -779177,7 +779200,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.41.0-rc.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -779197,6 +779220,7 @@ https://github.com/weaviate/weaviate/releases/tag/v1.41.0-rc.0:
   v2_locations:
   - ai-rag-okf.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/weaviate/weaviate/releases/tag/v1.41.0
 https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4:
   title: Ragas v0.4.4
   description: "\U0001F31F - Critical security and compatibility release for the Ragas
@@ -779643,7 +779667,7 @@ https://techcommunity.microsoft.com/blog/-/hosted-agents-in-your-own-virtual-net
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -779665,6 +779689,7 @@ https://techcommunity.microsoft.com/blog/-/hosted-agents-in-your-own-virtual-net
   v2_locations:
   - ai.md
   youtube_mosaic: {}
+  duplicate_of: https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup
 https://techcommunity.microsoft.com/blog/-/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/4574913:
   title: Gulf Air's Continuous Improvement Journey with Microsoft Foundry
   description: "\U0001F31F - Enterprise case study detailing how Gulf Air scaled voice
@@ -780557,7 +780582,7 @@ https://github.com/google/adk-python/releases/tag/v2.16.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -780577,6 +780602,7 @@ https://github.com/google/adk-python/releases/tag/v2.16.0:
   v2_locations:
   - ai.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/google/adk-python/releases/tag/v2.15.0
 https://github.com/google/adk-python/releases/tag/v2.15.1:
   title: Google ADK Python v2.15.1
   description: "\U0001F31F - Maintenance release for Google ADK Python delivering
@@ -780591,7 +780617,7 @@ https://github.com/google/adk-python/releases/tag/v2.15.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -780611,6 +780637,7 @@ https://github.com/google/adk-python/releases/tag/v2.15.1:
   v2_locations:
   - ai.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/google/adk-python/releases/tag/v2.15.0
 https://github.com/google/adk-python/releases/tag/v2.15.0:
   title: Google ADK Python v2.15.0
   description: "\U0001F31F - Feature release of Google ADK Python delivering up to
@@ -780761,7 +780788,7 @@ https://github.com/argoproj/argo-cd/releases/tag/v3.5.10:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -780781,6 +780808,7 @@ https://github.com/argoproj/argo-cd/releases/tag/v3.5.10:
   v2_locations:
   - argo.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/argoproj/argo-cd/releases/tag/v3.4.16
 https://github.com/argoproj/argo-cd/releases/tag/v3.4.16:
   title: Argo CD v3.4.16
   description: "\U0001F31F - Bug-fix patch release on the Argo CD 3.4 branch initializing
@@ -780857,7 +780885,7 @@ https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -780877,6 +780905,7 @@ https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.4:
   v2_locations:
   - argo.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.3
 https://github.com/argoproj/argo-cd/releases/tag/v3.6.3:
   title: Argo CD v3.6.3 Security and Stability Release
   description: "\U0001F31F - Critical security and maintenance release for Argo CD
@@ -781403,7 +781432,7 @@ https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781424,6 +781453,7 @@ https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data
   v2_locations:
   - aws.md
   youtube_mosaic: {}
+  duplicate_of: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud
 https://simonwillison.net/2026/Dec/4/datasette-lite:
   title: Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
   description: "\U0001F31F - Technical walkthrough of running the full server-side
@@ -781576,7 +781606,7 @@ https://github.com/opentofu/opentofu/releases/tag/v1.13.11:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781596,6 +781626,7 @@ https://github.com/opentofu/opentofu/releases/tag/v1.13.11:
   v2_locations:
   - aws-iac.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/opentofu/opentofu/releases/tag/v1.13.10
 https://github.com/opentofu/opentofu/releases/tag/v1.12.13:
   title: OpenTofu v1.12.13
   description: "\U0001F31F - Security backport release for OpenTofu 1.12.x upgrading
@@ -781676,7 +781707,7 @@ https://github.com/opentofu/opentofu/releases/tag/v1.13.9:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781696,6 +781727,7 @@ https://github.com/opentofu/opentofu/releases/tag/v1.13.9:
   v2_locations:
   - aws-iac.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/opentofu/opentofu/releases/tag/v1.13.10
 https://github.com/opentofu/opentofu/releases/tag/v1.12.12:
   title: OpenTofu v1.12.12 Release
   description: "\U0001F31F - Patch release in the OpenTofu v1.12 series resolving
@@ -781774,7 +781806,7 @@ https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.2
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781794,6 +781826,7 @@ https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.2
   v2_locations:
   - aws-iac.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.1
 https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.1:
   title: terraform-aws-eks v21.30.1
   description: "\U0001F31F - Patch release adding Bottlerocket NVIDIA FIPS AMI types
@@ -781806,7 +781839,7 @@ https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.1
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781826,6 +781859,7 @@ https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.1
   v2_locations:
   - aws-iac.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.0
 https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.30.0:
   title: terraform-aws-eks v21.30.0
   description: "\U0001F31F - Minor feature release adding support for EC2 placement.group_id
@@ -781905,7 +781939,7 @@ https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0-cluster
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -781925,6 +781959,7 @@ https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0-cluster
   v2_locations:
   - aws.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0-cluster
 https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0:
   title: VictoriaMetrics v1.156.0
   description: "\U0001F31F - Release introducing native -healthcheck CLI probes, cgroup
@@ -782244,7 +782279,7 @@ https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -782264,6 +782299,7 @@ https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2
   v2_locations:
   - aws.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.166.0
 https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.166.0:
   title: OpenTelemetry Collector scraper/scraperhelper v0.166.0
   description: "\U0001F31F - Go helper module providing `ControllerConfig`, periodic
@@ -783406,7 +783442,7 @@ https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0-rc.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -783426,6 +783462,7 @@ https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0-rc.1:
   v2_locations:
   - cicd-kubernetes-plugins.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0
 https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0-rc.0:
   title: KubeVirt v1.10.0-rc.0 Release
   description: "\U0001F31F - Release candidate for KubeVirt v1.10 targeting Kubernetes
@@ -784294,7 +784331,7 @@ https://github.com/sigstore/cosign/releases/tag/v3.1.6:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -784314,6 +784351,7 @@ https://github.com/sigstore/cosign/releases/tag/v3.1.6:
   v2_locations:
   - devsecops.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/sigstore/cosign/releases/tag/v3.1.5
 https://github.com/sigstore/cosign/releases/tag/v3.1.5:
   title: Sigstore Cosign v3.1.5
   description: "\U0001F31F - Maintenance release for Cosign v3.1.x updating the core
@@ -786294,7 +786332,7 @@ https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786314,6 +786352,7 @@ https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.0:
   v2_locations:
   - finops.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.1
 https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0:
   title: Terraform Provider for Vultr v2.34.0
   description: "\U0001F31F - Official Terraform provider v2.34.0 for Vultr, introducing
@@ -786427,7 +786466,7 @@ https://github.com/helm/helm/releases/tag/v4.3.2:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786447,6 +786486,7 @@ https://github.com/helm/helm/releases/tag/v4.3.2:
   v2_locations:
   - helm.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/helm/helm/releases/tag/v4.3.1
 https://github.com/helm/helm/releases/tag/v4.3.1:
   title: Helm v4.3.1 Patch Release
   description: "\U0001F31F - Patch release for Helm 4 resolving CRD wait hook behavior
@@ -786757,7 +786797,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786777,6 +786817,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4:
   v2_locations:
   - kubernetes-autoscaling.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3
 https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1:
   title: Karpenter v1.15.1 Release
   description: "\U0001F31F - Minimal chores cherry-pick patch release on the Karpenter
@@ -786789,7 +786830,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786809,6 +786850,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1:
   v2_locations:
   - kubernetes-autoscaling.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2
 https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3:
   title: Karpenter v1.14.3 (LTS) Release
   description: "\U0001F31F - LTS maintenance release for Karpenter v1.14.x upgrading
@@ -786821,7 +786863,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786841,6 +786883,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3:
   v2_locations:
   - kubernetes-autoscaling.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2
 https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0:
   title: Karpenter v1.15.0 Release
   description: "\U0001F31F - Major Karpenter minor release redesigning Node Auto Repair
@@ -786854,7 +786897,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -786874,6 +786917,7 @@ https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0:
   v2_locations:
   - kubernetes-autoscaling.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2
 https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2:
   title: Karpenter v1.14.2 (LTS Patch Release)
   description: "\U0001F31F - Patch release on the Karpenter v1.14 Long-Term Support
@@ -787148,7 +787192,7 @@ https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -787168,6 +787212,7 @@ https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.
   v2_locations:
   - kubernetes-client-libraries.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.14.6
 https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention:
   title: 'Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention'
   description: "\U0001F31F - Official Kubernetes Blog guide demonstrating how Linux
@@ -787253,7 +787298,7 @@ https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.9.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -787273,6 +787318,7 @@ https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.9.0:
   v2_locations:
   - kubernetes-monitoring.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0
 https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead:
   title: 'Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead'
   description: "\U0001F31F - STCLab SRE Team shares production fixes for OpenTelemetry
@@ -787394,7 +787440,7 @@ https://github.com/envoyproxy/gateway/releases/tag/v1.9.4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -787414,6 +787460,7 @@ https://github.com/envoyproxy/gateway/releases/tag/v1.9.4:
   v2_locations:
   - kubernetes-networking.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/envoyproxy/gateway/releases/tag/v1.10.0
 https://github.com/envoyproxy/gateway/releases/tag/v1.10.0:
   title: Envoy Gateway v1.10.0 Release
   description: "\U0001F31F - Feature and security release of Envoy Gateway introducing
@@ -787534,7 +787581,7 @@ https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -787554,6 +787601,7 @@ https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5:
   v2_locations:
   - kubernetes-networking.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.4
 https://github.com/cilium/cilium/releases/tag/1.20.5:
   title: Cilium 1.20.5 Release
   description: "\U0001F31F - Latest stable patch release on the Cilium 1.20 branch
@@ -788140,7 +788188,7 @@ https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc3:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788160,6 +788208,7 @@ https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc3:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc4
 https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14:
   title: Cluster API Provider Hetzner (CAPH) v1.1.14
   description: "\U0001F31F - Declarative Kubernetes Cluster API infrastructure provider
@@ -788174,7 +788223,7 @@ https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788194,6 +788243,7 @@ https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12
 https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12:
   title: Cluster API Provider Hetzner (CAPH) v1.1.12
   description: "\U0001F31F - Patch release for Cluster API Provider Hetzner (v1.1.12)
@@ -788206,7 +788256,7 @@ https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788226,6 +788276,7 @@ https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.11
 https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.11:
   title: Cluster API Provider Hetzner (CAPH) v1.1.11
   description: "\U0001F31F - Maintenance patch release for CAPH improving bare-metal
@@ -788270,7 +788321,7 @@ https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788290,6 +788341,7 @@ https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v0.14.10
 https://github.com/kubernetes-sigs/cluster-api-provider-openstack/releases/tag/v0.14.10:
   title: Kubernetes Cluster API Provider OpenStack (CAPO) v0.14.10
   description: "\U0001F31F - Official Kubernetes SIGs CAPO v0.14.x maintenance release
@@ -788372,7 +788424,7 @@ https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788392,6 +788444,7 @@ https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc1:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2
 https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.30.2:
   title: CloudNativePG v1.30.2
   description: "\U0001F31F - Recommended GA maintenance and security release defaulting
@@ -788621,7 +788674,7 @@ https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788641,6 +788694,7 @@ https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.0:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.9
 https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.9:
   title: Kubernetes SIGs Kueue v0.20.9
   description: "\U0001F31F - Maintenance patch release in the Kueue v0.20.x line resolving
@@ -788653,7 +788707,7 @@ https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.9:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -788673,6 +788727,7 @@ https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.9:
   v2_locations:
   - kubernetes-operators-controllers.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kubernetes-sigs/kueue/releases/tag/v0.19.16
 https://github.com/kubernetes-sigs/kueue/releases/tag/v0.19.16:
   title: Kubernetes SIGs Kueue v0.19.16
   description: "\U0001F31F - Patch release for Kubernetes-native job queueing controller
@@ -789116,7 +789171,7 @@ https://github.com/siderolabs/talos/releases/tag/v1.14.7:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789136,6 +789191,7 @@ https://github.com/siderolabs/talos/releases/tag/v1.14.7:
   v2_locations:
   - kubernetes-releases.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/siderolabs/talos/releases/tag/v1.13.13
 https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault:
   title: Building a secure foundation for AI on Kubernetes with HashiCorp Vault
   description: "\U0001F31F - Technical overview of four Vault 2.2 Kubernetes integrations
@@ -789288,7 +789344,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.5:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789308,6 +789364,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.5:
   v2_locations:
   - kubernetes-security.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.4
 https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.4:
   title: Kyverno v1.20.0-rc.4 (Release Candidate)
   description: "\U0001F31F - Pre-release candidate for Kyverno v1.20.0 bumping Helm
@@ -789320,7 +789377,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789340,6 +789397,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.4:
   v2_locations:
   - kubernetes-security.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3
 https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3:
   title: Kyverno v1.20.0-rc.3 (Release Candidate)
   description: "\U0001F31F - Pre-release candidate for Kyverno v1.20.0 resolving ValidatingPolicy
@@ -789352,7 +789410,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789372,6 +789430,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3:
   v2_locations:
   - kubernetes-security.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2
 https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2:
   title: Kyverno v1.20.0-rc.2 Release Candidate
   description: "\U0001F31F - Second release candidate for Kyverno 1.20, finalizing
@@ -789384,7 +789443,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789404,6 +789463,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2:
   v2_locations:
   - kubernetes-security.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.1
 https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.1:
   title: Kyverno v1.20.0-rc.1 Release Candidate
   description: "\U0001F31F - Initial release candidate for Kyverno 1.20 introducing
@@ -789726,7 +789786,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789746,6 +789806,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.1:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.0
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.19:
   title: KAI Scheduler v0.16.19
   description: "\U0001F31F - December 2026 maintenance patch for the KAI Scheduler
@@ -789758,7 +789819,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.19:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789778,6 +789839,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.19:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.18
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.9:
   title: KAI Scheduler v0.18.9
   description: "\U0001F31F - Patch release on the KAI Scheduler 0.18 line adding delete-protection
@@ -789790,7 +789852,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.9:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789810,6 +789872,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.9:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.18:
   title: KAI Scheduler v0.16.18
   description: "\U0001F31F - Maintenance release on the KAI Scheduler 0.16 branch
@@ -789822,7 +789885,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.18:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789842,6 +789905,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.18:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.17
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.14:
   title: KAI Scheduler v0.14.14
   description: "\U0001F31F - Maintenance patch release on the KAI Scheduler 0.14 line
@@ -789854,7 +789918,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.14:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789874,6 +789938,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.14:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8:
   title: KAI Scheduler v0.18.8
   description: "\U0001F31F - Maintenance release on the KAI Scheduler 0.18 branch
@@ -789886,7 +789951,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789906,6 +789971,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.0:
   title: KAI Scheduler v0.19.0
   description: "\U0001F31F - Major feature release introducing NvFraction GPU memory/fraction
@@ -789920,7 +789986,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789940,6 +790006,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.19.0:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.18.8
 https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.17:
   title: KAI Scheduler v0.16.17
   description: "\U0001F31F - Maintenance patch release on the KAI Scheduler 0.16 branch
@@ -789952,7 +790019,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.17:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -789972,6 +790039,7 @@ https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.16.17:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13
 ? https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/introducing-new-experiences-in-kubernetes-center-at-microsoft/ba-p/4569688
 : title: Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026
   description: "\U0001F31F - Enhancements to Azure Kubernetes Center introducing unified
@@ -790882,7 +790950,7 @@ https://github.com/openshift/hypershift/releases/tag/v0.1.89:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -790902,6 +790970,7 @@ https://github.com/openshift/hypershift/releases/tag/v0.1.89:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/openshift/hypershift/releases/tag/v0.1.88
 https://github.com/openshift/hypershift/releases/tag/v0.1.88:
   title: OpenShift HyperShift v0.1.88
   description: "\U0001F31F - HyperShift Operator v0.1.88 release delivering control-plane-operator
@@ -790914,7 +790983,7 @@ https://github.com/openshift/hypershift/releases/tag/v0.1.88:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -790934,6 +791003,7 @@ https://github.com/openshift/hypershift/releases/tag/v0.1.88:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/openshift/hypershift/releases/tag/v0.1.87
 https://github.com/openshift/hypershift/releases/tag/v0.1.87:
   title: OpenShift HyperShift v0.1.87
   description: "\U0001F31F - HyperShift Operator v0.1.87 release adding Karpenter
@@ -791075,7 +791145,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.7:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791095,6 +791165,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.7:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.2
 https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.4:
   title: OKD 5.1.0-okd-scos.ec.4 (Early Candidate Release)
   description: "\U0001F31F - Early candidate preview release of OKD 5.1 built on CentOS
@@ -791108,7 +791179,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791128,6 +791199,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.4:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.3
 https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.3:
   title: OKD 5.1.0-okd-scos.ec.3 (Early Candidate Release)
   description: "\U0001F31F - Accepted early candidate release of OKD 5.1 on CentOS
@@ -791142,7 +791214,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.3:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791162,6 +791234,7 @@ https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.3:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.2
 https://github.com/okd-project/okd/releases/tag/5.1.0-okd-scos.ec.2:
   title: OKD 5.1.0-okd-scos.ec.2 (Early Candidate Release)
   description: "\U0001F31F - Accepted OKD 5.1 early candidate build on CentOS Stream
@@ -791208,7 +791281,7 @@ https://github.com/okd-project/okd/releases/tag/5.0.0-okd-scos.9:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791228,6 +791301,7 @@ https://github.com/okd-project/okd/releases/tag/5.0.0-okd-scos.9:
   v2_locations:
   - ocp5.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/okd-project/okd/releases/tag/5.0.0-okd-scos.8
 https://github.com/okd-project/okd/releases/tag/5.0.0-okd-scos.8:
   title: OKD 5.0.0-okd-scos.8 (Stable Release)
   description: "\U0001F31F - Accepted stable OKD 5.0 release upgrading Kubernetes
@@ -791450,7 +791524,7 @@ https://github.com/harvester/harvester/releases/tag/v1.10.0-rc4:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791470,6 +791544,7 @@ https://github.com/harvester/harvester/releases/tag/v1.10.0-rc4:
   v2_locations:
   - kubernetes-on-premise.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/harvester/harvester/releases/tag/v1.10.0-rc2
 https://github.com/harvester/harvester/releases/tag/prime-v1.9.1:
   title: Harvester Prime v1.9.1 Enterprise Release
   description: "\U0001F31F - Enterprise-hardened SUSE Virtualization (Harvester Prime)
@@ -791551,7 +791626,7 @@ https://github.com/harvester/harvester/releases/tag/v1.8.3-rc1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791571,6 +791646,7 @@ https://github.com/harvester/harvester/releases/tag/v1.8.3-rc1:
   v2_locations:
   - kubernetes-on-premise.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/harvester/harvester/releases/tag/v1.10.0-rc2
 https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust:
   title: 'Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust'
   description: "\U0001F31F - Official architectural overview of PROM-116 and Distributed
@@ -791749,7 +791825,7 @@ https://github.com/prometheus/prometheus/releases/tag/v0.316.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791769,6 +791845,7 @@ https://github.com/prometheus/prometheus/releases/tag/v0.316.0:
   v2_locations:
   - prometheus.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/prometheus/prometheus/releases/tag/v0.313.6
 https://www.pulumi.com/blog/fips-images-ga:
   title: How FIPS led to leaner container images for everyone
   description: "\U0001F31F - Engineering deep-dive on shipping four generally available
@@ -791925,7 +792002,7 @@ https://github.com/scaleway/terraform-provider-scaleway/releases/tag/v2.94.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -791945,6 +792022,7 @@ https://github.com/scaleway/terraform-provider-scaleway/releases/tag/v2.94.1:
   v2_locations:
   - digitalocean.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/scaleway/terraform-provider-scaleway/releases/tag/v2.93.0
 https://github.com/scaleway/terraform-provider-scaleway/releases/tag/v2.93.0:
   title: Scaleway Terraform Provider v2.93.0
   description: "\U0001F31F - Feature-rich Scaleway Terraform provider release adding
@@ -791993,7 +792071,7 @@ https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792014,6 +792092,7 @@ https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic:
   v2_locations:
   - securityascode.md
   youtube_mosaic: {}
+  duplicate_of: https://openai.com/index/joint-statement-recent-advances-cryptography
 https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica:
   title: 'Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic
     applications'
@@ -792134,7 +792213,7 @@ https://blog.github.com/news-insights/company-news/github-availability-report-oc
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792155,6 +792234,7 @@ https://blog.github.com/news-insights/company-news/github-availability-report-oc
   v2_locations:
   - sre.md
   youtube_mosaic: {}
+  duplicate_of: https://github.blog/news-insights/company-news/github-availability-report-september-2026
 https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more:
   title: Terraform introduces tfpolicy support for Stacks, SCIM support, and more
   description: "\U0001F31F - HCP Terraform and Terraform Enterprise announce GA of
@@ -792303,7 +792383,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792323,6 +792403,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.1:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.0:
   title: BPG Proxmox Terraform Provider v0.125.0
   description: "\U0001F31F - Feature release enabling live disk moves on running Proxmox
@@ -792335,7 +792416,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792355,6 +792436,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.124.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.124.0:
   title: BPG Proxmox Terraform Provider v0.124.0
   description: "\U0001F31F - Release introducing the proxmox_cloudinit_bootstrap resource
@@ -792367,7 +792449,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.124.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792387,6 +792469,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.124.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.1:
   title: BPG Proxmox Terraform Provider v0.123.1
   description: "\U0001F31F - Security and stability patch blocking HTTP downgrade
@@ -792399,7 +792482,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.1:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792419,6 +792502,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.1:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0:
   title: BPG Proxmox Terraform Provider v0.123.0
   description: "\U0001F31F - Release enabling in-place LXC mount point volume swaps
@@ -792431,7 +792515,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792451,6 +792535,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.123.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.122.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.122.0:
   title: BPG Proxmox Terraform Provider v0.122.0
   description: "\U0001F31F - Release adding Ceph Metadata Server (MDS) management,
@@ -792463,7 +792548,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.122.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792483,6 +792568,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.122.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.121.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.121.0:
   title: BPG Proxmox Terraform Provider v0.121.0
   description: "\U0001F31F - Feature release introducing CephFS filesystem and storage
@@ -792495,7 +792581,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.121.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792515,6 +792601,7 @@ https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.121.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.120.0
 https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.120.0:
   title: BPG Proxmox Terraform Provider v0.120.0
   description: "\U0001F31F - Release adding CIDR/interface filters to wait_for_ip,
@@ -792560,7 +792647,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792580,6 +792667,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0
 https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0:
   title: Terraform Provider AzureRM v5.15.0
   description: "\U0001F31F - Feature-rich AzureRM provider release introducing HorizonDB
@@ -792592,7 +792680,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792612,6 +792700,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0
 https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0:
   title: Terraform Provider AzureRM v5.14.0
   description: "\U0001F31F - AzureRM provider release adding native Entra ID project
@@ -792624,7 +792713,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792644,6 +792733,7 @@ https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.13.0
 https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.13.0:
   title: Terraform Provider AzureRM v5.13.0
   description: "\U0001F31F - AzureRM provider release adding Cosmos DB backup instance
@@ -792755,7 +792845,7 @@ https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792775,6 +792865,7 @@ https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4
 https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.2:
   title: Terragrunt v1.2.2
   description: "\U0001F31F - Terragrunt release improving dependency discovery and
@@ -792788,7 +792879,7 @@ https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.2:
   resource_type: Tool
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -792808,6 +792899,7 @@ https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.2:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4
 https://github.com/terramate-io/terramate/releases/tag/v0.17.4:
   title: Terramate CLI v0.17.4
   description: "\U0001F31F - Maintenance release for the open-source IaC orchestration

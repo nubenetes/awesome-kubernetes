@@ -17,7 +17,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/ai-agents-mcp/" title="AI Agents & MCP — 556 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">556</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" title="MLOps — 147 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">147</span></a>
-<a class="topic-heatcell th-5" href="/ai/" title="AI — 126 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">126</span></a>
+<a class="topic-heatcell th-5" href="/ai/" title="AI — 125 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">125</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" title="AI RAG & OKF — 63 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/ai-eng-infra-cloud/" title="AI Engineering: Cloud & Kubernetes — 54 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">54</span></a>
 <a class="topic-heatcell th-4" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
@@ -85,7 +85,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/devops/" title="DevOps — 231 resources"><span class="topic-heatcell__name">DevOps</span><span class="topic-heatcell__n">231</span></a>
 <a class="topic-heatcell th-4" href="/project-management-methodology/" title="Project Management Methodology — 91 resources"><span class="topic-heatcell__name">Project Management Methodology</span><span class="topic-heatcell__n">91</span></a>
 <a class="topic-heatcell th-4" href="/developerportals/" title="Developer Portals — 81 resources"><span class="topic-heatcell__name">Developer Portals</span><span class="topic-heatcell__n">81</span></a>
-<a class="topic-heatcell th-4" href="/sre/" title="SRE — 59 resources"><span class="topic-heatcell__name">SRE</span><span class="topic-heatcell__n">59</span></a>
+<a class="topic-heatcell th-4" href="/sre/" title="SRE — 58 resources"><span class="topic-heatcell__name">SRE</span><span class="topic-heatcell__n">58</span></a>
 <a class="topic-heatcell th-4" href="/qa/" title="QA — 51 resources"><span class="topic-heatcell__name">QA</span><span class="topic-heatcell__n">51</span></a>
 <a class="topic-heatcell th-4" href="/test-automation-frameworks/" title="Test Automation Frameworks — 47 resources"><span class="topic-heatcell__name">Test Automation Frameworks</span><span class="topic-heatcell__n">47</span></a>
 <a class="topic-heatcell th-4" href="/performance-testing-with-jenkins-and-jmeter/" title="Performance Testing (Jenkins & JMeter) — 45 resources"><span class="topic-heatcell__name">Performance Testing (Jenkins & JMeter)</span><span class="topic-heatcell__n">45</span></a>
@@ -103,7 +103,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 208 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">208</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 191 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">191</span></a>
 <a class="topic-heatcell th-4" href="/iac/" title="IaC — 79 resources"><span class="topic-heatcell__name">IaC</span><span class="topic-heatcell__n">79</span></a>
-<a class="topic-heatcell th-4" href="/securityascode/" title="Security as Code — 64 resources"><span class="topic-heatcell__name">Security as Code</span><span class="topic-heatcell__n">64</span></a>
+<a class="topic-heatcell th-4" href="/securityascode/" title="Security as Code — 63 resources"><span class="topic-heatcell__name">Security as Code</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-3" href="/kustomize/" title="Kustomize — 22 resources"><span class="topic-heatcell__name">Kustomize</span><span class="topic-heatcell__n">22</span></a>
 <a class="topic-heatcell th-3" href="/pulumi/" title="Pulumi — 21 resources"><span class="topic-heatcell__name">Pulumi</span><span class="topic-heatcell__n">21</span></a>
 <a class="topic-heatcell th-3" href="/crossplane/" title="Crossplane — 11 resources"><span class="topic-heatcell__name">Crossplane</span><span class="topic-heatcell__n">11</span></a>
@@ -114,7 +114,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">Cloud Providers (Hyperscalers)</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/azure/" title="Azure — 414 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">414</span></a>
-<a class="topic-heatcell th-6" href="/aws/" title="AWS — 396 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">396</span></a>
+<a class="topic-heatcell th-6" href="/aws/" title="AWS — 395 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">395</span></a>
 <a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" title="Managed Kubernetes (Public Cloud) — 252 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">252</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" title="AWS Security — 89 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">89</span></a>
@@ -283,7 +283,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">32</span>
 - **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">10</span>
 - **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">63</span>
-- **[AI](./ai.md)** <span class="topic-count">126</span>
+- **[AI](./ai.md)** <span class="topic-count">125</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">34</span>
 - **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">31</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">147</span>
@@ -355,7 +355,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Project Management Tools](./project-management-tools.md)** <span class="topic-count">26</span>
 - **[QA](./qa.md)** <span class="topic-count">51</span>
 - **[Scaffolding](./scaffolding.md)** <span class="topic-count">9</span>
-- **[SRE](./sre.md)** <span class="topic-count">59</span>
+- **[SRE](./sre.md)** <span class="topic-count">58</span>
 - **[Test Automation Frameworks](./test-automation-frameworks.md)** <span class="topic-count">47</span>
 - **[TestOps](./testops.md)** <span class="topic-count">22</span>
 
@@ -373,7 +373,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kustomize](./kustomize.md)** <span class="topic-count">22</span>
 - **[Liquibase](./liquibase.md)** <span class="topic-count">11</span>
 - **[Pulumi](./pulumi.md)** <span class="topic-count">21</span>
-- **[Security as Code](./securityascode.md)** <span class="topic-count">64</span>
+- **[Security as Code](./securityascode.md)** <span class="topic-count">63</span>
 - **[Terraform](./terraform.md)** <span class="topic-count">435</span>
 
 </section>
@@ -390,7 +390,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AWS Security](./aws-security.md)** <span class="topic-count">89</span>
 - **[AWS Serverless](./aws-serverless.md)** <span class="topic-count">48</span>
 - **[AWS Storage](./aws-storage.md)** <span class="topic-count">26</span>
-- **[AWS](./aws.md)** <span class="topic-count">396</span>
+- **[AWS](./aws.md)** <span class="topic-count">395</span>
 - **[Azure](./azure.md)** <span class="topic-count">414</span>
 - **[DigitalOcean](./digitalocean.md)** <span class="topic-count">12</span>
 - **[Edge Computing](./edge-computing.md)** <span class="topic-count">19</span>
