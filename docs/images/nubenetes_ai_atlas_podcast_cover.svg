@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Nubenetes NotebookLM Podcast: Hardening Enterprise AI Beyond the Demo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="55%" stop-color="#0b1328"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="topStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="url(#bg)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="22" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="36" y="28" width="1208" height="6" rx="3" fill="url(#topStripe)"/>
+
+  <!-- Top Badges -->
+  <rect x="44" y="56" width="330" height="36" rx="18" fill="#083344" stroke="#22d3ee" stroke-width="1.6"/>
+  <text x="209" y="79" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#67e8f9" letter-spacing="1.2">NUBENETES · NOTEBOOKLM PODCAST</text>
+  <rect x="390" y="56" width="212" height="36" rx="18" fill="#431407" stroke="#fb923c" stroke-width="1.6"/>
+  <text x="496" y="79" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#fdba74" letter-spacing="1">26 MIN DEEP DIVE</text>
+  <rect x="618" y="56" width="206" height="36" rx="18" fill="#2e1065" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="721" y="79" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#ddd6fe" letter-spacing="1">48 CONCEPTS · #orq</text>
+
+  <!-- Hero Headline Left -->
+  <text x="44" y="168" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="58" font-weight="900" fill="#f8fafc" letter-spacing="-1">HARDENING</text>
+  <text x="44" y="232" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="58" font-weight="900" fill="#38bdf8" letter-spacing="-1">ENTERPRISE AI</text>
+  <text x="44" y="296" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="58" font-weight="900" fill="#f59e0b" letter-spacing="-1">BEYOND THE DEMO</text>
+
+  <text x="44" y="346" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="22" font-weight="700" fill="#e2e8f0">The 48-Concept AI Atlas · 8 Regions · AI-Agnostic &amp; Cloud Native</text>
+  <text x="44" y="378" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="600" fill="#94a3b8">Claude · Gemini · GPT · Mistral · Open Weights (vLLM) · ACA · Cloud Run · K8s</text>
+
+  <!-- Audio Waveform Decoration -->
+  <rect x="44" y="408" width="760" height="58" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="70" y="443" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="16" font-weight="800" fill="#f9a8d4">TWO-HOST AUDIO DEBATE</text>
+  <rect x="320" y="429" width="10" height="16" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="339" y="423" width="10" height="28" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="358" y="427" width="10" height="20" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="377" y="418" width="10" height="38" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="396" y="424" width="10" height="26" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="415" y="430" width="10" height="14" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="434" y="420" width="10" height="34" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="453" y="416" width="10" height="42" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="472" y="426" width="10" height="22" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="491" y="421" width="10" height="32" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="510" y="428" width="10" height="18" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="529" y="418" width="10" height="38" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="548" y="423" width="10" height="28" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="567" y="429" width="10" height="16" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="586" y="419" width="10" height="36" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="605" y="425" width="10" height="24" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="624" y="422" width="10" height="30" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="643" y="428" width="10" height="18" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="662" y="420" width="10" height="34" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="681" y="426" width="10" height="22" rx="5" fill="#ec4899" opacity="0.92"/>
+  <rect x="700" y="423" width="10" height="28" rx="5" fill="#f59e0b" opacity="0.92"/>
+  <rect x="719" y="429" width="10" height="16" rx="5" fill="#22d3ee" opacity="0.92"/>
+  <rect x="738" y="425" width="10" height="24" rx="5" fill="#ec4899" opacity="0.92"/>
+
+  <!-- 4 Bold Architectural Takeaway Pills -->
+  <rect x="44" y="492" width="286" height="96" rx="14" fill="#06281e" stroke="#34d399" stroke-width="1.8"/>
+  <text x="64" y="526" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="900" fill="#6ee7b7">Context Eng &amp; RAG</text>
+  <text x="64" y="553" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#d1fae5">Hybrid BM25 + Reranker</text>
+  <text x="64" y="574" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#a7f3d0">Ctx Retrieval vs GraphRAG</text>
+
+  <rect x="348" y="492" width="286" height="96" rx="14" fill="#2e1106" stroke="#fb923c" stroke-width="1.8"/>
+  <text x="368" y="526" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="900" fill="#fdba74">MCP &amp; #orq Rule</text>
+  <text x="368" y="553" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#ffedd5">Avoid 4-15x token trap:</text>
+  <text x="368" y="574" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#fed7aa">Split by CONTEXT, not role</text>
+
+  <rect x="652" y="492" width="286" height="96" rx="14" fill="#062c2b" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="672" y="526" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="900" fill="#99f6e4">Evals &amp; OWASP / EU</text>
+  <text x="672" y="553" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#ccfbf1">LLM Judge + CI + OTel</text>
+  <text x="672" y="574" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#99f6e4">gVisor + SPIFFE + EU AI Act</text>
+
+  <rect x="956" y="492" width="280" height="96" rx="14" fill="#0c2544" stroke="#60a5fa" stroke-width="1.8"/>
+  <text x="976" y="526" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="900" fill="#bfdbfe">FinOps &amp; Production</text>
+  <text x="976" y="553" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#dbeafe">50-90% Cache &amp; Batch API</text>
+  <text x="976" y="574" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="600" fill="#93c5fd">Serverless vs K8s / vLLM</text>
+
+  <!-- Right Side Decorative Hex Atlas Card -->
+  <rect x="838" y="114" width="398" height="352" rx="18" fill="#0a1628" stroke="#22d3ee" stroke-width="2"/>
+  <text x="1037" y="148" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#67e8f9" letter-spacing="0.9">8 REGIONS · 48 CONCEPTS</text>
+  <text x="1037" y="170" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Foundations to Hardened K8s &amp; Cloud APIs</text>
+  <polygon points="989.6,270.0 955.0,290.0 920.4,270.0 920.4,230.0 955.0,210.0 989.6,230.0" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <text x="955" y="255" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">ML</text>
+  <polygon points="1066.6,270.0 1032.0,290.0 997.4,270.0 997.4,230.0 1032.0,210.0 1066.6,230.0" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <text x="1032" y="255" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">LLM</text>
+  <polygon points="1143.6,270.0 1109.0,290.0 1074.4,270.0 1074.4,230.0 1109.0,210.0 1143.6,230.0" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <text x="1109" y="255" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">Ctx</text>
+  <polygon points="951.6,336.0 917.0,356.0 882.4,336.0 882.4,296.0 917.0,276.0 951.6,296.0" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <text x="917" y="321" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">RAG</text>
+  <polygon points="1028.6,336.0 994.0,356.0 959.4,336.0 959.4,296.0 994.0,276.0 1028.6,296.0" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <text x="994" y="321" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">MCP</text>
+  <polygon points="1105.6,336.0 1071.0,356.0 1036.4,336.0 1036.4,296.0 1071.0,276.0 1105.6,296.0" fill="#083344" stroke="#22d3ee" stroke-width="3.0"/>
+  <text x="1071" y="321" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">#orq</text>
+  <polygon points="1182.6,336.0 1148.0,356.0 1113.4,336.0 1113.4,296.0 1148.0,276.0 1182.6,296.0" fill="#2e1065" stroke="#a78bfa" stroke-width="2.0"/>
+  <text x="1148" y="321" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">Eval</text>
+  <polygon points="989.6,402.0 955.0,422.0 920.4,402.0 920.4,362.0 955.0,342.0 989.6,362.0" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <text x="955" y="387" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">OWASP</text>
+  <polygon points="1066.6,402.0 1032.0,422.0 997.4,402.0 997.4,362.0 1032.0,342.0 1066.6,362.0" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <text x="1032" y="387" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">EU AI</text>
+  <polygon points="1143.6,402.0 1109.0,422.0 1074.4,402.0 1074.4,362.0 1109.0,342.0 1143.6,362.0" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <text x="1109" y="387" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">K8s</text>
+  <text x="1037" y="446" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13" font-weight="700" fill="#f472b6">10-Step Production Learning Route</text>
+
+  <!-- Footer Bar -->
+  <line x1="44" y1="622" x2="1236" y2="622" stroke="#1e293b" stroke-width="2"/>
+  <text x="44" y="662" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="20" font-weight="900" fill="#f8fafc">@nubenetes</text>
+  <text x="200" y="662" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="17" font-weight="600" fill="#94a3b8">Cloud Native, Kubernetes, Agentic AI &amp; FinOps Masterclasses</text>
+  <rect x="974" y="638" width="262" height="36" rx="10" fill="#083344" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="1105" y="661" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="16" font-weight="900" fill="#67e8f9">nubenetes.com/ai/</text>
+</svg>
