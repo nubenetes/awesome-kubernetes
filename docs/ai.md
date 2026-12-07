@@ -18,6 +18,18 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg)](images/nubenetes_ai_concept_atlas_48_hexagons.svg)
+
+</center>
+
+**AI Concept Atlas (48 Concepts, 8 Regions — Vendor-Neutral Synthesis of [`Mapa de la IA (#orq)`](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq))**:
+
+- **8 Continental Domains (`48` Concepts)**: **Foundations (`6`)**, **Models (`6`)**, **Model Interaction (`5`)**, **Knowledge and RAG (`5`)**, **Agents (`9`, spotlighting `#orq` Multi-Agent Orchestration)**, **Evaluation (`4`)**, **Security and Ethics (`6`, `OWASP Top 10`, `NIST AI RMF`, `EU AI Act`)**, and **Production (`7`, Gateways, Caching, Batch, Containers, CI/CD, Serverless, Kubernetes)**.
+- **Multi-Agent Design Principle (`#orq`)**: Multi-agent coordination burns significantly more tokens than a single scoped agent; adopt it only for context-window limits, parallel execution, or strict isolation, and split agents **by context boundary rather than arbitrary task type**.
+- **AI-Agnostic &amp; Cloud-Neutral**: Read the complete 48-concept breakdown, 10-step learning path, and **Claude/Anthropic vs. OpenAI/Gemini/Open-Weight &amp; Kubernetes** translation matrix in the **[V2 AI Concept Atlas Guide](/ai/#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production)** or explore the interactive **[`Mapa de la IA` (`#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**.
+
   - **(2026)** [==AI for All: From Basics to GenAI Practice (NVIDIA Academy)==](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849) 🌟 - **Free (`$0` / `€0.00`)**, `3h 19m`, Certificate. Active self-paced NVIDIA Academy flagship introducing AI fundamentals, generative models, Agentic AI, Physical AI, and AI factory compute stacks (replaces retired infographics listings with verified live access).
   - **(2026)** [Agentic AI Explained (NVIDIA DLI)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1) 🌟 - **Free (`$0` / `€0.00`)**, `1h`. Active 2026 NVIDIA DLI course superseding the retired *Generative AI Explained* module, explaining how autonomous agents perceive, reason, invoke tools, and act reliably.
   - **(2026)** [==NVDLI: Fundamentals of Deep Learning (Open-Source)==](https://github.com/NVDLI/fundamentals-of-deep-learning) 🌟 - **Free (`$0` / `€0.00`)**, Apache-2.0 / CC BY 4.0. Open-source NVIDIA DLI Jupyter curriculum (`★289`, Brev-ready) covering neural networks, CNNs, transfer learning, and Transformers — the maintained open successor to *Building A Brain in 10 Minutes*.

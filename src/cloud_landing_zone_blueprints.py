@@ -847,4 +847,122 @@ module "virtual_network" {
 
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **28-Part VMs & Docker to Kubernetes FinOps Playlist (1 Podcast + 6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 """,
+    "ai.md": """## Architectural Blueprint: The 48-Concept AI Atlas (AI-Agnostic Map from Foundations to Production)
+
+!!! info "Interactive Source and Vendor-Neutral Expansion (Inspired by Mapa de la IA)"
+    This canonical reference adapts and expands the interactive 48-concept hexagonal atlas **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** into a **100% AI-agnostic, multi-cloud, and Kubernetes-ready architecture guide**. While the original artifact foregrounds selected Claude/Anthropic (`Contextual Retrieval`, `Skills`, `Claude Code`, `Prompt Caching`) and Microsoft Azure (`Azure Container Apps`, `Azure AI Foundry`) implementations, every layer below provides **vendor-neutral primitives alongside equivalents across OpenAI, Google Gemini, Mistral, open-weight models (`Llama`, `DeepSeek`, `Qwen`), AWS, GCP, and Kubernetes**.
+
+<center markdown="1">
+
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)
+
+*Interactive Inspiration: [Mapa de la IA (`#orq` Multi-Agent Orchestration)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq) · Expanded AI-Agnostic &amp; Cloud Native Synthesis by Nubenetes.*
+
+</center>
+
+### The 10-Step Learning Route from Fundamentals to Production
+
+The dashed path across the hexagonal continent defines a recommended progressive sequence from core mechanics to hardened APIs:
+
+1. **Machine Learning (`ML`)** — Statistical pattern learning from labeled/unlabeled datasets before deep neural architectures.
+2. **Large Language Models (`LLM`)** — Foundation autoregressive/transformer models predicting next tokens at web scale.
+3. **Tokens and Context (`Tok`)** — Subword billing/compute units and finite working-memory windows (`128k`–`2M` tokens) with attention-dilution limits.
+4. **Prompt Engineering (`Pr`)** — System instructions, few-shot examples, delimiters, and explicit task decomposition.
+5. **Retrieval-Augmented Generation (`RAG`)** — Injecting verified, timely domain documents into inference time instead of baking facts into weights.
+6. **Tool Use (`Tool`)** — Schema-validated function calling enabling models to query databases, APIs, and internal workflows.
+7. **Agents (`Ag`) and Multi-Agent Orchestration (`Orq` / `#orq`)** — Autonomous Observe→Plan→Act loops scaling into coordinated specialist graphs when single-context loops saturate.
+8. **Evaluations (`Eval`)** — Automated regression datasets, assertion suites, and LLM-as-a-judge gates before and after shipping prompts.
+9. **Prompt Injection Defense (`Inj`)** — Untrusted-data isolation, least-privilege tool scoping, and OWASP guardrails against hijacked instructions.
+10. **APIs, Caching, Containers and Production (`API`)** — Hardened REST/SSE gateways, prompt/KV caching, container packaging, and serverless or Kubernetes orchestration.
+
+### Complete 8-Region, 48-Concept AI-Agnostic Reference
+
+#### 1. Foundations (6 Concepts)
+
+1. **`ML` — Machine Learning**: Supervised, unsupervised, and reinforcement learning algorithms that extract statistical decision boundaries from data ([Google ML Crash Course](https://developers.google.com/machine-learning/crash-course)). Deep dive: [Artificial Intelligence](ai.md) and [MLOps](mlops.md).
+2. **`NN` — Neural Networks**: Multi-layer weighted graphs trained via backpropagation and gradient descent that learn non-linear representations across text, vision, and telemetry.
+3. **`Tr` — Transformers**: Self-attention sequence architecture introduced in *Attention Is All You Need* replacing sequential RNN bottlenecks with parallel GPU context modeling ([Hugging Face Transformers](https://huggingface.co/docs/transformers/index)).
+4. **`LLM` — Large Language Models**: Billion-parameter transformer models pretrained on internet corpora and aligned via SFT/RLHF/DPO for general reasoning, coding, and synthesis.
+5. **`Tok` — Tokens and Context Windows**: Tokenizers split text into ~0.75-word pieces driving API cost and latency; longer context windows do not eliminate "lost-in-the-middle" degradation, motivating deliberate context curation.
+6. **`Emb` — Embeddings**: Dense floating-point vectors (`768`–`3072` dims) encoding semantic similarity so search systems match intent rather than exact keywords ([OpenAI Embeddings](https://platform.openai.com/docs/guides/embeddings), [Gemini Embeddings](https://ai.google.dev/gemini-api/docs/embeddings)).
+
+#### 2. Models and Selection (6 Concepts)
+
+1. **`Cla` — Claude (Anthropic)**: Opus, Sonnet, and Haiku family known for strong software engineering, instruction adherence, extended thinking, and long-horizon agentic coding ([Anthropic Docs](https://docs.anthropic.com/en/docs/welcome)).
+2. **`Gem` — Gemini (Google DeepMind)**: Natively multimodal frontier models (`Pro`, `Flash`, `Flash-Lite`) with multi-million-token context windows and native audio/video understanding ([Gemini API Docs](https://ai.google.dev/gemini-api/docs)).
+3. **`GPT` — GPT and o-Series (OpenAI)**: General-purpose multimodal frontier models paired with test-time reasoning `o`-series / reasoning-effort tiers ([OpenAI API Docs](https://platform.openai.com/docs/overview)).
+4. **`Mis` — Mistral AI**: European frontier and open-weight models (`Mistral Large`, `Codestral`, `Pixtral`, `Mixtral`) balancing multilingual strength and sovereign hosting ([Mistral Docs](https://docs.mistral.ai/)).
+5. **`Open` — Open-Weight and Local Models**: Transparent-weight models (`Meta Llama`, `DeepSeek`, `Qwen`, `Gemma`, `Phi`, `IBM Granite`) runnable on private GPUs via [vLLM](https://docs.vllm.ai/en/latest/), [SGLang](https://docs.sglang.ai/), or [Ollama](https://ollama.com/) for zero external data egress.
+6. **`Pick` — Model Routing and Selection**: Tiered routing sending classification/extraction to fast small models, complex architecture/coding to frontier models, and bulk steady-state workloads to quantized open weights via [LiteLLM](https://docs.litellm.ai/docs/) or Envoy AI Gateway.
+
+#### 3. Model Interaction and Reasoning (5 Concepts)
+
+1. **`Pr` — Prompt Engineering**: Writing unambiguous system roles, constraints, negative examples, and verification criteria ([Anthropic Prompt Library](https://docs.anthropic.com/en/prompt-library/library), [OpenAI Prompt Engineering](https://platform.openai.com/docs/guides/prompt-engineering)).
+2. **`Ctx` — Context Engineering**: Treating the entire prompt payload (system prompt, memory, retrieved chunks, tool definitions, history compaction) as scarce runtime RAM rather than ad-hoc chat text.
+3. **`JSON` — Structured Outputs**: Enforcing strict JSON Schema / grammar-constrained decoding (`Pydantic`, `response_format`) so downstream microservices never break on prose wrapper text.
+4. **`Rsn` — Reasoning (Extended Thinking)**: Allocating explicit hidden scratchpad/test-time compute tokens (`Claude Extended Thinking`, `OpenAI Reasoning Effort`, `Gemini Thinking`) for multi-step math, code refactoring, and architecture reviews.
+5. **`MM` — Multimodal**: Single-pass inference over interleaved text, codebases, diagrams, PDFs, audio, and video streams without fragile OCR pre-pipelines.
+
+#### 4. Knowledge and RAG (5 Concepts)
+
+1. **`RAG` — Retrieval-Augmented Generation**: Grounding answers on private, auditable enterprise corpora with inline source citations; explore full patterns in [AI RAG, OKF and GraphRAG](ai-rag-okf.md).
+2. **`Vec` — Vector Search**: Approximate Nearest Neighbor (`HNSW`, `IVF-PQ`) similarity lookups inside dedicated or converged engines ([Qdrant](https://qdrant.tech/documentation/), [Weaviate](https://weaviate.io/developers/weaviate), [Milvus](https://milvus.io/docs), [pgvector](https://github.com/pgvector/pgvector)).
+3. **`Hyb` — Hybrid Search**: Merging dense vector semantics with sparse `BM25` lexical matching (plus Reciprocal Rank Fusion and cross-encoder rerankers) so exact SKUs, error codes, and YAML keys never get missed.
+4. **`Chk` — Chunking**: Structure-aware document segmentation preserving Markdown headings, code blocks, tables, and hierarchical parent context (`Docling`, `LlamaParse`, `Unstructured`).
+5. **`CR` — Contextual Retrieval (and GraphRAG / OKF)**: Prepending document-level situational context to each chunk before indexing (pioneered by Anthropic's [Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval)), complemented vendor-neutrally by **GraphRAG**, hierarchical vectorless indexes, and **Open Knowledge Format (`OKF`)** metadata envelopes.
+
+#### 5. Agents and Multi-Agent Orchestration (9 Concepts)
+
+1. **`Ag` — What Is an Agent?**: Unlike static workflow chains, an agent autonomously perceives environment state, reasons over a goal, invokes tools, inspects errors, and iterates until completion criteria pass ([Anthropic: Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents)).
+2. **`Tool` — Tool Use (Function Calling)**: Declarative JSON schemas bridging model reasoning to deterministic read/write APIs with explicit validation and human-in-the-loop (HITL) approvals for mutating calls.
+3. **`MCP` — Model Context Protocol**: Open client-server protocol ([modelcontextprotocol.io](https://modelcontextprotocol.io/introduction)) standardizing how *any* host (`Claude`, `Gemini CLI`, `Antigravity`, `Cursor`, `VS Code`, `LangGraph`, `ADK`) connects securely to external tools, prompts, and resources.
+4. **`Orq` (`#orq` Spotlight) — Multi-Agent Orchestration**: Multiple specialist agents splitting a complex workflow under an orchestrator agent or deterministic state graph. **Key Trade-off (`Mapa de la IA #orq`)**: multi-agent architectures consume *significantly more tokens* and latency than a single well-tooled agent. They are only justified when hitting **context window saturation**, true **parallel exploration**, or **domain/permission isolation** — and systems should be split **by context boundary, not by arbitrary task type** ([Claude Multi-Agent Systems](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them), [Anthropic Multi-Agent Research System](https://www.anthropic.com/engineering/multi-agent-research-system)). Deep dive: [AI Agents and MCP](ai-agents-mcp.md).
+5. **`LG` — LangGraph (and Graph Orchestrators)**: Stateful cyclic graph frameworks ([LangGraph](https://langchain-ai.github.io/langgraph/)) adding durable checkpoints, human pause/resume interrupts, and deterministic branching — alongside `PydanticAI`, `AWS Strands Agents`, `Microsoft Agent Framework`, and `Temporal`.
+6. **`ADK` — Google Agent Development Kit (and Vendor SDKs)**: Modular multi-agent frameworks like [Google ADK](https://google.github.io/adk-docs/), `OpenAI Agents SDK`, and `Claude Agent SDK` supporting `Agent2Agent (A2A)` delegation, streaming audio/video, and portable Cloud Run / GKE / Vertex deployment.
+7. **`Sk` — Skills (`SKILL.md` and `AGENTS.md`)**: Reusable, lazy-loaded procedural instruction bundles (Anthropic Agent Skills, Antigravity `SKILL.md`, cross-agent `AGENTS.md`) injecting domain runbooks on demand without permanently bloating the system prompt.
+8. **`Mem` — Agent Memory**: Separating short-term scratchpad/session state (`Redis`, checkpoints) from persistent episodic, semantic, and procedural memory (`PostgreSQL`, `Mem0`, `Graphiti`, `Letta`) with explicit retention and tenant isolation.
+9. **`Code` — Coding Agents**: Terminal and IDE agents (`Claude Code`, `Gemini CLI`, `Antigravity`, `OpenAI Codex CLI`, `GitHub Copilot`, `Cursor`) operating inside isolated sandboxes (`Docker`, `gVisor`, `E2B`) with repo tools, test runners, and PR gates.
+
+#### 6. Evaluation and Observability (4 Concepts)
+
+1. **`Eval` — Automated Evaluations**: Versioned golden datasets measuring functional accuracy, schema validity, tool-call trajectories, latency, and cost on every PR via [Promptfoo](https://www.promptfoo.dev/docs/intro/), [DeepEval](https://docs.confident-ai.com/), [Ragas](https://docs.ragas.io/en/stable/), and [Inspect AI](https://inspect.ai-safety-institute.org.uk/). See [Production Evals and Observability](ai-eng-prod-evals.md).
+2. **`Jdg` — LLM as a Judge**: Calibrated rubric-based grading using an independent evaluator model (validated periodically against human golden labels to curb length and self-preference bias).
+3. **`Obs` — Observability and Tracing**: Capturing hierarchical prompt, retrieval, tool-call, latency, and token-cost spans via [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/), [Langfuse](https://langfuse.com/docs), [Arize Phoenix](https://docs.arize.com/phoenix), or [LangSmith](https://docs.smith.langchain.com/).
+4. **`Hal` — Hallucinations**: Mitigating ungrounded fabrication via strict citation constraints, hybrid RAG + reranking, abstention ("I don't know") calibration, and automated faithfulness checks.
+
+#### 7. Security, Risk and Ethics (6 Concepts)
+
+1. **`Inj` — Prompt Injection**: Direct and *indirect* instruction hijacking embedded inside web pages, emails, tickets, or retrieved RAG chunks; mitigated by untrusted-content boundaries, dual-LLM checks, and deterministic permission policies.
+2. **`T10` — OWASP Top 10 for LLM Applications**: Industry vulnerability taxonomy covering Prompt Injection (`LLM01`), Sensitive Information Disclosure, Supply Chain Risks, Data Poisoning, and Excessive Agency ([OWASP GenAI Security](https://genai.owasp.org/llm-top-10/)).
+3. **`ASI` — Agentic AI Risks and Sandboxing**: Constraining blast radius when agents gain write/shell/network tools using [gVisor](https://gvisor.dev/docs/)/Firecracker sandboxes, scoped OAuth2/OIDC tokens (`SPIFFE`), and human approval for irreversible actions ([OWASP Agentic Security](https://genai.owasp.org/)).
+4. **`RMF` — NIST AI Risk Management Framework**: Govern, Map, Measure, and Manage lifecycle controls for continuous enterprise AI risk posture ([NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)).
+5. **`EU` — EU AI Act**: Risk-tiered European regulation (prohibited uses, high-risk conformity, GPAI transparency, synthetic-media disclosure, and compute/audit obligations) shaping sovereign deployments ([EU AI Act Service Desk](https://artificialintelligenceact.eu/)).
+6. **`Eth` — AI Ethics and Responsible Governance**: Fairness, bias auditing, transparency, copyright provenance, environmental compute awareness, and meaningful human oversight ([UNESCO Ethics of AI](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)).
+
+#### 8. Production, FinOps and Cloud Native Runtime (7 Concepts)
+
+1. **`API` — AI Gateways and Inference APIs**: Centralized authentication, rate limits, fallback routing, token budgets, and audit logs across providers via [Envoy AI Gateway](https://aigateway.envoyproxy.io/), [LiteLLM Proxy](https://docs.litellm.ai/docs/proxy/quick_start), [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/), or managed gateways.
+2. **`Cch` — Prompt and KV Caching**: Reusing static prefixes (long system prompts, schemas, repos) via Anthropic `cache_control`, OpenAI/Gemini automatic prefix caching, or self-hosted `vLLM` Automatic Prefix Caching (`APC`) to cut TTFT and input token costs by `50–90%`.
+3. **`Bat` — Asynchronous Batch Processing**: Offloading non-interactive bulk workloads (evals, catalog classification, overnight summarization) to asynchronous Batch APIs (`Anthropic`, `OpenAI`, `Gemini`, `Vertex`, `Bedrock`) at ~`50%` lower token cost.
+4. **`OCI` — Containers**: Immutable [Docker](https://docs.docker.com/) / OCI packaging bundling Python/Node orchestrators, MCP servers, and CUDA/vLLM engines consistently from laptop to cluster.
+5. **`CI` — CI/CD and Eval Gates**: Shipping prompt templates, schemas, and agent graphs with automated lint, unit, security, and eval regression gates before canary promotion ([GitHub Actions](https://docs.github.com/en/actions), [Argo CD](https://argo-cd.readthedocs.io/en/stable/)).
+6. **`Srv` — Serverless Containers**: Running APIs and webhook agents cleanly with scale-to-zero using [Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview) (highlighted in *Mapa de la IA*), [Google Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run), or [AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html).
+7. **`K8s` — Managed AI Platforms and Kubernetes Fleet Runtime**: Moving from [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) serverless agents to hybrid or full **Kubernetes** ([AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks), [EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), [GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), [OpenShift AI](https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai)) when private VPCs, GPU fleets (`vLLM`, `KServe`, `Karpenter`), or `MCP` service co-location justify full orchestration. See [Enterprise AI Platforms](enterprise-ai-platforms.md).
+
+### Claude and Anthropic vs. AI-Agnostic Multi-Vendor Equivalents
+
+Use this architectural translation table to adopt every concept from **[Mapa de la IA (`#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** without vendor lock-in:
+
+| Capability or Concept | Claude and Anthropic Ecosystem | OpenAI and Google Gemini Equivalents | Open-Weight, Multi-Cloud and Kubernetes Alternatives |
+| :--- | :--- | :--- | :--- |
+| **Frontier and Reasoning Models (`Cla`, `Rsn`)** | [Claude Opus / Sonnet / Haiku](https://docs.anthropic.com/en/docs/welcome) with Extended Thinking | [OpenAI GPT / o-series](https://platform.openai.com/docs/overview); [Google Gemini Pro / Flash Thinking](https://ai.google.dev/gemini-api/docs) | [Llama](https://www.llama.com/), [DeepSeek](https://github.com/deepseek-ai), [Qwen](https://qwenlm.github.io/), [Mistral](https://docs.mistral.ai/) served on [vLLM](https://docs.vllm.ai/en/latest/) / [SGLang](https://docs.sglang.ai/) |
+| **RAG Context Enrichment (`CR`)** | [Anthropic Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval) (chunk contextualization + BM25) | OpenAI Responses File Search; [Gemini Semantic / Grounding APIs](https://ai.google.dev/gemini-api/docs) | [GraphRAG](https://microsoft.github.io/graphrag/), [OKF](ai-rag-okf.md), [Qdrant Hybrid](https://qdrant.tech/documentation/) + `BGE` / `Cohere` rerankers |
+| **Tools and Reusable Skills (`MCP`, `Sk`)** | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) &amp; Claude `SKILL.md` | OpenAI Responses Tools / MCP; [Google ADK Tools](https://google.github.io/adk-docs/) &amp; MCP | Universal [`AGENTS.md`](https://agents.md/), OpenAPI schemas, CNCF/K8s-hosted `MCP` servers |
+| **Multi-Agent Orchestration (`#orq`)** | [Claude Agent SDK](https://docs.anthropic.com/en/docs/agent-sdk/overview) &amp; Anthropic Multi-Agent patterns | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/); [Google ADK](https://google.github.io/adk-docs/) &amp; [A2A](https://a2a-protocol.org/latest/) | [LangGraph](https://langchain-ai.github.io/langgraph/), [AWS Strands](https://strandsagents.com/latest/), [Microsoft Agent Framework](https://github.com/microsoft/agent-framework), [Temporal](https://docs.temporal.io/) |
+| **Coding Agents (`Code`)** | [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) (`CLI` / IDE) | [OpenAI Codex](https://openai.com/codex/), [Gemini CLI](https://github.com/google-gemini/gemini-cli), Antigravity | [GitHub Copilot](https://docs.github.com/en/copilot), [Cursor](https://cursor.com/docs), [OpenHands](https://docs.all-hands.dev/) inside Docker/gVisor sandboxes |
+| **Prompt Caching and Batch (`Cch`, `Bat`)** | Explicit `cache_control` breakpoints; Anthropic Message Batches | Automatic prefix caching (`OpenAI` &amp; `Gemini` implicit/explicit); Batch APIs | `vLLM` Automatic Prefix Caching (`APC`), `llm-d` KV-cache routing, [Kueue](https://kueue.sigs.k8s.io/docs/overview/) batch queues |
+| **Serverless and Managed Agent Runtime (`Srv`, `K8s`)** | Direct Anthropic API, [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html), [Vertex AI](https://cloud.google.com/vertex-ai/docs) | [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) &amp; [ACA](https://learn.microsoft.com/en-us/azure/container-apps/overview); Vertex Agent Engine | [Google Cloud Run](https://cloud.google.com/run/docs), [AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html), [AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) / [EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html) / [GKE](https://cloud.google.com/kubernetes-engine/docs) / [OpenShift AI](https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai) |
+
+*External Source &amp; Credit: **[Mapa de la IA (`https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** · Cross-linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
+""",
 }
