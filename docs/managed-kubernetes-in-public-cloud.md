@@ -35,6 +35,14 @@
 
 </center>
 
+<center markdown="1">
+
+[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg)](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA){: target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+
+*Click the cover above to listen to the 26-minute Deep Dive Podcast on YouTube (`@nubenetes`).*
+
+</center>
+
 **When to Switch: 1–2 VMs + Docker/Podman vs. Serverless Containers vs. Managed Kubernetes**:
 
 - **Stage 1 — 1–2 VMs with [Docker Compose](https://docs.docker.com/compose/) / [Podman](https://podman.io/docs) (`~€40–€250/mo`)**: Running Nginx, application APIs, AI Engine, Kafka, and PostgreSQL on 1–2 VMs via per-repo [Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/) keeps control-plane overhead at `€0`. Graduate once **noisy-neighbor OOM** (AI/Kafka starving DBs), **single-VM blast radius**, **SSH deploy race conditions**, or **inability to scale individual services** threaten uptime.

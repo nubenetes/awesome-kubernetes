@@ -837,6 +837,14 @@ module "virtual_network" {
 
 </center>
 
+<center markdown="1">
+
+[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](/images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+
+*Click the cover above to listen to the 26-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
+
+</center>
+
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **27-Part VMs & Docker to Kubernetes FinOps Playlist (6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 """,
 }

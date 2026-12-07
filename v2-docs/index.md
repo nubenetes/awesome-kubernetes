@@ -791,10 +791,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">FinOps · 1–2 VMs + Docker/Podman · ACA / Cloud Run / Fargate · AKS / EKS / GKE / OpenShift · 27-Video Playlist</span>
+<span class="devops-stack-badge">FinOps · 1–2 VMs + Docker/Podman · Serverless Containers · AKS / EKS / GKE / OpenShift</span>
 
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+  <div class="devops-stack-actions" markdown="1">
 
+[🔍 Full-Page Diagram ↗](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 27-Video Playlist ↗](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ 26-Min Podcast ↗](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" }
+
+  </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
@@ -804,6 +807,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="devops-stack-visual" markdown="1">
 
 [![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=NUKmg5KU-wo&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Click the cover to play the **26-Min NotebookLM Podcast** on YouTube · 📺 Or explore the [**27-Part Video Masterclass Playlist** ↗](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs)
+
+</p>
 
 </div>
 
