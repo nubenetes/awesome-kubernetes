@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGradP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="hdrGradP" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="botGradP" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <marker id="arrBlueP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369A1"/>
+    </marker>
+    <marker id="arrIndigoP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#312E81"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#bgGradP)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 14 32 Q 14 14 32 14 L 1248 14 Q 1266 14 1266 32 L 1266 122 L 14 122 Z" fill="url(#hdrGradP)"/>
+  <rect x="38" y="28" width="380" height="28" rx="14" fill="#0F172A" fill-opacity="0.6" stroke="#5EEAD4" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="228" y="47" text-anchor="middle" fill="#99F6E4" font-size="12.5" font-weight="800" letter-spacing="1.4">NUBENETES CLOUD NATIVE PODCAST · DEEP DIVE</text>
+  <text x="38" y="99" fill="#FFFFFF" font-size="33" font-weight="900" letter-spacing="-0.6">VMs + Docker to Kubernetes: FinOps &amp; Migration</text>
+  <rect x="944" y="42" width="294" height="52" rx="26" fill="#0F172A" fill-opacity="0.65" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="1091" y="73" text-anchor="middle" fill="#E0F2FE" font-size="14.5" font-weight="800" letter-spacing="0.8">PODCAST · 26 MIN · EN · 2026</text>
+  <rect x="32" y="142" width="384" height="430" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="2"/>
+  <path d="M 32 156 Q 32 142 46 142 L 402 142 Q 416 142 416 156 L 416 214 L 32 214 Z" fill="#0F766E"/>
+  <text x="52" y="170" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="1.2">STAGE 1 · ALL-IN-ONE VMs</text>
+  <text x="52" y="200" fill="#FFFFFF" font-size="22.5" font-weight="900">1–2 VMs + Docker / Podman</text>
+  <rect x="50" y="230" width="348" height="82" rx="11" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.6"/>
+  <text x="224" y="268" text-anchor="middle" fill="#0F766E" font-size="29" font-weight="900">~€40–€250 / mo</text>
+  <text x="224" y="297" text-anchor="middle" fill="#475569" font-size="14" font-weight="700">€0 control plane · 1–8 services</text>
+  <rect x="50" y="326" width="348" height="132" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="68" cy="355" r="4.5" fill="#0F766E"/>
+  <text x="82" y="360" fill="#0F172A" font-size="16" font-weight="700">Nginx + App + AI + Kafka + DB</text>
+  <circle cx="68" cy="393" r="4.5" fill="#0F766E"/>
+  <text x="82" y="398" fill="#0F172A" font-size="16" font-weight="700">Per-repo Bitbucket SSH deploy</text>
+  <circle cx="68" cy="431" r="4.5" fill="#0F766E"/>
+  <text x="82" y="436" fill="#0F172A" font-size="16" font-weight="700">Smart &amp; lean at Day 1</text>
+  <rect x="50" y="472" width="348" height="82" rx="11" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.6"/>
+  <text x="224" y="502" text-anchor="middle" fill="#9F1239" font-size="13" font-weight="900" letter-spacing="1.0">BREAKING POINTS</text>
+  <text x="224" y="534" text-anchor="middle" fill="#0F172A" font-size="15.5" font-weight="800">AI/Kafka OOM kills Postgres · Blast radius</text>
+  <rect x="448" y="142" width="384" height="430" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="2"/>
+  <path d="M 448 156 Q 448 142 462 142 L 818 142 Q 832 142 832 156 L 832 214 L 448 214 Z" fill="#0369A1"/>
+  <text x="468" y="170" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="1.2">STAGE 2 · STEPPING STONE</text>
+  <text x="468" y="200" fill="#FFFFFF" font-size="22.5" font-weight="900">Serverless Containers</text>
+  <rect x="466" y="230" width="348" height="82" rx="11" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.6"/>
+  <text x="640" y="268" text-anchor="middle" fill="#0369A1" font-size="29" font-weight="900">~€80–€600 / mo</text>
+  <text x="640" y="297" text-anchor="middle" fill="#475569" font-size="14" font-weight="700">40–70% idle scale-to-zero savings</text>
+  <rect x="466" y="326" width="348" height="132" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="484" cy="355" r="4.5" fill="#0369A1"/>
+  <text x="498" y="360" fill="#0F172A" font-size="16" font-weight="700">Azure Container Apps · Cloud Run</text>
+  <circle cx="484" cy="393" r="4.5" fill="#0369A1"/>
+  <text x="498" y="398" fill="#0F172A" font-size="16" font-weight="700">AWS Fargate + Managed DB/Kafka</text>
+  <circle cx="484" cy="431" r="4.5" fill="#0369A1"/>
+  <text x="498" y="436" fill="#0F172A" font-size="16" font-weight="700">Zero VM patching or SRE overhead</text>
+  <rect x="466" y="472" width="348" height="82" rx="11" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.6"/>
+  <text x="640" y="502" text-anchor="middle" fill="#92400E" font-size="13" font-weight="900" letter-spacing="1.0">GRADUATION CEILING</text>
+  <text x="640" y="534" text-anchor="middle" fill="#0F172A" font-size="15.5" font-weight="800">&gt;60–100 steady vCPUs · Custom GPUs</text>
+  <rect x="864" y="142" width="384" height="430" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="2"/>
+  <path d="M 864 156 Q 864 142 878 142 L 1234 142 Q 1248 142 1248 156 L 1248 214 L 864 214 Z" fill="#312E81"/>
+  <text x="884" y="170" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="1.2">STAGE 3 · FINOPS CROSSOVER</text>
+  <text x="884" y="200" fill="#FFFFFF" font-size="22.5" font-weight="900">Managed Kubernetes</text>
+  <rect x="882" y="230" width="348" height="82" rx="11" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.6"/>
+  <text x="1056" y="268" text-anchor="middle" fill="#312E81" font-size="29" font-weight="900">~€450+ Base → -35%</text>
+  <text x="1056" y="297" text-anchor="middle" fill="#475569" font-size="14" font-weight="700">15+ services · AKS / EKS / GKE / K3s</text>
+  <rect x="882" y="326" width="348" height="132" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="900" cy="355" r="4.5" fill="#312E81"/>
+  <text x="914" y="360" fill="#0F172A" font-size="16" font-weight="700">Karpenter Spot + KEDA lag scaling</text>
+  <circle cx="900" cy="393" r="4.5" fill="#312E81"/>
+  <text x="914" y="398" fill="#0F172A" font-size="16" font-weight="700">NVIDIA GPU MIG · OpenCost FinOps</text>
+  <circle cx="900" cy="431" r="4.5" fill="#312E81"/>
+  <text x="914" y="436" fill="#0F172A" font-size="16" font-weight="700">Bitbucket CI → Argo CD GitOps</text>
+  <rect x="882" y="472" width="348" height="82" rx="11" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.6"/>
+  <text x="1056" y="502" text-anchor="middle" fill="#065F46" font-size="13" font-weight="900" letter-spacing="1.0">CROSSOVER WIN</text>
+  <text x="1056" y="534" text-anchor="middle" fill="#0F172A" font-size="15.5" font-weight="800">Spot bin-packing cuts bills 30–55%</text>
+  <line x1="418" y1="355" x2="444" y2="355" stroke="#0369A1" stroke-width="3.2" marker-end="url(#arrBlueP)"/>
+  <line x1="834" y1="355" x2="860" y2="355" stroke="#312E81" stroke-width="3.2" marker-end="url(#arrIndigoP)"/>
+  <rect x="32" y="590" width="1216" height="98" rx="14" fill="url(#botGradP)"/>
+  <text x="54" y="622" fill="#7DD3FC" font-size="14" font-weight="800" letter-spacing="1.1">KEY TAKEAWAYS DISCUSSED IN THIS 26-MINUTE ARCHITECTURAL DEBATE</text>
+  <rect x="54" y="636" width="238" height="36" rx="8" fill="#0F766E"/>
+  <text x="173" y="659" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">1. Decouple DB &amp; Kafka First</text>
+  <rect x="306" y="636" width="238" height="36" rx="8" fill="#B91C1C"/>
+  <text x="425" y="659" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">2. Avoid the €67 K8s Lie</text>
+  <rect x="558" y="636" width="238" height="36" rx="8" fill="#0369A1"/>
+  <text x="677" y="659" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">3. Cut Cross-AZ &amp; NAT Taxes</text>
+  <rect x="810" y="636" width="238" height="36" rx="8" fill="#4338CA"/>
+  <text x="929" y="659" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">4. 10-Point CTO Scorecard</text>
+  <text x="1226" y="659" text-anchor="end" fill="#E0F2FE" font-size="15" font-weight="900" letter-spacing="1.2">NUBENETES.COM</text>
+</svg>

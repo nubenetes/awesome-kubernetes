@@ -2213,6 +2213,13 @@ input[type="text"] {
 .devops-stack-link:hover {
   box-shadow: 0 12px 30px rgba(34, 211, 238, 0.16);
 }
+.devops-stack-link--video {
+  cursor: pointer;
+}
+.devops-stack-link--video:hover {
+  box-shadow: 0 12px 30px rgba(239, 68, 68, 0.24);
+  transform: translateY(-2px);
+}
 .devops-stack-image {
   width: 100% !important;
   max-width: 100% !important;
@@ -2228,6 +2235,18 @@ input[type="text"] {
 .devops-stack-image--agentic-9l {
   aspect-ratio: 1600 / 1020;
 }
+.devops-stack-image--16x9 {
+  aspect-ratio: 16 / 9;
+}
+.devops-stack-visual--media {
+  margin-top: 1rem;
+}
+.devops-stack-caption {
+  margin: 0.45rem 0 0;
+  text-align: center;
+  font-size: 0.84rem;
+  opacity: 0.88;
+}
 .devops-stack-toolbar {
   display: flex;
   align-items: center;
@@ -2239,6 +2258,13 @@ input[type="text"] {
   border-bottom: 1px solid rgba(148, 163, 184, 0.22);
 }
 .devops-stack-toolbar > p {
+  margin: 0;
+}
+.devops-stack-actions > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
   margin: 0;
 }
 .devops-stack-badge {
@@ -2270,6 +2296,15 @@ input[type="text"] {
   background: var(--md-accent-fg-color);
   color: #09090b !important;
   transform: translateY(-1px);
+}
+.devops-stack-fullscreen--podcast {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.12);
+  color: #f87171 !important;
+}
+.devops-stack-fullscreen--podcast:hover {
+  background: #ef4444;
+  color: #ffffff !important;
 }
 .devops-stack-guide h3,
 .devops-stack-guide h4 {
