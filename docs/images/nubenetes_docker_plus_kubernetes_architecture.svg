@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrDK" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="bannerDK" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="darkDK" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <marker id="arrTealD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrBlueD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369A1"/>
+    </marker>
+    <marker id="arrIndigoD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#312E81"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrDK)"/>
+  <text x="44" y="44" fill="#99F6E4" font-size="13" font-weight="700" letter-spacing="2.2">NUBENETES ARCHITECTURE BLUEPRINT</text>
+  <text x="44" y="81" fill="#FFFFFF" font-size="29.5" font-weight="800" letter-spacing="-0.4">Docker + Kubernetes: Packaging Containers vs. Orchestrating Clusters</text>
+  <rect x="1116" y="38" width="440" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1336" y="65" text-anchor="middle" fill="#CCFBF1" font-size="12.8" font-weight="700" letter-spacing="0.8">OCI BUILD · REGISTRY BRIDGE · CRI · CONTROL PLANE</text>
+  <rect x="36" y="118" width="1528" height="42" rx="10" fill="url(#bannerDK)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="126" width="176" height="26" rx="6" fill="#0F766E"/>
+  <text x="136" y="143.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.8">NOT VS — COMPLEMENTARY</text>
+  <text x="240" y="144" fill="#1E293B" font-size="14.8" font-weight="700"><tspan fill="#0F766E">Docker (Shipping Container)</tspan> builds portable OCI images  ·  <tspan fill="#312E81">Kubernetes (Cargo Ship &amp; Port Authority)</tspan> orchestrates clusters via CRI</text>
+  <rect x="36" y="174" width="394" height="612" rx="14" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.8"/>
+  <path d="M 36 188 Q 36 174 50 174 L 416 174 Q 430 174 430 188 L 430 236 L 36 236 Z" fill="#0F766E"/>
+  <text x="54" y="201" fill="#CCFBF1" font-size="11" font-weight="800" letter-spacing="1.2">SHIPPING CONTAINER · SINGLE HOST</text>
+  <text x="54" y="224" fill="#FFFFFF" font-size="19.5" font-weight="800">Docker Build &amp; Runtime</text>
+  <rect x="54" y="252" width="358" height="68" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="233" y="280" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">Docker CLI / BuildKit</text>
+  <text x="233" y="302" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">docker build &amp; docker run checkout:v2</text>
+  <line x1="233" y1="320" x2="233" y2="336" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealD)"/>
+  <rect x="54" y="338" width="358" height="68" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="233" y="366" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">dockerd (Engine Daemon)</text>
+  <text x="233" y="388" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">Image build cache, volumes &amp; REST API</text>
+  <line x1="233" y1="406" x2="233" y2="422" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealD)"/>
+  <rect x="54" y="424" width="358" height="68" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="233" y="452" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">containerd</text>
+  <text x="233" y="474" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">High-level container &amp; image supervisor</text>
+  <line x1="233" y1="492" x2="233" y2="508" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealD)"/>
+  <rect x="54" y="510" width="358" height="68" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="233" y="538" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">OCI Runtime (runc)</text>
+  <text x="233" y="560" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">Executes low-level container spec</text>
+  <line x1="233" y1="578" x2="233" y2="594" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealD)"/>
+  <rect x="54" y="596" width="358" height="68" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="233" y="624" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">Container (checkout:v2)</text>
+  <text x="233" y="646" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">Isolated app code, runtime &amp; libs</text>
+  <line x1="233" y1="664" x2="233" y2="680" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealD)"/>
+  <rect x="54" y="682" width="358" height="68" rx="9" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="233" y="710" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">Linux Kernel</text>
+  <text x="233" y="732" text-anchor="middle" fill="#475569" font-size="12.8" font-weight="500">Namespaces · cgroups · OverlayFS</text>
+  <rect x="452" y="174" width="258" height="612" rx="14" fill="#F5FBFF" stroke="#7DD3FC" stroke-width="1.8"/>
+  <path d="M 452 188 Q 452 174 466 174 L 696 174 Q 710 174 710 188 L 710 236 L 452 236 Z" fill="#0369A1"/>
+  <text x="581" y="201" text-anchor="middle" fill="#BAE6FD" font-size="11" font-weight="800" letter-spacing="1.2">HOW THEY WORK TOGETHER</text>
+  <text x="581" y="224" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="800">3-Step OCI Bridge</text>
+  <rect x="468" y="254" width="226" height="98" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="468" y="254" width="6" height="98" rx="3" fill="#0284C7"/>
+  <text x="484" y="282" fill="#0369A1" font-size="14.5" font-weight="800">1. Build OCI Image</text>
+  <text x="484" y="308" fill="#334155" font-size="12.5" font-weight="600">Docker / BuildKit / Podman</text>
+  <text x="484" y="330" fill="#475569" font-size="12.5" font-weight="500">packages deterministic image</text>
+  <line x1="581" y1="352" x2="581" y2="376" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlueD)"/>
+  <rect x="468" y="378" width="226" height="98" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="468" y="378" width="6" height="98" rx="3" fill="#0284C7"/>
+  <text x="484" y="406" fill="#0369A1" font-size="14.5" font-weight="800">2. Push &amp; Sign Registry</text>
+  <text x="484" y="432" fill="#334155" font-size="12.5" font-weight="600">Harbor / GHCR / ACR stores</text>
+  <text x="484" y="454" fill="#475569" font-size="12.5" font-weight="500">+ Cosign signed provenance</text>
+  <line x1="581" y1="476" x2="581" y2="500" stroke="#0369A1" stroke-width="2" marker-end="url(#arrBlueD)"/>
+  <rect x="468" y="502" width="226" height="98" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="468" y="502" width="6" height="98" rx="3" fill="#0284C7"/>
+  <text x="484" y="530" fill="#0369A1" font-size="14.5" font-weight="800">3. Pull via K8s CRI</text>
+  <text x="484" y="556" fill="#334155" font-size="12.5" font-weight="600">Cluster nodes pull OCI spec</text>
+  <text x="484" y="578" fill="#475569" font-size="12.5" font-weight="500">through containerd / CRI-O</text>
+  <rect x="468" y="632" width="226" height="136" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/>
+  <text x="581" y="658" text-anchor="middle" fill="#0C4A6E" font-size="12.5" font-weight="800">CRI NOTE (K8S v1.24+)</text>
+  <text x="581" y="683" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="600">Kubernetes removed</text>
+  <text x="581" y="702" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="600">dockershim; kubelet runs</text>
+  <text x="581" y="721" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="600">Docker-built OCI images</text>
+  <text x="581" y="740" text-anchor="middle" fill="#0369A1" font-size="12.2" font-weight="800">via containerd or CRI-O.</text>
+  <line x1="432" y1="303" x2="466" y2="303" stroke="#0369A1" stroke-width="2.2" marker-end="url(#arrBlueD)"/>
+  <line x1="696" y1="551" x2="730" y2="551" stroke="#312E81" stroke-width="2.2" marker-end="url(#arrIndigoD)"/>
+  <rect x="732" y="174" width="832" height="612" rx="14" fill="#F8FAFF" stroke="#A5B4FC" stroke-width="1.8"/>
+  <path d="M 732 188 Q 732 174 746 174 L 1550 174 Q 1564 174 1564 188 L 1564 236 L 732 236 Z" fill="#312E81"/>
+  <text x="752" y="201" fill="#C7D2FE" font-size="11" font-weight="800" letter-spacing="1.2">CARGO SHIP &amp; PORT AUTHORITY · MULTI-NODE ORCHESTRATION</text>
+  <text x="752" y="224" fill="#FFFFFF" font-size="19.5" font-weight="800">Kubernetes Control Plane &amp; Worker Nodes</text>
+  <rect x="750" y="252" width="256" height="134" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="750" y="252" width="256" height="34" rx="8" fill="#EEF2FF"/>
+  <text x="878" y="274" text-anchor="middle" fill="#312E81" font-size="13.5" font-weight="800">Deployment YAML</text>
+  <rect x="766" y="296" width="224" height="76" rx="7" fill="#0F172A"/>
+  <text x="780" y="317" fill="#7DD3FC" font-size="12.2" font-weight="700" font-family="monospace">Desired State:</text>
+  <text x="780" y="338" fill="#E2E8F0" font-size="12.2" font-weight="600" font-family="monospace">replicas: 3</text>
+  <text x="780" y="358" fill="#A7F3D0" font-size="12.2" font-weight="600" font-family="monospace">image: checkout:v2</text>
+  <line x1="1008" y1="319" x2="1054" y2="319" stroke="#312E81" stroke-width="2.2" marker-end="url(#arrIndigoD)"/>
+  <text x="1031" y="308" text-anchor="middle" fill="#3730A3" font-size="11" font-weight="800">apply</text>
+  <rect x="1058" y="252" width="488" height="134" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.6"/>
+  <text x="1076" y="276" fill="#312E81" font-size="13.5" font-weight="800" letter-spacing="0.5">CONTROL PLANE (DESIRED-STATE BRAIN)</text>
+  <rect x="1074" y="290" width="150" height="80" rx="8" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.4"/>
+  <text x="1149" y="324" text-anchor="middle" fill="#1E1B4B" font-size="14.5" font-weight="800">API Server</text>
+  <text x="1149" y="346" text-anchor="middle" fill="#475569" font-size="12" font-weight="500">REST + Auth + RBAC</text>
+  <rect x="1238" y="290" width="292" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1248" y="306" fill="#312E81" font-size="11.5" font-weight="800">etcd:</text>
+  <text x="1370" y="306" fill="#475569" font-size="11.3" font-weight="500">Cluster state key-value store</text>
+  <rect x="1238" y="318" width="292" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1248" y="334" fill="#312E81" font-size="11.5" font-weight="800">Controller Manager:</text>
+  <text x="1370" y="334" fill="#475569" font-size="11.3" font-weight="500">Reconciles replicas &amp; state</text>
+  <rect x="1238" y="346" width="292" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1248" y="362" fill="#312E81" font-size="11.5" font-weight="800">kube-scheduler:</text>
+  <text x="1370" y="362" fill="#475569" font-size="11.3" font-weight="500">Places Pods on healthy nodes</text>
+  <line x1="1100" y1="386" x2="1100" y2="414" stroke="#4338CA" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrIndigoD)"/>
+  <line x1="1352" y1="386" x2="1352" y2="414" stroke="#4338CA" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrIndigoD)"/>
+  <rect x="750" y="416" width="388" height="252" rx="12" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.6"/>
+  <rect x="750" y="416" width="388" height="34" rx="10" fill="#E0E7FF"/>
+  <text x="768" y="438" fill="#1E1B4B" font-size="14" font-weight="800">Node 1 (Worker)</text>
+  <rect x="766" y="464" width="170" height="68" rx="8" fill="#F8FAFF" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="851" y="492" text-anchor="middle" fill="#312E81" font-size="14" font-weight="800">kubelet</text>
+  <text x="851" y="514" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Node agent &amp; probes</text>
+  <rect x="952" y="464" width="170" height="68" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="1037" y="492" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">CRI Runtime</text>
+  <text x="1037" y="514" text-anchor="middle" fill="#334155" font-size="11.8" font-weight="500">containerd / CRI-O</text>
+  <rect x="766" y="556" width="170" height="92" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="851" y="596" text-anchor="middle" fill="#065F46" font-size="13.5" font-weight="800">Pod A</text>
+  <text x="851" y="620" text-anchor="middle" fill="#065F46" font-size="12" font-weight="600">checkout:v2</text>
+  <rect x="952" y="556" width="170" height="92" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1037" y="596" text-anchor="middle" fill="#065F46" font-size="13.5" font-weight="800">Pod B</text>
+  <text x="1037" y="620" text-anchor="middle" fill="#065F46" font-size="12" font-weight="600">checkout:v2</text>
+  <rect x="1158" y="416" width="388" height="252" rx="12" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.6"/>
+  <rect x="1158" y="416" width="388" height="34" rx="10" fill="#E0E7FF"/>
+  <text x="1176" y="438" fill="#1E1B4B" font-size="14" font-weight="800">Node 2 (Worker)</text>
+  <rect x="1174" y="464" width="170" height="68" rx="8" fill="#F8FAFF" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="1259" y="492" text-anchor="middle" fill="#312E81" font-size="14" font-weight="800">kubelet</text>
+  <text x="1259" y="514" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Node agent &amp; probes</text>
+  <rect x="1360" y="464" width="170" height="68" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="1445" y="492" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">CRI Runtime</text>
+  <text x="1445" y="514" text-anchor="middle" fill="#334155" font-size="11.8" font-weight="500">containerd / CRI-O</text>
+  <rect x="1174" y="556" width="170" height="92" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1259" y="596" text-anchor="middle" fill="#065F46" font-size="13.5" font-weight="800">Pod C</text>
+  <text x="1259" y="620" text-anchor="middle" fill="#065F46" font-size="12" font-weight="600">checkout:v2</text>
+  <rect x="1360" y="556" width="170" height="92" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="1445" y="596" text-anchor="middle" fill="#64748B" font-size="13.5" font-weight="800">Auto-Scaled Pod Slot</text>
+  <text x="1445" y="620" text-anchor="middle" fill="#64748B" font-size="12" font-weight="600">HPA / KEDA burst</text>
+  <rect x="750" y="688" width="212" height="80" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="856" y="722" text-anchor="middle" fill="#0F172A" font-size="14.5" font-weight="800">External Client</text>
+  <text x="856" y="745" text-anchor="middle" fill="#475569" font-size="12.2" font-weight="500">Web, mobile &amp; API callers</text>
+  <line x1="964" y1="728" x2="998" y2="728" stroke="#0369A1" stroke-width="2.2" marker-end="url(#arrBlueD)"/>
+  <rect x="1002" y="688" width="254" height="80" rx="10" fill="#F0F9FF" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1129" y="722" text-anchor="middle" fill="#0369A1" font-size="14.5" font-weight="800">Gateway API / Ingress</text>
+  <text x="1129" y="745" text-anchor="middle" fill="#334155" font-size="12.2" font-weight="500">TLS termination &amp; L7 routing</text>
+  <line x1="1258" y1="728" x2="1292" y2="728" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrTealD)"/>
+  <rect x="1296" y="688" width="250" height="80" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.6"/>
+  <text x="1421" y="722" text-anchor="middle" fill="#0F766E" font-size="14.5" font-weight="800">Kubernetes Service</text>
+  <text x="1421" y="745" text-anchor="middle" fill="#134E4A" font-size="12.2" font-weight="600">Load balances healthy Pods A/B/C</text>
+  <rect x="36" y="802" width="798" height="154" rx="14" fill="url(#darkDK)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="54" y="816" width="356" height="24" rx="12" fill="#312E81"/>
+  <text x="232" y="832.5" text-anchor="middle" fill="#E0E7FF" font-size="11.5" font-weight="800" letter-spacing="0.9">WHY KUBERNETES RUNS PRODUCTION FLEETS</text>
+  <text x="54" y="864" fill="#FFFFFF" font-size="18" font-weight="800">What Kubernetes Automates Beyond Single Containers</text>
+  <text x="54" y="892" fill="#E2E8F0" font-size="13.2" font-weight="500">• Auto-Scaling: HPA &amp; KEDA dynamically adjust replicas from CPU, HTTP, or queue lag.</text>
+  <text x="54" y="914" fill="#E2E8F0" font-size="13.2" font-weight="500">• Self-Healing &amp; Load Balancing: Restarts failed Pods, replaces dead nodes, distributes Service traffic.</text>
+  <text x="54" y="936" fill="#93C5FD" font-size="13" font-weight="600">• Zero-Downtime Updates: Declarative rolling updates and instant rollbacks keep apps online.</text>
+  <rect x="852" y="802" width="712" height="154" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="872" y="828" fill="#0F172A" font-size="14" font-weight="800" letter-spacing="0.4">LIFECYCLE RESPONSIBILITY MATRIX (DOCKER + KUBERNETES)</text>
+  <rect x="870" y="838" width="676" height="26" rx="6" fill="#F1F5F9"/>
+  <text x="884" y="855" fill="#475569" font-size="11.8" font-weight="800">DIMENSION</text>
+  <text x="1024" y="855" fill="#0F766E" font-size="11.8" font-weight="800">DOCKER / OCI TOOLING</text>
+  <text x="1282" y="855" fill="#312E81" font-size="11.8" font-weight="800">KUBERNETES CONTROL PLANE</text>
+  <line x1="870" y1="892" x2="1546" y2="892" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="884" y="885" fill="#0F172A" font-size="12.2" font-weight="700">Primary Scope</text>
+  <text x="1024" y="885" fill="#334155" font-size="12.2" font-weight="500">Single-host dev, build &amp; packaging</text>
+  <text x="1282" y="885" fill="#334155" font-size="12.2" font-weight="500">Multi-node cluster scheduling &amp; HA</text>
+  <line x1="870" y1="919" x2="1546" y2="919" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="884" y="912" fill="#0F172A" font-size="12.2" font-weight="700">Core Artifact</text>
+  <text x="1024" y="912" fill="#334155" font-size="12.2" font-weight="500">Portable OCI image (checkout:v2)</text>
+  <text x="1282" y="912" fill="#334155" font-size="12.2" font-weight="500">Deployment, Service, Gateway &amp; HPA YAML</text>
+  <text x="884" y="939" fill="#0F172A" font-size="12.2" font-weight="700">Runtime Link</text>
+  <text x="1024" y="939" fill="#334155" font-size="12.2" font-weight="500">dockerd → containerd → runc</text>
+  <text x="1282" y="939" fill="#334155" font-size="12.2" font-weight="500">kubelet → CRI (containerd / CRI-O) → Pods</text>
+  <line x1="36" y1="972" x2="1564" y2="972" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="992" fill="#475569" font-size="12.5" font-weight="800" letter-spacing="1.2">NUBENETES.COM</text>
+  <text x="1564" y="992" text-anchor="end" fill="#64748B" font-size="12.5" font-weight="700" letter-spacing="0.8">CONTAINERS &amp; ORCHESTRATION  |  DOCKER + KUBERNETES</text>
+</svg>

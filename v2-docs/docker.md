@@ -18,6 +18,37 @@ description: "Top Docker resources for 2026, AI-ranked: Awesome Compose, buildah
 !!! info "Architectural Context"
     Detailed reference for Docker in the context of The Container Stack.
 
+## Architectural Blueprint: Docker and Kubernetes — Packaging vs. Orchestration
+
+!!! info "Not Docker vs. Kubernetes — It Is Docker + Kubernetes Across the Software Lifecycle"
+    Treating Docker and Kubernetes as competitors is a classic DevOps misconception. **[Docker](https://docs.docker.com/)** acts as the **shipping container** (packaging code, libraries, and OS dependencies on a single host into portable **[OCI images](https://opencontainers.org/)**), whereas **[Kubernetes](https://kubernetes.io/docs/concepts/overview/components/)** acts as the **cargo ship and port authority** (scheduling, scaling, healing, load balancing, and updating container fleets across multi-node clusters). Even after Kubernetes removed `dockershim` in v1.24, cluster `kubelet` nodes still pull and run Docker-built OCI images natively via the **[Container Runtime Interface (CRI)](https://kubernetes.io/docs/concepts/architecture/cri/)** backed by **[containerd](https://containerd.io/docs/)** or **[CRI-O](https://cri-o.io/)**.
+
+### How Docker and Kubernetes Work Together in 3 Steps
+
+1. **Build and Package OCI Images ([Docker](https://docs.docker.com/), [Docker BuildKit](https://docs.docker.com/build/buildkit/), [Podman](https://podman.io/docs))**:
+    - Developers compile reproducible **[OCI-compliant images](https://opencontainers.org/)** locally or in CI (`docker build`). Inside a single host, the `Docker CLI` communicates with `dockerd` → **[containerd](https://containerd.io/docs/)** → **[runc](https://github.com/opencontainers/runc)** over Linux namespaces, cgroups, and OverlayFS.
+2. **Push and Sign to a Container Registry ([Harbor](https://goharbor.io/docs/), [Sigstore Cosign](https://docs.sigstore.dev/))**:
+    - Built images (`checkout:v2`) are pushed to a central registry such as **[Harbor](https://goharbor.io/docs/)**, GHCR, or ACR, vulnerability-scanned, and cryptographically signed with **[Sigstore Cosign](https://docs.sigstore.dev/)** to establish supply-chain provenance.
+3. **Pull and Orchestrate via Kubernetes CRI ([Kubernetes Components](https://kubernetes.io/docs/concepts/overview/components/), [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/), [HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/), [KEDA](https://keda.sh/docs/latest/), [Gateway API](https://gateway-api.sigs.k8s.io/))**:
+    - Operators apply declarative **[Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)** manifests (`replicas: 3`) to the Control Plane (`API Server`, `etcd`, `Controller Manager`, `kube-scheduler`). Worker `kubelet` agents pull the OCI image over **CRI** (`containerd` or `CRI-O`) and continuously deliver **auto-scaling** ([HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) / [KEDA](https://keda.sh/docs/latest/)), **self-healing**, **[Gateway API](https://gateway-api.sigs.k8s.io/)** load balancing, and zero-downtime rolling updates.
+
+### Production Responsibilities Comparison
+
+| Dimension | Docker / OCI Tooling (Packaging Layer) | Kubernetes Control Plane (Orchestration Layer) |
+| :--- | :--- | :--- |
+| **Shipping Analogy** | **Shipping container** — standardizes the app unit | **Cargo ship and port authority** — routes and manages fleets |
+| **Primary Scope** | Single-host build, local dev, image testing | Multi-node cluster scheduling, networking, and HA |
+| **Core Artifact** | Dockerfile, deterministic OCI image (`checkout:v2`) | Declarative YAML (`Deployment`, `Service`, `Gateway`, `HPA`) |
+| **Runtime Path** | `Docker CLI` → `dockerd` → `containerd` → `runc` | `API Server` → `kubelet` → `CRI (containerd / CRI-O)` → `Pods` |
+| **Core Guarantees** | "Runs the same everywhere" parity &amp; portability | Auto-scaling, self-healing, load balancing, zero-downtime rollouts |
+
+<center markdown="1">
+
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](/images/nubenetes_docker_plus_kubernetes_architecture.svg)](/images/nubenetes_docker_plus_kubernetes_architecture.svg)
+
+</center>
+
+
 ## AI
 
 ### Llmops
