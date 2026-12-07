@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020" role="img" aria-label="Nubenetes 48-Concept AI Atlas: AI-Agnostic Map from Foundations to Production">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="stageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#09131f"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1020" fill="url(#bgGrad)"/>
+  <rect x="8" y="8" width="1584" height="1004" rx="18" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="24" y="18" width="1552" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Header -->
+  <rect x="24" y="30" width="248" height="26" rx="13" fill="#083344" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="148" y="47" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="800" fill="#67e8f9" letter-spacing="1.2">NUBENETES · AI-AGNOSTIC ATLAS</text>
+  <rect x="284" y="30" width="236" height="26" rx="13" fill="#3f1d0b" stroke="#fb923c" stroke-width="1.2"/>
+  <text x="402" y="47" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="800" fill="#fdba74" letter-spacing="0.8">48 CONCEPTS · 8 REGIONS · #orq</text>
+  <text x="24" y="84" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="28" font-weight="900" fill="#f8fafc" letter-spacing="-0.4">The 48-Concept AI Atlas: From Foundations to Production</text>
+  <text x="24" y="106" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="500" fill="#94a3b8">Vendor-Neutral Architecture &amp; 10-Step Learning Route — Claude · Gemini · GPT · Mistral · Open Weights · Cloud Native &amp; Kubernetes</text>
+  <rect x="1216" y="34" width="360" height="58" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.4"/>
+  <text x="1396" y="57" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">Inspired by Mapa de la IA (#orq)</text>
+  <text x="1396" y="77" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">Expanded Multi-Cloud &amp; K8s Edition · nubenetes.com/ai/</text>
+
+  <!-- Main Hex Continent Stage -->
+  <rect x="24" y="122" width="1048" height="696" rx="16" fill="url(#stageGrad)" stroke="#1e3a5f" stroke-width="1.6"/>
+  <text x="42" y="148" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="800" fill="#38bdf8" letter-spacing="1">CONTINENTAL HEXAGON TOPOLOGY (8 INTERCONNECTED DOMAINS)</text>
+  <text x="1054" y="148" text-anchor="end" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#f472b6">Dashed Path: 10-Step Onboarding Route (1→10)</text>
+  <!-- Sea ring shadow buffer -->
+  <polygon points="167.1,343.5 116.0,373.0 64.9,343.5 64.9,284.5 116.0,255.0 167.1,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="264.6,343.5 213.5,373.0 162.4,343.5 162.4,284.5 213.5,255.0 264.6,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="215.8,259.0 164.7,288.5 113.6,259.0 113.6,200.0 164.7,170.5 215.8,200.0" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="313.3,259.0 262.2,288.5 211.1,259.0 211.1,200.0 262.2,170.5 313.3,200.0" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="362.2,343.5 311.1,373.0 260.0,343.5 260.0,284.5 311.1,255.0 362.2,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="215.8,427.9 164.7,457.4 113.6,427.9 113.6,368.9 164.7,339.4 215.8,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="410.9,259.0 359.8,288.5 308.7,259.0 308.7,200.0 359.8,170.5 410.9,200.0" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="508.4,259.0 457.3,288.5 406.2,259.0 406.2,200.0 457.3,170.5 508.4,200.0" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="606.0,259.0 554.9,288.5 503.8,259.0 503.8,200.0 554.9,170.5 606.0,200.0" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="654.7,343.5 603.6,373.0 552.5,343.5 552.5,284.5 603.6,255.0 654.7,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="557.2,343.5 506.2,373.0 455.1,343.5 455.1,284.5 506.2,255.0 557.2,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="459.7,343.5 408.6,373.0 357.5,343.5 357.5,284.5 408.6,255.0 459.7,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="508.4,427.9 457.3,457.4 406.2,427.9 406.2,368.9 457.3,339.4 508.4,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="606.0,427.9 554.9,457.4 503.8,427.9 503.8,368.9 554.9,339.4 606.0,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="703.5,427.9 652.4,457.4 601.3,427.9 601.3,368.9 652.4,339.4 703.5,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="557.2,512.4 506.2,541.9 455.1,512.4 455.1,453.4 506.2,423.9 557.2,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="752.2,343.5 701.1,373.0 650.0,343.5 650.0,284.5 701.1,255.0 752.2,284.5" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="459.7,512.4 408.6,541.9 357.5,512.4 357.5,453.4 408.6,423.9 459.7,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="313.3,427.9 262.2,457.4 211.1,427.9 211.1,368.9 262.2,339.4 313.3,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="362.2,512.4 311.1,541.9 260.0,512.4 260.0,453.4 311.1,423.9 362.2,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="264.6,512.4 213.5,541.9 162.4,512.4 162.4,453.4 213.5,423.9 264.6,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="410.9,427.9 359.8,457.4 308.7,427.9 308.7,368.9 359.8,339.4 410.9,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="752.2,512.4 701.1,541.9 650.0,512.4 650.0,453.4 701.1,423.9 752.2,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="654.7,512.4 603.6,541.9 552.5,512.4 552.5,453.4 603.6,423.9 654.7,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="849.9,512.4 798.8,541.9 747.7,512.4 747.7,453.4 798.8,423.9 849.9,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="801.1,427.9 750.0,457.4 698.9,427.9 698.9,368.9 750.0,339.4 801.1,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="898.6,427.9 847.5,457.4 796.4,427.9 796.4,368.9 847.5,339.4 898.6,368.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="947.3,512.4 896.2,541.9 845.1,512.4 845.1,453.4 896.2,423.9 947.3,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="508.4,596.9 457.3,626.4 406.2,596.9 406.2,537.9 457.3,508.4 508.4,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="606.0,596.9 554.9,626.4 503.8,596.9 503.8,537.9 554.9,508.4 606.0,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="703.5,596.9 652.4,626.4 601.3,596.9 601.3,537.9 652.4,508.4 703.5,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="801.1,596.9 750.0,626.4 698.9,596.9 698.9,537.9 750.0,508.4 801.1,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="898.6,596.9 847.5,626.4 796.4,596.9 796.4,537.9 847.5,508.4 898.6,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="1044.9,512.4 993.8,541.9 942.7,512.4 942.7,453.4 993.8,423.9 1044.9,453.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="996.1,596.9 945.1,626.4 894.0,596.9 894.0,537.9 945.1,508.4 996.1,537.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="752.2,681.4 701.1,710.9 650.0,681.4 650.0,622.4 701.1,592.9 752.2,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="849.9,681.4 798.8,710.9 747.7,681.4 747.7,622.4 798.8,592.9 849.9,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="654.7,681.4 603.6,710.9 552.5,681.4 552.5,622.4 603.6,592.9 654.7,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="703.5,765.9 652.4,795.4 601.3,765.9 601.3,706.9 652.4,677.4 703.5,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="801.1,765.9 750.0,795.4 698.9,765.9 698.9,706.9 750.0,677.4 801.1,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="898.6,765.9 847.5,795.4 796.4,765.9 796.4,706.9 847.5,677.4 898.6,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="557.2,681.4 506.2,710.9 455.1,681.4 455.1,622.4 506.2,592.9 557.2,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="459.7,681.4 408.6,710.9 357.5,681.4 357.5,622.4 408.6,592.9 459.7,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="362.2,681.4 311.1,710.9 260.0,681.4 260.0,622.4 311.1,592.9 362.2,622.4" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="410.9,765.9 359.8,795.4 308.7,765.9 308.7,706.9 359.8,677.4 410.9,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="313.3,765.9 262.2,795.4 211.1,765.9 211.1,706.9 262.2,677.4 313.3,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="508.4,765.9 457.3,795.4 406.2,765.9 406.2,706.9 457.3,677.4 508.4,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <polygon points="606.0,765.9 554.9,795.4 503.8,765.9 503.8,706.9 554.9,677.4 606.0,706.9" fill="#0a2033" stroke="#12304a" stroke-width="1"/>
+  <!-- 48 Concept Hexagon Polygons -->
+  <polygon points="162.7,341.0 116.0,368.0 69.2,341.0 69.2,287.0 116.0,260.0 162.7,287.0" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="260.3,341.0 213.5,368.0 166.7,341.0 166.7,287.0 213.5,260.0 260.3,287.0" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="211.4,256.5 164.7,283.5 117.9,256.5 117.9,202.5 164.7,175.5 211.4,202.5" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="309.0,256.5 262.2,283.5 215.5,256.5 215.5,202.5 262.2,175.5 309.0,202.5" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="357.8,341.0 311.1,368.0 264.3,341.0 264.3,287.0 311.1,260.0 357.8,287.0" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="211.4,425.4 164.7,452.4 117.9,425.4 117.9,371.4 164.7,344.4 211.4,371.4" fill="#451a03" stroke="#f59e0b" stroke-width="2.0"/>
+  <polygon points="406.5,256.5 359.8,283.5 313.0,256.5 313.0,202.5 359.8,175.5 406.5,202.5" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="504.1,256.5 457.3,283.5 410.5,256.5 410.5,202.5 457.3,175.5 504.1,202.5" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="601.6,256.5 554.9,283.5 508.1,256.5 508.1,202.5 554.9,175.5 601.6,202.5" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="650.3,341.0 603.6,368.0 556.8,341.0 556.8,287.0 603.6,260.0 650.3,287.0" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="552.9,341.0 506.2,368.0 459.4,341.0 459.4,287.0 506.2,260.0 552.9,287.0" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="455.4,341.0 408.6,368.0 361.8,341.0 361.8,287.0 408.6,260.0 455.4,287.0" fill="#4c0519" stroke="#fb7185" stroke-width="2.0"/>
+  <polygon points="504.1,425.4 457.3,452.4 410.5,425.4 410.5,371.4 457.3,344.4 504.1,371.4" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <polygon points="601.6,425.4 554.9,452.4 508.1,425.4 508.1,371.4 554.9,344.4 601.6,371.4" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <polygon points="699.2,425.4 652.4,452.4 605.6,425.4 605.6,371.4 652.4,344.4 699.2,371.4" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <polygon points="552.9,509.9 506.2,536.9 459.4,509.9 459.4,455.9 506.2,428.9 552.9,455.9" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <polygon points="747.9,341.0 701.1,368.0 654.4,341.0 654.4,287.0 701.1,260.0 747.9,287.0" fill="#422006" stroke="#facc15" stroke-width="2.0"/>
+  <polygon points="455.4,509.9 408.6,536.9 361.8,509.9 361.8,455.9 408.6,428.9 455.4,455.9" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <polygon points="309.0,425.4 262.2,452.4 215.5,425.4 215.5,371.4 262.2,344.4 309.0,371.4" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <polygon points="357.8,509.9 311.1,536.9 264.3,509.9 264.3,455.9 311.1,428.9 357.8,455.9" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <polygon points="260.3,509.9 213.5,536.9 166.7,509.9 166.7,455.9 213.5,428.9 260.3,455.9" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <polygon points="406.5,425.4 359.8,452.4 313.0,425.4 313.0,371.4 359.8,344.4 406.5,371.4" fill="#022c22" stroke="#34d399" stroke-width="2.0"/>
+  <polygon points="747.9,509.9 701.1,536.9 654.4,509.9 654.4,455.9 701.1,428.9 747.9,455.9" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="650.3,509.9 603.6,536.9 556.8,509.9 556.8,455.9 603.6,428.9 650.3,455.9" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="845.6,509.9 798.8,536.9 752.0,509.9 752.0,455.9 798.8,428.9 845.6,455.9" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="796.7,425.4 750.0,452.4 703.2,425.4 703.2,371.4 750.0,344.4 796.7,371.4" fill="#431407" stroke="#fb923c" stroke-width="3.4"/>
+  <polygon points="800.6,427.7 750.0,456.9 699.3,427.7 699.3,369.2 750.0,339.9 800.6,369.2" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-dasharray="6 3"/>
+  <polygon points="894.3,425.4 847.5,452.4 800.7,425.4 800.7,371.4 847.5,344.4 894.3,371.4" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="943.0,509.9 896.2,536.9 849.4,509.9 849.4,455.9 896.2,428.9 943.0,455.9" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="504.1,594.4 457.3,621.4 410.5,594.4 410.5,540.4 457.3,513.4 504.1,540.4" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="601.6,594.4 554.9,621.4 508.1,594.4 508.1,540.4 554.9,513.4 601.6,540.4" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="699.2,594.4 652.4,621.4 605.6,594.4 605.6,540.4 652.4,513.4 699.2,540.4" fill="#431407" stroke="#fb923c" stroke-width="2.0"/>
+  <polygon points="796.7,594.4 750.0,621.4 703.2,594.4 703.2,540.4 750.0,513.4 796.7,540.4" fill="#2e1065" stroke="#a78bfa" stroke-width="2.0"/>
+  <polygon points="894.3,594.4 847.5,621.4 800.7,594.4 800.7,540.4 847.5,513.4 894.3,540.4" fill="#2e1065" stroke="#a78bfa" stroke-width="2.0"/>
+  <polygon points="1040.5,509.9 993.8,536.9 947.0,509.9 947.0,455.9 993.8,428.9 1040.5,455.9" fill="#2e1065" stroke="#a78bfa" stroke-width="2.0"/>
+  <polygon points="991.8,594.4 945.1,621.4 898.3,594.4 898.3,540.4 945.1,513.4 991.8,540.4" fill="#2e1065" stroke="#a78bfa" stroke-width="2.0"/>
+  <polygon points="747.9,678.9 701.1,705.9 654.4,678.9 654.4,624.9 701.1,597.9 747.9,624.9" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="845.6,678.9 798.8,705.9 752.0,678.9 752.0,624.9 798.8,597.9 845.6,624.9" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="650.3,678.9 603.6,705.9 556.8,678.9 556.8,624.9 603.6,597.9 650.3,624.9" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="699.2,763.4 652.4,790.4 605.6,763.4 605.6,709.4 652.4,682.4 699.2,709.4" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="796.7,763.4 750.0,790.4 703.2,763.4 703.2,709.4 750.0,682.4 796.7,709.4" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="894.3,763.4 847.5,790.4 800.7,763.4 800.7,709.4 847.5,682.4 894.3,709.4" fill="#042f2e" stroke="#2dd4bf" stroke-width="2.0"/>
+  <polygon points="552.9,678.9 506.2,705.9 459.4,678.9 459.4,624.9 506.2,597.9 552.9,624.9" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="455.4,678.9 408.6,705.9 361.8,678.9 361.8,624.9 408.6,597.9 455.4,624.9" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="357.8,678.9 311.1,705.9 264.3,678.9 264.3,624.9 311.1,597.9 357.8,624.9" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="406.5,763.4 359.8,790.4 313.0,763.4 313.0,709.4 359.8,682.4 406.5,709.4" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="309.0,763.4 262.2,790.4 215.5,763.4 215.5,709.4 262.2,682.4 309.0,709.4" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="504.1,763.4 457.3,790.4 410.5,763.4 410.5,709.4 457.3,682.4 504.1,709.4" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <polygon points="601.6,763.4 554.9,790.4 508.1,763.4 508.1,709.4 554.9,682.4 601.6,709.4" fill="#0c2a4d" stroke="#60a5fa" stroke-width="2.0"/>
+  <!-- 10-Step Route Polyline (under labels) -->
+  <polyline points="116.0,344.0 262.2,259.5 311.1,344.0 457.3,428.4 408.6,512.9 603.6,512.9 701.1,512.9 750.0,597.4 701.1,681.9 506.2,681.9" fill="none" stroke="#09131f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+  <polyline points="116.0,344.0 262.2,259.5 311.1,344.0 457.3,428.4 408.6,512.9 603.6,512.9 701.1,512.9 750.0,597.4 701.1,681.9 506.2,681.9" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  <!-- 48 Concept Labels -->
+  <text x="116.0" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">ML</text>
+  <text x="116.0" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">Machine Learning</text>
+  <text x="213.5" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">NN</text>
+  <text x="213.5" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">Neural Nets</text>
+  <text x="164.7" y="221.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">Tr</text>
+  <text x="164.7" y="238.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">Transformers</text>
+  <text x="262.2" y="221.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">LLM</text>
+  <text x="262.2" y="238.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">LLMs</text>
+  <text x="311.1" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">Tok</text>
+  <text x="311.1" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">Tokens &amp; Ctx</text>
+  <text x="164.7" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#451a03" stroke-width="3" paint-order="stroke">Emb</text>
+  <text x="164.7" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fcd34d" stroke="#451a03" stroke-width="3" paint-order="stroke">Embeddings</text>
+  <text x="359.8" y="221.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">Cla</text>
+  <text x="359.8" y="238.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">Claude</text>
+  <text x="457.3" y="221.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">Gem</text>
+  <text x="457.3" y="238.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">Gemini</text>
+  <text x="554.9" y="221.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">GPT</text>
+  <text x="554.9" y="238.5" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">GPT / o-series</text>
+  <text x="603.6" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">Mis</text>
+  <text x="603.6" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">Mistral</text>
+  <text x="506.2" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">Open</text>
+  <text x="506.2" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">Open Weights</text>
+  <text x="408.6" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#4c0519" stroke-width="3" paint-order="stroke">Pick</text>
+  <text x="408.6" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fda4af" stroke="#4c0519" stroke-width="3" paint-order="stroke">Model Routing</text>
+  <text x="457.3" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#422006" stroke-width="3" paint-order="stroke">Pr</text>
+  <text x="457.3" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fef08a" stroke="#422006" stroke-width="3" paint-order="stroke">Prompting</text>
+  <text x="554.9" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#422006" stroke-width="3" paint-order="stroke">Ctx</text>
+  <text x="554.9" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fef08a" stroke="#422006" stroke-width="3" paint-order="stroke">Context Eng</text>
+  <text x="652.4" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#422006" stroke-width="3" paint-order="stroke">JSON</text>
+  <text x="652.4" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fef08a" stroke="#422006" stroke-width="3" paint-order="stroke">Structured</text>
+  <text x="506.2" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#422006" stroke-width="3" paint-order="stroke">Rsn</text>
+  <text x="506.2" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fef08a" stroke="#422006" stroke-width="3" paint-order="stroke">Reasoning</text>
+  <text x="701.1" y="306.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#422006" stroke-width="3" paint-order="stroke">MM</text>
+  <text x="701.1" y="323.0" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fef08a" stroke="#422006" stroke-width="3" paint-order="stroke">Multimodal</text>
+  <text x="408.6" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#022c22" stroke-width="3" paint-order="stroke">RAG</text>
+  <text x="408.6" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6ee7b7" stroke="#022c22" stroke-width="3" paint-order="stroke">RAG</text>
+  <text x="262.2" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#022c22" stroke-width="3" paint-order="stroke">Vec</text>
+  <text x="262.2" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6ee7b7" stroke="#022c22" stroke-width="3" paint-order="stroke">Vector Search</text>
+  <text x="311.1" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#022c22" stroke-width="3" paint-order="stroke">Hyb</text>
+  <text x="311.1" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6ee7b7" stroke="#022c22" stroke-width="3" paint-order="stroke">Hybrid Search</text>
+  <text x="213.5" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#022c22" stroke-width="3" paint-order="stroke">Chk</text>
+  <text x="213.5" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6ee7b7" stroke="#022c22" stroke-width="3" paint-order="stroke">Chunking</text>
+  <text x="359.8" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#022c22" stroke-width="3" paint-order="stroke">CR</text>
+  <text x="359.8" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6ee7b7" stroke="#022c22" stroke-width="3" paint-order="stroke">Ctx Retrieval</text>
+  <text x="701.1" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Ag</text>
+  <text x="701.1" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Agents</text>
+  <text x="603.6" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Tool</text>
+  <text x="603.6" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Tool Use</text>
+  <text x="798.8" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">MCP</text>
+  <text x="798.8" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">MCP</text>
+  <text x="750.0" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Orq</text>
+  <text x="750.0" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Multi-Agent</text>
+  <rect x="729.0" y="358.4" width="42" height="15" rx="7" fill="#083344" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="750.0" y="368.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="800" fill="#67e8f9">#orq</text>
+  <text x="847.5" y="390.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">LG</text>
+  <text x="847.5" y="407.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">LangGraph</text>
+  <text x="896.2" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">ADK</text>
+  <text x="896.2" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Google ADK</text>
+  <text x="457.3" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Sk</text>
+  <text x="457.3" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Skills</text>
+  <text x="554.9" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Mem</text>
+  <text x="554.9" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Memory</text>
+  <text x="652.4" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#431407" stroke-width="3" paint-order="stroke">Code</text>
+  <text x="652.4" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#fdba74" stroke="#431407" stroke-width="3" paint-order="stroke">Coding Agents</text>
+  <text x="750.0" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#2e1065" stroke-width="3" paint-order="stroke">Eval</text>
+  <text x="750.0" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ddd6fe" stroke="#2e1065" stroke-width="3" paint-order="stroke">Evals</text>
+  <text x="847.5" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#2e1065" stroke-width="3" paint-order="stroke">Jdg</text>
+  <text x="847.5" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ddd6fe" stroke="#2e1065" stroke-width="3" paint-order="stroke">LLM Judge</text>
+  <text x="993.8" y="474.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#2e1065" stroke-width="3" paint-order="stroke">Obs</text>
+  <text x="993.8" y="491.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ddd6fe" stroke="#2e1065" stroke-width="3" paint-order="stroke">Observability</text>
+  <text x="945.1" y="559.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#2e1065" stroke-width="3" paint-order="stroke">Hal</text>
+  <text x="945.1" y="576.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ddd6fe" stroke="#2e1065" stroke-width="3" paint-order="stroke">Hallucinations</text>
+  <text x="701.1" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">Inj</text>
+  <text x="701.1" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">Prompt Inj</text>
+  <text x="798.8" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">T10</text>
+  <text x="798.8" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">OWASP LLM</text>
+  <text x="603.6" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">ASI</text>
+  <text x="603.6" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">Agentic Risks</text>
+  <text x="652.4" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">RMF</text>
+  <text x="652.4" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">NIST AI RMF</text>
+  <text x="750.0" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">EU</text>
+  <text x="750.0" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">EU AI Act</text>
+  <text x="847.5" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#042f2e" stroke-width="3" paint-order="stroke">Eth</text>
+  <text x="847.5" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#99f6e4" stroke="#042f2e" stroke-width="3" paint-order="stroke">AI Ethics</text>
+  <text x="506.2" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">API</text>
+  <text x="506.2" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">APIs / GW</text>
+  <text x="408.6" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Cch</text>
+  <text x="408.6" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Prompt Cache</text>
+  <text x="311.1" y="643.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Bat</text>
+  <text x="311.1" y="660.9" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Batch API</text>
+  <text x="359.8" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">OCI</text>
+  <text x="359.8" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Containers</text>
+  <text x="262.2" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">CI</text>
+  <text x="262.2" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Eval CI/CD</text>
+  <text x="457.3" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Srv</text>
+  <text x="457.3" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Serverless</text>
+  <text x="554.9" y="728.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="18.5" font-weight="900" fill="#f8fafc" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">K8s</text>
+  <text x="554.9" y="745.4" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#bfdbfe" stroke="#0c2a4d" stroke-width="3" paint-order="stroke">Cloud / K8s</text>
+  <!-- 10-Step Route Badges -->
+  <circle cx="116.0" cy="344.0" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="116.0" y="347.8" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">1</text>
+  <circle cx="262.2" cy="259.5" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="262.2" y="263.3" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">2</text>
+  <circle cx="311.1" cy="344.0" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="311.1" y="347.8" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">3</text>
+  <circle cx="457.3" cy="428.4" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="457.3" y="432.2" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">4</text>
+  <circle cx="408.6" cy="512.9" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="408.6" y="516.7" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">5</text>
+  <circle cx="603.6" cy="512.9" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="603.6" y="516.7" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">6</text>
+  <circle cx="701.1" cy="512.9" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="701.1" y="516.7" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">7</text>
+  <circle cx="750.0" cy="597.4" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="750.0" y="601.2" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">8</text>
+  <circle cx="701.1" cy="681.9" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="701.1" y="685.7" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">9</text>
+  <circle cx="506.2" cy="681.9" r="10.5" fill="#ec4899" stroke="#fdf2f8" stroke-width="1.6"/>
+  <text x="506.2" y="685.7" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#ffffff">10</text>
+
+  <!-- Right Sidebar: 1. 8 Continental Regions -->
+  <rect x="1092" y="122" width="484" height="196" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="1112" y="148" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13.5" font-weight="900" fill="#f8fafc" letter-spacing="0.4">8 CONTINENTAL REGIONS (48 CONCEPTS TOTAL)</text>
+  <rect x="1112" y="162" width="220" height="28" rx="8" fill="#451a03" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="1124" y="180.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Foundations</text>
+  <rect x="1294" y="166" width="28" height="20" rx="6" fill="#09131f" stroke="#f59e0b" stroke-width="1"/>
+  <text x="1308" y="180" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#fcd34d">6</text>
+  <rect x="1346" y="162" width="220" height="28" rx="8" fill="#4c0519" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="1358" y="180.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Models</text>
+  <rect x="1528" y="166" width="28" height="20" rx="6" fill="#09131f" stroke="#fb7185" stroke-width="1"/>
+  <text x="1542" y="180" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#fda4af">6</text>
+  <rect x="1112" y="198" width="220" height="28" rx="8" fill="#422006" stroke="#facc15" stroke-width="1.4"/>
+  <text x="1124" y="216.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Interaction</text>
+  <rect x="1294" y="202" width="28" height="20" rx="6" fill="#09131f" stroke="#facc15" stroke-width="1"/>
+  <text x="1308" y="216" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#fef08a">5</text>
+  <rect x="1346" y="198" width="220" height="28" rx="8" fill="#022c22" stroke="#34d399" stroke-width="1.4"/>
+  <text x="1358" y="216.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Knowledge &amp; RAG</text>
+  <rect x="1528" y="202" width="28" height="20" rx="6" fill="#09131f" stroke="#34d399" stroke-width="1"/>
+  <text x="1542" y="216" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#6ee7b7">5</text>
+  <rect x="1112" y="234" width="220" height="28" rx="8" fill="#431407" stroke="#fb923c" stroke-width="1.4"/>
+  <text x="1124" y="252.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Agents</text>
+  <rect x="1294" y="238" width="28" height="20" rx="6" fill="#09131f" stroke="#fb923c" stroke-width="1"/>
+  <text x="1308" y="252" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#fdba74">9</text>
+  <rect x="1346" y="234" width="220" height="28" rx="8" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="1358" y="252.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Evaluation</text>
+  <rect x="1528" y="238" width="28" height="20" rx="6" fill="#09131f" stroke="#a78bfa" stroke-width="1"/>
+  <text x="1542" y="252" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#ddd6fe">4</text>
+  <rect x="1112" y="270" width="220" height="28" rx="8" fill="#042f2e" stroke="#2dd4bf" stroke-width="1.4"/>
+  <text x="1124" y="288.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Security &amp; Ethics</text>
+  <rect x="1294" y="274" width="28" height="20" rx="6" fill="#09131f" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="1308" y="288" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#99f6e4">6</text>
+  <rect x="1346" y="270" width="220" height="28" rx="8" fill="#0c2a4d" stroke="#60a5fa" stroke-width="1.4"/>
+  <text x="1358" y="288.5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Production</text>
+  <rect x="1528" y="274" width="28" height="20" rx="6" fill="#09131f" stroke="#60a5fa" stroke-width="1"/>
+  <text x="1542" y="288" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#bfdbfe">7</text>
+
+  <!-- Right Sidebar: 2. #orq Multi-Agent Orchestration Spotlight -->
+  <rect x="1092" y="332" width="484" height="218" rx="14" fill="#17112b" stroke="#22d3ee" stroke-width="1.8"/>
+  <rect x="1112" y="348" width="132" height="22" rx="11" fill="#083344" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="1178" y="363" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="900" fill="#67e8f9">#orq SPOTLIGHT</text>
+  <text x="1256" y="363" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="900" fill="#f8fafc">Multi-Agent Orchestration Trade-offs</text>
+  <text x="1112" y="392" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">1. What it is: Coordinator agent or graph routing specialist sub-agents.</text>
+  <text x="1112" y="416" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" fill="#fcd34d">2. Cost Reality: Consumes significantly more tokens than 1 agent.</text>
+  <text x="1112" y="440" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" fill="#6ee7b7">3. Justified When: Context window limits, parallel work, real isolation.</text>
+  <text x="1112" y="464" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" fill="#93c5fd">4. Design Rule: Split agents by CONTEXT boundary, not task type.</text>
+  <rect x="1112" y="482" width="444" height="52" rx="9" fill="#0b1324" stroke="#334155" stroke-width="1.2"/>
+  <text x="1126" y="502" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#fdba74">Vendor-Neutral Runtimes &amp; Protocols:</text>
+  <text x="1126" y="522" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">Claude Agent SDK · LangGraph · Google ADK · OpenAI Agents · Strands · A2A</text>
+
+  <!-- Right Sidebar: 3. AI-Agnostic Ecosystem Parity -->
+  <rect x="1092" y="564" width="484" height="254" rx="14" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="1112" y="590" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13.5" font-weight="900" fill="#f8fafc">CLAUDE VS. AI-AGNOSTIC ALTERNATIVES</text>
+  <line x1="1112" y1="600" x2="1556" y2="600" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1112" y="612" width="444" height="33" rx="7" fill="#132238" stroke="#243b55" stroke-width="1"/>
+  <text x="1122" y="626" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#fda4af">Models</text>
+  <text x="1222" y="626" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0">Claude: Claude (Opus / Sonnet / Haiku)</text>
+  <text x="1122" y="640" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.2" font-weight="600" fill="#94a3b8">Agnostic: GPT / o-series · Gemini · Mistral · Llama/DeepSeek</text>
+  <rect x="1112" y="652" width="444" height="33" rx="7" fill="#132238" stroke="#243b55" stroke-width="1"/>
+  <text x="1122" y="666" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#fdba74">Tools &amp; Skills</text>
+  <text x="1222" y="666" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0">Claude: MCP + SKILL.md</text>
+  <text x="1122" y="680" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.2" font-weight="600" fill="#94a3b8">Agnostic: MCP / OpenAPI + AGENTS.md / Google ADK Tools</text>
+  <rect x="1112" y="692" width="444" height="33" rx="7" fill="#132238" stroke="#243b55" stroke-width="1"/>
+  <text x="1122" y="706" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#fef08a">Coding Agents</text>
+  <text x="1222" y="706" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0">Claude: Claude Code</text>
+  <text x="1122" y="720" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.2" font-weight="600" fill="#94a3b8">Agnostic: Gemini CLI · Antigravity · Codex · Copilot · Cursor</text>
+  <rect x="1112" y="732" width="444" height="33" rx="7" fill="#132238" stroke="#243b55" stroke-width="1"/>
+  <text x="1122" y="746" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#6ee7b7">RAG &amp; Caching</text>
+  <text x="1222" y="746" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0">Claude: Ctx Retrieval + CacheControl</text>
+  <text x="1122" y="760" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.2" font-weight="600" fill="#94a3b8">Agnostic: GraphRAG / OKF · Auto-Prefix Cache · vLLM KV</text>
+  <rect x="1112" y="772" width="444" height="33" rx="7" fill="#132238" stroke="#243b55" stroke-width="1"/>
+  <text x="1122" y="786" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#bfdbfe">Cloud Runtime</text>
+  <text x="1222" y="786" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0">Claude: Azure ACA &amp; Foundry Focus</text>
+  <text x="1122" y="800" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.2" font-weight="600" fill="#94a3b8">Agnostic: Cloud Run · Fargate · Vertex · Bedrock · K8s/GKE/AKS</text>
+
+  <!-- Bottom 10-Step Onboarding Ribbon -->
+  <rect x="24" y="832" width="1552" height="122" rx="14" fill="#0d1b2a" stroke="#ec4899" stroke-width="1.6"/>
+  <text x="42" y="858" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13.5" font-weight="900" fill="#f9a8d4" letter-spacing="0.5">10-STEP LEARNING &amp; PRODUCTION PATH (FROM FUNDAMENTALS TO HARDENED APIS)</text>
+  <line x1="178" y1="904" x2="194" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="42" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="60" cy="890" r="10" fill="#ec4899"/>
+  <text x="60" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">1</text>
+  <text x="76" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">ML</text>
+  <text x="56" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f59e0b">Basics</text>
+  <line x1="330" y1="904" x2="346" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="194" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="212" cy="890" r="10" fill="#ec4899"/>
+  <text x="212" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">2</text>
+  <text x="228" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">LLMs</text>
+  <text x="208" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f59e0b">Language</text>
+  <line x1="482" y1="904" x2="498" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="346" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="364" cy="890" r="10" fill="#ec4899"/>
+  <text x="364" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">3</text>
+  <text x="380" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Tokens</text>
+  <text x="360" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f59e0b">&amp; Context</text>
+  <line x1="634" y1="904" x2="650" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="498" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#facc15" stroke-width="1.5"/>
+  <circle cx="516" cy="890" r="10" fill="#ec4899"/>
+  <text x="516" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">4</text>
+  <text x="532" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Prompt</text>
+  <text x="512" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#facc15">Engineering</text>
+  <line x1="786" y1="904" x2="802" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="650" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="668" cy="890" r="10" fill="#ec4899"/>
+  <text x="668" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">5</text>
+  <text x="684" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">RAG</text>
+  <text x="664" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#34d399">Grounding</text>
+  <line x1="938" y1="904" x2="954" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="802" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#fb923c" stroke-width="1.5"/>
+  <circle cx="820" cy="890" r="10" fill="#ec4899"/>
+  <text x="820" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">6</text>
+  <text x="836" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Tool Use</text>
+  <text x="816" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#fb923c">MCP / API</text>
+  <line x1="1090" y1="904" x2="1106" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="954" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#fb923c" stroke-width="1.5"/>
+  <circle cx="972" cy="890" r="10" fill="#ec4899"/>
+  <text x="972" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">7</text>
+  <text x="988" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Agents</text>
+  <text x="968" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#fb923c">&amp; #orq</text>
+  <line x1="1242" y1="904" x2="1258" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="1106" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#a78bfa" stroke-width="1.5"/>
+  <circle cx="1124" cy="890" r="10" fill="#ec4899"/>
+  <text x="1124" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">8</text>
+  <text x="1140" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Evals</text>
+  <text x="1120" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#a78bfa">Judges &amp; OTel</text>
+  <line x1="1394" y1="904" x2="1410" y2="904" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="1258" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#2dd4bf" stroke-width="1.5"/>
+  <circle cx="1276" cy="890" r="10" fill="#ec4899"/>
+  <text x="1276" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">9</text>
+  <text x="1292" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">Prompt Inj</text>
+  <text x="1272" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#2dd4bf">OWASP / EU</text>
+  <rect x="1410" y="872" width="136" height="64" rx="10" fill="#111c33" stroke="#60a5fa" stroke-width="1.5"/>
+  <circle cx="1428" cy="890" r="10" fill="#ec4899"/>
+  <text x="1428" y="894" text-anchor="middle" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff">10</text>
+  <text x="1444" y="894" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="900" fill="#f8fafc">APIs &amp; K8s</text>
+  <text x="1424" y="920" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#60a5fa">Prod &amp; FinOps</text>
+
+  <!-- Attribution Footer -->
+  <text x="24" y="984" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Interactive Origin: https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq ("Mapa de la IA") · Sources: Anthropic, OpenAI, Google, Mistral, HF, LangChain, Langfuse, MCP, OWASP, NIST, EU AI Act, UNESCO, Docker &amp; CNCF</text>
+  <text x="1576" y="984" text-anchor="end" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="800" fill="#22d3ee">nubenetes.com/ai/</text>
+</svg>

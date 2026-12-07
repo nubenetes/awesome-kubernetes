@@ -904,6 +904,47 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)
+
+!!! info "Interactive Source: Mapa de la IA (#orq) — Expanded Vendor-Neutral &amp; Cloud Native on Nubenetes"
+    Built upon the 48-concept, 8-region hexagonal continent in **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**, this AI-agnostic atlas covers **Foundations (`6`)**, **Models (`6`)**, **Interaction (`5`)**, **Knowledge and RAG (`5`)**, **Agents (`9`)**, **Evaluation (`4`)**, **Security and Ethics (`6`)**, and **Production (`7`)**, pairing Claude/Anthropic and Azure primitives with portable equivalents across **OpenAI, Gemini, Mistral, Open Weights (`vLLM`), AWS, GCP, and Kubernetes**. Expand below or read the complete 48-concept guide and comparison table in [Artificial Intelligence](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">48 Concepts · 8 Regions · 10-Step Route · #orq Multi-Agent · AI-Agnostic</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Full-Page Diagram ↗](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🗺️ Interactive Mapa de la IA (#orq) ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧭 Expand the 48-Concept AI Atlas (8 Regions, 10-Step Route &amp; Claude vs. AI-Agnostic Equivalents)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Foundations, Models and Context Design (`ML` → `Tok` → `Pr` → `Ctx` / `Rsn`)**
+    - Combines core transformers, tokenization, and embeddings with vendor-neutral routing across `Claude`, `Gemini`, `GPT / o-series`, `Mistral`, and self-hosted open weights (`Llama`, `DeepSeek`, `Qwen`).
+2. **RAG, MCP Tools and `#orq` Multi-Agent Orchestration (`RAG` → `Tool` → `MCP` → `Orq`)**
+    - Pairs hybrid/contextual retrieval (`Contextual Retrieval`, `GraphRAG`, `OKF`) with standardized `MCP` and `SKILL.md`/`AGENTS.md`; reserves **Multi-Agent Orchestration (`#orq`)** for context-window limits, parallel fan-out, or genuine specialization—splitting **by context boundary, not task type**.
+3. **Evals, OWASP/EU Governance and Cloud Native Production (`Eval` → `Inj` → `API` / `K8s`)**
+    - Hardens non-deterministic agents with `LLM-as-a-judge`, `OpenTelemetry`, `OWASP Top 10` + `EU AI Act` / `NIST AI RMF` controls, prompt/KV caching, async batch APIs, and serverless (`ACA`, `Cloud Run`, `Fargate`) or Kubernetes (`AKS`, `EKS`, `GKE`, `OpenShift AI`) deployment.
+
+👉 [**Explore the full 48-concept guide and Claude vs. AI-Agnostic matrix in AI →**](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production) · [🗺️ **Open Interactive Mapa de la IA (`#orq`)** ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)
+
+</details>
+
+  </div>
+</div>
+
 ## Production Agentic AI System Design (The 9-Layer Blueprint)
 
 !!! info "Beyond the LLM: 9 Architectural Layers for Enterprise Agentic AI"
