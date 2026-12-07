@@ -907,7 +907,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 ## AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)
 
 !!! info "Interactive Source: Mapa de la IA (#orq) — Expanded Vendor-Neutral &amp; Cloud Native on Nubenetes"
-    Built upon the 48-concept, 8-region hexagonal continent in **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**, this AI-agnostic atlas covers **Foundations (`6`)**, **Models (`6`)**, **Interaction (`5`)**, **Knowledge and RAG (`5`)**, **Agents (`9`)**, **Evaluation (`4`)**, **Security and Ethics (`6`)**, and **Production (`7`)**, pairing Claude/Anthropic and Azure primitives with portable equivalents across **OpenAI, Gemini, Mistral, Open Weights (`vLLM`), AWS, GCP, and Kubernetes**. Expand below, read the complete 48-concept guide and comparison table in [Artificial Intelligence](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production), or watch the [27-Part YouTube Masterclass](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) and [26-Min Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA).
+    Built upon the 48-concept, 8-region hexagonal continent in **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**, this AI-agnostic atlas covers **Foundations (`6`)**, **Models (`6`)**, **Interaction (`5`)**, **Knowledge and RAG (`5`)**, **Agents (`9`)**, **Evaluation (`4`)**, **Security and Ethics (`6`)**, and **Production (`7`)**, pairing Claude/Anthropic and Azure primitives with portable equivalents across **OpenAI, Gemini, Mistral, Open Weights (`vLLM`), AWS, GCP, and Kubernetes**. Launch the **[Interactive 48-Concept Atlas in Artificial Intelligence](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production)**, expand the static poster below, or watch the [27-Part YouTube Masterclass](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) and [26-Min Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
@@ -916,21 +916,19 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Full-Page Diagram ↗](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🗺️ Mapa de la IA (#orq) ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 27-Video Playlist ↗](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ 26-Min Podcast ↗](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" }
+[🧭 Launch Interactive Atlas →](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production){: .devops-stack-fullscreen } [🔍 Static SVG Poster ↗](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🗺️ Mapa de la IA (#orq) ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 27-Video Playlist ↗](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ 26-Min Podcast ↗](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Interactive 48-Concept AI Atlas (Search, Region Filters, #orq &amp; 27 Videos)</summary>
+<summary class="devops-stack-summary">🖼️ Expand Static 48-Concept AI Atlas Poster, #orq Summary &amp; 26-Min Podcast</summary>
 
-<div class="ai-atlas-app" data-atlas-default="orq" data-svg-href="images/nubenetes_ai_concept_atlas_48_hexagons.svg" markdown="1">
-  <div class="ai-atlas-fallback devops-stack-visual" markdown="1">
+<div class="devops-stack-visual" markdown="1">
 
-[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page SVG poster" }
 
-  </div>
 </div>
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
@@ -952,7 +950,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 3. **Evals, OWASP/EU Governance and Cloud Native Production (`Eval` → `Inj` → `API` / `K8s`)**
     - Hardens non-deterministic agents with `LLM-as-a-judge`, `OpenTelemetry`, `OWASP Top 10` + `EU AI Act` / `NIST AI RMF` controls, prompt/KV caching, async batch APIs, and serverless (`ACA`, `Cloud Run`, `Fargate`) or Kubernetes (`AKS`, `EKS`, `GKE`, `OpenShift AI`) deployment.
 
-👉 [**Explore the full 48-concept guide and Claude vs. AI-Agnostic matrix in AI →**](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production) · [📺 **Watch 27-Part YouTube Masterclass (PLaeTtfcGN1dw)** ↗](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) · [🎙️ **26-Min Podcast** ↗](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA) · [🗺️ **Interactive Mapa de la IA (`#orq`)** ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)
+🧭 [**Launch Interactive 48-Concept Atlas & Full Matrix in AI →**](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production) · [📺 **Watch 27-Part YouTube Masterclass (PLaeTtfcGN1dw)** ↗](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) · [🎙️ **26-Min Podcast** ↗](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA) · [🗺️ **Original Mapa de la IA (`#orq`)** ↗](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)
 
 </details>
 
