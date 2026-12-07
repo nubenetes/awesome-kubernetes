@@ -52,6 +52,41 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 [![Enterprise Azure Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_azure_landing_zones_core_vs_platform.jpg)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
 
 </center>
+
+## Architectural Blueprint: Enterprise Shared Kubernetes Platforms on Azure (AKS)
+
+!!! info "Treat Kubernetes as an Internal Platform Product (Beyond Individual Clusters)"
+    Deploying a standalone Kubernetes cluster is straightforward — building an enterprise platform where **dozens of application teams ship securely, consistently, and independently** is an operating model challenge. Organizations scaling **[Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** inside an Azure Landing Zone should adopt a **shared, multi-tenant platform engineering model** pairing an **Internal Developer Platform (IDP)** with **GitOps reconciliation**, **Entra ID zero-trust governance**, and **centralized FinOps operations**.
+
+### The 5 Pillars of a Shared Enterprise AKS Platform
+
+1. **Platform Engineering and Internal Developer Platform (IDP)**
+    - Provide self-service application onboarding through **[Backstage](https://backstage.io/docs/overview/what-is-backstage/)** or a custom internal portal backed by reusable **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** (Terraform), **[Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)**, and standardized golden paths (`App`, `Data`, `AI`, `APIs`).
+2. **Multi-Tenant AKS Architecture ([Cluster Isolation](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-cluster-isolation), [K8s Multi-Tenancy](https://kubernetes.io/docs/concepts/security/multi-tenancy/))**
+    - Consolidate teams onto shared Non-Production (`Dev`/`Test`/`Staging`) and Multi-AZ HA Production AKS clusters with namespace isolation, RBAC, `ResourceQuota`/`LimitRange`, dedicated GPU/spot node pools where workloads diverge, and **[Azure CNI / Cilium Network Policies](https://learn.microsoft.com/en-us/azure/aks/concepts-network)**.
+    - Share centralized platform services once across all tenants: **[Azure Container Registry (ACR)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro)**, **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)**, and **[Azure API Management (APIM)](https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts)**.
+3. **GitOps Continuous Delivery ([Flux v2](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2) or [Argo CD](https://argo-cd.readthedocs.io/en/stable/))**
+    - Treat Git as the declarative single source of truth with automated reconciliation via **[Flux](https://fluxcd.io/flux/)** (native AKS/Arc GitOps extension) or **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** and auditable progressive promotion from Non-Prod to Production.
+4. **Enterprise Governance and Zero-Trust Security**
+    - Enforce **[Microsoft Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** (zero static credentials), **[Azure Policy for AKS](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, **[Microsoft Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)**, and dynamic secret injection via the **[Secrets Store CSI Driver](https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-driver)**.
+5. **Platform Operations and FinOps Scale**
+    - Standardize telemetry with **[Azure Monitor Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** and OpenTelemetry, event-driven scaling via **[KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about)**, Karpenter-based **[Node Autoprovisioning (NAP)](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)**, multi-cluster orchestration with **[Azure Kubernetes Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview)**, and per-namespace chargeback with **[OpenCost](https://www.opencost.io/docs/)**.
+
+| Platform Pillar | Azure Shared AKS Implementation | Multi-Cloud / CNCF Equivalents (`EKS` / `GKE` / `OpenShift`) | Enterprise Outcome |
+| :--- | :--- | :--- | :--- |
+| **Platform Engineering &amp; IDP** | [Backstage](https://backstage.io/docs/overview/what-is-backstage/), [AVM](https://azure.github.io/Azure-Verified-Modules/) / [Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview), GitHub Actions / Azure DevOps | Backstage + Terraform / Crossplane / OpenShift Developer Hub | Self-service golden paths in minutes |
+| **Multi-Tenant Clusters** | [AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) shared Non-Prod/Prod, NS isolation, [Cilium NetworkPolicy](https://learn.microsoft.com/en-us/azure/aks/concepts-network), dedicated pools | [EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), [GKE Enterprise](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) | High density without noisy neighbors |
+| **GitOps Delivery** | [AKS Flux v2 Extension](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2) or [Argo CD](https://argo-cd.readthedocs.io/en/stable/) | [Flux](https://fluxcd.io/flux/), [Argo CD](https://argo-cd.readthedocs.io/en/stable/), OpenShift GitOps | Drift-free auditable promotions |
+| **Governance &amp; Security** | [Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview), [Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy), [Defender](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction), [Key Vault CSI](https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-driver) | AWS IRSA / Pod Identity, GKE Workload ID, Kyverno / OPA | Uniform guardrails and zero static keys |
+| **Operations &amp; FinOps** | [NAP (Karpenter)](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision), [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about), [Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview), [Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview) | Karpenter, KEDA, OpenTelemetry / Prometheus, [OpenCost](https://www.opencost.io/docs/) | Resilient HA and transparent team showback |
+
+<center markdown="1">
+
+[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](/images/nubenetes_azure_shared_aks_platform.svg)](/images/nubenetes_azure_shared_aks_platform.svg)
+
+</center>
+
+*Reference Architecture &amp; Credit: **[AKS Microservices Reference Architecture](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices)** · Conceptual inspiration by **[Jesse Wilker (`jessewilker.com`)](https://jessewilker.com/)** · Cross-linked Hubs: [Managed Kubernetes in Public Cloud](managed-kubernetes-in-public-cloud.md) · [Argo CD GitOps](argo.md) · [Terraform and IaC](terraform.md) · [FinOps](finops.md).*
 """,
     "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
 

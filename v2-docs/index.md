@@ -836,6 +836,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint
+
+!!! info "Architecting Shared Kubernetes Platforms on Azure — Kubernetes as an Internal Platform Product"
+    Deploying a single cluster is easy — enabling dozens of product teams to ship independently on **[Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** requires a shared **Platform Engineering** model unifying a **[Backstage](https://backstage.io/docs/overview/what-is-backstage/) / Golden Paths IDP**, **multi-tenant AKS** (`Namespace`, `ResourceQuota`, `NetworkPolicy`, dedicated pools), **[Flux](https://fluxcd.io/flux/) / [Argo CD](https://argo-cd.readthedocs.io/en/stable/) GitOps**, **[Microsoft Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** + **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)** + **[Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)**, and **[NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision) / [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about) / [OpenCost](https://www.opencost.io/docs/) FinOps**. Expand below or read the complete 5-pillar reference and multi-cloud matrix in [Microsoft Azure](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Shared AKS · IDP &amp; Backstage · Multi-Tenancy · Flux / Argo CD · Entra ID &amp; Policy · FinOps</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">☁️ Expand Shared Enterprise Kubernetes Platform on Azure (AKS) Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Platform Engineering, IDP &amp; Multi-Tenancy ([Backstage](https://backstage.io/docs/overview/what-is-backstage/), [AVM](https://azure.github.io/Azure-Verified-Modules/), [Cluster Isolation](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-cluster-isolation))**
+    - Self-service Golden Paths and shared **[ACR](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro)**, **[Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)**, and **[APIM](https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts)** services across multi-tenant Non-Prod and HA Prod AKS clusters.
+2. **GitOps Reconciliation &amp; Zero-Trust Governance ([Flux v2](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2), [Argo CD](https://argo-cd.readthedocs.io/en/stable/), [Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview))**
+    - Declarative GitOps cluster state and progressive app rollouts paired with **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, **[Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)**, and CSI Key Vault secrets.
+3. **Platform Operations, Fleet &amp; FinOps ([NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision), [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about), [Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview))**
+    - Centralized **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** telemetry, Karpenter/NAP autoscaling, multi-cluster lifecycle, and team cost allocation.
+
+👉 [**Explore the full 5-pillar Shared AKS Platform guide and multi-cloud matrix in Azure →**](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"

@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAKS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="52%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="bannerAKS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="opsAKS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#0F4C81"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0078D4"/>
+    </marker>
+    <marker id="arrInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4338CA"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1008" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrAKS)"/>
+  <text x="42" y="44" fill="#BAE6FD" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES ENTERPRISE KUBERNETES &amp; PLATFORM ENGINEERING BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">Enterprise Kubernetes Platform on Azure (Shared Multi-Tenant AKS)</text>
+  <rect x="1142" y="38" width="414" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="1349" y="65" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="700" letter-spacing="0.8">PLATFORM PRODUCT · GITOPS · ZERO TRUST · FINOPS</text>
+  <rect x="36" y="118" width="1528" height="42" rx="10" fill="url(#bannerAKS)" stroke="#BFDBFE" stroke-width="1.2"/>
+  <rect x="48" y="126" width="174" height="26" rx="6" fill="#0F172A"/>
+  <text x="135.0" y="142.8" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">OPERATING MODEL</text>
+  <text x="238" y="144" fill="#1E293B" font-size="14" font-weight="700">Establish AKS as an internal platform product: app teams ship business capabilities while platform teams standardize automation, security &amp; ops</text>
+  <rect x="36" y="174" width="242" height="582" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M 36 188 Q 36 174 50 174 L 264 174 Q 278 174 278 188 L 278 222 L 36 222 Z" fill="#0F172A"/>
+  <text x="157" y="203" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Organization &amp; Teams</text>
+  <rect x="50" y="238" width="214" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="50" y="238" width="6" height="88" rx="3" fill="#0078D4"/>
+  <text x="68" y="269" fill="#0F172A" font-size="14" font-weight="800">Product Teams</text>
+  <text x="68" y="293" fill="#475569" font-size="12" font-weight="500">Consume self-service Golden Paths</text>
+  <text x="68" y="312" fill="#0078D4" font-size="10.5" font-weight="700">OPERATING ROLE 01</text>
+  <rect x="50" y="340" width="214" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="50" y="340" width="6" height="88" rx="3" fill="#4338CA"/>
+  <text x="68" y="371" fill="#0F172A" font-size="14" font-weight="800">Platform Engineering</text>
+  <text x="68" y="395" fill="#475569" font-size="12" font-weight="500">Build, automate &amp; evolve IDP/AKS</text>
+  <text x="68" y="414" fill="#4338CA" font-size="10.5" font-weight="700">OPERATING ROLE 02</text>
+  <rect x="50" y="442" width="214" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="50" y="442" width="6" height="88" rx="3" fill="#0F766E"/>
+  <text x="68" y="473" fill="#0F172A" font-size="14" font-weight="800">Cloud &amp; Security</text>
+  <text x="68" y="497" fill="#475569" font-size="12" font-weight="500">Entra ID, Policy, Defender CNAPP</text>
+  <text x="68" y="516" fill="#0F766E" font-size="10.5" font-weight="700">OPERATING ROLE 03</text>
+  <rect x="50" y="544" width="214" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="50" y="544" width="6" height="88" rx="3" fill="#B45309"/>
+  <text x="68" y="575" fill="#0F172A" font-size="14" font-weight="800">FinOps &amp; Governance</text>
+  <text x="68" y="599" fill="#475569" font-size="12" font-weight="500">Quotas, chargeback &amp; standards</text>
+  <text x="68" y="618" fill="#B45309" font-size="10.5" font-weight="700">OPERATING ROLE 04</text>
+  <rect x="50" y="646" width="214" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="50" y="646" width="6" height="88" rx="3" fill="#BE123C"/>
+  <text x="68" y="677" fill="#0F172A" font-size="14" font-weight="800">SRE / Operations</text>
+  <text x="68" y="701" fill="#475569" font-size="12" font-weight="500">SLOs, upgrades, resilience &amp; DR</text>
+  <text x="68" y="720" fill="#BE123C" font-size="10.5" font-weight="700">OPERATING ROLE 05</text>
+  <line x1="278" y1="465" x2="294" y2="465" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrSky)"/>
+  <rect x="298" y="174" width="1004" height="582" rx="14" fill="#F0F7FF" stroke="#0078D4" stroke-width="1.8"/>
+  <path d="M 298 188 Q 298 174 312 174 L 1288 174 Q 1302 174 1302 188 L 1302 222 L 298 222 Z" fill="#005A9E"/>
+  <text x="318" y="203" fill="#FFFFFF" font-size="14.5" font-weight="800">Azure  |  Enterprise Kubernetes Platform (AKS) Reference Architecture</text>
+  <text x="1284" y="203" text-anchor="end" fill="#BAE6FD" font-size="12" font-weight="700">SHARED MULTI-TENANT CONTROL PLANE</text>
+  <rect x="314" y="234" width="972" height="92" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="330" y="254" fill="#1E3A8A" font-size="12" font-weight="800" letter-spacing="0.6">DEVELOPER EXPERIENCE &amp; INTERNAL DEVELOPER PLATFORM (IDP)</text>
+  <rect x="328" y="263" width="150" height="52" rx="8" fill="#EEF2FF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="403" y="284" text-anchor="middle" fill="#4338CA" font-size="12.5" font-weight="800">Developer Portal</text>
+  <text x="403" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Backstage Software Catalog</text>
+  <rect x="486" y="263" width="150" height="52" rx="8" fill="#F5F3FF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="561" y="284" text-anchor="middle" fill="#6D28D9" font-size="12.5" font-weight="800">Custom IDP Portal</text>
+  <text x="561" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Tailored Org Self-Service</text>
+  <rect x="644" y="263" width="150" height="52" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="719" y="284" text-anchor="middle" fill="#334155" font-size="12.5" font-weight="800">Source &amp; Code</text>
+  <text x="719" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">GitHub / Azure Repos</text>
+  <rect x="802" y="263" width="150" height="52" rx="8" fill="#ECFEFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="877" y="284" text-anchor="middle" fill="#0369A1" font-size="12.5" font-weight="800">CI/CD Pipelines</text>
+  <text x="877" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">GitHub Actions · AzDO</text>
+  <rect x="960" y="263" width="150" height="52" rx="8" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1035" y="284" text-anchor="middle" fill="#047857" font-size="12.5" font-weight="800">Service Catalog</text>
+  <text x="1035" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">AVM Terraform · Bicep</text>
+  <rect x="1118" y="263" width="150" height="52" rx="8" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1193" y="284" text-anchor="middle" fill="#0078D4" font-size="12.5" font-weight="800">Golden Paths</text>
+  <text x="1193" y="303" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">App · Data · AI · APIs</text>
+  <rect x="314" y="338" width="220" height="404" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="424" y="360" text-anchor="middle" fill="#005A9E" font-size="13" font-weight="800">Platform Foundation</text>
+  <rect x="326" y="374" width="196" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="326" y="374" width="5" height="62" rx="2.5" fill="#0078D4"/>
+  <text x="340" y="400" fill="#0F172A" font-size="12.5" font-weight="800">Azure Landing Zone</text>
+  <text x="340" y="420" fill="#475569" font-size="10.8" font-weight="500">Core vs Platform Guardrails</text>
+  <rect x="326" y="446" width="196" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="326" y="446" width="5" height="62" rx="2.5" fill="#0284C7"/>
+  <text x="340" y="472" fill="#0F172A" font-size="12.5" font-weight="800">Networking Isolation</text>
+  <text x="340" y="492" fill="#475569" font-size="10.8" font-weight="500">Hub VNet · Peering · Private Link</text>
+  <rect x="326" y="518" width="196" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="326" y="518" width="5" height="62" rx="2.5" fill="#4338CA"/>
+  <text x="340" y="544" fill="#0F172A" font-size="12.5" font-weight="800">Identity &amp; Access</text>
+  <text x="340" y="564" fill="#475569" font-size="10.8" font-weight="500">Entra ID · Workload Identity</text>
+  <rect x="326" y="590" width="196" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="326" y="590" width="5" height="62" rx="2.5" fill="#DC2626"/>
+  <text x="340" y="616" fill="#0F172A" font-size="12.5" font-weight="800">Container Security</text>
+  <text x="340" y="636" fill="#475569" font-size="10.8" font-weight="500">Defender for Containers · Policy</text>
+  <rect x="326" y="662" width="196" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="326" y="662" width="5" height="62" rx="2.5" fill="#0F766E"/>
+  <text x="340" y="688" fill="#0F172A" font-size="12.5" font-weight="800">Governance &amp; FinOps</text>
+  <text x="340" y="708" fill="#475569" font-size="10.8" font-weight="500">Mgmt Groups · Tags · Budgets</text>
+  <rect x="546" y="338" width="508" height="404" rx="10" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="800" y="361" text-anchor="middle" fill="#4C1D95" font-size="13.5" font-weight="800">Shared AKS Platform (Multi-Tenant, Secure &amp; Scalable)</text>
+  <rect x="560" y="376" width="234" height="196" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
+  <rect x="560" y="376" width="234" height="44" rx="8" fill="#7C3AED"/>
+  <text x="677" y="396" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">AKS · Non-Production</text>
+  <text x="677" y="412" text-anchor="middle" fill="#EDE9FE" font-size="10.5" font-weight="600">Dev / Test / Staging Clusters</text>
+  <rect x="570" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="604" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team A</text>
+  <text x="604" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="604" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="643" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="677" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team B</text>
+  <text x="677" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="677" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="716" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="750" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team C</text>
+  <text x="750" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="750" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="570" y="524" width="214" height="36" rx="6" fill="#F3E8FF" stroke="#DDD6FE" stroke-width="1.0"/>
+  <text x="677" y="546" text-anchor="middle" fill="#4C1D95" font-size="11" font-weight="700">NS Isolation · Quotas · Flux/Argo</text>
+  <rect x="806" y="376" width="234" height="196" rx="10" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.4"/>
+  <rect x="806" y="376" width="234" height="44" rx="8" fill="#4338CA"/>
+  <text x="923" y="396" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">AKS · Production (HA)</text>
+  <text x="923" y="412" text-anchor="middle" fill="#EDE9FE" font-size="10.5" font-weight="600">Multi-AZ · Fleet · Dedicated Pools</text>
+  <rect x="816" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="850" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team A</text>
+  <text x="850" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="850" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="889" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="923" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team B</text>
+  <text x="923" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="923" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="962" y="434" width="68" height="78" rx="7" fill="#F8FAFC" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="996" y="463" text-anchor="middle" fill="#1E293B" font-size="12" font-weight="800">Team C</text>
+  <text x="996" y="482" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="700">Namespace</text>
+  <text x="996" y="499" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="600">RBAC + Quota</text>
+  <rect x="816" y="524" width="214" height="36" rx="6" fill="#F3E8FF" stroke="#DDD6FE" stroke-width="1.0"/>
+  <text x="923" y="546" text-anchor="middle" fill="#4C1D95" font-size="11" font-weight="700">NetworkPolicy · NAP · Private Link</text>
+  <rect x="560" y="584" width="480" height="144" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="800" y="606" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">Shared Platform Services (Built Once, Reused by Many Teams)</text>
+  <rect x="570" y="620" width="87" height="92" rx="8" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="613.5" y="655" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">ACR</text>
+  <text x="613.5" y="681" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">Signed OCI</text>
+  <rect x="663" y="620" width="87" height="92" rx="8" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="706.5" y="655" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">Key Vault</text>
+  <text x="706.5" y="681" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">CSI Secrets</text>
+  <rect x="756" y="620" width="87" height="92" rx="8" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="799.5" y="655" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">APIM</text>
+  <text x="799.5" y="681" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">API Gateway</text>
+  <rect x="849" y="620" width="87" height="92" rx="8" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="892.5" y="655" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">Data Services</text>
+  <text x="892.5" y="681" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">PG · Redis · EH</text>
+  <rect x="942" y="620" width="87" height="92" rx="8" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="985.5" y="655" text-anchor="middle" fill="#4C1D95" font-size="12.5" font-weight="800">Observability</text>
+  <text x="985.5" y="681" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">OTel · Grafana</text>
+  <rect x="1066" y="338" width="220" height="404" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="1176" y="360" text-anchor="middle" fill="#005A9E" font-size="13" font-weight="800">Integrated Azure Services</text>
+  <rect x="1078" y="376" width="196" height="78" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1078" y="376" width="5" height="78" rx="2.5" fill="#0078D4"/>
+  <text x="1092" y="407" fill="#0F172A" font-size="12.5" font-weight="800">Azure Container Registry</text>
+  <text x="1092" y="429" fill="#475569" font-size="10.8" font-weight="500">Private endpoints &amp; supply chain</text>
+  <rect x="1078" y="466" width="196" height="78" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1078" y="466" width="5" height="78" rx="2.5" fill="#0284C7"/>
+  <text x="1092" y="497" fill="#0F172A" font-size="12.5" font-weight="800">Monitoring &amp; Logs</text>
+  <text x="1092" y="519" fill="#475569" font-size="10.8" font-weight="500">Azure Monitor · Managed Prom</text>
+  <rect x="1078" y="556" width="196" height="78" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1078" y="556" width="5" height="78" rx="2.5" fill="#0F766E"/>
+  <text x="1092" y="587" fill="#0F172A" font-size="12.5" font-weight="800">Cloud Native Storage</text>
+  <text x="1092" y="609" fill="#475569" font-size="10.8" font-weight="500">Azure Files · Managed Disks</text>
+  <rect x="1078" y="646" width="196" height="78" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1078" y="646" width="5" height="78" rx="2.5" fill="#6D28D9"/>
+  <text x="1092" y="677" fill="#0F172A" font-size="12.5" font-weight="800">Data &amp; AI Services</text>
+  <text x="1092" y="699" fill="#475569" font-size="10.8" font-weight="500">ADLS · Databricks · AI Foundry</text>
+  <line x1="1302" y1="465" x2="1318" y2="465" stroke="#4338CA" stroke-width="2.4" marker-end="url(#arrInd)"/>
+  <rect x="1322" y="174" width="242" height="582" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M 1322 188 Q 1322 174 1336 174 L 1550 174 Q 1564 174 1564 188 L 1564 222 L 1322 222 Z" fill="#4338CA"/>
+  <text x="1443" y="203" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Applications at Scale</text>
+  <rect x="1336" y="240" width="214" height="112" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1336" y="240" width="214" height="6" rx="3" fill="#0078D4"/>
+  <text x="1352" y="274" fill="#0F172A" font-size="14.5" font-weight="800">Business Apps</text>
+  <text x="1352" y="298" fill="#334155" font-size="11.8" font-weight="600">ERP · SaaS · Core Microservices</text>
+  <text x="1352" y="326" fill="#0078D4" font-size="11" font-weight="700">Modern Cloud-Native APIs</text>
+  <rect x="1336" y="367" width="214" height="112" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1336" y="367" width="214" height="6" rx="3" fill="#0F766E"/>
+  <text x="1352" y="401" fill="#0F172A" font-size="14.5" font-weight="800">Data &amp; Analytics Apps</text>
+  <text x="1352" y="425" fill="#334155" font-size="11.8" font-weight="600">Streaming · ETL · Feature Stores</text>
+  <text x="1352" y="453" fill="#0F766E" font-size="11" font-weight="700">Real-Time &amp; Batch Compute</text>
+  <rect x="1336" y="494" width="214" height="112" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1336" y="494" width="214" height="6" rx="3" fill="#7C3AED"/>
+  <text x="1352" y="528" fill="#0F172A" font-size="14.5" font-weight="800">AI &amp; Agentic Apps</text>
+  <text x="1352" y="552" fill="#334155" font-size="11.8" font-weight="600">Copilots · MCP Servers · RAG</text>
+  <text x="1352" y="580" fill="#7C3AED" font-size="11" font-weight="700">KAITO &amp; GPU Node Pools</text>
+  <rect x="1336" y="621" width="214" height="112" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1336" y="621" width="214" height="6" rx="3" fill="#B45309"/>
+  <text x="1352" y="655" fill="#0F172A" font-size="14.5" font-weight="800">Industry &amp; IoT Apps</text>
+  <text x="1352" y="679" fill="#334155" font-size="11.8" font-weight="600">Telemetry · Factory · Edge Sync</text>
+  <text x="1352" y="707" fill="#B45309" font-size="11" font-weight="700">Manufacturing &amp; Fleet Edge</text>
+  <rect x="36" y="770" width="1528" height="94" rx="12" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.5"/>
+  <path d="M 36 782 Q 36 770 48 770 L 1552 770 Q 1564 770 1564 782 L 1564 798 L 36 798 Z" fill="url(#opsAKS)"/>
+  <text x="800" y="789" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.8">DELIVERY, AUTOMATION &amp; OPERATIONS (GITOPS-DRIVEN RECONCILIATION)</text>
+  <rect x="50" y="807" width="290" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="50" y="807" width="6" height="48" rx="3" fill="#0F172A"/>
+  <text x="68" y="827" fill="#0F172A" font-size="13" font-weight="800">GitOps State</text>
+  <text x="68" y="844" fill="#475569" font-size="11.2" font-weight="500">Declarative, versioned &amp; auditable</text>
+  <rect x="352" y="807" width="290" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="352" y="807" width="6" height="48" rx="3" fill="#0078D4"/>
+  <text x="370" y="827" fill="#0F172A" font-size="13" font-weight="800">Flux v2 Extension</text>
+  <text x="370" y="844" fill="#475569" font-size="11.2" font-weight="500">Automated AKS cluster &amp; config sync</text>
+  <rect x="654" y="807" width="290" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="654" y="807" width="6" height="48" rx="3" fill="#EA580C"/>
+  <text x="672" y="827" fill="#0F172A" font-size="13" font-weight="800">Argo CD Delivery</text>
+  <text x="672" y="844" fill="#475569" font-size="11.2" font-weight="500">App Rollouts &amp; progressive promotion</text>
+  <rect x="956" y="807" width="290" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="956" y="807" width="6" height="48" rx="3" fill="#0F766E"/>
+  <text x="974" y="827" fill="#0F172A" font-size="13" font-weight="800">Automation &amp; IaC</text>
+  <text x="974" y="844" fill="#475569" font-size="11.2" font-weight="500">Terraform (AVM) &amp; Azure Bicep modules</text>
+  <rect x="1258" y="807" width="290" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1258" y="807" width="6" height="48" rx="3" fill="#4338CA"/>
+  <text x="1276" y="827" fill="#0F172A" font-size="13" font-weight="800">Platform Operations</text>
+  <text x="1276" y="844" fill="#475569" font-size="11.2" font-weight="500">NAP/Karpenter · KEDA · DR · OpenCost</text>
+  <rect x="36" y="878" width="1528" height="96" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="50" y="914" width="148" height="26" rx="6" fill="#0F172A"/>
+  <text x="124.0" y="930.7" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">KEY OUTCOMES</text>
+  <rect x="214" y="888" width="256" height="76" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="214" y="888" width="256" height="5" rx="2.5" fill="#0078D4"/>
+  <text x="342" y="921" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Faster Delivery</text>
+  <text x="342" y="945" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Self-service Golden Paths</text>
+  <rect x="482" y="888" width="256" height="76" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="482" y="888" width="256" height="5" rx="2.5" fill="#DC2626"/>
+  <text x="610" y="921" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Secure &amp; Compliant</text>
+  <text x="610" y="945" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Entra ID, Policy &amp; CNAPP</text>
+  <rect x="750" y="888" width="256" height="76" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="750" y="888" width="256" height="5" rx="2.5" fill="#4338CA"/>
+  <text x="878" y="921" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Scalable &amp; Resilient</text>
+  <text x="878" y="945" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Multi-AZ &amp; Fleet HA</text>
+  <rect x="1018" y="888" width="256" height="76" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1018" y="888" width="256" height="5" rx="2.5" fill="#0F766E"/>
+  <text x="1146" y="921" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Cost Efficient</text>
+  <text x="1146" y="945" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Multi-tenant &amp; Spot FinOps</text>
+  <rect x="1286" y="888" width="256" height="76" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1286" y="888" width="256" height="5" rx="2.5" fill="#B45309"/>
+  <text x="1414" y="921" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Dev Productivity</text>
+  <text x="1414" y="945" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Consistent team experience</text>
+  <text x="38" y="1005" fill="#64748B" font-size="11.5" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE &amp; ENTERPRISE KUBERNETES KNOWLEDGE PORTAL</text>
+  <text x="1562" y="1005" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="600">Microsoft CAF &amp; Shared AKS Platform Blueprint  ·  Inspired by Jesse Wilker (jessewilker.com)</text>
+</svg>
