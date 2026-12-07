@@ -289,6 +289,8 @@
 
 ## AKS Azure Kubernetes Service
 
+> **Architecture Blueprint**: See [**Enterprise Shared Kubernetes Platforms on Azure (AKS)**](azure.md#azure-landing-zones) and its [reference diagram](images/nubenetes_azure_shared_aks_platform.svg) (IDP golden paths, multi-tenant cluster isolation, Flux/Argo CD GitOps, Entra Workload Identity + Azure Policy + Defender, and NAP/KEDA/OpenCost FinOps).
+
 - [learn.microsoft.com: Introduction to Kubernetes on Azure](https://learn.microsoft.com/en-us/azure/aks)
 - [==azure.github.io/AKS-Construction== 🌟](https://azure.github.io/AKS-Construction) **AKS Construction Helper**
 - [youtube: The AKS Community 🌟](https://www.youtube.com/@theakscommunity)

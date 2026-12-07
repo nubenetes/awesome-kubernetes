@@ -255,6 +255,20 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 </center>
 
+**Architecting Shared Kubernetes Platforms on Azure (AKS)** — Treating Kubernetes as an internal platform product across dozens of teams rests on five pillars ([Enterprise Kubernetes Platform on Azure Diagram](images/nubenetes_azure_shared_aks_platform.svg)):
+
+- **Platform Engineering and IDP**: Self-service onboarding via [Backstage](https://backstage.io/docs/overview/what-is-backstage/), [Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/), [Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview), and standardized Golden Paths (`App`, `Data`, `AI`, `APIs`).
+- **Multi-Tenant AKS Architecture**: Shared Non-Prod and HA Production [AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) clusters with [Cluster Isolation](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-cluster-isolation), namespace quotas, dedicated node pools, [Cilium Network Policies](https://learn.microsoft.com/en-us/azure/aks/concepts-network), and shared [ACR](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro) / [Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) / [APIM](https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts).
+- **GitOps Delivery**: Declarative reconciliation and environment promotion via [AKS Flux v2](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2) or [Argo CD](https://argo-cd.readthedocs.io/en/stable/).
+- **Enterprise Governance**: [Microsoft Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview), [Azure Policy for AKS](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy), [Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction), and [Secrets Store CSI Driver](https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-driver).
+- **Platform Operations and FinOps**: [Azure Monitor Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview), [Node Autoprovisioning (NAP)](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision), [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about), [Azure Kubernetes Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview), and [OpenCost](https://www.opencost.io/docs/).
+
+<center markdown="1">
+
+[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](images/nubenetes_azure_shared_aks_platform.svg)](images/nubenetes_azure_shared_aks_platform.svg)
+
+</center>
+
   - [Enterprise-Scale Azure Subscription Vending Using Azure Verified Modules (AVM)](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/enterprise%e2%80%91scale-azure-subscription-vending-using-azure-verified-modules-avm/4507751) 🌟 - This article from the Microsoft Community Hub details a production-ready guide for implementing automated Azure subscription vending at enterprise scale. It leverages Azure Verified Modules (AVM) with Terraform to ensure standardized, governed, and automated subscription creation, addressing common scalability and governance challenges associated with manual processes. The guide covers necessary permissions, role assignments, and best practices aligned with Azure Landing Zones.
   - [Azure Landing Zone IaC Accelerator Release Notes](https://azure.github.io/Azure-Landing-Zones/accelerator/accelerator-release-notes) - *(Related to iac topic)*
   - [Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706) - *(Related to finops topic)*
