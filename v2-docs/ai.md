@@ -92,7 +92,7 @@ description: "Top AI resources for 2026, AI-ranked: Claude Academy (Anthropic), 
 ## Architectural Blueprint: The 48-Concept AI Atlas (AI-Agnostic Map from Foundations to Production)
 
 !!! info "Interactive Source and Vendor-Neutral Expansion (Inspired by Mapa de la IA)"
-    This canonical reference adapts and expands the interactive 48-concept hexagonal atlas **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** into a **100% AI-agnostic, multi-cloud, and Kubernetes-ready architecture guide**. While the original artifact foregrounds selected Claude/Anthropic (`Contextual Retrieval`, `Skills`, `Claude Code`, `Prompt Caching`) and Microsoft Azure (`Azure Container Apps`, `Azure AI Foundry`) implementations, every layer below provides **vendor-neutral primitives alongside equivalents across OpenAI, Google Gemini, Mistral, open-weight models (`Llama`, `DeepSeek`, `Qwen`), AWS, GCP, and Kubernetes**.
+    This canonical reference adapts and expands the interactive 48-concept hexagonal atlas **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** into a **100% AI-agnostic, multi-cloud, and Kubernetes-ready architecture guide**. While the original artifact foregrounds selected Claude/Anthropic (`Contextual Retrieval`, `Skills`, `Claude Code`, `Prompt Caching`) and Microsoft Azure (`Azure Container Apps`, `Azure AI Foundry`) implementations, every layer below provides **vendor-neutral primitives alongside equivalents across OpenAI, Google Gemini, Mistral, open-weight models (`Llama`, `DeepSeek`, `Qwen`), AWS, GCP, and Kubernetes**. Watch the companion **[27-Part Video Masterclass on `@nubenetes`](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw)** or listen to the **[26-Minute Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA)**.
 
 <center markdown="1">
 
@@ -101,6 +101,16 @@ description: "Top AI resources for 2026, AI-ranked: Claude Academy (Anthropic), 
 *Interactive Inspiration: [Mapa de la IA (`#orq` Multi-Agent Orchestration)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq) · Expanded AI-Agnostic &amp; Cloud Native Synthesis by Nubenetes.*
 
 </center>
+
+<center markdown="1">
+
+[![Hardening Enterprise AI Beyond the Demo — 26-Minute NotebookLM Deep Dive Podcast covering The 48-Concept AI Atlas by Nubenetes](/images/nubenetes_ai_atlas_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+
+*Click the cover above to listen to the 26-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **27-Part AI Concept Atlas Playlist (1 Podcast + 6 Deep Dives + 20 Shorts)**](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 
 ### The 10-Step Learning Route from Fundamentals to Production
 
