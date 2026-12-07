@@ -5,47 +5,47 @@
     <link>https://nubenetes.com/</link>
     <description>AI-curated top picks from the Cloud Native &amp; Kubernetes ecosystem</description>
     <language>en</language>
-    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 -0000</lastBuildDate>
     <atom:link href="https://nubenetes.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>kubernetes-sigs/kueue: Kubernetes-native Job Queueing</title>
-      <link>https://github.com/kubernetes-sigs/kueue</link>
-      <guid isPermaLink="true">https://github.com/kubernetes-sigs/kueue</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Kubernetes &amp; Orchestration</category>
-      <description>[CRITICAL] Kueue brings Kubernetes-native batch queueing and quota management to enterprise AI/ML and high-throughput compute workloads.</description>
+      <title>wfx-loot: Stolen GitHub tokens pushed a CI secret stealer into 60,000+ repositories (November 2026)</title>
+      <link>https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026</link>
+      <guid isPermaLink="true">https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Security &amp; Compliance</category>
+      <description>[CRITICAL] Details the massive wfx-loot supply chain attack affecting over 60,000 repositories via compromised CI/CD credentials.</description>
     </item>
     <item>
-      <title>Karmada</title>
-      <link>https://github.com/karmada-io/karmada</link>
-      <guid isPermaLink="true">https://github.com/karmada-io/karmada</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Kubernetes &amp; Orchestration</category>
-      <description>[CRITICAL] Karmada enables production-grade multi-cluster and multi-cloud workload orchestration with native Kubernetes API compatibility.</description>
+      <title>Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express &amp; Alpha Network QoS CRDs</title>
+      <link>https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</link>
+      <guid isPermaLink="true">https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Networking &amp; Service Mesh</category>
+      <description>[CRITICAL] Cilium 1.21 pre-release advances enterprise security by enabling Kubernetes ClusterNetworkPolicy by default alongside new Network QoS controls.</description>
     </item>
     <item>
-      <title>kubernetes-sigs/kubebuilder</title>
-      <link>https://github.com/kubernetes-sigs/kubebuilder</link>
-      <guid isPermaLink="true">https://github.com/kubernetes-sigs/kubebuilder</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Kubernetes &amp; Orchestration</category>
-      <description>[CRITICAL] Kubebuilder serves as the foundational SDK and scaffolding framework for building custom Kubernetes APIs and operators across the ecosystem.</description>
+      <title>Scheduling the removal of the kube-proxy IPVS backend</title>
+      <link>https://kubernetes.io/blog/2026/11/16/ipvs-removal</link>
+      <guid isPermaLink="true">https://kubernetes.io/blog/2026/11/16/ipvs-removal</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Networking &amp; Service Mesh</category>
+      <description>[CRITICAL] The official deprecation and scheduled removal of the kube-proxy IPVS backend marks a major architectural shift in core Kubernetes networking.</description>
     </item>
     <item>
-      <title>github.com/kubernetes: **Kubernetes Cluster Autoscaler**</title>
-      <link>https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler</link>
-      <guid isPermaLink="true">https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Kubernetes &amp; Orchestration</category>
-      <description>[CRITICAL] Cluster Autoscaler remains the core upstream component for dynamically right-sizing node infrastructure under changing scheduling demand.</description>
+      <title>Velero v1.19.0</title>
+      <link>https://github.com/velero-io/velero/releases/tag/v1.19.0</link>
+      <guid isPermaLink="true">https://github.com/velero-io/velero/releases/tag/v1.19.0</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Data, Messaging &amp; Storage</category>
+      <description>[CRITICAL] Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) support for efficient block-level incremental backups.</description>
     </item>
     <item>
-      <title>kubernetes/client-go: Go client for Kubernetes 🌟</title>
-      <link>https://github.com/kubernetes/client-go</link>
-      <guid isPermaLink="true">https://github.com/kubernetes/client-go</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Kubernetes &amp; Orchestration</category>
-      <description>[CRITICAL] client-go provides the essential informer, controller, and API machinery primitives powering nearly every production Kubernetes controller and operator.</description>
+      <title>k8s-skills: Read-only Kubernetes troubleshooting skills for AI agents</title>
+      <link>https://github.com/k8s-servant/k8s-skills</link>
+      <guid isPermaLink="true">https://github.com/k8s-servant/k8s-skills</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 -0000</pubDate>
+      <category>AI &amp; Agents</category>
+      <description>[CRITICAL] Provides direct Model Context Protocol integration and SRE skills for AI agents to troubleshoot Kubernetes clusters.</description>
     </item>
     <item>
       <title>Red Hat OpenShift AI (RHOAI)</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="true">https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
       <category>AI &amp; Agents</category>
-      <description>[CRITICAL] Unifies Kubernetes-native AI infrastructure including KServe, vLLM, Kubeflow, and KubeRay into an enterprise hybrid-cloud MLOps and agent platform.</description>
+      <description>[CRITICAL] Delivers a production-ready enterprise MLOps and AI platform built natively on OpenShift Kubernetes.</description>
     </item>
     <item>
       <title>Microsoft Agent Framework</title>
@@ -61,31 +61,23 @@
       <guid isPermaLink="true">https://github.com/microsoft/agent-framework</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
       <category>AI &amp; Agents</category>
-      <description>[CRITICAL] Consolidates Semantic Kernel and AutoGen into a single enterprise-grade, multi-language SDK and runtime for orchestrating multi-agent workflows.</description>
+      <description>[CRITICAL] Unifies Semantic Kernel and AutoGen into a core enterprise multi-language SDK and runtime framework.</description>
     </item>
     <item>
-      <title>Kubernetes Gateway API</title>
-      <link>https://github.com/kubernetes-sigs/gateway-api</link>
-      <guid isPermaLink="true">https://github.com/kubernetes-sigs/gateway-api</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Networking &amp; Service Mesh</category>
-      <description>[CRITICAL] The Kubernetes Gateway API specification serves as the foundational, role-oriented replacement for legacy Ingress across modern cloud-native clusters.</description>
-    </item>
-    <item>
-      <title>Databricks Mosaic AI</title>
-      <link>https://www.databricks.com/product/artificial-intelligence</link>
-      <guid isPermaLink="true">https://www.databricks.com/product/artificial-intelligence</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
-      <category>MLOps &amp; Data Science</category>
-      <description>[CRITICAL] Delivers a unified enterprise platform for building, governing, and evaluating production AI agents, RAG pipelines, and fine-tuned models alongside Lakehouse data.</description>
-    </item>
-    <item>
-      <title>vLLM on Kubernetes</title>
-      <link>https://github.com/vllm-project/vllm</link>
-      <guid isPermaLink="true">https://github.com/vllm-project/vllm</guid>
+      <title>Nubenetes ArgoCD and GitOps Automation (Playlist)</title>
+      <link>https://www.youtube.com/playlist?list=PLYbmzkhLGOtI</link>
+      <guid isPermaLink="true">https://www.youtube.com/playlist?list=PLYbmzkhLGOtI</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
-      <category>AI &amp; Agents</category>
-      <description>[CRITICAL] Standardizes high-throughput, memory-efficient LLM serving on Kubernetes clusters via PagedAttention for production inference workloads.</description>
+      <category>CI/CD &amp; GitOps</category>
+      <description>[CRITICAL] Provides essential practical guidance on declarative GitOps deployments and ArgoCD ApplicationSets for modern Kubernetes clusters.</description>
+    </item>
+    <item>
+      <title>Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)</title>
+      <link>https://www.youtube.com/playlist?list=PLRTV86SuuRbk</link>
+      <guid isPermaLink="true">https://www.youtube.com/playlist?list=PLRTV86SuuRbk</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
+      <category>Observability, SRE &amp; Testing</category>
+      <description>[CRITICAL] Establishes a production-grade multi-cloud observability blueprint using OpenTelemetry and eBPF.</description>
     </item>
     <item>
       <title>OpenTofu Official GitHub Repository</title>
@@ -93,7 +85,7 @@
       <guid isPermaLink="true">https://github.com/opentofu/opentofu</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <category>Infrastructure as Code</category>
-      <description>[CRITICAL] As the Linux Foundation and CNCF-governed open-source fork of Terraform, OpenTofu introduces native client-side state encryption and reshapes enterprise IaC governance.</description>
+      <description>[CRITICAL] Provides the foundational open-source Linux Foundation alternative to Terraform with native state encryption and broad community backing.</description>
     </item>
     <item>
       <title>HashiCorp Terraform Language: Terraform Stacks Overview</title>
@@ -101,15 +93,7 @@
       <guid isPermaLink="true">https://developer.hashicorp.com/terraform/language/stacks</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <category>Infrastructure as Code</category>
-      <description>[CRITICAL] Terraform Stacks introduces a native HCL paradigm for orchestrating multi-component, multi-region, and multi-environment cloud deployments at scale.</description>
-    </item>
-    <item>
-      <title>HashiCorp Terraform Language: Ephemeral Resources and Write-Only Arguments</title>
-      <link>https://developer.hashicorp.com/terraform/language/resources/ephemeral</link>
-      <guid isPermaLink="true">https://developer.hashicorp.com/terraform/language/resources/ephemeral</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Infrastructure as Code</category>
-      <description>[CRITICAL] Ephemeral resources and write-only arguments solve one of IaC's biggest security risks by keeping short-lived credentials and secrets completely out of Terraform state files.</description>
+      <description>[CRITICAL] Introduces Terraform Stacks to natively orchestrate complex, multi-component, multi-region enterprise infrastructure.</description>
     </item>
     <item>
       <title>Kubernetes v1.37: KubeletInUserNamespace (aka Rootless mode) Graduates to Beta</title>
@@ -117,15 +101,7 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Security &amp; Compliance</category>
-      <description>[CRITICAL] The graduation of rootless Kubelet to Beta represents a monumental security milestone for node isolation and multi-tenant containment in Kubernetes.</description>
-    </item>
-    <item>
-      <title>Kubernetes v1.37: Pod Certificates and Cluster Trust Bundles</title>
-      <link>https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles</link>
-      <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Security &amp; Compliance</category>
-      <description>[CRITICAL] Native Pod Certificates and Cluster Trust Bundles revolutionize workload identity and decentralized PKI distribution across Kubernetes clusters.</description>
+      <description>[CRITICAL] Graduation of KubeletInUserNamespace to Beta brings native rootless container execution directly into core Kubernetes control plane operations.</description>
     </item>
     <item>
       <title>github: Flux Version 2</title>
@@ -133,7 +109,7 @@
       <guid isPermaLink="true">https://github.com/fluxcd/flux2</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>CI/CD &amp; GitOps</category>
-      <description>[CRITICAL] Flux v2 serves as a foundational CNCF GitOps toolkit enabling decoupled, declarative, and highly parallel Kubernetes reconciliation in production.</description>
+      <description>[CRITICAL] Serves as the primary upstream repository for Flux v2, empowering decoupled, parallel cluster reconciliation via the GitOps Toolkit.</description>
     </item>
     <item>
       <title>dagger/dagger: Dagger is a portable devkit for CICD</title>
@@ -141,15 +117,7 @@
       <guid isPermaLink="true">https://github.com/dagger/dagger</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>CI/CD &amp; GitOps</category>
-      <description>[CRITICAL] Dagger redefines CI/CD portability by leveraging BuildKit to let teams write pipelines in general-purpose programming languages instead of brittle YAML.</description>
-    </item>
-    <item>
-      <title>Kubernetes v1.37: Metrics API graduates to stable</title>
-      <link>https://kubernetes.io/blog/2026/08/27/kubernetes-v1-37-metrics-api-ga</link>
-      <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/27/kubernetes-v1-37-metrics-api-ga</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
-      <category>Observability, SRE &amp; Testing</category>
-      <description>[CRITICAL] The graduation of the metrics.k8s.io API to GA in Kubernetes v1.37 solidifies the foundational interface for Horizontal Pod Autoscaling and core workload resource tracking.</description>
+      <description>[CRITICAL] Introduces a portable, BuildKit-backed devkit that allows engineering teams to write CI/CD pipelines in general-purpose languages like Go and TypeScript.</description>
     </item>
     <item>
       <title>Kubernetes v1.37: Native Histograms Graduates to Beta</title>
@@ -157,7 +125,7 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Observability, SRE &amp; Testing</category>
-      <description>[CRITICAL] Native Histograms reaching Beta in Kubernetes v1.37 fundamentally solves Prometheus high-cardinality constraints for latency bucket monitoring across large clusters.</description>
+      <description>[CRITICAL] The beta graduation of Native Histograms in Kubernetes v1.37 directly addresses the cardinality crisis in cloud-native observability.</description>
     </item>
     <item>
       <title>Gateway API v1.6: TCPRoute and UDPRoute Graduate to Standard</title>
@@ -165,7 +133,39 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/03/gateway-api-v1-6-release</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Networking &amp; Service Mesh</category>
-      <description>[CRITICAL] Gateway API v1.6 graduates TCPRoute and UDPRoute to Standard status, unlocking production-ready Layer 4 routing across standard Kubernetes networking implementations.</description>
+      <description>[CRITICAL] Gateway API v1.6 graduation of TCPRoute and UDPRoute to standard fundamentally expands native Kubernetes ingress capabilities to Layer 4 traffic.</description>
+    </item>
+    <item>
+      <title>Operating AI/ML Workloads on Kubernetes: A Headlamp Plugin for Kubeflow</title>
+      <link>https://kubernetes.io/blog/2026/07/13/introducing-headlamp-plugin-for-kubeflow</link>
+      <guid isPermaLink="true">https://kubernetes.io/blog/2026/07/13/introducing-headlamp-plugin-for-kubeflow</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
+      <category>MLOps &amp; Data Science</category>
+      <description>[CRITICAL] Unifies the management of Kubeflow-driven AI/ML workloads directly within standard Kubernetes cluster dashboards using a new Headlamp plugin.</description>
+    </item>
+    <item>
+      <title>Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster</title>
+      <link>https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster</link>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
+      <category>MLOps &amp; Data Science</category>
+      <description>[CRITICAL] Provides critical engineering insights into powering gigawatt-scale superclusters for training massive foundational models in enterprise environments.</description>
+    </item>
+    <item>
+      <title>Kubernetes v1.37: Storage Version Migration Enabled by Default</title>
+      <link>https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga</link>
+      <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
+      <category>Data, Messaging &amp; Storage</category>
+      <description>[CRITICAL] Storage Version Migration (SVM) reaches General Availability in Kubernetes v1.37 to streamline Day-2 etcd schema evolution.</description>
+    </item>
+    <item>
+      <title>containerd - An open and reliable container runtime</title>
+      <link>https://github.com/containerd/containerd</link>
+      <guid isPermaLink="true">https://github.com/containerd/containerd</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 -0000</pubDate>
+      <category>Containers &amp; Runtime</category>
+      <description>[CRITICAL] containerd serves as the core industry-standard container runtime powering modern Kubernetes and cloud-native infrastructure.</description>
     </item>
   </channel>
 </rss>
