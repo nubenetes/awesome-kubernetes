@@ -24,7 +24,7 @@ description: "Top AI RAG & OKF resources for 2026, AI-ranked: Ragas v0.4.4, Reth
 ## Architectural Blueprint: Permission-Aware Enterprise RAG (Foundry IQ)
 
 !!! info "Zero-Trust Retrieval: Enforce Access Control at Query Time, Not in the Prompt"
-    The single hardest failure mode in enterprise RAG is **over-privileged retrieval**—using a shared "all-seeing" service account to index internal documents and relying on prompt instructions to hide confidential data. With **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** backed by **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)**, content chunks and source permission metadata (ACLs and Azure RBAC scopes) are indexed together and filtered deterministically at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token before a single token reaches the LLM.
+    The single hardest failure mode in enterprise RAG is **over-privileged retrieval**—using a shared "all-seeing" service account to index internal documents and relying on prompt instructions to hide confidential data (a top risk flagged by the **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)**). With **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** backed by **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)**, content chunks and source permission metadata (ACLs and Azure RBAC scopes) are indexed together and filtered deterministically at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token before a single token reaches the LLM.
 
 ### Two-Phase Zero-Trust RAG Pattern
 
@@ -32,21 +32,24 @@ description: "Top AI RAG & OKF resources for 2026, AI-ranked: Ragas v0.4.4, Reth
     - Enterprise content is stored in [Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access), [Azure Data Lake Storage (ADLS Gen2)](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control), or [SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online).
     - The indexer authenticates via [Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview) and ingests both vector/hybrid document chunks and their corresponding ACLs / RBAC scopes into [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search).
 2. **Online Query-Time Security Trimming**:
-    - The enterprise user authenticates through Microsoft Entra ID; the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) or application obtains a delegated user token via [OAuth 2.0 On-Behalf-Of (OBO)](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow).
-    - Foundry IQ evaluates the delegated user's identity and group claims against indexed permission metadata and returns **only authorized chunks**—unauthorized chunks (such as HR salary documents queried by an Engineering user) are blocked before LLM prompt assembly.
-    - The model synthesizes a grounded, cited response strictly from authorized context, aligning enterprise RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) and least-privilege governance.
+    - The enterprise user authenticates through [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis); the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) or application obtains a delegated user token via [OAuth 2.0 On-Behalf-Of (OBO)](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow).
+    - [Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) evaluates the delegated user's identity and group claims against indexed permission metadata and returns **only authorized chunks**—unauthorized chunks (such as HR salary documents queried by an Engineering user) are blocked before LLM prompt assembly.
+    - The model synthesizes a grounded, cited response strictly from authorized context, aligning enterprise RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview), [OWASP LLM security](https://genai.owasp.org/llm-top-10/), and least-privilege governance.
 
 | Knowledge Source | Documented Permission Model | Architectural Nuance |
 | :--- | :--- | :--- |
 | **[ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control)** | Fine-grained file/directory POSIX ACLs + container RBAC | Supports both granular per-file access trimming and broader container-level RBAC inheritance |
 | **[Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access)** | Container-level RBAC scope ingestion | Enforces container-level RBAC rather than per-blob file ACLs; organize sensitive corpora into isolated containers |
 | **[SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online)** | Source-specific ACL enforcement | Inherits SharePoint site/library permissions; validate indexer sync cadence for permission freshness |
+| **Kubernetes / OSS Equivalent** | [OpenFGA](https://openfga.dev/docs/fga) (ReBAC) / [OPA](https://www.openpolicyagent.org/docs/latest/) + [Qdrant](https://qdrant.tech/documentation/) metadata filtering | Mirror security trimming on vendor-neutral Kubernetes stacks using tuple authorization + payload ACL filters |
 
 <center markdown="1">
 
 [![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](/images/nubenetes_permission_aware_rag_foundry_iq.svg)](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
 
 </center>
+
+*Official References &amp; Cross-Linked Hubs: **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** · **[OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)** · **[OpenFGA](https://openfga.dev/docs/fga)** · **[OPA](https://www.openpolicyagent.org/docs/latest/)** · **[Qdrant](https://qdrant.tech/documentation/)** · [AI Agents and MCP](ai-agents-mcp.md) · [Microsoft Azure](azure.md) · [Zero Trust Security](zero-trust-security.md).*
 
 
 
