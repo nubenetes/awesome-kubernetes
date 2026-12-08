@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrBW1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="banBW1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <marker id="arrBWTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrBWBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrBW1)"/>
+  <text x="42" y="44" fill="#7DD3FC" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES ENTERPRISE INTEGRATION &amp; EVENT STREAMING ARCHITECTURE</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">Modern TIBCO BWCE on Kubernetes/OpenShift vs. Apache Kafka 4.x</text>
+  <rect x="1126" y="38" width="430" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1341" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-weight="700" letter-spacing="0.7">BW 6.12 LTS / 6.13 · OPENSHIFT · KAFKA 4.x · MCP</text>
+
+  <!-- Top Banner: Apples-to-Apples Rule -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banBW1)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="198" height="26" rx="6" fill="#0F172A"/>
+  <text x="147" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">ARCHITECTURAL CLARITY</text>
+  <text x="262" y="145" fill="#1E293B" font-size="13.4" font-weight="700">BWCE is an Integration &amp; Service Orchestration Engine (EAI); Kafka is a Distributed Event Log — different layers, often combined.</text>
+
+  <!-- SECTION 1: What Changed in Modern Cloud-Native TIBCO BWCE -->
+  <rect x="36" y="176" width="1528" height="236" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 190 Q 36 176 50 176 L 1550 176 Q 1564 176 1564 190 L 1564 216 L 36 216 Z" fill="#0F172A"/>
+  <text x="58" y="201" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">1. MODERNIZED TIBCO BWCE (2.10+ &amp; UNIFIED BW 6.12 LTS / 6.13)  —  NATIVE KUBERNETES &amp; OPENSHIFT FIT</text>
+  <text x="1542" y="201" text-anchor="end" fill="#7DD3FC" font-size="11.2" font-weight="700">BANKING · INSURANCE · RETAIL / OMNICHANNEL</text>
+
+  <!-- 4 Modernization Cards -->
+  <rect x="54" y="228" width="362" height="170" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="54" y="228" width="362" height="34" rx="8" fill="#0369A1"/>
+  <text x="235" y="250" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">UNIFIED CONTAINER RUNTIME</text>
+  <text x="68" y="282" fill="#0F172A" font-size="11.5" font-weight="700">• Unified BW 6.12 LTS (to 2030) &amp; 6.13</text>
+  <text x="68" y="304" fill="#334155" font-size="11.2" font-weight="500">• Slimmer container base images (bwce-docker)</text>
+  <text x="68" y="326" fill="#334155" font-size="11.2" font-weight="500">• Faster Java 17+ pod startup &amp; HPA/KEDA</text>
+  <text x="68" y="348" fill="#334155" font-size="11.2" font-weight="500">• bw5ToCE tooling lifts legacy BW5 to K8s</text>
+  <rect x="68" y="364" width="334" height="22" rx="6" fill="#E0F2FE"/>
+  <text x="235" y="379" text-anchor="middle" fill="#0369A1" font-size="10.2" font-weight="800">Stateless 12-Factor Pods + External Secrets</text>
+
+  <rect x="430" y="228" width="362" height="170" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <rect x="430" y="228" width="362" height="34" rx="8" fill="#0F766E"/>
+  <text x="611" y="250" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">2 K8S / OPENSHIFT OPERATING MODELS</text>
+  <text x="444" y="282" fill="#0F172A" font-size="11.5" font-weight="700">• Model A: TIBCO Platform Data Planes</text>
+  <text x="444" y="302" fill="#334155" font-size="11.2" font-weight="500">  Central Control Plane + K8s/OCP Data Plane</text>
+  <text x="444" y="324" fill="#0F172A" font-size="11.5" font-weight="700">• Model B: Pure GitOps (Nubenetes Pattern)</text>
+  <text x="444" y="344" fill="#334155" font-size="11.2" font-weight="500">  OpenShift 4.20+ · Argo CD · Backstage IDP</text>
+  <rect x="444" y="364" width="334" height="22" rx="6" fill="#CCFBF1"/>
+  <text x="611" y="379" text-anchor="middle" fill="#0F766E" font-size="10.2" font-weight="800">nubenetes/jenkins-without-git-parameter-bwce</text>
+
+  <rect x="806" y="228" width="362" height="170" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="806" y="228" width="362" height="34" rx="8" fill="#4338CA"/>
+  <text x="987" y="250" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">OPENTELEMETRY &amp; ENTERPRISE ADAPTERS</text>
+  <text x="820" y="282" fill="#0F172A" font-size="11.5" font-weight="700">• Native OTLP Traces &amp; Engine Metrics</text>
+  <text x="820" y="302" fill="#334155" font-size="11.2" font-weight="500">  bw.engine.opentelemetry.enable=true</text>
+  <text x="820" y="324" fill="#334155" font-size="11.2" font-weight="500">• Certified SAP, Mainframe, AS/400, EDI</text>
+  <text x="820" y="346" fill="#334155" font-size="11.2" font-weight="500">• SWIFT/ISO-20022, SOAP, IBM MQ, EMS, Kafka</text>
+  <rect x="820" y="364" width="334" height="22" rx="6" fill="#EEF2FF"/>
+  <text x="987" y="379" text-anchor="middle" fill="#3730A3" font-size="10.2" font-weight="800">Direct Spans into Datadog APM &amp; Grafana Tempo</text>
+
+  <rect x="1182" y="228" width="362" height="170" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+  <rect x="1182" y="228" width="362" height="34" rx="8" fill="#B45309"/>
+  <text x="1363" y="250" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">AI AGENT &amp; MCP HUB INTEGRATION</text>
+  <text x="1196" y="282" fill="#0F172A" font-size="11.5" font-weight="700">• TIBCO Platform MCP Hub &amp; Governance</text>
+  <text x="1196" y="304" fill="#334155" font-size="11.2" font-weight="500">• Expose audited BW banking/ERP processes</text>
+  <text x="1196" y="324" fill="#334155" font-size="11.2" font-weight="500">  as governed MCP Tools for LLM Agents</text>
+  <text x="1196" y="346" fill="#334155" font-size="11.2" font-weight="500">• Infrastructure MCP servers for K8s triage</text>
+  <rect x="1196" y="364" width="334" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="1363" y="379" text-anchor="middle" fill="#92400E" font-size="10.2" font-weight="800">Safe Core-System Action Layer for AI Agents</text>
+
+  <!-- SECTION 2: BWCE vs. Kafka + Hybrid Bridge -->
+  <rect x="36" y="426" width="1528" height="314" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 440 Q 36 426 50 426 L 1550 426 Q 1564 426 1564 440 L 1564 466 L 36 466 Z" fill="#0F172A"/>
+  <text x="58" y="451" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">2. HEAD-TO-HEAD &amp; HYBRID SYNERGY:  TIBCO BWCE (INTEGRATION ENGINE)  vs.  APACHE KAFKA 4.x (EVENT LOG)</text>
+  <text x="1542" y="451" text-anchor="end" fill="#99F6E4" font-size="11.2" font-weight="700">OBJECTIVE COMPARISON &amp; BRIDGE</text>
+
+  <!-- Left: TIBCO BWCE -->
+  <rect x="54" y="478" width="520" height="248" rx="12" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8"/>
+  <rect x="54" y="478" width="520" height="38" rx="9" fill="#0369A1"/>
+  <text x="314" y="502" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">TIBCO BWCE  (EAI &amp; Service Orchestration)</text>
+  <text x="72" y="538" fill="#0369A1" font-size="11.5" font-weight="800">CORE ROLE: "SMART INTEGRATION &amp; MEDIATION"</text>
+  <text x="72" y="559" fill="#334155" font-size="11.5" font-weight="500">• Protocol &amp; schema translation (SOAP/XML/EDI/COBOL ↔ JSON)</text>
+  <text x="72" y="580" fill="#334155" font-size="11.5" font-weight="500">• Synchronous API composition, B2B flows &amp; XA/saga orchestration</text>
+  <text x="72" y="601" fill="#334155" font-size="11.5" font-weight="500">• Vendor-certified adapters (SAP, Mainframe, SWIFT, EMS, MQ)</text>
+  <text x="72" y="622" fill="#334155" font-size="11.5" font-weight="500">• Low-code visual designer for integration specialists</text>
+  <rect x="70" y="638" width="488" height="36" rx="7" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <text x="82" y="660" fill="#9F1239" font-size="11" font-weight="700">Tradeoffs: Commercial license cost · ~0.5–2GB JVM pods · Not an event store</text>
+  <rect x="70" y="682" width="488" height="32" rx="7" fill="#E0F2FE"/>
+  <text x="314" y="702" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="800">AI Role: Exposes governed Core Banking / ERP actions via MCP Tools</text>
+
+  <!-- Center Bridge: Hybrid Pattern -->
+  <rect x="606" y="502" width="388" height="202" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+  <rect x="606" y="502" width="388" height="34" rx="9" fill="#0F766E"/>
+  <text x="800" y="524" text-anchor="middle" fill="#FFFFFF" font-size="12.2" font-weight="800">HYBRID ENTERPRISE PATTERN (BOTH)</text>
+  <text x="800" y="556" text-anchor="middle" fill="#0F766E" font-size="11.5" font-weight="800">Dominant in Banking, Insurance &amp; Retail</text>
+  <text x="800" y="579" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">1. BWCE connects to Core Banking, SAP,</text>
+  <text x="800" y="596" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">Mainframe, ISO-20022 &amp; B2B partners.</text>
+  <text x="800" y="619" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">2. BW Kafka Plug-in publishes/consumes</text>
+  <text x="800" y="636" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">validated canonical CloudEvents.</text>
+  <text x="800" y="659" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">3. Kafka decouples Digital Apps, Lakehouse</text>
+  <text x="800" y="676" text-anchor="middle" fill="#1E293B" font-size="11.2" font-weight="600">&amp; Real-Time AI/RAG from legacy cores.</text>
+  <line x1="574" y1="602" x2="603" y2="602" stroke="#0F766E" stroke-width="2.4" marker-end="url(#arrBWTeal)"/>
+  <line x1="994" y1="602" x2="1023" y2="602" stroke="#1D4ED8" stroke-width="2.4" marker-end="url(#arrBWBlue)"/>
+
+  <!-- Right: Apache Kafka 4.x -->
+  <rect x="1026" y="478" width="520" height="248" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <rect x="1026" y="478" width="520" height="38" rx="9" fill="#1D4ED8"/>
+  <text x="1286" y="502" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Apache Kafka 4.x  (Distributed Event Streaming Log)</text>
+  <text x="1044" y="538" fill="#1D4ED8" font-size="11.5" font-weight="800">CORE ROLE: "DUMB PIPE, SMART ENDPOINTS &amp; REPLAY"</text>
+  <text x="1044" y="559" fill="#334155" font-size="11.5" font-weight="500">• Immutable append-only event log (multi-TB retention &amp; replay)</text>
+  <text x="1044" y="580" fill="#334155" font-size="11.5" font-weight="500">• Millions of events/sec decoupling dozens of consumer groups</text>
+  <text x="1044" y="601" fill="#334155" font-size="11.5" font-weight="500">• Apache 2.0 open source (KRaft, Tiered Storage, Strimzi on K8s)</text>
+  <text x="1044" y="622" fill="#334155" font-size="11.5" font-weight="500">• Code-first ecosystems (Java/Go/Python/Rust, Debezium, Flink)</text>
+  <rect x="1042" y="638" width="488" height="36" rx="7" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <text x="1054" y="660" fill="#9F1239" font-size="11" font-weight="700">Tradeoffs: Zero built-in SOAP/SAP/EDI mappers · Stateful broker ops</text>
+  <rect x="1042" y="682" width="488" height="32" rx="7" fill="#DBEAFE"/>
+  <text x="1286" y="702" text-anchor="middle" fill="#1E40AF" font-size="11" font-weight="800">AI Role: Real-time RAG ingestion spine &amp; async multi-agent event bus</text>
+
+  <!-- SECTION 3: 5 Objective Decision Criteria -->
+  <rect x="36" y="754" width="1528" height="262" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 768 Q 36 754 50 754 L 1550 754 Q 1564 754 1564 768 L 1564 794 L 36 794 Z" fill="#0F172A"/>
+  <text x="800" y="779" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="800" letter-spacing="0.7">3. OBJECTIVE DECISION GUIDE: WHEN TO CHOOSE BWCE vs. KAFKA + MICROSERVICES vs. BOTH</text>
+
+  <!-- 5 Decision Columns -->
+  <rect x="52" y="808" width="288" height="194" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="52" y="808" width="288" height="6" rx="3" fill="#0369A1"/>
+  <text x="196" y="832" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="800">1. LEGACY &amp; PROTOCOL MIX</text>
+  <text x="64" y="856" fill="#0F172A" font-size="10.8" font-weight="700">Choose BWCE:</text>
+  <text x="64" y="873" fill="#334155" font-size="10.5" font-weight="500">Heavy SAP, Mainframe, SOAP,</text>
+  <text x="64" y="888" fill="#334155" font-size="10.5" font-weight="500">SWIFT/ISO-20022, EDI, IBM MQ.</text>
+  <text x="64" y="914" fill="#0F172A" font-size="10.8" font-weight="700">Choose Kafka + Code:</text>
+  <text x="64" y="931" fill="#334155" font-size="10.5" font-weight="500">Modern REST/gRPC/CloudEvents,</text>
+  <text x="64" y="946" fill="#334155" font-size="10.5" font-weight="500">CDC databases &amp; greenfield APIs.</text>
+  <rect x="64" y="964" width="264" height="26" rx="5" fill="#E0F2FE"/>
+  <text x="196" y="981" text-anchor="middle" fill="#0369A1" font-size="10" font-weight="800">Adapter breadth vs. Event purity</text>
+
+  <rect x="354" y="808" width="288" height="194" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="354" y="808" width="288" height="6" rx="3" fill="#1D4ED8"/>
+  <text x="498" y="832" text-anchor="middle" fill="#1D4ED8" font-size="11" font-weight="800">2. DATA &amp; REPLAY PATTERN</text>
+  <text x="366" y="856" fill="#0F172A" font-size="10.8" font-weight="700">Choose BWCE:</text>
+  <text x="366" y="873" fill="#334155" font-size="10.5" font-weight="500">Sync request/reply, stateful</text>
+  <text x="366" y="888" fill="#334155" font-size="10.5" font-weight="500">orchestration &amp; immediate ack.</text>
+  <text x="366" y="914" fill="#0F172A" font-size="10.8" font-weight="700">Choose Kafka:</text>
+  <text x="366" y="931" fill="#334155" font-size="10.5" font-weight="500">Historical replay, 5–20 consumers</text>
+  <text x="366" y="946" fill="#334155" font-size="10.5" font-weight="500">on same events, Flink analytics.</text>
+  <rect x="366" y="964" width="264" height="26" rx="5" fill="#DBEAFE"/>
+  <text x="498" y="981" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="800">Orchestration vs. Event Sourcing</text>
+
+  <rect x="656" y="808" width="288" height="194" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="656" y="808" width="288" height="6" rx="3" fill="#0F766E"/>
+  <text x="800" y="832" text-anchor="middle" fill="#0F766E" font-size="11" font-weight="800">3. TEAM &amp; AI CODING AGENTS</text>
+  <text x="668" y="856" fill="#0F172A" font-size="10.8" font-weight="700">Choose BWCE:</text>
+  <text x="668" y="873" fill="#334155" font-size="10.5" font-weight="500">Established BW5/BW6 teams &amp;</text>
+  <text x="668" y="888" fill="#334155" font-size="10.5" font-weight="500">500+ audited existing BW flows.</text>
+  <text x="668" y="914" fill="#0F172A" font-size="10.8" font-weight="700">Choose Code + Kafka:</text>
+  <text x="668" y="931" fill="#334155" font-size="10.5" font-weight="500">Polyglot SWE teams using SDD &amp;</text>
+  <text x="668" y="946" fill="#334155" font-size="10.5" font-weight="500">AI coding agents on pure Git code.</text>
+  <rect x="668" y="964" width="264" height="26" rx="5" fill="#CCFBF1"/>
+  <text x="800" y="981" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="800">Protect BW ROI vs. AI Code Velocity</text>
+
+  <rect x="958" y="808" width="288" height="194" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="958" y="808" width="288" height="6" rx="3" fill="#B45309"/>
+  <text x="1102" y="832" text-anchor="middle" fill="#B45309" font-size="11" font-weight="800">4. FINOPS &amp; LICENSING</text>
+  <text x="970" y="856" fill="#0F172A" font-size="10.8" font-weight="700">BWCE Economics:</text>
+  <text x="970" y="873" fill="#334155" font-size="10.5" font-weight="500">Enterprise subscription + vendor</text>
+  <text x="970" y="888" fill="#334155" font-size="10.5" font-weight="500">SLA; saves rewrite capex on BW5.</text>
+  <text x="970" y="914" fill="#0F172A" font-size="10.8" font-weight="700">Kafka Economics:</text>
+  <text x="970" y="931" fill="#334155" font-size="10.5" font-weight="500">€0 OSS license (Strimzi); costs</text>
+  <text x="970" y="946" fill="#334155" font-size="10.5" font-weight="500">shift to SRE ops, storage &amp; AZs.</text>
+  <rect x="970" y="964" width="264" height="26" rx="5" fill="#FEF3C7"/>
+  <text x="1102" y="981" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">License OpEx vs. Engineering OpEx</text>
+
+  <rect x="1260" y="808" width="288" height="194" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1260" y="808" width="288" height="6" rx="3" fill="#6D28D9"/>
+  <text x="1404" y="832" text-anchor="middle" fill="#6D28D9" font-size="11" font-weight="800">5. AGENTIC AI ARCHITECTURE</text>
+  <text x="1272" y="856" fill="#0F172A" font-size="10.8" font-weight="700">BWCE in AI Stack:</text>
+  <text x="1272" y="873" fill="#334155" font-size="10.5" font-weight="500">Governed MCP Tool execution</text>
+  <text x="1272" y="888" fill="#334155" font-size="10.5" font-weight="500">into regulated ERP/Core Banking.</text>
+  <text x="1272" y="914" fill="#0F172A" font-size="10.8" font-weight="700">Kafka in AI Stack:</text>
+  <text x="1272" y="931" fill="#334155" font-size="10.5" font-weight="500">Live CDC -> RAG vector pipelines</text>
+  <text x="1272" y="946" fill="#334155" font-size="10.5" font-weight="500">&amp; async multi-agent event spine.</text>
+  <rect x="1272" y="964" width="264" height="26" rx="5" fill="#EDE9FE"/>
+  <text x="1404" y="981" text-anchor="middle" fill="#5B21B6" font-size="10" font-weight="800">MCP Action Layer + Event Spine</text>
+
+  <!-- Footer -->
+  <text x="38" y="1044" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  VENDOR-NEUTRAL CLOUD NATIVE &amp; ENTERPRISE INTEGRATION PORTAL</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">TIBCO BW 6.12 LTS / 6.13 &amp; BWCE · TIBCO Platform · Apache Kafka 4.x · Red Hat OpenShift 4.20+ · Nubenetes GitOps Reference Repos</text>
+</svg>

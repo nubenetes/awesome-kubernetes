@@ -125,6 +125,20 @@
 
 ## Tibco Business Works BWCE
 
+<center markdown="1">
+
+[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg)](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg)
+
+</center>
+
+<center markdown="1">
+
+[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg)](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg)
+
+</center>
+
+> **Modern TIBCO BWCE (`2.10+` &amp; Unified `BW 6.12 LTS / 6.13`) on Kubernetes/OpenShift vs. Kafka &amp; Cloud-Native Alternatives**: Unlike transport brokers ([Apache Kafka 4.x](https://kafka.apache.org/documentation/), [RabbitMQ 4.x](https://www.rabbitmq.com/docs), [Redpanda](https://docs.redpanda.com/current/home/), [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [Apache Pulsar](https://pulsar.apache.org/docs/)), **[TIBCO BWCE](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** ([Unified BW Docs](https://docs.tibco.com/products/tibco-activematrix-businessworks), [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker)) is an **EAI &amp; service orchestration engine** widely used in banking, insurance, and omnichannel retail for SAP/Mainframe/SWIFT/ISO-20022/EDI/SOAP mediation. Recent releases add native **[OpenTelemetry](https://opentelemetry.io/docs/)** OTLP export, **[TIBCO Platform](https://docs.tibco.com/products/tibco-platform)** Kubernetes Data Planes &amp; **MCP Hub** (exposing audited BW flows as governed [MCP](https://modelcontextprotocol.io/introduction) tools for AI agents), and pure OpenShift `4.20+` GitOps deployment ([`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce), [`jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce), [`jenkins-git-parameter-bwce-global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)) — pairing with Kafka via the [BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka) or competing directly on the EAI/orchestration axis with [Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/) and [Temporal](https://docs.temporal.io/).
+
 - [medium.com/dev-jam: TIBCO Business Works vs. Apache Camel — A short Comparison 🌟](https://medium.com/dev-jam/tibco-bw-vs-apache-camel-9552a5f4e6be)
     - ESB stands for Enterprise Service Bus. It is an architecture pattern that enables disparate applications to connect seamlessly with each other. Under the hood, ESB uses an integration tool, more commonly known as middleware. Integration or Middleware tools have capabilities such as data transformation (such as XML to JSON), protocol transformation (like FTP to HTTP), content-based message routing and service orchestration. Many vendors converted this concept into an ESB product with standard connectors
     - In this blog, I will compare two such integration tools, one which I have worked extensively i.e TIBCO BW and the de facto open source integration framework Apache Camel. I choose open source as it has a bright future and becoming very popular among many enterprises. I did not choose Mule ESB because it is not completely open-source as its most vital components come under a licensed enterprise version.
