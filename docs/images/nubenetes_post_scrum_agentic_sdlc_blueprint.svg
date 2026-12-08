@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrPS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="banPS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+    <marker id="arrPS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrPS)"/>
+  <text x="42" y="44" fill="#99F6E4" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES ENGINEERING OPERATING MODEL &amp; AI-NATIVE SDLC BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">Post-Scrum Methodologies &amp; Role Evolution for AI-Agent Teams</text>
+  <rect x="1146" y="38" width="410" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="1351" y="65" text-anchor="middle" fill="#CCFBF1" font-size="12" font-weight="700" letter-spacing="0.8">AI-DLC · SPEC-DRIVEN · BOLTS · DORA</text>
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banPS)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="198" height="26" rx="6" fill="#0F172A"/>
+  <text x="147.0" y="143.7" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">BOTTLENECK SHIFT</text>
+  <text x="262" y="145" fill="#1E293B" font-size="13.8" font-weight="700">Code generation is now cheap — the new bottlenecks are Specification Precision (Intent), Human Verification Gates &amp; Value-Stream Stability</text>
+  <rect x="36" y="176" width="1528" height="282" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 190 Q 36 176 50 176 L 1550 176 Q 1564 176 1564 190 L 1564 218 L 36 218 Z" fill="#0F172A"/>
+  <text x="58" y="202" fill="#FFFFFF" font-size="13.5" font-weight="800" letter-spacing="0.7">1. THE 3-LAYER POST-SCRUM METHODOLOGY STACK  (PROCESS · PRACTICES · TOOLS)</text>
+  <text x="1542" y="202" text-anchor="end" fill="#99F6E4" font-size="11.5" font-weight="700">REIMAGINING SCRUM FOR AUTONOMOUS AGENTS</text>
+  <rect x="54" y="232" width="488" height="212" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <rect x="54" y="232" width="488" height="44" rx="8" fill="#0F766E"/>
+  <text x="70" y="251" fill="#E2E8F0" font-size="10.2" font-weight="800" letter-spacing="0.9">LAYER 1 · PROCESS</text>
+  <text x="70" y="269" fill="#FFFFFF" font-size="15" font-weight="800">AI-Native Workflows &amp; Bolts</text>
+  <rect x="68" y="286" width="460" height="42" rx="7" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="80" y="303" fill="#0F766E" font-size="11.8" font-weight="800">AWS AI-DLC</text>
+  <text x="80" y="320" fill="#334155" font-size="11" font-weight="500">Inception (Mob Elaboration) → Construction → Ops in Bolts (hrs/days)</text>
+  <rect x="68" y="336" width="460" height="42" rx="7" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="80" y="353" fill="#0F766E" font-size="11.8" font-weight="800">Anthropic AI-Native SDLC</text>
+  <text x="80" y="370" fill="#334155" font-size="11" font-weight="500">Human Intent → AI Spec → Parallel Agents → Human Gate</text>
+  <rect x="68" y="386" width="460" height="42" rx="7" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="80" y="403" fill="#0F766E" font-size="11.8" font-weight="800">E2AD Pre-AI Filter</text>
+  <text x="80" y="420" fill="#334155" font-size="11" font-weight="500">Eliminate → Streamline → Automate → Delegate before AI</text>
+  <rect x="556" y="232" width="488" height="212" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="556" y="232" width="488" height="44" rx="8" fill="#4338CA"/>
+  <text x="572" y="251" fill="#E2E8F0" font-size="10.2" font-weight="800" letter-spacing="0.9">LAYER 2 · PRACTICES</text>
+  <text x="572" y="269" fill="#FFFFFF" font-size="15" font-weight="800">Spec-Driven &amp; Eval-Gated Eng</text>
+  <rect x="570" y="286" width="460" height="42" rx="7" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="582" y="303" fill="#4338CA" font-size="11.8" font-weight="800">Spec-Driven Dev (SDD)</text>
+  <text x="582" y="320" fill="#334155" font-size="11" font-weight="500">Executable Markdown specs become primary asset over tickets</text>
+  <rect x="570" y="336" width="460" height="42" rx="7" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="582" y="353" fill="#4338CA" font-size="11.8" font-weight="800">Eval-Driven Gates</text>
+  <text x="582" y="370" fill="#334155" font-size="11" font-weight="500">Golden datasets, LLM-as-a-judge &amp; contract tests on PRs</text>
+  <rect x="570" y="386" width="460" height="42" rx="7" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="582" y="403" fill="#4338CA" font-size="11.8" font-weight="800">Anti-Waterfall Rule</text>
+  <text x="582" y="420" fill="#334155" font-size="11" font-weight="500">Keep living delta specs agile; avoid 100-page static BDUF</text>
+  <rect x="1058" y="232" width="488" height="212" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+  <rect x="1058" y="232" width="488" height="44" rx="8" fill="#B45309"/>
+  <text x="1074" y="251" fill="#E2E8F0" font-size="10.2" font-weight="800" letter-spacing="0.9">LAYER 3 · TOOLS &amp; DORA</text>
+  <text x="1074" y="269" fill="#FFFFFF" font-size="15" font-weight="800">Agent Toolkits &amp; Telemetry</text>
+  <rect x="1072" y="286" width="460" height="42" rx="7" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="1084" y="303" fill="#B45309" font-size="11.8" font-weight="800">Spec Frameworks</text>
+  <text x="1084" y="320" fill="#334155" font-size="11" font-weight="500">GitHub Spec Kit · AWS Kiro (EARS) · OpenSpec Deltas</text>
+  <rect x="1072" y="336" width="460" height="42" rx="7" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="1084" y="353" fill="#B45309" font-size="11.8" font-weight="800">Agent Standards</text>
+  <text x="1084" y="370" fill="#334155" font-size="11" font-weight="500">AGENTS.md · SKILL.md · MCP for Jira/Boards/Repos</text>
+  <rect x="1072" y="386" width="460" height="42" rx="7" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="1084" y="403" fill="#B45309" font-size="11.8" font-weight="800">DORA Speed-Stability</text>
+  <text x="1084" y="420" fill="#334155" font-size="11" font-weight="500">90% AI use exposes PR bottlenecks unless platforms scale</text>
+  <rect x="36" y="474" width="1528" height="378" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 488 Q 36 474 50 474 L 1550 474 Q 1564 474 1564 488 L 1564 516 L 36 516 Z" fill="#1E1B4B"/>
+  <text x="58" y="500" fill="#FFFFFF" font-size="13.5" font-weight="800" letter-spacing="0.7">2. IT MANAGEMENT &amp; ENGINEERING ROLE TRANSFORMATION  (CEREMONIAL ROLES → AI-NATIVE ROLES)</text>
+  <text x="1542" y="500" text-anchor="end" fill="#C7D2FE" font-size="11.5" font-weight="700">SMALLER PODS · HIGHER ARCHITECTURAL OWNERSHIP</text>
+  <rect x="54" y="532" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="54" y="532" width="6" height="140" rx="3" fill="#BE123C"/>
+  <rect x="70" y="546" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="159.0" y="561.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Scrum Master / Admin</text>
+  <line x1="254" y1="558" x2="278" y2="558" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="288" y="562" fill="#BE123C" font-size="12.8" font-weight="800">AI Flow &amp; Delivery Enabler</text>
+  <rect x="72" y="580" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="82" y="601" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Scheduling ceremonies, velocity policing</text>
+  <rect x="72" y="622" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="82" y="643" fill="#065F46" font-size="11.2" font-weight="700">Rising: Removing value-stream friction &amp; coaching pods</text>
+  <rect x="556" y="532" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="556" y="532" width="6" height="140" rx="3" fill="#0078D4"/>
+  <rect x="572" y="546" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="661.0" y="561.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Tactical Product Owner</text>
+  <line x1="756" y1="558" x2="780" y2="558" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="790" y="562" fill="#0078D4" font-size="12.8" font-weight="800">Spec Author &amp; AI Product Lead</text>
+  <rect x="574" y="580" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="584" y="601" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Manual backlog formatting &amp; story slicing</text>
+  <rect x="574" y="622" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="584" y="643" fill="#065F46" font-size="11.2" font-weight="700">Rising: Problem framing, constraints &amp; executable specs</text>
+  <rect x="1058" y="532" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1058" y="532" width="6" height="140" rx="3" fill="#4338CA"/>
+  <rect x="1074" y="546" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="1163.0" y="561.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Syntax-First Developer</text>
+  <line x1="1258" y1="558" x2="1282" y2="558" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="1292" y="562" fill="#4338CA" font-size="12.8" font-weight="800">Agent Orchestrator &amp; Architect</text>
+  <rect x="1076" y="580" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="1086" y="601" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Boilerplate CRUD, repetitive unit tests</text>
+  <rect x="1076" y="622" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="1086" y="643" fill="#065F46" font-size="11.2" font-weight="700">Rising: System boundaries, architecture &amp; PR reviews</text>
+  <rect x="54" y="686" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="54" y="686" width="6" height="140" rx="3" fill="#0F766E"/>
+  <rect x="70" y="700" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="159.0" y="715.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Manual QA Tester</text>
+  <line x1="254" y1="712" x2="278" y2="712" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="288" y="716" fill="#0F766E" font-size="12.8" font-weight="800">Eval &amp; Quality Systems Eng.</text>
+  <rect x="72" y="734" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="82" y="755" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Manual click-testing of UI happy paths</text>
+  <rect x="72" y="776" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="82" y="797" fill="#065F46" font-size="11.2" font-weight="700">Rising: Golden evals, LLM-as-judge &amp; mutation testing</text>
+  <rect x="556" y="686" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="556" y="686" width="6" height="140" rx="3" fill="#B45309"/>
+  <rect x="572" y="700" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="661.0" y="715.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Traditional PMO / PM</text>
+  <line x1="756" y1="712" x2="780" y2="712" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="790" y="716" fill="#B45309" font-size="12.8" font-weight="800">Value-Stream &amp; AI Portfolio Lead</text>
+  <rect x="574" y="734" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="584" y="755" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Status spreadsheets &amp; Gantt handoffs</text>
+  <rect x="574" y="776" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="584" y="797" fill="#065F46" font-size="11.2" font-weight="700">Rising: E2AD waste removal, ROI &amp; governance risk</text>
+  <rect x="1058" y="686" width="488" height="140" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1058" y="686" width="6" height="140" rx="3" fill="#6D28D9"/>
+  <rect x="1074" y="700" width="178" height="24" rx="5" fill="#F1F5F9"/>
+  <text x="1163.0" y="715.7" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="800">Ticket-Ops SysAdmin</text>
+  <line x1="1258" y1="712" x2="1282" y2="712" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPS)"/>
+  <text x="1292" y="716" fill="#6D28D9" font-size="12.8" font-weight="800">AI Platform &amp; AgentOps SRE</text>
+  <rect x="1076" y="734" width="454" height="34" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+  <text x="1086" y="755" fill="#9F1239" font-size="11.2" font-weight="600">Shrinking: Manual VM tickets &amp; static runbooks</text>
+  <rect x="1076" y="776" width="454" height="34" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+  <text x="1086" y="797" fill="#065F46" font-size="11.2" font-weight="700">Rising: Sandboxes, MCP gateways, K8s &amp; token FinOps</text>
+  <rect x="36" y="868" width="1528" height="148" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="36" y="868" width="1528" height="34" rx="10" fill="#0F172A"/>
+  <text x="800" y="890" text-anchor="middle" fill="#FFFFFF" font-size="12.2" font-weight="800" letter-spacing="0.8">3. PARADIGM SHIFT SUMMARY: TRADITIONAL SCRUM  →  AI-NATIVE DELIVERY</text>
+  <rect x="52" y="912" width="290" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="52" y="912" width="290" height="5" rx="2.5" fill="#0F766E"/>
+  <text x="197" y="934" text-anchor="middle" fill="#0F766E" font-size="10.5" font-weight="800" letter-spacing="0.7">CADENCE</text>
+  <text x="197" y="958" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600">2-Week Fixed Sprints</text>
+  <text x="197" y="984" text-anchor="middle" fill="#0F172A" font-size="12.8" font-weight="800">→ Hours / Days Bolts</text>
+  <rect x="354" y="912" width="290" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="354" y="912" width="290" height="5" rx="2.5" fill="#4338CA"/>
+  <text x="499" y="934" text-anchor="middle" fill="#4338CA" font-size="10.5" font-weight="800" letter-spacing="0.7">PRIMARY ARTIFACT</text>
+  <text x="499" y="958" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600">Jira User Stories</text>
+  <text x="499" y="984" text-anchor="middle" fill="#0F172A" font-size="12.8" font-weight="800">→ Executable Specs &amp; AGENTS.md</text>
+  <rect x="656" y="912" width="290" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="656" y="912" width="290" height="5" rx="2.5" fill="#BE123C"/>
+  <text x="801" y="934" text-anchor="middle" fill="#BE123C" font-size="10.5" font-weight="800" letter-spacing="0.7">CORE BOTTLENECK</text>
+  <text x="801" y="958" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600">Manual Coding Speed</text>
+  <text x="801" y="984" text-anchor="middle" fill="#0F172A" font-size="12.8" font-weight="800">→ Intent Precision &amp; PR Review</text>
+  <rect x="958" y="912" width="290" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="958" y="912" width="290" height="5" rx="2.5" fill="#0078D4"/>
+  <text x="1103" y="934" text-anchor="middle" fill="#0078D4" font-size="10.5" font-weight="800" letter-spacing="0.7">TEAM TOPOLOGY</text>
+  <text x="1103" y="958" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600">8–12 Coordination Squads</text>
+  <text x="1103" y="984" text-anchor="middle" fill="#0F172A" font-size="12.8" font-weight="800">→ Compact Pods + Agent Swarms</text>
+  <rect x="1260" y="912" width="290" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1260" y="912" width="290" height="5" rx="2.5" fill="#B45309"/>
+  <text x="1405" y="934" text-anchor="middle" fill="#B45309" font-size="10.5" font-weight="800" letter-spacing="0.7">SUCCESS METRICS</text>
+  <text x="1405" y="958" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600">Story Points / Velocity</text>
+  <text x="1405" y="984" text-anchor="middle" fill="#0F172A" font-size="12.8" font-weight="800">→ DORA Stability &amp; Eval Pass Rate</text>
+  <text x="38" y="1044" fill="#64748B" font-size="11.5" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE &amp; ENTERPRISE ENGINEERING PORTAL</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="600">Grounded in Javier Garzás (@javiergarzas) · AWS AI-DLC · Anthropic SDLC · GitHub Spec Kit · AWS Kiro · OpenSpec · DORA</text>
+</svg>
