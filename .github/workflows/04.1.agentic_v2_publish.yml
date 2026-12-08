@@ -10,14 +10,8 @@ on:
       - master
     paths:
       - 'docs/**'
-  workflow_run:
-    workflows:
-      - "03.2. V2 AI Curator"
-      - "03.3. V2 Video Hub Builder"
-      - "07.1. PR Guardian AI"
-    branches: [master]
-    types:
-      - completed
+      - 'data/inventory.yaml'
+      - 'data/special_assets.yaml'
   workflow_dispatch:
     inputs:
       restore_cache:
@@ -32,7 +26,7 @@ on:
         default: false
 
 permissions:
-  actions: read
+  actions: write
   contents: write
   pull-requests: write
 
@@ -43,8 +37,7 @@ jobs:
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'push' &&
        !contains(github.event.head_commit.message, '[skip ci]') &&
-       !contains(github.event.head_commit.message, 'bot/v2-elite-sync')) ||
-      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+       !contains(github.event.head_commit.message, 'bot/v2-elite-sync'))
     outputs:
       should_run: ${{ steps.decide.outputs.should_run }}
     steps:
@@ -55,41 +48,6 @@ jobs:
           BEFORE: ${{ github.event.before }}
           SHA: ${{ github.sha }}
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_run" ]]; then
-            # If triggered by 07.1. PR Guardian AI, run ONLY when a PR actually merged V1 docs/ without pre-rendered v2-docs/.
-            if [[ "${{ github.event.workflow_run.name }}" == "07.1. PR Guardian AI" ]]; then
-              MERGE_SIG=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.event.workflow_run.id }}/jobs" \
-                --jq '[.jobs[] | select(.name == "post-merge-signal")] | .[0].conclusion // ""' 2>/dev/null || echo "")
-              if [[ "$MERGE_SIG" != "success" ]]; then
-                echo "Skipping: 07.1 did not merge any PR (post-merge-signal=$MERGE_SIG)."
-                echo "should_run=false" >> "$GITHUB_OUTPUT"
-                exit 0
-              fi
-              TIP_FILES=$(gh api "repos/${{ github.repository }}/commits/master" --jq '[.files[]?.filename]' 2>/dev/null || echo "[]")
-              HAS_DOCS=$(echo "$TIP_FILES" | jq 'any(startswith("docs/"))')
-              HAS_V2=$(echo "$TIP_FILES" | jq 'any(startswith("v2-docs/"))')
-              if [[ "$HAS_DOCS" == "true" && "$HAS_V2" != "true" ]]; then
-                echo "Auto-merged V1-only PR detected on master — running 0-token V2 render-only publish."
-                echo "should_run=true" >> "$GITHUB_OUTPUT"
-              else
-                echo "Skipping: merged PR on master either has pre-rendered v2-docs/ or did not modify docs/."
-                echo "should_run=false" >> "$GITHUB_OUTPUT"
-              fi
-              exit 0
-            fi
-
-            # Skip if the triggering job was skipped as a duplicate.
-            JOB_CONCL=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.event.workflow_run.id }}/jobs" \
-              --jq '[.jobs[] | select(.name == "build-video-hub" or .name == "run-ai")] | .[0].conclusion // ""' 2>/dev/null || echo "")
-            if [[ "$JOB_CONCL" == "skipped" ]]; then
-              echo "Skipping: upstream job was skipped."
-              echo "should_run=false" >> "$GITHUB_OUTPUT"
-            else
-              echo "should_run=true" >> "$GITHUB_OUTPUT"
-            fi
-            exit 0
-          fi
-
           if [[ "${{ github.event_name }}" == "push" ]]; then
             FILES_JSON=""
             if [[ -n "$BEFORE" && "$BEFORE" != "0000000000000000000000000000000000000000" ]]; then
@@ -249,6 +207,45 @@ jobs:
           done
           echo "::error::V2 publish push failed after 5 attempts (persistent write contention on master)."
           exit 1
+
+      - name: Dispatch Pages Deploy When Unpublished Site Changes Exist
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MASTER_SHA=$(gh api "repos/${{ github.repository }}/git/ref/heads/master" --jq '.object.sha' 2>/dev/null || echo "")
+          if [[ -z "$MASTER_SHA" ]]; then
+            echo "Could not resolve master SHA; dispatching 06.deploy_final.yml safely."
+            gh workflow run 06.deploy_final.yml --ref master
+            exit 0
+          fi
+
+          ALREADY=$(gh api "repos/${{ github.repository }}/actions/workflows/06.deploy_final.yml/runs?branch=master&per_page=10" \
+            --jq "[.workflow_runs[] | select(.head_sha == \"${MASTER_SHA}\" and (.conclusion == \"success\" or .status == \"in_progress\" or .status == \"queued\"))] | length" \
+            2>/dev/null || echo "0")
+          if [[ "$ALREADY" -gt 0 ]]; then
+            echo "06.1 Final Portal Deploy already queued/running/deployed for master (${MASTER_SHA:0:12}); skipping."
+            exit 0
+          fi
+
+          LAST_DEPLOYED_SHA=$(gh api "repos/${{ github.repository }}/actions/workflows/06.deploy_final.yml/runs?branch=master&per_page=20" \
+            --jq '[.workflow_runs[] | select(.conclusion == "success")] | .[0].head_sha // ""' \
+            2>/dev/null || echo "")
+
+          NEEDS_DEPLOY="true"
+          if [[ -n "$LAST_DEPLOYED_SHA" && "$LAST_DEPLOYED_SHA" != "$MASTER_SHA" ]]; then
+            NEEDS_DEPLOY=$(gh api "repos/${{ github.repository }}/compare/${LAST_DEPLOYED_SHA}...${MASTER_SHA}" \
+              --jq '[.files[]?.filename] | any(startswith("docs/") or startswith("v2-docs/") or . == "mkdocs.yml" or . == "v2-mkdocs.yml" or . == "requirements.txt" or . == ".github/workflows/06.deploy_final.yml")' \
+              2>/dev/null || echo "true")
+          elif [[ "$LAST_DEPLOYED_SHA" == "$MASTER_SHA" ]]; then
+            NEEDS_DEPLOY="false"
+          fi
+
+          if [[ "$NEEDS_DEPLOY" == "true" ]]; then
+            echo "Unpublished site changes detected on master (${MASTER_SHA:0:12}); dispatching 06.deploy_final.yml..."
+            gh workflow run 06.deploy_final.yml --ref master
+          else
+            echo "No deployable site changes between last deployed SHA (${LAST_DEPLOYED_SHA:0:12}) and master (${MASTER_SHA:0:12}); skipping 06.1."
+          fi
 
       - name: Upload Architecture and Decision Logs
         if: always()

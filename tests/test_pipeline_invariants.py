@@ -471,13 +471,43 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertNotIn("pull_request.head.ref", guardian_txt, "Stage 2 must NEVER check out untrusted PR code")
         self.assertIn("ref: master", guardian_txt)
         self.assertEqual(guardian_yaml.get("permissions", {}).get("models"), "read")
+        self.assertEqual(guardian_yaml.get("permissions", {}).get("actions"), "write")
+        self.assertIn("gh workflow run", guardian_txt, "07.1 must actively dispatch downstream only on real merge")
 
-        for downstream_path in (pub_path, deploy_path):
+        # 03.2, 04.1, and 06.1 must NOT use passive workflow_run triggers (prevents wasted runs on rejected/held/idle PRs)
+        ai_path = os.path.join(REPO_ROOT, ".github/workflows/03.2.agentic_v2_ai.yml")
+        for downstream_path in (ai_path, pub_path, deploy_path):
             with open(downstream_path, "r", encoding="utf-8") as f:
                 wf = yaml.safe_load(f)
             wf_triggers = wf.get(True, wf.get("on", {}))
-            upstream_list = wf_triggers.get("workflow_run", {}).get("workflows", [])
-            self.assertIn("07.1. PR Guardian AI", upstream_list)
+            self.assertNotIn(
+                "workflow_run",
+                wf_triggers,
+                f"{os.path.basename(downstream_path)} must use active workflow_dispatch instead of passive workflow_run",
+            )
+            self.assertIn("workflow_dispatch", wf_triggers)
+
+        # 06.1 must not trigger directly on docs/** push (deferred to 04.1 so V1+V2 deploy together in a single pass)
+        with open(deploy_path, "r", encoding="utf-8") as f:
+            deploy_yaml = yaml.safe_load(f)
+        deploy_push_paths = deploy_yaml.get(True, deploy_yaml.get("on", {})).get("push", {}).get("paths", [])
+        self.assertNotIn("docs/**", deploy_push_paths, "06.1 must not double-deploy on V1-only docs/** pushes")
+        self.assertIn("v2-docs/**", deploy_push_paths)
+
+        # All active producer workflows must hold actions: write and invoke gh workflow run
+        for producer_rel in (
+            ".github/workflows/03.1.agentic_v2_metadata.yml",
+            ".github/workflows/03.2.agentic_v2_ai.yml",
+            ".github/workflows/03.3.agentic_v2_videos.yml",
+            ".github/workflows/04.1.agentic_v2_publish.yml",
+            ".github/workflows/09.weekly_digest.yml",
+        ):
+            p_full = os.path.join(REPO_ROOT, producer_rel)
+            with open(p_full, "r", encoding="utf-8") as f:
+                p_txt = f.read()
+                p_yaml = yaml.safe_load(p_txt)
+            self.assertEqual(p_yaml.get("permissions", {}).get("actions"), "write", f"{producer_rel} needs actions: write")
+            self.assertIn("gh workflow run", p_txt, f"{producer_rel} must actively dispatch downstream")
 
         for doc_name in ("AGENTS.md", "GEMINI.md", "CLAUDE.md", "README.md"):
             self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, doc_name)), f"Missing {doc_name}")

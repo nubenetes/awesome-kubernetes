@@ -108,7 +108,9 @@ def main():
         from src.safety_guard import SafetyGuard
         report = SafetyGuard().generate_audit_report()
         if git_controller:
-            git_controller.apply_multi_file_changes(final_payload, metrics, safety_report=report)
+            pr_url = git_controller.apply_multi_file_changes(final_payload, metrics, safety_report=report)
+            if pr_url:
+                print(f"PULL_REQUEST_URL: {pr_url}")
         else:
             print(f"[INFO] Dry run (no GH_TOKEN): {len(final_payload)} files updated.")
 

@@ -652,7 +652,7 @@ class TestPRGuardianGates(unittest.TestCase):
             evaluate_single_pr,
         )
 
-        now = datetime(2026, 12, 1, 18, 0, tzinfo=timezone.utc)
+        now = datetime.now(timezone.utc)
 
         class QuotaRepo:
             def __init__(self, pulls):
@@ -761,6 +761,11 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertEqual(pr.state, "closed")
         self.assertIn(DECLINED_LABEL, pr._labels)
         self.assertIn("Automatically Declined", pr._comments[-1].body)
+        self.assertNotIn("@inafev", pr._comments[-1].body)
+        from pathlib import Path
+
+        src_text = Path("src/pr_guardian.py").read_text(encoding="utf-8")
+        self.assertNotIn("@inafev", src_text, "PR Guardian comments must never expose or invite tagging @inafev")
 
     def test_pr_guardian_workflow_never_exposes_paid_gemini_keys_and_defaults_strict_free(self):
         from pathlib import Path

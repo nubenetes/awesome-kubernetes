@@ -28,6 +28,7 @@ on:
         type: boolean
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
   issues: write
@@ -44,17 +45,30 @@ jobs:
     if: |
       github.event_name == 'workflow_dispatch' ||
       github.event_name == 'schedule' ||
-      github.event.workflow_run.event == 'pull_request'
+      (github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion != 'cancelled')
     outputs:
-      merged_any: ${{ steps.gatekeeper.outputs.merged_any }}
-      merged_v1_only: ${{ steps.gatekeeper.outputs.merged_v1_only }}
-      merged_site_ready: ${{ steps.gatekeeper.outputs.merged_site_ready }}
+      merged_any: ${{ steps.gatekeeper.outputs.merged_any || 'false' }}
+      merged_v1_only: ${{ steps.gatekeeper.outputs.merged_v1_only || 'false' }}
+      merged_site_ready: ${{ steps.gatekeeper.outputs.merged_site_ready || 'false' }}
     steps:
-      - name: Check Open Actionable PRs (Scheduled Fast-Exit)
+      - name: Check Open Actionable PRs (Fast-Exit)
         id: queue_check
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [[ "${{ github.event_name }}" == "workflow_run" ]]; then
+            HEAD_SHA="${{ github.event.workflow_run.head_sha }}"
+            MATCHED=$(gh api "repos/${{ github.repository }}/pulls?state=open&base=master&per_page=50" \
+              --jq "[.[] | select(.draft == false and .head.sha == \"${HEAD_SHA}\")] | length" 2>/dev/null || echo "1")
+            if [[ "$MATCHED" -gt 0 ]]; then
+              echo "Matched $MATCHED open non-draft PR(s) for head SHA ${HEAD_SHA:0:12}."
+              echo "has_actionable=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "PR for head SHA ${HEAD_SHA:0:12} is already closed/merged or draft; skipping checkout and Python setup."
+              echo "has_actionable=false" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
           if [[ "${{ github.event_name }}" != "schedule" ]]; then
             echo "has_actionable=true" >> "$GITHUB_OUTPUT"
             exit 0
@@ -123,6 +137,44 @@ jobs:
     if: needs.agentic-presubmit.outputs.merged_any == 'true'
     runs-on: ubuntu-latest
     steps:
-      - name: Signal Downstream V2 Sync and Pages Deploy
+      - name: Dispatch Downstream V2 Sync or Pages Deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MERGED_V1_ONLY: ${{ needs.agentic-presubmit.outputs.merged_v1_only }}
+          MERGED_SITE_READY: ${{ needs.agentic-presubmit.outputs.merged_site_ready }}
         run: |
-          echo "PR merged into master (v1_only=${{ needs.agentic-presubmit.outputs.merged_v1_only }}, site_ready=${{ needs.agentic-presubmit.outputs.merged_site_ready }})."
+          echo "PR merged into master (v1_only=${MERGED_V1_ONLY}, site_ready=${MERGED_SITE_READY})."
+          TARGET_WF=""
+          if [[ "$MERGED_V1_ONLY" == "true" ]]; then
+            TARGET_WF="04.1.agentic_v2_publish.yml"
+          elif [[ "$MERGED_SITE_READY" == "true" ]]; then
+            TARGET_WF="06.deploy_final.yml"
+          else
+            echo "Merged PR modified non-site paths only (src/tests/deps/README); no V2 render or Pages deploy required."
+            exit 0
+          fi
+
+          # Allow GitHub 3s to register any push-triggered run (e.g. when AUTOMERGE_PAT was used without [skip ci]).
+          sleep 3
+          MASTER_SHA=$(gh api "repos/${{ github.repository }}/git/ref/heads/master" --jq '.object.sha' 2>/dev/null || echo "")
+          if [[ -n "$MASTER_SHA" ]]; then
+            ALREADY=$(gh api "repos/${{ github.repository }}/actions/workflows/${TARGET_WF}/runs?branch=master&per_page=10" \
+              --jq "[.workflow_runs[] | select(.head_sha == \"${MASTER_SHA}\" and (.status == \"queued\" or .status == \"in_progress\" or .conclusion == \"success\"))] | length" \
+              2>/dev/null || echo "0")
+            if [[ "$ALREADY" -gt 0 ]]; then
+              echo "${TARGET_WF} is already queued/running/completed for master (${MASTER_SHA:0:12}); skipping duplicate dispatch."
+              exit 0
+            fi
+            if [[ "$TARGET_WF" == "04.1.agentic_v2_publish.yml" ]]; then
+              VIDEO_RUNNING=$(gh api "repos/${{ github.repository }}/actions/workflows/03.3.agentic_v2_videos.yml/runs?branch=master&per_page=5" \
+                --jq "[.workflow_runs[] | select(.head_sha == \"${MASTER_SHA}\" and (.status == \"queued\" or .status == \"in_progress\"))] | length" \
+                2>/dev/null || echo "0")
+              if [[ "$VIDEO_RUNNING" -gt 0 ]]; then
+                echo "03.3 Video Hub Builder is running for master (${MASTER_SHA:0:12}) and will dispatch 04.1; skipping duplicate."
+                exit 0
+              fi
+            fi
+          fi
+
+          echo "Dispatching ${TARGET_WF} on master..."
+          gh workflow run "$TARGET_WF" --ref master

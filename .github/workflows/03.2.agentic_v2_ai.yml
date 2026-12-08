@@ -2,15 +2,11 @@ name: 03.2. V2 AI Curator
 
 on:
   # Decoupled from `push: master` so routine deploys / pre-rendered PRs never
-  # burn Gemini API tokens. Runs automatically after 03.1 Metadata Engine, on
-  # a weekly Sunday sweep (ahead of Monday's 09. Weekly Digest), or on demand.
+  # burn Gemini API tokens. Dispatched explicitly by 03.1 Metadata Engine only
+  # when metadata changes, on a weekly Sunday sweep (ahead of Monday's 09. Weekly
+  # Digest), or on demand.
   schedule:
     - cron: '0 4 * * 0'  # Weekly Sunday 04:00 UTC
-  workflow_run:
-    workflows: ["03.1. V2 Metadata Engine"]
-    branches: [master]
-    types:
-      - completed
   workflow_dispatch:
     inputs:
       force_reevaluate:
@@ -24,6 +20,7 @@ on:
         default: false
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
   models: read
@@ -31,9 +28,6 @@ permissions:
 jobs:
   run-ai:
     runs-on: ubuntu-latest
-    if: |
-      github.event_name != 'workflow_run' || 
-      github.event.workflow_run.conclusion == 'success'
     concurrency:
       group: v2-ai-master
       cancel-in-progress: false
@@ -93,18 +87,21 @@ jobs:
           fi
 
       - name: Commit and Push AI Analysis Updates
+        id: commit_push
         run: |
           git config --global user.name "Nubenetes Bot"
           git config --global user.email "bot@nubenetes.com"
           git add data/inventory.yaml data/inventory.sql src/memory/
           if git diff --staged --quiet; then
             echo "No changes in AI analysis to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore: update inventory AI analysis [skip ci]"
             # Retry rebase+push to survive concurrent bot pushes to master.
             for i in {1..5}; do
               if git pull origin master --rebase -X theirs && git push origin master; then
                 echo "Successfully rebased and pushed inventory AI analysis."
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
                 exit 0
               fi
               echo "Push attempt $i/5 rejected or conflicted — aborting rebase and retrying..."
@@ -113,6 +110,14 @@ jobs:
             done
             echo "::error::Inventory AI-analysis push failed after 5 attempts."; exit 1
           fi
+
+      - name: Dispatch 04.1 V2 Publisher on Inventory AI Updates
+        if: steps.commit_push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Inventory AI analysis updated — dispatching 04.1.agentic_v2_publish.yml..."
+          gh workflow run 04.1.agentic_v2_publish.yml --ref master
 
       - name: Persist Incremental Inventory to Cache
         if: always()

@@ -230,6 +230,11 @@ jobs:
           # Capture PR URL if exists
           PR_URL=$(grep "PULL_REQUEST_URL:" output.log | awk '{print $2}')
           echo "pr_url=$PR_URL" >> $GITHUB_OUTPUT
+          if [[ "$PR_URL" =~ /pull/([0-9]+)$ ]]; then
+            PR_NUM="${BASH_REMATCH[1]}"
+            echo "Dispatching 07.1 PR Guardian for internal curation PR #${PR_NUM}..."
+            gh workflow run 07.1.pr_guardian.yml --ref master -f pr_number="$PR_NUM" || echo "Warning: could not dispatch 07.1"
+          fi
           
           # Re-trigger logic for Historical Mode
           if [ "${{ github.event.inputs.historical_chunked }}" == "true" ] && grep -q "NEXT_CHUNK_START:" output.log; then

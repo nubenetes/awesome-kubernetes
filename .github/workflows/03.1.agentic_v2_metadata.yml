@@ -14,6 +14,7 @@ on:
         default: false
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 
@@ -57,18 +58,21 @@ jobs:
         run: python -u -m src.v2_metadata
 
       - name: Commit and Push Metadata Updates
+        id: commit_push
         run: |
           git config --global user.name "Nubenetes Bot"
           git config --global user.email "bot@nubenetes.com"
           git add data/inventory.yaml data/inventory.sql src/memory/
           if git diff --staged --quiet; then
             echo "No changes in inventory to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore: update inventory stars and licenses [skip ci]"
             # Retry rebase+push to survive concurrent bot pushes to master.
             for i in {1..5}; do
               if git pull origin master --rebase -X theirs && git push origin master; then
                 echo "Successfully rebased and pushed inventory metadata."
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
                 exit 0
               fi
               echo "Push attempt $i/5 rejected or conflicted — aborting rebase and retrying..."
@@ -77,6 +81,14 @@ jobs:
             done
             echo "::error::Inventory metadata push failed after 5 attempts."; exit 1
           fi
+
+      - name: Dispatch 03.2 V2 AI Curator on Inventory Updates
+        if: steps.commit_push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Inventory metadata updated — dispatching 03.2.agentic_v2_ai.yml..."
+          gh workflow run 03.2.agentic_v2_ai.yml --ref master
 
       - name: Persist Incremental Inventory to Cache
         if: always()

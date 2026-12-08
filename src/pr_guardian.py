@@ -1600,7 +1600,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             pr,
             f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review\n\n"
             f"- Target base branch is `{pr.base.ref}` instead of canonical `master`.\n"
-            f"- Leaving PR open for @inafev.",
+            f"- Leaving PR open for maintainer review.",
             dry_run=dry_run,
             head_sha=head_sha,
         )
@@ -1620,7 +1620,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             pr,
             "### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Merge Conflict Detected\n\n"
             "This Pull Request currently has merge conflicts against `master`. "
-            "Please rebase onto `master` (or wait for @inafev to review). Leaving PR open.",
+            "Please rebase onto `master` (or wait for maintainer review). Leaving PR open.",
             dry_run=dry_run,
             head_sha=head_sha,
         )
@@ -1633,7 +1633,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             pr,
             f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Stage 1 Markdown Linter Failed (`{linter_conclusion}`)\n\n"
             "Automated merge is paused because Stage 1 (`07.2. Markdown Linter`) did not pass cleanly. "
-            "Please inspect the check logs or wait for @inafev to review.",
+            "Please inspect the check logs or wait for maintainer review.",
             dry_run=dry_run,
             head_sha=head_sha,
         )
@@ -1667,9 +1667,13 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
     ]
     changed_paths = [f["filename"] for f in files_meta]
     has_docs = any(p.startswith("docs/") for p in changed_paths)
+    has_v2_source_data = any(
+        p in ("data/inventory.yaml", "data/special_assets.yaml", "data/pinned_videos.yaml")
+        for p in changed_paths
+    )
     has_v2_docs = any(p.startswith("v2-docs/") for p in changed_paths)
     has_site_cfg = any(p in ("mkdocs.yml", "v2-mkdocs.yml", "requirements.txt") for p in changed_paths)
-    result["v1_docs_only"] = bool(has_docs and not has_v2_docs)
+    result["v1_docs_only"] = bool((has_docs or has_v2_source_data) and not has_v2_docs)
     result["site_files_touched"] = bool(has_v2_docs or has_site_cfg)
 
     author_login = pr.user.login if pr.user else ""
@@ -1747,7 +1751,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             _upsert_pr_comment(
                 pr,
                 f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review\n\n"
-                f"{bullets}\n\nLeaving open for @inafev.",
+                f"{bullets}\n\nLeaving open for maintainer review.",
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
@@ -1790,7 +1794,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 pr,
                 "### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review\n\n"
                 "Internal bot PR reported SafetyGuard critical errors or touched protected code/workflow files. "
-                "Leaving open for @inafev.",
+                "Leaving open for maintainer review.",
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
@@ -1842,7 +1846,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 f"max **{MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_30D}** per 30 days, and max "
                 f"**{MAX_EXTERNAL_CREATED_PRS_PER_AUTHOR_24H}** opened PRs per 24 hours.\n\n"
                 f"*This Pull Request has been automatically closed (0 AI tokens consumed). If you believe an "
-                f"exception is warranted, please wait for the quota window to reset or tag @inafev.*",
+                f"exception is warranted, please wait for the quota window to reset.*",
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
@@ -1867,7 +1871,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             f"Thank you @{author_login} for contributing to **Nubenetes**! Automated approval & merge is "
             f"strictly limited to Pull Requests that **only add verified links inside existing V1 (`docs/*.md`) "
             f"sections** without altering page structure or existing entries.\n\n"
-            f"**Why this PR is waiting for @inafev's manual review:**\n{bullets}\n\n"
+            f"**Why this PR is waiting for manual review:**\n{bullets}\n\n"
             f"*No action is required if this structural change was intentional — your PR remains open for maintainer review.*",
             dry_run=dry_run,
             head_sha=head_sha,
@@ -1895,7 +1899,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 f"**{MAX_LINKS_PER_NON_EXEMPT_DOMAIN_PER_PR}** link per domain per PR, and max "
                 f"**{MAX_EXISTING_LINKS_PER_NON_EXEMPT_DOMAIN_IN_REPO}** curated links per domain across the "
                 f"entire repository (official OSS forges and Cloud Native/cloud vendor docs are exempt).\n\n"
-                f"*This Pull Request has been automatically closed (0 AI tokens consumed). Maintainer @inafev "
+                f"*This Pull Request has been automatically closed (0 AI tokens consumed). A repository maintainer "
                 f"may still reopen manually if an exception is warranted.*",
                 dry_run=dry_run,
                 head_sha=head_sha,
@@ -1958,7 +1962,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             f"Thank you @{author_login}! Your Pull Request passed **Gate 1 (V1 Structural Integrity)**, "
             f"but **Gate 2 (Live URL & MVQ Verification)** could not automatically verify every link:\n\n"
             f"{bullets}\n\n"
-            f"Please update the URL if there is a typo, or leave as-is for @inafev to inspect manually.",
+            f"Please update the URL if there is a typo, or leave as-is for manual maintainer inspection.",
             dry_run=dry_run,
             head_sha=head_sha,
         )
@@ -1976,7 +1980,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             f"Thank you @{author_login}! Your link(s) passed **Gate 1 (Structure)** and **Gate 2 (Live HTTP 200)**, "
             f"but **Gate 3 (Semantic Placement Audit)** flagged the following item(s) for human review:\n\n"
             f"{bullets}\n\n"
-            f"Leaving this Pull Request open for @inafev to review (or feel free to move the entry to the suggested category file).",
+            f"Leaving this Pull Request open for maintainer review (or feel free to move the entry to the suggested category file).",
             dry_run=dry_run,
             head_sha=head_sha,
         )
