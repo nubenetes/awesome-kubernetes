@@ -1051,4 +1051,67 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 
 *External Source &amp; Credit: **[Mapa de la IA (`https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** · Cross-linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
 """,
+    "project-management-methodology.md": """## Architectural Blueprint: Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
+
+!!! info "Beyond Ceremonial Scrum: How AI Coding Agents Reshape Software Delivery and IT Roles"
+    As highlighted in recent industry analyses by **[Javier Garzás](https://www.javiergarzas.com/)** ([YouTube `@javiergarzas`](https://www.youtube.com/@javiergarzas), LinkedIn `linkedin.com/in/jgarzas/`), traditional Scrum was designed in the 1990s for an era when writing code manually was slow and expensive. When autonomous coding agents can generate thousands of lines and tests in minutes, the engineering bottleneck shifts away from *typing code* toward **specification precision, verification throughput, and system stability** — giving rise to post-Scrum frameworks such as AWS **AI-DLC**, Anthropic's **AI-Native SDLC**, and **Spec-Driven Development (`SDD`)**.
+
+### Why Traditional Scrum Breaks with AI Agents (The Bottleneck Shift and DORA Paradox)
+
+1. **The Shift from Implementation Speed to the Ambiguity Tax**: Under classic Scrum, teams sliced work into two-week Sprints to coordinate slow manual coding. Today, generating code is cheap; ambiguity in business intent or acceptance criteria is what creates rework, runaway agent loops, and broken architectures.
+2. **Incompatible Cadence (2-Week Sprints vs. Hour-Long Bolts)**: Fitting autonomous agent runs that complete tasks in hours into rigid multi-week sprint ceremonies creates artificial queueing delays and process overhead rather than agility.
+3. **The DORA 2025/2026 Speed-Stability Paradox ([DORA](https://dora.dev/))**: Empirical [DORA research](https://dora.dev/) demonstrates that while AI adoption (`~90%`) boosts individual coding speed, raw output volume correlates with **lower delivery stability and PR review bottlenecks** unless organizations invest in automated CI/CD verification gates, strong internal developer platforms, and disciplined value-stream flow.
+4. **Apply `E2AD` Before Automating Anything**: As emphasized by [Javier Garzás](https://www.javiergarzas.com/), teams must filter every process step through **`E2AD` (Eliminate → Streamline → Automate → Delegate)** before handing it to AI agents — automating a broken ceremonial workflow only produces organizational waste at machine speed.
+
+### The 3-Layer Post-Scrum Architecture (Process, Practices and Tools)
+
+1. **Layer 1 — Process (Continuous Agentic Lifecycles)**:
+    - **[AWS AI-Driven Development Life Cycle (AI-DLC)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** ([open-source workflows](https://aws.amazon.com/blogs/devops/open-sourcing-adaptive-workflows-for-ai-driven-development-life-cycle-ai-dlc/), [`awslabs/aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)): Replaces 2-week sprints with ultra-short **Bolts** (hours to days) across **Inception (`Mob Elaboration` with AI interrogation)** → **Construction (`Mob Construction`)** → **Operations** under an *"AI proposes, human approves"* model.
+    - **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)**: Humans define architectural intent and constraints, AI drafts executable technical specifications, human reviewers validate them, and parallel agents implement inside bounded approval gates.
+2. **Layer 2 — Practices (Spec-Driven Development and Continuous Evals)**:
+    - **Spec-Driven Development (`SDD`)**: Precision Markdown specifications (`requirements`, `design`, constraints, and verifiable acceptance tests) overtake hand-written Jira tickets as the durable team asset — regenerating implementation code cleanly when specs evolve.
+    - **Avoiding the SDD Waterfall Trap**: Treat specifications as **lightweight, living change deltas** kept tight to real user feedback rather than reverting to 100-page Big Design Up Front (`BDUF`).
+    - **Eval-Gated Verification**: Classic manual QA and ad-hoc code review give way to deterministic contract suites, golden datasets, LLM-as-a-judge regression gates, and automated PR telemetry.
+3. **Layer 3 — Tools (`SDD` Frameworks and Agent Standards)**:
+    - **Specification Toolkits**: **[GitHub Spec Kit (`github/spec-kit`)](https://github.com/github/spec-kit)** (agent-agnostic `specify` CLI with project constitutions), **[AWS Kiro](https://kiro.dev/)** (`requirements.md` in EARS notation + `design.md` + `tasks.md`), and **[OpenSpec (`Fission-AI/OpenSpec`)](https://github.com/Fission-AI/OpenSpec)** (lightweight `propose -> apply -> archive` change deltas for brownfield repos).
+    - **Agent Interoperability**: Repository contracts via **[`AGENTS.md`](https://agents.md/)**, lazy-loaded `SKILL.md` runbooks, and standardized **[Model Context Protocol (`MCP`)](https://modelcontextprotocol.io/introduction)** connections into issue trackers, repositories, and observability backends.
+
+### IT Project Management and Engineering Role Transformation (Old vs. New)
+
+| Traditional Role (Pre-AI Scrum) | Emerging AI-Native Role | Work Shrinking / Automated | High-Leverage Human Ownership |
+| :--- | :--- | :--- | :--- |
+| **Scrum Master / Process Admin** | **AI Flow and Delivery Enabler** | Scheduling ceremonies, story-point tracking, process policing | Removing value-stream friction, psychological safety, pod alignment |
+| **Tactical Product Owner (Backlog Admin)** | **Spec Author and AI Product Strategist** | Formatting user stories, slicing trivial Jira subtasks | Problem framing, user discovery, ambiguous trade-offs, executable specs |
+| **Syntax-Focused Software Engineer** | **Agent Orchestrator and Spec Architect** | Boilerplate CRUD, repetitive unit tests, routine migrations | Domain boundaries, architecture, security review, PR verification |
+| **Manual / Scripted QA Tester** | **Eval and Quality Systems Engineer** | Repetitive UI click-testing and static happy-path checks | Golden datasets, LLM-as-a-judge rubrics, chaos and mutation gates |
+| **Traditional PMO / Project Coordinator** | **Value-Stream and AI Portfolio Lead** | Manual status spreadsheets, dependency Gantt handoffs | `E2AD` waste elimination, investment ROI, compliance and delivery risk |
+| **Ticket-Ops SysAdmin / DevOps** | **AI Platform and AgentOps SRE** | Manual ticket provisioning and static environment scripts | Internal developer platforms, agent sandboxes, `MCP` gateways, token FinOps |
+
+### Methodology Comparison Matrix (Scrum vs. AWS AI-DLC vs. Spec-Driven Development)
+
+| Dimension | Traditional Scrum (Pre-AI) | AWS AI-DLC ([Official Blog](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)) | Spec-Driven and Agentic SDLC ([Big Tech Pragmatism](https://blog.pragmaticengineer.com/project-management-at-big-tech)) |
+| :--- | :--- | :--- | :--- |
+| **Delivery Cadence** | Fixed 2–4 week Sprints | **Bolts** measured in hours or days | Continuous async PR flows with human gates |
+| **Primary Artifact** | Jira Epics and User Stories | Intent → Unit of Work + Context Docs | Versioned Markdown Specs, deltas, and `AGENTS.md` |
+| **Core Rituals** | Planning, Daily Standup, Review, Retro | **Mob Elaboration** and **Mob Construction** | Async RFCs, spec reviews, CI eval scorecards |
+| **Team Topology** | Cross-functional 8–12 person squads | Compact pods paired synchronously with AI | Lean 2–5 engineer pods orchestrating agent fleets |
+| **Primary Bottleneck** | Manual coding capacity | Human decision &amp; approval bandwidth | Intent clarity (`Ambiguity Tax`) &amp; PR verification |
+| **Success Metrics** | Velocity &amp; Sprint Burndown | Bolt cycle time &amp; autonomous vs. human ratio | **[DORA](https://dora.dev/)** stability, CFR, p95 latency &amp; eval pass rate |
+
+### Practical Adoption Guardrails (Avoiding Vibe Coding and AI Waterfall)
+
+1. **Filter via `E2AD` First**: Eliminate unnecessary handoffs and approvals before attaching autonomous agents to Jira boards or CI pipelines.
+2. **Start with Brownfield Deltas**: Use lightweight delta specifications ([OpenSpec](https://github.com/Fission-AI/OpenSpec) style) on existing repositories rather than heavy greenfield doc ceremonies.
+3. **Budget Review Bandwidth Explicitly**: Generating PRs is near-zero cost; treat senior architecture review, security scanning, and automated test/eval coverage as hard merge gates.
+4. **Standardize Context in Git (`AGENTS.md` + `MCP`)**: Keep project rules, architectural invariants, and tool interfaces versioned beside the code so every agent pod operates deterministically.
+5. **Measure Value-Stream Outcomes, Not Token or LOC Volume**: Track lead time, change failure rate, and user adoption rather than lines of AI-generated code ([DORA](https://dora.dev/) and [Thoughtworks Tech Radar](https://www.thoughtworks.com/radar)).
+
+<center markdown="1">
+
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes covering AWS AI-DLC, Spec-Driven Development, E2AD and DORA](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)
+
+</center>
+
+*Sources &amp; Cross-Linked Hubs: **[Javier Garzás (`javiergarzas.com`)](https://www.javiergarzas.com/)** ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)) · **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** · **[GitHub Spec Kit](https://github.com/github/spec-kit)** · **[AWS Kiro](https://kiro.dev/)** · **[DORA](https://dora.dev/)** · Cross-linked Hubs: [AI Engineering](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [Developer Portals](developerportals.md) · [DevOps](devops.md).*
+""",
 }

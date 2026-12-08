@@ -1121,6 +1121,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
+
+!!! info "Beyond Ceremonial Scrum: AWS AI-DLC, Spec-Driven Development, E2AD and DORA"
+    As highlighted by **[Javier Garzás](https://www.javiergarzas.com/)** ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), autonomous AI coding agents shift the software bottleneck from typing code to **specification precision (`SDD`), PR verification throughput, and platform stability ([DORA](https://dora.dev/))**. Teams are replacing rigid 2-week sprints and tactical ticket management with **AWS [AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/) (`Bolts` + `Mob Elaboration`)**, **[GitHub Spec Kit](https://github.com/github/spec-kit)** / **[Kiro](https://kiro.dev/)** / **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**, and compact AI-native pods. Expand below or read the complete role transition matrix and methodology comparison in [Project Management Methodology](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Post-Scrum · AWS AI-DLC &amp; Bolts · Spec-Driven Dev · E2AD · Role Shifts · DORA</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧭 Expand Post-Scrum Methodologies, AI-DLC Bolts &amp; IT Role Evolution Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **3-Layer Post-Scrum Stack (`Process · Practices · Tools`)**
+    - Replaces 2-week sprints with **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** `Bolts` &amp; `Mob Elaboration`, Anthropic **AI-Native SDLC**, and the **`E2AD`** filter; upgrades practices to **Spec-Driven Development** (`GitHub Spec Kit`, `AWS Kiro`, `OpenSpec`) without falling into AI waterfall.
+2. **IT Role Metamorphosis (`Old Ceremonial → AI-Native`)**
+    - `Scrum Master` → **AI Flow &amp; Delivery Enabler**; tactical `Product Owner` → **Spec Author &amp; AI Product Strategist**; `Syntax Dev` → **Agent Orchestrator &amp; Architect**; `Manual QA` → **Eval Systems Engineer**; `SysAdmin/PMO` → **AgentOps SRE &amp; Value-Stream Lead**.
+3. **The [DORA](https://dora.dev/) Speed-Stability Rule**
+    - AI amplifies system health: without strong internal platforms, automated evals, and strict PR gates, faster code generation lowers delivery stability instead of creating ROI.
+
+👉 [**Explore the full role transition table &amp; Scrum vs. AI-DLC vs. SDD matrix in Project Management Methodology →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)
+
+</details>
+
+  </div>
+</div>
+
 ## Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
 
 !!! info "Standardize, Govern and Automate Azure Infrastructure"

@@ -28,6 +28,14 @@
 
 ## Project Management Methodology
 
+<center markdown="1">
+
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)
+
+</center>
+
+> **Post-Scrum Methodologies &amp; AI-Agent Role Evolution (2025–2026)**: Grounded in analysis by [Javier Garzás](https://www.javiergarzas.com/) ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), [AWS AI-DLC (`Bolts` &amp; `Mob Elaboration`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/), **Spec-Driven Development (`SDD`)** ([GitHub Spec Kit](https://github.com/github/spec-kit), [AWS Kiro](https://kiro.dev/), [OpenSpec](https://github.com/Fission-AI/OpenSpec)), and [DORA research](https://dora.dev/). Because AI agents make code generation cheap, bottlenecks shift to **specification precision (`AGENTS.md`, executable specs), human approval gates, and platform stability** — shrinking ceremonial Scrum Admin roles in favor of **AI Flow Enablers, Spec Authors, Agent Orchestrators, Eval Engineers, and AgentOps SREs**.
+
 - [dzone: Project Management Methodology: A Beginner's Guide](https://dzone.com/articles/best-emerging-project-management-methodologies-in) Using a specific methodology can help a Project Manager steer a project in the right direction and work in a structured manner.
 - [dzone: A Complete Guide to the Project Management Lifecycle](https://dzone.com/articles/a-complete-guide-to-project-management-life-cycle) If you know about the product management lifecycle but aren't familiar with each of its phases, take a look at how they break down.
 - [dzone: Top 40 Project Management Terms and Concepts of 2019](https://dzone.com/articles/top-40-project-management-terms-and-concepts-of-20)
