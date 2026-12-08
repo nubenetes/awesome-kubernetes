@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrBW2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="banBW2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrBW2)"/>
+  <text x="42" y="44" fill="#99F6E4" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES TWO-AXIS INTEGRATION &amp; MESSAGING DECISION MATRIX</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="-0.4">TIBCO BWCE vs. Streaming Alternatives &amp; Cloud-Native Integration Peers</text>
+  <rect x="1126" y="38" width="430" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1341" y="65" text-anchor="middle" fill="#CCFBF1" font-size="11.4" font-weight="700" letter-spacing="0.7">BROKERS vs. EAI · CAMEL · TEMPORAL · MICROSERVICES</text>
+
+  <!-- Top Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banBW2)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="198" height="26" rx="6" fill="#0F172A"/>
+  <text x="147" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">TWO-AXIS EVALUATION</text>
+  <text x="262" y="145" fill="#1E293B" font-size="13.4" font-weight="700">Separate Axis A (Transport Brokers that move messages) from Axis B (Integration &amp; Orchestration Engines that mediate &amp; transform).</text>
+
+  <!-- SECTION 1: Axis A — BWCE vs. The Messaging & Streaming Alternatives -->
+  <rect x="36" y="176" width="1528" height="260" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 190 Q 36 176 50 176 L 1550 176 Q 1564 176 1564 190 L 1564 216 L 36 216 Z" fill="#0F172A"/>
+  <text x="58" y="201" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">AXIS A — TIBCO BWCE vs. THE KAFKA ALTERNATIVES (TRANSPORT BROKERS &amp; STREAMING ENGINES)</text>
+  <text x="1542" y="201" text-anchor="end" fill="#99F6E4" font-size="11.2" font-weight="700">COMPLEMENTARY OR REPLACEMENT?</text>
+
+  <!-- 5 Broker Cards across x=54..1544 (5*288 + 4*12.5 -> 5*288 + 4*12 = 1488: 54, 354, 654, 954, 1256 w=288) -->
+  <!-- Card A1: RabbitMQ / EMS -->
+  <rect x="54" y="228" width="288" height="194" rx="10" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5"/>
+  <rect x="54" y="228" width="288" height="32" rx="8" fill="#C2410C"/>
+  <text x="198" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">RabbitMQ 4.x / TIBCO EMS</text>
+  <text x="66" y="278" fill="#9A3412" font-size="10.5" font-weight="800">RELATION TO BWCE: TRANSPORT</text>
+  <text x="66" y="297" fill="#334155" font-size="10.8" font-weight="500">Brokers queue &amp; route tasks; they</text>
+  <text x="66" y="313" fill="#334155" font-size="10.8" font-weight="500">do not map SAP/SOAP/ISO-20022.</text>
+  <text x="66" y="336" fill="#0F172A" font-size="10.8" font-weight="700">When RabbitMQ Replaces BWCE:</text>
+  <text x="66" y="352" fill="#334155" font-size="10.5" font-weight="500">Pure JSON microservice job queues</text>
+  <text x="66" y="367" fill="#334155" font-size="10.5" font-weight="500">with zero EAI transformation.</text>
+  <rect x="66" y="384" width="264" height="26" rx="6" fill="#FFF7ED"/>
+  <text x="198" y="401" text-anchor="middle" fill="#9A3412" font-size="10" font-weight="800">Often Paired: BWCE over EMS/AMQP</text>
+
+  <!-- Card A2: Redpanda -->
+  <rect x="354" y="228" width="288" height="194" rx="10" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.5"/>
+  <rect x="354" y="228" width="288" height="32" rx="8" fill="#BE123C"/>
+  <text x="498" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Redpanda (Zero-JVM Log)</text>
+  <text x="366" y="278" fill="#9F1239" font-size="10.5" font-weight="800">RELATION TO BWCE: FAST LOG</text>
+  <text x="366" y="297" fill="#334155" font-size="10.8" font-weight="500">Drop-in C++ Kafka API for low p99</text>
+  <text x="366" y="313" fill="#334155" font-size="10.8" font-weight="500">latency; BW Kafka plug-in works.</text>
+  <text x="366" y="336" fill="#0F172A" font-size="10.8" font-weight="700">When Redpanda + Code Wins:</text>
+  <text x="366" y="352" fill="#334155" font-size="10.5" font-weight="500">Ultra-low-latency capital markets,</text>
+  <text x="366" y="367" fill="#334155" font-size="10.5" font-weight="500">fraud scoring &amp; telemetry pipelines.</text>
+  <rect x="366" y="384" width="264" height="26" rx="6" fill="#FFF1F2"/>
+  <text x="498" y="401" text-anchor="middle" fill="#9F1239" font-size="10" font-weight="800">Sub-ms p99 Stream vs. EAI Mediator</text>
+
+  <!-- Card A3: WarpStream / AutoMQ -->
+  <rect x="654" y="228" width="288" height="194" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <rect x="654" y="228" width="288" height="32" rx="8" fill="#1D4ED8"/>
+  <text x="798" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">WarpStream &amp; AutoMQ (S3)</text>
+  <text x="666" y="278" fill="#1E40AF" font-size="10.5" font-weight="800">RELATION TO BWCE: FINOPS LOG</text>
+  <text x="666" y="297" fill="#334155" font-size="10.8" font-weight="500">Diskless S3-native Kafka cutting</text>
+  <text x="666" y="313" fill="#334155" font-size="10.8" font-weight="500">cloud AZ bills at higher latency.</text>
+  <text x="666" y="336" fill="#0F172A" font-size="10.8" font-weight="700">Contrast with BWCE:</text>
+  <text x="666" y="352" fill="#334155" font-size="10.5" font-weight="500">Built for TB/day analytical logs,</text>
+  <text x="666" y="367" fill="#334155" font-size="10.5" font-weight="500">never sync request/reply APIs.</text>
+  <rect x="666" y="384" width="264" height="26" rx="6" fill="#EFF6FF"/>
+  <text x="798" y="401" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="800">Analytical Log FinOps vs. Sync API</text>
+
+  <!-- Card A4: NATS JetStream -->
+  <rect x="954" y="228" width="288" height="194" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <rect x="954" y="228" width="288" height="32" rx="8" fill="#0F766E"/>
+  <text x="1098" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">NATS JetStream (~20MB Go)</text>
+  <text x="966" y="278" fill="#0F766E" font-size="10.5" font-weight="800">RELATION TO BWCE: EDGE &amp; AI BUS</text>
+  <text x="966" y="297" fill="#334155" font-size="10.8" font-weight="500">Featherweight pub/sub, KV &amp; leaf</text>
+  <text x="966" y="313" fill="#334155" font-size="10.8" font-weight="500">nodes for Store/Edge &amp; AI agents.</text>
+  <text x="966" y="336" fill="#0F172A" font-size="10.8" font-weight="700">Retail / Omnichannel Split:</text>
+  <text x="966" y="352" fill="#334155" font-size="10.5" font-weight="500">NATS at 1,000 POS stores → HQ</text>
+  <text x="966" y="367" fill="#334155" font-size="10.5" font-weight="500">BWCE/Kafka bridges into SAP ERP.</text>
+  <rect x="966" y="384" width="264" height="26" rx="6" fill="#F0FDFA"/>
+  <text x="1098" y="401" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="800">Store Edge Mesh vs. HQ ERP Core</text>
+
+  <!-- Card A5: Apache Pulsar & Cloud Managed -->
+  <rect x="1254" y="228" width="290" height="194" rx="10" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.5"/>
+  <rect x="1254" y="228" width="290" height="32" rx="8" fill="#6D28D9"/>
+  <text x="1399" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Apache Pulsar &amp; Cloud PaaS</text>
+  <text x="1266" y="278" fill="#5B21B6" font-size="10.5" font-weight="800">RELATION TO BWCE: MULTI-TENANT</text>
+  <text x="1266" y="297" fill="#334155" font-size="10.8" font-weight="500">Pulsar, Confluent, MSK, Event Hubs</text>
+  <text x="1266" y="313" fill="#334155" font-size="10.8" font-weight="500">unify queuing + geo-replicated logs.</text>
+  <text x="1266" y="336" fill="#0F172A" font-size="10.8" font-weight="700">Enterprise Integration Note:</text>
+  <text x="1266" y="352" fill="#334155" font-size="10.5" font-weight="500">BWCE natively connects to Pulsar,</text>
+  <text x="1266" y="367" fill="#334155" font-size="10.5" font-weight="500">Kafka &amp; Cloud Brokers as client.</text>
+  <rect x="1266" y="384" width="266" height="26" rx="6" fill="#EDE9FE"/>
+  <text x="1399" y="401" text-anchor="middle" fill="#5B21B6" font-size="10" font-weight="800">Managed Event Mesh + EAI Client</text>
+
+  <!-- SECTION 2: Axis B — Direct Integration & Orchestration Peers -->
+  <rect x="36" y="450" width="1528" height="316" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 464 Q 36 450 50 450 L 1550 450 Q 1564 450 1564 464 L 1564 490 L 36 490 Z" fill="#0F172A"/>
+  <text x="58" y="475" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">AXIS B — DIRECT INTEGRATION &amp; ORCHESTRATION PEERS  (TRUE APPLES-TO-APPLES ALTERNATIVES TO BWCE)</text>
+  <text x="1542" y="475" text-anchor="end" fill="#FDE68A" font-size="11.2" font-weight="700">UNBIASED ARCHITECTURAL TRADEOFFS</text>
+
+  <!-- 4 Peer Cards: 54, 430, 806, 1182 (w=362, h=252) -->
+  <!-- Peer 1: TIBCO BWCE -->
+  <rect x="54" y="502" width="362" height="250" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.6"/>
+  <rect x="54" y="502" width="362" height="36" rx="8" fill="#0369A1"/>
+  <text x="235" y="525" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">TIBCO BWCE (6.12 LTS / 6.13)</text>
+  <text x="68" y="556" fill="#0369A1" font-size="10.8" font-weight="800">STRENGTHS</text>
+  <text x="68" y="573" fill="#334155" font-size="10.8" font-weight="500">• Visual EAI, XSLT/DataMapper, SLA support</text>
+  <text x="68" y="590" fill="#334155" font-size="10.8" font-weight="500">• Certified SAP, Mainframe, SWIFT, EDI, EMS</text>
+  <text x="68" y="607" fill="#334155" font-size="10.8" font-weight="500">• OpenShift GitOps + OTel + Platform MCP Hub</text>
+  <text x="68" y="632" fill="#9F1239" font-size="10.8" font-weight="800">LIMITATIONS</text>
+  <text x="68" y="649" fill="#334155" font-size="10.8" font-weight="500">• Commercial license &amp; heavier JVM footprint</text>
+  <text x="68" y="666" fill="#334155" font-size="10.8" font-weight="500">• XML process diffs less suited to AI codegen</text>
+  <rect x="66" y="712" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="235" y="730" text-anchor="middle" fill="#7DD3FC" font-size="10.3" font-weight="700">Best: Regulated Brownfield &amp; BW5/6 Estates</text>
+
+  <!-- Peer 2: Apache Camel / Camel Quarkus -->
+  <rect x="430" y="502" width="362" height="250" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.6"/>
+  <rect x="430" y="502" width="362" height="36" rx="8" fill="#B45309"/>
+  <text x="611" y="525" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">Apache Camel 4 / Camel Quarkus</text>
+  <text x="444" y="556" fill="#B45309" font-size="10.8" font-weight="800">STRENGTHS</text>
+  <text x="444" y="573" fill="#334155" font-size="10.8" font-weight="500">• 300+ OSS EIP connectors (Apache 2.0, €0)</text>
+  <text x="444" y="590" fill="#334155" font-size="10.8" font-weight="500">• Sub-second Quarkus startup &amp; tiny RAM</text>
+  <text x="444" y="607" fill="#334155" font-size="10.8" font-weight="500">• Pure Java/YAML DSL ideal for Git &amp; AI agents</text>
+  <text x="444" y="632" fill="#9F1239" font-size="10.8" font-weight="800">LIMITATIONS</text>
+  <text x="444" y="649" fill="#334155" font-size="10.8" font-weight="500">• Requires strong Java engineering teams</text>
+  <text x="444" y="666" fill="#334155" font-size="10.8" font-weight="500">• Fewer proprietary banking adapters OOTB</text>
+  <rect x="442" y="712" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="611" y="730" text-anchor="middle" fill="#FDE68A" font-size="10.3" font-weight="700">Best: OSS K8s/OpenShift EAI Modernization</text>
+
+  <!-- Peer 3: Temporal -->
+  <rect x="806" y="502" width="362" height="250" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.6"/>
+  <rect x="806" y="502" width="362" height="36" rx="8" fill="#4338CA"/>
+  <text x="987" y="525" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">Temporal (Durable Workflows)</text>
+  <text x="820" y="556" fill="#4338CA" font-size="10.8" font-weight="800">STRENGTHS</text>
+  <text x="820" y="573" fill="#334155" font-size="10.8" font-weight="500">• Crash-proof multi-day sagas &amp; retries</text>
+  <text x="820" y="590" fill="#334155" font-size="10.8" font-weight="500">• Code-first in Go, Java, TypeScript, Python</text>
+  <text x="820" y="607" fill="#334155" font-size="10.8" font-weight="500">• Gold standard for AI Agent &amp; HITL state</text>
+  <text x="820" y="632" fill="#9F1239" font-size="10.8" font-weight="800">LIMITATIONS</text>
+  <text x="820" y="649" fill="#334155" font-size="10.8" font-weight="500">• Zero built-in protocol/EDI/SAP adapters</text>
+  <text x="820" y="666" fill="#334155" font-size="10.8" font-weight="500">• Not an API gateway or schema mapper</text>
+  <rect x="818" y="712" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="987" y="730" text-anchor="middle" fill="#C7D2FE" font-size="10.3" font-weight="700">Best: Payment Sagas &amp; AI Agent Workflows</text>
+
+  <!-- Peer 4: Cloud iPaaS & Microservices -->
+  <rect x="1182" y="502" width="362" height="250" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.6"/>
+  <rect x="1182" y="502" width="362" height="36" rx="8" fill="#0F766E"/>
+  <text x="1363" y="525" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">Microservices / Cloud iPaaS</text>
+  <text x="1196" y="556" fill="#0F766E" font-size="10.8" font-weight="800">STRENGTHS</text>
+  <text x="1196" y="573" fill="#334155" font-size="10.8" font-weight="500">• Spring Boot/Quarkus/Go: full SDD + AI velocity</text>
+  <text x="1196" y="590" fill="#334155" font-size="10.8" font-weight="500">• MuleSoft / Logic Apps: managed SaaS B2B</text>
+  <text x="1196" y="607" fill="#334155" font-size="10.8" font-weight="500">• Domain-owned services (no central ESB queue)</text>
+  <text x="1196" y="632" fill="#9F1239" font-size="10.8" font-weight="800">LIMITATIONS</text>
+  <text x="1196" y="649" fill="#334155" font-size="10.8" font-weight="500">• Custom microservices rebuild EAI plumbing</text>
+  <text x="1196" y="666" fill="#334155" font-size="10.8" font-weight="500">• Cloud iPaaS adds per-execution cloud lock-in</text>
+  <rect x="1194" y="712" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="1363" y="730" text-anchor="middle" fill="#99F6E4" font-size="10.3" font-weight="700">Best: Digital Products &amp; SaaS Ecosystems</text>
+
+  <!-- SECTION 3: 4 Real-World Enterprise Scenarios -->
+  <rect x="36" y="780" width="1528" height="236" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 794 Q 36 780 50 780 L 1550 780 Q 1564 780 1564 794 L 1564 820 L 36 820 Z" fill="#0F172A"/>
+  <text x="800" y="805" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="800" letter-spacing="0.7">PRAGMATIC INDUSTRY RECOMMENDATIONS  (BANKING · INSURANCE · RETAIL · AI-NATIVE)</text>
+
+  <rect x="54" y="834" width="362" height="166" rx="9" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.3"/>
+  <text x="70" y="858" fill="#0369A1" font-size="12" font-weight="800">1. Tier-1 Bank / Insurer (BW5/6 Estate)</text>
+  <text x="70" y="880" fill="#1E293B" font-size="11" font-weight="600">Modernize to BW 6.12 LTS / 6.13 on OpenShift</text>
+  <text x="70" y="897" fill="#334155" font-size="10.8" font-weight="500">with Argo CD GitOps, OTel &amp; Backstage IDP;</text>
+  <text x="70" y="914" fill="#334155" font-size="10.8" font-weight="500">expose audited flows via MCP Hub &amp; stream</text>
+  <text x="70" y="931" fill="#334155" font-size="10.8" font-weight="500">core events to Kafka 4.x. Avoid big-bang rewrite.</text>
+  <rect x="70" y="962" width="330" height="24" rx="5" fill="#0369A1"/>
+  <text x="235" y="978" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">Pattern: BWCE (Core/MCP) + Kafka (Events)</text>
+
+  <rect x="430" y="834" width="362" height="166" rx="9" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3"/>
+  <text x="446" y="858" fill="#B45309" font-size="12" font-weight="800">2. Omnichannel Retail (POS + SAP ERP)</text>
+  <text x="446" y="880" fill="#1E293B" font-size="11" font-weight="600">Run NATS JetStream at store edge, Kafka 4.x</text>
+  <text x="446" y="897" fill="#334155" font-size="10.8" font-weight="500">for real-time inventory/e-commerce streams,</text>
+  <text x="446" y="914" fill="#334155" font-size="10.8" font-weight="500">and BWCE or Camel Quarkus for SAP IDoc,</text>
+  <text x="446" y="931" fill="#334155" font-size="10.8" font-weight="500">EDI 3PL logistics, and omnichannel order sync.</text>
+  <rect x="446" y="962" width="330" height="24" rx="5" fill="#B45309"/>
+  <text x="611" y="978" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">Pattern: NATS (Edge) + Kafka + BWCE/Camel</text>
+
+  <rect x="806" y="834" width="362" height="166" rx="9" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.3"/>
+  <text x="822" y="858" fill="#4338CA" font-size="12" font-weight="800">3. License-Exit / OSS K8s Consolidation</text>
+  <text x="822" y="880" fill="#1E293B" font-size="11" font-weight="600">Strangle high-cost ESB routes incrementally</text>
+  <text x="822" y="897" fill="#334155" font-size="10.8" font-weight="500">into Apache Camel Quarkus (EIP transformation),</text>
+  <text x="822" y="914" fill="#334155" font-size="10.8" font-weight="500">Temporal (sagas), and Kafka/RabbitMQ on K8s</text>
+  <text x="822" y="931" fill="#334155" font-size="10.8" font-weight="500">where Java engineering talent is strong.</text>
+  <rect x="822" y="962" width="330" height="24" rx="5" fill="#4338CA"/>
+  <text x="987" y="978" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">Pattern: Strangler Fig → Camel + Kafka/RMQ</text>
+
+  <rect x="1182" y="834" width="362" height="166" rx="9" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.3"/>
+  <text x="1198" y="858" fill="#0F766E" font-size="12" font-weight="800">4. Greenfield Cloud-Native &amp; AI Agents</text>
+  <text x="1198" y="880" fill="#1E293B" font-size="11" font-weight="600">Skip heavy EAI middleware; combine Temporal</text>
+  <text x="1198" y="897" fill="#334155" font-size="10.8" font-weight="500">/ LangGraph orchestration, MCP tool servers,</text>
+  <text x="1198" y="914" fill="#334155" font-size="10.8" font-weight="500">RabbitMQ/NATS for low-ops queues, or Kafka</text>
+  <text x="1198" y="931" fill="#334155" font-size="10.8" font-weight="500">/ Redpanda when replay &amp; live RAG are required.</text>
+  <rect x="1198" y="962" width="330" height="24" rx="5" fill="#0F766E"/>
+  <text x="1363" y="978" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">Pattern: Code-First Microservices + Temporal</text>
+
+  <!-- Footer -->
+  <text x="38" y="1044" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  VENDOR-NEUTRAL CLOUD NATIVE &amp; ENTERPRISE INTEGRATION PORTAL</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">Objective Evaluation Across TIBCO BWCE · Apache Kafka · RabbitMQ · Redpanda · WarpStream · NATS · Pulsar · Apache Camel · Temporal</text>
+</svg>

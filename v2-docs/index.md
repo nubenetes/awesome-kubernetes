@@ -1523,6 +1523,55 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives
+
+!!! info "Objective Two-Axis Guide for Banking, Insurance and Omnichannel Retail — Integration Engine (EAI) vs. Event Log"
+    **[TIBCO BusinessWorks Container Edition (`BWCE`)](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** and unified **[TIBCO BusinessWorks 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks)** now integrate natively with **Kubernetes** and **Red Hat OpenShift** via slimmer [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker) OCI images, **[OpenTelemetry](https://opentelemetry.io/docs/)** OTLP traces, **[TIBCO Platform](https://docs.tibco.com/products/tibco-platform)** Data Planes &amp; **MCP Hub**, or pure **[Argo CD](https://argo-cd.readthedocs.io/en/stable/) + [Backstage](https://backstage.io/docs/overview/what-is-backstage/) GitOps** ([`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)). Because **BWCE is an EAI/orchestration engine** while **[Kafka 4.x](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, **[Redpanda](https://docs.redpanda.com/current/home/)**, **[NATS](https://docs.nats.io/nats-concepts/jetstream)**, and **[Pulsar](https://pulsar.apache.org/docs/)** are **transport brokers**, evaluate BWCE across both **Transport vs. Mediation** and **Direct Integration Peers** (**[Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/)**, **[Temporal](https://docs.temporal.io/)**, **[Quarkus](https://quarkus.io/guides/)/[Spring](https://spring.io/projects/spring-integration)**, **[MuleSoft](https://docs.mulesoft.com/general/)**, **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)**). Expand below or read the complete vendor-neutral matrices in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🏦 Diagram 1: BWCE vs. Kafka ↗](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧭 Diagram 2: Two-Axis Alternatives Matrix ↗](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏦 Expand Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka, Brokers &amp; Cloud-Native Integration Peers (2 Companion Diagrams)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Modern TIBCO BWCE vs. Apache Kafka 4.x" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: TIBCO BWCE Two-Axis Alternatives Matrix" }
+
+</div>
+
+1. **Cloud-Native BWCE on Kubernetes &amp; OpenShift ([BW 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks), [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker), [TIBCO Platform](https://docs.tibco.com/products/tibco-platform))**
+    - Combines slimmer Java 17+ OCI images, native **[OpenTelemetry](https://opentelemetry.io/docs/)** (`bw.engine.opentelemetry.enable=true`), and `bw5ToCE` migration with either vendor Data Planes or pure OpenShift `4.20+` GitOps (**[`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)**, **[`jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce)**, **[`global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)**).
+2. **Objective Split: [TIBCO BWCE](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition) (EAI Mediator) vs. [Apache Kafka 4.x](https://kafka.apache.org/documentation/) (Event Log) — and Hybrid Synergy**
+    - Choose **BWCE** for SAP/Mainframe/SWIFT/EDI/SOAP mediation and protecting 500+ audited BW flows; choose **Kafka + code** for multi-TB replay, high-volume fan-out, and AI-coded microservices; **combine both** ([BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka)) so BWCE adapts legacy cores into clean Kafka streams.
+3. **Two-Axis Comparison vs. Brokers &amp; Direct EAI Peers ([Camel Quarkus](https://camel.apache.org/camel-quarkus/next/), [Temporal](https://docs.temporal.io/), [RabbitMQ](https://www.rabbitmq.com/docs), [NATS](https://docs.nats.io/nats-concepts/jetstream))**
+    - **Axis A (Brokers)**: RabbitMQ/[EMS](https://docs.tibco.com/products/tibco-enterprise-message-service), Redpanda, WarpStream, NATS, and Pulsar handle message transport underneath or beside EAI; **Axis B (True EAI/Workflow Peers)**: **Apache Camel Quarkus** leads OSS license-exit (`€0`, 300+ EIPs), **Temporal** leads code-first durable sagas, and **MuleSoft / Logic Apps** lead SaaS iPaaS.
+4. **Agentic AI &amp; [MCP](https://modelcontextprotocol.io/introduction) Positioning**
+    - Regulated enterprises expose audited BWCE banking/ERP flows as **governed MCP tools** (via TIBCO Platform MCP Hub or MCP gateways) for safe transactional actions, while **Kafka 4.x** streams live CDC into RAG vector indexes and async multi-agent backbones.
+
+👉 [**Explore the full vendor-neutral TIBCO BWCE vs. Kafka, Brokers &amp; Camel/Temporal matrices in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
