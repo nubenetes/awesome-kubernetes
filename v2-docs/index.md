@@ -1572,6 +1572,50 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
+
+!!! info "Not All AI Gateways Do the Same Job"
+    **API Gateway**, **LLM Gateway**, and **AI Proxy** may sound interchangeable, but each solves a distinct problem in a growing AI stack: managing application traffic, managing model providers, and inspecting/controlling individual AI requests.
+    Explore full API and GenAI gateway references in the [APIs Hub](api.md) or the [AI Agents and MCP Hub](ai-agents-mcp.md).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
+
+[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+  </div>
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">LLM Gateway · API Gateway · AI Proxy · AI Architecture</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+### The 3 Main Types of Gateways
+
+- ✅ **1. LLM Gateway — Managing Multiple AI Models** ([AI Infrastructure and Cloud](ai-eng-infra-cloud.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md)): Provides one unified interface between applications/agents and multiple foundation-model providers.
+    - **Core capabilities**: Routes requests to the right model, switches across OpenAI, Anthropic, Gemini, and open-weight endpoints, enforces virtual-key budgets and rate limits, handles retries and provider failover, and tracks token usage and team costs.
+    - **Popular tools**: `Portkey`, `Kong AI Gateway`, `OpenRouter`.
+- ✅ **2. API Gateway — Managing Application Traffic** ([APIs](api.md) · [Kubernetes Networking](kubernetes-networking.md)): Controls how web, mobile, and partner clients communicate with backend microservices at a single public entry point.
+    - **Core capabilities**: Authenticates and authorizes callers, applies client rate limits, routes traffic to microservices, enforces API access policies, and aggregates responses from multiple downstream services.
+    - **Popular tools**: `AWS API Gateway`, `Apigee`, `Azure API Management` (and Kubernetes `Gateway API` / `Envoy` implementations).
+- ✅ **3. AI Proxy — Controlling AI Requests** ([Production Evals and Observability](ai-eng-prod-evals.md) · [AI Agents and MCP](ai-agents-mcp.md)): Sits drop-in between an application and LLM APIs (often via a simple base-URL change) to inspect, protect, and monitor AI traffic.
+    - **Core capabilities**: Inspects incoming prompts and outgoing responses, masks sensitive PII before egress, caches eligible responses to cut latency and cost, forwards misses to model APIs, and logs traces, prompts, and latency.
+    - **Popular tools**: `Helicone`, `LiteLLM Proxy`, `Cloudflare AI Gateway`.
+
+### Key Difference and Architectural Takeaway
+
+- **API Gateway** manages access to **backend services**.
+- **LLM Gateway** manages access to **AI models**.
+- **AI Proxy** controls, caches, masks, and monitors **AI requests**.
+
+Capabilities often overlap—and some platforms cover more than one role—but scaling production AI requires more than wiring an LLM to an API: you need **traffic control, cost visibility, and multi-provider reliability**.
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
