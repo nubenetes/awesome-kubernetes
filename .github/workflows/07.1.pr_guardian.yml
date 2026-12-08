@@ -177,4 +177,4 @@ jobs:
           fi
 
           echo "Dispatching ${TARGET_WF} on master..."
-          gh workflow run "$TARGET_WF" --ref master
+          gh workflow run "$TARGET_WF" --repo "${{ github.repository }}" --ref master
