@@ -1486,17 +1486,26 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <span class="devops-stack-badge">Queue vs. Log · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
 
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+  <div class="devops-stack-actions" markdown="1">
 
+[⚖️ Diagram 1: Queue vs. Log ↗](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 Diagram 2: 6-Engine Matrix ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. RabbitMQ &amp; Modern Streaming Alternatives</summary>
+<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. RabbitMQ &amp; Modern Streaming Alternatives (2 Companion Diagrams)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Kafka vs. RabbitMQ — Distributed Log (History Book) vs. Smart Queue (To-Do List) by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Queue vs. Log)" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: 6-Archetype Streaming Alternatives Matrix" }
 
 </div>
 

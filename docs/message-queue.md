@@ -52,6 +52,14 @@
 
 ## Message Queue in Kubernetes. Event-driven Messaging. Real-Time Data Streaming
 
+<center markdown="1">
+
+[![Kafka vs. RabbitMQ — Distributed Log (History Book) vs. Smart Queue (To-Do List) by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
+
+</center>
+
+> **Kafka vs. RabbitMQ Mental Model (`Queue` vs. `Log`)**: **[RabbitMQ](https://www.rabbitmq.com/docs/queues) is a queue (a to-do list)**—a message goes to one worker, gets acknowledged (`ack`), and is gone (ideal for background jobs like emails or image resizing, once-per-worker tasks, exchange routing rules, and [per-message DLX retries](https://www.rabbitmq.com/docs/dlx)). **[Apache Kafka](https://kafka.apache.org/documentation/#log) is a distributed log (a history book)**—events are retained in order so multiple services read at their own pace and replay historical data at massive volume, at the cost of higher operational complexity (usually overkill for a plain job queue).
+
 - [Wikipedia: Message Broker](https://en.wikipedia.org/wiki/Message_broker)
 - [Wikipedia: Event-driven messaging](https://en.wikipedia.org/wiki/Event-driven_messaging)
 - [Wikipedia: Streaming Data](https://en.wikipedia.org/wiki/Streaming_data)

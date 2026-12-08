@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrKR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="banKR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <marker id="arrOrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C2410C"/>
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1040" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1008" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrKR)"/>
+  <text x="42" y="44" fill="#FDBA74" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES MESSAGING &amp; EVENT STREAMING MENTAL MODEL</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">Kafka vs. RabbitMQ — Distributed Log vs. Smart Queue</text>
+  <rect x="1126" y="38" width="430" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1341" y="65" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="700" letter-spacing="0.8">QUEUE (TO-DO LIST)  vs.  LOG (HISTORY BOOK)</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banKR)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="168" height="26" rx="6" fill="#0F172A"/>
+  <text x="132" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">CORE DISTINCTION</text>
+  <text x="232" y="145" fill="#1E293B" font-size="13.8" font-weight="700">Kafka and RabbitMQ both move messages — and that's where the similarity ends. Pick by message lifecycle &amp; replay semantics.</text>
+
+  <!-- ==================== LEFT PANEL: RABBITMQ (QUEUE) ==================== -->
+  <rect x="36" y="176" width="750" height="686" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+  <path d="M 36 190 Q 36 176 50 176 L 772 176 Q 786 176 786 190 L 786 226 L 36 226 Z" fill="#C2410C"/>
+  <text x="58" y="207" fill="#FFFFFF" font-size="17" font-weight="800">RabbitMQ is a Queue</text>
+  <rect x="576" y="188" width="192" height="26" rx="13" fill="#7C2D12"/>
+  <text x="672" y="205" text-anchor="middle" fill="#FFEDD5" font-size="11" font-weight="800" letter-spacing="0.6">A TO-DO LIST</text>
+
+  <!-- Left Visual Schematic -->
+  <rect x="56" y="240" width="710" height="132" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.3"/>
+  <text x="411" y="262" text-anchor="middle" fill="#9A3412" font-size="11.5" font-weight="800" letter-spacing="0.6">MESSAGE GOES TO ONE WORKER → WORKER CONFIRMS (ACK) → MESSAGE IS GONE</text>
+
+  <!-- Producer Icon -->
+  <rect x="86" y="282" width="64" height="52" rx="10" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.8"/>
+  <line x1="100" y1="298" x2="136" y2="298" stroke="#C2410C" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="100" y1="308" x2="136" y2="308" stroke="#C2410C" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="100" y1="318" x2="124" y2="318" stroke="#C2410C" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="118" y="352" text-anchor="middle" fill="#64748B" font-size="11" font-weight="700">Producer</text>
+  <line x1="152" y1="308" x2="196" y2="308" stroke="#C2410C" stroke-width="2.2" marker-end="url(#arrOrg)"/>
+
+  <!-- Queue Tube with 3 Envelopes -->
+  <rect x="204" y="280" width="218" height="56" rx="28" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.2"/>
+  <!-- Env 1 -->
+  <rect x="224" y="294" width="48" height="28" rx="4" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.6"/>
+  <polyline points="224,295 248,311 272,295" fill="none" stroke="#C2410C" stroke-width="1.6"/>
+  <!-- Env 2 -->
+  <rect x="289" y="294" width="48" height="28" rx="4" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.6"/>
+  <polyline points="289,295 313,311 337,295" fill="none" stroke="#C2410C" stroke-width="1.6"/>
+  <!-- Env 3 -->
+  <rect x="354" y="294" width="48" height="28" rx="4" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.6"/>
+  <polyline points="354,295 378,311 402,295" fill="none" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="313" y="354" text-anchor="middle" fill="#9A3412" font-size="11.5" font-weight="800">FIFO / Quorum Queue</text>
+
+  <line x1="424" y1="308" x2="472" y2="308" stroke="#C2410C" stroke-width="2.2" marker-end="url(#arrOrg)"/>
+
+  <!-- Worker Icon -->
+  <circle cx="514" cy="296" r="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <path d="M 492 332 Q 492 313 514 313 Q 536 313 536 332" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <circle cx="536" cy="288" r="10" fill="#16A34A"/>
+  <polyline points="531,288 535,292 542,284" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="514" y="352" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">Worker (ack)</text>
+
+  <line x1="550" y1="308" x2="604" y2="308" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrSlate)"/>
+
+  <!-- Gone Ghost Box -->
+  <rect x="614" y="286" width="84" height="44" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="656" y="313" text-anchor="middle" fill="#64748B" font-size="12" font-weight="800">GONE</text>
+  <text x="656" y="352" text-anchor="middle" fill="#64748B" font-size="11" font-weight="700">Deleted on ack</text>
+
+  <!-- Left Section Label -->
+  <text x="58" y="398" fill="#9A3412" font-size="12.5" font-weight="800" letter-spacing="0.8">REACH FOR RABBITMQ WHEN:</text>
+
+  <!-- Left Card 1 -->
+  <rect x="56" y="410" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.4"/>
+  <!-- Mini Visual: Job Fan-out -->
+  <rect x="76" y="446" width="54" height="44" rx="8" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="103" y="473" text-anchor="middle" fill="#C2410C" font-size="12" font-weight="800">JOBS</text>
+  <line x1="132" y1="468" x2="184" y2="438" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="132" y1="468" x2="184" y2="468" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="132" y1="468" x2="184" y2="498" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="198" cy="438" r="10" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+  <circle cx="198" cy="468" r="10" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+  <circle cx="198" cy="498" r="10" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+  <text x="198" y="442" text-anchor="middle" fill="#9A3412" font-size="9.5" font-weight="800">W1</text>
+  <text x="198" y="472" text-anchor="middle" fill="#9A3412" font-size="9.5" font-weight="800">W2</text>
+  <text x="198" y="502" text-anchor="middle" fill="#9A3412" font-size="9.5" font-weight="800">W3</text>
+  <text x="234" y="444" fill="#0F172A" font-size="15.5" font-weight="800">You have background jobs to hand out</text>
+  <text x="234" y="468" fill="#334155" font-size="12.8" font-weight="500">Dispatch async tasks like transactional emails, image resizing,</text>
+  <text x="234" y="488" fill="#334155" font-size="12.8" font-weight="500">PDF rendering, or webhook calls across elastic worker pools.</text>
+  <rect x="234" y="498" width="234" height="20" rx="10" fill="#FFEDD5"/>
+  <text x="351" y="512" text-anchor="middle" fill="#9A3412" font-size="10.2" font-weight="800">COMPETING WORKER QUEUES</text>
+
+  <!-- Left Card 2 -->
+  <rect x="56" y="542" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.4"/>
+  <rect x="76" y="582" width="44" height="36" rx="6" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="98" y="604" text-anchor="middle" fill="#C2410C" font-size="11" font-weight="800">1x</text>
+  <line x1="122" y1="600" x2="178" y2="600" stroke="#16A34A" stroke-width="2.2" marker-end="url(#arrOrg)"/>
+  <circle cx="198" cy="572" r="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="198" cy="600" r="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <polyline points="193,600 197,604 204,595" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="198" cy="628" r="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="234" y="576" fill="#0F172A" font-size="15.5" font-weight="800">Each job should run once, by one worker</text>
+  <text x="234" y="600" fill="#334155" font-size="12.8" font-weight="500">Broker tracks delivery state per message; once acknowledged,</text>
+  <text x="234" y="620" fill="#334155" font-size="12.8" font-weight="500">no duplicate consumer executes that task again (nack requeues).</text>
+  <rect x="234" y="630" width="234" height="20" rx="10" fill="#DCFCE7"/>
+  <text x="351" y="644" text-anchor="middle" fill="#166534" font-size="10.2" font-weight="800">PER-MESSAGE ACK / NACK</text>
+
+  <!-- Left Card 3 -->
+  <rect x="56" y="674" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.4"/>
+  <!-- Diamond Router -->
+  <rect x="76" y="716" width="34" height="30" rx="5" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.5"/>
+  <line x1="110" y1="731" x2="128" y2="731" stroke="#C2410C" stroke-width="1.8"/>
+  <polygon points="148,711 168,731 148,751 128,731" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.8"/>
+  <line x1="168" y1="731" x2="188" y2="710" stroke="#C2410C" stroke-width="1.6"/>
+  <line x1="168" y1="731" x2="188" y2="752" stroke="#C2410C" stroke-width="1.6"/>
+  <rect x="190" y="698" width="24" height="22" rx="4" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.4"/>
+  <rect x="190" y="742" width="24" height="22" rx="4" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.4"/>
+  <text x="202" y="756" text-anchor="middle" fill="#BE123C" font-size="8.5" font-weight="800">DLX</text>
+  <text x="234" y="708" fill="#0F172A" font-size="15.5" font-weight="800">You need routing rules or per-message retries</text>
+  <text x="234" y="732" fill="#334155" font-size="12.8" font-weight="500">Smart AMQP exchanges (direct, topic, headers), priority queues,</text>
+  <text x="234" y="752" fill="#334155" font-size="12.8" font-weight="500">per-message TTL, and Dead-Letter Exchanges (DLX) out of the box.</text>
+  <rect x="234" y="762" width="276" height="20" rx="10" fill="#FFEDD5"/>
+  <text x="372" y="776" text-anchor="middle" fill="#9A3412" font-size="10.2" font-weight="800">SMART BROKER · AMQP 1.0 / DLX</text>
+
+  <!-- Left Footer Strip: 4.x Nuance -->
+  <rect x="56" y="806" width="710" height="40" rx="8" fill="#7C2D12"/>
+  <text x="411" y="831" text-anchor="middle" fill="#FFEDD5" font-size="11.8" font-weight="700">RabbitMQ 4.x Convergence: Quorum Queues (Khepri Raft) + RabbitMQ Streams for non-destructive replay</text>
+
+  <!-- ==================== RIGHT PANEL: KAFKA (LOG) ==================== -->
+  <rect x="814" y="176" width="750" height="686" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+  <path d="M 814 190 Q 814 176 828 176 L 1550 176 Q 1564 176 1564 190 L 1564 226 L 814 226 Z" fill="#1D4ED8"/>
+  <text x="836" y="207" fill="#FFFFFF" font-size="17" font-weight="800">Apache Kafka is a Distributed Log</text>
+  <rect x="1354" y="188" width="192" height="26" rx="13" fill="#1E3A8A"/>
+  <text x="1450" y="205" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="800" letter-spacing="0.6">A HISTORY BOOK</text>
+
+  <!-- Right Visual Schematic -->
+  <rect x="834" y="240" width="710" height="132" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <text x="1189" y="262" text-anchor="middle" fill="#1E40AF" font-size="11.5" font-weight="800" letter-spacing="0.6">EVENTS WRITTEN IN ORDER &amp; RETAINED → EACH CONSUMER READS AT ITS OWN PACE</text>
+
+  <!-- Numbered Log Cells [1]..[7] + [..] -->
+  <rect x="866" y="276" width="52" height="36" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="892" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">1</text>
+  <rect x="922" y="276" width="52" height="36" rx="6" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="948" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">2</text>
+  <rect x="978" y="276" width="52" height="36" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1004" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">3</text>
+  <rect x="1034" y="276" width="52" height="36" rx="6" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1060" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">4</text>
+  <rect x="1090" y="276" width="52" height="36" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1116" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">5</text>
+  <rect x="1146" y="276" width="52" height="36" rx="6" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1172" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">6</text>
+  <rect x="1202" y="276" width="52" height="36" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1228" y="299" text-anchor="middle" fill="#1D4ED8" font-size="13" font-weight="800">7</text>
+  <rect x="1258" y="276" width="52" height="36" rx="6" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1284" y="299" text-anchor="middle" fill="#64748B" font-size="13" font-weight="800">…</text>
+
+  <!-- Producer Append Arrow -->
+  <line x1="1430" y1="294" x2="1318" y2="294" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrBlu)"/>
+  <rect x="1436" y="276" width="84" height="36" rx="8" fill="#1E3A8A"/>
+  <text x="1478" y="299" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">Append</text>
+
+  <!-- 3 Independent Consumer Offsets -->
+  <line x1="948" y1="336" x2="948" y2="316" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBlu)"/>
+  <rect x="896" y="338" width="104" height="24" rx="6" fill="#1E293B"/>
+  <text x="948" y="354" text-anchor="middle" fill="#93C5FD" font-size="10.2" font-weight="800">Svc A (off=2)</text>
+
+  <line x1="1060" y1="336" x2="1060" y2="316" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBlu)"/>
+  <rect x="1008" y="338" width="104" height="24" rx="6" fill="#1E293B"/>
+  <text x="1060" y="354" text-anchor="middle" fill="#93C5FD" font-size="10.2" font-weight="800">Svc B (off=4)</text>
+
+  <line x1="1172" y1="336" x2="1172" y2="316" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBlu)"/>
+  <rect x="1120" y="338" width="104" height="24" rx="6" fill="#1E293B"/>
+  <text x="1172" y="354" text-anchor="middle" fill="#93C5FD" font-size="10.2" font-weight="800">Svc C (off=6)</text>
+
+  <text x="1378" y="354" text-anchor="middle" fill="#1E40AF" font-size="11.2" font-weight="800">Own pace · Independent offsets</text>
+
+  <!-- Right Section Label -->
+  <text x="836" y="398" fill="#1E40AF" font-size="12.5" font-weight="800" letter-spacing="0.8">REACH FOR KAFKA WHEN:</text>
+
+  <!-- Right Card 1 -->
+  <rect x="834" y="410" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <rect x="854" y="450" width="46" height="36" rx="7" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="877" y="472" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">LOG</text>
+  <line x1="902" y1="468" x2="946" y2="438" stroke="#1D4ED8" stroke-width="1.7" marker-end="url(#arrBlu)"/>
+  <line x1="902" y1="468" x2="946" y2="468" stroke="#1D4ED8" stroke-width="1.7" marker-end="url(#arrBlu)"/>
+  <line x1="902" y1="468" x2="946" y2="498" stroke="#1D4ED8" stroke-width="1.7" marker-end="url(#arrBlu)"/>
+  <rect x="954" y="427" width="42" height="22" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+  <text x="975" y="442" text-anchor="middle" fill="#1E3A8A" font-size="9.5" font-weight="800">BI</text>
+  <rect x="954" y="457" width="42" height="22" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+  <text x="975" y="472" text-anchor="middle" fill="#1E3A8A" font-size="9.5" font-weight="800">RAG</text>
+  <rect x="954" y="487" width="42" height="22" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+  <text x="975" y="502" text-anchor="middle" fill="#1E3A8A" font-size="9.5" font-weight="800">Audit</text>
+  <text x="1018" y="444" fill="#0F172A" font-size="15.5" font-weight="800">Many services need the same events</text>
+  <text x="1018" y="468" fill="#334155" font-size="12.8" font-weight="500">Publish once; independent consumer groups (analytics, billing,</text>
+  <text x="1018" y="488" fill="#334155" font-size="12.8" font-weight="500">audit, live RAG indexes) read the same stream without interference.</text>
+  <rect x="1018" y="498" width="234" height="20" rx="10" fill="#DBEAFE"/>
+  <text x="1135" y="512" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="800">FAN-OUT CONSUMER GROUPS</text>
+
+  <!-- Right Card 2 -->
+  <rect x="834" y="542" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <!-- Replay Arc over 1..5 -->
+  <path d="M 982 590 Q 930 554 878 586" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrBlu)"/>
+  <rect x="854" y="594" width="26" height="26" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="867" y="611" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">1</text>
+  <rect x="884" y="594" width="26" height="26" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="897" y="611" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">2</text>
+  <rect x="914" y="594" width="26" height="26" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="927" y="611" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">3</text>
+  <rect x="944" y="594" width="26" height="26" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="957" y="611" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">4</text>
+  <rect x="974" y="594" width="26" height="26" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="987" y="611" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800">5</text>
+  <text x="1018" y="576" fill="#0F172A" font-size="15.5" font-weight="800">You want to replay last week's data</text>
+  <text x="1018" y="600" fill="#334155" font-size="12.8" font-weight="500">Rewind offsets to rebuild state after a bug, backfill a new service,</text>
+  <text x="1018" y="620" fill="#334155" font-size="12.8" font-weight="500">or replay months of history offloaded to S3/GCS/Blob Tiered Storage.</text>
+  <rect x="1018" y="630" width="234" height="20" rx="10" fill="#DBEAFE"/>
+  <text x="1135" y="644" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="800">IMMUTABLE REPLAY &amp; TIERING</text>
+
+  <!-- Right Card 3 -->
+  <rect x="834" y="674" width="710" height="118" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <rect x="854" y="704" width="144" height="22" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="926" y="719" text-anchor="middle" fill="#1D4ED8" font-size="10" font-weight="800">P0: 1 · 2 · 3 · 4 · 5</text>
+  <rect x="854" y="732" width="144" height="22" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="926" y="747" text-anchor="middle" fill="#1E3A8A" font-size="10" font-weight="800">P1: 1 · 2 · 3 · 4 · 5</text>
+  <text x="1018" y="708" fill="#0F172A" font-size="15.5" font-weight="800">The volume is huge and order matters</text>
+  <text x="1018" y="732" fill="#334155" font-size="12.8" font-weight="500">Sequential append-only I/O sustains millions of events/sec with</text>
+  <text x="1018" y="752" fill="#334155" font-size="12.8" font-weight="500">strict per-key partition ordering for CDC, Flink &amp; Lakehouse sinks.</text>
+  <rect x="1018" y="762" width="276" height="20" rx="10" fill="#DBEAFE"/>
+  <text x="1156" y="776" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="800">HIGH THROUGHPUT · PARTITION ORDER</text>
+
+  <!-- Right Footer Strip: 4.x Nuance -->
+  <rect x="834" y="806" width="710" height="40" rx="8" fill="#1E3A8A"/>
+  <text x="1189" y="831" text-anchor="middle" fill="#DBEAFE" font-size="11.8" font-weight="700">Kafka 4.x Convergence: KRaft (Zero ZooKeeper) + Tiered Storage + KIP-932 Share Groups (Queues)</text>
+
+  <!-- ==================== BOTTOM BAR 1: THE CATCH ==================== -->
+  <rect x="36" y="878" width="1528" height="46" rx="10" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.4"/>
+  <rect x="50" y="888" width="128" height="26" rx="6" fill="#BE123C"/>
+  <text x="114" y="905" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">THE CATCH</text>
+  <text x="194" y="906" fill="#881337" font-size="13.8" font-weight="700">Kafka is significantly more complex to operate and understand — for a plain background job queue, it is usually more than you need.</text>
+
+  <!-- ==================== BOTTOM BAR 2: THE TAKEAWAY ==================== -->
+  <rect x="36" y="936" width="1528" height="52" rx="10" fill="#0F172A"/>
+  <rect x="50" y="949" width="140" height="26" rx="6" fill="#334155"/>
+  <text x="120" y="966" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">THE TAKEAWAY</text>
+  <rect x="250" y="946" width="490" height="32" rx="8" fill="#7C2D12" stroke="#FB923C" stroke-width="1.2"/>
+  <text x="495" y="967" text-anchor="middle" fill="#FFEDD5" font-size="14.5" font-weight="800">A Queue is a TO-DO LIST  (RabbitMQ)</text>
+  <text x="800" y="967" text-anchor="middle" fill="#94A3B8" font-size="13" font-weight="800">vs.</text>
+  <rect x="860" y="946" width="490" height="32" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1105" y="967" text-anchor="middle" fill="#DBEAFE" font-size="14.5" font-weight="800">A Log is a HISTORY BOOK  (Kafka)</text>
+
+  <!-- Footer -->
+  <text x="38" y="1012" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE &amp; ENTERPRISE MESSAGING PORTAL</text>
+  <text x="1562" y="1012" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">RabbitMQ 4.x (Quorum Queues · DLX · Streams)  ·  Apache Kafka 4.x (KRaft · Tiered Storage · KIP-932)  ·  Inspired by @codingwithroby</text>
+</svg>

@@ -862,6 +862,12 @@ Both **[RabbitMQ](https://www.rabbitmq.com/docs)** and **[Apache Kafka](https://
 
 <center markdown="1">
 
+[![Kafka vs. RabbitMQ — Distributed Log (History Book) vs. Smart Queue (To-Do List) Mental Model by Nubenetes](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
+
+</center>
+
+<center markdown="1">
+
 [![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](/images/nubenetes_kafka_vs_alternatives_matrix.svg)](/images/nubenetes_kafka_vs_alternatives_matrix.svg)
 
 </center>
