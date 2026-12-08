@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 
@@ -58,8 +59,14 @@ jobs:
           git push origin "$BRANCH"
 
           TITLE="🚨 Critical Asset Health Audit: $(date -u +'%d %b %Y')"
-          gh pr create \
+          PR_URL=$(gh pr create \
             --base master \
             --head "$BRANCH" \
             --title "$TITLE" \
-            --body-file critical_audit_report.md
+            --body-file critical_audit_report.md)
+          echo "Opened PR: $PR_URL"
+          if [[ "$PR_URL" =~ /pull/([0-9]+)$ ]]; then
+            PR_NUM="${BASH_REMATCH[1]}"
+            echo "Dispatching 07.1 PR Guardian for critical asset audit PR #${PR_NUM}..."
+            gh workflow run 07.1.pr_guardian.yml --ref master -f pr_number="$PR_NUM"
+          fi

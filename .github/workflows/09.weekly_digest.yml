@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
   models: read
@@ -70,12 +71,14 @@ jobs:
           python -u -m src.v2_optimizer --digest-only
 
       - name: Commit and Push Weekly Digest
+        id: commit_push
         run: |
           git config --global user.name "Nubenetes Bot"
           git config --global user.email "bot@nubenetes.com"
           git add data/news_digest.json v2-docs/tech-digest.md v2-docs/industry-digest.md v2-docs/index.md v2-docs/feed.xml
           if git diff --staged --quiet; then
             echo "No digest changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "feat: weekly intelligence digest update [skip ci]"
             # Discard any unstaged or untracked changes so rebase cannot fail
@@ -85,6 +88,7 @@ jobs:
             for i in {1..5}; do
               if git pull origin master --rebase && git push origin master; then
                 pushed=1
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
                 break
               fi
               git rebase --abort 2>/dev/null || true
@@ -96,3 +100,11 @@ jobs:
               exit 1
             fi
           fi
+
+      - name: Dispatch 06.1 Final Portal Deploy on Digest Updates
+        if: steps.commit_push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Weekly digest pushed — dispatching 06.deploy_final.yml..."
+          gh workflow run 06.deploy_final.yml --ref master

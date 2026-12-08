@@ -11,6 +11,7 @@ on:
         default: false
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
   issues: write
@@ -92,7 +93,13 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}
         run: |
           # Since it's sequential, the script produces shard_result.json (default name for no shard)
-          python src/inventory_reducer.py
+          python -u src/inventory_reducer.py 2>&1 | tee reducer.log
+          PR_URL=$(grep "PULL_REQUEST_URL:" reducer.log | awk '{print $2}' || true)
+          if [[ "$PR_URL" =~ /pull/([0-9]+)$ ]]; then
+            PR_NUM="${BASH_REMATCH[1]}"
+            echo "Dispatching 07.1 PR Guardian for link-cleaner PR #${PR_NUM}..."
+            gh workflow run 07.1.pr_guardian.yml --ref master -f pr_number="$PR_NUM" || echo "Warning: could not dispatch 07.1"
+          fi
 
       - name: Open Triage Issue for High-Value Links
         env:
