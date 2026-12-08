@@ -1478,13 +1478,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives
 
-!!! info "Durable Log vs. Zero-JVM Redpanda vs. Diskless S3-Native vs. Lightweight Cloud Native Messaging"
-    Compare **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** against **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3-native engines (**[WarpStream](https://docs.warpstream.com/)** and **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
+!!! info "Queue (To-Do List) vs. Log (History Book) — Kafka vs. RabbitMQ, Redpanda, Diskless S3, NATS and Pulsar"
+    Start with the core mental model: **[RabbitMQ](https://www.rabbitmq.com/docs/queues) is a queue (a to-do list)**—a job goes to one worker, gets acknowledged, and is gone (ideal for emails, image resizing, routing rules, and [per-message retries](https://www.rabbitmq.com/docs/dlx)); **[Apache Kafka 4.x](https://kafka.apache.org/documentation/#log) is an ordered log (a history book)**—events stay retained so multiple services read at their own pace and replay past data (overkill for a simple background job queue). Beyond that split, compare **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3 engines (**[WarpStream](https://docs.warpstream.com/)**, **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">Kafka 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS JetStream · RabbitMQ 4.x · Pulsar</span>
+<span class="devops-stack-badge">Queue vs. Log · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
 
 [🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
@@ -1492,7 +1492,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. Modern Streaming &amp; Messaging Alternatives</summary>
+<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. RabbitMQ &amp; Modern Streaming Alternatives</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
@@ -1500,14 +1500,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 </div>
 
-1. **Kafka-Compatible Engines ([Kafka 4.x](https://kafka.apache.org/documentation/), [Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/) &amp; [AutoMQ](https://docs.automq.com/))**
-    - Pick **Kafka 4.x + Strimzi** for maximum connector ecosystem and Apache 2.0 governance, **Redpanda** for zero-JVM C++ tail latency, or **Diskless S3** agents (`WarpStream` / `AutoMQ`) to cut cloud cross-AZ replication bills.
-2. **Cloud Native Messaging &amp; Multi-Tenant Brokers ([NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [RabbitMQ 4.x](https://www.rabbitmq.com/docs), [Apache Pulsar](https://pulsar.apache.org/docs/))**
-    - Pick **NATS JetStream** for lightweight Go microservices, Edge/IoT, and fast AI agent buses; **RabbitMQ 4.x** ([Streams](https://www.rabbitmq.com/docs/streams)) for AMQP routing &amp; task queues; and **Pulsar** for decoupled BookKeeper multi-tenancy.
+1. **Core Mental Model: [RabbitMQ](https://www.rabbitmq.com/docs/queues) (Queue / To-Do List) vs. [Kafka](https://kafka.apache.org/documentation/#log) (Log / History Book)**
+    - Reach for **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** ([Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues), [DLX retries](https://www.rabbitmq.com/docs/dlx), [Streams](https://www.rabbitmq.com/docs/streams)) for background jobs (emails, image resizing), once-per-worker tasks, and smart AMQP routing; reach for **[Kafka 4.x](https://kafka.apache.org/documentation/)** for multi-service fan-out, week-old data replay, and ordered high-volume streams—don't pay Kafka's ops overhead for a plain job queue.
+2. **Kafka-Compatible &amp; Cloud Native Engines ([Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/), [AutoMQ](https://docs.automq.com/), [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [Pulsar](https://pulsar.apache.org/docs/))**
+    - Pick **Redpanda** for zero-JVM C++ tail latency, **Diskless S3** (`WarpStream`/`AutoMQ`) to cut cross-AZ replication bills, **NATS JetStream** for lightweight Go/Edge/AI buses, and **Pulsar** for decoupled BookKeeper multi-tenancy.
 3. **Cloud-Managed Streaming Tier ([Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
     - Managed serverless engines offload broker patching and cross-AZ operations when zero stateful Kubernetes overhead outweighs multi-cloud OSS portability.
 
-👉 [**Explore the full 6-archetype comparison matrix in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+👉 [**Explore the full RabbitMQ vs. Kafka mental model &amp; 6-archetype matrix in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
 
 </details>
 

@@ -68,14 +68,27 @@ description: "Top Message Queue resources for 2026, AI-ranked: **Debezium**, Apa
 | **[Redpanda](https://docs.redpanda.com/current/home/)** | Kafka protocol · C++ Seastar | Local NVMe Raft + Tiered Object Storage | Low p99 tail latency, trading, real-time ML | BSL license for enterprise governance features |
 | **[WarpStream](https://docs.warpstream.com/) / [AutoMQ](https://docs.automq.com/)** | Kafka protocol · Stateless agents | Direct S3/GCS/Blob (zero local disks) | High-volume logs/OTel cutting cloud AZ bills | Higher commit latency vs. local NVMe brokers |
 | **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** | NATS wire · Single Go binary | Embedded Raft file/memory + Leaf Nodes | Microservices, Edge/IoT, fast agent control bus | Not Kafka-API native or PB historical log store |
-| **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** | AMQP 1.0 / MQTT · Erlang + Khepri | Quorum Queues + append-only [Streams](https://www.rabbitmq.com/docs/streams) | Complex routing topologies, RPC & task queues | Lower multi-TB log replay throughput than Kafka |
-| **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Pulsar/Kafka-on-Pulsar · JVM | Stateless Brokers + BookKeeper ledgers | Strict multi-tenant isolation & geo-replication | Higher component count for self-managed K8s ops |
+| **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** | AMQP 1.0 / MQTT · Erlang + Khepri | [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues) + append-only [Streams](https://www.rabbitmq.com/docs/streams) | Complex routing topologies, RPC &amp; task queues | Lower multi-TB log replay throughput than Kafka |
+| **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Pulsar/Kafka-on-Pulsar · JVM | Stateless Brokers + BookKeeper ledgers | Strict multi-tenant isolation &amp; geo-replication | Higher component count for self-managed K8s ops |
+
+### Mental Model Spotlight: RabbitMQ (Queue) vs. Kafka (Log)
+
+Both **[RabbitMQ](https://www.rabbitmq.com/docs)** and **[Apache Kafka](https://kafka.apache.org/documentation/#intro_concepts_and_terms)** move messages, and that is largely where the similarity ends. Before evaluating advanced alternatives, anchor your architecture on the fundamental mental model: **a queue is a to-do list; a log is a history book**.
+
+| Decision Axis | [RabbitMQ](https://www.rabbitmq.com/docs/queues) — Queue ("A To-Do List") | [Apache Kafka](https://kafka.apache.org/documentation/#log) — Distributed Log ("A History Book") |
+| :--- | :--- | :--- |
+| **Core Semantics** | Message goes to a worker, the worker acknowledges (`ack`) it, and the message is removed from the queue | Events are appended in strict partition order and retained; every consumer reads at its own pace and tracks its own offset |
+| **Reach For It When** | **1.** You have background jobs to hand out (sending emails, image resizing, PDF generation).<br>**2.** Each job should be processed **once, by one worker**.<br>**3.** You need flexible exchange routing rules, per-message TTL, or [dead-letter retries (`DLX`)](https://www.rabbitmq.com/docs/dlx). | **1.** Multiple independent services need to read the **same event stream**.<br>**2.** You want to **replay last week's (or last month's) data** for backfills, audits, or new consumers.<br>**3.** Event volume is huge and **ordering guarantees** matter. |
+| **Operational Catch** | Lightweight to run for job queues, but classic queues are not designed for multi-terabyte historical replay | Significantly more complex to operate and understand — **for a simple background job queue, Kafka is usually more than you need** |
+| **Modern 4.x Convergence** | [RabbitMQ Streams](https://www.rabbitmq.com/docs/streams) adds append-only non-destructive replay for moderate fan-out workloads | [Kafka 4.x Share Groups (`KIP-932`)](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka) adds point-to-point worker queues on top of Kafka when you already run a Kafka cluster |
 
 <center markdown="1">
 
 [![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](/images/nubenetes_kafka_vs_alternatives_matrix.svg)](/images/nubenetes_kafka_vs_alternatives_matrix.svg)
 
 </center>
+
+*Official References &amp; Cross-Linked Hubs: **[RabbitMQ Queues](https://www.rabbitmq.com/docs/queues)** · **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)** · **[RabbitMQ Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues)** · **[RabbitMQ Streams](https://www.rabbitmq.com/docs/streams)** · **[Kafka Concepts &amp; Log](https://kafka.apache.org/documentation/#log)** · **[Kafka KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)** · [AI Agents and MCP](ai-agents-mcp.md) · [Data Engineering](data-engineering.md).*
 
 
 ## Apache Airflow
