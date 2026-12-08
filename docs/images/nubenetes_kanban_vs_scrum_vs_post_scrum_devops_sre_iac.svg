@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrKB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="banKB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FFF1F2"/>
+    </linearGradient>
+    <marker id="arrKB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrKBRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#BE123C"/>
+    </marker>
+    <marker id="arrKBLoop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrKB)"/>
+  <text x="42" y="44" fill="#99F6E4" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES CONTINUOUS FLOW &amp; AGENTIC OPERATIONS BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE &amp; IaC</text>
+  <rect x="1146" y="38" width="410" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="1351" y="65" text-anchor="middle" fill="#CCFBF1" font-size="11.8" font-weight="700" letter-spacing="0.8">KANBAN WIP · AI-DLC · SDD · GITOPS · SRE · IAC</text>
+
+  <!-- Top Banner: Little's Law -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banKB)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="196" height="26" rx="6" fill="#0F172A"/>
+  <text x="146" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">LITTLE'S LAW &amp; WIP</text>
+  <text x="260" y="145" fill="#1E293B" font-size="13.5" font-weight="700">Lead Time = WIP / Throughput — Capping WIP on Human Spec, PR &amp; .tfplan Review stops AI PR surges from breaking delivery stability</text>
+
+  <!-- SECTION 1: 4-Way Methodology Comparison -->
+  <rect x="36" y="176" width="1528" height="276" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 190 Q 36 176 50 176 L 1550 176 Q 1564 176 1564 190 L 1564 216 L 36 216 Z" fill="#0F172A"/>
+  <text x="58" y="201" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">1. FOUR-WAY METHODOLOGY COMPARISON  (WHY KANBAN SURVIVES AI WHERE RIGID SCRUM BREAKS)</text>
+  <text x="1542" y="201" text-anchor="end" fill="#99F6E4" font-size="11.2" font-weight="700">SCRUM vs. KANBAN vs. AI-DLC vs. HYBRID</text>
+
+  <!-- Card 1: Traditional Scrum -->
+  <rect x="54" y="228" width="362" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="228" width="362" height="44" rx="8" fill="#475569"/>
+  <text x="70" y="246" fill="#E2E8F0" font-size="9.8" font-weight="800" letter-spacing="0.9">PRE-AI TIMEBOXED</text>
+  <text x="70" y="264" fill="#FFFFFF" font-size="14.5" font-weight="800">Traditional Scrum</text>
+  <rect x="66" y="280" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="300" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F172A" font-weight="800">Cadence:</tspan> Fixed 2–4w Sprints &amp; rituals</text>
+  <rect x="66" y="318" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="338" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F172A" font-weight="800">Assumes:</tspan> Slow manual coding bottleneck</text>
+  <rect x="66" y="356" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="376" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F172A" font-weight="800">Ops / IaC:</tspan> Breaks on unplanned SRE alerts</text>
+  <rect x="66" y="396" width="338" height="30" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <text x="235" y="415" text-anchor="middle" fill="#9F1239" font-size="11" font-weight="800">Disrupted by hour-long AI agent PRs</text>
+
+  <!-- Card 2: Kanban -->
+  <rect x="430" y="228" width="362" height="210" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.6"/>
+  <rect x="430" y="228" width="362" height="44" rx="8" fill="#0F766E"/>
+  <text x="446" y="246" fill="#CCFBF1" font-size="9.8" font-weight="800" letter-spacing="0.9">PULL-BASED CONTINUOUS FLOW</text>
+  <text x="446" y="264" fill="#FFFFFF" font-size="14.5" font-weight="800">Kanban (Survives AI)</text>
+  <rect x="442" y="280" width="338" height="32" rx="6" fill="#F0FDFA" stroke="#CCFBF1" stroke-width="1"/>
+  <text x="452" y="300" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F766E" font-weight="800">Cadence:</tspan> Continuous pull; no sprint reset</text>
+  <rect x="442" y="318" width="338" height="32" rx="6" fill="#F0FDFA" stroke="#CCFBF1" stroke-width="1"/>
+  <text x="452" y="338" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F766E" font-weight="800">Control:</tspan> Explicit WIP limits &amp; Cycle Time</text>
+  <rect x="442" y="356" width="338" height="32" rx="6" fill="#F0FDFA" stroke="#CCFBF1" stroke-width="1"/>
+  <text x="452" y="376" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#0F766E" font-weight="800">Ops / IaC:</tspan> Natural fit for SRE &amp; platforms</text>
+  <rect x="442" y="396" width="338" height="30" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="611" y="415" text-anchor="middle" fill="#065F46" font-size="11" font-weight="800">Core flow backbone — needs SDD + Evals</text>
+
+  <!-- Card 3: AWS AI-DLC -->
+  <rect x="806" y="228" width="362" height="210" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.6"/>
+  <rect x="806" y="228" width="362" height="44" rx="8" fill="#4338CA"/>
+  <text x="822" y="246" fill="#E0E7FF" font-size="9.8" font-weight="800" letter-spacing="0.9">AI-NATIVE STRUCTURED WAVES</text>
+  <text x="822" y="264" fill="#FFFFFF" font-size="14.5" font-weight="800">AWS AI-DLC (Bolts)</text>
+  <rect x="818" y="280" width="338" height="32" rx="6" fill="#EEF2FF" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="828" y="300" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#4338CA" font-weight="800">Cadence:</tspan> Hours/days Bolts + Mobbing</text>
+  <rect x="818" y="318" width="338" height="32" rx="6" fill="#EEF2FF" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="828" y="338" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#4338CA" font-weight="800">Control:</tspan> AI proposes, human approves</text>
+  <rect x="818" y="356" width="338" height="32" rx="6" fill="#EEF2FF" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="828" y="376" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#4338CA" font-weight="800">Ops / IaC:</tspan> Fast multi-repo migration waves</text>
+  <rect x="818" y="396" width="338" height="30" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="987" y="415" text-anchor="middle" fill="#3730A3" font-size="11" font-weight="800">Structured synchronous AI collaboration</text>
+
+  <!-- Card 4: Post-Scrum Hybrid -->
+  <rect x="1182" y="228" width="362" height="210" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.8"/>
+  <rect x="1182" y="228" width="362" height="44" rx="8" fill="#B45309"/>
+  <text x="1198" y="246" fill="#FEF3C7" font-size="9.8" font-weight="800" letter-spacing="0.9">TARGET ENTERPRISE MODEL</text>
+  <text x="1198" y="264" fill="#FFFFFF" font-size="14.5" font-weight="800">Kanban + SDD + AgentOps</text>
+  <rect x="1194" y="280" width="338" height="32" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="1204" y="300" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#B45309" font-weight="800">Cadence:</tspan> Kanban flow + on-demand Bolts</text>
+  <rect x="1194" y="318" width="338" height="32" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="1204" y="338" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#B45309" font-weight="800">Control:</tspan> Strict WIP on Spec &amp; PR Review</text>
+  <rect x="1194" y="356" width="338" height="32" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="1204" y="376" fill="#334155" font-size="11.2" font-weight="600"><tspan fill="#B45309" font-weight="800">Ops / IaC:</tspan> GitOps + Evals + Policy Gates</text>
+  <rect x="1194" y="396" width="338" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1363" y="415" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800">Winning App + DevOps + SRE + IaC model</text>
+
+  <!-- SECTION 2: Agentic Kanban Flow Board -->
+  <rect x="36" y="466" width="1528" height="216" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 480 Q 36 466 50 466 L 1550 466 Q 1564 466 1564 480 L 1564 506 L 36 506 Z" fill="#0F172A"/>
+  <text x="58" y="491" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">2. AGENTIC KANBAN FLOW BOARD  —  WHERE WIP LIMITS MUST MOVE (STOP AI PR &amp; .TFPLAN QUEUE OVERFLOW)</text>
+  <text x="1542" y="491" text-anchor="end" fill="#FDA4AF" font-size="11.2" font-weight="700">BOTTLENECK MOVES FROM CODING → REVIEW</text>
+
+  <!-- Stage 1: Intent & Spec -->
+  <rect x="54" y="518" width="230" height="128" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="54" y="518" width="230" height="28" rx="8" fill="#0F766E"/>
+  <text x="169" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">1. INTENT &amp; SPEC</text>
+  <rect x="99" y="553" width="140" height="20" rx="10" fill="#CCFBF1"/>
+  <text x="169" y="567" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="800">WIP LIMIT: 3</text>
+  <text x="169" y="592" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">EARS / Markdown Specs</text>
+  <text x="169" y="611" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">IaC &amp; SLO Requirements</text>
+  <text x="169" y="630" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">E2AD Pre-AI Waste Filter</text>
+  <line x1="284" y1="582" x2="303" y2="582" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrKB)"/>
+
+  <!-- Stage 2: AI Execution -->
+  <rect x="306" y="518" width="230" height="128" rx="10" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.5"/>
+  <rect x="306" y="518" width="230" height="28" rx="8" fill="#4338CA"/>
+  <text x="421" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">2. AI AGENT EXECUTION</text>
+  <rect x="348" y="553" width="146" height="20" rx="10" fill="#E0E7FF"/>
+  <text x="421" y="567" text-anchor="middle" fill="#3730A3" font-size="10" font-weight="800">ELASTIC PARALLEL</text>
+  <text x="421" y="592" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">App Code &amp; Unit Tests</text>
+  <text x="421" y="611" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Terraform / OpenTofu HCL</text>
+  <text x="421" y="630" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">CI Pipelines &amp; Runbooks</text>
+  <line x1="536" y1="582" x2="555" y2="582" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrKB)"/>
+
+  <!-- Stage 3: Automated CI Gates -->
+  <rect x="558" y="518" width="230" height="128" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.5"/>
+  <rect x="558" y="518" width="230" height="28" rx="8" fill="#0369A1"/>
+  <text x="673" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">3. AUTOMATED CI GATES</text>
+  <rect x="603" y="553" width="140" height="20" rx="10" fill="#E0F2FE"/>
+  <text x="673" y="567" text-anchor="middle" fill="#0369A1" font-size="10" font-weight="800">0 HUMAN WAIT</text>
+  <text x="673" y="592" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">Tests &amp; Promptfoo Evals</text>
+  <text x="673" y="611" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">tfplan + Checkov / Trivy</text>
+  <text x="673" y="630" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">OPA &amp; Kyverno Policies</text>
+  <line x1="788" y1="582" x2="807" y2="582" stroke="#BE123C" stroke-width="2.5" marker-end="url(#arrKBRed)"/>
+
+  <!-- Stage 4: Human Review & Sign-Off (TRUE BOTTLENECK) -->
+  <rect x="810" y="518" width="230" height="128" rx="10" fill="#FFF1F2" stroke="#BE123C" stroke-width="2.4"/>
+  <rect x="810" y="518" width="230" height="28" rx="8" fill="#BE123C"/>
+  <text x="925" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">4. HUMAN REVIEW GATE</text>
+  <rect x="845" y="553" width="160" height="20" rx="10" fill="#BE123C"/>
+  <text x="925" y="567" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">STRICT WIP: 2–3 ★</text>
+  <text x="925" y="592" text-anchor="middle" fill="#9F1239" font-size="11" font-weight="800">TRUE BOTTLENECK</text>
+  <text x="925" y="611" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="600">Arch, Security &amp; .tfplan</text>
+  <text x="925" y="630" text-anchor="middle" fill="#881337" font-size="10.5" font-weight="600">Production Approval Gate</text>
+  <line x1="1040" y1="582" x2="1059" y2="582" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrKB)"/>
+
+  <!-- Stage 5: GitOps / Canary Deploy -->
+  <rect x="1062" y="518" width="230" height="128" rx="10" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+  <rect x="1062" y="518" width="230" height="28" rx="8" fill="#047857"/>
+  <text x="1177" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">5. GITOPS / CANARY</text>
+  <rect x="1107" y="553" width="140" height="20" rx="10" fill="#D1FAE5"/>
+  <text x="1177" y="567" text-anchor="middle" fill="#065F46" font-size="10" font-weight="800">AUTO-RECONCILE</text>
+  <text x="1177" y="592" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">Argo CD / Flux Sync</text>
+  <text x="1177" y="611" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Progressive Canary Rollout</text>
+  <text x="1177" y="630" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Passwordless OIDC Apply</text>
+  <line x1="1292" y1="582" x2="1311" y2="582" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrKB)"/>
+
+  <!-- Stage 6: Telemetry & Drift Loop -->
+  <rect x="1314" y="518" width="230" height="128" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="1314" y="518" width="230" height="28" rx="8" fill="#B45309"/>
+  <text x="1429" y="536" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">6. OPS &amp; DRIFT LOOP</text>
+  <rect x="1364" y="553" width="130" height="20" rx="10" fill="#FEF3C7"/>
+  <text x="1429" y="567" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">CLOSED LOOP</text>
+  <text x="1429" y="592" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">OTel GenAI &amp; DORA</text>
+  <text x="1429" y="611" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">SLO Error Budgets</text>
+  <text x="1429" y="630" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="500">Drift &amp; Token FinOps</text>
+
+  <!-- Continuous Feedback Loop Path -->
+  <path d="M 1429 646 L 1429 666 L 169 666 L 169 650" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrKBLoop)"/>
+  <rect x="520" y="655" width="560" height="21" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="800" y="669" text-anchor="middle" fill="#92400E" font-size="10.5" font-weight="800">Telemetry, Error-Budget Burn &amp; IaC Drift trigger next Intent / Spec (Zero Sprint Waiting)</text>
+
+  <!-- SECTION 3: Cross-Discipline Operating Playbook -->
+  <rect x="36" y="696" width="1528" height="320" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 710 Q 36 696 50 696 L 1550 696 Q 1564 696 1564 710 L 1564 736 L 36 736 Z" fill="#0F172A"/>
+  <text x="58" y="721" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="0.7">3. CROSS-DISCIPLINE OPERATING PLAYBOOK  (SOFTWARE ENGINEERING · DEVOPS · SRE · IAC)</text>
+  <text x="1542" y="721" text-anchor="end" fill="#99F6E4" font-size="11.2" font-weight="700">KANBAN + POST-SCRUM BEYOND APP CODE</text>
+
+  <!-- Discipline 1: Software Engineering -->
+  <rect x="54" y="748" width="362" height="252" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="54" y="748" width="362" height="36" rx="8" fill="#4338CA"/>
+  <text x="235" y="771" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800" letter-spacing="0.5">SOFTWARE ENGINEERING</text>
+  <text x="68" y="803" fill="#4338CA" font-size="10.8" font-weight="800">WHY KANBAN + POST-SCRUM WINS</text>
+  <text x="68" y="820" fill="#334155" font-size="11" font-weight="500">Replaces 2-week sprints with Spec-First deltas</text>
+  <text x="68" y="836" fill="#334155" font-size="11" font-weight="500">&amp; strict PR Review WIP caps on agent PRs.</text>
+  <rect x="66" y="848" width="338" height="32" rx="6" fill="#EEF2FF"/>
+  <text x="76" y="868" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#4338CA" font-weight="800">Artifact:</tspan> EARS / SDD Specs, AGENTS.md</text>
+  <rect x="66" y="886" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="906" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">CI Gate:</tspan> Contract Tests + Promptfoo / Ragas</text>
+  <rect x="66" y="924" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="944" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">Metrics:</tspan> Cycle Time, Eval Pass Rate, CFR</text>
+  <rect x="66" y="962" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="235" y="980" text-anchor="middle" fill="#C7D2FE" font-size="10.4" font-weight="700">Spec Kit · AWS Kiro · OpenSpec · Claude Code</text>
+
+  <!-- Discipline 2: DevOps & CI/CD -->
+  <rect x="430" y="748" width="362" height="252" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <rect x="430" y="748" width="362" height="36" rx="8" fill="#0F766E"/>
+  <text x="611" y="771" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800" letter-spacing="0.5">DEVOPS &amp; CI/CD</text>
+  <text x="444" y="803" fill="#0F766E" font-size="10.8" font-weight="800">WHY KANBAN + POST-SCRUM WINS</text>
+  <text x="444" y="820" fill="#334155" font-size="11" font-weight="500">Aligns directly with continuous delivery flow;</text>
+  <text x="444" y="836" fill="#334155" font-size="11" font-weight="500">eliminates release handoff queues via GitOps.</text>
+  <rect x="442" y="848" width="338" height="32" rx="6" fill="#F0FDFA"/>
+  <text x="452" y="868" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F766E" font-weight="800">Artifact:</tspan> Declarative CI, Helm / Kustomize</text>
+  <rect x="442" y="886" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="452" y="906" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">CI Gate:</tspan> Cosign + SLSA L3 + Canary Checks</text>
+  <rect x="442" y="924" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="452" y="944" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">Metrics:</tspan> DORA Lead Time, Deploy Freq, MTTR</text>
+  <rect x="442" y="962" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="611" y="980" text-anchor="middle" fill="#99F6E4" font-size="10.4" font-weight="700">GitHub Actions · Argo CD · Flux · OpenGitOps</text>
+
+  <!-- Discipline 3: SRE & Production Ops -->
+  <rect x="806" y="748" width="362" height="252" rx="10" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.5"/>
+  <rect x="806" y="748" width="362" height="36" rx="8" fill="#BE123C"/>
+  <text x="987" y="771" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800" letter-spacing="0.5">SRE &amp; PRODUCTION OPS</text>
+  <text x="820" y="803" fill="#BE123C" font-size="10.8" font-weight="800">WHY KANBAN + POST-SCRUM WINS</text>
+  <text x="820" y="820" fill="#334155" font-size="11" font-weight="500">Unplanned outages never fit 2-week sprints;</text>
+  <text x="820" y="836" fill="#334155" font-size="11" font-weight="500">Kanban + E2AD turns reactive toil into automation.</text>
+  <rect x="818" y="848" width="338" height="32" rx="6" fill="#FFF1F2"/>
+  <text x="828" y="868" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#BE123C" font-weight="800">Artifact:</tspan> SLOs, Error Budgets, MCP Runbooks</text>
+  <rect x="818" y="886" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="828" y="906" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">Gate:</tspan> Read-Only AI Triage → Human Remediate</text>
+  <rect x="818" y="924" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="828" y="944" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">Metrics:</tspan> Error Budget Burn, Toil %, MTTA/MTTR</text>
+  <rect x="818" y="962" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="987" y="980" text-anchor="middle" fill="#FDA4AF" font-size="10.4" font-weight="700">Google SRE · OTel · Prometheus · MCP Agents</text>
+
+  <!-- Discipline 4: IaC & Platform Engineering -->
+  <rect x="1182" y="748" width="362" height="252" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+  <rect x="1182" y="748" width="362" height="36" rx="8" fill="#B45309"/>
+  <text x="1363" y="771" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800" letter-spacing="0.5">IAC &amp; PLATFORM ENGINEERING</text>
+  <text x="1196" y="803" fill="#B45309" font-size="10.8" font-weight="800">WHY KANBAN + POST-SCRUM WINS</text>
+  <text x="1196" y="820" fill="#334155" font-size="11" font-weight="500">Cloud drift &amp; tenant onboarding flow daily;</text>
+  <text x="1196" y="836" fill="#334155" font-size="11" font-weight="500">WIP-capped .tfplan gates prevent blast radius.</text>
+  <rect x="1194" y="848" width="338" height="32" rx="6" fill="#FFFBEB"/>
+  <text x="1204" y="868" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#B45309" font-weight="800">Artifact:</tspan> Pinned AVM, HCL / Crossplane XRDs</text>
+  <rect x="1194" y="886" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1204" y="906" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">CI Gate:</tspan> tfplan + Checkov / Trivy / OPA</text>
+  <rect x="1194" y="924" width="338" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1204" y="944" fill="#1E293B" font-size="10.8" font-weight="600"><tspan fill="#0F172A" font-weight="800">Metrics:</tspan> Drift MTTR, Policy Pass %, FinOps</text>
+  <rect x="1194" y="962" width="338" height="28" rx="6" fill="#0F172A"/>
+  <text x="1363" y="980" text-anchor="middle" fill="#FDE68A" font-size="10.4" font-weight="700">Terraform · OpenTofu · Crossplane · Backstage</text>
+
+  <!-- Footer -->
+  <text x="38" y="1044" fill="#64748B" font-size="11.5" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE &amp; ENTERPRISE ENGINEERING PORTAL</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="600">Grounded in The Kanban Guide · ProKanban · Google SRE · OpenGitOps · DORA 2025 · AWS AI-DLC · Martin Fowler SDD · Javier Garzás</text>
+</svg>

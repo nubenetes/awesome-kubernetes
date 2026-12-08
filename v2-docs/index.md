@@ -1123,36 +1123,47 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
 
-!!! info "Beyond Ceremonial Scrum: AWS AI-DLC, Spec-Driven Development, E2AD and DORA"
-    As highlighted by **[Javier Garzás](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia)** ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), autonomous AI coding agents shift the software bottleneck from typing code to **[Spec-Driven Development (`SDD`)](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)**, **[Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)**, PR verification throughput, and platform stability (**[DORA 2025](https://dora.dev/research/2025/)**). Teams are replacing rigid 2-week **[Scrum](https://scrumguides.org/scrum-guide.html)** sprints with **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** (`Bolts` + `Mob Elaboration`), **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)**, **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[AWS Kiro](https://kiro.dev/)**, **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**, and **[Tessl](https://tessl.io/)**. Expand below or read the complete role transition matrix, methodology comparison, and curated reference library in [Project Management Methodology](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams).
+!!! info "Beyond Ceremonial Scrum: Kanban Flow, AWS AI-DLC, Spec-Driven Development, DevOps/SRE/IaC and DORA"
+    As highlighted by **[Javier Garzás](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia)** ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), autonomous AI coding agents shift the delivery bottleneck from typing code to **[Spec-Driven Development (`SDD`)](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)**, **[Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)**, WIP-capped PR/`.tfplan` verification, and platform stability (**[DORA 2025](https://dora.dev/research/2025/)**). Across **Software Engineering, DevOps, SRE, and IaC**, teams are pairing **[Kanban continuous flow &amp; WIP limits](https://kanbanguides.org/english/)** (which survive AI where fixed 2-week **[Scrum](https://scrumguides.org/scrum-guide.html)** sprints break) with **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)**, **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)**, **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[AWS Kiro](https://kiro.dev/)**, **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**, and **[OpenGitOps](https://opengitops.dev/)**. Expand below or read the complete 4-way comparison, cross-discipline DevOps/SRE/IaC playbook, and curated reference library in [Project Management Methodology](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">Post-Scrum · AWS AI-DLC &amp; Bolts · Spec-Driven Dev · E2AD · Role Shifts · DORA</span>
+<span class="devops-stack-badge">Kanban WIP · Post-Scrum · AI-DLC · SDD · Software / DevOps / SRE / IaC · DORA</span>
 
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+  <div class="devops-stack-actions" markdown="1">
 
+[🔍 Diagram 1: Roles &amp; Stack ↗](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🌊 Diagram 2: Kanban + DevOps/SRE/IaC ↗](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Post-Scrum Methodologies, AI-DLC Bolts &amp; IT Role Evolution Blueprint</summary>
+<summary class="devops-stack-summary">🧭 Expand Post-Scrum, Kanban vs. Scrum &amp; DevOps / SRE / IaC Blueprint (2 Companion Diagrams)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Post-Scrum & Roles" }
 
 </div>
 
-1. **3-Layer Post-Scrum Stack (`Process · Practices · Tools`)**
-    - Replaces 2-week sprints with **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** ([`aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)), **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)** ([Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview)), and **[`E2AD`](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia)**; upgrades practices to **[Spec-Driven Development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** ([Thoughtworks Radar](https://www.thoughtworks.com/radar/techniques/spec-driven-development), **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[AWS Kiro](https://kiro.dev/)** + **[EARS](https://alistairmavin.com/ears/)**, **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**) standardized on **[`AGENTS.md`](https://agents.md/)**, **[`SKILL.md`](https://agentskills.io/)**, and **[MCP](https://modelcontextprotocol.io/introduction)**.
-2. **IT Role Metamorphosis (`Old Ceremonial → AI-Native`)**
-    - [`Scrum Master`](https://scrumguides.org/scrum-guide.html) → **AI Flow &amp; Delivery Enabler** ([Team Topologies](https://teamtopologies.com/key-concepts)); tactical `Product Owner` → **Spec Author &amp; AI Product Strategist**; `Syntax Dev` → **Agent Orchestrator &amp; Context Architect** ([Context Engineering](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)); `Manual QA` → **Eval Systems Engineer** ([Promptfoo](https://www.promptfoo.dev/docs/intro/), [DeepEval](https://docs.confident-ai.com/), [Ragas](https://docs.ragas.io/en/stable/)); `SysAdmin/PMO` → **AgentOps SRE &amp; Value-Stream Lead** ([Backstage](https://backstage.io/docs/overview/what-is-backstage/), [OpenCost](https://www.opencost.io/docs/), [FinOps](https://www.finops.org/framework/)).
-3. **The [DORA 2025](https://dora.dev/research/2025/) Speed-Stability Rule**
-    - AI amplifies system health: without **[disciplined spec &amp; review workflows](https://simonwillison.net/2025/Mar/19/vibe-coding/)**, strong internal platforms, and continuous **[Langfuse](https://langfuse.com/docs)** / **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** observability, faster code generation lowers delivery stability instead of creating ROI.
+<div class="devops-stack-visual" markdown="1">
 
-👉 [**Explore the full role transition table, Scrum vs. AI-DLC vs. SDD matrix &amp; 35+ verified references in Project Management Methodology →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)
+[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: Kanban vs. Scrum vs. Post-Scrum across Software, DevOps, SRE & IaC" }
+
+</div>
+
+1. **Why [Kanban](https://kanbanguides.org/english/) Survives AI Where [Scrum](https://scrumguides.org/scrum-guide.html) Breaks ([ProKanban](https://prokanban.org/), [Kanban vs. Scrum](https://www.atlassian.com/agile/kanban/kanban-vs-scrum))**
+    - Pull-based continuous flow fits hour-long agent PRs and unplanned SRE/IaC interrupts; moving strict **WIP limits (`2–3`)** onto `Spec Approval` and `Human PR / .tfplan Review` applies Little's Law (`Lead Time = WIP / Throughput`) to stop AI review-queue collapse.
+2. **3-Layer Post-Scrum Stack (`Process · Practices · Tools`)**
+    - Combines **[Kanban](https://kanbanguides.org/english/)** + **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** ([`aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)), **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)** ([Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview)), and **[`E2AD`](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia)** with **[Spec-Driven Development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** ([Thoughtworks Radar](https://www.thoughtworks.com/radar/techniques/spec-driven-development), **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[AWS Kiro](https://kiro.dev/)** + **[EARS](https://alistairmavin.com/ears/)**, **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**), **[`AGENTS.md`](https://agents.md/)**, **[`SKILL.md`](https://agentskills.io/)**, and **[MCP](https://modelcontextprotocol.io/introduction)**.
+3. **Cross-Discipline Playbook (`Software · DevOps · SRE · IaC`)**
+    - **Software**: SDD deltas + [Promptfoo](https://www.promptfoo.dev/docs/intro/)/[DeepEval](https://docs.confident-ai.com/)/[Ragas](https://docs.ragas.io/en/stable/); **DevOps**: [OpenGitOps](https://opengitops.dev/) ([Argo CD](https://argo-cd.readthedocs.io/en/stable/)/[Flux](https://fluxcd.io/flux/)); **SRE**: [Google SRE](https://sre.google/sre-book/table-of-contents/) [toil elimination](https://sre.google/sre-book/eliminating-toil/) + [Error Budgets](https://sre.google/workbook/error-budget-policy/) + MCP read-only triage; **IaC**: [Terraform](https://developer.hashicorp.com/terraform/docs)/[OpenTofu](https://opentofu.org/docs/)/[Crossplane](https://docs.crossplane.io/latest/) + [Checkov](https://www.checkov.io/)/[Trivy](https://trivy.dev/)/[OPA](https://www.openpolicyagent.org/docs/latest/)/[Kyverno](https://kyverno.io/docs/introduction/) + WIP-capped `.tfplan` sign-off.
+4. **IT Role Metamorphosis &amp; [DORA 2025](https://dora.dev/research/2025/) Stability Rule**
+    - [`Scrum Master`](https://scrumguides.org/scrum-guide.html) → **AI Flow Enabler** ([Team Topologies](https://teamtopologies.com/key-concepts)); `PO` → **Spec Author**; `Dev` → **Agent Orchestrator** ([Context Engineering](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)); `QA` → **Eval Systems Engineer**; `SysAdmin/PMO` → **AgentOps SRE** ([Backstage](https://backstage.io/docs/overview/what-is-backstage/), [OpenCost](https://www.opencost.io/docs/), [FinOps](https://www.finops.org/framework/), [Langfuse](https://langfuse.com/docs), [OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)).
+
+👉 [**Explore the full 4-way Scrum vs. Kanban vs. AI-DLC vs. Post-Scrum matrix &amp; DevOps/SRE/IaC playbook →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)
 
 </details>
 
