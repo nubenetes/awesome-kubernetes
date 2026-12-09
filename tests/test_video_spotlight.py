@@ -330,6 +330,12 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertEqual(non_nube_pods, [], f"Podcasts tab must only include @nubenetes items: {non_nube_pods}")
         self.assertEqual(non_nube_deep, [], f"Deep Dives tab must only include @nubenetes items: {non_nube_deep}")
 
+        m_sh = _re.search(r'<div class="video-shorts-strip">(.*?)<div class="video-media-tabs">', index_md, _re.S)
+        self.assertIsNotNone(m_sh)
+        short_ids = set(_re.findall(r'youtube\.com/shorts/([A-Za-z0-9_-]{11})', m_sh.group(1)))
+        non_nube_shorts = [v for v in short_ids if v in by_vid and not is_nubenetes_video(*by_vid[v])]
+        self.assertEqual(non_nube_shorts, [], f"Quick-Hit Shorts strip must only include @nubenetes items: {non_nube_shorts}")
+
         for spec in pinned_pods:
             self.assertIn(spec["id"], m_pod.group(1))
 
@@ -403,6 +409,7 @@ class TestVideoSpotlight(unittest.TestCase):
                 "title": "High-Impact ARO Short [Short]",
                 "category": "Architecture and Cloud Strategy",
                 "technology": "ARO HCP",
+                "company": "Nubenetes",
                 "year": "2026",
                 "stars": 5,
                 "yt_views": 14200,
@@ -411,6 +418,19 @@ class TestVideoSpotlight(unittest.TestCase):
                 "is_featured_video": True,
                 "discovered_at": "2026-11-28T10:00:00+01:00",
                 "ai_summary": "ARO HCP short.",
+            },
+            "https://www.youtube.com/shorts/ExtShortNo1": {
+                "title": "Third-Party Viral Short [Short]",
+                "category": "Architecture and Cloud Strategy",
+                "technology": "Kubernetes",
+                "year": "2026",
+                "stars": 5,
+                "yt_views": 99000,
+                "yt_likes": 5000,
+                "yt_comments": 200,
+                "is_featured_video": True,
+                "discovered_at": "2026-11-28T10:00:00+01:00",
+                "ai_summary": "External short.",
             },
             "https://www.youtube.com/watch?v=LongTalkHi1": {
                 "title": "High-Impact Long Talk",
@@ -430,6 +450,10 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('class="video-shorts-strip"', md)
         self.assertIn("PinShort001", md)
         self.assertIn("DynShortHi1", md)
+        import re as _re
+        shorts_section = _re.search(r'<div class="video-shorts-strip">(.*?)<div class="video-ranked-drawers"', md, _re.S)
+        self.assertIsNotNone(shorts_section)
+        self.assertNotIn("ExtShortNo1", shorts_section.group(1))
         self.assertIn("14.2k views", md)
         self.assertIn("12.4k views", md)
         # Strict HTML balance & zero iframes

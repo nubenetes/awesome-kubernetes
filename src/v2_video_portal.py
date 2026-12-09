@@ -719,7 +719,9 @@ def build_video_spotlight_md(
         ]
         dynamic_shorts_pool = [
             (u, e) for u, e in unpinned
-            if not bool(e.get("highlight_short")) and is_short_video(u, e)
+            if not bool(e.get("highlight_short"))
+            and is_nubenetes_video(u, e)
+            and is_short_video(u, e)
         ]
 
         def _pinned_short_key(item):
