@@ -1411,23 +1411,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-D0VUU8TPfYA" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="D0VUU8TPfYA" data-video-url="https://www.youtube.com/embed/D0VUU8TPfYA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/D0VUU8TPfYA/hqdefault.jpg" alt="Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 <div id="video-619vRkOOQBQ" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI [SPANISH CONTENT]"
@@ -1445,6 +1428,23 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+<div id="video-D0VUU8TPfYA" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="D0VUU8TPfYA" data-video-url="https://www.youtube.com/embed/D0VUU8TPfYA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D0VUU8TPfYA/hqdefault.jpg" alt="Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 <div id="video-E7WVRMtjptc" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM [SPANISH CONTENT]"
@@ -1455,6 +1455,23 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" data-video-id="E7WVRMtjptc" data-video-url="https://www.youtube.com/embed/E7WVRMtjptc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/E7WVRMtjptc/hqdefault.jpg" alt="Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Fm_idyBSdmM" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI) [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Fm_idyBSdmM" data-video-url="https://www.youtube.com/embed/Fm_idyBSdmM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Fm_idyBSdmM/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1615,16 +1632,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-Fm_idyBSdmM" class="v2-video-anchor"></div>
+<div id="video-n-Ha2MPAoi0" class="v2-video-anchor"></div>
 
-??? note "🎬 Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI) [SPANISH CONTENT]"
+??? note "🎬 Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI). [SPANISH CONTENT]
+        Official @nubenetes Spanish architectural deep dive: Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Fm_idyBSdmM" data-video-url="https://www.youtube.com/embed/Fm_idyBSdmM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Fm_idyBSdmM/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="n-Ha2MPAoi0" data-video-url="https://www.youtube.com/embed/n-Ha2MPAoi0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n-Ha2MPAoi0/hqdefault.jpg" alt="Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1642,23 +1659,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" data-video-id="pJYsOar1bBE" data-video-url="https://www.youtube.com/embed/pJYsOar1bBE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/pJYsOar1bBE/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-n-Ha2MPAoi0" class="v2-video-anchor"></div>
-
-??? note "🎬 Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="n-Ha2MPAoi0" data-video-url="https://www.youtube.com/embed/n-Ha2MPAoi0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/n-Ha2MPAoi0/hqdefault.jpg" alt="Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1787,23 +1787,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-qHasaUQdnto" class="v2-video-anchor"></div>
-
-??? note "🎬 Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="qHasaUQdnto" data-video-url="https://www.youtube.com/embed/qHasaUQdnto" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qHasaUQdnto/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 <div id="video-n0WsRakBpZQ" class="v2-video-anchor"></div>
 
 ??? note "🎬 Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure [SPANISH CONTENT]"
@@ -1814,6 +1797,23 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" data-video-id="n0WsRakBpZQ" data-video-url="https://www.youtube.com/embed/n0WsRakBpZQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/n0WsRakBpZQ/hqdefault.jpg" alt="Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-qHasaUQdnto" class="v2-video-anchor"></div>
+
+??? note "🎬 Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="qHasaUQdnto" data-video-url="https://www.youtube.com/embed/qHasaUQdnto" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qHasaUQdnto/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1839,23 +1839,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </center>
 
 ## Azure FinOps and Platform Engineering
-
-<div id="video-cby_y52Z_1I" class="v2-video-anchor"></div>
-
-??? note "🎬 La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="cby_y52Z_1I" data-video-url="https://www.youtube.com/embed/cby_y52Z_1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cby_y52Z_1I/hqdefault.jpg" alt="La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
 
 <div id="video-DgkKpSksmjQ" class="v2-video-anchor"></div>
 
@@ -1908,23 +1891,6 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-lhuAUrig8jI" class="v2-video-anchor"></div>
-
-??? note "🎬 Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="lhuAUrig8jI" data-video-url="https://www.youtube.com/embed/lhuAUrig8jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 <div id="video-RIiM9thkq2U" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS [SPANISH CONTENT]"
@@ -1969,6 +1935,40 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" data-video-id="b4QUPOKc_ng" data-video-url="https://www.youtube.com/embed/b4QUPOKc_ng" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/b4QUPOKc_ng/hqdefault.jpg" alt="Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-cby_y52Z_1I" class="v2-video-anchor"></div>
+
+??? note "🎬 La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cby_y52Z_1I" data-video-url="https://www.youtube.com/embed/cby_y52Z_1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cby_y52Z_1I/hqdefault.jpg" alt="La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-lhuAUrig8jI" class="v2-video-anchor"></div>
+
+??? note "🎬 Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural deep dive: Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="lhuAUrig8jI" data-video-url="https://www.youtube.com/embed/lhuAUrig8jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
