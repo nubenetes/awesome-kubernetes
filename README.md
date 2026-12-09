@@ -227,9 +227,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **21787+** |
+| **Total Technical Resources (Links)** | **21817+** |
 | **Specialized MD Pages** | **193** |
-| **Total Commits** | **7810+** |
+| **Total Commits** | **7813+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -267,7 +267,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4251 | 17,556 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4254 | 17,569 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -283,8 +283,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 18000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 17556]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4251]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 17569]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4254]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -297,7 +297,7 @@ xychart-beta
 | 2026-06 | 853 | 3,522 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
-| 2026-12 | 189 | 780 | Active Curation |
+| 2026-12 | 192 | 792 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
 | 2026-09 | 77 | 318 | Active Curation |
 | 2026-08 | 60 | 247 | Active Curation |
@@ -313,7 +313,7 @@ This chart shows the high-level distribution across the primary domains of Cloud
 <!-- PILLAR_CHART_START -->
 ```mermaid
 pie title Nubenetes Major Ecosystem Pillars
-    "Specialized Topics" : 7387
+    "Specialized Topics" : 7417
     "Kubernetes Ecosystem" : 3500
     "Developer Ecosystem" : 3000
     "Public/Private Cloud" : 2500
@@ -334,10 +334,10 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19608
-    "Spanish" : 1307
-    "French" : 217
-    "Others" : 653
+    "English" : 19635
+    "Spanish" : 1309
+    "French" : 218
+    "Others" : 654
 ```
 <!-- SUB_ECO_CHART_END -->
 
