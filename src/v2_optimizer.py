@@ -46,6 +46,10 @@ from src.ai_gateways_generator import (
     build_ai_gateways_section,
     generate_ai_gateways_svg,
 )
+from src.k8s_stop_signals_generator import (
+    build_k8s_stop_signals_section,
+    generate_k8s_stop_signals_svg,
+)
 
 
 def nuclear_strip(text: str) -> str:
@@ -2776,6 +2780,7 @@ class V2VisionEngine:
             "  </div>\n"
             "</div>\n\n"
             f"{build_ai_gateways_section(heading_level='##', include_anchor_note=True)}"
+            f"{build_k8s_stop_signals_section(heading_level='##', folded=True, include_anchor_note=True)}"
             "## The Cloud Native Universe We Track\n\n"
             f"<center markdown=\"1\">\n{mosaic_html}\n</center>\n\n"
             # Label Heatmap: full tag cloud sized by resource count, deep-linking
@@ -2924,6 +2929,7 @@ class V2VisionEngine:
         generate_devops_big_picture_svg()
         generate_ai_big_picture_svg()
         generate_ai_gateways_svg()
+        generate_k8s_stop_signals_svg()
         _ai_eng_blueprints = get_ai_engineering_blueprints()
 
         with open(os.path.join(V2_DIR, "methodology.md"), "w") as f: f.write(methodology_md)
@@ -3581,6 +3587,13 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 )
                 _body = f"{ai_gw_blueprint}\n" + _body
                 assert "AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy" in _body, "Safety assertion failed: AI Gateways blueprint injection skipped!"
+
+            if f_name == "kubernetes-releases.md":
+                k8s_stop_blueprint = build_k8s_stop_signals_section(
+                    heading_level="##", folded=False, include_anchor_note=False
+                )
+                _body = f"{k8s_stop_blueprint}\n" + _body
+                assert "Kubernetes 1.38 (KEP-4960): Container Stop Signals" in _body, "Safety assertion failed: K8s Stop Signals blueprint injection skipped!"
 
 
             # The flagship "Awesome Lists" page gets a high-impact hero + a grid

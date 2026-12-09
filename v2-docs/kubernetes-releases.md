@@ -18,6 +18,48 @@ description: "Top Kubernetes Releases resources for 2026, AI-ranked: Announcing 
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Releases in the context of The Container Stack.
 
+## Kubernetes 1.38 (KEP-4960): Container Stop Signals
+
+!!! info "Manifest-Level Graceful Shutdown Without Rebuilding Container Images"
+    Many workloads such as NGINX treat `SIGTERM` as a fast shutdown and expect `SIGQUIT` to drain in-flight requests cleanly. **KEP-4960 (Container Stop Signals)**—alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**—lets you set `lifecycle.stopSignal` directly in Pod and Deployment manifests instead of rebuilding container images.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+### Why SIGTERM Breaks Zero-Downtime Rollouts
+
+- **Abrupt termination during routine cluster events**: Rolling deployments, node drains, autoscaling scale-downs, and spot instance reclamations all send a shutdown signal to containers—historically defaulting to `SIGTERM`.
+- **Workload mismatch (NGINX classic case)**: NGINX treats `SIGTERM` as a fast shutdown trigger instead of a graceful drain, requiring `SIGQUIT` to finish active in-flight requests cleanly; sending `SIGTERM` drops live requests and produces intermittent release errors.
+- **Dockerfile `STOPSIGNAL` limits**: Baking `STOPSIGNAL` into an image fails when consuming vendor images, unmodified public base images, or sharing one image across environments that need different shutdown behavior.
+
+### How KEP-4960 Works in Kubernetes 1.38
+
+- **Beta graduation (`sig-node`)**: Introduced as alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**, KEP-4960 adds `containers[].lifecycle.stopSignal` to the Pod specification so platform teams control shutdown behavior declaratively in YAML.
+- **Signal precedence order**: **`1.` Pod manifest `lifecycle.stopSignal`** overrides **`2.` container image `STOPSIGNAL`**, which overrides **`3.` runtime default `SIGTERM`**.
+- **CRI propagation and observability**: The `kubelet` passes the resolved signal over the Container Runtime Interface (CRI) to `containerd` or `CRI-O` ([Container Managers](container-managers.md)), and the active signal in use is reported back in `status.containerStatuses[].stopSignal` ([Kubernetes Troubleshooting](kubernetes-troubleshooting.md)).
+
+### Prerequisites Before Enabling in Production
+
+- **Set `spec.os.name` explicitly**: Required because the Kubernetes API server validates `stopSignal` against the target OS—`linux` supports standard POSIX signals (`SIGTERM`, `SIGINT`, `SIGQUIT`, etc.), whereas `windows` accepts only `SIGTERM` and `SIGKILL`.
+- **Verify container runtime CRI support**: Check your `containerd` or `CRI-O` version before rollout; older runtimes ignore the new CRI field and fall back to image/default behavior.
+- **Align grace periods ([Kubernetes](kubernetes.md) · [DevOps](devops.md))**: Pair `stopSignal` with an adequate `terminationGracePeriodSeconds` so in-flight connections drain cleanly before `SIGKILL` is sent.
+
+  </div>
+</div>
+
+
 ## Cloud Integrations
 
 ### AWS
