@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Networking"
 dimension: "Networking & Service Mesh"
-resource_count: 145
-fresh_2025_2026_count: 26
+resource_count: 146
+fresh_2025_2026_count: 27
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md"
@@ -210,6 +210,7 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
   - **(2021)** [stackrox.com: Kubernetes Networking Demystified: A Brief Guide](https://www.stackrox.io/blog/kubernetes-networking-demystified)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This reference guide deconstructs core Kubernetes networking patterns: container-to-container, pod-to-pod, pod-to-service, and external access mechanisms. It explains the mechanics of CNI plugins, IPAM allocations, iptables/IPVS load balancing, and dynamic ingress mapping.
 ## Kubernetes Gateway API
 
+  - **(2026)** [ZeroLog Proxy Converter (Ingress NGINX to Gateway API)](https://github.com/ZerologCH/proxy-converter) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — MIT-licensed local-first Rust/WebAssembly converter and offline CLI that translates Kubernetes Ingress NGINX (`networking.k8s.io/v1`) manifests to Kubernetes Gateway API (`gateway.networking.k8s.io/v1`) (plus 10 reverse-proxy formats) with fail-loud security-loss diagnostics, cutover runbooks, and zero server uploads.
   - [blog.flomesh.io: Kubernetes Gateway API — Evolution of Service Networking](https://blog.flomesh.io/kubernetes-gateway-api-evolution-of-service-networking-aa76ec4efa7e?gi=ea9f56d584d0) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.flomesh.io: Kubernetes Gateway API — Evolution of Service Networking covering Kubernetes Gateway API in Kubernetes Networking (blog.flomesh.io).
 ## Kubernetes Ingress Specification
 

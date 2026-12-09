@@ -252,7 +252,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#elixir-content" title="1 resources">Elixir<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embodied-ai" title="1 resources">Embodied-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1690 resources">Emerging<span class="v2-heat-n">1690</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1691 resources">Emerging<span class="v2-heat-n">1691</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#emerging-architecture" title="1 resources">Emerging-Architecture<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#encoder" title="1 resources">Encoder<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#energy-efficiency" title="2 resources">Energy-Efficiency<span class="v2-heat-n">2</span></a>
@@ -780,7 +780,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1386 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1544 resources)
-1. [Emerging](#emerging) (1690 resources)
+1. [Emerging](#emerging) (1691 resources)
 1. [Guide](#guide) (1178 resources)
 1. [Case Study](#case-study) (179 resources)
 1. [Community-Tool](#community-tool) (8391 resources)
@@ -806,7 +806,6 @@ Resources indexed by their primary source language or document format.
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==Markdown Cheat Sheet 4==](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
-  - **(2026)** [==React+TypeScript Cheatsheets==](https://github.com/typescript-cheatsheets/react) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==github.com/backstage/backstage==](https://github.com/backstage/backstage) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./devops.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [==Microsoft Agent Framework==](https://github.com/microsoft/agent-framework) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -875,6 +874,7 @@ Resources indexed by their primary source language or document format.
   - **(2014)** [==Awesome Python 🌟==](https://github.com/vinta/awesome-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2014)** [==Kubernetes==](https://github.com/kubernetes/kubernetes) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-NATIVE]</span> <span class='md-tag md-tag--primary'>[CONTAINER-ORCHESTRATION]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> <span class='md-tag md-tag--warning'>[EN CONTENT]</span> — *Go to [Section](./cicd-kubernetes-plugins.md)*
   - **(2009)** [==github.com/nodejs/node==](https://github.com/nodejs/node) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[C++ CONTENT]</span> — *Go to [Section](./javascript.md)*
+  - **(2026)** [==React+TypeScript Cheatsheets==](https://github.com/typescript-cheatsheets/react) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==containerd - An open and reliable container runtime==](https://github.com/containerd/containerd) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./container-managers.md)*
   - **(2026)** [==Awesome Angular==](https://github.com/PatrickJS/awesome-angular) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2024)** [==feat(ui): Add AppSet to Application Resource Tree in Argo CD==](https://github.com/argoproj/argo-cd/pull/26601) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./argo.md)*
@@ -1028,7 +1028,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 100 of 1690 resources under Emerging</summary>
+<summary>Click to view top 100 of 1691 resources under Emerging</summary>
 
   - **(2026)** [==OpenTofu Official GitHub Repository==](https://github.com/opentofu/opentofu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
   - **(2026)** [==sops: Simple and flexible tool for managing secrets 🌟==](https://github.com/getsops/sops) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./devsecops.md)*
@@ -1131,7 +1131,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do**](https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> <span class='md-tag md-tag--primary'>[ORCHESTRATION]</span> <span class='md-tag md-tag--warning'>[EN CONTENT]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Your Agent Aced the Task. Will It Do It Again?**](https://huggingface.co/blog/ibm-research/altk-evolve-consistency) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-SRE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[LLM-AGENTS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--warning'>[EN CONTENT]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 1590 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1591 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1371,9 +1371,9 @@ Resources indexed by their primary source language or document format.
 
   - **(2026)** [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./gitops.md)*
   - **(2026)** [akuity/awesome-argo 🌟](https://github.com/akuity/awesome-argo) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
-  - **(2026)** [cncf/tag-security: CNCF Security Technical Advisory Group 🌟](https://github.com/cncf/tag-security) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devsecops.md)*
   - **(2026)** [mlrun](https://github.com/mlrun/mlrun) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2026)** [github.com/openappsec/openappsec](https://github.com/openappsec/openappsec) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./devsecops.md)*
+  - **(2026)** [cncf/tag-security: CNCF Security Technical Advisory Group 🌟](https://github.com/cncf/tag-security) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devsecops.md)*
   - **(2026)** [SquadcastHub/awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2025)** [Awesome CI/CD 🌟](https://github.com/cicdops/awesome-ciandcd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./cicd.md)*
   - **(2026)** [Checkmarx/kics](https://github.com/Checkmarx/kics) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./iac.md)*
@@ -13922,11 +13922,11 @@ Resources indexed by their primary source language or document format.
 <details markdown="1">
 <summary>Click to view top 100 of 190 resources under Typescript Content</summary>
 
-  - **(2026)** [==React+TypeScript Cheatsheets==](https://github.com/typescript-cheatsheets/react) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==github.com/backstage/backstage==](https://github.com/backstage/backstage) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./devops.md)*
   - **(2026)** [==Tech Interview Handbook==](https://github.com/yangshun/tech-interview-handbook) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2026)** [==joplin==](https://github.com/laurent22/joplin) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./project-management-tools.md)*
   - **(2025)** [==GitHub MCP Server==](https://github.com/modelcontextprotocol/servers) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [==React+TypeScript Cheatsheets==](https://github.com/typescript-cheatsheets/react) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==Awesome Angular==](https://github.com/PatrickJS/awesome-angular) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2026)** [==marketplace.visualstudio.com: Ruff extension for Visual Studio Code==](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [==GitHub Copilot 🌟==](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./visual-studio.md)*

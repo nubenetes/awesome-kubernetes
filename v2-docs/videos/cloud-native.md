@@ -1648,23 +1648,6 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Red Hat OpenShift and Kubernetes
 
-<div id="video-_SWMWEVFAtg" class="v2-video-anchor"></div>
-
-??? note "🎬 Cómo un clúster aislado engaña a la nube [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Official @nubenetes Spanish architectural Short: Cómo un clúster aislado engaña a la nube. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="_SWMWEVFAtg" data-video-url="https://www.youtube.com/embed/_SWMWEVFAtg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_SWMWEVFAtg/hqdefault.jpg" alt="Cómo un clúster aislado engaña a la nube" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 <div id="video-_1Uq6GKiD7g" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia [SPANISH CONTENT]"
@@ -1675,6 +1658,23 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="_1Uq6GKiD7g" data-video-url="https://www.youtube.com/embed/_1Uq6GKiD7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/_1Uq6GKiD7g/hqdefault.jpg" alt="Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-_SWMWEVFAtg" class="v2-video-anchor"></div>
+
+??? note "🎬 Cómo un clúster aislado engaña a la nube [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Official @nubenetes Spanish architectural Short: Cómo un clúster aislado engaña a la nube. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="_SWMWEVFAtg" data-video-url="https://www.youtube.com/embed/_SWMWEVFAtg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_SWMWEVFAtg/hqdefault.jpg" alt="Cómo un clúster aislado engaña a la nube" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

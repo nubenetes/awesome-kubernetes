@@ -793001,3 +793001,33 @@ https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/releases/tag/v60.
   v2_locations:
   - uncategorized.md
   youtube_mosaic: {}
+https://github.com/ZerologCH/proxy-converter:
+  title: ZeroLog Proxy Converter (Ingress NGINX to Gateway API)
+  description: '- MIT-licensed local-first Rust/WebAssembly converter and offline
+    CLI that translates Kubernetes Ingress NGINX (`networking.k8s.io/v1`) manifests
+    to Kubernetes Gateway API (`gateway.networking.k8s.io/v1`) (plus 10 reverse-proxy
+    formats) with fail-loud security-loss diagnostics, cutover runbooks, and zero
+    server uploads.'
+  ai_summary: MIT-licensed local-first Rust/WebAssembly converter and offline CLI
+    that translates Kubernetes Ingress NGINX (`networking.k8s.io/v1`) manifests to
+    Kubernetes Gateway API (`gateway.networking.k8s.io/v1`) (plus 10 reverse-proxy
+    formats) with fail-loud security-loss diagnostics, cutover runbooks, and zero
+    server uploads.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Networking & Service Mesh
+  - Kubernetes Networking
+  - Kubernetes Gateway API
+  v1_locations:
+  - docs/kubernetes-networking.md
+  v2_locations:
+  - kubernetes-networking.md
+  addition_method: manual
+  discovered_at: '2026-12-09T15:26:52.772265+01:00'
+  tags:
+  - '[EMERGING]'

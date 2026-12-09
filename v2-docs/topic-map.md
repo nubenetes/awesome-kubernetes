@@ -164,7 +164,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row">
 <div class="topic-heatmap__dim">Networking & Service Mesh</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-5" href="/kubernetes-networking/" title="Kubernetes Networking — 145 resources"><span class="topic-heatcell__name">Kubernetes Networking</span><span class="topic-heatcell__n">145</span></a>
+<a class="topic-heatcell th-5" href="/kubernetes-networking/" title="Kubernetes Networking — 146 resources"><span class="topic-heatcell__name">Kubernetes Networking</span><span class="topic-heatcell__n">146</span></a>
 <a class="topic-heatcell th-4" href="/servicemesh/" title="Service Mesh — 69 resources"><span class="topic-heatcell__name">Service Mesh</span><span class="topic-heatcell__n">69</span></a>
 <a class="topic-heatcell th-4" href="/istio/" title="Istio — 64 resources"><span class="topic-heatcell__name">Istio</span><span class="topic-heatcell__n">64</span></a>
 <a class="topic-heatcell th-4" href="/networking/" title="Networking — 44 resources"><span class="topic-heatcell__name">Networking</span><span class="topic-heatcell__n">44</span></a>
@@ -442,7 +442,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Caching](./caching.md)** <span class="topic-count">35</span>
 - **[Cloudflare](./cloudflare.md)** <span class="topic-count">34</span>
 - **[Istio](./istio.md)** <span class="topic-count">64</span>
-- **[Kubernetes Networking](./kubernetes-networking.md)** <span class="topic-count">145</span>
+- **[Kubernetes Networking](./kubernetes-networking.md)** <span class="topic-count">146</span>
 - **[Networking](./networking.md)** <span class="topic-count">44</span>
 - **[Service Mesh](./servicemesh.md)** <span class="topic-count">69</span>
 - **[Web Servers](./web-servers.md)** <span class="topic-count">21</span>
