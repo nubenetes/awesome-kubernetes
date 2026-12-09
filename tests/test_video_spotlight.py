@@ -113,11 +113,12 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('href="/videos/ai-agents/#video-AtB588q1j2g"', md)
         # Pinned cards appear BEFORE the folded recent drawer
         self.assertLess(md.index("video-spotlight-grid"), md.index("video-recent-details"))
-        # All 5 folded drawers are present and closed by default (no `open` attribute)
+        # All 6 folded drawers are present and closed by default (no `open` attribute)
         self.assertIn('data-video-drawer="nubenetes-en-shorts"', md)
         self.assertIn('data-video-drawer="nubenetes-en-long"', md)
         self.assertIn('data-video-drawer="nubenetes-es-shorts"', md)
         self.assertIn('data-video-drawer="nubenetes-es-long"', md)
+        self.assertIn('data-video-drawer="nubenetes-podcasts"', md)
         self.assertIn('data-video-drawer="external-curated"', md)
         self.assertNotIn('video-recent-details" open', md)
         # Markdown inside <details> renders cleanly into <ol><li> with ZERO broken <pre><code> blocks or DOM leaks
@@ -226,12 +227,20 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('video-short-card--extra', index_md)
         self.assertIn("Show 10 more Shorts", index_md)
         self.assertIn('class="video-short-card__lang">ES</span>', index_md)
-        for key in ("nubenetes-en-shorts", "nubenetes-en-long", "nubenetes-es-shorts", "nubenetes-es-long", "external-curated"):
+        for key in (
+            "nubenetes-en-shorts",
+            "nubenetes-en-long",
+            "nubenetes-es-shorts",
+            "nubenetes-es-long",
+            "nubenetes-podcasts",
+            "external-curated",
+        ):
             self.assertIn(f'data-video-drawer="{key}"', index_md)
         self.assertIn("Top 15 Nubenetes Shorts (English", index_md)
         self.assertIn("Top 15 Nubenetes Deep Dives (English", index_md)
         self.assertIn("Top 15 Nubenetes Shorts (Spanish", index_md)
         self.assertIn("Top 15 Nubenetes Deep Dives (Spanish", index_md)
+        self.assertIn("Top 15 Nubenetes Podcasts (English & Spanish", index_md)
         self.assertIn("Top 15 Community & External Videos in Nubenetes", index_md)
         self.assertNotIn("Nubenetes Shorts (Español", index_md)
         self.assertNotIn("Nubenetes Deep Dives (Español", index_md)
@@ -465,12 +474,22 @@ class TestVideoSpotlight(unittest.TestCase):
             self.assertEqual(payload["itemListElement"][0]["item"]["@type"], "VideoObject")
 
         self.assertIn("## Top Ranked Videos by Format and Language", hub_md)
-        for key in ("nubenetes-en-shorts", "nubenetes-en-long", "nubenetes-es-shorts", "nubenetes-es-long", "external-curated"):
+        for key in (
+            "nubenetes-en-shorts",
+            "nubenetes-en-long",
+            "nubenetes-es-shorts",
+            "nubenetes-es-long",
+            "nubenetes-podcasts",
+            "external-curated",
+        ):
             self.assertIn(f'data-video-drawer="{key}"', hub_md)
+        self.assertIn("Top 15 Nubenetes Podcasts (English & Spanish", hub_md)
 
         with open("src/enrich_videos.py", "r", encoding="utf-8") as f:
             enrich_src = f.read()
         self.assertIn("https://www.youtube.com/@nubenetes/shorts", enrich_src)
+        self.assertIn("NUBENETES_PODCAST_PLAYLISTS", enrich_src)
+        self.assertIn("feeds/videos.xml?playlist_id=", enrich_src)
         self.assertIn("yt_unavailable_at", enrich_src)
 
 
