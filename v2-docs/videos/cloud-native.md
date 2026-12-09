@@ -1681,3 +1681,240 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
     </div>
 
     </center>
+
+## Kubernetes Gateway API
+
+<div id="video-4-ceeutc5i0" class="v2-video-anchor"></div>
+
+??? note "🎬 De Ingress a Gateway API en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="4-ceeutc5i0" data-video-url="https://www.youtube.com/embed/4-ceeutc5i0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/4-ceeutc5i0/hqdefault.jpg" alt="De Ingress a Gateway API en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-KqAyeiHs-dQ" class="v2-video-anchor"></div>
+
+??? note "🎬 CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="KqAyeiHs-dQ" data-video-url="https://www.youtube.com/embed/KqAyeiHs-dQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KqAyeiHs-dQ/hqdefault.jpg" alt="CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gG0_tsX8eXs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gG0_tsX8eXs" data-video-url="https://www.youtube.com/embed/gG0_tsX8eXs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gG0_tsX8eXs/hqdefault.jpg" alt="Podcast CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Backstage Developer Portals
+
+<div id="video-NdCANtajHOw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Backstage y la paradoja de la velocidad [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Examines how Backstage internal developer portals eliminate golden-path friction and cure organizational delivery bottlenecks. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="NdCANtajHOw" data-video-url="https://www.youtube.com/embed/NdCANtajHOw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NdCANtajHOw/hqdefault.jpg" alt="Podcast: Backstage y la paradoja de la velocidad" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-kK_bHjEjlxs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Backstage IDP Curing Software Complexity with Golden Paths"
+    !!! info "Architectural Summary"
+        Examines how Backstage internal developer portals eliminate golden-path friction and cure organizational delivery bottlenecks.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="kK_bHjEjlxs" data-video-url="https://www.youtube.com/embed/kK_bHjEjlxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kK_bHjEjlxs/hqdefault.jpg" alt="Podcast: Backstage IDP Curing Software Complexity with Golden Paths" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenShift 4 20 Performance and etcd
+
+<div id="video-49cMZpMAC3E" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20 [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Examines P99 tail latency, etcd quorum mechanics, and observability design required to keep OpenShift 4.20 clusters responsive under load. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="49cMZpMAC3E" data-video-url="https://www.youtube.com/embed/49cMZpMAC3E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/49cMZpMAC3E/hqdefault.jpg" alt="Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-t4uOuRq5FSc" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd"
+    !!! info "Architectural Summary"
+        Examines P99 tail latency, etcd quorum mechanics, and observability design required to keep OpenShift 4.20 clusters responsive under load.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="t4uOuRq5FSc" data-video-url="https://www.youtube.com/embed/t4uOuRq5FSc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t4uOuRq5FSc/hqdefault.jpg" alt="Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kubernetes Ingress and DNS
+
+<div id="video-5uz9Ip04c84" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Analyzes dual-plane FQDN routing, split-brain DNS governance, and the architectural transition beyond legacy Kubernetes Ingress. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="5uz9Ip04c84" data-video-url="https://www.youtube.com/embed/5uz9Ip04c84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5uz9Ip04c84/hqdefault.jpg" alt="Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-KUq_ycKVmOQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Beyond Ingress with Dual Plane FQDN"
+    !!! info "Architectural Summary"
+        Analyzes dual-plane FQDN routing, split-brain DNS governance, and the architectural transition beyond legacy Kubernetes Ingress.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="KUq_ycKVmOQ" data-video-url="https://www.youtube.com/embed/KUq_ycKVmOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KUq_ycKVmOQ/hqdefault.jpg" alt="Podcast: Beyond Ingress with Dual Plane FQDN" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Landing Zones and AVM
+
+<div id="video-eD81hI_Xi28" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast"
+    !!! info "Architectural Summary"
+        Demonstrates how Azure Verified Modules (AVM) and modern Azure Landing Zones replace brittle monoliths with governed, composable cloud foundations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="eD81hI_Xi28" data-video-url="https://www.youtube.com/embed/eD81hI_Xi28" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eD81hI_Xi28/hqdefault.jpg" alt="Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenShift 4 20 Day 0 to Day 2
+
+<div id="video-mD9JHSTPdkk" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass"
+    !!! info "Architectural Summary"
+        Architectural deep dive covering Red Hat OpenShift 4.20 Day-0 installation, Day-2 operations, resilience patterns, and enterprise lifecycle governance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="mD9JHSTPdkk" data-video-url="https://www.youtube.com/embed/mD9JHSTPdkk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mD9JHSTPdkk/hqdefault.jpg" alt="Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## VMs and Docker to Kubernetes
+
+<div id="video-yDesSwJUtwM" class="v2-video-anchor"></div>
+
+??? note "🎬 Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes (NotebookLM Podcast)"
+    !!! info "Architectural Summary"
+        Evaluates cost and operational thresholds across Docker VMs, Serverless Containers, and Managed Kubernetes for scaling SaaS and AI platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yDesSwJUtwM" data-video-url="https://www.youtube.com/embed/yDesSwJUtwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yDesSwJUtwM/hqdefault.jpg" alt="Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes (NotebookLM Podcast)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## GKE Golden Paths
+
+<div id="video-zEPjw_pf2yw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: The 2026 GKE Golden Path Blueprint"
+    !!! info "Architectural Summary"
+        Walks through autonomous GKE Autopilot, Fleet, and platform golden path patterns for consistent multi-team Kubernetes operations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="zEPjw_pf2yw" data-video-url="https://www.youtube.com/embed/zEPjw_pf2yw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zEPjw_pf2yw/hqdefault.jpg" alt="Podcast: The 2026 GKE Golden Path Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>

@@ -2833,6 +2833,311 @@ input[type="text"] {
   margin-bottom: 0 !important;
 }
 
+/* ---------------------------------------------------- */
+/* UNIFIED 16:9 MEDIA SWITCHER (PODCASTS | DEEP DIVES)  */
+/* ---------------------------------------------------- */
+.video-media-tabs {
+  margin-top: 1.05rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+}
+.video-media-tabs__radio,
+.video-media-expand-toggle {
+  display: none !important;
+}
+.video-media-tabs__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+.video-media-tabs__pills {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.video-media-tabs__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  user-select: none;
+  color: var(--md-typeset-color);
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  transition: all 0.2s ease;
+}
+.video-media-tabs__pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(148, 163, 184, 0.55);
+}
+.video-media-tabs__count {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.14);
+}
+[data-md-color-scheme="slate"] .video-media-tabs__count {
+  background: rgba(255, 255, 255, 0.14);
+}
+#media-tab-podcasts:checked ~ .video-media-tabs__bar .video-media-tabs__pill--podcasts {
+  color: #ecfeff;
+  background: linear-gradient(135deg, #0891b2, #0e7490);
+  border-color: #22d3ee;
+  box-shadow: 0 4px 14px rgba(6, 182, 212, 0.28);
+}
+#media-tab-deepdives:checked ~ .video-media-tabs__bar .video-media-tabs__pill--deepdives {
+  color: #eef2ff;
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  border-color: #818cf8;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.28);
+}
+#media-tab-podcasts:checked ~ .video-media-tabs__bar .video-media-tabs__pill--podcasts .video-media-tabs__count,
+#media-tab-deepdives:checked ~ .video-media-tabs__bar .video-media-tabs__pill--deepdives .video-media-tabs__count {
+  background: rgba(9, 9, 11, 0.28);
+  color: #ffffff;
+}
+.video-media-tabs__actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+.video-media-tabs__action {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  color: var(--md-typeset-color) !important;
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  transition: all 0.2s ease;
+}
+.video-media-tabs__action--podcasts:hover {
+  border-color: #06b6d4;
+  background: rgba(6, 182, 212, 0.14);
+}
+.video-media-tabs__action--deepdives:hover {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.14);
+}
+.video-media-panel {
+  display: none;
+}
+#media-tab-podcasts:checked ~ .video-media-panel--podcasts,
+#media-tab-deepdives:checked ~ .video-media-panel--deepdives {
+  display: block;
+}
+.video-media-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.78rem;
+}
+.video-media-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(38, 50, 56, 0.14);
+  background: var(--md-default-bg-color);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+[data-md-color-scheme="slate"] .video-media-card {
+  border-color: rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.74);
+}
+.video-media-card--podcast:hover {
+  transform: translateY(-3px);
+  border-color: #06b6d4;
+  box-shadow: 0 10px 22px rgba(6, 182, 212, 0.18);
+}
+.video-media-card--deepdive:hover {
+  transform: translateY(-3px);
+  border-color: #6366f1;
+  box-shadow: 0 10px 22px rgba(99, 102, 241, 0.18);
+}
+.video-media-card__media {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #0f172a;
+  text-decoration: none !important;
+}
+.video-media-card__thumb {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin: 0 !important;
+  transition: transform 0.28s ease, filter 0.28s ease;
+}
+.video-media-card:hover .video-media-card__thumb {
+  transform: scale(1.05);
+  filter: brightness(1.06);
+}
+.video-media-card__badge {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  max-width: calc(100% - 46px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(5px);
+}
+.video-media-card--podcast .video-media-card__badge {
+  border: 1px solid rgba(34, 211, 238, 0.65);
+}
+.video-media-card--deepdive .video-media-card__badge {
+  border: 1px solid rgba(129, 140, 248, 0.65);
+}
+.video-media-card__lang {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  font-size: 0.58rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(248, 250, 252, 0.3);
+}
+.video-media-card__duration {
+  position: absolute;
+  bottom: 7px;
+  left: 7px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #f8fafc;
+  background: rgba(9, 9, 11, 0.84);
+  border: 1px solid rgba(248, 250, 252, 0.22);
+  letter-spacing: 0.02em;
+}
+.video-media-card__play {
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  color: #09090b;
+  background: rgba(34, 211, 238, 0.94);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.42);
+}
+.video-media-card--deepdive .video-media-card__play {
+  color: #ffffff;
+  background: rgba(79, 70, 229, 0.94);
+}
+.video-media-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0.62rem 0.68rem 0.7rem;
+  gap: 0.32rem;
+}
+.video-media-card__title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.video-media-card__title a {
+  color: var(--md-typeset-color) !important;
+  text-decoration: none !important;
+}
+.video-media-card--podcast .video-media-card__title a:hover {
+  color: #0891b2 !important;
+}
+[data-md-color-scheme="slate"] .video-media-card--podcast .video-media-card__title a:hover {
+  color: #22d3ee !important;
+}
+.video-media-card--deepdive .video-media-card__title a:hover {
+  color: #4f46e5 !important;
+}
+[data-md-color-scheme="slate"] .video-media-card--deepdive .video-media-card__title a:hover {
+  color: #a5b4fc !important;
+}
+.video-media-card__meta {
+  margin-top: auto;
+  font-size: 0.68rem;
+  font-weight: 600;
+  opacity: 0.76;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.video-media-card--extra {
+  display: none !important;
+}
+.video-media-expand-toggle:checked ~ .video-media-grid .video-media-card--extra {
+  display: flex !important;
+}
+.video-media-expand-toggle:checked ~ .video-media-showmore .video-shorts-showmore__more {
+  display: none;
+}
+.video-media-expand-toggle:checked ~ .video-media-showmore .video-shorts-showmore__less {
+  display: inline;
+}
+@media (max-width: 1024px) {
+  .video-media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .video-media-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.35rem;
+    gap: 0.65rem;
+  }
+  .video-media-card {
+    flex: 0 0 246px;
+    scroll-snap-align: start;
+  }
+  .video-media-expand-toggle:checked ~ .video-media-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    overflow-x: visible;
+  }
+  .video-media-expand-toggle:checked ~ .video-media-grid .video-media-card {
+    flex: none;
+  }
+}
+
 /* ==========================================================================
    Interactive 48-Concept AI Atlas (Dark & Light Themes, Container-Responsive)
    ========================================================================== */

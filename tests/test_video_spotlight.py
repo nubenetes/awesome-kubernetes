@@ -12,6 +12,8 @@ from src.v2_video_portal import (
     build_video_spotlight_md,
     compute_video_impact_score,
     format_compact_views,
+    is_podcast_video,
+    load_pinned_podcasts,
     load_pinned_shorts,
     load_pinned_videos,
     refresh_index_video_spotlight,
@@ -244,6 +246,66 @@ class TestVideoSpotlight(unittest.TestCase):
             css = f.read()
         self.assertIn(".video-shorts-grid", css)
         self.assertIn(".video-short-card", css)
+        self.assertIn(".video-media-tabs", css)
+        self.assertIn(".video-media-grid", css)
+        self.assertIn(".video-media-card", css)
+
+    def test_unified_podcasts_and_deep_dives_tabbed_strip(self):
+        import re as _re
+
+        self.assertTrue(
+            is_podcast_video(
+                "https://www.youtube.com/watch?v=abc12345678&list=PLBMAtCXWYfZA",
+                {"title": "Some Architecture Discussion"},
+            )
+        )
+        self.assertFalse(
+            is_podcast_video(
+                "https://www.youtube.com/shorts/abc12345678",
+                {"title": "Podcast Clip [Short]", "is_short": True},
+            )
+        )
+
+        pinned_pods = load_pinned_podcasts(PINNED_VIDEOS_PATH)
+        self.assertEqual(len(pinned_pods), 4, "data/pinned_videos.yaml must define 4 pinned Row-1 podcasts (2 EN + 2 ES)")
+
+        with open("v2-docs/index.md", "r", encoding="utf-8") as f:
+            index_md = f.read()
+
+        self.assertIn('class="video-media-tabs"', index_md)
+        self.assertIn('id="media-tab-podcasts"', index_md)
+        self.assertIn('id="media-tab-deepdives"', index_md)
+        self.assertIn('id="podcasts-expand-more"', index_md)
+        self.assertIn('id="deepdives-expand-more"', index_md)
+        self.assertIn("Show 16 more Podcasts", index_md)
+        self.assertIn("Show 16 more Deep Dives", index_md)
+        self.assertLess(index_md.index("video-shorts-strip"), index_md.index("video-media-tabs"))
+        self.assertLess(index_md.index("video-media-tabs"), index_md.index("video-ranked-drawers"))
+
+        m_tabs = _re.search(r'<div class="video-media-tabs">(.*?)<div class="video-ranked-drawers"', index_md, _re.S)
+        self.assertIsNotNone(m_tabs)
+        tabs_html = m_tabs.group(0)
+        self.assertNotIn("<iframe", tabs_html)
+
+        m_pod = _re.search(r'<div class="video-media-panel video-media-panel--podcasts">(.*?)<div class="video-media-panel video-media-panel--deepdives">', tabs_html, _re.S)
+        m_deep = _re.search(r'<div class="video-media-panel video-media-panel--deepdives">(.*?)<div class="video-ranked-drawers"', tabs_html, _re.S)
+        self.assertIsNotNone(m_pod)
+        self.assertIsNotNone(m_deep)
+        pod_cards = _re.findall(r'class="video-media-card video-media-card--podcast([^"]*)"', m_pod.group(1))
+        deep_cards = _re.findall(r'class="video-media-card video-media-card--deepdive([^"]*)"', m_deep.group(1))
+        self.assertEqual(len(pod_cards), 20)
+        self.assertEqual(sum("--extra" in c for c in pod_cards), 16)
+        self.assertEqual(len(deep_cards), 20)
+        self.assertEqual(sum("--extra" in c for c in deep_cards), 16)
+
+        pod_ids = set(_re.findall(r'i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/mqdefault\.jpg', m_pod.group(1)))
+        deep_ids = set(_re.findall(r'i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/mqdefault\.jpg', m_deep.group(1)))
+        self.assertEqual(len(pod_ids), 20)
+        self.assertEqual(len(deep_ids), 20)
+        self.assertEqual(pod_ids & deep_ids, set(), "Podcasts and Deep Dives must have zero overlapping videos")
+
+        for spec in pinned_pods:
+            self.assertIn(spec["id"], m_pod.group(1))
 
     def test_shorts_strip_hybrid_ranking_and_impact_scoring(self):
         self.assertEqual(format_compact_views(50), "")

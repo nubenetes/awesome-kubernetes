@@ -87,3 +87,55 @@ pinned_shorts:
     title: "How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways"
     year: "2026"
     stars: 5
+
+# Declarative pinned Row-1 episodes (2 EN + 2 ES) for the unified 16:9 Media
+# Switcher ('Deep-Dive Podcasts' default tab; up to 20 total = 4 visible + 16 expandable).
+pinned_podcasts:
+  - id: 9O1hM2fqfvI
+    url: https://www.youtube.com/watch?v=9O1hM2fqfvI
+    order: 1
+    badge: "AI ATLAS"
+    category: "AI and Future Operations"
+    technology: "AI Concept Atlas"
+    title: "Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas"
+    language: "English"
+    yt_duration: "PT26M4S"
+    podcast_playlist_id: "PLBMAtCXWYfZA"
+    year: "2026"
+    stars: 5
+  - id: yDesSwJUtwM
+    url: https://www.youtube.com/watch?v=yDesSwJUtwM
+    order: 2
+    badge: "FINOPS · K8S"
+    category: "Architecture and Cloud Strategy"
+    technology: "VMs and Docker to Kubernetes"
+    title: "Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes"
+    language: "English"
+    yt_duration: "PT26M14S"
+    podcast_playlist_id: "PLBMAtCXWYfZA"
+    year: "2026"
+    stars: 5
+  - id: _1Uq6GKiD7g
+    url: https://www.youtube.com/watch?v=_1Uq6GKiD7g
+    order: 3
+    badge: "OPENSHIFT 4.20"
+    category: "Architecture and Cloud Strategy"
+    technology: "OpenShift 4.20 Day 0 to Day 2"
+    title: "Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia"
+    language: "Spanish"
+    yt_duration: "PT16M4S"
+    podcast_playlist_id: "PLB-3xSV3dAoU"
+    year: "2026"
+    stars: 5
+  - id: cby_y52Z_1I
+    url: https://www.youtube.com/watch?v=cby_y52Z_1I
+    order: 4
+    badge: "AZURE · ALZ"
+    category: "Architecture and Cloud Strategy"
+    technology: "Azure Landing Zones and AVM"
+    title: "La nueva arquitectura de Azure Landing Zones"
+    language: "Spanish"
+    yt_duration: "PT26M50S"
+    podcast_playlist_id: "PLB-3xSV3dAoU"
+    year: "2026"
+    stars: 5
