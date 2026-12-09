@@ -776985,6 +776985,8 @@ https://www.youtube.com/shorts/ewVdiEMxP9U:
   - '[EMERGING]'
   - '[GRAPHRAG]'
   - '[MCP]'
+  - '[OKF]'
+  - '[RAG]'
   v1_locations:
   - docs/ai-rag-okf.md
   v2_locations:
@@ -777073,6 +777075,7 @@ https://www.youtube.com/shorts/nY1J9Wc6V7o:
   - Open Knowledge Format OKF and LLM Wikis
   tags:
   - '[EMERGING]'
+  - '[MCP]'
   - '[OKF]'
   v1_locations:
   - docs/ai-rag-okf.md
@@ -777193,6 +777196,7 @@ https://www.youtube.com/shorts/Zso_jecfmsY:
   tags:
   - '[DRP-RESILIENCE]'
   - '[EMERGING]'
+  - '[LLM]'
   - '[RAG]'
   v1_locations:
   - docs/ai-rag-okf.md
@@ -777538,6 +777542,7 @@ https://www.youtube.com/shorts/OktZuLOVJ0E:
   tags:
   - '[EMERGING]'
   - '[GRAPHRAG]'
+  - '[LLM]'
   v1_locations:
   - docs/ai-rag-okf.md
   v2_locations:
@@ -794510,16 +794515,9 @@ https://www.youtube.com/playlist?list=PLaeTtfcGN1dw:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794537,6 +794535,14 @@ https://www.youtube.com/playlist?list=PLaeTtfcGN1dw:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
 https://www.youtube.com/playlist?list=PLfL-UbeVCZqs:
   title: 'Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration'
@@ -794561,16 +794567,9 @@ https://www.youtube.com/playlist?list=PLfL-UbeVCZqs:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794588,6 +794587,14 @@ https://www.youtube.com/playlist?list=PLfL-UbeVCZqs:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
 https://www.youtube.com/playlist?list=PLb6TCKk2t0DE:
   title: 'Nubenetes 2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory'
@@ -794607,16 +794614,9 @@ https://www.youtube.com/playlist?list=PLb6TCKk2t0DE:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: false
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794634,6 +794634,14 @@ https://www.youtube.com/playlist?list=PLb6TCKk2t0DE:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
 https://www.youtube.com/shorts/o48DreBhnsc:
   title: 'Production AI: Serverless Containers (ACA, Cloud Run) vs Kubernetes [Short]'
@@ -794651,16 +794659,9 @@ https://www.youtube.com/shorts/o48DreBhnsc:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + AI Agents
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794678,6 +794679,14 @@ https://www.youtube.com/shorts/o48DreBhnsc:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + AI Agents
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -794701,16 +794710,9 @@ https://www.youtube.com/shorts/VyLXyZRoQ6c:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: MLOps + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794728,6 +794730,14 @@ https://www.youtube.com/shorts/VyLXyZRoQ6c:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: MLOps + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -794750,16 +794760,9 @@ https://www.youtube.com/shorts/0fc9QxMQmqA:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: MLOps + AI Agents
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794777,6 +794780,14 @@ https://www.youtube.com/shorts/0fc9QxMQmqA:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: MLOps + AI Agents
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 5
   yt_likes: 0
@@ -794800,16 +794811,9 @@ https://www.youtube.com/shorts/COuF-ptWzVk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + AI Agents
-  category: Security and Compliance
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794827,6 +794831,14 @@ https://www.youtube.com/shorts/COuF-ptWzVk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + AI Agents
+  category: Security and Compliance
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -794849,16 +794861,9 @@ https://www.youtube.com/shorts/mhDlRwRAAiY:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: MLOps + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794876,6 +794881,14 @@ https://www.youtube.com/shorts/mhDlRwRAAiY:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: MLOps + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 1
   yt_likes: 0
@@ -794898,16 +794911,9 @@ https://www.youtube.com/shorts/7MVCUY9wda0:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: DevOps + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794925,6 +794931,14 @@ https://www.youtube.com/shorts/7MVCUY9wda0:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: DevOps + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -794948,16 +794962,9 @@ https://www.youtube.com/shorts/plkBmgerG54:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents & MCP
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -794975,6 +794982,14 @@ https://www.youtube.com/shorts/plkBmgerG54:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents & MCP
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 7
   yt_likes: 0
@@ -794997,16 +795012,9 @@ https://www.youtube.com/shorts/-SNaEpRkP58:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI and Future Operations + Agentic AI
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795024,6 +795032,14 @@ https://www.youtube.com/shorts/-SNaEpRkP58:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI and Future Operations + Agentic AI
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 2
   yt_likes: 0
@@ -795047,16 +795063,9 @@ https://www.youtube.com/shorts/S6B-JfKPzz8:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents & MCP
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795074,6 +795083,14 @@ https://www.youtube.com/shorts/S6B-JfKPzz8:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents & MCP
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795097,16 +795114,9 @@ https://www.youtube.com/shorts/X6QFbm5Q3Ug:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents + Cloud Architecture
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795124,6 +795134,14 @@ https://www.youtube.com/shorts/X6QFbm5Q3Ug:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents + Cloud Architecture
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795146,16 +795164,9 @@ https://www.youtube.com/shorts/wEe6DAyNGZ0:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents & MCP
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795173,6 +795184,14 @@ https://www.youtube.com/shorts/wEe6DAyNGZ0:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents & MCP
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795196,16 +795215,9 @@ https://www.youtube.com/shorts/W3Dp91U6RiI:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + AI Agents
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795223,6 +795235,14 @@ https://www.youtube.com/shorts/W3Dp91U6RiI:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + AI Agents
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 3
   yt_likes: 0
@@ -795244,16 +795264,9 @@ https://www.youtube.com/shorts/HUvO6fx9_6s:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents + LangGraph
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795271,6 +795284,14 @@ https://www.youtube.com/shorts/HUvO6fx9_6s:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents + LangGraph
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 1
   yt_likes: 0
@@ -795294,16 +795315,9 @@ https://www.youtube.com/shorts/CcjFDvCdxfk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents + RAG
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795321,6 +795335,14 @@ https://www.youtube.com/shorts/CcjFDvCdxfk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents + RAG
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 1
   yt_likes: 0
@@ -795343,16 +795365,9 @@ https://www.youtube.com/shorts/SqL8d_pUIiM:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + MLOps
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795370,6 +795385,14 @@ https://www.youtube.com/shorts/SqL8d_pUIiM:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + MLOps
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795393,16 +795416,9 @@ https://www.youtube.com/shorts/M3z_I2I8MJc:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents + LLM Reasoning Models
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795420,6 +795436,14 @@ https://www.youtube.com/shorts/M3z_I2I8MJc:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents + LLM Reasoning Models
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 1
   yt_likes: 0
@@ -795442,16 +795466,9 @@ https://www.youtube.com/shorts/-lmODwav-g4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents + Cloud Native LLM Pipelines
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795469,6 +795486,14 @@ https://www.youtube.com/shorts/-lmODwav-g4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents + Cloud Native LLM Pipelines
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 1
   yt_likes: 0
@@ -795492,16 +795517,9 @@ https://www.youtube.com/shorts/IUh4NZGtYWc:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI Agents & MCP
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795519,6 +795537,14 @@ https://www.youtube.com/shorts/IUh4NZGtYWc:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI Agents & MCP
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795542,16 +795568,9 @@ https://www.youtube.com/shorts/50bN3fLq38I:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI and Future Operations
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795569,6 +795588,14 @@ https://www.youtube.com/shorts/50bN3fLq38I:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI and Future Operations
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795591,16 +795618,9 @@ https://www.youtube.com/shorts/PfHp3mmzEe4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: AI and Future Operations
-  category: AI and Future Operations
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795618,6 +795638,14 @@ https://www.youtube.com/shorts/PfHp3mmzEe4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: AI and Future Operations
+  category: AI and Future Operations
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -795640,16 +795668,9 @@ https://www.youtube.com/shorts/HZdH-LANNmk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795667,6 +795688,14 @@ https://www.youtube.com/shorts/HZdH-LANNmk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 5
   yt_likes: 0
@@ -795690,16 +795719,9 @@ https://www.youtube.com/shorts/PLSg1Y2Qc8E:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795717,6 +795739,14 @@ https://www.youtube.com/shorts/PLSg1Y2Qc8E:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 16
   yt_likes: 0
@@ -795740,16 +795770,9 @@ https://www.youtube.com/shorts/F6KbsTZaptk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795767,6 +795790,14 @@ https://www.youtube.com/shorts/F6KbsTZaptk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -795791,16 +795822,9 @@ https://www.youtube.com/shorts/9zJphzcHFUk:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: OpenTelemetry, eBPF, OpenCost, Kubernetes, Docker
-  category: Observability and Monitoring
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795818,6 +795842,14 @@ https://www.youtube.com/shorts/9zJphzcHFUk:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: OpenTelemetry, eBPF, OpenCost, Kubernetes, Docker
+  category: Observability and Monitoring
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 6
   yt_likes: 0
@@ -795841,16 +795873,9 @@ https://www.youtube.com/shorts/JoIUoGHiT_8:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795868,6 +795893,14 @@ https://www.youtube.com/shorts/JoIUoGHiT_8:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 3
   yt_likes: 0
@@ -795890,16 +795923,9 @@ https://www.youtube.com/shorts/qMQPEvcdbn8:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: PostgreSQL + Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795917,6 +795943,14 @@ https://www.youtube.com/shorts/qMQPEvcdbn8:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: PostgreSQL + Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 1
@@ -795940,16 +795974,9 @@ https://www.youtube.com/shorts/C5_t_JlUd1o:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Apache Kafka / Debezium CDC / PostgreSQL
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -795967,6 +795994,14 @@ https://www.youtube.com/shorts/C5_t_JlUd1o:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Apache Kafka / Debezium CDC / PostgreSQL
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -795991,16 +796026,9 @@ https://www.youtube.com/shorts/f1e3zbMt5ds:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes + MLOps
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796018,6 +796046,14 @@ https://www.youtube.com/shorts/f1e3zbMt5ds:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes + MLOps
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 1
@@ -796042,16 +796078,9 @@ https://www.youtube.com/shorts/5rtMWPU8O8I:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796069,6 +796098,14 @@ https://www.youtube.com/shorts/5rtMWPU8O8I:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -796093,16 +796130,9 @@ https://www.youtube.com/shorts/EB_VRvbFcl4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796120,6 +796150,14 @@ https://www.youtube.com/shorts/EB_VRvbFcl4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -796144,16 +796182,9 @@ https://www.youtube.com/shorts/F1wUROEkHyU:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796171,6 +796202,14 @@ https://www.youtube.com/shorts/F1wUROEkHyU:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 0
   yt_likes: 0
@@ -796194,16 +796233,9 @@ https://www.youtube.com/shorts/f4t9I7E9PNg:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796221,6 +796253,14 @@ https://www.youtube.com/shorts/f4t9I7E9PNg:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 13
   yt_likes: 0
@@ -796244,16 +796284,9 @@ https://www.youtube.com/shorts/9IwV5d5vBFc:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Serverless Containers (Azure Container Apps, Google Cloud Run, AWS Fargate)
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796271,6 +796304,14 @@ https://www.youtube.com/shorts/9IwV5d5vBFc:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Serverless Containers (Azure Container Apps, Google Cloud Run, AWS Fargate)
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 22
   yt_likes: 0
@@ -796294,16 +796335,9 @@ https://www.youtube.com/shorts/DCKagaDxWLQ:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796321,6 +796355,14 @@ https://www.youtube.com/shorts/DCKagaDxWLQ:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 6
   yt_likes: 0
@@ -796345,16 +796387,9 @@ https://www.youtube.com/shorts/FTYNStOBJ4s:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796372,6 +796407,14 @@ https://www.youtube.com/shorts/FTYNStOBJ4s:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 8
   yt_likes: 0
@@ -796396,16 +796439,9 @@ https://www.youtube.com/shorts/BUuSOd0D-Uo:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796423,6 +796459,14 @@ https://www.youtube.com/shorts/BUuSOd0D-Uo:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 4
   yt_likes: 0
@@ -796446,16 +796490,9 @@ https://www.youtube.com/shorts/T8K-DcR8Z_0:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796473,6 +796510,14 @@ https://www.youtube.com/shorts/T8K-DcR8Z_0:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 2
   yt_likes: 0
@@ -796495,16 +796540,9 @@ https://www.youtube.com/shorts/AOa4Os_NSFU:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: GitOps / Argo CD / Bitbucket Pipelines
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796522,6 +796560,14 @@ https://www.youtube.com/shorts/AOa4Os_NSFU:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: GitOps / Argo CD / Bitbucket Pipelines
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 9
   yt_likes: 0
@@ -796545,16 +796591,9 @@ https://www.youtube.com/shorts/2ffpzxZmYK4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: PostgreSQL + Kafka + AI/RAG Engines
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796572,6 +796611,14 @@ https://www.youtube.com/shorts/2ffpzxZmYK4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: PostgreSQL + Kafka + AI/RAG Engines
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 15
   yt_likes: 0
@@ -796594,16 +796641,9 @@ https://www.youtube.com/shorts/bdVQCwHbLX4:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Docker
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796621,6 +796661,14 @@ https://www.youtube.com/shorts/bdVQCwHbLX4:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Docker
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 26
   yt_likes: 0
@@ -796644,16 +796692,9 @@ https://www.youtube.com/shorts/ah8Tjp5ic7Q:
   resource_type: Video
   complexity: Intermediate
   is_microservice: false
-  is_featured_video: true
-  is_short: true
-  is_podcast: false
-  is_nubenetes: true
-  is_enriched: true
-  video_order: 25
-  technology: Kubernetes
-  category: Architecture and Cloud Strategy
   status: online
   addition_method: automatic
+  content_hash: null
   health_score: 100.0
   last_checked: 1796846416
   needs_ai_refresh: false
@@ -796671,6 +796712,14 @@ https://www.youtube.com/shorts/ah8Tjp5ic7Q:
   v2_locations:
   - index.md
   youtube_mosaic: {}
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Kubernetes
+  category: Architecture and Cloud Strategy
   source_provenance: Official @nubenetes YouTube Channel
   yt_views: 3
   yt_likes: 0
