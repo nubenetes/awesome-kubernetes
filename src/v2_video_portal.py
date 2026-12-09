@@ -226,6 +226,8 @@ def is_nubenetes_video(url: str, entry: dict) -> bool:
     """Return True if the video belongs to the official @nubenetes channel (NotebookLM series)."""
     if not isinstance(entry, dict):
         return False
+    if bool(entry.get("is_nubenetes")):
+        return True
     comp = str(entry.get("company") or "").strip().lower()
     prov = str(entry.get("source_provenance") or "").strip().lower()
     title = str(entry.get("title") or "").strip().lower()
@@ -968,7 +970,9 @@ def build_video_spotlight_md(
         dyn_pod_pool = [
             (u, e)
             for u, e in unpinned
-            if not bool(e.get("highlight_podcast")) and is_podcast_video(u, e)
+            if not bool(e.get("highlight_podcast"))
+            and is_nubenetes_video(u, e)
+            and is_podcast_video(u, e)
         ]
         dyn_pod_pool.sort(key=_media_sort_key)
         podcasts_selected = _select_balanced_media(
@@ -978,13 +982,14 @@ def build_video_spotlight_md(
             pinned_first=pinned_pod_pool,
         )
 
-    # Tab 2 (1-click switch): Long-Form Architectural Deep Dives (4 visible + 16 expandable = 20, non-short & non-podcast)
+    # Tab 2 (1-click switch): Strictly @nubenetes NotebookLM Long-Form Deep Dives (4 + 16 = 20, non-short & non-podcast)
     deep_dives_selected: list[tuple[str, dict, bool]] = []
     if max_deep_dives > 0:
         dyn_deep_pool = [
             (u, e)
             for u, e in unpinned
             if not bool(e.get("highlight_podcast"))
+            and is_nubenetes_video(u, e)
             and not is_short_video(u, e)
             and not is_podcast_video(u, e)
         ]
@@ -1354,11 +1359,11 @@ def build_video_spotlight_md(
         ])
         if podcasts_selected:
             lines.append(
-                f'<label for="media-tab-podcasts" class="video-media-tabs__pill video-media-tabs__pill--podcasts">🎙️ Deep-Dive Podcasts <span class="video-media-tabs__count">{pod_count}</span></label>'
+                f'<label for="media-tab-podcasts" class="video-media-tabs__pill video-media-tabs__pill--podcasts">🎙️ Nubenetes Podcasts <span class="video-media-tabs__count">{pod_count}</span></label>'
             )
         if deep_dives_selected:
             lines.append(
-                f'<label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Long-Form Deep Dives <span class="video-media-tabs__count">{deep_count}</span></label>'
+                f'<label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">{deep_count}</span></label>'
             )
         lines.extend([
             '</div>',
