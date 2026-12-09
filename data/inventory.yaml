@@ -768021,7 +768021,7 @@ https://www.youtube.com/shorts/RmZzaj9eT8U:
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-09-25T08:54:53Z'
   yt_duration: '1:06'
-https://www.youtube.com/watch?v=BKkvEATTGfo:
+https://www.youtube.com/watch?v=cby_y52Z_1I:
   title: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast
   description: 'Official @nubenetes Spanish architectural deep dive: La nueva arquitectura
     de Azure Landing Zones | Masterclass en Español Podcast. [SPANISH CONTENT]'
@@ -768510,7 +768510,7 @@ https://www.youtube.com/watch?v=IZBAQg3kP7c:
   yt_duration: '7:57'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-10-14T16:20:59Z'
-https://www.youtube.com/watch?v=I3iPK1lsINw:
+https://www.youtube.com/watch?v=E7WVRMtjptc:
   title: 'Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars
     y Alertas 2 AM'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
@@ -768551,7 +768551,7 @@ https://www.youtube.com/watch?v=I3iPK1lsINw:
   yt_duration: '23:58'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-10-10T13:59:10Z'
-https://www.youtube.com/watch?v=6Yvs6DSSUdI:
+https://www.youtube.com/watch?v=619vRkOOQBQ:
   title: 'Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry
     OBI'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Observabilidad
@@ -768752,7 +768752,7 @@ https://www.youtube.com/watch?v=n-Ha2MPAoi0:
   yt_duration: '6:57'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-10-07T12:56:57Z'
-https://www.youtube.com/watch?v=5XYbAeKnSLs:
+https://www.youtube.com/watch?v=D0VUU8TPfYA:
   title: 'Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
     de Trazas y Logs con eBPF: De la Alerta al Código. [SPANISH CONTENT]'
@@ -768792,7 +768792,7 @@ https://www.youtube.com/watch?v=5XYbAeKnSLs:
   yt_duration: '25:26'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-10-07T12:55:39Z'
-https://www.youtube.com/watch?v=kP_FrCcn_jE:
+https://www.youtube.com/watch?v=Fm_idyBSdmM:
   title: 'Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel
     eBPF (OBI)'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
@@ -768833,7 +768833,7 @@ https://www.youtube.com/watch?v=kP_FrCcn_jE:
   yt_duration: '12:50'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-10-07T10:49:21Z'
-https://www.youtube.com/watch?v=mpSVsUIpaMc:
+https://www.youtube.com/watch?v=pJYsOar1bBE:
   title: 'Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry
     OBI'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Correlación
@@ -769441,7 +769441,7 @@ https://www.youtube.com/watch?v=9-SEY9DKrFA:
   yt_duration: '7:59'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-09-10T13:36:37Z'
-https://www.youtube.com/watch?v=oM3wSq-ECCc:
+https://www.youtube.com/watch?v=gsjv4TNxOM4:
   title: 'Podcast: Despliegues en GKE sin intervención humana'
   description: 'Official @nubenetes Spanish architectural deep dive: Podcast: Despliegues
     en GKE sin intervención humana. [SPANISH CONTENT]'
@@ -769481,7 +769481,7 @@ https://www.youtube.com/watch?v=oM3wSq-ECCc:
   yt_duration: '17:47'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-09-10T11:28:31Z'
-https://www.youtube.com/watch?v=kQpkRmtZWgE:
+https://www.youtube.com/watch?v=qHasaUQdnto:
   title: 'Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad
     sin contraseñas'
   description: 'Official @nubenetes Spanish architectural deep dive: Terraform en
@@ -769524,7 +769524,7 @@ https://www.youtube.com/watch?v=kQpkRmtZWgE:
   yt_duration: '30:57'
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
   yt_published_at: '2026-09-10T10:29:45Z'
-https://www.youtube.com/watch?v=NMSyPk3JgOQ:
+https://www.youtube.com/watch?v=lhuAUrig8jI:
   title: 'Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni
     ClickOps'
   description: 'Official @nubenetes Spanish architectural deep dive: Terraform en
@@ -793008,26 +793008,35 @@ https://github.com/ZerologCH/proxy-converter:
     to Kubernetes Gateway API (`gateway.networking.k8s.io/v1`) (plus 10 reverse-proxy
     formats) with fail-loud security-loss diagnostics, cutover runbooks, and zero
     server uploads.'
+  year: '2026'
+  stars: 3
   ai_summary: MIT-licensed local-first Rust/WebAssembly converter and offline CLI
     that translates Kubernetes Ingress NGINX (`networking.k8s.io/v1`) manifests to
     Kubernetes Gateway API (`gateway.networking.k8s.io/v1`) (plus 10 reverse-proxy
     formats) with fail-loud security-loss diagnostics, cutover runbooks, and zero
     server uploads.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-09T15:26:52.772265+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Networking & Service Mesh
   - Kubernetes Networking
   - Kubernetes Gateway API
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-networking.md
   v2_locations:
   - kubernetes-networking.md
-  addition_method: manual
-  discovered_at: '2026-12-09T15:26:52.772265+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
