@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 960" width="1320" height="960" role="img" aria-labelledby="k8s-stop-signals-title k8s-stop-signals-desc">
+  <title id="k8s-stop-signals-title">Kubernetes 1.38 (KEP-4960): Container Stop Signals</title>
+  <desc id="k8s-stop-signals-desc">Vendor-neutral Kubernetes 1.38 KEP-4960 manifest example and signal resolution flow using lifecycle.stopSignal for zero-downtime graceful shutdown.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="mint-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CCFBF1" />
+      <stop offset="50%" stop-color="#E6FFFA" />
+      <stop offset="100%" stop-color="#D1FAE5" />
+    </linearGradient>
+    <filter id="card-shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.10" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1320" height="960" fill="url(#mint-bg)" />
+  <rect x="14" y="14" width="1292" height="932" rx="18" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5" />
+  <text x="38.0" y="46.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="30" font-weight="800" fill="#0F172A" data-bg="#F0FDFA" data-role="title">Kubernetes 1.38 (KEP-4960): Container Stop Signals</text>
+  <text x="38.0" y="80.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F766E" data-bg="#F0FDFA" data-role="subtitle">MANIFEST-LEVEL GRACEFUL SHUTDOWN WITH LIFECYCLE.STOPSIGNAL (BETA IN 1.38 · ALPHA IN 1.33)</text>
+  <rect x="1044" y="34" width="240" height="36" rx="18" fill="#0F766E" />
+  <text x="1164.0" y="52.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FFFFFF" data-bg="#0F766E" data-role="header-badge">KEP-4960 · SIG-NODE · BETA 1.38</text>
+  <rect x="36" y="114" width="676" height="790" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5" filter="url(#card-shadow)" />
+  <path d="M 50,114 H 698 A 14,14 0 0 1 712,128 V 156 H 36 V 128 A 14,14 0 0 1 50,114 Z" fill="#1E293B" />
+  <line x1="36" y1="156" x2="712" y2="156" stroke="#334155" stroke-width="1" />
+  <circle cx="60" cy="135" r="6.5" fill="#EF4444" />
+  <circle cx="81" cy="135" r="6.5" fill="#F59E0B" />
+  <circle cx="102" cy="135" r="6.5" fill="#10B981" />
+  <text x="392.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="600" fill="#E2E8F0" data-bg="#1E293B" data-role="window-title">nginx-graceful-stop.yaml · apps/v1 Deployment</text>
+  <text x="62.0" y="176.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 1</text>
+  <text x="76" y="176.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">apiVersion</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">apps/v1</tspan></text>
+  <text x="62.0" y="197.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 2</text>
+  <text x="76" y="197.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">kind</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">Deployment</tspan></text>
+  <text x="62.0" y="219.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 3</text>
+  <text x="76" y="219.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">metadata</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="241.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 4</text>
+  <text x="76" y="241.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">  name</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx-graceful-stop</tspan></text>
+  <text x="62.0" y="263.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 5</text>
+  <text x="76" y="263.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">  labels</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="285.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 6</text>
+  <text x="76" y="285.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">    app</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx-graceful-stop</tspan></text>
+  <text x="62.0" y="306.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 7</text>
+  <text x="76" y="306.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">spec</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="328.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 8</text>
+  <text x="76" y="328.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">  replicas</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDE047" data-bg="#0F172A">2</tspan></text>
+  <text x="62.0" y="350.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno"> 9</text>
+  <text x="76" y="350.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">  selector</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="372.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">10</text>
+  <text x="76" y="372.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">    matchLabels</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="394.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">11</text>
+  <text x="76" y="394.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">      app</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx-graceful-stop</tspan></text>
+  <text x="62.0" y="415.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">12</text>
+  <text x="76" y="415.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">  template</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="437.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">13</text>
+  <text x="76" y="437.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">    metadata</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="459.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">14</text>
+  <text x="76" y="459.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">      labels</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="481.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">15</text>
+  <text x="76" y="481.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">        app</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx-graceful-stop</tspan></text>
+  <text x="62.0" y="503.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">16</text>
+  <text x="76" y="503.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">    spec</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <rect x="38" y="514.3" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="514.3" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="524.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">17</text>
+  <text x="76" y="524.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#5EEAD4" data-bg="#16253B">      os</tspan><tspan fill="#CBD5E1" data-bg="#16253B">:</tspan></text>
+  <rect x="38" y="536.1" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="536.1" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="546.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">18</text>
+  <text x="76" y="546.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#5EEAD4" data-bg="#16253B">        name</tspan><tspan fill="#CBD5E1" data-bg="#16253B">: </tspan><tspan fill="#FDE047" data-bg="#16253B">linux</tspan><tspan fill="#94A3B8" data-bg="#16253B">             # required for stopSignal</tspan></text>
+  <rect x="38" y="557.9" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="557.9" width="4" height="21.0" fill="#38BDF8" />
+  <text x="62.0" y="568.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">19</text>
+  <text x="76" y="568.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#16253B">      terminationGracePeriodSeconds</tspan><tspan fill="#CBD5E1" data-bg="#16253B">: </tspan><tspan fill="#FDE047" data-bg="#16253B">45</tspan><tspan fill="#94A3B8" data-bg="#16253B">  # time before SIGKILL</tspan></text>
+  <text x="62.0" y="590.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">20</text>
+  <text x="76" y="590.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">      containers</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="612.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">21</text>
+  <text x="76" y="612.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">        - name</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx</tspan></text>
+  <text x="62.0" y="633.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">22</text>
+  <text x="76" y="633.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">          image</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">nginx:1.27</tspan></text>
+  <text x="62.0" y="655.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">23</text>
+  <text x="76" y="655.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">          ports</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="677.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">24</text>
+  <text x="76" y="677.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">            - containerPort</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDE047" data-bg="#0F172A">80</tspan></text>
+  <rect x="38" y="688.7" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="688.7" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="699.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">25</text>
+  <text x="76" y="699.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#5EEAD4" data-bg="#16253B">          lifecycle</tspan><tspan fill="#CBD5E1" data-bg="#16253B">:</tspan></text>
+  <rect x="38" y="710.5" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="710.5" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="721.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">26</text>
+  <text x="76" y="721.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#CBD5E1" data-bg="#16253B">            # SIGQUIT lets NGINX drain in-flight requests</tspan></text>
+  <rect x="38" y="732.3" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="732.3" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="742.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">27</text>
+  <text x="76" y="742.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#CBD5E1" data-bg="#16253B">            # Linux: POSIX signals | Windows: SIGTERM/SIGKILL</tspan></text>
+  <rect x="38" y="754.1" width="672" height="21.0" fill="#16253B" />
+  <rect x="38" y="754.1" width="4" height="21.0" fill="#14B8A6" />
+  <text x="62.0" y="764.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#16253B" data-role="yaml-lineno">28</text>
+  <text x="76" y="764.6" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#16253B" data-role="yaml-line" xml:space="preserve"><tspan fill="#5EEAD4" data-bg="#16253B">            stopSignal</tspan><tspan fill="#CBD5E1" data-bg="#16253B">: </tspan><tspan fill="#FDE047" data-bg="#16253B">SIGQUIT</tspan></text>
+  <text x="62.0" y="786.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">29</text>
+  <text x="76" y="786.4" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">          resources</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="808.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">30</text>
+  <text x="76" y="808.2" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">            requests</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">:</tspan></text>
+  <text x="62.0" y="830.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">31</text>
+  <text x="76" y="830.0" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">              cpu</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">&quot;100m&quot;</tspan></text>
+  <text x="62.0" y="851.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="500" fill="#94A3B8" data-bg="#0F172A" data-role="yaml-lineno">32</text>
+  <text x="76" y="851.8" dominant-baseline="central" class="font-mono" font-size="13.2" font-weight="500" fill="#CBD5E1" data-bg="#0F172A" data-role="yaml-line" xml:space="preserve"><tspan fill="#7DD3FC" data-bg="#0F172A">              memory</tspan><tspan fill="#CBD5E1" data-bg="#0F172A">: </tspan><tspan fill="#FDBA74" data-bg="#0F172A">&quot;64Mi&quot;</tspan></text>
+  <rect x="50" y="864" width="648" height="28" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <text x="374.0" y="878.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.0" font-weight="600" fill="#5EEAD4" data-bg="#1E293B" data-role="code-footer">Validates resources.requests nesting + explicit spec.os.name + lifecycle.stopSignal</text>
+  <rect x="736" y="114" width="548" height="246" rx="14" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5" filter="url(#card-shadow)" />
+  <rect x="754" y="130" width="142" height="22" rx="11" fill="#0F766E" />
+  <text x="825.0" y="141.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FFFFFF" data-bg="#0F766E" data-role="card-badge">PRECEDENCE ORDER</text>
+  <text x="908.0" y="141.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="16.5" font-weight="800" fill="#0F172A" data-bg="#FFFFFF" data-role="card-title">1. Manifest Wins Over Image &amp; Runtime</text>
+  <rect x="754" y="166" width="512" height="50" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5" />
+  <circle cx="776" cy="191" r="12" fill="#0F766E" />
+  <text x="776.0" y="191.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FFFFFF" data-bg="#0F766E" data-role="step-num">1</text>
+  <text x="798.0" y="183.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#F0FDFA" data-role="step-title">Pod Manifest (lifecycle.stopSignal)</text>
+  <text x="798.0" y="201.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="500" fill="#334155" data-bg="#F0FDFA" data-role="step-detail">Highest priority — overrides image STOPSIGNAL cleanly (e.g., SIGQUIT)</text>
+  <line x1="776" y1="216" x2="776" y2="224" stroke="#0F766E" stroke-width="2" />
+  <polygon points="776,227 772,222 780,222" fill="#0F766E" />
+  <rect x="754" y="228" width="512" height="50" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="776" cy="253" r="12" fill="#334155" />
+  <text x="776.0" y="253.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FFFFFF" data-bg="#334155" data-role="step-num">2</text>
+  <text x="798.0" y="245.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#F8FAFC" data-role="step-title">Container Image (Dockerfile STOPSIGNAL)</text>
+  <text x="798.0" y="263.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="step-detail">Used when manifest leaves stopSignal unset; requires custom rebuild</text>
+  <line x1="776" y1="278" x2="776" y2="286" stroke="#0F766E" stroke-width="2" />
+  <polygon points="776,289 772,284 780,284" fill="#0F766E" />
+  <rect x="754" y="290" width="512" height="50" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="776" cy="315" r="12" fill="#475569" />
+  <text x="776.0" y="315.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FFFFFF" data-bg="#475569" data-role="step-num">3</text>
+  <text x="798.0" y="307.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#F8FAFC" data-role="step-title">Runtime Default (SIGTERM)</text>
+  <text x="798.0" y="325.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="step-detail">Applied if neither manifest nor image sets a signal (NGINX exits fast)</text>
+  <rect x="736" y="376" width="548" height="266" rx="14" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5" filter="url(#card-shadow)" />
+  <rect x="754" y="392" width="132" height="22" rx="11" fill="#0369A1" />
+  <text x="820.0" y="403.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FFFFFF" data-bg="#0369A1" data-role="card-badge">EXECUTION PATH</text>
+  <text x="898.0" y="403.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="16.5" font-weight="800" fill="#0F172A" data-bg="#FFFFFF" data-role="card-title">2. How KEP-4960 Delivers the Signal</text>
+  <rect x="754.0" y="430.0" width="240.0" height="64.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="774.0" cy="450.0" r="10.5" fill="#0369A1" />
+  <text x="774.0" y="450.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#0369A1" data-role="cri-num">1</text>
+  <text x="792.0" y="450.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#0F172A" data-bg="#F8FAFC" data-role="cri-title">API Server</text>
+  <text x="768.0" y="469.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">Validates stopSignal</text>
+  <text x="768.0" y="483.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">against spec.os.name</text>
+  <rect x="1026.0" y="430.0" width="240.0" height="64.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="1046.0" cy="450.0" r="10.5" fill="#0F766E" />
+  <text x="1046.0" y="450.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#0F766E" data-role="cri-num">2</text>
+  <text x="1064.0" y="450.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#0F172A" data-bg="#F8FAFC" data-role="cri-title">kubelet</text>
+  <text x="1040.0" y="469.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">Resolves manifest &gt;</text>
+  <text x="1040.0" y="483.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">image &gt; SIGTERM priority</text>
+  <rect x="754.0" y="520.0" width="240.0" height="64.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="774.0" cy="540.0" r="10.5" fill="#4338CA" />
+  <text x="774.0" y="540.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#4338CA" data-role="cri-num">3</text>
+  <text x="792.0" y="540.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#0F172A" data-bg="#F8FAFC" data-role="cri-title">CRI Runtime</text>
+  <text x="768.0" y="559.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">containerd / CRI-O</text>
+  <text x="768.0" y="573.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">receives CRI stopSignal</text>
+  <rect x="1026.0" y="520.0" width="240.0" height="64.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <circle cx="1046.0" cy="540.0" r="10.5" fill="#047857" />
+  <text x="1046.0" y="540.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#047857" data-role="cri-num">4</text>
+  <text x="1064.0" y="540.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#0F172A" data-bg="#F8FAFC" data-role="cri-title">Container Process</text>
+  <text x="1040.0" y="559.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">Receives SIGQUIT &amp;</text>
+  <text x="1040.0" y="573.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="500" fill="#334155" data-bg="#F8FAFC" data-role="cri-line">drains active traffic</text>
+  <line x1="997.0" y1="462.0" x2="1017.0" y2="462.0" stroke="#0369A1" stroke-width="2" />
+  <polygon points="1023.0,462.0 1016.0,458.0 1016.0,466.0" fill="#0369A1" />
+  <line x1="997.0" y1="552.0" x2="1017.0" y2="552.0" stroke="#0369A1" stroke-width="2" />
+  <polygon points="1023.0,552.0 1016.0,548.0 1016.0,556.0" fill="#0369A1" />
+  <path d="M 1146.0,496.0 L 1146.0,507.0 L 874.0,507.0 L 874.0,513.0" fill="none" stroke="#0369A1" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="874.0,518.0 869.5,512.0 878.5,512.0" fill="#0369A1" />
+  <rect x="754" y="596" width="512" height="32" rx="8" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.2" />
+  <text x="1010.0" y="612.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#155E75" data-bg="#ECFEFF" data-role="status-callout">Observed signal reported in status.containerStatuses[].stopSignal</text>
+  <rect x="736" y="658" width="548" height="246" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5" filter="url(#card-shadow)" />
+  <rect x="754" y="674" width="144" height="22" rx="11" fill="#B45309" />
+  <text x="826.0" y="685.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FFFFFF" data-bg="#B45309" data-role="card-badge">ROLLOUT CHECKLIST</text>
+  <text x="910.0" y="685.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="16.5" font-weight="800" fill="#0F172A" data-bg="#FFFFFF" data-role="card-title">3. Production Prerequisites</text>
+  <rect x="754" y="710" width="512" height="52" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2" />
+  <rect x="764" y="723" width="38" height="26" rx="7" fill="#0F766E" />
+  <text x="783.0" y="736.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#0F766E" data-role="req-badge">OS</text>
+  <text x="812.0" y="727.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#FFFBEB" data-role="req-title">Set spec.os.name explicitly</text>
+  <text x="812.0" y="746.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.6" font-weight="500" fill="#334155" data-bg="#FFFBEB" data-role="req-detail">Linux allows standard POSIX signals; Windows allows SIGTERM and SIGKILL only.</text>
+  <rect x="754" y="772" width="512" height="52" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2" />
+  <rect x="764" y="785" width="38" height="26" rx="7" fill="#0369A1" />
+  <text x="783.0" y="798.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#0369A1" data-role="req-badge">CRI</text>
+  <text x="812.0" y="789.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#FFFBEB" data-role="req-title">Verify containerd / CRI-O support</text>
+  <text x="812.0" y="808.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.6" font-weight="500" fill="#334155" data-bg="#FFFBEB" data-role="req-detail">Older CRI runtimes ignore the new field and silently fall back to SIGTERM.</text>
+  <rect x="754" y="834" width="512" height="52" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2" />
+  <rect x="764" y="847" width="38" height="26" rx="7" fill="#B45309" />
+  <text x="783.0" y="860.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FFFFFF" data-bg="#B45309" data-role="req-badge">GRC</text>
+  <text x="812.0" y="851.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#0F172A" data-bg="#FFFBEB" data-role="req-title">Size terminationGracePeriodSeconds</text>
+  <text x="812.0" y="870.0" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.6" font-weight="500" fill="#334155" data-bg="#FFFBEB" data-role="req-detail">Give workloads enough time (e.g., 45s) to finish draining before SIGKILL.</text>
+  <text x="660.0" y="932.0" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.0" font-weight="600" fill="#334155" data-bg="#F0FDFA" data-role="footer-text">Nubenetes V2 · Kubernetes Lifecycle Reference: KEP-4960 Container Stop Signals</text>
+</svg>
