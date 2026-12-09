@@ -398,6 +398,44 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+## OpenTelemetry eBPF OpenCost Kubernetes Docker
+
+<div id="video-9zJphzcHFUk" class="v2-video-anchor"></div>
+
+??? note "🎬 From docker logs -f to OpenTelemetry, eBPF & OpenCost Chargeback"
+    !!! info "Architectural Summary"
+        This video outlines the evolution of cloud-native observability and cost management across architectural stages—transitioning from basic imperative tools like 'docker logs -f' and SSH to advanced automated telemetry via OpenTelemetry, zero-code eBPF tracing, and OpenCost FinOps attribution. For a 2026 enterprise landscape, this progression highlights the mandatory shift toward unified data pipelines and granular resource chargeback necessary for complex, distributed microservice and AI agent ecosystems.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="9zJphzcHFUk" data-video-url="https://www.youtube.com/embed/9zJphzcHFUk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9zJphzcHFUk/hqdefault.jpg" alt="From docker logs -f to OpenTelemetry, eBPF & OpenCost Chargeback" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## GitOps Argo CD Bitbucket Pipelines
+
+<div id="video-AOa4Os_NSFU" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)"
+    !!! info "Architectural Summary"
+        Scaling microservices deployment via individual Bitbucket pipelines SSHing into shared virtual machines creates critical Docker Compose race conditions and environmental configuration drift. Transitioning to a GitOps model—using Bitbucket exclusively for signed OCI artifact builds while delegating state reconciliation to Argo CD—ensures declarative consistency and robust enterprise deployment pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="AOa4Os_NSFU" data-video-url="https://www.youtube.com/embed/AOa4Os_NSFU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AOa4Os_NSFU/hqdefault.jpg" alt="Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Terraform Microsoft Entra ID
 
 <div id="video-7ysQYvgPIDE" class="v2-video-anchor"></div>
@@ -629,6 +667,40 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" data-video-id="Ob40Zpmhtkc" data-video-url="https://www.youtube.com/embed/Ob40Zpmhtkc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/Ob40Zpmhtkc/hqdefault.jpg" alt="How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-49cMZpMAC3E" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20 [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Analiza los fundamentos matemáticos y operativos de Red Hat OpenShift 4.20, enfocándose en la resiliencia del plano de control, el umbral crítico de 10ms en etcd, y estrategias avanzadas de observabilidad con Prometheus, Loki y OpenTelemetry. Examina cómo los SLOs y las métricas de cola (P99) previenen fallos sistémicos en entornos empresariales de misión crítica.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="49cMZpMAC3E" data-video-url="https://www.youtube.com/embed/49cMZpMAC3E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/49cMZpMAC3E/hqdefault.jpg" alt="Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-cqKceEU8Wv0" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Evita la bancarrota en Datadog por logs en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This architectural breakdown addresses runaway observability costs in enterprise OpenShift environments by implementing FinOps strategies and edge-filtering via the Datadog Operator. It details how to optimize ingest-versus-index ratios, exclude noisy system namespaces, and configure worker-node level collection rules to maintain critical telemetry visibility without unexpected billing spikes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cqKceEU8Wv0" data-video-url="https://www.youtube.com/embed/cqKceEU8Wv0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cqKceEU8Wv0/hqdefault.jpg" alt="Podcast: Evita la bancarrota en Datadog por logs en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2027,13 +2099,13 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Cloud and Azure FinOps
+## Azure FinOps IaaS Windows Server SQL Server Terraform Bicep
 
 <div id="video-2U5_TeFImxs" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking. [SPANISH CONTENT]
+        Este caso práctico de FinOps en Azure detalla una reducción de costes del 77,4% ($173k a $39k al mes) en entornos híbridos complejos mediante la optimización de cómputo con Azure Hybrid Benefit, enmascaramiento de núcleos para SQL Server IaaS, modernización de almacenamiento con Premium SSD v2 y racionalización de redes híbridas y telemetría.
 
     <center markdown="1">
 
@@ -2046,16 +2118,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-MdQ59TwA0dg" class="v2-video-anchor"></div>
+## Backstage Kubernetes GitOps DevOps
 
-??? note "🎬 Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas [SPANISH CONTENT]"
+<div id="video-NdCANtajHOw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Backstage y la paradoja de la velocidad [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking. [SPANISH CONTENT]
+        This architectural reflection explores platform engineering principles to combat the paradox of speed in enterprise development, where tool proliferation creates cognitive load and bottlenecks. It examines how Spotify Backstage centralizes software catalogs, enforces technical governance, and implements homogeneous templates ('Golden Paths') to streamline cloud-native workflows on Kubernetes, GitOps, and Jenkins infrastructures.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MdQ59TwA0dg" data-video-url="https://www.youtube.com/embed/MdQ59TwA0dg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MdQ59TwA0dg/hqdefault.jpg" alt="Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="NdCANtajHOw" data-video-url="https://www.youtube.com/embed/NdCANtajHOw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NdCANtajHOw/hqdefault.jpg" alt="Podcast: Backstage y la paradoja de la velocidad" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2063,52 +2137,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-M9kpx1CLpJk" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Azure FinOps Hacks to Save Millions"
-    !!! info "Architectural Summary"
-        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="M9kpx1CLpJk" data-video-url="https://www.youtube.com/embed/M9kpx1CLpJk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/M9kpx1CLpJk/hqdefault.jpg" alt="Podcast: Azure FinOps Hacks to Save Millions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Terraform and Vision 2026
+## IaC Terraform Azure
 
 <div id="video--xpgPfUjr-A" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline"
     !!! info "Architectural Summary"
-        Details enterprise Azure Terraform baselines with passwordless OIDC, Azure Verified Modules, and sovereign DevSecOps guardrails.
+        An architectural masterclass on engineering zero-clickops infrastructure baselines in Microsoft Azure, focusing on unbreakable security rails, Hub-and-Spoke networking, private endpoints, and shift-left governance with automated policy validation.
 
     <center markdown="1">
 
     <div class="video-lazy-container" data-video-id="-xpgPfUjr-A" data-video-url="https://www.youtube.com/embed/-xpgPfUjr-A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/-xpgPfUjr-A/hqdefault.jpg" alt="Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-gPme_wes-PY" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: 02 Vision 2026 Azure Terraform Blueprint"
-    !!! info "Architectural Summary"
-        Details enterprise Azure Terraform baselines with passwordless OIDC, Azure Verified Modules, and sovereign DevSecOps guardrails.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="gPme_wes-PY" data-video-url="https://www.youtube.com/embed/gPme_wes-PY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gPme_wes-PY/hqdefault.jpg" alt="Podcast: 02 Vision 2026 Azure Terraform Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2122,7 +2162,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
 ??? note "🎬 Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive"
     !!! info "Architectural Summary"
-        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+        This masterclass explores the low-level systems mechanics behind OpenTelemetry eBPF Instrumentation (OBI) and in-flight trace-log correlation. It details how Linux kernel probes capture W3C traceparent headers, track thread lifecycles, and perform in-flight payload modification to eliminate observability blind spots in Kubernetes environments.
 
     <center markdown="1">
 
@@ -2139,7 +2179,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
 ??? note "🎬 Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive"
     !!! info "Architectural Summary"
-        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+        This masterclass podcast explores OpenTelemetry eBPF Instrumentation (OBI), detailing how it intercepts Linux kernel syscalls like write() and writev() to achieve zero-code trace-log correlation across distributed microservices. It covers advanced production mechanics—including the NUL byte suppression trick, 8KB buffer boundaries, and runtime buffering quirks—providing platform engineers and SREs with a blueprint for unifying cloud-native telemetry without language SDKs or image rebuilds.
 
     <center markdown="1">
 
@@ -2152,45 +2192,11 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-7k1tBN4s21s" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)"
-    !!! info "Architectural Summary"
-        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="7k1tBN4s21s" data-video-url="https://www.youtube.com/embed/7k1tBN4s21s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7k1tBN4s21s/hqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-O7h70cHnTOM" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks"
-    !!! info "Architectural Summary"
-        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="O7h70cHnTOM" data-video-url="https://www.youtube.com/embed/O7h70cHnTOM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/O7h70cHnTOM/hqdefault.jpg" alt="Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 <div id="video-VmQCXyA5Mvs" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive"
     !!! info "Architectural Summary"
-        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+        This architectural deep dive explores bridging the observability gap between client-side browser user interactions and deep Linux kernel log stamping using OpenTelemetry eBPF (OBI) and W3C Trace Context. It demonstrates how to establish an unbroken audit trail from frontend SPAs and SSR Node.js applications down to kernel-space socket and syscall interceptions for advanced distributed tracing.
 
     <center markdown="1">
 
@@ -2203,13 +2209,32 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Grafana Alloy and Telemetry
+## OpenTelemetry eBPF OBI Istio Ambient Mesh Kubernetes
+
+<div id="video-7k1tBN4s21s" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)"
+    !!! info "Architectural Summary"
+        This architectural masterclass evaluates the boundaries and trade-offs between modern sidecarless service meshes and kernel eBPF instrumentation, specifically highlighting how OpenTelemetry OBI solves the log correlation blind spot. It demonstrates that while service meshes excel at L4/L7 network security and mTLS routing, combining them with kernel-level eBPF tracing is required to achieve zero-code trace-log correlation and full-stack observability without modifying application code.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7k1tBN4s21s" data-video-url="https://www.youtube.com/embed/7k1tBN4s21s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7k1tBN4s21s/hqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Grafana Alloy
 
 <div id="video-EqcQCcN5zgA" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Grafana Alloy Telemetry Pipelines on OpenShift"
     !!! info "Architectural Summary"
-        Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines for metrics, logs, and traces on OpenShift and Kubernetes.
+        This technical masterclass details the enterprise-grade implementation of Grafana Alloy for telemetry pipelines on Red Hat OpenShift 4.x, highlighting declarative component-based syntax, secure worker node scraping via Kubelet endpoints, and OpenShift Security Context Constraints (SCC) hardening. It further explores kernel-level eBPF network telemetry and edge-based high-cardinality time-series filtering to optimize cloud egress costs before ingestion into Grafana Cloud.
 
     <center markdown="1">
 
@@ -2222,30 +2247,13 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-<div id="video-YnjO-kRt0jI" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Observabilidad en OpenShift con Grafana Alloy [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines for metrics, logs, and traces on OpenShift and Kubernetes. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="YnjO-kRt0jI" data-video-url="https://www.youtube.com/embed/YnjO-kRt0jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YnjO-kRt0jI/hqdefault.jpg" alt="Podcast: Observabilidad en OpenShift con Grafana Alloy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Air-Gapped Observability
+## Observability
 
 <div id="video-NNuMbav6Jgo" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO"
     !!! info "Architectural Summary"
-        Compares 12 enterprise observability platforms across architecture, licensing, and TCO for air-gapped OpenShift and Kubernetes environments.
+        This architectural masterclass evaluates 12 enterprise observability platforms within strictly disconnected, air-gapped hybrid cloud environments, analyzing operational trade-offs across turnkey commercial solutions, viable commercial alternatives, and engineered open-source stacks. It provides a rigorous 3-year FinOps TCO model examining infrastructure compute, storage footprints, and engineering maintenance overhead for mission-critical Kubernetes and OpenShift deployments.
 
     <center markdown="1">
 
@@ -2258,11 +2266,70 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+## OpenTelemetry eBPF
+
+<div id="video-O7h70cHnTOM" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks"
+    !!! info "Architectural Summary"
+        This masterclass podcast explores OpenTelemetry eBPF Instrumentation (OBI) for extracting native RED metrics at Ring 0 without SDKs, bridging metrics, traces, and logs via Prometheus and Mimir Exemplars. It provides platform architects and SREs with production multi-cloud deployment strategies across AWS, Azure, GCP, and OpenShift, alongside emergency incident runbooks for handling BPF map saturation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="O7h70cHnTOM" data-video-url="https://www.youtube.com/embed/O7h70cHnTOM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/O7h70cHnTOM/hqdefault.jpg" alt="Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenShift Grafana Alloy
+
+<div id="video-YnjO-kRt0jI" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Observabilidad en OpenShift con Grafana Alloy [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This technical session details the modernization of observability on Red Hat OpenShift 4.x using Grafana Alloy and the OpenTelemetry standard. It covers declarative telemetry pipelines, node-level collection strategies, least-privilege Security Context Constraints (SCC) configurations, and origin-side high-cardinality filtering for Grafana Cloud FinOps optimization.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="YnjO-kRt0jI" data-video-url="https://www.youtube.com/embed/YnjO-kRt0jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YnjO-kRt0jI/hqdefault.jpg" alt="Podcast: Observabilidad en OpenShift con Grafana Alloy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Infrastructure as Code Terraform
+
+<div id="video-gPme_wes-PY" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: 02 Vision 2026 Azure Terraform Blueprint"
+    !!! info "Architectural Summary"
+        This architectural deep-dive explores the production-grade design of the Vision 2026 Azure Terraform Blueprint, emphasizing sovereign cloud foundations, multi-subscription management, and Zero Trust security. It details the implementation of passwordless CI/CD pipelines using Azure DevOps with Workload Identity Federation (OIDC) alongside advanced tfvars engines and dynamic state isolation across environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gPme_wes-PY" data-video-url="https://www.youtube.com/embed/gPme_wes-PY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gPme_wes-PY/hqdefault.jpg" alt="Podcast: 02 Vision 2026 Azure Terraform Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kubernetes OpenShift Grafana LGTM Dynatrace
+
 <div id="video-gh4qMfbD5lM" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Compares 12 enterprise observability platforms across architecture, licensing, and TCO for air-gapped OpenShift and Kubernetes environments. [SPANISH CONTENT]
+        This architectural breakdown analyzes observability design patterns in disconnected, highly regulated air-gapped hybrid environments. It contrasts static threshold monitoring with advanced paradigms—such as continuous profiling, causal topology, and P99 tail-latency tracking—while evaluating the total cost of ownership (TCO) across 12 monitoring platforms.
 
     <center markdown="1">
 
@@ -2275,18 +2342,18 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
-## Datadog on OpenShift
+## Backstage Jenkins ArgoCD Kubernetes Platform Engineering
 
-<div id="video-cqKceEU8Wv0" class="v2-video-anchor"></div>
+<div id="video-kK_bHjEjlxs" class="v2-video-anchor"></div>
 
-??? note "🎬 Podcast: Evita la bancarrota en Datadog por logs en OpenShift [SPANISH CONTENT]"
+??? note "🎬 Podcast: Backstage IDP Curing Software Complexity with Golden Paths"
     !!! info "Architectural Summary"
-        Breaks down Datadog Operator deployment patterns, log ingestion cost controls, and Kubernetes observability tuning on OpenShift. [SPANISH CONTENT]
+        This architectural examination explores how Platform Engineering reduces organizational cognitive load and cures enterprise software complexity through standardized 'Golden Paths' in Spotify's Backstage. It discusses strategies for designing intuitive self-service developer portals, harmonizing legacy CI/CD tools like Jenkins with cloud-native GitOps workflows (ArgoCD/Flux), and measuring ROI via developer satisfaction and deployment frequency metrics.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cqKceEU8Wv0" data-video-url="https://www.youtube.com/embed/cqKceEU8Wv0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cqKceEU8Wv0/hqdefault.jpg" alt="Podcast: Evita la bancarrota en Datadog por logs en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="kK_bHjEjlxs" data-video-url="https://www.youtube.com/embed/kK_bHjEjlxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kK_bHjEjlxs/hqdefault.jpg" alt="Podcast: Backstage IDP Curing Software Complexity with Golden Paths" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2294,16 +2361,37 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     </center>
 
+## OpenShift
+
 <div id="video-yhqfo5t4ZKw" class="v2-video-anchor"></div>
 
 ??? note "🎬 Podcast: Scaling Datadog on OpenShift with Operators"
     !!! info "Architectural Summary"
-        Breaks down Datadog Operator deployment patterns, log ingestion cost controls, and Kubernetes observability tuning on OpenShift.
+        This architectural deep dive analyzes enterprise-scale telemetry collection on Red Hat OpenShift, contrasting Helm deployments with the Kubernetes Operator pattern via OLM and Custom Resource Definitions (v2alpha1). It outlines production-grade strategies for managing the reconciliation loop, Cluster Agent autoscaling with External Metrics Providers, and enforcing strict Security Context Constraints (SCCs) for secure multi-tenant cluster observability.
 
     <center markdown="1">
 
     <div class="video-lazy-container" data-video-id="yhqfo5t4ZKw" data-video-url="https://www.youtube.com/embed/yhqfo5t4ZKw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/yhqfo5t4ZKw/hqdefault.jpg" alt="Podcast: Scaling Datadog on OpenShift with Operators" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure AI Search Entra ID Microsoft Foundry IQ
+
+<div id="video-bqT2MAgs12w" class="v2-video-anchor"></div>
+
+??? note "🎬 How Zero-Trust RAG Secures Enterprise AI (Foundry IQ & Security Trimming)"
+    !!! info "Architectural Summary"
+        This video details a Zero-Trust RAG architecture designed to prevent enterprise AI data leaks by utilizing Microsoft Foundry IQ, Azure AI Search document-level security trimming, and Microsoft Entra ID OAuth 2.0 On-Behalf-Of (OBO) delegated tokens. It enforces ACL and RBAC filtering directly across data sources like ADLS Gen2, Blob Storage, and SharePoint prior to prompt assembly, ensuring users only retrieve data they are explicitly authorized to access.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="bqT2MAgs12w" data-video-url="https://www.youtube.com/embed/bqT2MAgs12w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bqT2MAgs12w/hqdefault.jpg" alt="How Zero-Trust RAG Secures Enterprise AI (Foundry IQ & Security Trimming)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

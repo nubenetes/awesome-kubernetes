@@ -614,42 +614,18 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Azure AI Gateway MCP AI Agents
+## AI and Future Operations Agentic AI
 
-??? note "🎬 ⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security"
+<div id="video--SNaEpRkP58" class="v2-video-anchor"></div>
+
+??? note "🎬 Agent Skills (SKILL.md) & AGENTS.md: Lazy-Loading Runbooks [Short]"
     !!! info "Architectural Summary"
-        This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. It demonstrates how platform teams decouple agentic applications from underlying models using stable model aliases, dynamic routing with failover, and Federated Model Context Protocol (MCP) tool governance. For 2026 production AI operations, it further establishes guardrails through FinOps token budgets, end-to-end OpenTelemetry tracing, and Prompt Shields security.
+        This architectural pattern optimizes agentic AI context windows by utilizing SKILL.md and AGENTS.md manifests to lazy-load Standard Operating Procedures (SOPs) and tools only when demanded by the specific task. In a 2026 Cloud Native ecosystem, this approach keeps system prompts slim and scalable, preventing token bloat while orchestrating distributed AI agents for enterprise operations.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLTWdjaOFYLCg" title="⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Kubernetes Azure Red Hat OpenShift AI Agents
-
-??? note "🎬 ⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)"
-    !!! info "Architectural Summary"
-        This 12-part technical series provides an architectural deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) in General Availability, detailing how decoupling the control plane from worker nodes optimizes cluster density, operational overhead, and cloud costs. It evaluates strategic Azure compute trade-offs across ARO, AKS, and Azure Container Apps alongside enterprise security, governance, and Isovalent eBPF-based networking. Additionally, the series bridges modern platform engineering with Model Context Protocol (MCP) AI integration, demonstrating how AI agents can interact with and streamline OpenShift cluster operations in a 2026 cloud-native landscape.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLU_tovQ-veEc" title="⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Built-in AI and WebGPU
-
-<div id="video-3pwzlfejHNw" class="v2-video-anchor"></div>
-
-??? note "🎬 How Browsers Run Local AI (Built-in AI & WebGPU) [Short]"
-    !!! info "Architectural Summary"
-        This short explains how modern web browsers execute local AI inference directly on-device using Built-in AI APIs and hardware-accelerated WebGPU without requiring cloud round-trips. In a 2026 cloud-native architecture, offloading lightweight inference workloads to client devices reduces centralized GPU compute demand, lowers network latency, and strengthens data privacy by keeping sensitive payloads local. Cloud architects can adopt this hybrid edge-client model to reserve backend infrastructure for heavy orchestration while delivering responsive, cost-efficient AI features in the browser.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="3pwzlfejHNw" data-video-url="https://www.youtube.com/embed/3pwzlfejHNw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI & WebGPU) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="-SNaEpRkP58" data-video-url="https://www.youtube.com/embed/-SNaEpRkP58" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-SNaEpRkP58/hqdefault.jpg" alt="Agent Skills (SKILL.md) & AGENTS.md: Lazy-Loading Runbooks [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -657,18 +633,18 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Kubernetes AI Agents
+## AI Agents Cloud Native LLM Pipelines
 
-<div id="video-BsJ73d8GXlc" class="v2-video-anchor"></div>
+<div id="video--lmODwav-g4" class="v2-video-anchor"></div>
 
-??? note "🎬 How MCP Connects AI to OpenShift [Short]"
+??? note "🎬 Structured Outputs (JSON Schema & Pydantic): Never Regex-Parse LLMs [Short]"
     !!! info "Architectural Summary"
-        This architectural overview demonstrates how the Model Context Protocol (MCP) serves as a standardized, secure integration layer bridging AI agents and assistants with Red Hat OpenShift clusters. By exposing cluster state and operational workflows through controlled MCP interfaces, platform teams can enable agentic automation across enterprise Kubernetes environments without compromising governance. In a 2026 Cloud Native context, this pattern establishes a foundational blueprint for safe, interoperable AI-driven cluster operations.
+        This architectural overview demonstrates how to replace brittle regex-based prose parsing with strict JSON Schema and Pydantic constrained decoding. By enforcing deterministic schema compliance at the inference layer, enterprise cloud-native systems and agentic AI pipelines eliminate runtime parsing failures and malformed wrapper crashes.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BsJ73d8GXlc" data-video-url="https://www.youtube.com/embed/BsJ73d8GXlc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BsJ73d8GXlc/hqdefault.jpg" alt="How MCP Connects AI to OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="-lmODwav-g4" data-video-url="https://www.youtube.com/embed/-lmODwav-g4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-lmODwav-g4/hqdefault.jpg" alt="Structured Outputs (JSON Schema & Pydantic): Never Regex-Parse LLMs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -676,16 +652,18 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-bLKDTC7jGZs" class="v2-video-anchor"></div>
+## MLOps AI Agents
 
-??? note "🎬 How MCP Transports Connect AI to Infrastructure [Short]"
+<div id="video-0fc9QxMQmqA" class="v2-video-anchor"></div>
+
+??? note "🎬 EU AI Act & NIST AI RMF in 60s: What AI Architects Must Log Today"
     !!! info "Architectural Summary"
-        This architectural short evaluates Model Context Protocol (MCP) transport mechanisms—contrasting local stdio with remote HTTP/SSE streaming—for integrating AI agents into Cloud Native environments. It demonstrates how to select the right transport layer to cleanly, securely, and scalably interface autonomous agents with Kubernetes clusters and operational tooling in 2026 enterprise architectures.
+        This architectural briefing outlines the critical telemetry, audit logging, and synthetic-media disclosures required to align enterprise cloud systems with the EU AI Act and NIST AI RMF risk tiers. It provides enterprise cloud teams with an actionable roadmap for wiring compliance and lifecycle controls directly into their native observability pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="bLKDTC7jGZs" data-video-url="https://www.youtube.com/embed/bLKDTC7jGZs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bLKDTC7jGZs/hqdefault.jpg" alt="How MCP Transports Connect AI to Infrastructure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="0fc9QxMQmqA" data-video-url="https://www.youtube.com/embed/0fc9QxMQmqA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0fc9QxMQmqA/hqdefault.jpg" alt="EU AI Act & NIST AI RMF in 60s: What AI Architects Must Log Today" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -693,16 +671,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-i21cn3cukuI" class="v2-video-anchor"></div>
+<div id="video-VyLXyZRoQ6c" class="v2-video-anchor"></div>
 
-??? note "🎬 How AI Safely Troubleshoots Kubernetes Clusters"
+??? note "🎬 Prompt Caching & Batch APIs: Cut LLM Inference Costs by 50–90%"
     !!! info "Architectural Summary"
-        This architectural overview demonstrates how to safely operationalize autonomous AI agents in Kubernetes production environments using the Model Context Protocol (MCP). By coupling read-only diagnostic MCP tools with strict least-privilege RBAC boundaries and mandatory human-in-the-loop (HITL) approvals for state-mutating remediation, platform teams prevent hallucinated cluster state corruption while enabling accelerated incident response.
+        This video details enterprise cost-optimization strategies for large language model inference by leveraging static prefix prompt/KV caching (via cache_control, provider prefix caches, and vLLM APC) alongside asynchronous Batch APIs. In a 2026 Cloud Native context, these techniques are critical for reducing operational overhead and token expenditure when scaling high-throughput AI agents and multi-turn LLM pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="i21cn3cukuI" data-video-url="https://www.youtube.com/embed/i21cn3cukuI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/i21cn3cukuI/hqdefault.jpg" alt="How AI Safely Troubleshoots Kubernetes Clusters" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="VyLXyZRoQ6c" data-video-url="https://www.youtube.com/embed/VyLXyZRoQ6c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VyLXyZRoQ6c/hqdefault.jpg" alt="Prompt Caching & Batch APIs: Cut LLM Inference Costs by 50–90%" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -710,16 +688,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video--1xhWXGE82w" class="v2-video-anchor"></div>
+<div id="video-mhDlRwRAAiY" class="v2-video-anchor"></div>
 
-??? note "🎬 How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]"
+??? note "🎬 LLM-as-a-Judge & CI Eval Gates: Ship Prompts Without Regressions"
     !!! info "Architectural Summary"
-        This architectural overview demonstrates how Red Hat OpenShift secures autonomous AI agents and generative AI workloads utilizing the Model Context Protocol (MCP) server and gateway via Red Hat Connectivity Link. It establishes a policy-governed framework enforcing zero-trust identity, audit logging, and strict authorization on all agent interactions with Kubernetes cluster APIs. This approach provides an enterprise-grade standard for governing agentic AI access across modern cloud-native platforms.
+        This video outlines how engineering teams can move away from manual prompt validation by implementing dataset-driven continuous integration (CI) evaluation suites and human-calibrated LLM judges. By integrating these automated eval gates into the delivery pipeline, developers can prevent regressions and safely promote prompt changes to production within modern MLOps architectures.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-1xhWXGE82w" data-video-url="https://www.youtube.com/embed/-1xhWXGE82w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-1xhWXGE82w/hqdefault.jpg" alt="How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="mhDlRwRAAiY" data-video-url="https://www.youtube.com/embed/mhDlRwRAAiY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mhDlRwRAAiY/hqdefault.jpg" alt="LLM-as-a-Judge & CI Eval Gates: Ship Prompts Without Regressions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -727,16 +705,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-1bs9TiAjWO8" class="v2-video-anchor"></div>
+<div id="video-M1qtKgk9YH4" class="v2-video-anchor"></div>
 
-??? note "🎬 Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization"
+??? note "🎬 How AI Triages Skin Diseases & Dermatology Lesions [Short]"
     !!! info "Architectural Summary"
-        Red Hat OpenShift 5 introduces a modernized enterprise hybrid cloud platform aligned with Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and an enterprise 3-year release cadence. It integrates Agentic AI platform operations via OpenShift Lightspeed and the Model Context Protocol (MCP) gateway, alongside OpenShift Virtualization 5 enhancements like QEMU Change Block Tracking and Confidential Containers (CoCo). This architecture provides a resilient, AI-governed foundation for unified management of virtualized workloads, containerized applications, and hardware-secured AI models.
+        Explores the application of clinical computer vision and deep learning models to triage dermatology referrals and standardize lesion severity scoring across primary and specialized healthcare tiers. In modern cloud native environments, this architecture demonstrates the integration of secure, compliant edge-to-cloud MLOps pipelines that execute medical image inference while adhering to stringent healthcare governance frameworks such as the EU AI Act.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="1bs9TiAjWO8" data-video-url="https://www.youtube.com/embed/1bs9TiAjWO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/1bs9TiAjWO8/hqdefault.jpg" alt="Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="M1qtKgk9YH4" data-video-url="https://www.youtube.com/embed/M1qtKgk9YH4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M1qtKgk9YH4/hqdefault.jpg" alt="How AI Triages Skin Diseases & Dermatology Lesions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -744,16 +722,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-4-oLXvCaZiM" class="v2-video-anchor"></div>
+<div id="video-SgdTSjNe5gk" class="v2-video-anchor"></div>
 
-??? note "🎬 Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5"
+??? note "🎬 Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks"
     !!! info "Architectural Summary"
-        Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance windows. OpenShift Virtualization 5 enhances platform convergence with QEMU Change Block Tracking for differential backups while utilizing Confidential Containers (CoCo) to secure enterprise AI model memory on untrusted infrastructure.
+        Static medical AI models risk turning into 'algorithm zombies' when deployed in evolving clinical environments, outputting high-confidence predictions on stale data due to hardware upgrades or shifting patient demographics. Building resilient cloud-native MLOps platforms requires continuous drift monitoring, automated feedback loops, and post-market validation pipelines to align with strict regulatory frameworks like the EU AI Act. Cloud architects must treat runtime observability and validation as core non-functional requirements in mission-critical AI deployments.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="4-oLXvCaZiM" data-video-url="https://www.youtube.com/embed/4-oLXvCaZiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/4-oLXvCaZiM/hqdefault.jpg" alt="Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="SgdTSjNe5gk" data-video-url="https://www.youtube.com/embed/SgdTSjNe5gk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SgdTSjNe5gk/hqdefault.jpg" alt="Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -761,16 +739,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-Xk6zkGfV34s" class="v2-video-anchor"></div>
+<div id="video-5J484Se-Nso" class="v2-video-anchor"></div>
 
-??? note "🎬 How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]"
+??? note "🎬 From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass"
     !!! info "Architectural Summary"
-        Red Hat OpenShift Lightspeed introduces agentic AI diagnostic workflows into Kubernetes cluster operations, fundamentally transforming incident response and reducing Mean Time to Resolution (MTTR). Operating across supervised and autonomous modes, the agent correlates telemetry, logs, and events to diagnose complex system failures while enforcing human-in-the-loop governance prior to remediation. This capability represents the vanguard of 2026 AIOps, shifting platform engineering from manual alert triage toward resilient, AI-assisted cluster remediation.
+        This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through persistent compiled knowledge. It establishes an enterprise blueprint decoupling execution lineage (Commit DAGs) from relational domain models (Knowledge Graphs) alongside deterministic AST parsing to slash token overhead up to 71x. For 2026 cloud-native systems, this architecture provides the foundational design pattern for orchestrating autonomous, stateful agent swarms across distributed CI/CD and platform engineering pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Xk6zkGfV34s" data-video-url="https://www.youtube.com/embed/Xk6zkGfV34s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Xk6zkGfV34s/hqdefault.jpg" alt="How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="5J484Se-Nso" data-video-url="https://www.youtube.com/embed/5J484Se-Nso" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5J484Se-Nso/hqdefault.jpg" alt="From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -778,16 +756,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-cn_lMyaAWk4" class="v2-video-anchor"></div>
+<div id="video-0jIpmIPxCSs" class="v2-video-anchor"></div>
 
-??? note "🎬 The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features"
+??? note "🎬 Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide"
     !!! info "Architectural Summary"
-        Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT) in OpenShift Virtualization 5. Critically, it native-integrates Model Context Protocol (MCP) server and gateway infrastructure alongside OpenShift Lightspeed to operationalize supervised and autonomous agentic AI workflows for automated incident triage and SRE remediation.
+        This masterclass provides an architectural blueprint for operationalizing generative AI workloads using Microsoft AI Foundry, spanning foundation model evaluation, Azure AI Search-backed enterprise RAG, and real-time content safety guardrails. It demonstrates how to integrate multi-modal LLMs (GPT-4o, Phi-3.5, and open-weights models) seamlessly into production Azure Landing Zones with standardized network topologies and security baselines. For cloud-native architects, it establishes an enterprise-ready framework for bridging AI agent orchestration, governance, and compliant cloud infrastructure.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cn_lMyaAWk4" data-video-url="https://www.youtube.com/embed/cn_lMyaAWk4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="0jIpmIPxCSs" data-video-url="https://www.youtube.com/embed/0jIpmIPxCSs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0jIpmIPxCSs/hqdefault.jpg" alt="Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -795,16 +773,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-sYAEKwUDqJY" class="v2-video-anchor"></div>
+<div id="video-LOUDptSyJQI" class="v2-video-anchor"></div>
 
-??? note "🎬 How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]"
+??? note "🎬 Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition"
     !!! info "Architectural Summary"
-        Red Hat OpenShift 5 eliminates traditional major-version migration friction by introducing non-disruptive, in-place upgrade pathways directly from OpenShift 4.22 treated like minor payload updates. The architecture incorporates pre-flight blast radius and readiness verification through OpenShift Lightspeed AI agents, backed by a predictable 3-year major release cadence and 24-month support window. This significantly reduces Day-2 operational risk and migration overhead across enterprise Kubernetes fleets.
+        This architectural guide details the technical migration of enterprise generative AI and RAG workloads from legacy Azure AI Studio configurations to Microsoft AI Foundry using the modern azure-ai-projects SDK. It outlines zero-downtime cutover patterns, unified orchestration via AIProjectClient, and identity-first security utilizing Microsoft Entra ID managed identities alongside preserved Azure AI Search vector pipelines.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sYAEKwUDqJY" data-video-url="https://www.youtube.com/embed/sYAEKwUDqJY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sYAEKwUDqJY/hqdefault.jpg" alt="How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="LOUDptSyJQI" data-video-url="https://www.youtube.com/embed/LOUDptSyJQI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/LOUDptSyJQI/hqdefault.jpg" alt="Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -812,26 +790,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 ⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide"
+<div id="video-Y5g-xEnYMYw" class="v2-video-anchor"></div>
+
+??? note "🎬 Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Red Hat OpenShift 5 introduces a modernized enterprise platform built on Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and storage-agnostic QEMU Change Block Tracking for Virtualization 5. It integrates agentic platform operations via OpenShift Lightspeed alongside native Model Context Protocol (MCP) server and gateway orchestration for enterprise AI workflows. This architectural guide establishes a 2026 operational reference for confidential workloads using hardware TEEs and zero-touch edge deployments.
+        Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. It details the transition to the unified `azure-ai-projects` SDK and `AIProjectClient` to orchestrate models, agents, and continuous automated evaluation pipelines (including groundedness metrics and Azure AI Content Safety guardrails). This guidance is vital for enterprise MLOps teams standardizing model lifecycle management and safe AI agent deployments in modern cloud environments.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLXDBfnEd7RX8" title="⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-<div id="video-TFK1tQ0bWnE" class="v2-video-anchor"></div>
-
-??? note "🎬 AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture"
-    !!! info "Architectural Summary"
-        This architectural breakdown contrasts managed hyperscaler AI control planes against DIY Kubernetes stacks, highlighting why platform teams are shifting away from unmaintainable DIY AI infrastructure. It establishes a 2026 hybrid reference architecture demonstrating model governance in cloud catalogs paired with native cluster execution via tools like Azure KAITO, AWS Strands, and Google Agent Development Kit (ADK). This blueprint enables enterprise platform engineering teams to eliminate undifferentiated Day-2 operational burdens while deploying production-ready autonomous AI agents at scale.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="TFK1tQ0bWnE" data-video-url="https://www.youtube.com/embed/TFK1tQ0bWnE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TFK1tQ0bWnE/hqdefault.jpg" alt="AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="Y5g-xEnYMYw" data-video-url="https://www.youtube.com/embed/Y5g-xEnYMYw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Y5g-xEnYMYw/hqdefault.jpg" alt="Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -839,16 +807,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-elweRHyvWPc" class="v2-video-anchor"></div>
+<div id="video-dG74MjIVo1U" class="v2-video-anchor"></div>
 
-??? note "🎬 Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift"
+??? note "🎬 The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence"
     !!! info "Architectural Summary"
-        Examines the 2026 enterprise architectural shift moving away from complex, self-managed Kubernetes AI stacks toward managed cloud control planes like Azure AI Foundry and Amazon Bedrock AgentCore. Offloading stateful agent plumbing—such as isolated execution sandboxes, server-side memory threads, MCP proxies, and CUDA driver tuning—eliminates cluster operational overhead and accelerates production agent delivery.
+        This architectural breakdown analyzes the transition from legacy Azure AI Studio hubs and standalone OpenAI services to the unified Microsoft Azure AI Foundry control plane under Microsoft.CognitiveServices. It demonstrates how cloud platform engineers can establish multi-tenant enterprise boundaries with granular project-level RBAC, centralized token quota allocation, and streamlined governance. For modern cloud-native architectures, this shift provides a standardized foundation to eliminate noisy-neighbor bottlenecks and orchestrate scalable enterprise AI workloads.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="elweRHyvWPc" data-video-url="https://www.youtube.com/embed/elweRHyvWPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="dG74MjIVo1U" data-video-url="https://www.youtube.com/embed/dG74MjIVo1U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/dG74MjIVo1U/hqdefault.jpg" alt="The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -856,16 +824,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-sfK3eKrKqOI" class="v2-video-anchor"></div>
+<div id="video-jlYcf5S5Wvw" class="v2-video-anchor"></div>
 
-??? note "🎬 2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance"
+??? note "🎬 Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        This architectural breakdown examines the shift from fragmented, DIY Kubernetes-based AI deployments to managed cloud AI control planes governed by zero-trust agent identity frameworks. It details how first-class cryptographic identities (such as Microsoft Entra Agent ID and AWS IAM Identity Center) and query-time document-level RBAC secure enterprise RAG workflows and autonomous agents. Furthermore, it highlights domain-specific model alignment via synthetic data generation with InstructLab on OpenShift AI, balancing infrastructure maintenance against core business value.
+        Analiza la convergencia arquitectónica de Azure AI Studio, Azure OpenAI y Cognitive Services hacia el plano de control unificado de Microsoft AI Foundry bajo el proveedor de recursos Microsoft.CognitiveServices. Detalla el aislamiento multinivel mediante proyectos, la segmentación estricta de red a través de Azure Private Link y la gobernanza empresarial basada en RBAC y gestión granular de cuotas. Esta evolución proporciona una base sólida para arquitecturas de agentes de IA y flujos de trabajo MLOps nativos de nube, eliminando la exposición pública y facilitando el control de costos corporativo.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sfK3eKrKqOI" data-video-url="https://www.youtube.com/embed/sfK3eKrKqOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sfK3eKrKqOI/hqdefault.jpg" alt="2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="jlYcf5S5Wvw" data-video-url="https://www.youtube.com/embed/jlYcf5S5Wvw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jlYcf5S5Wvw/hqdefault.jpg" alt="Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -873,18 +841,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Web Standards AI Agents
+<div id="video-pPeNvrZUnV8" class="v2-video-anchor"></div>
 
-<div id="video-H2kXnDoDWCs" class="v2-video-anchor"></div>
-
-??? note "🎬 How Modern Web Guidance Fixes AI Code [Short]"
+??? note "🎬 Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]"
     !!! info "Architectural Summary"
-        This video explores how the GoogleChrome/modern-web-guidance repository prevents AI coding agents from generating obsolete HTML, CSS, and DOM patterns by grounding their output in modern Baseline web APIs. In a 2026 Cloud Native context, integrating deterministic standards-based guardrails into AI-assisted developer workflows reduces frontend technical debt, eliminates unnecessary polyfills or legacy dependencies, and ensures resilient, standards-compliant web interfaces across automated CI/CD pipelines.
+        Microsoft AI Foundry unifies Azure AI Studio, Azure OpenAI, and Cognitive Services under a consolidated Microsoft.CognitiveServices/accounts enterprise control plane, eliminating fragmented hubs and disparate APIs. The architecture introduces multi-project isolation that shares underlying virtual network configurations, security baselines, and provisioned compute quotas while enforcing team-level governance boundaries. In modern cloud native environments, this architecture provides a standardized control plane pattern for scaling enterprise agentic workflows and LLM orchestration with centralized resource allocation.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="H2kXnDoDWCs" data-video-url="https://www.youtube.com/embed/H2kXnDoDWCs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/H2kXnDoDWCs/hqdefault.jpg" alt="How Modern Web Guidance Fixes AI Code [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="pPeNvrZUnV8" data-video-url="https://www.youtube.com/embed/pPeNvrZUnV8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -892,18 +858,26 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## SRE AI Agents
-
-<div id="video-5uwev9LOrLg" class="v2-video-anchor"></div>
-
-??? note "🎬 How Zero-Trust Architecture Secures AI Agents [Short]"
+??? note "🎬 Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide"
     !!! info "Architectural Summary"
-        This architectural breakdown addresses the security posture required for autonomous AI SRE agents by implementing zero-trust principles across agentic workflows. It details practical guardrails including non-ambient, short-lived identities, sandboxed tool execution via protocols like MCP, untrusted log filtering to prevent prompt injection, and mandatory human-in-the-loop approvals for destructive operations. In a 2026 cloud-native environment, these controls prevent autonomous agent privilege escalation and data exfiltration while maintaining automated operational reliability.
+        This architectural guide details the enterprise transition to Microsoft Foundry, unifying Azure OpenAI and Azure AI Studio under a consolidated resource model with project workspace isolation. It provides reference implementations for autonomous agent orchestrations using the azure-ai-projects SDK, Foundry Agent Service, and enterprise RAG integrated with Azure AI Search over zero-trust private endpoints. Additionally, it establishes 2026-ready FinOps governance and automated safety evaluations to balance TPM rate-limiting with provisioned throughput units (PTU) for mission-critical generative workloads.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5uwev9LOrLg" data-video-url="https://www.youtube.com/embed/5uwev9LOrLg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5uwev9LOrLg/hqdefault.jpg" alt="How Zero-Trust Architecture Secures AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIHPlQVunY48" title="Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+<div id="video-Zhn0M9rlw_k" class="v2-video-anchor"></div>
+
+??? note "🎬 2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents"
+    !!! info "Architectural Summary"
+        This briefing analyzes the emerging enterprise architectural transition from complex DIY Kubernetes infrastructure to governed Lakehouse platforms and stateful serverless edge agent runtimes. By leveraging Databricks Mosaic AI with Unity Catalog alongside Cloudflare Agents utilizing Durable Objects and edge SQLite, teams achieve low-latency session persistence and model execution directly co-located with enterprise data. This paradigm eliminates Kubernetes cluster maintenance overhead, enabling engineering organizations to focus on scalable agentic logic, MCP gateways, and domain-specific AI workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Zhn0M9rlw_k" data-video-url="https://www.youtube.com/embed/Zhn0M9rlw_k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Zhn0M9rlw_k/hqdefault.jpg" alt="2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -911,16 +885,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-JQhHBY2uglw" class="v2-video-anchor"></div>
+<div id="video-_EIKE8OLMs8" class="v2-video-anchor"></div>
 
-??? note "🎬 How AI SRE Agents Learn From Outages [Short]"
+??? note "🎬 Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps"
     !!! info "Architectural Summary"
-        This architectural short details how modern AI SRE frameworks convert historical incident postmortems and distributed traces into continuous evaluation feedback loops. By bridging telemetry and post-incident analysis with agent protocols like MCP, platforms enable autonomous operational agents to contextualize past outages and prevent recurrent failure patterns across distributed cloud-native systems.
+        This architectural breakdown analyzes the shift toward managed enterprise AI control planes to solve scaling bottlenecks across identity, governance, and FinOps. It emphasizes replacing shared API tokens with first-class Agent identities via Microsoft Entra Agent ID and AWS IAM Identity Center for document-level RBAC, implementing continuous evaluation pipelines for model safety, and eliminating idle GPU provisioning costs through consumption-based token execution runtimes.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JQhHBY2uglw" data-video-url="https://www.youtube.com/embed/JQhHBY2uglw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JQhHBY2uglw/hqdefault.jpg" alt="How AI SRE Agents Learn From Outages [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="_EIKE8OLMs8" data-video-url="https://www.youtube.com/embed/_EIKE8OLMs8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_EIKE8OLMs8/hqdefault.jpg" alt="Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -928,16 +902,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-JTfFp2lSX18" class="v2-video-anchor"></div>
+<div id="video-_RMJLGU2roo" class="v2-video-anchor"></div>
 
-??? note "🎬 How Ghostjacking Hijacks AI Agents [Short]"
+??? note "🎬 The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook"
     !!! info "Architectural Summary"
-        This architectural short highlights Ghostjacking, an emerging attack vector where adversaries weaponize trusted observability telemetry and logs to inject malicious prompts into autonomous AI agents. It underscores the critical necessity of zero-trust input sanitization, least-privilege tool scopes via Model Context Protocol (MCP), and mandatory Human-in-the-Loop (HITL) gates to safeguard agentic SRE workflows.
+        This architectural overview contrasts the legacy approach of maintaining bespoke Kubernetes infrastructure for LLM applications with modern managed agentic control planes like Amazon Bedrock and Azure AI Foundry. It highlights the paradigm shift toward built-in multi-model routing, API-level safety guardrails, and serverless MicroVM sandboxes that eliminate pod orchestration overhead for agentic execution. Cloud architects can leverage this blueprint to drastically reduce operational friction and accelerate enterprise agent deployment.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JTfFp2lSX18" data-video-url="https://www.youtube.com/embed/JTfFp2lSX18" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JTfFp2lSX18/hqdefault.jpg" alt="How Ghostjacking Hijacks AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="_RMJLGU2roo" data-video-url="https://www.youtube.com/embed/_RMJLGU2roo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_RMJLGU2roo/hqdefault.jpg" alt="The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -945,16 +919,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-TdarSrQwDmE" class="v2-video-anchor"></div>
+<div id="video-t1ANWLvtsi8" class="v2-video-anchor"></div>
 
-??? note "🎬 How Agentic AI Self-Heals Cloud Pipelines [Short]"
+??? note "🎬 How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment"
     !!! info "Architectural Summary"
-        Agentic AI workflows enable autonomous, closed-loop self-healing across cloud pipelines by dynamically formulating and validating root-cause hypotheses against live telemetry data. By integrating Model Context Protocol (MCP) standards with enterprise policy guardrails, these intelligent agents execute targeted remediations while continuously monitoring automated rollback checks. This architecture shifts modern Site Reliability Engineering from manual incident response to deterministic, self-correcting cloud-native operations.
+        InstructLab introduces a taxonomy-driven, synthetic data generation workflow to align open-source foundation models with specialized domain knowledge and agent skills without requiring expensive full-parameter retraining. By defining skills in declarative YAML files and using teacher models to synthesize validated training datasets, it enables GitOps-aligned model refinement integrated natively with enterprise platforms like OpenShift AI. For 2026 cloud-native architectures, this approach provides a cost-effective, scalable foundation for continuously fine-tuning and deploying specialized enterprise AI agents across Kubernetes clusters.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TdarSrQwDmE" data-video-url="https://www.youtube.com/embed/TdarSrQwDmE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TdarSrQwDmE/hqdefault.jpg" alt="How Agentic AI Self-Heals Cloud Pipelines [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="t1ANWLvtsi8" data-video-url="https://www.youtube.com/embed/t1ANWLvtsi8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" alt="How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -962,16 +936,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-kCNIkzkU7o8" class="v2-video-anchor"></div>
+<div id="video-MK18kyPzlXo" class="v2-video-anchor"></div>
 
-??? note "🎬 How Poisoned Logs Hijack AI SRE Agents [Short]"
+??? note "🎬 How LLM-as-a-Judge Automates RAG Evaluation (RAGAS & CI/CD)"
     !!! info "Architectural Summary"
-        Explores indirect prompt injection vulnerabilities where malicious payloads injected into application, system, and WAF telemetry trick autonomous AI SRE agents into executing rogue remediation commands. Demonstrates why 2026 enterprise cloud-native environments must implement strict input sanitization, deterministic guardrails, and least-privilege Model Context Protocol (MCP) execution boundaries for autonomous incident response.
+        This video details how to automate production RAG quality gates within modern CI/CD pipelines using LLM-as-a-Judge and the RAGAS framework. It demonstrates evaluating metrics such as faithfulness, answer relevancy, context precision, and context recall to proactively intercept hallucinations and retrieval regressions prior to deployment.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="kCNIkzkU7o8" data-video-url="https://www.youtube.com/embed/kCNIkzkU7o8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kCNIkzkU7o8/hqdefault.jpg" alt="How Poisoned Logs Hijack AI SRE Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="MK18kyPzlXo" data-video-url="https://www.youtube.com/embed/MK18kyPzlXo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MK18kyPzlXo/hqdefault.jpg" alt="How LLM-as-a-Judge Automates RAG Evaluation (RAGAS & CI/CD)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -979,16 +953,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-vnkpRyowc5o" class="v2-video-anchor"></div>
+<div id="video-Zso_jecfmsY" class="v2-video-anchor"></div>
 
-??? note "🎬 Why AI Agents Fail at Cloud Operations"
+??? note "🎬 How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)"
     !!! info "Architectural Summary"
-        This architectural breakdown examines the primary failure modes of autonomous AI agents in cloud operations, focusing on telemetry noise overload, semantic context gaps, and unbounded tool execution. It underscores the critical need for deterministic guardrails, structured interfaces via the Model Context Protocol (MCP), and SRE-aligned verification loops to build resilient autonomous remediations. For modern 2026 cloud-native platforms, establishing strict operational boundaries prevents hallucinated infrastructure mutations and ensures safe agentic governance.
+        This architectural decision guide compares Cache-Augmented Generation (CAG), which preloads bounded corpora into LLM KV caches for zero-error retrieval, against Vectorless Reasoning Tree Search (PageIndex) for hierarchical precision over dense financial and regulatory datasets. In a 2026 cloud-native context, balancing high-speed prompt caching with tree-based reasoning optimizes resource utilization and context-window constraints for high-throughput enterprise AI applications.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="vnkpRyowc5o" data-video-url="https://www.youtube.com/embed/vnkpRyowc5o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/vnkpRyowc5o/hqdefault.jpg" alt="Why AI Agents Fail at Cloud Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="Zso_jecfmsY" data-video-url="https://www.youtube.com/embed/Zso_jecfmsY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Zso_jecfmsY/hqdefault.jpg" alt="How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -996,17 +970,75 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-??? note "🎬 The Shift Podcast by Microsoft Azure—Agentic Edition"
+<div id="video-SSe1VmVrtw0" class="v2-video-anchor"></div>
+
+??? note "🎬 What's new in Google AI"
     !!! info "Architectural Summary"
-        This technical podcast series details the evolution of cloud-native infrastructure required to support autonomous, context-aware AI agents in enterprise environments. It explores critical engineering paradigms such as multi-agent orchestration, context engineering over traditional RAG, unified data fabrics for governed access, and Postgres-centric vector storage. Additionally, it addresses the SRE and operations dimension by analyzing how agentic AI is reforming IT operations, cloud management, and security governance through defined agentic borders.
+        This presentation outlines Google's latest end-to-end AI stack from Google I/O 2026, focusing on deployment strategies for multimodal models, media generation, and intelligent agents. It details how to leverage Google's managed infrastructure and MLOps tools to tune, serve, and scale open-source models in cloud-native environments. Additionally, it introduces new 'vibe-coding' workflows and agentic capabilities designed to streamline next-generation AI application development.
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" title="The Shift Podcast by Microsoft Azure—Agentic Edition" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" data-video-id="SSe1VmVrtw0" data-video-url="https://www.youtube.com/embed/SSe1VmVrtw0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SSe1VmVrtw0/hqdefault.jpg" alt="What's new in Google AI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-bH2nP-aCFjk" class="v2-video-anchor"></div>
+
+??? note "🎬 Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19"
+    !!! info "Architectural Summary"
+        This episode details the architectural evolution of OpenAI's image generation capabilities to Images 2.0, focusing on the shift from single-turn prompting to multi-modal 'creative agents' integrated with code execution engines like Codex. It addresses the MLOps and infrastructure challenges of scaling real-time generative pipelines to 1.5 billion weekly requests while maintaining strict character consistency and prompt alignment. For 2026 Cloud Native topologies, this highlights the necessity of building low-latency, event-driven agent orchestration layers that seamlessly bind generative media models with stateful transactional systems.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="bH2nP-aCFjk" data-video-url="https://www.youtube.com/embed/bH2nP-aCFjk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bH2nP-aCFjk/hqdefault.jpg" alt="Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ppMWxjsmk2k" class="v2-video-anchor"></div>
+
+??? note "🎬 ComfyUI + Google Models: A Creator-Friendly Agent Workflow"
+    !!! info "Architectural Summary"
+        This architectural overview highlights Google Cloud's integration of Gemini, Veo, and Imagen models with Avid and ComfyUI to deliver secure, agentic workflows for media production. The framework details how multimodal search and generative AI pipelines are orchestrated on Google Cloud compute infrastructure, streamlining video rendering, editing, and creative asset management.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ppMWxjsmk2k" data-video-url="https://www.youtube.com/embed/ppMWxjsmk2k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ppMWxjsmk2k/hqdefault.jpg" alt="ComfyUI + Google Models: A Creator-Friendly Agent Workflow" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
 ## DevOps AI Agents
+
+<div id="video-7MVCUY9wda0" class="v2-video-anchor"></div>
+
+??? note "🎬 Coding Agents: Claude Code vs Gemini CLI, Antigravity, Codex & Cursor"
+    !!! info "Architectural Summary"
+        This video breaks down the internal mechanics of modern terminal and IDE coding agents, emphasizing why robust containerization, gVisor sandboxing, and automated evaluation gates are mandatory for enterprise security. It provides an architectural perspective on safely running autonomous agentic workflows within 2026 cloud-native developer pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7MVCUY9wda0" data-video-url="https://www.youtube.com/embed/7MVCUY9wda0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7MVCUY9wda0/hqdefault.jpg" alt="Coding Agents: Claude Code vs Gemini CLI, Antigravity, Codex & Cursor" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
 
 <div id="video-KXiYCrOPHNU" class="v2-video-anchor"></div>
 
@@ -1252,6 +1284,789 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Kubernetes AI Agents
+
+<div id="video-COuF-ptWzVk" class="v2-video-anchor"></div>
+
+??? note "🎬 Stop Prompt Injection (OWASP LLM01) & Agent Hijacking with gVisor [Short]"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how to defend AI agentic workflows against indirect prompt injection (OWASP LLM01) and rogue tool calls by enforcing untrusted-content isolation, SPIFFE per-agent identities, Human-In-The-Loop (HITL) approvals, and gVisor kernel sandboxing within cloud-native environments. It provides a robust, multi-layered security pattern essential for safely deploying autonomous agents in production.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="COuF-ptWzVk" data-video-url="https://www.youtube.com/embed/COuF-ptWzVk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/COuF-ptWzVk/hqdefault.jpg" alt="Stop Prompt Injection (OWASP LLM01) & Agent Hijacking with gVisor [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-W3Dp91U6RiI" class="v2-video-anchor"></div>
+
+??? note "🎬 MCP (Model Context Protocol) in 60s: The USB-C Standard for AI Tools"
+    !!! info "Architectural Summary"
+        Model Context Protocol (MCP) establishes an open, standardized communication layer that eliminates the complexity of N-by-M custom tool wrappers across AI clients like Claude, Cursor, and Gemini, and enterprise backend environments such as Kubernetes and LangGraph. In a 2026 cloud-native context, this acts as the universal 'USB-C standard' for AI systems, enabling seamless integration and interoperability between distributed autonomous agents and infrastructure services.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="W3Dp91U6RiI" data-video-url="https://www.youtube.com/embed/W3Dp91U6RiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/W3Dp91U6RiI/hqdefault.jpg" alt="MCP (Model Context Protocol) in 60s: The USB-C Standard for AI Tools" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-o48DreBhnsc" class="v2-video-anchor"></div>
+
+??? note "🎬 Production AI: Serverless Containers (ACA, Cloud Run) vs Kubernetes [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown contrasts scale-to-zero serverless containers (Azure Container Apps, Google Cloud Run, AWS Fargate) for stateless AI webhooks against full Kubernetes orchestration (AKS, EKS, GKE, OpenShift AI) for advanced VPC isolation and cost-efficient vLLM GPU workloads. It guides engineering teams on how to choose compute models based on throughput, cold-start latency, and enterprise infrastructure security requirements in a 2026 Cloud Native ecosystem.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="o48DreBhnsc" data-video-url="https://www.youtube.com/embed/o48DreBhnsc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/o48DreBhnsc/hqdefault.jpg" alt="Production AI: Serverless Containers (ACA, Cloud Run) vs Kubernetes [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Nubenetes The 48-Concept AI Atlas: AI-Agnostic & Cloud Native"
+    !!! info "Architectural Summary"
+        This architectural masterclass provides an 8-domain, 48-concept taxonomy bridging foundational machine learning, hybrid RAG, and Model Context Protocol (MCP) multi-agent orchestration with enterprise cloud-native infrastructure. It details production strategies for deploying agnostic frontier and open-weight models across serverless containers and Kubernetes clusters while adhering to EU AI Act compliance and OWASP security frameworks.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaeTtfcGN1dw" title="Nubenetes The 48-Concept AI Atlas: AI-Agnostic & Cloud Native" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+??? note "🎬 Nubenetes 2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory"
+    !!! info "Architectural Summary"
+        This architectural series explores the 2026 Enterprise AI Knowledge Stack, detailing advanced patterns such as Google Cloud Open Knowledge Format (OKF), Cache-Augmented Generation (CAG), GraphRAG, and persistent agent memory integrations. It provides a comprehensive cloud-native framework for secure, scalable enterprise retrieval-augmented generation and autonomous agent architectures.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLb6TCKk2t0DE" title="Nubenetes 2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+<div id="video-BsJ73d8GXlc" class="v2-video-anchor"></div>
+
+??? note "🎬 How MCP Connects AI to OpenShift [Short]"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how the Model Context Protocol (MCP) serves as a standardized, secure integration layer bridging AI agents and assistants with Red Hat OpenShift clusters. By exposing cluster state and operational workflows through controlled MCP interfaces, platform teams can enable agentic automation across enterprise Kubernetes environments without compromising governance. In a 2026 Cloud Native context, this pattern establishes a foundational blueprint for safe, interoperable AI-driven cluster operations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="BsJ73d8GXlc" data-video-url="https://www.youtube.com/embed/BsJ73d8GXlc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BsJ73d8GXlc/hqdefault.jpg" alt="How MCP Connects AI to OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-bLKDTC7jGZs" class="v2-video-anchor"></div>
+
+??? note "🎬 How MCP Transports Connect AI to Infrastructure [Short]"
+    !!! info "Architectural Summary"
+        This architectural short evaluates Model Context Protocol (MCP) transport mechanisms—contrasting local stdio with remote HTTP/SSE streaming—for integrating AI agents into Cloud Native environments. It demonstrates how to select the right transport layer to cleanly, securely, and scalably interface autonomous agents with Kubernetes clusters and operational tooling in 2026 enterprise architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="bLKDTC7jGZs" data-video-url="https://www.youtube.com/embed/bLKDTC7jGZs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bLKDTC7jGZs/hqdefault.jpg" alt="How MCP Transports Connect AI to Infrastructure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-i21cn3cukuI" class="v2-video-anchor"></div>
+
+??? note "🎬 How AI Safely Troubleshoots Kubernetes Clusters"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how to safely operationalize autonomous AI agents in Kubernetes production environments using the Model Context Protocol (MCP). By coupling read-only diagnostic MCP tools with strict least-privilege RBAC boundaries and mandatory human-in-the-loop (HITL) approvals for state-mutating remediation, platform teams prevent hallucinated cluster state corruption while enabling accelerated incident response.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="i21cn3cukuI" data-video-url="https://www.youtube.com/embed/i21cn3cukuI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/i21cn3cukuI/hqdefault.jpg" alt="How AI Safely Troubleshoots Kubernetes Clusters" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video--1xhWXGE82w" class="v2-video-anchor"></div>
+
+??? note "🎬 How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]"
+    !!! info "Architectural Summary"
+        This architectural overview demonstrates how Red Hat OpenShift secures autonomous AI agents and generative AI workloads utilizing the Model Context Protocol (MCP) server and gateway via Red Hat Connectivity Link. It establishes a policy-governed framework enforcing zero-trust identity, audit logging, and strict authorization on all agent interactions with Kubernetes cluster APIs. This approach provides an enterprise-grade standard for governing agentic AI access across modern cloud-native platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="-1xhWXGE82w" data-video-url="https://www.youtube.com/embed/-1xhWXGE82w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-1xhWXGE82w/hqdefault.jpg" alt="How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-1bs9TiAjWO8" class="v2-video-anchor"></div>
+
+??? note "🎬 Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5 introduces a modernized enterprise hybrid cloud platform aligned with Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and an enterprise 3-year release cadence. It integrates Agentic AI platform operations via OpenShift Lightspeed and the Model Context Protocol (MCP) gateway, alongside OpenShift Virtualization 5 enhancements like QEMU Change Block Tracking and Confidential Containers (CoCo). This architecture provides a resilient, AI-governed foundation for unified management of virtualized workloads, containerized applications, and hardware-secured AI models.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="1bs9TiAjWO8" data-video-url="https://www.youtube.com/embed/1bs9TiAjWO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1bs9TiAjWO8/hqdefault.jpg" alt="Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-4-oLXvCaZiM" class="v2-video-anchor"></div>
+
+??? note "🎬 Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5 introduces seamless in-place major version upgrades paired with Lightspeed AI agentic pre-flight checks to map CRD/API conflicts before maintenance windows. OpenShift Virtualization 5 enhances platform convergence with QEMU Change Block Tracking for differential backups while utilizing Confidential Containers (CoCo) to secure enterprise AI model memory on untrusted infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="4-oLXvCaZiM" data-video-url="https://www.youtube.com/embed/4-oLXvCaZiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/4-oLXvCaZiM/hqdefault.jpg" alt="Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-Xk6zkGfV34s" class="v2-video-anchor"></div>
+
+??? note "🎬 How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift Lightspeed introduces agentic AI diagnostic workflows into Kubernetes cluster operations, fundamentally transforming incident response and reducing Mean Time to Resolution (MTTR). Operating across supervised and autonomous modes, the agent correlates telemetry, logs, and events to diagnose complex system failures while enforcing human-in-the-loop governance prior to remediation. This capability represents the vanguard of 2026 AIOps, shifting platform engineering from manual alert triage toward resilient, AI-assisted cluster remediation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="Xk6zkGfV34s" data-video-url="https://www.youtube.com/embed/Xk6zkGfV34s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Xk6zkGfV34s/hqdefault.jpg" alt="How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-cn_lMyaAWk4" class="v2-video-anchor"></div>
+
+??? note "🎬 The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT) in OpenShift Virtualization 5. Critically, it native-integrates Model Context Protocol (MCP) server and gateway infrastructure alongside OpenShift Lightspeed to operationalize supervised and autonomous agentic AI workflows for automated incident triage and SRE remediation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cn_lMyaAWk4" data-video-url="https://www.youtube.com/embed/cn_lMyaAWk4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-sYAEKwUDqJY" class="v2-video-anchor"></div>
+
+??? note "🎬 How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5 eliminates traditional major-version migration friction by introducing non-disruptive, in-place upgrade pathways directly from OpenShift 4.22 treated like minor payload updates. The architecture incorporates pre-flight blast radius and readiness verification through OpenShift Lightspeed AI agents, backed by a predictable 3-year major release cadence and 24-month support window. This significantly reduces Day-2 operational risk and migration overhead across enterprise Kubernetes fleets.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="sYAEKwUDqJY" data-video-url="https://www.youtube.com/embed/sYAEKwUDqJY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sYAEKwUDqJY/hqdefault.jpg" alt="How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 ⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide"
+    !!! info "Architectural Summary"
+        Red Hat OpenShift 5 introduces a modernized enterprise platform built on Kubernetes 1.36, featuring non-disruptive in-place upgrades from 4.22 and storage-agnostic QEMU Change Block Tracking for Virtualization 5. It integrates agentic platform operations via OpenShift Lightspeed alongside native Model Context Protocol (MCP) server and gateway orchestration for enterprise AI workflows. This architectural guide establishes a 2026 operational reference for confidential workloads using hardware TEEs and zero-touch edge deployments.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLXDBfnEd7RX8" title="⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+<div id="video-TFK1tQ0bWnE" class="v2-video-anchor"></div>
+
+??? note "🎬 AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture"
+    !!! info "Architectural Summary"
+        This architectural breakdown contrasts managed hyperscaler AI control planes against DIY Kubernetes stacks, highlighting why platform teams are shifting away from unmaintainable DIY AI infrastructure. It establishes a 2026 hybrid reference architecture demonstrating model governance in cloud catalogs paired with native cluster execution via tools like Azure KAITO, AWS Strands, and Google Agent Development Kit (ADK). This blueprint enables enterprise platform engineering teams to eliminate undifferentiated Day-2 operational burdens while deploying production-ready autonomous AI agents at scale.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="TFK1tQ0bWnE" data-video-url="https://www.youtube.com/embed/TFK1tQ0bWnE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TFK1tQ0bWnE/hqdefault.jpg" alt="AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-elweRHyvWPc" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift"
+    !!! info "Architectural Summary"
+        Examines the 2026 enterprise architectural shift moving away from complex, self-managed Kubernetes AI stacks toward managed cloud control planes like Azure AI Foundry and Amazon Bedrock AgentCore. Offloading stateful agent plumbing—such as isolated execution sandboxes, server-side memory threads, MCP proxies, and CUDA driver tuning—eliminates cluster operational overhead and accelerates production agent delivery.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="elweRHyvWPc" data-video-url="https://www.youtube.com/embed/elweRHyvWPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-sfK3eKrKqOI" class="v2-video-anchor"></div>
+
+??? note "🎬 2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance"
+    !!! info "Architectural Summary"
+        This architectural breakdown examines the shift from fragmented, DIY Kubernetes-based AI deployments to managed cloud AI control planes governed by zero-trust agent identity frameworks. It details how first-class cryptographic identities (such as Microsoft Entra Agent ID and AWS IAM Identity Center) and query-time document-level RBAC secure enterprise RAG workflows and autonomous agents. Furthermore, it highlights domain-specific model alignment via synthetic data generation with InstructLab on OpenShift AI, balancing infrastructure maintenance against core business value.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="sfK3eKrKqOI" data-video-url="https://www.youtube.com/embed/sfK3eKrKqOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sfK3eKrKqOI/hqdefault.jpg" alt="2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-9O1hM2fqfvI" class="v2-video-anchor"></div>
+
+??? note "🎬 Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced Context Engineering, Hybrid BM25/Vector/Reranker RAG, and GraphRAG. It evaluates multi-agent orchestration token economics, Model Context Protocol (MCP) portability via SKILL.md/AGENTS.md, OWASP LLM01 security with gVisor and SPIFFE, and FinOps trade-offs between serverless containers and Kubernetes/vLLM deployments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="9O1hM2fqfvI" data-video-url="https://www.youtube.com/embed/9O1hM2fqfvI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9O1hM2fqfvI/hqdefault.jpg" alt="Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI Agents RAG
+
+<div id="video-CcjFDvCdxfk" class="v2-video-anchor"></div>
+
+??? note "🎬 Contextual Retrieval vs GraphRAG & OKF: Fix Broken RAG Chunks [Short]"
+    !!! info "Architectural Summary"
+        This video contrasts Anthropic Contextual Retrieval, GraphRAG, and Open Knowledge Format (OKF) as advanced mitigation strategies against the provenance loss caused by naive 500-token document splitting. For 2026 enterprise cloud-native architectures, implementing these contextual binding techniques is critical to eliminating hallucination vectors in agentic RAG pipelines that ingest large-scale technical documentation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="CcjFDvCdxfk" data-video-url="https://www.youtube.com/embed/CcjFDvCdxfk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/CcjFDvCdxfk/hqdefault.jpg" alt="Contextual Retrieval vs GraphRAG & OKF: Fix Broken RAG Chunks [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI Agents LangGraph
+
+<div id="video-HUvO6fx9_6s" class="v2-video-anchor"></div>
+
+??? note "🎬 Workflows vs Autonomous Agents: When Deterministic Graphs Win [Short]"
+    !!! info "Architectural Summary"
+        Deterministic state graphs outperform autonomous agent loops in cost, speed, and reliability when process steps are predictable, making them ideal for structured enterprise architectures. Autonomous agents should be strictly reserved for open-ended, dynamic branching tasks where adaptive decision-making is necessary.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="HUvO6fx9_6s" data-video-url="https://www.youtube.com/embed/HUvO6fx9_6s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HUvO6fx9_6s/hqdefault.jpg" alt="Workflows vs Autonomous Agents: When Deterministic Graphs Win [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI Agents and MCP
+
+<div id="video-IUh4NZGtYWc" class="v2-video-anchor"></div>
+
+??? note "🎬 Prompt Engineering vs Context Engineering: Why Prompts Alone Fail"
+    !!! info "Architectural Summary"
+        This architectural breakdown contrasts traditional prompt engineering with modern context engineering, framing system instructions, retrieved data chunks, memory, tools, and history compaction as a scarce runtime memory challenge. In a 2026 Cloud Native ecosystem, effective context engineering is essential for scaling enterprise Agentic AI pipelines by optimizing state management and token economy beyond static prompt tuning.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="IUh4NZGtYWc" data-video-url="https://www.youtube.com/embed/IUh4NZGtYWc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IUh4NZGtYWc/hqdefault.jpg" alt="Prompt Engineering vs Context Engineering: Why Prompts Alone Fail" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-S6B-JfKPzz8" class="v2-video-anchor"></div>
+
+??? note "🎬 LangGraph vs Google ADK vs OpenAI Agents vs Claude Agent SDK"
+    !!! info "Architectural Summary"
+        This architectural comparison evaluates vendor-neutral versus native agent orchestrators, analyzing stateful execution graphs in LangGraph, A2A interoperability via Google ADK, and lightweight provider SDKs from OpenAI and Anthropic. In a 2026 Cloud Native landscape, choosing the correct orchestration framework is vital for scaling multi-agent systems and orchestrating complex distributed workflows across cloud infrastructures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="S6B-JfKPzz8" data-video-url="https://www.youtube.com/embed/S6B-JfKPzz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/S6B-JfKPzz8/hqdefault.jpg" alt="LangGraph vs Google ADK vs OpenAI Agents vs Claude Agent SDK" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-plkBmgerG54" class="v2-video-anchor"></div>
+
+??? note "🎬 Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory"
+    !!! info "Architectural Summary"
+        This architectural overview contrasts fast session scratchpads managed via Redis checkpoints with persistent episodic and semantic long-term memory systems, emphasizing strict tenant Time-To-Live (TTL) controls for enterprise data isolation. For 2026 Cloud Native deployments, separating high-throughput transient state from durable long-term vector stores optimizes agentic workflows, reduces memory footprint, and ensures compliance in multi-tenant environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="plkBmgerG54" data-video-url="https://www.youtube.com/embed/plkBmgerG54" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/plkBmgerG54/hqdefault.jpg" alt="Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-wEe6DAyNGZ0" class="v2-video-anchor"></div>
+
+??? note "🎬 The #orq Multi-Agent Token Trap: Why Multi-Agent Burns 4–15x Tokens"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the hidden cost and latency penalties of multi-agent orchestration frameworks, which routinely multiply token consumption by 4 to 15 times. In a 2026 Cloud Native production environment, multi-agent architectures should be strictly restricted to specific scenarios such as overcoming context-window limits, driving parallelized workloads, or enforcing strict tenant isolation.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="wEe6DAyNGZ0" data-video-url="https://www.youtube.com/embed/wEe6DAyNGZ0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/wEe6DAyNGZ0/hqdefault.jpg" alt="The #orq Multi-Agent Token Trap: Why Multi-Agent Burns 4–15x Tokens" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-OrOifrNAO64" class="v2-video-anchor"></div>
+
+??? note "🎬 How AI Agents Remember Everything (Mem0, Graphiti & Letta)"
+    !!! info "Architectural Summary"
+        This architectural breakdown explores how enterprise AI agents maintain persistent state, evolving facts, and user preferences across sessions using advanced memory layers like Mem0, Zep Graphiti bi-temporal knowledge graphs, and Letta's tiered self-editing memory. These mechanisms provide critical state management for production-grade AI agents operating within modern cloud-native infrastructures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="OrOifrNAO64" data-video-url="https://www.youtube.com/embed/OrOifrNAO64" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OrOifrNAO64/hqdefault.jpg" alt="How AI Agents Remember Everything (Mem0, Graphiti & Letta)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ewVdiEMxP9U" class="v2-video-anchor"></div>
+
+??? note "🎬 Inside the 2026 AI Knowledge Architecture: 5 Layers Beyond Vector RAG [Short]"
+    !!! info "Architectural Summary"
+        This architectural overview deconstructs the failure modes of naive vector RAG—such as context fragmentation and canonical truth drift—and outlines an advanced 5-layer stack for 2026. By integrating the Open Knowledge Format (OKF), Cache-Augmented Generation (CAG), Contextual/Tree RAG, GraphRAG with Agent Memory, and Model Context Protocol (MCP), cloud architects can construct robust, multi-hop knowledge systems for enterprise workloads.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ewVdiEMxP9U" data-video-url="https://www.youtube.com/embed/ewVdiEMxP9U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ewVdiEMxP9U/hqdefault.jpg" alt="Inside the 2026 AI Knowledge Architecture: 5 Layers Beyond Vector RAG [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI Agents LLM Reasoning Models
+
+<div id="video-M3z_I2I8MJc" class="v2-video-anchor"></div>
+
+??? note "🎬 Extended Thinking & Reasoning: Claude vs OpenAI o-Series vs Gemini [Short]"
+    !!! info "Architectural Summary"
+        This video evaluates test-time reasoning models—such as Claude Extended Thinking, OpenAI o-series, and Gemini Thinking—contrasting their high-latency strengths in complex code refactoring and advanced mathematics against the speed advantages of fast inference models. Within a 2026 Cloud Native context, understanding these reasoning paradigms is vital for optimizing multi-agent orchestration architectures, autonomous SRE pipelines, and deterministic code generation workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="M3z_I2I8MJc" data-video-url="https://www.youtube.com/embed/M3z_I2I8MJc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M3z_I2I8MJc/hqdefault.jpg" alt="Extended Thinking & Reasoning: Claude vs OpenAI o-Series vs Gemini [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI and Future Operations
+
+<div id="video-PfHp3mmzEe4" class="v2-video-anchor"></div>
+
+??? note "🎬 Why 2M-Token Context Windows Still Fail (Lost-in-the-Middle) [Short]"
+    !!! info "Architectural Summary"
+        Massive context windows degrade performance due to attention dilution and 'lost-in-the-middle' retrieval failures, causing severe latency spikes. In enterprise cloud architectures, deliberate Context Engineering—such as dynamic retrieval and structured summarization—outperforms dumping raw documents into LLMs.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="PfHp3mmzEe4" data-video-url="https://www.youtube.com/embed/PfHp3mmzEe4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PfHp3mmzEe4/hqdefault.jpg" alt="Why 2M-Token Context Windows Still Fail (Lost-in-the-Middle) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-OktZuLOVJ0E" class="v2-video-anchor"></div>
+
+??? note "🎬 How LightRAG Cuts GraphRAG Compute Costs"
+    !!! info "Architectural Summary"
+        LightRAG optimizes enterprise knowledge graph retrieval by combining dual-level entity analysis with high-level thematic synthesis and incremental graph updates, dramatically reducing indexing and query token costs compared to traditional Microsoft GraphRAG. In a 2026 cloud-native architecture, this approach enables cost-effective, multi-hop context synthesis for LLM-driven agents operating over massive distributed datasets.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="OktZuLOVJ0E" data-video-url="https://www.youtube.com/embed/OktZuLOVJ0E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OktZuLOVJ0E/hqdefault.jpg" alt="How LightRAG Cuts GraphRAG Compute Costs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Kubernetes MLOps
+
+<div id="video-SqL8d_pUIiM" class="v2-video-anchor"></div>
+
+??? note "🎬 Why Vector Search Fails on Kubernetes Error Codes & SKUs (Hybrid BM25)"
+    !!! info "Architectural Summary"
+        Pure dense vector embeddings frequently fail to retrieve exact Kubernetes error codes, CVE IDs, and hardware SKUs due to tokenization and semantic generalization limitations. To achieve high-fidelity technical retrieval in 2026 cloud-native platforms, architectures must combine HNSW vector lookup with sparse BM25 lexical search and cross-encoder reranking.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="SqL8d_pUIiM" data-video-url="https://www.youtube.com/embed/SqL8d_pUIiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SqL8d_pUIiM/hqdefault.jpg" alt="Why Vector Search Fails on Kubernetes Error Codes & SKUs (Hybrid BM25)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-f1e3zbMt5ds" class="v2-video-anchor"></div>
+
+??? note "🎬 AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes how Python AI and RAG workers stress infrastructure across three deployment tiers: managing OOM-kills on shared VMs, tuning cold-starts on Serverless GPUs (Cloud Run and Azure Container Apps), and scaling production Kubernetes using the NVIDIA GPU Operator, MIG/time-slicing, and KEDA. It highlights how these workload patterns dictate modern AI infrastructure scaling and cost optimization strategies in enterprise cloud environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="f1e3zbMt5ds" data-video-url="https://www.youtube.com/embed/f1e3zbMt5ds" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/f1e3zbMt5ds/hqdefault.jpg" alt="AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ILivqueOrS4" class="v2-video-anchor"></div>
+
+??? note "🎬 How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]"
+    !!! info "Architectural Summary"
+        Addresses the inherent 60–90 second reactive metric collection and polling lag of standard Kubernetes Horizontal Pod Autoscalers (HPA) by integrating time-series machine learning models (like Prophet) directly into event-driven autoscaling architectures via KEDA. This proactive feed-forward scaling provisions capacity minutes prior to deterministic workload surges, ensuring sub-second SLO compliance during peak traffic while maximizing cost efficiency during off-peak intervals.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ILivqueOrS4" data-video-url="https://www.youtube.com/embed/ILivqueOrS4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ILivqueOrS4/hqdefault.jpg" alt="How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-eyGnHQSPX4w" class="v2-video-anchor"></div>
+
+??? note "🎬 How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the enterprise shift from assembling fragile DIY Kubernetes AI infrastructures to adopting pre-integrated turnkey platforms like Red Hat OpenShift AI and IBM watsonx. By consolidating distributed workload schedulers, model servers, and orchestration operators (such as Ray, Kueue, KServe, and vLLM) under unified lifecycle management, enterprises eliminate multi-operator maintenance overhead. This approach provides critical air-gapped compliance, automated Day-2 operations, and reduces enterprise AI time-to-value from six months to under two weeks in regulated environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="eyGnHQSPX4w" data-video-url="https://www.youtube.com/embed/eyGnHQSPX4w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eyGnHQSPX4w/hqdefault.jpg" alt="How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-uW_1qkhghgc" class="v2-video-anchor"></div>
+
+??? note "🎬 Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes"
+    !!! info "Architectural Summary"
+        This architectural comparison contrasts cloud-tethered hybrid AI models—leveraging Kubernetes operators like KAITO with Azure AI Foundry inside private virtual networks—against fully air-gapped bare-metal distributions like Red Hat OpenShift AI. It provides an enterprise blueprint for resolving the tension between rapid cloud innovation and strict regulatory sovereignty with zero external egress. For 2026 cloud-native deployments, understanding these hybrid control plane topologies is critical for architecting compliant, sovereign inference platforms.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="uW_1qkhghgc" data-video-url="https://www.youtube.com/embed/uW_1qkhghgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" alt="Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI Agents Cloud Architecture
+
+<div id="video-X6QFbm5Q3Ug" class="v2-video-anchor"></div>
+
+??? note "🎬 The #orq Golden Rule: Split Multi-Agents by Context, Not Task Type [Short]"
+    !!! info "Architectural Summary"
+        This architectural insight establishes that multi-agent systems should isolate boundaries by distinct context windows rather than functional task types (like Writer/Editor/QA), preventing severe context degradation and chat history noise. For 2026 Cloud Native agentic workflows, enforcing context-driven partitioning ensures cleaner state management, deterministic agentic hand-offs, and lower token overhead in distributed micro-agent environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="X6QFbm5Q3Ug" data-video-url="https://www.youtube.com/embed/X6QFbm5Q3Ug" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/X6QFbm5Q3Ug/hqdefault.jpg" alt="The #orq Golden Rule: Split Multi-Agents by Context, Not Task Type [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure AI Gateway MCP AI Agents
+
+??? note "🎬 ⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security"
+    !!! info "Architectural Summary"
+        This 12-part engineering series details the architecture of Azure AI Gateway and Microsoft Foundry as a centralized AI control plane for enterprise cloud-native workloads. It demonstrates how platform teams decouple agentic applications from underlying models using stable model aliases, dynamic routing with failover, and Federated Model Context Protocol (MCP) tool governance. For 2026 production AI operations, it further establishes guardrails through FinOps token budgets, end-to-end OpenTelemetry tracing, and Prompt Shields security.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLTWdjaOFYLCg" title="⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Kubernetes Azure Red Hat OpenShift AI Agents
+
+??? note "🎬 ⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)"
+    !!! info "Architectural Summary"
+        This 12-part technical series provides an architectural deep dive into Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) in General Availability, detailing how decoupling the control plane from worker nodes optimizes cluster density, operational overhead, and cloud costs. It evaluates strategic Azure compute trade-offs across ARO, AKS, and Azure Container Apps alongside enterprise security, governance, and Isovalent eBPF-based networking. Additionally, the series bridges modern platform engineering with Model Context Protocol (MCP) AI integration, demonstrating how AI agents can interact with and streamline OpenShift cluster operations in a 2026 cloud-native landscape.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLU_tovQ-veEc" title="⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
+## Built-in AI and WebGPU
+
+<div id="video-3pwzlfejHNw" class="v2-video-anchor"></div>
+
+??? note "🎬 How Browsers Run Local AI (Built-in AI & WebGPU) [Short]"
+    !!! info "Architectural Summary"
+        This short explains how modern web browsers execute local AI inference directly on-device using Built-in AI APIs and hardware-accelerated WebGPU without requiring cloud round-trips. In a 2026 cloud-native architecture, offloading lightweight inference workloads to client devices reduces centralized GPU compute demand, lowers network latency, and strengthens data privacy by keeping sensitive payloads local. Cloud architects can adopt this hybrid edge-client model to reserve backend infrastructure for heavy orchestration while delivering responsive, cost-efficient AI features in the browser.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="3pwzlfejHNw" data-video-url="https://www.youtube.com/embed/3pwzlfejHNw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI & WebGPU) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Web Standards AI Agents
+
+<div id="video-H2kXnDoDWCs" class="v2-video-anchor"></div>
+
+??? note "🎬 How Modern Web Guidance Fixes AI Code [Short]"
+    !!! info "Architectural Summary"
+        This video explores how the GoogleChrome/modern-web-guidance repository prevents AI coding agents from generating obsolete HTML, CSS, and DOM patterns by grounding their output in modern Baseline web APIs. In a 2026 Cloud Native context, integrating deterministic standards-based guardrails into AI-assisted developer workflows reduces frontend technical debt, eliminates unnecessary polyfills or legacy dependencies, and ensures resilient, standards-compliant web interfaces across automated CI/CD pipelines.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="H2kXnDoDWCs" data-video-url="https://www.youtube.com/embed/H2kXnDoDWCs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H2kXnDoDWCs/hqdefault.jpg" alt="How Modern Web Guidance Fixes AI Code [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## SRE AI Agents
+
+<div id="video-5uwev9LOrLg" class="v2-video-anchor"></div>
+
+??? note "🎬 How Zero-Trust Architecture Secures AI Agents [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown addresses the security posture required for autonomous AI SRE agents by implementing zero-trust principles across agentic workflows. It details practical guardrails including non-ambient, short-lived identities, sandboxed tool execution via protocols like MCP, untrusted log filtering to prevent prompt injection, and mandatory human-in-the-loop approvals for destructive operations. In a 2026 cloud-native environment, these controls prevent autonomous agent privilege escalation and data exfiltration while maintaining automated operational reliability.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="5uwev9LOrLg" data-video-url="https://www.youtube.com/embed/5uwev9LOrLg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5uwev9LOrLg/hqdefault.jpg" alt="How Zero-Trust Architecture Secures AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JQhHBY2uglw" class="v2-video-anchor"></div>
+
+??? note "🎬 How AI SRE Agents Learn From Outages [Short]"
+    !!! info "Architectural Summary"
+        This architectural short details how modern AI SRE frameworks convert historical incident postmortems and distributed traces into continuous evaluation feedback loops. By bridging telemetry and post-incident analysis with agent protocols like MCP, platforms enable autonomous operational agents to contextualize past outages and prevent recurrent failure patterns across distributed cloud-native systems.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JQhHBY2uglw" data-video-url="https://www.youtube.com/embed/JQhHBY2uglw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JQhHBY2uglw/hqdefault.jpg" alt="How AI SRE Agents Learn From Outages [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JTfFp2lSX18" class="v2-video-anchor"></div>
+
+??? note "🎬 How Ghostjacking Hijacks AI Agents [Short]"
+    !!! info "Architectural Summary"
+        This architectural short highlights Ghostjacking, an emerging attack vector where adversaries weaponize trusted observability telemetry and logs to inject malicious prompts into autonomous AI agents. It underscores the critical necessity of zero-trust input sanitization, least-privilege tool scopes via Model Context Protocol (MCP), and mandatory Human-in-the-Loop (HITL) gates to safeguard agentic SRE workflows.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JTfFp2lSX18" data-video-url="https://www.youtube.com/embed/JTfFp2lSX18" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JTfFp2lSX18/hqdefault.jpg" alt="How Ghostjacking Hijacks AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-TdarSrQwDmE" class="v2-video-anchor"></div>
+
+??? note "🎬 How Agentic AI Self-Heals Cloud Pipelines [Short]"
+    !!! info "Architectural Summary"
+        Agentic AI workflows enable autonomous, closed-loop self-healing across cloud pipelines by dynamically formulating and validating root-cause hypotheses against live telemetry data. By integrating Model Context Protocol (MCP) standards with enterprise policy guardrails, these intelligent agents execute targeted remediations while continuously monitoring automated rollback checks. This architecture shifts modern Site Reliability Engineering from manual incident response to deterministic, self-correcting cloud-native operations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="TdarSrQwDmE" data-video-url="https://www.youtube.com/embed/TdarSrQwDmE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TdarSrQwDmE/hqdefault.jpg" alt="How Agentic AI Self-Heals Cloud Pipelines [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-kCNIkzkU7o8" class="v2-video-anchor"></div>
+
+??? note "🎬 How Poisoned Logs Hijack AI SRE Agents [Short]"
+    !!! info "Architectural Summary"
+        Explores indirect prompt injection vulnerabilities where malicious payloads injected into application, system, and WAF telemetry trick autonomous AI SRE agents into executing rogue remediation commands. Demonstrates why 2026 enterprise cloud-native environments must implement strict input sanitization, deterministic guardrails, and least-privilege Model Context Protocol (MCP) execution boundaries for autonomous incident response.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="kCNIkzkU7o8" data-video-url="https://www.youtube.com/embed/kCNIkzkU7o8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kCNIkzkU7o8/hqdefault.jpg" alt="How Poisoned Logs Hijack AI SRE Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-vnkpRyowc5o" class="v2-video-anchor"></div>
+
+??? note "🎬 Why AI Agents Fail at Cloud Operations"
+    !!! info "Architectural Summary"
+        This architectural breakdown examines the primary failure modes of autonomous AI agents in cloud operations, focusing on telemetry noise overload, semantic context gaps, and unbounded tool execution. It underscores the critical need for deterministic guardrails, structured interfaces via the Model Context Protocol (MCP), and SRE-aligned verification loops to build resilient autonomous remediations. For modern 2026 cloud-native platforms, establishing strict operational boundaries prevents hallucinated infrastructure mutations and ensures safe agentic governance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="vnkpRyowc5o" data-video-url="https://www.youtube.com/embed/vnkpRyowc5o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vnkpRyowc5o/hqdefault.jpg" alt="Why AI Agents Fail at Cloud Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 The Shift Podcast by Microsoft Azure—Agentic Edition"
+    !!! info "Architectural Summary"
+        This technical podcast series details the evolution of cloud-native infrastructure required to support autonomous, context-aware AI agents in enterprise environments. It explores critical engineering paradigms such as multi-agent orchestration, context engineering over traditional RAG, unified data fabrics for governed access, and Postgres-centric vector storage. Additionally, it addresses the SRE and operations dimension by analyzing how agentic AI is reforming IT operations, cloud management, and security governance through defined agentic borders.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" title="The Shift Podcast by Microsoft Azure—Agentic Edition" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
 ## MLOps Kubernetes
 
 <div id="video-j5AsTMy5e3w" class="v2-video-anchor"></div>
@@ -1432,290 +2247,6 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="ykrlQKFAhgI" data-video-url="https://www.youtube.com/embed/ykrlQKFAhgI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/ykrlQKFAhgI/hqdefault.jpg" alt="La Corrección Clínica en IA Médica: Estrategia e Imagen en España" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## MLOps AI Agents
-
-<div id="video-M1qtKgk9YH4" class="v2-video-anchor"></div>
-
-??? note "🎬 How AI Triages Skin Diseases & Dermatology Lesions [Short]"
-    !!! info "Architectural Summary"
-        Explores the application of clinical computer vision and deep learning models to triage dermatology referrals and standardize lesion severity scoring across primary and specialized healthcare tiers. In modern cloud native environments, this architecture demonstrates the integration of secure, compliant edge-to-cloud MLOps pipelines that execute medical image inference while adhering to stringent healthcare governance frameworks such as the EU AI Act.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="M1qtKgk9YH4" data-video-url="https://www.youtube.com/embed/M1qtKgk9YH4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/M1qtKgk9YH4/hqdefault.jpg" alt="How AI Triages Skin Diseases & Dermatology Lesions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-SgdTSjNe5gk" class="v2-video-anchor"></div>
-
-??? note "🎬 Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks"
-    !!! info "Architectural Summary"
-        Static medical AI models risk turning into 'algorithm zombies' when deployed in evolving clinical environments, outputting high-confidence predictions on stale data due to hardware upgrades or shifting patient demographics. Building resilient cloud-native MLOps platforms requires continuous drift monitoring, automated feedback loops, and post-market validation pipelines to align with strict regulatory frameworks like the EU AI Act. Cloud architects must treat runtime observability and validation as core non-functional requirements in mission-critical AI deployments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="SgdTSjNe5gk" data-video-url="https://www.youtube.com/embed/SgdTSjNe5gk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SgdTSjNe5gk/hqdefault.jpg" alt="Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-5J484Se-Nso" class="v2-video-anchor"></div>
-
-??? note "🎬 From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass"
-    !!! info "Architectural Summary"
-        This masterclass outlines the paradigm shift from fragile prompt engineering to graph-engineered multi-agent swarms, addressing context crashes and AI amnesia through persistent compiled knowledge. It establishes an enterprise blueprint decoupling execution lineage (Commit DAGs) from relational domain models (Knowledge Graphs) alongside deterministic AST parsing to slash token overhead up to 71x. For 2026 cloud-native systems, this architecture provides the foundational design pattern for orchestrating autonomous, stateful agent swarms across distributed CI/CD and platform engineering pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="5J484Se-Nso" data-video-url="https://www.youtube.com/embed/5J484Se-Nso" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5J484Se-Nso/hqdefault.jpg" alt="From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-0jIpmIPxCSs" class="v2-video-anchor"></div>
-
-??? note "🎬 Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide"
-    !!! info "Architectural Summary"
-        This masterclass provides an architectural blueprint for operationalizing generative AI workloads using Microsoft AI Foundry, spanning foundation model evaluation, Azure AI Search-backed enterprise RAG, and real-time content safety guardrails. It demonstrates how to integrate multi-modal LLMs (GPT-4o, Phi-3.5, and open-weights models) seamlessly into production Azure Landing Zones with standardized network topologies and security baselines. For cloud-native architects, it establishes an enterprise-ready framework for bridging AI agent orchestration, governance, and compliant cloud infrastructure.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="0jIpmIPxCSs" data-video-url="https://www.youtube.com/embed/0jIpmIPxCSs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/0jIpmIPxCSs/hqdefault.jpg" alt="Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-LOUDptSyJQI" class="v2-video-anchor"></div>
-
-??? note "🎬 Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition"
-    !!! info "Architectural Summary"
-        This architectural guide details the technical migration of enterprise generative AI and RAG workloads from legacy Azure AI Studio configurations to Microsoft AI Foundry using the modern azure-ai-projects SDK. It outlines zero-downtime cutover patterns, unified orchestration via AIProjectClient, and identity-first security utilizing Microsoft Entra ID managed identities alongside preserved Azure AI Search vector pipelines.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="LOUDptSyJQI" data-video-url="https://www.youtube.com/embed/LOUDptSyJQI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/LOUDptSyJQI/hqdefault.jpg" alt="Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-Y5g-xEnYMYw" class="v2-video-anchor"></div>
-
-??? note "🎬 Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Presents a phased architectural framework for migrating generative AI workloads to Microsoft Azure AI Foundry with zero downtime. It details the transition to the unified `azure-ai-projects` SDK and `AIProjectClient` to orchestrate models, agents, and continuous automated evaluation pipelines (including groundedness metrics and Azure AI Content Safety guardrails). This guidance is vital for enterprise MLOps teams standardizing model lifecycle management and safe AI agent deployments in modern cloud environments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Y5g-xEnYMYw" data-video-url="https://www.youtube.com/embed/Y5g-xEnYMYw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Y5g-xEnYMYw/hqdefault.jpg" alt="Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-dG74MjIVo1U" class="v2-video-anchor"></div>
-
-??? note "🎬 The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence"
-    !!! info "Architectural Summary"
-        This architectural breakdown analyzes the transition from legacy Azure AI Studio hubs and standalone OpenAI services to the unified Microsoft Azure AI Foundry control plane under Microsoft.CognitiveServices. It demonstrates how cloud platform engineers can establish multi-tenant enterprise boundaries with granular project-level RBAC, centralized token quota allocation, and streamlined governance. For modern cloud-native architectures, this shift provides a standardized foundation to eliminate noisy-neighbor bottlenecks and orchestrate scalable enterprise AI workloads.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="dG74MjIVo1U" data-video-url="https://www.youtube.com/embed/dG74MjIVo1U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/dG74MjIVo1U/hqdefault.jpg" alt="The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-jlYcf5S5Wvw" class="v2-video-anchor"></div>
-
-??? note "🎬 Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Analiza la convergencia arquitectónica de Azure AI Studio, Azure OpenAI y Cognitive Services hacia el plano de control unificado de Microsoft AI Foundry bajo el proveedor de recursos Microsoft.CognitiveServices. Detalla el aislamiento multinivel mediante proyectos, la segmentación estricta de red a través de Azure Private Link y la gobernanza empresarial basada en RBAC y gestión granular de cuotas. Esta evolución proporciona una base sólida para arquitecturas de agentes de IA y flujos de trabajo MLOps nativos de nube, eliminando la exposición pública y facilitando el control de costos corporativo.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="jlYcf5S5Wvw" data-video-url="https://www.youtube.com/embed/jlYcf5S5Wvw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jlYcf5S5Wvw/hqdefault.jpg" alt="Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-pPeNvrZUnV8" class="v2-video-anchor"></div>
-
-??? note "🎬 Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]"
-    !!! info "Architectural Summary"
-        Microsoft AI Foundry unifies Azure AI Studio, Azure OpenAI, and Cognitive Services under a consolidated Microsoft.CognitiveServices/accounts enterprise control plane, eliminating fragmented hubs and disparate APIs. The architecture introduces multi-project isolation that shares underlying virtual network configurations, security baselines, and provisioned compute quotas while enforcing team-level governance boundaries. In modern cloud native environments, this architecture provides a standardized control plane pattern for scaling enterprise agentic workflows and LLM orchestration with centralized resource allocation.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="pPeNvrZUnV8" data-video-url="https://www.youtube.com/embed/pPeNvrZUnV8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-??? note "🎬 Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide"
-    !!! info "Architectural Summary"
-        This architectural guide details the enterprise transition to Microsoft Foundry, unifying Azure OpenAI and Azure AI Studio under a consolidated resource model with project workspace isolation. It provides reference implementations for autonomous agent orchestrations using the azure-ai-projects SDK, Foundry Agent Service, and enterprise RAG integrated with Azure AI Search over zero-trust private endpoints. Additionally, it establishes 2026-ready FinOps governance and automated safety evaluations to balance TPM rate-limiting with provisioned throughput units (PTU) for mission-critical generative workloads.
-
-    <center markdown="1">
-
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIHPlQVunY48" title="Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-<div id="video-Zhn0M9rlw_k" class="v2-video-anchor"></div>
-
-??? note "🎬 2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents"
-    !!! info "Architectural Summary"
-        This briefing analyzes the emerging enterprise architectural transition from complex DIY Kubernetes infrastructure to governed Lakehouse platforms and stateful serverless edge agent runtimes. By leveraging Databricks Mosaic AI with Unity Catalog alongside Cloudflare Agents utilizing Durable Objects and edge SQLite, teams achieve low-latency session persistence and model execution directly co-located with enterprise data. This paradigm eliminates Kubernetes cluster maintenance overhead, enabling engineering organizations to focus on scalable agentic logic, MCP gateways, and domain-specific AI workflows.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="Zhn0M9rlw_k" data-video-url="https://www.youtube.com/embed/Zhn0M9rlw_k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Zhn0M9rlw_k/hqdefault.jpg" alt="2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-_EIKE8OLMs8" class="v2-video-anchor"></div>
-
-??? note "🎬 Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps"
-    !!! info "Architectural Summary"
-        This architectural breakdown analyzes the shift toward managed enterprise AI control planes to solve scaling bottlenecks across identity, governance, and FinOps. It emphasizes replacing shared API tokens with first-class Agent identities via Microsoft Entra Agent ID and AWS IAM Identity Center for document-level RBAC, implementing continuous evaluation pipelines for model safety, and eliminating idle GPU provisioning costs through consumption-based token execution runtimes.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="_EIKE8OLMs8" data-video-url="https://www.youtube.com/embed/_EIKE8OLMs8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_EIKE8OLMs8/hqdefault.jpg" alt="Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-_RMJLGU2roo" class="v2-video-anchor"></div>
-
-??? note "🎬 The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook"
-    !!! info "Architectural Summary"
-        This architectural overview contrasts the legacy approach of maintaining bespoke Kubernetes infrastructure for LLM applications with modern managed agentic control planes like Amazon Bedrock and Azure AI Foundry. It highlights the paradigm shift toward built-in multi-model routing, API-level safety guardrails, and serverless MicroVM sandboxes that eliminate pod orchestration overhead for agentic execution. Cloud architects can leverage this blueprint to drastically reduce operational friction and accelerate enterprise agent deployment.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="_RMJLGU2roo" data-video-url="https://www.youtube.com/embed/_RMJLGU2roo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_RMJLGU2roo/hqdefault.jpg" alt="The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-t1ANWLvtsi8" class="v2-video-anchor"></div>
-
-??? note "🎬 How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment"
-    !!! info "Architectural Summary"
-        InstructLab introduces a taxonomy-driven, synthetic data generation workflow to align open-source foundation models with specialized domain knowledge and agent skills without requiring expensive full-parameter retraining. By defining skills in declarative YAML files and using teacher models to synthesize validated training datasets, it enables GitOps-aligned model refinement integrated natively with enterprise platforms like OpenShift AI. For 2026 cloud-native architectures, this approach provides a cost-effective, scalable foundation for continuously fine-tuning and deploying specialized enterprise AI agents across Kubernetes clusters.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="t1ANWLvtsi8" data-video-url="https://www.youtube.com/embed/t1ANWLvtsi8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" alt="How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-SSe1VmVrtw0" class="v2-video-anchor"></div>
-
-??? note "🎬 What's new in Google AI"
-    !!! info "Architectural Summary"
-        This presentation outlines Google's latest end-to-end AI stack from Google I/O 2026, focusing on deployment strategies for multimodal models, media generation, and intelligent agents. It details how to leverage Google's managed infrastructure and MLOps tools to tune, serve, and scale open-source models in cloud-native environments. Additionally, it introduces new 'vibe-coding' workflows and agentic capabilities designed to streamline next-generation AI application development.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="SSe1VmVrtw0" data-video-url="https://www.youtube.com/embed/SSe1VmVrtw0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SSe1VmVrtw0/hqdefault.jpg" alt="What's new in Google AI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-bH2nP-aCFjk" class="v2-video-anchor"></div>
-
-??? note "🎬 Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19"
-    !!! info "Architectural Summary"
-        This episode details the architectural evolution of OpenAI's image generation capabilities to Images 2.0, focusing on the shift from single-turn prompting to multi-modal 'creative agents' integrated with code execution engines like Codex. It addresses the MLOps and infrastructure challenges of scaling real-time generative pipelines to 1.5 billion weekly requests while maintaining strict character consistency and prompt alignment. For 2026 Cloud Native topologies, this highlights the necessity of building low-latency, event-driven agent orchestration layers that seamlessly bind generative media models with stateful transactional systems.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="bH2nP-aCFjk" data-video-url="https://www.youtube.com/embed/bH2nP-aCFjk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bH2nP-aCFjk/hqdefault.jpg" alt="Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-ppMWxjsmk2k" class="v2-video-anchor"></div>
-
-??? note "🎬 ComfyUI + Google Models: A Creator-Friendly Agent Workflow"
-    !!! info "Architectural Summary"
-        This architectural overview highlights Google Cloud's integration of Gemini, Veo, and Imagen models with Avid and ComfyUI to deliver secure, agentic workflows for media production. The framework details how multimodal search and generative AI pipelines are orchestrated on Google Cloud compute infrastructure, streamlining video rendering, editing, and creative asset management.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="ppMWxjsmk2k" data-video-url="https://www.youtube.com/embed/ppMWxjsmk2k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ppMWxjsmk2k/hqdefault.jpg" alt="ComfyUI + Google Models: A Creator-Friendly Agent Workflow" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1939,59 +2470,6 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Kubernetes MLOps
-
-<div id="video-ILivqueOrS4" class="v2-video-anchor"></div>
-
-??? note "🎬 How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]"
-    !!! info "Architectural Summary"
-        Addresses the inherent 60–90 second reactive metric collection and polling lag of standard Kubernetes Horizontal Pod Autoscalers (HPA) by integrating time-series machine learning models (like Prophet) directly into event-driven autoscaling architectures via KEDA. This proactive feed-forward scaling provisions capacity minutes prior to deterministic workload surges, ensuring sub-second SLO compliance during peak traffic while maximizing cost efficiency during off-peak intervals.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="ILivqueOrS4" data-video-url="https://www.youtube.com/embed/ILivqueOrS4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ILivqueOrS4/hqdefault.jpg" alt="How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-eyGnHQSPX4w" class="v2-video-anchor"></div>
-
-??? note "🎬 How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx"
-    !!! info "Architectural Summary"
-        This architectural breakdown analyzes the enterprise shift from assembling fragile DIY Kubernetes AI infrastructures to adopting pre-integrated turnkey platforms like Red Hat OpenShift AI and IBM watsonx. By consolidating distributed workload schedulers, model servers, and orchestration operators (such as Ray, Kueue, KServe, and vLLM) under unified lifecycle management, enterprises eliminate multi-operator maintenance overhead. This approach provides critical air-gapped compliance, automated Day-2 operations, and reduces enterprise AI time-to-value from six months to under two weeks in regulated environments.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="eyGnHQSPX4w" data-video-url="https://www.youtube.com/embed/eyGnHQSPX4w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/eyGnHQSPX4w/hqdefault.jpg" alt="How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-uW_1qkhghgc" class="v2-video-anchor"></div>
-
-??? note "🎬 Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes"
-    !!! info "Architectural Summary"
-        This architectural comparison contrasts cloud-tethered hybrid AI models—leveraging Kubernetes operators like KAITO with Azure AI Foundry inside private virtual networks—against fully air-gapped bare-metal distributions like Red Hat OpenShift AI. It provides an enterprise blueprint for resolving the tension between rapid cloud innovation and strict regulatory sovereignty with zero external egress. For 2026 cloud-native deployments, understanding these hybrid control plane topologies is critical for architecting compliant, sovereign inference platforms.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="uW_1qkhghgc" data-video-url="https://www.youtube.com/embed/uW_1qkhghgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" alt="Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
 ## Azure AI Foundry FinOps
 
 <div id="video-CkFIcxzEnVw" class="v2-video-anchor"></div>
@@ -2090,6 +2568,23 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="PPpSLpXL1HA" data-video-url="https://www.youtube.com/embed/PPpSLpXL1HA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-nY1J9Wc6V7o" class="v2-video-anchor"></div>
+
+??? note "🎬 How the Open Knowledge Format (OKF) Works for AI Agents [Short]"
+    !!! info "Architectural Summary"
+        Google Cloud's Open Knowledge Format (OKF v0.1–v0.3) revolutionizes AI agent architectures by utilizing Git-versioned Markdown files, YAML trust primitives, and explicit hyperlinks to establish deterministic, auditable knowledge bundles entirely without vector database lock-in. In a 2026 Cloud Native context, this approach empowers AI agents and Model Context Protocol (MCP) workflows with native provenance, freshness, and lifecycle attestation directly integrated into infrastructure version control.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="nY1J9Wc6V7o" data-video-url="https://www.youtube.com/embed/nY1J9Wc6V7o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/nY1J9Wc6V7o/hqdefault.jpg" alt="How the Open Knowledge Format (OKF) Works for AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2266,25 +2761,6 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="MFai008Ze84" data-video-url="https://www.youtube.com/embed/MFai008Ze84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/MFai008Ze84/hqdefault.jpg" alt="AI Observability Deep Dive Demo | Grafana Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## AI Concept Atlas
-
-<div id="video-9O1hM2fqfvI" class="v2-video-anchor"></div>
-
-??? note "🎬 Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas (NotebookLM Podcast)"
-    !!! info "Architectural Summary"
-        Hardening enterprise AI systems beyond prototypes using the 48-concept AI-agnostic architecture across RAG, Agents, Evals, Security, and Production.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="9O1hM2fqfvI" data-video-url="https://www.youtube.com/embed/9O1hM2fqfvI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/9O1hM2fqfvI/hqdefault.jpg" alt="Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas (NotebookLM Podcast)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

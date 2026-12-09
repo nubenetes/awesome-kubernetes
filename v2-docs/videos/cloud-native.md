@@ -41,6 +41,237 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+<div id="video-5rtMWPU8O8I" class="v2-video-anchor"></div>
+
+??? note "🎬 Stop Setting Blind Kubernetes CPU Limits: CFS Throttling, Spot & PDBs [Short]"
+    !!! info "Architectural Summary"
+        Setting rigid Kubernetes CPU limits introduces invisible latency spikes due to Linux Completely Fair Scheduler (CFS) throttling, even on underutilized nodes. In a modern 2026 cloud-native architecture, achieving optimal resource efficiency and predictable performance requires setting accurate CPU and memory requests while omitting hard CPU limits—pairing this strategy with robust Pod Disruption Budgets (PDBs) and spot instances to eliminate waste without sacrificing reliability.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="5rtMWPU8O8I" data-video-url="https://www.youtube.com/embed/5rtMWPU8O8I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5rtMWPU8O8I/hqdefault.jpg" alt="Stop Setting Blind Kubernetes CPU Limits: CFS Throttling, Spot & PDBs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-BUuSOd0D-Uo" class="v2-video-anchor"></div>
+
+??? note "🎬 The Premature Kubernetes Trap: Why Moving a €120 VM Triples Your Bill"
+    !!! info "Architectural Summary"
+        Migrating a modest 2-VM Docker Compose stack directly to a multi-AZ managed Kubernetes cluster can cause a 3x to 5x explosion in cloud expenditure overnight due to hidden baseline costs such as control plane fees, NAT Gateways, load balancers, and increased SRE operational overhead. In a 2026 FinOps-driven cloud native landscape, architects must carefully evaluate workload scale and architectural complexity before adopting Kubernetes to avoid premature infrastructure bloat.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="BUuSOd0D-Uo" data-video-url="https://www.youtube.com/embed/BUuSOd0D-Uo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BUuSOd0D-Uo/hqdefault.jpg" alt="The Premature Kubernetes Trap: Why Moving a €120 VM Triples Your Bill" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-DCKagaDxWLQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Hidden Kubernetes Cloud Taxes: NAT Gateways, Load Balancers & Multi-AZ [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown exposes the hidden cloud financial vectors in production Kubernetes deployments, analyzing fixed NAT gateway hourly rates, egress image-pull data fees, per-service Load Balancer costs, and cross-AZ traffic penalties. It emphasizes the importance of implementing cost-aware networking strategies like Kubernetes Topology Aware Routing and the Gateway API to mitigate unexpected FinOps friction in modern multi-AZ cloud environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="DCKagaDxWLQ" data-video-url="https://www.youtube.com/embed/DCKagaDxWLQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DCKagaDxWLQ/hqdefault.jpg" alt="Hidden Kubernetes Cloud Taxes: NAT Gateways, Load Balancers & Multi-AZ [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-EB_VRvbFcl4" class="v2-video-anchor"></div>
+
+??? note "🎬 Slash Cross-AZ & NAT Taxes: Topology-Aware Routing, VPC Endpoints & S3 Kafka [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown demonstrates how to optimize cloud networking costs by keeping East-West traffic localized within Availability Zones using Kubernetes Topology-Aware Routing, leveraging VPC Endpoints to bypass NAT gateway charges, and utilizing diskless S3-based Kafka engines to eliminate cross-AZ replication fees. These strategies directly address multi-zone cloud cost overhead for modern high-throughput Kubernetes deployments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="EB_VRvbFcl4" data-video-url="https://www.youtube.com/embed/EB_VRvbFcl4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EB_VRvbFcl4/hqdefault.jpg" alt="Slash Cross-AZ & NAT Taxes: Topology-Aware Routing, VPC Endpoints & S3 Kafka [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-F1wUROEkHyU" class="v2-video-anchor"></div>
+
+??? note "🎬 Cut Your Kubernetes Bill up to 65% Tonight: Non-Prod Scale-to-Zero & Spot [Short]"
+    !!! info "Architectural Summary"
+        This architectural guide details immediate Kubernetes FinOps strategies by implementing non-prod scale-to-zero routines to pause dev and staging clusters during off-hours, migrating stateless workloads to Karpenter Spot nodes for dynamic optimization, and reclaiming orphaned Persistent Volumes using OpenCost. In a modern 2026 cloud-native environment, these automated cost-control mechanisms drastically reduce cloud waste across non-production infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="F1wUROEkHyU" data-video-url="https://www.youtube.com/embed/F1wUROEkHyU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/F1wUROEkHyU/hqdefault.jpg" alt="Cut Your Kubernetes Bill up to 65% Tonight: Non-Prod Scale-to-Zero & Spot [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-F6KbsTZaptk" class="v2-video-anchor"></div>
+
+??? note "🎬 AKS vs EKS vs GKE vs Red Hat OpenShift vs Lightweight K3s [Short]"
+    !!! info "Architectural Summary"
+        This architectural breakdown maps the leading managed Kubernetes control planes to their ideal enterprise deployment vectors in a 2026 multicloud strategy—highlighting AKS for Azure/Entra integration, EKS paired with Karpenter, hands-off GKE Autopilot operations, hybrid OpenShift, and edge-ready K3s. Choosing the right distribution ensures optimized workload placement, cost efficiency, and operational alignment when graduating legacy VM estates to cloud-native infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="F6KbsTZaptk" data-video-url="https://www.youtube.com/embed/F6KbsTZaptk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/F6KbsTZaptk/hqdefault.jpg" alt="AKS vs EKS vs GKE vs Red Hat OpenShift vs Lightweight K3s [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-FTYNStOBJ4s" class="v2-video-anchor"></div>
+
+??? note "🎬 The €67 Lie: What a 'Cheap' Kubernetes Cluster Actually Costs Monthly"
+    !!! info "Architectural Summary"
+        This architectural breakdown exposes the hidden baseline infrastructure costs of managed public cloud Kubernetes (EKS/AKS/GKE), revealing that control-plane fees are dwarfed by necessary multi-AZ networking components, load balancers, cross-AZ data transfer, and worker nodes. For 2026 FinOps and cloud architecture planning, it underscores the necessity of factoring in complete network topology expenses rather than just base control plane pricing when calculating Total Cost of Ownership (TCO).
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="FTYNStOBJ4s" data-video-url="https://www.youtube.com/embed/FTYNStOBJ4s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/FTYNStOBJ4s/hqdefault.jpg" alt="The €67 Lie: What a 'Cheap' Kubernetes Cluster Actually Costs Monthly" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-HZdH-LANNmk" class="v2-video-anchor"></div>
+
+??? note "🎬 The 5-Minute 10-Point CTO & Architect Scorecard: VMs vs Serverless vs K8s"
+    !!! info "Architectural Summary"
+        This architectural guide provides a 10-point evaluation scorecard across axes like burstiness, SLAs, stateful coupling, and cross-AZ FinOps to help CTOs systematically choose between hardened VMs, Serverless, and Kubernetes. It streamlines architectural decision-making for modern cloud-native enterprises by aligning workload characteristics with optimal deployment models.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="HZdH-LANNmk" data-video-url="https://www.youtube.com/embed/HZdH-LANNmk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HZdH-LANNmk/hqdefault.jpg" alt="The 5-Minute 10-Point CTO & Architect Scorecard: VMs vs Serverless vs K8s" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-JoIUoGHiT_8" class="v2-video-anchor"></div>
+
+??? note "🎬 Moving from docker-compose.yml to Kubernetes: Raw YAML vs Kustomize vs Helm [Short]"
+    !!! info "Architectural Summary"
+        Transitioning from Docker Compose to production-grade Kubernetes requires a strategic configuration management approach: utilizing clean base manifests with Kustomize overlays for application environments (dev/stage/prod) and Helm strictly for third-party platform add-ons, while avoiding naive automated Kompose dumps.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="JoIUoGHiT_8" data-video-url="https://www.youtube.com/embed/JoIUoGHiT_8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JoIUoGHiT_8/hqdefault.jpg" alt="Moving from docker-compose.yml to Kubernetes: Raw YAML vs Kustomize vs Helm [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-PLSg1Y2Qc8E" class="v2-video-anchor"></div>
+
+??? note "🎬 Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos"
+    !!! info "Architectural Summary"
+        This video outlines an architectural strategy for escaping costly hyperscaler NAT Gateway and egress fees by migrating traditional Docker and Podman workloads onto lightweight CNCF K3s or immutable, API-driven Talos Linux running on bare-metal or EU sovereign infrastructure. This approach optimizes cost efficiency and enhances sovereignty for edge and hybrid cloud deployments in a modern 2026 enterprise landscape.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="PLSg1Y2Qc8E" data-video-url="https://www.youtube.com/embed/PLSg1Y2Qc8E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PLSg1Y2Qc8E/hqdefault.jpg" alt="Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-T8K-DcR8Z_0" class="v2-video-anchor"></div>
+
+??? note "🎬 Coolify, Dokploy, Docker Swarm & Nomad vs Serverless & Kubernetes"
+    !!! info "Architectural Summary"
+        This architectural breakdown analyzes the sweet spot for lightweight orchestrators and self-hosted PaaS solutions like Coolify, Dokploy, Docker Swarm, and HashiCorp Nomad, positioning them between single-VM setups and full-scale Kubernetes. It highlights how these tools offer pragmatic alternatives for smaller footprints while warning about single-host OOM constraints when stateful workloads remain co-located.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="T8K-DcR8Z_0" data-video-url="https://www.youtube.com/embed/T8K-DcR8Z_0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/T8K-DcR8Z_0/hqdefault.jpg" alt="Coolify, Dokploy, Docker Swarm & Nomad vs Serverless & Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-ah8Tjp5ic7Q" class="v2-video-anchor"></div>
+
+??? note "🎬 Docker Compose in Production: Genius or Mistake? (3 Danger Signals)"
+    !!! info "Architectural Summary"
+        Running Docker Compose on single VMs remains a pragmatic choice for small-scale footprints under 8 services, but teams must monitor for critical scaling bottlenecks like shared-host resource contention, slow sequential SSH deployments, and single-node availability risks. Identifying these danger signals provides a clear architectural trigger to graduate workloads to a resilient, multi-AZ cloud-native environment such as Kubernetes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="ah8Tjp5ic7Q" data-video-url="https://www.youtube.com/embed/ah8Tjp5ic7Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ah8Tjp5ic7Q/hqdefault.jpg" alt="Docker Compose in Production: Genius or Mistake? (3 Danger Signals)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-f4t9I7E9PNg" class="v2-video-anchor"></div>
+
+??? note "🎬 When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost"
+    !!! info "Architectural Summary"
+        At scale (15+ microservices, 3+ teams, or GPU inference fleets), Kubernetes infrastructure optimization flips the financial math by leveraging Karpenter for aggressive Spot node bin-packing, KEDA for queue-driven autoscaling, and OpenCost for accurate chargeback attribution. Together, these tools systematically eliminate cloud waste and deliver a validated 30% to 55% reduction in total cluster operating spend.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="f4t9I7E9PNg" data-video-url="https://www.youtube.com/embed/f4t9I7E9PNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/f4t9I7E9PNg/hqdefault.jpg" alt="When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+??? note "🎬 Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration"
+    !!! info "Architectural Summary"
+        This architectural masterclass provides a comprehensive evaluation framework for migrating workloads from traditional VMs and Docker engines to Serverless Containers and Managed Kubernetes. It analyzes EUR FinOps economics, including the ~€450/month baseline infrastructure tax versus advanced savings strategies like Karpenter, KEDA, and Spot instances, alongside production patterns for stateful migrations, GitOps, and DevSecOps.
+
+    <center markdown="1">
+
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLfL-UbeVCZqs" title="Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+
+    </center>
+
 <div id="video-hhxW4azWSRY" class="v2-video-anchor"></div>
 
 ??? note "🎬 The Real Differences Between ARO and AKS [Short]"
@@ -350,6 +581,142 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+<div id="video-4-ceeutc5i0" class="v2-video-anchor"></div>
+
+??? note "🎬 De Ingress a Gateway API en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This architectural debate analyzes the evolution of traffic routing in Kubernetes and OpenShift, transitioning from classic Ingress controllers and HAProxy Routes to the Gateway API v1.x standard. It highlights persona segregation—Infrastructure Provider, Platform Administrator, and Developer—alongside performance benchmarks using Traefik v3 and native support for HTTPRoute, GRPCRoute, and BackendTLSPolicy in OpenShift 4.14+.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="4-ceeutc5i0" data-video-url="https://www.youtube.com/embed/4-ceeutc5i0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/4-ceeutc5i0/hqdefault.jpg" alt="De Ingress a Gateway API en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-KqAyeiHs-dQ" class="v2-video-anchor"></div>
+
+??? note "🎬 CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        An architectural deep dive comparing Traefik CRDs (IngressRoute) against the CNCF Kubernetes Gateway API (HTTPRoute) for enterprise routing in Red Hat OpenShift on AWS (ROSA). The analysis covers sub-second dynamic reloading, strict role-based separation of concerns, AWS NLB integration with PROXY Protocol v2, and Zero-Trust East-West mTLS without sidecars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="KqAyeiHs-dQ" data-video-url="https://www.youtube.com/embed/KqAyeiHs-dQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KqAyeiHs-dQ/hqdefault.jpg" alt="CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gG0_tsX8eXs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This architectural analysis compares Traefik v3 native CRDs against the Kubernetes Gateway API v1.1 standard for perimeter and internal traffic routing in Red Hat OpenShift on AWS (ROSA). It evaluates production challenges such as Split-Horizon DNS with CoreDNS, Layer 7 strict mTLS without sidecars, and AWS NLB L4 integration to establish a definitive enterprise decision matrix.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gG0_tsX8eXs" data-video-url="https://www.youtube.com/embed/gG0_tsX8eXs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gG0_tsX8eXs/hqdefault.jpg" alt="Podcast CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-5uz9Ip04c84" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        This episode evaluates enterprise routing challenges in Kubernetes and Red Hat OpenShift on AWS, focusing on eliminating the dual-URL antipattern by implementing a Unified FQDN for both North-South and East-West traffic. It compares Traefik Proxy v3, Kubernetes Gateway API, and traditional service meshes like Istio Envoy sidecars against modern eBPF (Cilium) and Istio Ambient architectures.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="5uz9Ip04c84" data-video-url="https://www.youtube.com/embed/5uz9Ip04c84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5uz9Ip04c84/hqdefault.jpg" alt="Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-KUq_ycKVmOQ" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Beyond Ingress with Dual Plane FQDN"
+    !!! info "Architectural Summary"
+        This episode explores the architectural transition from traditional edge ingress to a unified Dual Plane FQDN routing model on Kubernetes and Red Hat OpenShift, eliminating the anti-pattern of maintaining separate internal and external URLs. It evaluates Traefik Proxy v3 CRDs, the Kubernetes Gateway API v1, and sidecarless alternatives like eBPF Cilium and Istio Ambient mode to deliver canonical domain routing and mTLS without traffic hairpinning or heavy memory overhead.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="KUq_ycKVmOQ" data-video-url="https://www.youtube.com/embed/KUq_ycKVmOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KUq_ycKVmOQ/hqdefault.jpg" alt="Podcast: Beyond Ingress with Dual Plane FQDN" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-t4uOuRq5FSc" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd"
+    !!! info "Architectural Summary"
+        This architectural masterclass deconstructs the mathematical foundations of running Red Hat OpenShift 4.20 at scale, analyzing how queueing theory, statistical tail latency distributions, and disk fsync constraints govern etcd Raft consensus and cluster reliability. It explores advanced SRE methodologies, including Linux CFS quota throttling mitigation, rigorous Day 0 FIO hardware baselining, and high-cardinality telemetry management to prevent cascading outages in enterprise environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="t4uOuRq5FSc" data-video-url="https://www.youtube.com/embed/t4uOuRq5FSc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t4uOuRq5FSc/hqdefault.jpg" alt="Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-yDesSwJUtwM" class="v2-video-anchor"></div>
+
+??? note "🎬 Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes"
+    !!! info "Architectural Summary"
+        This architectural deep dive analyzes the evolutionary path from single VMs running Docker Compose to serverless containers and managed Kubernetes. It evaluates critical 2026 production concerns including Euro-denominated FinOps economics, noisy-neighbor OOM mitigation, cross-AZ and NAT Gateway hidden networking taxes, stateful data migrations, and a comprehensive 10-point CTO decision scorecard.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yDesSwJUtwM" data-video-url="https://www.youtube.com/embed/yDesSwJUtwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yDesSwJUtwM/hqdefault.jpg" alt="Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-zEPjw_pf2yw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: The 2026 GKE Golden Path Blueprint"
+    !!! info "Architectural Summary"
+        An architectural deep-dive into autonomous platform engineering on Google Kubernetes Engine (GKE) for 2026, featuring zero-touch Internal Developer Platforms via Spotify Backstage, GKE Gateway API architectures, secretless deployment pipelines, and sidecar-free mTLS intra-cluster security.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="zEPjw_pf2yw" data-video-url="https://www.youtube.com/embed/zEPjw_pf2yw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zEPjw_pf2yw/hqdefault.jpg" alt="Podcast: The 2026 GKE Golden Path Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Red Hat OpenShift
 
 <div id="video-FUu4kMc0PL8" class="v2-video-anchor"></div>
@@ -497,6 +864,23 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
+<div id="video-mD9JHSTPdkk" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass"
+    !!! info "Architectural Summary"
+        This masterclass provides a comprehensive architectural deep dive into Red Hat OpenShift 4.20, focusing on enterprise Day 0 to Day 2 operations, immutable RHCOS infrastructure, HyperShift Hosted Control Planes, and modernized Kubernetes Gateway API ingress routing for mission-critical cloud-native workloads. It outlines production-grade strategies for air-gapped deployments, robust GitOps fleet management, and rigorous disaster recovery protocols.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="mD9JHSTPdkk" data-video-url="https://www.youtube.com/embed/mD9JHSTPdkk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mD9JHSTPdkk/hqdefault.jpg" alt="Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Ruby on Rails Hotwire
 
 <div id="video-IFUPG9KCJ4E" class="v2-video-anchor"></div>
@@ -616,6 +1000,120 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" data-video-id="LiSb82Lug7M" data-video-url="https://www.youtube.com/embed/LiSb82Lug7M" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/LiSb82Lug7M/hqdefault.jpg" alt="GitOps Guide to the Galaxy: Hosted Control Planes (HyperShift)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## PostgreSQL Kafka AI RAG Engines
+
+<div id="video-2ffpzxZmYK4" class="v2-video-anchor"></div>
+
+??? note "🎬 Noisy-Neighbor OOMs: How AI Engines & Kafka Crash Shared-VM PostgreSQL"
+    !!! info "Architectural Summary"
+        Co-locating memory-intensive workloads like Python AI/RAG engines or Apache Kafka JVM heaps alongside PostgreSQL and Nginx on a single shared VM frequently triggers Linux OOM-killer crashes due to unmanaged resource contention. In a 2026 cloud-native architecture, decoupling stateful databases from ephemeral AI and messaging pipelines—and enforcing strict cgroup resource constraints via Docker or Kubernetes—is essential to eliminate single-host blast radius risks.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="2ffpzxZmYK4" data-video-url="https://www.youtube.com/embed/2ffpzxZmYK4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2ffpzxZmYK4/hqdefault.jpg" alt="Noisy-Neighbor OOMs: How AI Engines & Kafka Crash Shared-VM PostgreSQL" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## AI and Future Operations
+
+<div id="video-50bN3fLq38I" class="v2-video-anchor"></div>
+
+??? note "🎬 Tiered Model Routing FinOps: Stop Overpaying Frontier LLMs"
+    !!! info "Architectural Summary"
+        Implementing a tiered model routing strategy prevents unnecessary infrastructure spend by dynamically directing trivial tasks like JSON extraction and classification away from expensive flagship frontier models and toward cost-effective small or self-hosted open-weight alternatives. In a 2026 Cloud Native architecture, this FinOps pattern is crucial for maintaining sustainable unit economics across distributed AI agent workflows and LLM gateways.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="50bN3fLq38I" data-video-url="https://www.youtube.com/embed/50bN3fLq38I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/50bN3fLq38I/hqdefault.jpg" alt="Tiered Model Routing FinOps: Stop Overpaying Frontier LLMs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Serverless Containers Azure Container Apps Google Cloud Run AWS Fargate
+
+<div id="video-9IwV5d5vBFc" class="v2-video-anchor"></div>
+
+??? note "🎬 The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate"
+    !!! info "Architectural Summary"
+        For teams managing 5–25 microservices, adopting serverless container platforms like Azure Container Apps, Google Cloud Run, and AWS Fargate eliminates day-one cluster operations overhead while cutting idle compute costs by 40–70%. This pattern serves as an efficient architectural stepping stone until workloads scale to a steady 60–100 vCPUs, justifying the migration to dedicated Kubernetes infrastructure.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="9IwV5d5vBFc" data-video-url="https://www.youtube.com/embed/9IwV5d5vBFc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9IwV5d5vBFc/hqdefault.jpg" alt="The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Apache Kafka Debezium CDC PostgreSQL
+
+<div id="video-C5_t_JlUd1o" class="v2-video-anchor"></div>
+
+??? note "🎬 Rule #1 of Migration: Decouple PostgreSQL (CDC) & Kafka (MirrorMaker 2) First"
+    !!! info "Architectural Summary"
+        This architectural guide details zero-downtime migration strategies by decoupling stateful layers from stateless applications prior to cutover windows. It recommends utilizing Debezium for PostgreSQL Change Data Capture (CDC) and Apache Kafka MirrorMaker 2 for active geo-replication, enabling sub-minute cutovers and mitigating risks during cloud-native transitions.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="C5_t_JlUd1o" data-video-url="https://www.youtube.com/embed/C5_t_JlUd1o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/C5_t_JlUd1o/hqdefault.jpg" alt="Rule #1 of Migration: Decouple PostgreSQL (CDC) & Kafka (MirrorMaker 2) First" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Docker
+
+<div id="video-bdVQCwHbLX4" class="v2-video-anchor"></div>
+
+??? note "🎬 Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs"
+    !!! info "Architectural Summary"
+        To prevent premature migration to Kubernetes due to default VM instability, administrators should implement four critical hardening techniques: strict container memory limits, Docker log rotation guards, rootless Podman systemd Quadlets, and zero-downtime Nginx/Compose reloads. These architectural fixes optimize standalone container runtimes, successfully extending operational runway by 6 to 12 months.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="bdVQCwHbLX4" data-video-url="https://www.youtube.com/embed/bdVQCwHbLX4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bdVQCwHbLX4/hqdefault.jpg" alt="Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## PostgreSQL Kubernetes
+
+<div id="video-qMQPEvcdbn8" class="v2-video-anchor"></div>
+
+??? note "🎬 Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG"
+    !!! info "Architectural Summary"
+        When migrating workloads off virtual machines, managed PostgreSQL services (such as RDS, Azure Flexible Server, and Cloud SQL) eliminate approximately 80% of operational overhead and risk. Operators should reserve in-cluster stateful High Availability options like CloudNativePG specifically for strict sovereignty, on-premises constraints, or advanced FinOps requirements.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="qMQPEvcdbn8" data-video-url="https://www.youtube.com/embed/qMQPEvcdbn8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qMQPEvcdbn8/hqdefault.jpg" alt="Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1682,18 +2180,18 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-## Kubernetes Gateway API
+## Microsoft Azure Compute SQL Server IaaS Hub-Spoke Networking Azure Policy
 
-<div id="video-4-ceeutc5i0" class="v2-video-anchor"></div>
+<div id="video-MdQ59TwA0dg" class="v2-video-anchor"></div>
 
-??? note "🎬 De Ingress a Gateway API en OpenShift [SPANISH CONTENT]"
+??? note "🎬 Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas [SPANISH CONTENT]"
     !!! info "Architectural Summary"
-        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
+        This architectural breakdown provides an advanced FinOps framework for optimizing enterprise Azure environments running Windows IaaS, .NET workloads, and hybrid SQL Server deployments. It details cost-reduction levers across compute rightsizing, Azure Hybrid Benefit (AHUB), SQL vCPU core masking, and hybrid network data-transfer thresholds to maximize efficiency without sacrificing availability.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="4-ceeutc5i0" data-video-url="https://www.youtube.com/embed/4-ceeutc5i0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/4-ceeutc5i0/hqdefault.jpg" alt="De Ingress a Gateway API en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="MdQ59TwA0dg" data-video-url="https://www.youtube.com/embed/MdQ59TwA0dg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MdQ59TwA0dg/hqdefault.jpg" alt="Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1701,217 +2199,35 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-<div id="video-KqAyeiHs-dQ" class="v2-video-anchor"></div>
+## Infrastructure as Code
 
-??? note "🎬 CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
+<div id="video-M9kpx1CLpJk" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Azure FinOps Hacks to Save Millions"
     !!! info "Architectural Summary"
-        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
+        This architectural masterclass details the open-source Azure Hybrid IaaS FinOps Framework, demonstrating how to reduce enterprise cloud spend from $173,000 to $39,000 monthly through empirical rightsizing, SQL core masking, optimized storage tiers, and network routing economics. It provides a production-grade blueprint utilizing Terraform and Bicep to systematically eliminate cloud waste across hybrid Windows and SQL Server deployments without sacrificing performance.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KqAyeiHs-dQ" data-video-url="https://www.youtube.com/embed/KqAyeiHs-dQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KqAyeiHs-dQ/hqdefault.jpg" alt="CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" data-video-id="M9kpx1CLpJk" data-video-url="https://www.youtube.com/embed/M9kpx1CLpJk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M9kpx1CLpJk/hqdefault.jpg" alt="Podcast: Azure FinOps Hacks to Save Millions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
     </div>
 
     </center>
-
-<div id="video-gG0_tsX8eXs" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast CRDs contra Gateway API en OpenShift ROSA [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Compares Kubernetes Gateway API and custom CRDs for ingress traffic engineering, security policy attachment, and multi-tenant routing on OpenShift ROSA. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="gG0_tsX8eXs" data-video-url="https://www.youtube.com/embed/gG0_tsX8eXs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gG0_tsX8eXs/hqdefault.jpg" alt="Podcast CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Backstage Developer Portals
-
-<div id="video-NdCANtajHOw" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Backstage y la paradoja de la velocidad [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Examines how Backstage internal developer portals eliminate golden-path friction and cure organizational delivery bottlenecks. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="NdCANtajHOw" data-video-url="https://www.youtube.com/embed/NdCANtajHOw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NdCANtajHOw/hqdefault.jpg" alt="Podcast: Backstage y la paradoja de la velocidad" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-kK_bHjEjlxs" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Backstage IDP Curing Software Complexity with Golden Paths"
-    !!! info "Architectural Summary"
-        Examines how Backstage internal developer portals eliminate golden-path friction and cure organizational delivery bottlenecks.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="kK_bHjEjlxs" data-video-url="https://www.youtube.com/embed/kK_bHjEjlxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kK_bHjEjlxs/hqdefault.jpg" alt="Podcast: Backstage IDP Curing Software Complexity with Golden Paths" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## OpenShift 4 20 Performance and etcd
-
-<div id="video-49cMZpMAC3E" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20 [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Examines P99 tail latency, etcd quorum mechanics, and observability design required to keep OpenShift 4.20 clusters responsive under load. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="49cMZpMAC3E" data-video-url="https://www.youtube.com/embed/49cMZpMAC3E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/49cMZpMAC3E/hqdefault.jpg" alt="Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-t4uOuRq5FSc" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd"
-    !!! info "Architectural Summary"
-        Examines P99 tail latency, etcd quorum mechanics, and observability design required to keep OpenShift 4.20 clusters responsive under load.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="t4uOuRq5FSc" data-video-url="https://www.youtube.com/embed/t4uOuRq5FSc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/t4uOuRq5FSc/hqdefault.jpg" alt="Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Kubernetes Ingress and DNS
-
-<div id="video-5uz9Ip04c84" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh [SPANISH CONTENT]"
-    !!! info "Architectural Summary"
-        Analyzes dual-plane FQDN routing, split-brain DNS governance, and the architectural transition beyond legacy Kubernetes Ingress. [SPANISH CONTENT]
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="5uz9Ip04c84" data-video-url="https://www.youtube.com/embed/5uz9Ip04c84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5uz9Ip04c84/hqdefault.jpg" alt="Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-<div id="video-KUq_ycKVmOQ" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: Beyond Ingress with Dual Plane FQDN"
-    !!! info "Architectural Summary"
-        Analyzes dual-plane FQDN routing, split-brain DNS governance, and the architectural transition beyond legacy Kubernetes Ingress.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="KUq_ycKVmOQ" data-video-url="https://www.youtube.com/embed/KUq_ycKVmOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KUq_ycKVmOQ/hqdefault.jpg" alt="Podcast: Beyond Ingress with Dual Plane FQDN" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## Azure Landing Zones and AVM
 
 <div id="video-eD81hI_Xi28" class="v2-video-anchor"></div>
 
 ??? note "🎬 Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast"
     !!! info "Architectural Summary"
-        Demonstrates how Azure Verified Modules (AVM) and modern Azure Landing Zones replace brittle monoliths with governed, composable cloud foundations.
+        This architectural breakdown analyzes the retirement of the monolithic CAF Terraform module and the enterprise shift toward composable Azure Verified Modules (AVM) for blast radius isolation. It explores how decoupling governance policies via the ALZ Library and utilizing the AzAPI provider for day-zero API support solve enterprise state file scaling bottlenecks.
 
     <center markdown="1">
 
     <div class="video-lazy-container" data-video-id="eD81hI_Xi28" data-video-url="https://www.youtube.com/embed/eD81hI_Xi28" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <img src="https://img.youtube.com/vi/eD81hI_Xi28/hqdefault.jpg" alt="Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## OpenShift 4 20 Day 0 to Day 2
-
-<div id="video-mD9JHSTPdkk" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass"
-    !!! info "Architectural Summary"
-        Architectural deep dive covering Red Hat OpenShift 4.20 Day-0 installation, Day-2 operations, resilience patterns, and enterprise lifecycle governance.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="mD9JHSTPdkk" data-video-url="https://www.youtube.com/embed/mD9JHSTPdkk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/mD9JHSTPdkk/hqdefault.jpg" alt="Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## VMs and Docker to Kubernetes
-
-<div id="video-yDesSwJUtwM" class="v2-video-anchor"></div>
-
-??? note "🎬 Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes (NotebookLM Podcast)"
-    !!! info "Architectural Summary"
-        Evaluates cost and operational thresholds across Docker VMs, Serverless Containers, and Managed Kubernetes for scaling SaaS and AI platforms.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="yDesSwJUtwM" data-video-url="https://www.youtube.com/embed/yDesSwJUtwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yDesSwJUtwM/hqdefault.jpg" alt="Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes (NotebookLM Podcast)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-    </div>
-
-    </center>
-
-## GKE Golden Paths
-
-<div id="video-zEPjw_pf2yw" class="v2-video-anchor"></div>
-
-??? note "🎬 Podcast: The 2026 GKE Golden Path Blueprint"
-    !!! info "Architectural Summary"
-        Walks through autonomous GKE Autopilot, Fleet, and platform golden path patterns for consistent multi-team Kubernetes operations.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="zEPjw_pf2yw" data-video-url="https://www.youtube.com/embed/zEPjw_pf2yw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/zEPjw_pf2yw/hqdefault.jpg" alt="Podcast: The 2026 GKE Golden Path Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
