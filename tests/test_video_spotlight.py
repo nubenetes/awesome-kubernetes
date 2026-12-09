@@ -5,18 +5,22 @@ from html.parser import HTMLParser
 
 import markdown
 
+from src.inventory_manager import load_inventory
 from src.v2_video_portal import (
     PINNED_VIDEOS_PATH,
     VIDEO_SPOTLIGHT_END,
     VIDEO_SPOTLIGHT_START,
     build_video_spotlight_md,
     compute_video_impact_score,
+    extract_youtube_id,
     format_compact_views,
+    is_nubenetes_video,
     is_podcast_video,
     load_pinned_podcasts,
     load_pinned_shorts,
     load_pinned_videos,
     refresh_index_video_spotlight,
+    to_embed_url,
 )
 
 
@@ -288,6 +292,8 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn('id="deepdives-expand-more"', index_md)
         self.assertIn("Show 16 more Podcasts", index_md)
         self.assertIn("Show 16 more Deep Dives", index_md)
+        self.assertIn("Nubenetes Podcasts", index_md)
+        self.assertIn("Nubenetes Deep Dives", index_md)
         self.assertLess(index_md.index("video-shorts-strip"), index_md.index("video-media-tabs"))
         self.assertLess(index_md.index("video-media-tabs"), index_md.index("video-ranked-drawers"))
 
@@ -312,6 +318,17 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertEqual(len(pod_ids), 20)
         self.assertEqual(len(deep_ids), 20)
         self.assertEqual(pod_ids & deep_ids, set(), "Podcasts and Deep Dives must have zero overlapping videos")
+
+        inv = load_inventory()
+        by_vid = {
+            extract_youtube_id(to_embed_url(u)): (u, e)
+            for u, e in inv.items()
+            if isinstance(e, dict) and extract_youtube_id(to_embed_url(u))
+        }
+        non_nube_pods = [v for v in pod_ids if v in by_vid and not is_nubenetes_video(*by_vid[v])]
+        non_nube_deep = [v for v in deep_ids if v in by_vid and not is_nubenetes_video(*by_vid[v])]
+        self.assertEqual(non_nube_pods, [], f"Podcasts tab must only include @nubenetes items: {non_nube_pods}")
+        self.assertEqual(non_nube_deep, [], f"Deep Dives tab must only include @nubenetes items: {non_nube_deep}")
 
         for spec in pinned_pods:
             self.assertIn(spec["id"], m_pod.group(1))
