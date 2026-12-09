@@ -2273,6 +2273,25 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## AI Concept Atlas
+
+<div id="video-9O1hM2fqfvI" class="v2-video-anchor"></div>
+
+??? note "🎬 Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas (NotebookLM Podcast)"
+    !!! info "Architectural Summary"
+        Hardening enterprise AI systems beyond prototypes using the 48-concept AI-agnostic architecture across RAG, Agents, Evals, Security, and Production.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="9O1hM2fqfvI" data-video-url="https://www.youtube.com/embed/9O1hM2fqfvI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9O1hM2fqfvI/hqdefault.jpg" alt="Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas (NotebookLM Podcast)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Mobile Cloud Integration AI Agents
 
 ??? note "🎬 What's new in Android"

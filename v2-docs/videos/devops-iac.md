@@ -2026,3 +2026,287 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
     </div>
 
     </center>
+
+## Cloud and Azure FinOps
+
+<div id="video-2U5_TeFImxs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="2U5_TeFImxs" data-video-url="https://www.youtube.com/embed/2U5_TeFImxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2U5_TeFImxs/hqdefault.jpg" alt="Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-MdQ59TwA0dg" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="MdQ59TwA0dg" data-video-url="https://www.youtube.com/embed/MdQ59TwA0dg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MdQ59TwA0dg/hqdefault.jpg" alt="Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-M9kpx1CLpJk" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Azure FinOps Hacks to Save Millions"
+    !!! info "Architectural Summary"
+        Breaks down practical cloud FinOps engineering strategies to eliminate waste across compute, Kubernetes workloads, SQL estates, and hybrid networking.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="M9kpx1CLpJk" data-video-url="https://www.youtube.com/embed/M9kpx1CLpJk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M9kpx1CLpJk/hqdefault.jpg" alt="Podcast: Azure FinOps Hacks to Save Millions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Terraform and Vision 2026
+
+<div id="video--xpgPfUjr-A" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline"
+    !!! info "Architectural Summary"
+        Details enterprise Azure Terraform baselines with passwordless OIDC, Azure Verified Modules, and sovereign DevSecOps guardrails.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="-xpgPfUjr-A" data-video-url="https://www.youtube.com/embed/-xpgPfUjr-A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-xpgPfUjr-A/hqdefault.jpg" alt="Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gPme_wes-PY" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: 02 Vision 2026 Azure Terraform Blueprint"
+    !!! info "Architectural Summary"
+        Details enterprise Azure Terraform baselines with passwordless OIDC, Azure Verified Modules, and sovereign DevSecOps guardrails.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gPme_wes-PY" data-video-url="https://www.youtube.com/embed/gPme_wes-PY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gPme_wes-PY/hqdefault.jpg" alt="Podcast: 02 Vision 2026 Azure Terraform Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## OpenTelemetry eBPF OBI
+
+<div id="video-6GkFviRsaHY" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive"
+    !!! info "Architectural Summary"
+        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="6GkFviRsaHY" data-video-url="https://www.youtube.com/embed/6GkFviRsaHY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6GkFviRsaHY/hqdefault.jpg" alt="Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-7BozVcZS6n8" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive"
+    !!! info "Architectural Summary"
+        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7BozVcZS6n8" data-video-url="https://www.youtube.com/embed/7BozVcZS6n8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7BozVcZS6n8/hqdefault.jpg" alt="Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-7k1tBN4s21s" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)"
+    !!! info "Architectural Summary"
+        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="7k1tBN4s21s" data-video-url="https://www.youtube.com/embed/7k1tBN4s21s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7k1tBN4s21s/hqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-O7h70cHnTOM" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks"
+    !!! info "Architectural Summary"
+        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="O7h70cHnTOM" data-video-url="https://www.youtube.com/embed/O7h70cHnTOM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/O7h70cHnTOM/hqdefault.jpg" alt="Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-VmQCXyA5Mvs" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive"
+    !!! info "Architectural Summary"
+        Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI for end-to-end trace-log correlation, RED metrics, and exemplars.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="VmQCXyA5Mvs" data-video-url="https://www.youtube.com/embed/VmQCXyA5Mvs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VmQCXyA5Mvs/hqdefault.jpg" alt="Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Grafana Alloy and Telemetry
+
+<div id="video-EqcQCcN5zgA" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Grafana Alloy Telemetry Pipelines on OpenShift"
+    !!! info "Architectural Summary"
+        Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines for metrics, logs, and traces on OpenShift and Kubernetes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="EqcQCcN5zgA" data-video-url="https://www.youtube.com/embed/EqcQCcN5zgA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EqcQCcN5zgA/hqdefault.jpg" alt="Podcast: Grafana Alloy Telemetry Pipelines on OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-YnjO-kRt0jI" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Observabilidad en OpenShift con Grafana Alloy [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines for metrics, logs, and traces on OpenShift and Kubernetes. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="YnjO-kRt0jI" data-video-url="https://www.youtube.com/embed/YnjO-kRt0jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YnjO-kRt0jI/hqdefault.jpg" alt="Podcast: Observabilidad en OpenShift con Grafana Alloy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Air-Gapped Observability
+
+<div id="video-NNuMbav6Jgo" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO"
+    !!! info "Architectural Summary"
+        Compares 12 enterprise observability platforms across architecture, licensing, and TCO for air-gapped OpenShift and Kubernetes environments.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="NNuMbav6Jgo" data-video-url="https://www.youtube.com/embed/NNuMbav6Jgo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NNuMbav6Jgo/hqdefault.jpg" alt="Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-gh4qMfbD5lM" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Compares 12 enterprise observability platforms across architecture, licensing, and TCO for air-gapped OpenShift and Kubernetes environments. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="gh4qMfbD5lM" data-video-url="https://www.youtube.com/embed/gh4qMfbD5lM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gh4qMfbD5lM/hqdefault.jpg" alt="Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Datadog on OpenShift
+
+<div id="video-cqKceEU8Wv0" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Evita la bancarrota en Datadog por logs en OpenShift [SPANISH CONTENT]"
+    !!! info "Architectural Summary"
+        Breaks down Datadog Operator deployment patterns, log ingestion cost controls, and Kubernetes observability tuning on OpenShift. [SPANISH CONTENT]
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="cqKceEU8Wv0" data-video-url="https://www.youtube.com/embed/cqKceEU8Wv0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cqKceEU8Wv0/hqdefault.jpg" alt="Podcast: Evita la bancarrota en Datadog por logs en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-yhqfo5t4ZKw" class="v2-video-anchor"></div>
+
+??? note "🎬 Podcast: Scaling Datadog on OpenShift with Operators"
+    !!! info "Architectural Summary"
+        Breaks down Datadog Operator deployment patterns, log ingestion cost controls, and Kubernetes observability tuning on OpenShift.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" data-video-id="yhqfo5t4ZKw" data-video-url="https://www.youtube.com/embed/yhqfo5t4ZKw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yhqfo5t4ZKw/hqdefault.jpg" alt="Podcast: Scaling Datadog on OpenShift with Operators" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>

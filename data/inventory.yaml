@@ -768055,12 +768055,15 @@ https://www.youtube.com/watch?v=cby_y52Z_1I:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 20
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '26:49'
+  yt_duration: PT26M50S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-21T17:38:00Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=b4QUPOKc_ng:
   title: 'Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado
     en Cómputo'
@@ -768545,12 +768548,15 @@ https://www.youtube.com/watch?v=E7WVRMtjptc:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 15
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '23:58'
+  yt_duration: PT23M59S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-10T13:59:10Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=619vRkOOQBQ:
   title: 'Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry
     OBI'
@@ -768586,12 +768592,15 @@ https://www.youtube.com/watch?v=619vRkOOQBQ:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 11
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '24:04'
+  yt_duration: PT24M5S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-07T17:50:05Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=eHCTIUg4GmY:
   title: Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF
   description: 'Official @nubenetes Spanish architectural deep dive: Conecta la Telemetría
@@ -768786,12 +768795,15 @@ https://www.youtube.com/watch?v=D0VUU8TPfYA:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 6
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '25:26'
+  yt_duration: PT25M27S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-07T12:55:39Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=Fm_idyBSdmM:
   title: 'Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel
     eBPF (OBI)'
@@ -768827,12 +768839,15 @@ https://www.youtube.com/watch?v=Fm_idyBSdmM:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 3
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '12:50'
+  yt_duration: PT12M51S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-07T10:49:21Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=pJYsOar1bBE:
   title: 'Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry
     OBI'
@@ -768868,12 +768883,15 @@ https://www.youtube.com/watch?v=pJYsOar1bBE:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 7
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '21:37'
+  yt_duration: PT21M38S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-10-06T19:52:40Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=PACqEYWuRQ8:
   title: 'OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas'
   description: 'Official @nubenetes Spanish architectural deep dive: OpenShift 4.20
@@ -769030,12 +769048,15 @@ https://www.youtube.com/watch?v=_1Uq6GKiD7g:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 38
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '16:03'
+  yt_duration: PT16M4S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-09-30T10:40:11Z'
+  yt_published_at: '2026-12-08'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=hUSGPVtyidc:
   title: 'OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico
     L4-L7'
@@ -769475,12 +769496,15 @@ https://www.youtube.com/watch?v=gsjv4TNxOM4:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 9
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '17:47'
+  yt_duration: PT17M48S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-09-10T11:28:31Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=qHasaUQdnto:
   title: 'Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad
     sin contraseñas'
@@ -769518,12 +769542,15 @@ https://www.youtube.com/watch?v=qHasaUQdnto:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 22
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '30:57'
+  yt_duration: PT30M58S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-09-10T10:29:45Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://www.youtube.com/watch?v=lhuAUrig8jI:
   title: 'Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni
     ClickOps'
@@ -769560,12 +769587,15 @@ https://www.youtube.com/watch?v=lhuAUrig8jI:
   is_enriched: true
   video_order: 30
   source_provenance: Official @nubenetes YouTube Channel
-  yt_views: 15
+  yt_views: 0
   yt_likes: 0
   yt_comments: 0
-  yt_duration: '21:01'
+  yt_duration: PT21M2S
   yt_stats_updated_at: '2026-12-06T16:16:25.515003+01:00'
-  yt_published_at: '2026-09-10T10:14:58Z'
+  yt_published_at: '2026-12-09'
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
 https://github.com/andronaft/jvm-fit:
   title: github.com/andronaft/jvm-fit
   description: '- CLI that reads a pod spec and its JVM flags together and reports,
@@ -793040,3 +793070,707 @@ https://github.com/ZerologCH/proxy-converter:
   v2_locations:
   - kubernetes-networking.md
   youtube_mosaic: {}
+https://www.youtube.com/watch?v=mD9JHSTPdkk:
+  title: 'Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day
+    2 Enterprise Masterclass'
+  category: Architecture and Cloud Strategy
+  technology: OpenShift 4.20 Day 0 to Day 2
+  ai_summary: Architectural deep dive covering Red Hat OpenShift 4.20 Day-0 installation,
+    Day-2 operations, resilience patterns, and enterprise lifecycle governance.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT55M39S
+  yt_published_at: '2026-12-08'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=t4uOuRq5FSc:
+  title: 'Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd'
+  category: Architecture and Cloud Strategy
+  technology: OpenShift 4.20 Performance and etcd
+  ai_summary: Examines P99 tail latency, etcd quorum mechanics, and observability
+    design required to keep OpenShift 4.20 clusters responsive under load.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT52M15S
+  yt_published_at: '2026-12-08'
+  yt_views: 3
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=NNuMbav6Jgo:
+  title: 'Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO'
+  category: Observability and Monitoring
+  technology: Air-Gapped Observability
+  ai_summary: Compares 12 enterprise observability platforms across architecture,
+    licensing, and TCO for air-gapped OpenShift and Kubernetes environments.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT55M24S
+  yt_published_at: '2026-12-08'
+  yt_views: 3
+  yt_likes: 1
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=EqcQCcN5zgA:
+  title: 'Podcast: Grafana Alloy Telemetry Pipelines on OpenShift'
+  category: Observability and Monitoring
+  technology: Grafana Alloy and Telemetry
+  ai_summary: Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines
+    for metrics, logs, and traces on OpenShift and Kubernetes.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT36M3S
+  yt_published_at: '2026-12-08'
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=yhqfo5t4ZKw:
+  title: 'Podcast: Scaling Datadog on OpenShift with Operators'
+  category: Observability and Monitoring
+  technology: Datadog on OpenShift
+  ai_summary: Breaks down Datadog Operator deployment patterns, log ingestion cost
+    controls, and Kubernetes observability tuning on OpenShift.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT47M44S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=KUq_ycKVmOQ:
+  title: 'Podcast: Beyond Ingress with Dual Plane FQDN'
+  category: Architecture and Cloud Strategy
+  technology: Kubernetes Ingress and DNS
+  ai_summary: Analyzes dual-plane FQDN routing, split-brain DNS governance, and the
+    architectural transition beyond legacy Kubernetes Ingress.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT59M31S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=zEPjw_pf2yw:
+  title: 'Podcast: The 2026 GKE Golden Path Blueprint'
+  category: Architecture and Cloud Strategy
+  technology: GKE Golden Paths
+  ai_summary: Walks through autonomous GKE Autopilot, Fleet, and platform golden path
+    patterns for consistent multi-team Kubernetes operations.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT46M7S
+  yt_published_at: '2026-12-08'
+  yt_views: 2
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=kK_bHjEjlxs:
+  title: 'Podcast: Backstage IDP Curing Software Complexity with Golden Paths'
+  category: DevOps and CI/CD
+  technology: Backstage Developer Portals
+  ai_summary: Examines how Backstage internal developer portals eliminate golden-path
+    friction and cure organizational delivery bottlenecks.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT55M48S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=-xpgPfUjr-A:
+  title: 'Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline'
+  category: Infrastructure as Code
+  technology: Azure Terraform and Vision 2026
+  ai_summary: Details enterprise Azure Terraform baselines with passwordless OIDC,
+    Azure Verified Modules, and sovereign DevSecOps guardrails.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT46M28S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=gPme_wes-PY:
+  title: 'Podcast: 02 Vision 2026 Azure Terraform Blueprint'
+  category: Infrastructure as Code
+  technology: Azure Terraform and Vision 2026
+  ai_summary: Details enterprise Azure Terraform baselines with passwordless OIDC,
+    Azure Verified Modules, and sovereign DevSecOps guardrails.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT53M36S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=7BozVcZS6n8:
+  title: 'Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep
+    Dive'
+  category: Observability and Monitoring
+  technology: OpenTelemetry eBPF (OBI)
+  ai_summary: Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI
+    for end-to-end trace-log correlation, RED metrics, and exemplars.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT47M48S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=6GkFviRsaHY:
+  title: 'Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive'
+  category: Observability and Monitoring
+  technology: OpenTelemetry eBPF (OBI)
+  ai_summary: Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI
+    for end-to-end trace-log correlation, RED metrics, and exemplars.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT55M21S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=7k1tBN4s21s:
+  title: 'Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)'
+  category: Observability and Monitoring
+  technology: OpenTelemetry eBPF (OBI)
+  ai_summary: Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI
+    for end-to-end trace-log correlation, RED metrics, and exemplars.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT58M24S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=VmQCXyA5Mvs:
+  title: 'Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep
+    Dive'
+  category: Observability and Monitoring
+  technology: OpenTelemetry eBPF (OBI)
+  ai_summary: Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI
+    for end-to-end trace-log correlation, RED metrics, and exemplars.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT22M35S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=O7h70cHnTOM:
+  title: 'Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars
+    & Runbooks'
+  category: Observability and Monitoring
+  technology: OpenTelemetry eBPF (OBI)
+  ai_summary: Explores zero-code eBPF kernel instrumentation with OpenTelemetry OBI
+    for end-to-end trace-log correlation, RED metrics, and exemplars.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT43M59S
+  yt_published_at: '2026-12-08'
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=M9kpx1CLpJk:
+  title: 'Podcast: Azure FinOps Hacks to Save Millions'
+  category: Cloud and FinOps
+  technology: Cloud and Azure FinOps
+  ai_summary: Breaks down practical cloud FinOps engineering strategies to eliminate
+    waste across compute, Kubernetes workloads, SQL estates, and hybrid networking.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT49M21S
+  yt_published_at: '2026-12-08'
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=eD81hI_Xi28:
+  title: Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast
+  category: Architecture and Cloud Strategy
+  technology: Azure Landing Zones and AVM
+  ai_summary: Demonstrates how Azure Verified Modules (AVM) and modern Azure Landing
+    Zones replace brittle monoliths with governed, composable cloud foundations.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT39M22S
+  yt_published_at: '2026-12-08'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=yDesSwJUtwM:
+  title: Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes (NotebookLM
+    Podcast)
+  category: Architecture and Cloud Strategy
+  technology: VMs and Docker to Kubernetes
+  ai_summary: Evaluates cost and operational thresholds across Docker VMs, Serverless
+    Containers, and Managed Kubernetes for scaling SaaS and AI platforms.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT26M14S
+  yt_published_at: '2026-12-08'
+  yt_views: 5
+  yt_likes: 1
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=9O1hM2fqfvI:
+  title: 'Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas (NotebookLM
+    Podcast)'
+  category: AI and Future Operations
+  technology: AI Concept Atlas
+  ai_summary: Hardening enterprise AI systems beyond prototypes using the 48-concept
+    AI-agnostic architecture across RAG, Agents, Evals, Security, and Production.
+  year: '2026'
+  stars: 5
+  status: online
+  language: English
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLBMAtCXWYfZA
+  yt_duration: PT26M4S
+  yt_published_at: '2026-12-07'
+  yt_views: 4
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-07T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=49cMZpMAC3E:
+  title: 'Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20'
+  category: Architecture and Cloud Strategy
+  technology: OpenShift 4.20 Performance and etcd
+  ai_summary: Examines P99 tail latency, etcd quorum mechanics, and observability
+    design required to keep OpenShift 4.20 clusters responsive under load. [SPANISH
+    CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT26M21S
+  yt_published_at: '2026-12-08'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=gh4qMfbD5lM:
+  title: 'Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas'
+  category: Observability and Monitoring
+  technology: Air-Gapped Observability
+  ai_summary: Compares 12 enterprise observability platforms across architecture,
+    licensing, and TCO for air-gapped OpenShift and Kubernetes environments. [SPANISH
+    CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT17M18S
+  yt_published_at: '2026-12-08'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=YnjO-kRt0jI:
+  title: 'Podcast: Observabilidad en OpenShift con Grafana Alloy'
+  category: Observability and Monitoring
+  technology: Grafana Alloy and Telemetry
+  ai_summary: Explores building scalable Grafana Alloy OpenTelemetry telemetry pipelines
+    for metrics, logs, and traces on OpenShift and Kubernetes. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT15M23S
+  yt_published_at: '2026-12-08'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=cqKceEU8Wv0:
+  title: 'Podcast: Evita la bancarrota en Datadog por logs en OpenShift'
+  category: Observability and Monitoring
+  technology: Datadog on OpenShift
+  ai_summary: Breaks down Datadog Operator deployment patterns, log ingestion cost
+    controls, and Kubernetes observability tuning on OpenShift. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT21M6S
+  yt_published_at: '2026-12-08'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=5uz9Ip04c84:
+  title: 'Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh'
+  category: Architecture and Cloud Strategy
+  technology: Kubernetes Ingress and DNS
+  ai_summary: Analyzes dual-plane FQDN routing, split-brain DNS governance, and the
+    architectural transition beyond legacy Kubernetes Ingress. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT15M57S
+  yt_published_at: '2026-12-08'
+  yt_views: 5
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-08T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=gG0_tsX8eXs:
+  title: Podcast CRDs contra Gateway API en OpenShift ROSA
+  category: Architecture and Cloud Strategy
+  technology: Kubernetes Gateway API
+  ai_summary: Compares Kubernetes Gateway API and custom CRDs for ingress traffic
+    engineering, security policy attachment, and multi-tenant routing on OpenShift
+    ROSA. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT21M17S
+  yt_published_at: '2026-12-09'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=KqAyeiHs-dQ:
+  title: CRDs contra Gateway API en OpenShift ROSA
+  category: Architecture and Cloud Strategy
+  technology: Kubernetes Gateway API
+  ai_summary: Compares Kubernetes Gateway API and custom CRDs for ingress traffic
+    engineering, security policy attachment, and multi-tenant routing on OpenShift
+    ROSA. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT21M18S
+  yt_published_at: '2026-12-09'
+  yt_views: 1
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=4-ceeutc5i0:
+  title: De Ingress a Gateway API en OpenShift
+  category: Architecture and Cloud Strategy
+  technology: Kubernetes Gateway API
+  ai_summary: Compares Kubernetes Gateway API and custom CRDs for ingress traffic
+    engineering, security policy attachment, and multi-tenant routing on OpenShift
+    ROSA. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT14M49S
+  yt_published_at: '2026-12-09'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=NdCANtajHOw:
+  title: 'Podcast: Backstage y la paradoja de la velocidad'
+  category: DevOps and CI/CD
+  technology: Backstage Developer Portals
+  ai_summary: Examines how Backstage internal developer portals eliminate golden-path
+    friction and cure organizational delivery bottlenecks. [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT21M42S
+  yt_published_at: '2026-12-09'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=MdQ59TwA0dg:
+  title: 'Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes
+    Híbridas'
+  category: Cloud and FinOps
+  technology: Cloud and Azure FinOps
+  ai_summary: Breaks down practical cloud FinOps engineering strategies to eliminate
+    waste across compute, Kubernetes workloads, SQL estates, and hybrid networking.
+    [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT21M25S
+  yt_published_at: '2026-12-09'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video
+https://www.youtube.com/watch?v=2U5_TeFImxs:
+  title: 'Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps'
+  category: Cloud and FinOps
+  technology: Cloud and Azure FinOps
+  ai_summary: Breaks down practical cloud FinOps engineering strategies to eliminate
+    waste across compute, Kubernetes workloads, SQL estates, and hybrid networking.
+    [SPANISH CONTENT]
+  year: '2026'
+  stars: 5
+  status: online
+  language: Spanish
+  company: Nubenetes
+  source_provenance: '@nubenetes'
+  is_featured_video: true
+  is_podcast: true
+  is_nubenetes: true
+  podcast_playlist_id: PLB-3xSV3dAoU
+  yt_duration: PT17M21S
+  yt_published_at: '2026-12-09'
+  yt_views: 0
+  yt_likes: 0
+  yt_comments: 0
+  discovered_at: '2026-12-09T12:00:00+01:00'
+  resource_type: Video

@@ -302,6 +302,22 @@ def is_short_video(url: str, entry: dict) -> bool:
     return "[short]" in t or "(short)" in t
 
 
+def is_podcast_video(url: str, entry: dict) -> bool:
+    """Detect whether a featured video entry is a NotebookLM / channel Podcast episode."""
+    if not isinstance(entry, dict) or is_short_video(url, entry):
+        return False
+    if bool(entry.get("is_podcast")) or bool(entry.get("highlight_podcast")):
+        return True
+    pl_id = str(entry.get("podcast_playlist_id") or "").strip()
+    if pl_id in {"PLBMAtCXWYfZA", "PLB-3xSV3dAoU"}:
+        return True
+    u = str(url or "")
+    if "PLBMAtCXWYfZA" in u or "PLB-3xSV3dAoU" in u:
+        return True
+    t = str(entry.get("title") or "").lower()
+    return "podcast" in t
+
+
 def format_compact_views(views: int) -> str:
     """Format YouTube view counts compactly (e.g., 12.4k, 1.5M); hide tiny counts <100."""
     try:
@@ -454,20 +470,29 @@ def load_pinned_shorts(
     return _load_registry_list(path, "pinned_shorts", "https://www.youtube.com/shorts/", reference_date=reference_date)
 
 
+def load_pinned_podcasts(
+    path: str | None = PINNED_VIDEOS_PATH,
+    reference_date: date | None = None,
+) -> list[dict]:
+    """Load declarative pinned Podcasts for the homepage Deep-Dive Podcasts tab."""
+    return _load_registry_list(path, "pinned_podcasts", "https://www.youtube.com/watch?v=", reference_date=reference_date)
+
+
 def merge_pinned_videos_into_inventory(
     inventory: dict,
     pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
 ) -> dict:
     """
     Return a shallow-merged inventory copy ensuring every entry declared in
-    data/pinned_videos.yaml (`pinned_videos` and `pinned_shorts`) is permanently
-    present, marked featured/highlighted, and ordered deterministically even if
-    inventory flags were reset.
+    data/pinned_videos.yaml (`pinned_videos`, `pinned_shorts`, and `pinned_podcasts`)
+    is permanently present, marked featured/highlighted, and ordered deterministically
+    even if inventory flags were reset.
     """
     merged = dict(inventory) if isinstance(inventory, dict) else {}
     pinned_specs = load_pinned_videos(pinned_videos_path)
     pinned_short_specs = load_pinned_shorts(pinned_videos_path)
-    if not pinned_specs and not pinned_short_specs:
+    pinned_podcast_specs = load_pinned_podcasts(pinned_videos_path)
+    if not pinned_specs and not pinned_short_specs and not pinned_podcast_specs:
         return merged
 
     id_to_url = {}
@@ -530,6 +555,42 @@ def merge_pinned_videos_into_inventory(
         if spec_vid:
             id_to_url[spec_vid] = target_url
 
+    for spec in pinned_podcast_specs:
+        spec_url = spec["url"]
+        spec_vid = spec.get("id") or extract_youtube_id(to_embed_url(spec_url))
+        target_url = spec_url if spec_url in merged else id_to_url.get(spec_vid, spec_url)
+        existing = dict(merged.get(target_url) or {})
+
+        for key in (
+            "title",
+            "category",
+            "technology",
+            "year",
+            "language",
+            "stars",
+            "ai_summary",
+            "description",
+            "yt_duration",
+            "podcast_playlist_id",
+        ):
+            if not existing.get(key) and spec.get(key) is not None:
+                existing[key] = spec[key]
+
+        existing["is_featured_video"] = True
+        existing["is_podcast"] = True
+        existing["is_nubenetes"] = True
+        existing["highlight_podcast"] = True
+        existing["pinned_podcast_from_registry"] = True
+        existing["podcast_order"] = spec["order"]
+        if spec.get("badge"):
+            existing["podcast_badge"] = spec["badge"]
+        if str(existing.get("status") or "").lower() == "dead":
+            existing["status"] = "online"
+
+        merged[target_url] = existing
+        if spec_vid:
+            id_to_url[spec_vid] = target_url
+
     return merged
 
 
@@ -569,6 +630,10 @@ def build_video_spotlight_md(
     max_items: int = 17,
     max_shorts: int = 15,
     visible_shorts: int = 5,
+    max_podcasts: int = 20,
+    visible_podcasts: int = 4,
+    max_deep_dives: int = 20,
+    visible_deep_dives: int = 4,
     pinned_videos_path: str | None = PINNED_VIDEOS_PATH,
 ) -> str:
     """
@@ -576,8 +641,10 @@ def build_video_spotlight_md(
     - Permanently pinned videos (from data/pinned_videos.yaml + highlight_on_index entries) render
       as always-visible 16:9 spotlight cards with lazy-loaded YouTube thumbnails and zero iframes.
     - Quick-Hit Shorts strip shows 1 visible row of 5 vertical Shorts + a 1-click CSS toggle
-      ('Show 5 more Shorts') revealing a 2nd row of 5 Shorts (10 total, zero duplicates).
-    - Folded Top Curated Talks drawer lists up to 15 talks ranked numerically by
+      revealing up to 15 Shorts total.
+    - Unified 16:9 Media Switcher (`Deep-Dive Podcasts` default tab | `Long-Form Deep Dives` 1-click tab)
+      renders 4 visible cards + a 1-click CSS toggle expanding up to 20 items per tab with zero duplicates.
+    - Folded Top Curated Talks drawers list up to 15 talks ranked numerically by
       (yt_views + yt_likes + yt_comments) with date and engagement metrics.
     """
     if not isinstance(inventory, dict):
@@ -778,6 +845,157 @@ def build_video_spotlight_md(
                 seen_video_ids.add(vid)
                 shorts_selected.append((url, entry, False))
 
+    def _select_balanced_media(
+        candidates: list[tuple[str, dict]],
+        max_total: int,
+        target_es: int,
+        pinned_first: list[tuple[str, dict]] | None = None,
+    ) -> list[tuple[str, dict, bool]]:
+        """Select up to `max_total` distinct non-duplicate items with EN/ES balance & topic diversity."""
+        selected: list[tuple[str, dict, bool]] = []
+        seen_subtopics_local: set[tuple[str, str]] = set()
+        if max_total <= 0:
+            return selected
+
+        en_cnt = 0
+        es_cnt = 0
+
+        for url, entry in (pinned_first or []):
+            if len(selected) >= max_total:
+                break
+            vid = extract_youtube_id(to_embed_url(url))
+            if not vid or vid in seen_video_ids:
+                continue
+            raw_sum = entry.get("ai_summary") or entry.get("description") or ""
+            sp = is_spanish(entry.get("title", ""), raw_sum, entry.get("language", ""))
+            filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+            clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+            seen_video_ids.add(vid)
+            seen_subtopics_local.add((filename, clean_tech))
+            selected.append((url, entry, True))
+            if sp:
+                es_cnt += 1
+            else:
+                en_cnt += 1
+
+        en_dyn = []
+        es_dyn = []
+        for url, entry in candidates:
+            vid = extract_youtube_id(to_embed_url(url))
+            if not vid or vid in seen_video_ids:
+                continue
+            raw_sum = entry.get("ai_summary") or entry.get("description") or ""
+            if is_spanish(entry.get("title", ""), raw_sum, entry.get("language", "")):
+                es_dyn.append((url, entry))
+            else:
+                en_dyn.append((url, entry))
+
+        target_en = max_total - min(target_es, max_total)
+
+        def _take_from_pool(pool: list[tuple[str, dict]], limit_fn, strict_subtopic: bool) -> bool:
+            for url, entry in pool:
+                if len(selected) >= max_total or not limit_fn():
+                    return False
+                vid = extract_youtube_id(to_embed_url(url))
+                if not vid or vid in seen_video_ids:
+                    continue
+                filename, _ = get_target_file(entry.get("category", "General"), entry.get("technology", "Cloud Native"))
+                clean_tech = (clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native").lower()
+                if strict_subtopic and (filename, clean_tech) in seen_subtopics_local:
+                    continue
+                seen_video_ids.add(vid)
+                seen_subtopics_local.add((filename, clean_tech))
+                selected.append((url, entry, False))
+                return True
+            return False
+
+        # Interleave EN & ES in balanced ratio while enforcing subtopic diversity first
+        for strict in (True, False):
+            progressed = True
+            while len(selected) < max_total and progressed:
+                progressed = False
+                if en_cnt < target_en:
+                    if _take_from_pool(en_dyn, lambda: en_cnt < target_en, strict):
+                        en_cnt += 1
+                        progressed = True
+                if len(selected) >= max_total:
+                    break
+                if es_cnt < target_es:
+                    if _take_from_pool(es_dyn, lambda: es_cnt < target_es, strict):
+                        es_cnt += 1
+                        progressed = True
+
+        # Backfill any remaining capacity regardless of target split so we fill up to max_total
+        for pool in (en_dyn, es_dyn):
+            for url, entry in pool:
+                if len(selected) >= max_total:
+                    break
+                vid = extract_youtube_id(to_embed_url(url))
+                if not vid or vid in seen_video_ids:
+                    continue
+                seen_video_ids.add(vid)
+                selected.append((url, entry, False))
+
+        return selected
+
+    def _media_sort_key(item: tuple[str, dict]):
+        return (
+            -compute_video_impact_score(item[1], ref_ts),
+            -_engagement_total(item[1]),
+            -_parse_discovered_ts(item[1].get("discovered_at")),
+            -_parse_year_int(item[1].get("year")),
+            -(item[1].get("stars") or 0),
+            item[1].get("video_order", 999),
+            item[0],
+        )
+
+    # Tab 1 (default): Deep-Dive Architectural Podcasts (4 visible + 16 expandable = 20, 50/50 EN/ES)
+    podcasts_selected: list[tuple[str, dict, bool]] = []
+    if max_podcasts > 0:
+        pinned_pod_pool = [
+            (u, e)
+            for u, e in unpinned
+            if bool(e.get("highlight_podcast")) and not is_short_video(u, e)
+        ]
+        pinned_pod_pool.sort(
+            key=lambda item: (
+                0 if item[1].get("pinned_podcast_from_registry") else 1,
+                item[1].get("podcast_order", item[1].get("video_order", 999)),
+                -compute_video_impact_score(item[1], ref_ts),
+                item[0],
+            )
+        )
+        dyn_pod_pool = [
+            (u, e)
+            for u, e in unpinned
+            if not bool(e.get("highlight_podcast")) and is_podcast_video(u, e)
+        ]
+        dyn_pod_pool.sort(key=_media_sort_key)
+        podcasts_selected = _select_balanced_media(
+            dyn_pod_pool,
+            max_total=max_podcasts,
+            target_es=max_podcasts // 2,
+            pinned_first=pinned_pod_pool,
+        )
+
+    # Tab 2 (1-click switch): Long-Form Architectural Deep Dives (4 visible + 16 expandable = 20, non-short & non-podcast)
+    deep_dives_selected: list[tuple[str, dict, bool]] = []
+    if max_deep_dives > 0:
+        dyn_deep_pool = [
+            (u, e)
+            for u, e in unpinned
+            if not bool(e.get("highlight_podcast"))
+            and not is_short_video(u, e)
+            and not is_podcast_video(u, e)
+        ]
+        dyn_deep_pool.sort(key=_media_sort_key)
+        deep_dives_selected = _select_balanced_media(
+            dyn_deep_pool,
+            max_total=max_deep_dives,
+            target_es=max(min(5, max_deep_dives // 4), 1),
+            pinned_first=None,
+        )
+
     # Build 5 Top-15 engagement-ranked buckets (individual YouTube videos only):
     # 1. Nubenetes EN Shorts | 2. Nubenetes EN Long | 3. Nubenetes ES Shorts
     # 4. Nubenetes ES Long   | 5. External Community Videos (non-NotebookLM)
@@ -864,7 +1082,13 @@ def build_video_spotlight_md(
         ),
     ]
 
-    if not pinned_selected and not shorts_selected and not any(items for _, _, items, _ in ranked_drawers):
+    if (
+        not pinned_selected
+        and not shorts_selected
+        and not podcasts_selected
+        and not deep_dives_selected
+        and not any(items for _, _, items, _ in ranked_drawers)
+    ):
         return ""
 
     # If no videos are explicitly pinned, promote up to 2 top external/long videos into the spotlight row
@@ -1024,6 +1248,137 @@ def build_video_spotlight_md(
             )
         lines.append("</div>")
 
+    if podcasts_selected or deep_dives_selected:
+        def _render_media_panel(
+            panel_cls: str,
+            toggle_id: str,
+            items: list[tuple[str, dict, bool]],
+            visible_count: int,
+            item_noun_plural: str,
+            is_podcast_panel: bool,
+        ) -> list[str]:
+            p_lines = [f'<div class="video-media-panel {panel_cls}">']
+            extra_cnt = max(len(items) - visible_count, 0)
+            if extra_cnt > 0:
+                p_lines.append(f'<input type="checkbox" id="{toggle_id}" class="video-media-expand-toggle" />')
+            p_lines.append('<div class="video-media-grid">')
+            for idx, (url, entry, is_pinned_item) in enumerate(items):
+                video_id, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
+                raw_title = str(entry.get("title") or ("Architectural Podcast" if is_podcast_panel else "Architectural Deep Dive"))
+                clean_t = _sanitize_link_title(raw_title)
+                clean_t = re.sub(r'^\s*Podcast:\s*', '', clean_t, flags=re.I).strip()
+                clean_t = re.sub(r'\s*\((?:NotebookLM\s+)?Podcast(?:\s*\|\s*[^)]*)?\)\s*$', '', clean_t, flags=re.I).strip()
+                clean_t = re.sub(r'\s*\|\s*(?:ALZ 2026 Podcast|Masterclass en Español Podcast)\s*$', '', clean_t, flags=re.I).strip()
+                html_title = html.escape(clean_t or raw_title)
+                raw_sum = entry.get("ai_summary") or entry.get("description") or ""
+                is_sp_card = is_spanish(raw_title, raw_sum, entry.get("language", ""))
+                lang_pill = f'<span class="video-media-card__lang">{"ES" if is_sp_card else "EN"}</span>'
+                dur_str = _format_video_duration(entry)
+                dur_html = f'<span class="video-media-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
+                views_label = format_compact_views(entry.get("yt_views", 0))
+                meta_parts = [theme_title]
+                if views_label:
+                    meta_parts.append(f"{views_label} views")
+                meta_html = html.escape(" · ".join(meta_parts))
+                extra_cls = " video-media-card--extra" if idx >= visible_count else ""
+
+                if is_podcast_panel:
+                    pl_id = str(entry.get("podcast_playlist_id") or ("PLB-3xSV3dAoU" if is_sp_card else "PLBMAtCXWYfZA")).strip()
+                    card_href = f"https://www.youtube.com/watch?v={video_id}&amp;list={pl_id}" if video_id else watch_href
+                    link_attrs = ' target="_blank" rel="noopener noreferrer"'
+                    raw_badge = str(entry.get("podcast_badge") or ("PINNED PODCAST" if is_pinned_item else ("ES PODCAST" if is_sp_card else "EN PODCAST")))
+                    badge_prefix = "📌 " if is_pinned_item else "🎙️ "
+                    play_sym = "🎙️"
+                else:
+                    card_href = hub_href if video_id else watch_href
+                    link_attrs = "" if video_id else ' target="_blank" rel="noopener noreferrer"'
+                    raw_badge = "🆕 DEEP DIVE" if _is_fresh_video(entry, ref_ts) else "🎬 DEEP DIVE"
+                    badge_prefix = ""
+                    play_sym = "▶"
+
+                badge_html = html.escape(raw_badge)
+                thumb_src = f"https://i.ytimg.com/vi/{video_id}/mqdefault.jpg" if video_id else "https://i.ytimg.com/vi/9O1hM2fqfvI/mqdefault.jpg"
+                card_cls = " video-media-card--podcast" if is_podcast_panel else " video-media-card--deepdive"
+                p_lines.extend([
+                    f'<div class="video-media-card{card_cls}{extra_cls}">',
+                    f'<a href="{card_href}"{link_attrs} class="video-media-card__media" title="Open {html_title}">',
+                    f'<img src="{thumb_src}" alt="{html_title}" loading="lazy" decoding="async" class="video-media-card__thumb" />',
+                    f'<span class="video-media-card__badge">{badge_prefix}{badge_html}</span>',
+                    lang_pill,
+                ])
+                if dur_html:
+                    p_lines.append(dur_html)
+                p_lines.extend([
+                    f'<span class="video-media-card__play" aria-hidden="true">{play_sym}</span>',
+                    '</a>',
+                    '<div class="video-media-card__body">',
+                    f'<div class="video-media-card__title"><a href="{card_href}"{link_attrs}>{html_title}</a></div>',
+                    f'<div class="video-media-card__meta">{meta_html}</div>',
+                    '</div>',
+                    '</div>',
+                ])
+            p_lines.append('</div>')
+            if extra_cnt > 0:
+                p_lines.append(
+                    f'<label for="{toggle_id}" class="video-shorts-showmore video-media-showmore">'
+                    f'<span class="video-shorts-showmore__more">▼ Show {extra_cnt} more {item_noun_plural}</span>'
+                    f'<span class="video-shorts-showmore__less">▲ Show fewer {item_noun_plural}</span>'
+                    f'</label>'
+                )
+            p_lines.append('</div>')
+            return p_lines
+
+        pod_count = len(podcasts_selected)
+        deep_count = len(deep_dives_selected)
+        pod_checked = " checked" if podcasts_selected else ""
+        deep_checked = " checked" if (deep_dives_selected and not podcasts_selected) else ""
+
+        lines.append('<div class="video-media-tabs">')
+        if podcasts_selected:
+            lines.append(f'<input type="radio" name="nubenetes-media-tab" id="media-tab-podcasts" class="video-media-tabs__radio"{pod_checked} />')
+        if deep_dives_selected:
+            lines.append(f'<input type="radio" name="nubenetes-media-tab" id="media-tab-deepdives" class="video-media-tabs__radio"{deep_checked} />')
+        lines.extend([
+            '<div class="video-media-tabs__bar">',
+            '<div class="video-media-tabs__pills">',
+        ])
+        if podcasts_selected:
+            lines.append(
+                f'<label for="media-tab-podcasts" class="video-media-tabs__pill video-media-tabs__pill--podcasts">🎙️ Deep-Dive Podcasts <span class="video-media-tabs__count">{pod_count}</span></label>'
+            )
+        if deep_dives_selected:
+            lines.append(
+                f'<label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Long-Form Deep Dives <span class="video-media-tabs__count">{deep_count}</span></label>'
+            )
+        lines.extend([
+            '</div>',
+            '<div class="video-media-tabs__actions">',
+            '<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (19) ↗</a>',
+            '<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (21) ↗</a>',
+            '<a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>',
+            '</div>',
+            '</div>',
+        ])
+        if podcasts_selected:
+            lines.extend(_render_media_panel(
+                "video-media-panel--podcasts",
+                "podcasts-expand-more",
+                podcasts_selected,
+                visible_podcasts,
+                "Podcasts",
+                is_podcast_panel=True,
+            ))
+        if deep_dives_selected:
+            lines.extend(_render_media_panel(
+                "video-media-panel--deepdives",
+                "deepdives-expand-more",
+                deep_dives_selected,
+                visible_deep_dives,
+                "Deep Dives",
+                is_podcast_panel=False,
+            ))
+        lines.append('</div>')
+
     lines.append("</div>")
     lines.append("")
 
@@ -1080,14 +1435,19 @@ def build_video_spotlight_md(
 
     lines.append('<div class="video-spotlight-footer">')
     lines.append(
-        '<span class="video-spotlight-note">📌 Pinned talks &amp; Shorts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>'
+        '<span class="video-spotlight-note">📌 Pinned talks, Shorts &amp; Podcasts managed in <code>data/pinned_videos.yaml</code> · ⚡ Dynamic picks ranked by recency &amp; YouTube engagement</span>'
     )
     lines.append(
         f'<a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all {total_videos} Curated Talks in Video Hub →</a>'
     )
     lines.append("</div>")
     lines.append("")
-    jsonld_entries = list(pinned_selected) + [(u, e) for u, e, _ in shorts_selected]
+    jsonld_entries = (
+        list(pinned_selected)
+        + [(u, e) for u, e, _ in shorts_selected]
+        + [(u, e) for u, e, _ in podcasts_selected[:visible_podcasts]]
+        + [(u, e) for u, e, _ in deep_dives_selected[:visible_deep_dives]]
+    )
     jsonld_tag = build_video_jsonld_script(jsonld_entries, list_name="Nubenetes Featured Cloud Native and AI Videos")
     if jsonld_tag:
         lines.append(jsonld_tag)
