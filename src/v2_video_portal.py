@@ -1028,6 +1028,7 @@ def build_video_spotlight_md(
     nub_en_long_raw = []
     nub_es_shorts_raw = []
     nub_es_long_raw = []
+    nub_podcasts_raw = []
     external_raw = []
 
     for u, e in raw_videos:
@@ -1037,8 +1038,11 @@ def build_video_spotlight_md(
         raw_sum = e.get("ai_summary") or e.get("description") or ""
         sp = is_spanish(e.get("title", ""), raw_sum, e.get("language", ""))
         sh = is_short_video(u, e)
+        pod = is_podcast_video(u, e)
         if not is_nubenetes_video(u, e):
             external_raw.append((u, e))
+        elif pod:
+            nub_podcasts_raw.append((u, e))
         elif sp and sh:
             nub_es_shorts_raw.append((u, e))
         elif sp and not sh:
@@ -1073,6 +1077,12 @@ def build_video_spotlight_md(
             "🎬 Top {n} Nubenetes Deep Dives (Spanish · Views + Likes + Comments)",
             _rank_bucket(nub_es_long_raw, limit=drawer_limit),
             "No Spanish Nubenetes long-form talks indexed yet.",
+        ),
+        (
+            "nubenetes-podcasts",
+            "🎙️ Top {n} Nubenetes Podcasts (English & Spanish · Views + Likes + Comments)",
+            _rank_bucket(nub_podcasts_raw, limit=drawer_limit),
+            "No Nubenetes Podcasts indexed yet.",
         ),
         (
             "external-curated",
@@ -1583,15 +1593,18 @@ def build_ranked_video_drawers_md(
             picked.append((u, e))
         return picked
 
-    nub_en_sh, nub_en_lg, nub_es_sh, nub_es_lg, ext_all = [], [], [], [], []
+    nub_en_sh, nub_en_lg, nub_es_sh, nub_es_lg, nub_pods, ext_all = [], [], [], [], [], []
     for u, e in raw_videos:
         if not extract_youtube_id(to_embed_url(u)):
             continue
         raw_sum = e.get("ai_summary") or e.get("description") or ""
         sp = is_spanish(e.get("title", ""), raw_sum, e.get("language", ""))
         sh = is_short_video(u, e)
+        pod = is_podcast_video(u, e)
         if not is_nubenetes_video(u, e):
             ext_all.append((u, e))
+        elif pod:
+            nub_pods.append((u, e))
         elif sp and sh:
             nub_es_sh.append((u, e))
         elif sp and not sh:
@@ -1607,6 +1620,7 @@ def build_ranked_video_drawers_md(
         ("nubenetes-en-long", "🎬 Top {n} Nubenetes Deep Dives (English · Views + Likes + Comments)", _rank(nub_en_lg, limit), "No English Nubenetes long-form talks indexed yet."),
         ("nubenetes-es-shorts", "⚡ Top {n} Nubenetes Shorts (Spanish · Views + Likes + Comments)", _rank(nub_es_sh, limit), "No Spanish Nubenetes Shorts indexed yet."),
         ("nubenetes-es-long", "🎬 Top {n} Nubenetes Deep Dives (Spanish · Views + Likes + Comments)", _rank(nub_es_lg, limit), "No Spanish Nubenetes long-form talks indexed yet."),
+        ("nubenetes-podcasts", "🎙️ Top {n} Nubenetes Podcasts (English & Spanish · Views + Likes + Comments)", _rank(nub_pods, limit), "No Nubenetes Podcasts indexed yet."),
         ("external-curated", "🌍 Top {n} Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments)", _rank(ext_all, limit), "No external curated videos indexed yet."),
     ]
 

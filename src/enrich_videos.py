@@ -15,6 +15,10 @@ from src.inventory_manager import load_inventory, save_inventory
 INVENTORY_PATH = "data/inventory.yaml"
 NUBENETES_CHANNEL_ID = "UCnrc0CFnNJSG2Kt4Ohdr3UA"
 NUBENETES_FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={NUBENETES_CHANNEL_ID}"
+NUBENETES_PODCAST_PLAYLISTS = (
+    ("PLBMAtCXWYfZA", "English"),
+    ("PLB-3xSV3dAoU", "Spanish"),
+)
 
 
 async def discover_nubenetes_channel_assets(inventory: dict) -> int:
@@ -126,6 +130,30 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
         except Exception as e:
             log_event(f"    [WARN] @nubenetes shorts check failed: {str(e)[:80]}")
 
+        # 4. Official Podcast Playlist Atom Feeds (0 OAuth / 0 API keys)
+        for pl_id, lang_label in NUBENETES_PODCAST_PLAYLISTS:
+            try:
+                resp_pod = await client.get(f"https://www.youtube.com/feeds/videos.xml?playlist_id={pl_id}")
+                if resp_pod.status_code == 200:
+                    pod_feed = await asyncio.to_thread(feedparser.parse, resp_pod.content)
+                    for entry in pod_feed.entries:
+                        link = entry.get("link", "").strip()
+                        title = entry.get("title", "").strip()
+                        summary = entry.get("summary", "").strip()
+                        if link and title:
+                            discovered.append({
+                                "url": link,
+                                "title": title,
+                                "raw_desc": summary or f"Official @nubenetes Cloud Native Podcast ({lang_label}): {title}",
+                                "is_playlist": False,
+                                "is_podcast": True,
+                                "podcast_playlist_id": pl_id,
+                                "forced_language": lang_label,
+                                "published_at": str(entry.get("published") or "")[:10],
+                            })
+            except Exception as e:
+                log_event(f"    [WARN] @nubenetes podcast feed check failed ({pl_id}): {str(e)[:80]}")
+
         # For any newly discovered playlist not yet in inventory, fetch its full playlistMetadataRenderer description
         for item in discovered:
             if item.get("is_playlist") and item["url"] not in inventory:
@@ -174,27 +202,47 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
         target_key = next((k for k in alt_keys if k in inventory), None)
 
         if target_key:
-            if not inventory[target_key].get("is_featured_video"):
-                inventory[target_key]["is_featured_video"] = True
-                inventory[target_key]["company"] = "Nubenetes"
-                inventory[target_key]["source_provenance"] = "Official @nubenetes YouTube Channel"
+            rec = inventory[target_key]
+            if not rec.get("is_featured_video"):
+                rec["is_featured_video"] = True
+                rec["company"] = "Nubenetes"
+                rec["source_provenance"] = "Official @nubenetes YouTube Channel"
                 added_count += 1
-            if item.get("is_short") and not inventory[target_key].get("is_short"):
-                inventory[target_key]["is_short"] = True
+            if item.get("is_short") and not rec.get("is_short"):
+                rec["is_short"] = True
+            if item.get("is_podcast"):
+                changed = False
+                if not rec.get("is_podcast"):
+                    rec["is_podcast"] = True
+                    changed = True
+                if not rec.get("is_nubenetes"):
+                    rec["is_nubenetes"] = True
+                    changed = True
+                if item.get("podcast_playlist_id") and rec.get("podcast_playlist_id") != item["podcast_playlist_id"]:
+                    rec["podcast_playlist_id"] = item["podcast_playlist_id"]
+                    changed = True
+                if item.get("forced_language") and not rec.get("language"):
+                    rec["language"] = item["forced_language"]
+                    changed = True
+                if changed:
+                    added_count += 1
             continue
 
-        inventory[url] = {
+        resolved_lang = item.get("forced_language") or ("Spanish" if is_spanish(item["title"], item["raw_desc"]) else "English")
+        new_rec = {
             "title": item["title"],
             "description": item["raw_desc"],
             "year": str(datetime.now(MADRID_TZ).year),
             "stars": 5,
             "ai_summary": item["raw_desc"],
-            "language": "Spanish" if is_spanish(item["title"], item["raw_desc"]) else "English",
+            "language": resolved_lang,
             "resource_type": "Video",
             "complexity": "Intermediate",
             "is_microservice": False,
             "is_featured_video": True,
             "is_short": bool(item.get("is_short")),
+            "is_podcast": bool(item.get("is_podcast")),
+            "is_nubenetes": True,
             "is_enriched": False,
             "video_order": 25,
             "technology": "Cloud Native",
@@ -215,6 +263,11 @@ async def discover_nubenetes_channel_assets(inventory: dict) -> int:
             "youtube_mosaic": {},
             "source_provenance": "Official @nubenetes YouTube Channel",
         }
+        if item.get("podcast_playlist_id"):
+            new_rec["podcast_playlist_id"] = item["podcast_playlist_id"]
+        if item.get("published_at"):
+            new_rec["yt_published_at"] = item["published_at"]
+        inventory[url] = new_rec
         added_count += 1
 
     if added_count > 0:
