@@ -1133,14 +1133,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Diagram 1: Roles &amp; Stack ↗](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🌊 Diagram 2: Kanban + DevOps/SRE/IaC ↗](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+[🔍 Diagram 1: Roles &amp; Stack ↗](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🌊 Diagram 2: Kanban + DevOps/SRE/IaC ↗](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎯 Diagram 3: AI-PM 2027 (9 Skills) ↗](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Post-Scrum, Kanban vs. Scrum &amp; DevOps / SRE / IaC Blueprint (2 Companion Diagrams)</summary>
+<summary class="devops-stack-summary">🧭 Expand Post-Scrum, Kanban vs. Scrum, AI-PM 2027 &amp; DevOps / SRE / IaC Blueprint (3 Companion Diagrams)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
@@ -1154,6 +1154,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 </div>
 
+<div class="devops-stack-visual" markdown="1">
+
+[![The 2027 AI Product Manager: 9 Core Capabilities and 3 Converging Roles by Nubenetes](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 3: The 2027 AI Product Manager — 9 Capabilities & 3 Converging Roles" }
+
+</div>
+
 1. **Why [Kanban](https://kanbanguides.org/english/) Survives AI Where [Scrum](https://scrumguides.org/scrum-guide.html) Breaks ([ProKanban](https://prokanban.org/), [Kanban vs. Scrum](https://www.atlassian.com/agile/kanban/kanban-vs-scrum))**
     - Pull-based continuous flow fits hour-long agent PRs and unplanned SRE/IaC interrupts; moving strict **WIP limits (`2–3`)** onto `Spec Approval` and `Human PR / .tfplan Review` applies Little's Law (`Lead Time = WIP / Throughput`) to stop AI review-queue collapse.
 2. **3-Layer Post-Scrum Stack (`Process · Practices · Tools`)**
@@ -1162,6 +1168,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **Software**: SDD deltas + [Promptfoo](https://www.promptfoo.dev/docs/intro/)/[DeepEval](https://docs.confident-ai.com/)/[Ragas](https://docs.ragas.io/en/stable/); **DevOps**: [OpenGitOps](https://opengitops.dev/) ([Argo CD](https://argo-cd.readthedocs.io/en/stable/)/[Flux](https://fluxcd.io/flux/)); **SRE**: [Google SRE](https://sre.google/sre-book/table-of-contents/) [toil elimination](https://sre.google/sre-book/eliminating-toil/) + [Error Budgets](https://sre.google/workbook/error-budget-policy/) + MCP read-only triage; **IaC**: [Terraform](https://developer.hashicorp.com/terraform/docs)/[OpenTofu](https://opentofu.org/docs/)/[Crossplane](https://docs.crossplane.io/latest/) + [Checkov](https://www.checkov.io/)/[Trivy](https://trivy.dev/)/[OPA](https://www.openpolicyagent.org/docs/latest/)/[Kyverno](https://kyverno.io/docs/introduction/) + WIP-capped `.tfplan` sign-off.
 4. **IT Role Metamorphosis &amp; [DORA 2025](https://dora.dev/research/2025/) Stability Rule**
     - [`Scrum Master`](https://scrumguides.org/scrum-guide.html) → **AI Flow Enabler** ([Team Topologies](https://teamtopologies.com/key-concepts)); `PO` → **Spec Author**; `Dev` → **Agent Orchestrator** ([Context Engineering](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)); `QA` → **Eval Systems Engineer**; `SysAdmin/PMO` → **AgentOps SRE** ([Backstage](https://backstage.io/docs/overview/what-is-backstage/), [OpenCost](https://www.opencost.io/docs/), [FinOps](https://www.finops.org/framework/), [Langfuse](https://langfuse.com/docs), [OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)).
+5. **The 2027 AI Product Manager: 9 Capabilities &amp; 3 Converging Roles (`AI-PM · AI Engineer · FDE`)**
+    - Based on [Javier Garzás's 2027 AI-PM blueprint](https://www.youtube.com/watch?v=5eXJgkE77w4) (`[SPANISH CONTENT]`), his [66-posting Competency Radar](https://javiergarzas.com/radar-ia-product-manager) ([Strategy, Building, Technology, Quality, Business, People]), [Sonar (`42% -> 65%`)](https://www.sonarsource.com/), [Anthropic Research (`~80%` wait / `44%` non-coding)](https://www.anthropic.com/research), [NN/g Synthetic Users](https://www.nngroup.com/articles/synthetic-users/), and [Lenny's Newsletter](https://www.lennysnewsletter.com/) / [TrueUp](https://www.trueup.io/): **(1)** AI Evals ([Promptfoo](https://www.promptfoo.dev/docs/intro/)/[DeepEval](https://docs.confident-ai.com/)/[Ragas](https://docs.ragas.io/en/stable/)), **(2)** Classic + Synthetic Discovery, **(3)** Post-Scrum (`SDD`/Kanban/`E2AD`), **(4)** Human + Agent Coordination, **(5)** [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview)/[Codex](https://openai.com/codex/)/[Cursor](https://cursor.com/) for PMs, **(6)** **3 Converging Roles (`AI-PM`, `AI Engineer`, `Forward Deployed Engineer / FDE`)**, **(7)** Strategy/Roadmap `#1` weight, **(8)** AI Guilds (`Don't Go Solo`), and **(9)** Direct Hands-On Prototyping (once strictly engineering's domain).
 
 👉 [**Explore the full 4-way Scrum vs. Kanban vs. AI-DLC vs. Post-Scrum matrix &amp; DevOps/SRE/IaC playbook →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)
 

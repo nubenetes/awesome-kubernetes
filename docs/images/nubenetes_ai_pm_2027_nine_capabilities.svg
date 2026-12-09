@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAIPM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="banAIPM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrAIPM)"/>
+  <text x="42" y="42" fill="#93C5FD" font-size="12" font-weight="700" letter-spacing="2.0">NUBENETES AI-NATIVE PRODUCT MANAGEMENT BLUEPRINT</text>
+  <text x="42" y="79" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="-0.4">The 2027 AI Product Manager: 9 Core Capabilities &amp; The 3 Converging Roles</text>
+  <rect x="1104" y="38" width="452" height="44" rx="22" fill="#0F172A" fill-opacity="0.55" stroke="#A5B4FC" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1330" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.5" font-weight="700" letter-spacing="0.8">AI-PM · EVALS · SYNTHETIC DISCOVERY · FDE · PROTOTYPING</text>
+
+  <!-- Top Empirical 2026->2027 Inflection Strip (4 compact metric callouts) -->
+  <rect x="36" y="118" width="1528" height="58" rx="12" fill="url(#banAIPM)" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Metric 1: Sonar -->
+  <rect x="48" y="126" width="365" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <rect x="56" y="133" width="66" height="28" rx="6" fill="#1D4ED8"/>
+  <text x="89" y="151" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">42%→65%</text>
+  <text x="132" y="143" fill="#0F172A" font-size="11.5" font-weight="700">Sonar State of Code 2026</text>
+  <text x="132" y="160" fill="#475569" font-size="10.8" font-weight="500">42% AI-assisted code now → 65% in 2027</text>
+
+  <!-- Metric 2: Meta / Reuters -->
+  <rect x="428" y="126" width="365" height="42" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.2"/>
+  <rect x="436" y="133" width="76" height="28" rx="6" fill="#6D28D9"/>
+  <text x="474" y="151" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">+220%/+36%</text>
+  <text x="522" y="143" fill="#0F172A" font-size="11.5" font-weight="700">Meta Internal Data (Reuters, Aug 2026)</text>
+  <text x="522" y="160" fill="#475569" font-size="10.8" font-weight="500">+220% code diffs vs. only +36% user impact</text>
+
+  <!-- Metric 3: Anthropic Oct 2026 -->
+  <rect x="808" y="126" width="365" height="42" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+  <rect x="816" y="133" width="66" height="28" rx="6" fill="#0F766E"/>
+  <text x="849" y="151" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">~80% WAIT</text>
+  <text x="892" y="143" fill="#0F172A" font-size="11.5" font-weight="700">Anthropic Workforce Study (Oct 2026)</text>
+  <text x="892" y="160" fill="#475569" font-size="10.8" font-weight="500">Agents spend ~80% of time waiting on humans</text>
+
+  <!-- Metric 4: Anthropic Jun 2026 -->
+  <rect x="1188" y="126" width="364" height="42" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <rect x="1196" y="133" width="66" height="28" rx="6" fill="#B45309"/>
+  <text x="1229" y="151" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">44 / 100</text>
+  <text x="1272" y="143" fill="#0F172A" font-size="11.5" font-weight="700">Claude Code Sessions (Jun 2026)</text>
+  <text x="1272" y="160" fill="#475569" font-size="10.8" font-weight="500">44% are non-coding (specs, PRDs, analysis)</text>
+
+  <!-- SECTION 1: 3x3 Card Grid of the 9 AI-PM Capabilities for 2027 -->
+  <rect x="36" y="188" width="1528" height="534" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 202 Q 36 188 50 188 L 1550 188 Q 1564 188 1564 202 L 1564 224 L 36 224 Z" fill="#0F172A"/>
+  <text x="58" y="211" fill="#FFFFFF" font-size="12.8" font-weight="800" letter-spacing="0.7">1. THE 9 CAPABILITIES MARKET DEMANDS FROM AI PRODUCT MANAGERS IN 2027 (FROM 66 REAL AI-PM POSTINGS)</text>
+
+  <!-- Row 1 Cards (y=236, h=148; x=52, 554, 1056; w=492) -->
+  <!-- Card 1 -->
+  <rect x="52" y="236" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="52" y="236" width="492" height="32" rx="10" fill="#EFF6FF"/>
+  <rect x="64" y="242" width="24" height="20" rx="5" fill="#1D4ED8"/>
+  <text x="76" y="256" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">1</text>
+  <text x="98" y="256" fill="#1E3A8A" font-size="13" font-weight="800">Evals for Non-Deterministic AI</text>
+  <rect x="444" y="243" width="88" height="18" rx="4" fill="#DBEAFE"/>
+  <text x="488" y="255" text-anchor="middle" fill="#1E40AF" font-size="9.5" font-weight="800">QUALITY GATE</text>
+  <text x="66" y="287" fill="#0F172A" font-size="11.5" font-weight="600">Classic pass/fail unit tests fail on probabilistic LLM outputs.</text>
+  <text x="66" y="307" fill="#334155" font-size="11.2">• Author domain golden datasets &amp; failure rubrics tied to business risk</text>
+  <text x="66" y="326" fill="#334155" font-size="11.2">• Run LLM-as-a-judge CI regression gates before prompt/model swaps</text>
+  <text x="66" y="345" fill="#334155" font-size="11.2">• Trace live p95 latency, hallucination &amp; cost drift post-release</text>
+  <text x="66" y="370" fill="#1D4ED8" font-size="10.8" font-weight="700">Tooling: Promptfoo · DeepEval · Ragas · Langfuse · OTel GenAI</text>
+
+  <!-- Card 2 -->
+  <rect x="554" y="236" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+  <rect x="554" y="236" width="492" height="32" rx="10" fill="#ECFDF5"/>
+  <rect x="566" y="242" width="24" height="20" rx="5" fill="#0F766E"/>
+  <text x="578" y="256" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">2</text>
+  <text x="600" y="256" fill="#065F46" font-size="13" font-weight="800">Classic + Synthetic Discovery</text>
+  <rect x="944" y="243" width="90" height="18" rx="4" fill="#D1FAE5"/>
+  <text x="989" y="255" text-anchor="middle" fill="#065F46" font-size="9.5" font-weight="800">NN/g GUARD</text>
+  <text x="568" y="287" fill="#0F172A" font-size="11.5" font-weight="600">Blend fast AI synthetic personas with real human user evidence.</text>
+  <text x="568" y="307" fill="#334155" font-size="11.2">• Use synthetic agents to stress-test hypotheses &amp; edge flows rapidly</text>
+  <text x="568" y="326" fill="#334155" font-size="11.2">• Enforce Nielsen Norman Group guardrails: never invent empathy/truth</text>
+  <text x="568" y="345" fill="#334155" font-size="11.2">• Validate real retention &amp; willingness-to-pay with human customers</text>
+  <text x="568" y="370" fill="#0F766E" font-size="10.8" font-weight="700">Reference: NN/g Synthetic Users · Continuous Human Interviews</text>
+
+  <!-- Card 3 -->
+  <rect x="1056" y="236" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <rect x="1056" y="236" width="492" height="32" rx="10" fill="#F5F3FF"/>
+  <rect x="1068" y="242" width="24" height="20" rx="5" fill="#6D28D9"/>
+  <text x="1080" y="256" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">3</text>
+  <text x="1102" y="256" fill="#4C1D95" font-size="13" font-weight="800">Post-Scrum AI Methodologies</text>
+  <rect x="1450" y="243" width="86" height="18" rx="4" fill="#EDE9FE"/>
+  <text x="1493" y="255" text-anchor="middle" fill="#5B21B6" font-size="9.5" font-weight="800">FLOW + SDD</text>
+  <text x="1070" y="287" fill="#0F172A" font-size="11.5" font-weight="600">Fixed 2-week sprints break when agents draft code in minutes.</text>
+  <text x="1070" y="307" fill="#334155" font-size="11.2">• Replace ambiguous Jira tickets with machine-readable SDD / EARS specs</text>
+  <text x="1070" y="326" fill="#334155" font-size="11.2">• Run pull-based Kanban WIP limits (2–3) on Spec &amp; Human PR Review</text>
+  <text x="1070" y="345" fill="#334155" font-size="11.2">• Filter steps via E2AD before automating inside AWS AI-DLC Bolts</text>
+  <text x="1070" y="370" fill="#6D28D9" font-size="10.8" font-weight="700">Tooling: Spec Kit · AWS Kiro · OpenSpec · Kanban · E2AD</text>
+
+  <!-- Row 2 Cards (y=396, h=148) -->
+  <!-- Card 4 -->
+  <rect x="52" y="396" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <rect x="52" y="396" width="492" height="32" rx="10" fill="#F0FDFA"/>
+  <rect x="64" y="402" width="24" height="20" rx="5" fill="#0D9488"/>
+  <text x="76" y="416" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">4</text>
+  <text x="98" y="416" fill="#115E59" font-size="13" font-weight="800">Human + AI-Agent Coordination</text>
+  <rect x="440" y="403" width="92" height="18" rx="4" fill="#CCFBF1"/>
+  <text x="486" y="415" text-anchor="middle" fill="#0F766E" font-size="9.5" font-weight="800">~80% WAIT TAX</text>
+  <text x="66" y="447" fill="#0F172A" font-size="11.5" font-weight="600">Modern delivery orchestrates hybrid squads of engineers + agents.</text>
+  <text x="66" y="467" fill="#334155" font-size="11.2">• Eliminate the ~80% human-wait bottleneck via clear approval SLAs</text>
+  <text x="66" y="486" fill="#334155" font-size="11.2">• Define bounded autonomy: read-only vs. human-gated prod writes</text>
+  <text x="66" y="505" fill="#334155" font-size="11.2">• Prevent PR flooding so Meta-style +220% diffs yield real UX value</text>
+  <text x="66" y="530" fill="#0D9488" font-size="10.8" font-weight="700">Contracts: AGENTS.md · SKILL.md · MCP Gateways · WIP Caps</text>
+
+  <!-- Card 5 -->
+  <rect x="554" y="396" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5"/>
+  <rect x="554" y="396" width="492" height="32" rx="10" fill="#FFFBEB"/>
+  <rect x="566" y="402" width="24" height="20" rx="5" fill="#B45309"/>
+  <text x="578" y="416" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">5</text>
+  <text x="600" y="416" fill="#92400E" font-size="13" font-weight="800">Claude Code, Codex &amp; Cursor for PMs</text>
+  <rect x="936" y="403" width="98" height="18" rx="4" fill="#FEF3C7"/>
+  <text x="985" y="415" text-anchor="middle" fill="#92400E" font-size="9.5" font-weight="800">44% NON-CODING</text>
+  <text x="568" y="447" fill="#0F172A" font-size="11.5" font-weight="600">Agentic CLIs and IDEs are no longer exclusive to programmers.</text>
+  <text x="568" y="467" fill="#334155" font-size="11.2">• Inspect live repo constraints before promising impossible roadmaps</text>
+  <text x="568" y="486" fill="#334155" font-size="11.2">• Convert raw telemetry &amp; interviews into structured PRDs/EARS specs</text>
+  <text x="568" y="505" fill="#334155" font-size="11.2">• Review AI diffs, eval reports &amp; Terraform/OpenAPI contracts directly</text>
+  <text x="568" y="530" fill="#B45309" font-size="10.8" font-weight="700">Tooling: Claude Code · OpenAI Codex · Cursor · GitHub Repos</text>
+
+  <!-- Card 6 -->
+  <rect x="1056" y="396" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.5"/>
+  <rect x="1056" y="396" width="492" height="32" rx="10" fill="#FFF1F2"/>
+  <rect x="1068" y="402" width="24" height="20" rx="5" fill="#BE123C"/>
+  <text x="1080" y="416" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">6</text>
+  <text x="1102" y="416" fill="#9F1239" font-size="13" font-weight="800">The 3 Converging Roles of 2027</text>
+  <rect x="1442" y="403" width="94" height="18" rx="4" fill="#FFE4E6"/>
+  <text x="1489" y="415" text-anchor="middle" fill="#9F1239" font-size="9.5" font-weight="800">AI-PM · AIE · FDE</text>
+  <text x="1070" y="447" fill="#0F172A" font-size="11.5" font-weight="600">AI blurs strict walls between product, engineering &amp; deployment.</text>
+  <text x="1070" y="467" fill="#334155" font-size="11.2">• AI Product Manager: value framing, specs, eval ownership &amp; business ROI</text>
+  <text x="1070" y="486" fill="#334155" font-size="11.2">• AI Engineer: models, RAG, context pipelines, harnesses &amp; latency</text>
+  <text x="1070" y="505" fill="#334155" font-size="11.2">• Forward Deployed Engineer (FDE): embedded client-site integration</text>
+  <text x="1070" y="530" fill="#BE123C" font-size="10.8" font-weight="700">See Section 2 below for side-by-side role boundaries &amp; KPIs</text>
+
+  <!-- Row 3 Cards (y=556, h=148) -->
+  <!-- Card 7 -->
+  <rect x="52" y="556" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="52" y="556" width="492" height="32" rx="10" fill="#EEF2FF"/>
+  <rect x="64" y="562" width="24" height="20" rx="5" fill="#4338CA"/>
+  <text x="76" y="576" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">7</text>
+  <text x="98" y="576" fill="#312E81" font-size="13" font-weight="800">Strategy, Roadmap &amp; Comms Weigh MORE</text>
+  <rect x="444" y="563" width="88" height="18" rx="4" fill="#E0E7FF"/>
+  <text x="488" y="575" text-anchor="middle" fill="#3730A3" font-size="9.5" font-weight="800">#1 IN POSTINGS</text>
+  <text x="66" y="607" fill="#0F172A" font-size="11.5" font-weight="600">When building anything gets cheap, deciding WHAT to build is king.</text>
+  <text x="66" y="627" fill="#334155" font-size="11.2">• Saying "no" ruthlessly prevents feature bloat at AI generation speed</text>
+  <text x="66" y="646" fill="#334155" font-size="11.2">• Outcome-driven roadmaps, unit economics &amp; GTM alignment dominate</text>
+  <text x="66" y="665" fill="#334155" font-size="11.2">• Crisp executive &amp; stakeholder narrative alignment stays 100% human</text>
+  <text x="66" y="690" fill="#4338CA" font-size="10.8" font-weight="700">Validated across Lenny's Newsletter / TrueUp &amp; 66 AI-PM Offers</text>
+
+  <!-- Card 8 -->
+  <rect x="554" y="556" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.5"/>
+  <rect x="554" y="556" width="492" height="32" rx="10" fill="#F0F9FF"/>
+  <rect x="566" y="562" width="24" height="20" rx="5" fill="#0284C7"/>
+  <text x="578" y="576" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">8</text>
+  <text x="600" y="576" fill="#075985" font-size="13" font-weight="800">Do Not Go Solo (Guilds &amp; Peer Loops)</text>
+  <rect x="944" y="563" width="90" height="18" rx="4" fill="#E0F2FE"/>
+  <text x="989" y="575" text-anchor="middle" fill="#0369A1" font-size="9.5" font-weight="800">PEOPLE PILLAR</text>
+  <text x="568" y="607" fill="#0F172A" font-size="11.5" font-weight="600">Tools &amp; models evolve weekly; isolated PMs fall behind rapidly.</text>
+  <text x="568" y="627" fill="#334155" font-size="11.2">• Build tight feedback trios with Staff AI Engineers &amp; UX Researchers</text>
+  <text x="568" y="646" fill="#334155" font-size="11.2">• Share benchmark eval datasets, MCP patterns &amp; failure post-mortems</text>
+  <text x="568" y="665" fill="#334155" font-size="11.2">• Engage active AI product communities rather than siloed guesswork</text>
+  <text x="568" y="690" fill="#0284C7" font-size="10.8" font-weight="700">Practice: Cross-Functional AI Guilds · Weekly Eval Reviews</text>
+
+  <!-- Card 9 (Highlighted Shift!) -->
+  <rect x="1056" y="556" width="492" height="148" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="2.0"/>
+  <rect x="1056" y="556" width="492" height="32" rx="10" fill="#065F46"/>
+  <rect x="1068" y="562" width="24" height="20" rx="5" fill="#34D399"/>
+  <text x="1080" y="576" text-anchor="middle" fill="#064E3B" font-size="11.5" font-weight="800">9</text>
+  <text x="1102" y="576" fill="#FFFFFF" font-size="12.5" font-weight="800">Formerly Dev's Job: Direct Prototyping</text>
+  <rect x="1442" y="563" width="94" height="18" rx="4" fill="#A7F3D0"/>
+  <text x="1489" y="575" text-anchor="middle" fill="#064E3B" font-size="9.5" font-weight="800">2026→2027 SHIFT</text>
+  <text x="1070" y="607" fill="#0F172A" font-size="11.5" font-weight="600">One year ago this belonged strictly to engineering teams.</text>
+  <text x="1070" y="627" fill="#334155" font-size="11.2">• PMs ship live functional prototypes &amp; spike MVPs instead of static decks</text>
+  <text x="1070" y="646" fill="#334155" font-size="11.2">• Validate UX interaction &amp; API feasibility before sizing eng teams</text>
+  <text x="1070" y="665" fill="#334155" font-size="11.2">• Guardrail: keep vibe coding to spikes; production goes via SDD + Evals</text>
+  <text x="1070" y="690" fill="#065F46" font-size="10.8" font-weight="700">Boundary: Interactive Proof → Hand-off to Disciplined Prod SDLC</text>
+
+  <!-- SECTION 2 (Bottom Left/Center): The 3 Converging Roles of 2027 (x=36..1068, y=734..1016) -->
+  <rect x="36" y="734" width="1032" height="282" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 748 Q 36 734 50 734 L 1054 734 Q 1068 734 1068 748 L 1068 770 L 36 770 Z" fill="#1E293B"/>
+  <text x="58" y="757" fill="#FFFFFF" font-size="12.5" font-weight="800" letter-spacing="0.6">2. THE THREE CONVERGING ROLES OF 2027 (COLLABORATING VIA SHARED SPECS, EVALS &amp; LIVE SYSTEMS)</text>
+
+  <!-- Role 1: AI Product Manager -->
+  <rect x="52" y="784" width="322" height="218" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="52" y="784" width="322" height="32" rx="10" fill="#1D4ED8"/>
+  <text x="213" y="805" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">AI Product Manager (AI-PM)</text>
+  <text x="66" y="836" fill="#1E3A8A" font-size="11" font-weight="800">OWNERSHIP</text>
+  <text x="66" y="852" fill="#334155" font-size="11">Strategy, Discovery, EARS/SDD Specs, Business ROI</text>
+  <text x="66" y="876" fill="#1E3A8A" font-size="11" font-weight="800">AI-ERA UPGRADE</text>
+  <text x="66" y="892" fill="#334155" font-size="11">• Defines Eval acceptance rubrics &amp; golden cases</text>
+  <text x="66" y="909" fill="#334155" font-size="11">• Ships functional AI prototypes for validation</text>
+  <text x="66" y="926" fill="#334155" font-size="11">• Audits repos via Claude Code / Codex / Cursor</text>
+  <text x="66" y="950" fill="#1E3A8A" font-size="11" font-weight="800">KPIs</text>
+  <text x="66" y="966" fill="#0F172A" font-size="10.8" font-weight="600">Retention · Eval Pass Rate · Time-to-Value · Unit ROI</text>
+  <rect x="66" y="976" width="294" height="18" rx="4" fill="#EFF6FF"/>
+  <text x="213" y="989" text-anchor="middle" fill="#1D4ED8" font-size="10" font-weight="700">Absorbs Prototyping + Eval Design</text>
+
+  <!-- Role 2: AI Engineer -->
+  <rect x="391" y="784" width="322" height="218" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+  <rect x="391" y="784" width="322" height="32" rx="10" fill="#0F766E"/>
+  <text x="552" y="805" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">AI Engineer</text>
+  <text x="405" y="836" fill="#065F46" font-size="11" font-weight="800">OWNERSHIP</text>
+  <text x="405" y="852" fill="#334155" font-size="11">Model Routing, RAG, MCP Tools, Harnesses &amp; Prod SLA</text>
+  <text x="405" y="876" fill="#065F46" font-size="11" font-weight="800">AI-ERA UPGRADE</text>
+  <text x="405" y="892" fill="#334155" font-size="11">• Turns PM prototypes &amp; SDD specs into scalable prod</text>
+  <text x="405" y="909" fill="#334155" font-size="11">• Builds automated CI Eval runners &amp; guardrails</text>
+  <text x="405" y="926" fill="#334155" font-size="11">• Tunes latency, token FinOps &amp; security sandboxes</text>
+  <text x="405" y="950" fill="#065F46" font-size="11" font-weight="800">KPIs</text>
+  <text x="405" y="966" fill="#0F172A" font-size="10.8" font-weight="600">p95 Latency · Eval Regression · Cost/Request · CFR</text>
+  <rect x="405" y="976" width="294" height="18" rx="4" fill="#ECFDF5"/>
+  <text x="552" y="989" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="700">Turns Specs &amp; Evals into Resilient Production</text>
+
+  <!-- Role 3: Forward Deployed Engineer (FDE) -->
+  <rect x="730" y="784" width="322" height="218" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <rect x="730" y="784" width="322" height="32" rx="10" fill="#6D28D9"/>
+  <text x="891" y="805" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">Forward Deployed Engineer (FDE)</text>
+  <text x="744" y="836" fill="#4C1D95" font-size="11" font-weight="800">OWNERSHIP</text>
+  <text x="744" y="852" fill="#334155" font-size="11">Customer-Site Delivery, Legacy Data &amp; Workflow Fit</text>
+  <text x="744" y="876" fill="#4C1D95" font-size="11" font-weight="800">AI-ERA UPGRADE</text>
+  <text x="744" y="892" fill="#334155" font-size="11">• Embedded bridge across client domain, PM &amp; core Eng</text>
+  <text x="744" y="909" fill="#334155" font-size="11">• Calibrates AI systems on messy real-world enterprise data</text>
+  <text x="744" y="926" fill="#334155" font-size="11">• Feeds field failures back into platform specs &amp; evals</text>
+  <text x="744" y="950" fill="#4C1D95" font-size="11" font-weight="800">KPIs</text>
+  <text x="744" y="966" fill="#0F172A" font-size="10.8" font-weight="600">Deployment Adoption · Time-to-Prod · Client Value</text>
+  <rect x="744" y="976" width="294" height="18" rx="4" fill="#F5F3FF"/>
+  <text x="891" y="989" text-anchor="middle" fill="#6D28D9" font-size="10" font-weight="700">Customer-Embedded Builder + PM Partner</text>
+
+  <!-- SECTION 3 (Bottom Right): 6-Pillar AI-PM Competency Radar (x=1082..1564, y=734..1016) -->
+  <rect x="1082" y="734" width="482" height="282" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 1082 748 Q 1082 734 1096 734 L 1550 734 Q 1564 734 1564 748 L 1564 770 L 1082 770 Z" fill="#0F172A"/>
+  <text x="1102" y="757" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.5">3. 6-PILLAR AI-PM RADAR (66 JOB POSTINGS)</text>
+
+  <!-- Hexagonal Radar Graphic centered at (1323, 892), outer R=82 -->
+  <!-- Concentric hexagons -->
+  <polygon points="1323,810 1394,851 1394,933 1323,974 1252,933 1252,851" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <polygon points="1323,837 1370,865 1370,919 1323,947 1276,919 1276,865" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <polygon points="1323,864 1347,878 1347,906 1323,920 1299,906 1299,878" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- Axes -->
+  <line x1="1323" y1="810" x2="1323" y2="974" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="1252" y1="851" x2="1394" y2="933" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="1252" y1="933" x2="1394" y2="851" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- 2027 Target Polygon -->
+  <polygon points="1323,814 1388,855 1384,927 1323,968 1258,930 1262,857" fill="url(#radarFill)" stroke="#4338CA" stroke-width="2.2"/>
+  <!-- Vertices -->
+  <circle cx="1323" cy="814" r="4" fill="#1D4ED8"/>
+  <circle cx="1388" cy="855" r="4" fill="#0F766E"/>
+  <circle cx="1384" cy="927" r="4" fill="#6D28D9"/>
+  <circle cx="1323" cy="968" r="4" fill="#BE123C"/>
+  <circle cx="1258" cy="930" r="4" fill="#B45309"/>
+  <circle cx="1262" cy="857" r="4" fill="#0284C7"/>
+
+  <!-- Pillar Labels (placed outside hexagon cleanly with zero overlap) -->
+  <text x="1323" y="796" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="800">STRATEGY</text>
+  <text x="1323" y="806" text-anchor="middle" fill="#64748B" font-size="9.5" font-weight="600">Roadmap · Focus</text>
+
+  <text x="1404" y="846" fill="#0F766E" font-size="11.5" font-weight="800">BUILDING</text>
+  <text x="1404" y="858" fill="#64748B" font-size="9.5" font-weight="600">Prototypes · SDD</text>
+
+  <text x="1404" y="936" fill="#6D28D9" font-size="11.5" font-weight="800">TECHNOLOGY</text>
+  <text x="1404" y="948" fill="#64748B" font-size="9.5" font-weight="600">Claude Code · MCP</text>
+
+  <text x="1323" y="992" text-anchor="middle" fill="#BE123C" font-size="11.5" font-weight="800">QUALITY</text>
+  <text x="1323" y="1004" text-anchor="middle" fill="#64748B" font-size="9.5" font-weight="600">Evals · Guardrails</text>
+
+  <text x="1244" y="936" text-anchor="end" fill="#B45309" font-size="11.5" font-weight="800">BUSINESS</text>
+  <text x="1244" y="948" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="600">Unit ROI · FinOps</text>
+
+  <text x="1244" y="846" text-anchor="end" fill="#0284C7" font-size="11.5" font-weight="800">PEOPLE</text>
+  <text x="1244" y="858" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="600">Discovery · Comms</text>
+
+  <!-- Footer -->
+  <text x="42" y="1044" fill="#64748B" font-size="11" font-weight="600">nubenetes.com/project-management-methodology/ · Grounded in Javier Garzás (@javiergarzas, Dec 2026 &amp; 66-Posting Radar), Sonar, Meta/Reuters, Anthropic &amp; NN/g</text>
+  <text x="1558" y="1044" text-anchor="end" fill="#475569" font-size="11" font-weight="700">Apache-2.0 · Zero-Overlap Vector Blueprint</text>
+</svg>
