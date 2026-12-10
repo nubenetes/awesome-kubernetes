@@ -1,0 +1,48 @@
+name: 07.3. Unit Tests & Invariants
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - '.github/workflows/**'
+      - 'mkdocs.yml'
+      - 'v2-mkdocs.yml'
+      - 'data/curation_sources.yaml'
+      - 'README.md'
+      - 'GEMINI.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: unit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Run Unit Tests & README Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install test dependencies
+        run: |
+          pip install --no-cache-dir pyyaml httpx PyGithub tenacity pytz python-dotenv beautifulsoup4 fake-useragent aiohttp markdown
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate README integrity
+        run: python src/safety_readme.py

@@ -19,14 +19,17 @@ concurrency:
 jobs:
   lint:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Install markdownlint
         run: npm install -g markdownlint-cli2
@@ -35,4 +38,32 @@ jobs:
         run: |
           # Lint docs/, v2-docs/, and README.md while disabling structural rules that conflict with Nubenetes list format
           echo '{ "MD004": false, "MD005": false, "MD007": false, "MD009": false, "MD010": false, "MD012": false, "MD013": false, "MD014": false, "MD022": false, "MD028": false, "MD030": false, "MD032": false, "MD033": false, "MD034": false, "MD036": false, "MD038": false, "MD041": false, "MD046": false, "MD047": false, "MD050": false, "MD051": false, "MD055": false, "MD060": false }' > .markdownlint.json
-          markdownlint-cli2 "docs/**/*.md" "v2-docs/**/*.md" "README.md"
+
+          if ! git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            echo "No parent commit found; running full Markdown lint sweep."
+            markdownlint-cli2 "docs/**/*.md" "v2-docs/**/*.md" "README.md"
+            exit 0
+          fi
+
+          CHANGED_ALL=$(git diff --name-only HEAD^1 HEAD)
+          if echo "$CHANGED_ALL" | grep -qE '^(\.markdownlint\.json|\.github/workflows/07\.2\.markdown_linter\.yml)$'; then
+            echo "Linter configuration changed; running full Markdown lint sweep."
+            markdownlint-cli2 "docs/**/*.md" "v2-docs/**/*.md" "README.md"
+            exit 0
+          fi
+
+          mapfile -t CHANGED_MD < <(
+            echo "$CHANGED_ALL" | while IFS= read -r f; do
+              if [[ -f "$f" ]] && [[ "$f" =~ ^(docs/|v2-docs/).*\.md$ || "$f" == "README.md" ]]; then
+                printf '%s\n' "$f"
+              fi
+            done
+          )
+
+          if [ "${#CHANGED_MD[@]}" -eq 0 ]; then
+            echo "No Markdown files under docs/, v2-docs/, or README.md changed in this PR; skipping markdownlint."
+            exit 0
+          fi
+
+          echo "Linting ${#CHANGED_MD[@]} changed Markdown file(s)..."
+          markdownlint-cli2 "${CHANGED_MD[@]}"

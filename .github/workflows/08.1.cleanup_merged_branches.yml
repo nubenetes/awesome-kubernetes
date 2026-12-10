@@ -6,15 +6,21 @@ on:
     - cron: '0 0 1,15 * *'
   workflow_dispatch: # Allow manual trigger for testing
 
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: branch-cleanup-master
+  cancel-in-progress: false
+
 jobs:
   cleanup:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: read
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: master # Operate from canonical trunk
           fetch-depth: 0
@@ -34,7 +40,7 @@ jobs:
           
           echo "Auditing remote branches..."
           # Get all remote branches (excluding protected ones)
-          branches=$(git branch -r | sed 's/^[[:space:]]*//' | grep -vE 'origin/(master|main|gh-pages|HEAD)$' | sed 's/^origin\///')
+          branches=$(git branch -r | sed 's/^[[:space:]]*//' | grep -v ' -> ' | grep -vE 'origin/(master|main|gh-pages|HEAD)$' | sed 's/^origin\///')
           
           for branch in $branches; do
             echo "[*] Checking branch: $branch"

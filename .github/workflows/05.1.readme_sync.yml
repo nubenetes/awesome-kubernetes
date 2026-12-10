@@ -12,6 +12,7 @@ on:
       - 'v2-docs/**'
       - '.github/**'
       - 'tests/**'
+      - 'AGENTS.md'
       - 'CLAUDE.md'
       - 'GEMINI.md'
       - 'CHANGELOG.md'
@@ -23,6 +24,7 @@ permissions:
 jobs:
   sync-readme:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     if: |
       github.event_name == 'workflow_dispatch' || (
         github.event.head_commit != null &&
@@ -35,30 +37,19 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Repository Synchronization
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: master
           fetch-depth: 0 # Full history for commit stats
 
       - name: Python 3.11 Environment Provisioning
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Install Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install pyyaml pytz python-dotenv
-
-      - name: Execute README Metric Updater
-        run: |
-          export PYTHONPATH=$PYTHONPATH:.
-          python src/readme_updater.py
-
-      - name: Validate README Integrity (Guardrail)
-        run: |
-          export PYTHONPATH=$PYTHONPATH:.
-          python src/safety_readme.py
+        run: pip install --no-cache-dir pyyaml pytz python-dotenv
 
       - name: Commit and Push README Updates
         run: |
