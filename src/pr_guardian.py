@@ -30,6 +30,8 @@ COMMENT_SIGNATURE = "<!-- PR_GUARDIAN_SIGNATURE -->"
 HOLD_LABEL = "needs-maintainer-review"
 APPROVED_LABEL = "automerge-verified"
 DECLINED_LABEL = "auto-declined-policy"
+RETRY_LABEL = "gate3-retry-pending"
+MAX_GATE3_TRANSIENT_RETRIES = 3
 
 DEFAULT_MAINTAINERS = {"inafev"}
 SHORTENER_DOMAINS = {
@@ -1161,55 +1163,101 @@ async def _call_github_models_free(prompt: str, token: str) -> Optional[List[Dic
         return None
     env_model = (os.getenv("GITHUB_MODELS_ID") or "").strip()
     candidate_models: List[str] = []
-    for m in (env_model, "openai/gpt-4.1-mini", "openai/gpt-4o-mini"):
+    for m in (
+        env_model,
+        "openai/gpt-4.1-mini",
+        "openai/gpt-4o-mini",
+        "meta/llama-4-scout-17b-16e-instruct",
+        "microsoft/phi-4-mini-instruct",
+    ):
         if m and m not in candidate_models:
             candidate_models.append(m)
 
     async with httpx.AsyncClient(timeout=25.0) as client:
         for model_id in candidate_models:
-            try:
-                resp = await client.post(
-                    "https://models.github.ai/inference/chat/completions",
-                    headers={
-                        "Authorization": f"Bearer {token}",
-                        "Accept": "application/vnd.github+json",
-                        "X-GitHub-Api-Version": "2022-11-28",
-                        "Content-Type": "application/json",
-                    },
-                    json={
-                        "model": model_id,
-                        "temperature": 0.0,
-                        "max_tokens": 600,
-                        "response_format": {"type": "json_object"},
-                        "messages": [
-                            {
-                                "role": "system",
-                                "content": "You are a strict JSON-only technical curator gatekeeper.",
-                            },
-                            {"role": "user", "content": prompt},
-                        ],
-                    },
-                )
-                body_preview = (resp.text or "").strip()
-                if resp.status_code == 200 and body_preview:
-                    data = resp.json()
-                    content = (
-                        data.get("choices", [{}])[0]
-                        .get("message", {})
-                        .get("content", "")
+            use_json_format = True
+            for attempt in range(1, 3):
+                payload: Dict[str, Any] = {
+                    "model": model_id,
+                    "temperature": 0.0,
+                    "max_tokens": 600,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": "You are a strict JSON-only technical curator gatekeeper.",
+                        },
+                        {"role": "user", "content": prompt},
+                    ],
+                }
+                if use_json_format:
+                    payload["response_format"] = {"type": "json_object"}
+                try:
+                    resp = await client.post(
+                        "https://models.github.ai/inference/chat/completions",
+                        headers={
+                            "Authorization": f"Bearer {token}",
+                            "Accept": "application/vnd.github+json",
+                            "X-GitHub-Api-Version": "2022-11-28",
+                            "Content-Type": "application/json",
+                        },
+                        json=payload,
                     )
-                    parsed = _parse_evaluations_json(content)
-                    if parsed is not None:
-                        log_event(f"[Gate 3] Evaluated semantic placement via GitHub Models ({model_id}, €0.00 tier).")
-                        return parsed
-                    log_event(f"[WARN] GitHub Models ({model_id}) returned unparseable content; trying next.")
-                else:
+                    body_preview = (resp.text or "").strip()
+                    ctype = resp.headers.get("content-type", "")
+                    if resp.status_code == 200 and body_preview:
+                        try:
+                            data = resp.json()
+                        except ValueError:
+                            log_event(
+                                f"[WARN] GitHub Models ({model_id}) returned non-JSON HTTP 200 "
+                                f"(attempt {attempt}/2, content-type='{ctype}', len={len(resp.text)}, "
+                                f"preview={body_preview[:120]!r})."
+                            )
+                            if attempt < 2:
+                                await asyncio.sleep(2.0 * attempt)
+                                continue
+                            break
+                        content = (
+                            data.get("choices", [{}])[0]
+                            .get("message", {})
+                            .get("content", "")
+                        )
+                        parsed = _parse_evaluations_json(content)
+                        if parsed is not None:
+                            log_event(
+                                f"[Gate 3] Evaluated semantic placement via GitHub Models ({model_id}, €0.00 tier)."
+                            )
+                            return parsed
+                        log_event(f"[WARN] GitHub Models ({model_id}) returned unparseable content; trying next.")
+                        break
+                    if resp.status_code in (401, 403):
+                        log_event(
+                            f"[WARN] GitHub Models auth/permission denied HTTP {resp.status_code} "
+                            f"(preview={body_preview[:120]!r}); aborting GitHub Models cascade."
+                        )
+                        return None
+                    if resp.status_code == 400 and use_json_format and "response_format" in body_preview.lower():
+                        use_json_format = False
+                        continue
                     log_event(
-                        f"[WARN] GitHub Models ({model_id}) returned HTTP {resp.status_code} "
-                        f"(body='{body_preview[:120]}'); trying next."
+                        f"[WARN] GitHub Models ({model_id}) HTTP {resp.status_code} "
+                        f"(attempt {attempt}/2, content-type='{ctype}', preview={body_preview[:120]!r})."
                     )
-            except Exception as e:
-                log_event(f"[WARN] GitHub Models ({model_id}) inference unavailable: {str(e)[:100]}")
+                    if resp.status_code in (429, 500, 502, 503, 504) or (
+                        resp.status_code == 200 and not body_preview
+                    ):
+                        if attempt < 2:
+                            await asyncio.sleep(2.0 * attempt)
+                            continue
+                    break
+                except Exception as e:
+                    log_event(
+                        f"[WARN] GitHub Models ({model_id}) request error (attempt {attempt}/2): {str(e)[:120]}"
+                    )
+                    if attempt < 2:
+                        await asyncio.sleep(2.0 * attempt)
+                        continue
+                    break
     return None
 
 
@@ -1217,37 +1265,78 @@ async def _call_gemini_free_key(prompt: str, api_key: str) -> Optional[List[Dict
     """Tier 1a (€0.00): Dedicated Google AI Studio Free-Tier API key (`GEMINI_FREE_PR_KEY`) if configured."""
     if not api_key:
         return None
-    model_id = os.getenv("GEMINI_FREE_PR_MODEL", "gemini-flash-lite-latest")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={api_key}"
-    try:
-        async with httpx.AsyncClient(timeout=20.0) as client:
-            resp = await client.post(
-                url,
-                json={
-                    "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {
-                        "temperature": 0.0,
-                        "maxOutputTokens": 600,
-                        "responseMimeType": "application/json",
-                    },
-                },
-            )
-            if resp.status_code == 200:
-                data = resp.json()
-                text = (
-                    data.get("candidates", [{}])[0]
-                    .get("content", {})
-                    .get("parts", [{}])[0]
-                    .get("text", "")
-                )
-                parsed = _parse_evaluations_json(text)
-                if parsed is not None:
-                    log_event(f"[Gate 3] Evaluated semantic placement via GEMINI_FREE_PR_KEY ({model_id}, €0.00 tier).")
-                    return parsed
-            else:
-                log_event(f"[WARN] GEMINI_FREE_PR_KEY returned HTTP {resp.status_code}; falling back.")
-    except Exception as e:
-        log_event(f"[WARN] GEMINI_FREE_PR_KEY call failed: {str(e)[:100]}")
+    env_model = (os.getenv("GEMINI_FREE_PR_MODEL") or "").strip()
+    candidate_models: List[str] = []
+    for m in (env_model, "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-flash-lite-latest"):
+        if m and m not in candidate_models:
+            candidate_models.append(m)
+
+    async with httpx.AsyncClient(timeout=25.0) as client:
+        for model_id in candidate_models:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+            for attempt in range(1, 3):
+                try:
+                    resp = await client.post(
+                        url,
+                        headers={
+                            "x-goog-api-key": api_key,
+                            "Content-Type": "application/json",
+                        },
+                        json={
+                            "contents": [{"parts": [{"text": prompt}]}],
+                            "generationConfig": {
+                                "temperature": 0.0,
+                                "maxOutputTokens": 600,
+                                "responseMimeType": "application/json",
+                            },
+                        },
+                    )
+                    body_preview = (resp.text or "").strip()
+                    if resp.status_code == 200:
+                        try:
+                            data = resp.json()
+                        except ValueError:
+                            log_event(
+                                f"[WARN] GEMINI_FREE_PR_KEY ({model_id}) non-JSON HTTP 200 "
+                                f"(attempt {attempt}/2, preview={body_preview[:120]!r})."
+                            )
+                            if attempt < 2:
+                                await asyncio.sleep(2.0 * attempt)
+                                continue
+                            break
+                        parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                        text = "".join(
+                            p.get("text", "")
+                            for p in parts
+                            if isinstance(p, dict) and not p.get("thought", False)
+                        )
+                        parsed = _parse_evaluations_json(text)
+                        if parsed is not None:
+                            log_event(
+                                f"[Gate 3] Evaluated semantic placement via GEMINI_FREE_PR_KEY ({model_id}, €0.00 tier)."
+                            )
+                            return parsed
+                        log_event(
+                            f"[WARN] GEMINI_FREE_PR_KEY ({model_id}) returned unparseable content; trying next model."
+                        )
+                        break
+                    log_event(
+                        f"[WARN] GEMINI_FREE_PR_KEY ({model_id}) HTTP {resp.status_code} "
+                        f"(attempt {attempt}/2, preview={body_preview[:120]!r})."
+                    )
+                    if resp.status_code in (429, 500, 502, 503, 504):
+                        if attempt < 2:
+                            await asyncio.sleep(2.0 * attempt)
+                            continue
+                    break
+                except Exception as e:
+                    log_event(
+                        f"[WARN] GEMINI_FREE_PR_KEY ({model_id}) call failed (attempt {attempt}/2): {str(e)[:120]}"
+                    )
+                    if attempt < 2:
+                        await asyncio.sleep(2.0 * attempt)
+                        continue
+                    break
     return None
 
 
@@ -1365,12 +1454,27 @@ async def verify_semantic_placement(
     return (len(reasons) == 0), reasons, verdicts, provider_used
 
 
-def _upsert_pr_comment(pr: Any, body: str, dry_run: bool = False, head_sha: str = "") -> None:
+def _extract_gate3_retries(existing_comment: str, evaluated_sha: str, head_sha: str) -> int:
+    """Return prior transient Gate 3 retry count for the current head SHA, or 0 if stale/absent."""
+    if not existing_comment or not head_sha or evaluated_sha != head_sha:
+        return 0
+    m = re.search(r"<!-- PR_GUARDIAN_GATE3_RETRIES:(\d+) -->", existing_comment)
+    return int(m.group(1)) if m else 0
+
+
+def _upsert_pr_comment(
+    pr: Any,
+    body: str,
+    dry_run: bool = False,
+    head_sha: str = "",
+    gate3_retries: int = 0,
+) -> None:
     if dry_run:
         log_event(f"[DRY-RUN] Skipping PR #{pr.number} comment upsert.")
         return
     sha_marker = f"\n<!-- PR_GUARDIAN_SHA:{head_sha} -->" if head_sha else ""
-    full_body = f"{COMMENT_SIGNATURE}{sha_marker}\n{body}"
+    retry_marker = f"\n<!-- PR_GUARDIAN_GATE3_RETRIES:{gate3_retries} -->" if gate3_retries > 0 else ""
+    full_body = f"{COMMENT_SIGNATURE}{sha_marker}{retry_marker}\n{body}"
     try:
         for comment in pr.get_issue_comments():
             if COMMENT_SIGNATURE in (comment.body or ""):
@@ -1416,9 +1520,14 @@ def _inspect_existing_pr_state(pr: Any) -> Tuple[str, bool, str]:
     return evaluated_sha, has_sha_approval, existing_body
 
 
-def _sync_labels(repo: Any, pr: Any, add_label: str, remove_label: str, dry_run: bool = False) -> None:
+def _sync_labels(repo: Any, pr: Any, add_label: str, remove_label: Any, dry_run: bool = False) -> None:
+    remove_labels = (
+        [remove_label]
+        if isinstance(remove_label, str)
+        else [lbl for lbl in (remove_label or ()) if lbl]
+    )
     if dry_run:
-        log_event(f"[DRY-RUN] Skipping PR #{pr.number} label sync (+{add_label}, -{remove_label}).")
+        log_event(f"[DRY-RUN] Skipping PR #{pr.number} label sync (+{add_label}, -{','.join(remove_labels)}).")
         return
     try:
         existing_repo_labels = {lbl.name for lbl in repo.get_labels()}
@@ -1427,6 +1536,7 @@ def _sync_labels(repo: Any, pr: Any, add_label: str, remove_label: str, dry_run:
                 HOLD_LABEL: ("FBCA04", "Held open by PR Gatekeeper for maintainer review"),
                 APPROVED_LABEL: ("0E8A16", "Verified and approved by Nubenetes Safe PR Gatekeeper"),
                 DECLINED_LABEL: ("D93F0B", "Automatically declined by Nubenetes anti-spam / editorial balance policy"),
+                RETRY_LABEL: ("1D76DB", "Transient Gate 3 provider outage; queued for automatic retry on next 07.1 sweep"),
             }
             color, desc = label_meta.get(add_label, ("0E8A16", "Managed by Nubenetes Safe PR Gatekeeper"))
             try:
@@ -1435,8 +1545,9 @@ def _sync_labels(repo: Any, pr: Any, add_label: str, remove_label: str, dry_run:
                 log_event(f"[WARN] Could not create label '{add_label}': {str(e)[:80]}")
 
         current = {lbl.name for lbl in pr.get_labels()}
-        if remove_label in current:
-            pr.remove_from_labels(remove_label)
+        for rem in remove_labels:
+            if rem in current:
+                pr.remove_from_labels(rem)
         if add_label not in current:
             pr.add_to_labels(add_label)
     except Exception as e:
@@ -1604,7 +1715,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD"
         return result
 
@@ -1624,7 +1735,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD"
         return result
 
@@ -1637,7 +1748,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD"
         return result
 
@@ -1714,11 +1825,11 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
-            _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             result["decision"] = "HELD"
             return result
 
-        _sync_labels(repo, pr, APPROVED_LABEL, HOLD_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, APPROVED_LABEL, (HOLD_LABEL, RETRY_LABEL), dry_run=dry_run)
         merged = _approve_and_merge_pr(
             repo,
             pr,
@@ -1755,11 +1866,11 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
-            _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             result["decision"] = "HELD"
             return result
 
-        _sync_labels(repo, pr, APPROVED_LABEL, HOLD_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, APPROVED_LABEL, (HOLD_LABEL, RETRY_LABEL), dry_run=dry_run)
         merged = _approve_and_merge_pr(
             repo,
             pr,
@@ -1798,11 +1909,11 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
-            _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             result["decision"] = "HELD"
             return result
 
-        _sync_labels(repo, pr, APPROVED_LABEL, HOLD_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, APPROVED_LABEL, (HOLD_LABEL, RETRY_LABEL), dry_run=dry_run)
         merged = _approve_and_merge_pr(
             repo,
             pr,
@@ -1850,7 +1961,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
-            _sync_labels(repo, pr, DECLINED_LABEL, APPROVED_LABEL, dry_run=dry_run)
+            _sync_labels(repo, pr, DECLINED_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             if not dry_run:
                 try:
                     pr.edit(state="closed")
@@ -1876,7 +1987,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD_GATE_1"
         return result
 
@@ -1904,7 +2015,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
                 dry_run=dry_run,
                 head_sha=head_sha,
             )
-            _sync_labels(repo, pr, DECLINED_LABEL, APPROVED_LABEL, dry_run=dry_run)
+            _sync_labels(repo, pr, DECLINED_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
             if not dry_run:
                 try:
                     pr.edit(state="closed")
@@ -1966,7 +2077,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD_GATE_2"
         return result
 
@@ -1974,6 +2085,29 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
     g3_ok, g3_reasons, verdicts, provider_used = await verify_semantic_placement(candidates)
     if not g3_ok:
         bullets = "\n".join(f"- {r}" for r in g3_reasons)
+        is_transient_outage = provider_used == "none"
+        if is_transient_outage:
+            next_retries = _extract_gate3_retries(existing_comment, evaluated_sha, head_sha) + 1
+            if next_retries <= MAX_GATE3_TRANSIENT_RETRIES:
+                _upsert_pr_comment(
+                    pr,
+                    f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏳ Queued for Automatic Re-Verification (Gate 3 Retry {next_retries}/{MAX_GATE3_TRANSIENT_RETRIES})\n\n"
+                    f"Thank you @{author_login}! Your link(s) passed **Gate 1 (Structure)** and **Gate 2 (Live HTTP 200)**, "
+                    f"but the free-tier semantic verification service experienced a temporary outage:\n\n"
+                    f"{bullets}\n\n"
+                    f"This Pull Request is labeled `{RETRY_LABEL}` and will be **automatically re-evaluated** on the next scheduled Gatekeeper sweep (no action required).",
+                    dry_run=dry_run,
+                    head_sha=head_sha,
+                    gate3_retries=next_retries,
+                )
+                _sync_labels(repo, pr, RETRY_LABEL, (APPROVED_LABEL, HOLD_LABEL), dry_run=dry_run)
+                result["decision"] = "RETRY_GATE_3"
+                return result
+            bullets = (
+                f"{bullets}\n"
+                f"- Exhausted `{MAX_GATE3_TRANSIENT_RETRIES}` automatic free-tier retries; escalating to maintainer review."
+            )
+
         _upsert_pr_comment(
             pr,
             f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Category & Relevance Review Needed\n\n"
@@ -1984,7 +2118,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
             dry_run=dry_run,
             head_sha=head_sha,
         )
-        _sync_labels(repo, pr, HOLD_LABEL, APPROVED_LABEL, dry_run=dry_run)
+        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD_GATE_3"
         return result
 
@@ -1994,7 +2128,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
         f"`HTTP {c['ground_truth'].get('http_status', 200)}` | `{v.get('confidence', 0.0):.2f}` |"
         for c, v in zip(candidates, verdicts)
     )
-    _sync_labels(repo, pr, APPROVED_LABEL, HOLD_LABEL, dry_run=dry_run)
+    _sync_labels(repo, pr, APPROVED_LABEL, (HOLD_LABEL, RETRY_LABEL), dry_run=dry_run)
     merged = _approve_and_merge_pr(
         repo,
         pr,

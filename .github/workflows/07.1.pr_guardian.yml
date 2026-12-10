@@ -75,7 +75,7 @@ jobs:
             exit 0
           fi
           COUNT=$(gh api "repos/${{ github.repository }}/pulls?state=open&base=master&per_page=50" \
-            --jq '[.[] | select(.draft == false) | select(([.labels[].name] | index("automerge-verified")) != null or ([.labels[].name] | index("needs-maintainer-review")) == null)] | length' 2>/dev/null || echo "1")
+            --jq '[.[] | select(.draft == false) | select(([.labels[].name] | index("automerge-verified")) != null or ([.labels[].name] | index("gate3-retry-pending")) != null or ([.labels[].name] | index("needs-maintainer-review")) == null)] | length' 2>/dev/null || echo "1")
           if [[ "$COUNT" -gt 0 ]]; then
             echo "Found $COUNT actionable open PR(s) for scheduled sweep."
             echo "has_actionable=true" >> "$GITHUB_OUTPUT"
