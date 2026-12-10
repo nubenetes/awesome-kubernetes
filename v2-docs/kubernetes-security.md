@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Security"
 dimension: "Hardened Infrastructure"
-resource_count: 208
-fresh_2025_2026_count: 33
+resource_count: 209
+fresh_2025_2026_count: 34
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-security.md"
@@ -25,6 +25,7 @@ description: "Top Kubernetes Security resources for 2026, AI-ranked: kube-bench,
   - **(2021)** [goteleport.com: Kubernetes API Access Security Hardening](https://goteleport.com/blog/kubernetes-api-access-security) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Assesses security postures for Kube-API exposure, outlining standard secure practices including zero-trust access, bastions, detailed telemetry streams, and short-lived credentials.
 ## Admission Control
 
+  - **(2026)** [daimoniac/suppline](https://github.com/daimoniac/suppline) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Self-hosted gate for third-party images: mirrors them into your registry, rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings, and generates Kyverno policies that verify its cosign attestations at admission
   - **(2026)** [Kyverno v1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation.
   - **(2026)** [Optimizing Kubernetes Admission Control: Where Kyverno's CEL Admission Cost Actually Goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering deep-dive into profiling Kyverno's CEL-based admission engines and eliminating redundant per-policy object marshaling in Kyverno 1.19.2.
   - [probityai/agent-evidence-admission](https://github.com/probityai/agent-evidence-admission) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for probityai/agent-evidence-admission covering Admission Control in Kubernetes Security (github.com).

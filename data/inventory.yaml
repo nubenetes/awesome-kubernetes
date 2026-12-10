@@ -796727,3 +796727,29 @@ https://www.youtube.com/shorts/ah8Tjp5ic7Q:
   yt_stats_updated_at: '2026-12-09T21:00:23.774013+01:00'
   yt_published_at: '2026-12-07T12:01:08Z'
   yt_duration: '1:24'
+https://github.com/daimoniac/suppline:
+  title: daimoniac/suppline
+  description: 'Self-hosted gate for third-party images: mirrors them into your registry,
+    rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings,
+    and generates Kyverno policies that verify its cosign attestations at admission'
+  ai_summary: 'Self-hosted gate for third-party images: mirrors them into your registry,
+    rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings,
+    and generates Kyverno policies that verify its cosign attestations at admission'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Hardened Infrastructure
+  - Kubernetes Security
+  - Admission Control
+  v1_locations:
+  - docs/kubernetes-security.md
+  v2_locations:
+  - kubernetes-security.md
+  addition_method: manual
+  discovered_at: '2026-12-10T19:13:25.868220+01:00'
+  tags:
+  - '[EMERGING]'

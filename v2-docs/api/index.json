@@ -10,11 +10,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21861,
-    "v2_total_resources": 17664,
-    "v2_verified_online": 13495,
-    "v2_fresh_2025_2026": 4776,
-    "v2_deep_ai_summaries": 12451,
+    "v1_total_inventory": 21862,
+    "v2_total_resources": 17665,
+    "v2_verified_online": 13496,
+    "v2_fresh_2025_2026": 4777,
+    "v2_deep_ai_summaries": 12452,
     "v2_cncf_projects": 64,
     "v2_categories": 166
   },
@@ -4369,8 +4369,8 @@
       "url": "https://nubenetes.com/kubernetes-security/",
       "v1_url": "https://nubenetes.com/v1/kubernetes-security/",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-security.md",
-      "resource_count": 208,
-      "fresh_2025_2026_count": 33,
+      "resource_count": 209,
+      "fresh_2025_2026_count": 34,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",

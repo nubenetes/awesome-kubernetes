@@ -100,7 +100,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 435 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">435</span></a>
 <a class="topic-heatcell th-6" href="/devsecops/" title="DevSecOps — 365 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">365</span></a>
-<a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 208 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">208</span></a>
+<a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 209 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">209</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 191 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">191</span></a>
 <a class="topic-heatcell th-4" href="/iac/" title="IaC — 79 resources"><span class="topic-heatcell__name">IaC</span><span class="topic-heatcell__n">79</span></a>
 <a class="topic-heatcell th-4" href="/securityascode/" title="Security as Code — 63 resources"><span class="topic-heatcell__name">Security as Code</span><span class="topic-heatcell__n">63</span></a>
@@ -369,7 +369,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Crossplane](./crossplane.md)** <span class="topic-count">11</span>
 - **[DevSecOps](./devsecops.md)** <span class="topic-count">365</span>
 - **[IaC](./iac.md)** <span class="topic-count">79</span>
-- **[Kubernetes Security](./kubernetes-security.md)** <span class="topic-count">208</span>
+- **[Kubernetes Security](./kubernetes-security.md)** <span class="topic-count">209</span>
 - **[Kustomize](./kustomize.md)** <span class="topic-count">22</span>
 - **[Liquibase](./liquibase.md)** <span class="topic-count">11</span>
 - **[Pulumi](./pulumi.md)** <span class="topic-count">21</span>

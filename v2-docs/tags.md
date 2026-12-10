@@ -252,7 +252,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#elixir-content" title="1 resources">Elixir<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embodied-ai" title="1 resources">Embodied-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1691 resources">Emerging<span class="v2-heat-n">1691</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1692 resources">Emerging<span class="v2-heat-n">1692</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#emerging-architecture" title="1 resources">Emerging-Architecture<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#encoder" title="1 resources">Encoder<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#energy-efficiency" title="2 resources">Energy-Efficiency<span class="v2-heat-n">2</span></a>
@@ -780,7 +780,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1386 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1544 resources)
-1. [Emerging](#emerging) (1691 resources)
+1. [Emerging](#emerging) (1692 resources)
 1. [Guide](#guide) (1178 resources)
 1. [Case Study](#case-study) (179 resources)
 1. [Community-Tool](#community-tool) (8391 resources)
@@ -1028,7 +1028,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 100 of 1691 resources under Emerging</summary>
+<summary>Click to view top 100 of 1692 resources under Emerging</summary>
 
   - **(2026)** [==OpenTofu Official GitHub Repository==](https://github.com/opentofu/opentofu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
   - **(2026)** [==sops: Simple and flexible tool for managing secrets 🌟==](https://github.com/getsops/sops) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./devsecops.md)*
@@ -1131,7 +1131,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do**](https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> <span class='md-tag md-tag--primary'>[ORCHESTRATION]</span> <span class='md-tag md-tag--warning'>[EN CONTENT]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Your Agent Aced the Task. Will It Do It Again?**](https://huggingface.co/blog/ibm-research/altk-evolve-consistency) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-SRE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[LLM-AGENTS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--warning'>[EN CONTENT]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 1591 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1592 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
