@@ -427,6 +427,7 @@ Each of these alternatives provides different features and may be more suitable 
   - **(2026)** [Kyverno v1.20.0-rc.3 (Release Candidate)](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.3) 🌟 - Pre-release candidate for Kyverno v1.20.0 resolving ValidatingPolicy WebhookConfigured status reporting and bumping Helm charts to 3.10.0-rc.3.
   - **(2026)** [Kyverno v1.20.0-rc.2 Release Candidate](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2) 🌟 - Second release candidate for Kyverno 1.20, finalizing the transition to a CEL-only Kubernetes policy engine.
   - **(2026)** [Kyverno v1.20.0-rc.1 Release Candidate](https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.1) 🌟 - Initial release candidate for Kyverno 1.20 introducing the unified CEL-only policy architecture and streamlined test APIs.
+- [daimoniac/suppline](https://github.com/daimoniac/suppline) Self-hosted gate for third-party images: mirrors them into your registry, rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings, and generates Kyverno policies that verify its cosign attestations at admission
 
 ## Kubernetes Security Best Practices
   - [Building a DDoS Response Plan with Azure DDoS Protection](https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/building-a-ddos-response-plan/4372256) - *(Related to azure topic)*
