@@ -6,6 +6,8 @@ from unittest.mock import patch
 import httpx
 
 from src.pr_guardian import (
+    _call_gemini_free_key,
+    _call_github_models_free,
     classify_pr_actor,
     parse_and_validate_external_diff,
     validate_dependabot_pr,
@@ -802,6 +804,309 @@ class TestPRGuardianGates(unittest.TestCase):
                 self.assertTrue(any("fail-closed" in r.lower() for r in reasons))
 
         asyncio.run(run_strict_free())
+
+    def test_gemini_free_key_retries_on_503_and_falls_back_to_next_model(self):
+        seen_requests = []
+
+        class _FakeClient:
+            def __init__(self, *args, **kwargs):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, headers=None, json=None):
+                seen_requests.append((url, headers or {}))
+                # First model hits 503 on both attempts; second model returns 200 valid JSON
+                if "gemini-2.5-flash-lite" in url:
+                    return httpx.Response(503, text="Service Unavailable")
+                payload = {
+                    "candidates": [
+                        {
+                            "content": {
+                                "parts": [
+                                    {
+                                        "text": json_module.dumps(
+                                            {
+                                                "evaluations": [
+                                                    {
+                                                        "index": 0,
+                                                        "is_valid_technical_resource": True,
+                                                        "url_matches_claimed_topic": True,
+                                                        "fits_target_file_and_section": True,
+                                                        "confidence": 0.92,
+                                                        "suggested_category_file": "",
+                                                        "reason": "Fits Admission Control.",
+                                                    }
+                                                ]
+                                            }
+                                        )
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+                return httpx.Response(200, json=payload)
+
+        import json as json_module
+        from unittest.mock import AsyncMock
+
+        with (
+            patch("src.pr_guardian.httpx.AsyncClient", _FakeClient),
+            patch("src.pr_guardian.asyncio.sleep", new=AsyncMock()),
+        ):
+            res = asyncio.run(_call_gemini_free_key("prompt", "secret-free-key"))
+
+        self.assertIsNotNone(res)
+        self.assertEqual(res[0]["confidence"], 0.92)
+        self.assertEqual(len(seen_requests), 3)
+        self.assertIn("gemini-2.5-flash-lite", seen_requests[0][0])
+        self.assertIn("gemini-2.5-flash", seen_requests[2][0])
+        for url, hdrs in seen_requests:
+            self.assertNotIn("key=", url)
+            self.assertEqual(hdrs.get("x-goog-api-key"), "secret-free-key")
+
+    def test_github_models_free_handles_non_json_200_and_falls_back(self):
+        seen_models = []
+
+        class _FakeClient:
+            def __init__(self, *args, **kwargs):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, headers=None, json=None):
+                model = (json or {}).get("model")
+                seen_models.append(model)
+                if model == "openai/gpt-4.1-mini":
+                    return httpx.Response(200, headers={"content-type": "text/html"}, text="<html>rate limit</html>")
+                return httpx.Response(
+                    200,
+                    json={
+                        "choices": [
+                            {
+                                "message": {
+                                    "content": '{"evaluations":[{"index":0,"is_valid_technical_resource":true,"url_matches_claimed_topic":true,"fits_target_file_and_section":true,"confidence":0.95,"suggested_category_file":"","reason":"Valid fit."}]}'
+                                }
+                            }
+                        ]
+                    },
+                )
+
+        from unittest.mock import AsyncMock
+
+        with (
+            patch("src.pr_guardian.httpx.AsyncClient", _FakeClient),
+            patch("src.pr_guardian.asyncio.sleep", new=AsyncMock()),
+        ):
+            res = asyncio.run(_call_github_models_free("prompt", "gh-token"))
+
+        self.assertIsNotNone(res)
+        self.assertEqual(res[0]["confidence"], 0.95)
+        self.assertEqual(seen_models, ["openai/gpt-4.1-mini", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"])
+
+    def test_gate3_transient_outage_retries_then_recovers_or_escalates(self):
+        import base64
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import (
+            APPROVED_LABEL,
+            HOLD_LABEL,
+            MAX_GATE3_TRANSIENT_RETRIES,
+            RETRY_LABEL,
+            evaluate_single_pr,
+        )
+
+        security_doc = (
+            "# Kubernetes Security\n\n"
+            "## Admission Control\n\n"
+            "- [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+            "- [suppline-test](https://suppline-test.example/gate) Self-hosted gate "
+            "for third-party images with Trivy and Kyverno cosign attestations.\n"
+        )
+        patch_txt = (
+            "@@ -5,1 +5,2 @@\n"
+            " - [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+            "+- [suppline-test](https://suppline-test.example/gate) Self-hosted gate "
+            "for third-party images with Trivy and Kyverno cosign attestations.\n"
+        )
+        head_sha = "b" * 40
+
+        class FakeComment:
+            def __init__(self, body):
+                self.body = body
+
+            def edit(self, body):
+                self.body = body
+
+        class FakePR:
+            def __init__(self):
+                self.number = 737
+                self.title = "Add suppline to Admission Control"
+                self.body = ""
+                self.state = "open"
+                self.draft = False
+                self.base = SimpleNamespace(ref="master")
+                self.head = SimpleNamespace(
+                    sha=head_sha,
+                    ref="add-suppline",
+                    label="daimoniac:add-suppline",
+                    repo=SimpleNamespace(full_name="daimoniac/awesome-kubernetes"),
+                )
+                self.user = SimpleNamespace(login="daimoniac", type="User")
+                self.mergeable = True
+                self._labels = []
+                self._comments = []
+                self._reviews = []
+
+            def get_labels(self):
+                return [SimpleNamespace(name=lbl) for lbl in self._labels]
+
+            def add_to_labels(self, lbl):
+                if lbl not in self._labels:
+                    self._labels.append(lbl)
+
+            def remove_from_labels(self, lbl):
+                if lbl in self._labels:
+                    self._labels.remove(lbl)
+
+            def get_issue_comments(self):
+                return list(self._comments)
+
+            def create_issue_comment(self, body):
+                self._comments.append(FakeComment(body))
+
+            def get_reviews(self):
+                return []
+
+            def get_files(self):
+                return [
+                    SimpleNamespace(
+                        filename="docs/kubernetes-security.md",
+                        status="modified",
+                        additions=1,
+                        deletions=0,
+                        patch=patch_txt,
+                    )
+                ]
+
+            def create_review(self, **kwargs):
+                return SimpleNamespace(id=1)
+
+            def merge(self, **kwargs):
+                return SimpleNamespace(merged=True, sha="cafebabe1234", message="Merged")
+
+        class FakeRepo:
+            def get_labels(self):
+                return [SimpleNamespace(name=HOLD_LABEL), SimpleNamespace(name=APPROVED_LABEL), SimpleNamespace(name=RETRY_LABEL)]
+
+            def get_contents(self, path, ref=None):
+                encoded = base64.b64encode(security_doc.encode("utf-8")).decode("utf-8")
+                return SimpleNamespace(content=encoded)
+
+            def get_pulls(self, **kwargs):
+                return []
+
+        async def run_flow():
+            repo = FakeRepo()
+            pr = FakePR()
+
+            # 1. Transient Gate 3 outage -> RETRY_LABEL (not HOLD_LABEL), retry marker = 1
+            with (
+                patch(
+                    "src.pr_guardian.verify_url_and_extract_ground_truth",
+                    new=AsyncMock(return_value=(True, "Verified HTTP 200 OK", {"http_status": 200})),
+                ),
+                patch(
+                    "src.pr_guardian.verify_semantic_placement",
+                    new=AsyncMock(
+                        return_value=(
+                            False,
+                            ["Semantic category verification service is temporarily unavailable or throttled."],
+                            [],
+                            "none",
+                        )
+                    ),
+                ),
+                patch.dict("os.environ", {"PR_NUMBER": "all_open"}),
+            ):
+                res1 = await evaluate_single_pr(repo, pr, linter_conclusion="success", dry_run=False)
+
+            self.assertEqual(res1["decision"], "RETRY_GATE_3")
+            self.assertIn(RETRY_LABEL, pr._labels)
+            self.assertNotIn(HOLD_LABEL, pr._labels)
+            self.assertIn("<!-- PR_GUARDIAN_GATE3_RETRIES:1 -->", pr._comments[-1].body)
+
+            # 2. Scheduled sweep on same SHA re-evaluates and merges when Gate 3 recovers
+            with (
+                patch(
+                    "src.pr_guardian.verify_url_and_extract_ground_truth",
+                    new=AsyncMock(return_value=(True, "Verified HTTP 200 OK", {"http_status": 200})),
+                ),
+                patch(
+                    "src.pr_guardian.verify_semantic_placement",
+                    new=AsyncMock(
+                        return_value=(
+                            True,
+                            [],
+                            [{"passed": True, "confidence": 0.94}],
+                            "Gemini Free Tier (€0.00)",
+                        )
+                    ),
+                ),
+                patch.dict("os.environ", {"PR_NUMBER": "all_open"}),
+            ):
+                res2 = await evaluate_single_pr(repo, pr, linter_conclusion="success", dry_run=False)
+
+            self.assertEqual(res2["decision"], "MERGED")
+            self.assertTrue(res2["merged"])
+            self.assertIn(APPROVED_LABEL, pr._labels)
+            self.assertNotIn(RETRY_LABEL, pr._labels)
+
+            # 3. After MAX_GATE3_TRANSIENT_RETRIES, another outage escalates to HOLD_LABEL
+            pr_exhausted = FakePR()
+            pr_exhausted._labels = [RETRY_LABEL]
+            pr_exhausted._comments = [
+                FakeComment(
+                    f"<!-- PR_GUARDIAN_SIGNATURE -->\n"
+                    f"<!-- PR_GUARDIAN_SHA:{head_sha} -->\n"
+                    f"<!-- PR_GUARDIAN_GATE3_RETRIES:{MAX_GATE3_TRANSIENT_RETRIES} -->\n"
+                    f"Previous retry"
+                )
+            ]
+            with (
+                patch(
+                    "src.pr_guardian.verify_url_and_extract_ground_truth",
+                    new=AsyncMock(return_value=(True, "Verified HTTP 200 OK", {"http_status": 200})),
+                ),
+                patch(
+                    "src.pr_guardian.verify_semantic_placement",
+                    new=AsyncMock(
+                        return_value=(
+                            False,
+                            ["Semantic category verification service is temporarily unavailable or throttled."],
+                            [],
+                            "none",
+                        )
+                    ),
+                ),
+                patch.dict("os.environ", {"PR_NUMBER": "all_open"}),
+            ):
+                res3 = await evaluate_single_pr(repo, pr_exhausted, linter_conclusion="success", dry_run=False)
+
+            self.assertEqual(res3["decision"], "HELD_GATE_3")
+            self.assertIn(HOLD_LABEL, pr_exhausted._labels)
+            self.assertNotIn(RETRY_LABEL, pr_exhausted._labels)
+
+        asyncio.run(run_flow())
 
 
 if __name__ == "__main__":
