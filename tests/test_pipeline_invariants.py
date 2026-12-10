@@ -672,6 +672,7 @@ class TestPipelineInvariants(unittest.TestCase):
             tmp_mem = os.path.join(tmpdir, "health_learning.json")
             with (
                 patch.object(v2_debate, "DEBATE_MEMORY_FILE", tmp_mem),
+                patch("src.config.GEMINI_API_KEYS", ["dummy-ci-key"]),
                 patch("src.v2_debate.call_gemini_with_retry", side_effect=_mock_gemini_75),
                 patch.dict(os.environ, {"MOCK_DEBATE": "false"}),
             ):
@@ -705,6 +706,7 @@ class TestPipelineInvariants(unittest.TestCase):
             tmp_mem = os.path.join(tmpdir, "health_learning.json")
             with (
                 patch.object(v2_debate, "DEBATE_MEMORY_FILE", tmp_mem),
+                patch("src.config.GEMINI_API_KEYS", ["dummy-ci-key"]),
                 patch("src.v2_debate.call_gemini_with_retry", side_effect=_mock_gemini_78),
                 patch.dict(os.environ, {"MOCK_DEBATE": "false"}),
             ):
