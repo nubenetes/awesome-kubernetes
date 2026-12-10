@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrSF" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="funnelRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrRedSF" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#BE123C"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 102 L 16 102 Z" fill="url(#hdrSF)"/>
+  <text x="42" y="42" fill="#FCA5A5" font-size="12" font-weight="700" letter-spacing="2.0">NUBENETES AGENTIC DELIVERY &amp; VERIFICATION ARCHITECTURE</text>
+  <text x="42" y="78" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="-0.4">AI Software Factories: The 8-Step Autonomous Loop &amp; The Human Bottleneck</text>
+  <rect x="1104" y="36" width="452" height="44" rx="22" fill="#0F172A" fill-opacity="0.58" stroke="#FCA5A5" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1330" y="63" text-anchor="middle" fill="#FEE2E2" font-size="11.2" font-weight="700" letter-spacing="0.8">INTENT · QUEUE · AGENTS · PR GATES · BOTTLENECK · PROD</text>
+
+  <!-- Ownership Legend Bar -->
+  <rect x="36" y="112" width="1528" height="42" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="54" y="137" fill="#334155" font-size="11.5" font-weight="800" letter-spacing="0.5">EXECUTION OWNERSHIP:</text>
+
+  <rect x="235" y="121" width="144" height="24" rx="12" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.4"/>
+  <text x="307" y="137" text-anchor="middle" fill="#9F1239" font-size="10.8" font-weight="800">100% HUMAN</text>
+
+  <rect x="394" y="121" width="176" height="24" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.4"/>
+  <text x="482" y="137" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="800">HUMAN + AUTOMATIC</text>
+
+  <rect x="585" y="121" width="168" height="24" rx="12" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.4"/>
+  <text x="669" y="137" text-anchor="middle" fill="#3730A3" font-size="10.8" font-weight="800">100% AI AGENTS</text>
+
+  <rect x="768" y="121" width="194" height="24" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="865" y="137" text-anchor="middle" fill="#5B21B6" font-size="10.8" font-weight="800">AUTOMATIC + AI AGENTS</text>
+
+  <rect x="977" y="121" width="168" height="24" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.4"/>
+  <text x="1061" y="137" text-anchor="middle" fill="#115E59" font-size="10.8" font-weight="800">100% AUTOMATIC</text>
+
+  <text x="1546" y="137" text-anchor="end" fill="#475569" font-size="11" font-weight="700">Step 5 limits total throughput</text>
+
+  <!-- MAIN 8-STEP CLOSED LOOP DIAGRAM AREA -->
+  <rect x="36" y="164" width="1528" height="674" rx="14" fill="#FAF8F2" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ================= LEFT COLUMN (STEPS 1 -> 2 -> 3) ================= -->
+  <!-- STEP 1: INTENT -->
+  <rect x="68" y="186" width="540" height="184" rx="12" fill="#FFFFFF" stroke="#BE123C" stroke-width="2.4"/>
+  <rect x="86" y="196" width="504" height="36" rx="8" fill="#FFF1F2"/>
+  <text x="100" y="219" fill="#9F1239" font-size="14" font-weight="800">INTENT</text>
+  <text x="164" y="218" fill="#BE123C" font-size="11.5" font-weight="700">How much clarity can you feed into the queue?</text>
+  <rect x="490" y="203" width="90" height="22" rx="11" fill="#BE123C"/>
+  <text x="535" y="218" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">100% HUMAN</text>
+
+  <rect x="90" y="242" width="496" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="264" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">CEO / Strategic Vision &amp; Business Outcomes</text>
+
+  <rect x="90" y="284" width="496" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="306" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Product Managers (Discovery, Trade-Offs &amp; Priority)</text>
+
+  <rect x="90" y="326" width="496" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="348" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Engineers (Architecture, Boundaries &amp; EARS/SDD Specs)</text>
+
+  <circle cx="68" cy="186" r="16" fill="#BE123C" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="68" y="191" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">1</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="338" y1="370" x2="338" y2="399" stroke="#1E293B" stroke-width="2.4" marker-end="url(#arrDark)"/>
+
+  <!-- STEP 2: THE QUEUE -->
+  <rect x="68" y="405" width="540" height="76" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2.2"/>
+  <text x="300" y="434" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">THE QUEUE</text>
+  <text x="300" y="458" text-anchor="middle" fill="#475569" font-size="12.2" font-weight="600">Prioritized backlog of specs &amp; tasks ready for autonomous pull</text>
+  <rect x="466" y="418" width="124" height="22" rx="11" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="528" y="433" text-anchor="middle" fill="#92400E" font-size="9.5" font-weight="800">HUMAN + AUTO</text>
+  <circle cx="68" cy="405" r="16" fill="#B45309" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="68" y="410" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">2</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="338" y1="481" x2="338" y2="510" stroke="#1E293B" stroke-width="2.4" marker-end="url(#arrDark)"/>
+
+  <!-- STEP 3: AI AGENTS BUILD & TEST -->
+  <rect x="68" y="516" width="540" height="302" rx="12" fill="#FFFFFF" stroke="#4338CA" stroke-width="2.2"/>
+  <rect x="86" y="526" width="504" height="34" rx="8" fill="#EEF2FF"/>
+  <text x="100" y="548" fill="#312E81" font-size="14" font-weight="800">AI AGENTS BUILD &amp; TEST</text>
+  <rect x="476" y="532" width="104" height="22" rx="11" fill="#4338CA"/>
+  <text x="528" y="547" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">100% AI AGENTS</text>
+
+  <rect x="90" y="568" width="496" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="587" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="700">Orchestration (Spec-Driven Loops · Multi-Agent Routing)</text>
+
+  <rect x="90" y="601" width="496" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="620" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="700">Harness (AGENTS.md · SKILL.md · Context Engineering · Tools)</text>
+
+  <rect x="90" y="634" width="496" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="653" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="700">Sandbox (gVisor · Ephemeral MicroVMs · Scoped RBAC)</text>
+
+  <rect x="90" y="667" width="496" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="338" y="686" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="700">Foundation Model (Reasoning + Coding + Multimodal Eval)</text>
+
+  <rect x="90" y="704" width="242" height="98" rx="8" fill="#EEF2FF" fill-opacity="0.55" stroke="#6366F1" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="211" y="728" text-anchor="middle" fill="#312E81" font-size="12.2" font-weight="800">Automated Tests</text>
+  <text x="211" y="750" text-anchor="middle" fill="#334155" font-size="11.2">Unit &amp; integration suites</text>
+  <text x="211" y="768" text-anchor="middle" fill="#334155" font-size="11.2">API contracts &amp; schemas</text>
+  <text x="211" y="786" text-anchor="middle" fill="#4338CA" font-size="10.8" font-weight="700">IaC Policy (OPA / Checkov)</text>
+
+  <rect x="344" y="704" width="242" height="98" rx="8" fill="#EEF2FF" fill-opacity="0.55" stroke="#6366F1" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="465" y="728" text-anchor="middle" fill="#312E81" font-size="12.2" font-weight="800">Tests Run by Agents</text>
+  <text x="465" y="750" text-anchor="middle" fill="#334155" font-size="11.2">Browser / Computer-Use E2E</text>
+  <text x="465" y="768" text-anchor="middle" fill="#334155" font-size="11.2">Exploratory bug hunting</text>
+  <text x="465" y="786" text-anchor="middle" fill="#4338CA" font-size="10.8" font-weight="700">Synthetic scenario replays</text>
+
+  <circle cx="68" cy="516" r="16" fill="#4338CA" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="68" y="521" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">3</text>
+
+  <!-- Flow Arrow 3 -> 4 -->
+  <line x1="608" y1="744" x2="950" y2="744" stroke="#1E293B" stroke-width="2.8" marker-end="url(#arrDark)"/>
+  <rect x="708" y="716" width="152" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="784" y="731" text-anchor="middle" fill="#1E293B" font-size="10.5" font-weight="800">AGENT PRs AT SCALE</text>
+
+  <!-- ================= RIGHT COLUMN (7 <- 6 <- 5 <- 4) ================= -->
+  <!-- STEP 7: USERS & MONITORING -->
+  <rect x="960" y="186" width="560" height="62" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <text x="980" y="214" fill="#0F172A" font-size="14" font-weight="800">USERS</text>
+  <text x="1044" y="214" fill="#475569" font-size="11.8" font-weight="600">Real adoption, feedback &amp; business KPIs</text>
+  <text x="980" y="234" fill="#64748B" font-size="11">True measure of discovery vs. "Feature Factory" waste</text>
+  <rect x="1386" y="198" width="118" height="22" rx="11" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1445" y="213" text-anchor="middle" fill="#92400E" font-size="9.5" font-weight="800">HUMAN + AUTO</text>
+
+  <rect x="960" y="262" width="560" height="66" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <text x="980" y="290" fill="#0F172A" font-size="14" font-weight="800">MONITORING &amp; OBSERVABILITY</text>
+  <text x="980" y="312" fill="#475569" font-size="11.8" font-weight="600">Metrics, traces, OTel GenAI logs, error budgets &amp; live eval drift</text>
+  <rect x="1386" y="275" width="118" height="22" rx="11" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1445" y="290" text-anchor="middle" fill="#92400E" font-size="9.5" font-weight="800">HUMAN + AUTO</text>
+
+  <circle cx="960" cy="262" r="16" fill="#B45309" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="960" y="267" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">7</text>
+
+  <!-- Arrow 6 -> 7 (Monitoring) & Outer Arrow 6 -> Users -->
+  <line x1="1240" y1="364" x2="1240" y2="334" stroke="#1E293B" stroke-width="2.4" marker-end="url(#arrDark)"/>
+  <path d="M 1520 402 L 1546 402 L 1546 216 L 1528 216" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <!-- STEP 6: PRODUCTION -->
+  <rect x="960" y="364" width="560" height="76" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.2"/>
+  <text x="984" y="395" fill="#115E59" font-size="15" font-weight="800">PRODUCTION DEPLOYMENT</text>
+  <text x="984" y="420" fill="#475569" font-size="12" font-weight="600">Automated GitOps promotion (Argo CD / Flux), canary &amp; rollback</text>
+  <rect x="1382" y="378" width="122" height="22" rx="11" fill="#0F766E"/>
+  <text x="1443" y="393" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">100% AUTOMATIC</text>
+  <circle cx="960" cy="364" r="16" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="960" y="369" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">6</text>
+
+  <!-- Arrow 5 -> 6 -->
+  <line x1="1240" y1="472" x2="1240" y2="446" stroke="#1E293B" stroke-width="2.6" marker-end="url(#arrDark)"/>
+
+  <!-- STEP 5: ICONIC RED BOTTLENECK FUNNEL -->
+  <polygon points="1132,474 1348,474 1348,554 1520,642 960,642 1132,554" fill="url(#funnelRed)" stroke="#7F1D1D" stroke-width="2.2"/>
+  <text x="1240" y="502" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">ONE HUMAN</text>
+  <text x="1240" y="521" text-anchor="middle" fill="#FEE2E2" font-size="11.5" font-weight="700">tests &amp; reviews change</text>
+  <rect x="1186" y="529" width="108" height="20" rx="10" fill="#450A0A" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="1240" y="543" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">100% HUMAN GATE</text>
+
+  <!-- Queued PR/Change Squares Piling Up Inside Funnel Cone -->
+  <g fill="#FFFFFF" fill-opacity="0.94" stroke="#7F1D1D" stroke-width="1.1">
+    <!-- Top tighter row (4) -->
+    <rect x="1186" y="560" width="22" height="22" rx="3"/>
+    <rect x="1214" y="560" width="22" height="22" rx="3"/>
+    <rect x="1242" y="560" width="22" height="22" rx="3"/>
+    <rect x="1270" y="560" width="22" height="22" rx="3"/>
+    <!-- Middle row (7) -->
+    <rect x="1116" y="586" width="22" height="22" rx="3"/>
+    <rect x="1146" y="586" width="22" height="22" rx="3"/>
+    <rect x="1178" y="586" width="22" height="22" rx="3"/>
+    <rect x="1210" y="586" width="22" height="22" rx="3"/>
+    <rect x="1242" y="586" width="22" height="22" rx="3"/>
+    <rect x="1274" y="586" width="22" height="22" rx="3"/>
+    <rect x="1306" y="586" width="22" height="22" rx="3"/>
+    <rect x="1338" y="586" width="22" height="22" rx="3"/>
+    <!-- Bottom wider row (11) -->
+    <rect x="1032" y="613" width="22" height="22" rx="3"/>
+    <rect x="1064" y="613" width="22" height="22" rx="3"/>
+    <rect x="1096" y="613" width="22" height="22" rx="3"/>
+    <rect x="1128" y="613" width="22" height="22" rx="3"/>
+    <rect x="1160" y="613" width="22" height="22" rx="3"/>
+    <rect x="1192" y="613" width="22" height="22" rx="3"/>
+    <rect x="1224" y="613" width="22" height="22" rx="3"/>
+    <rect x="1256" y="613" width="22" height="22" rx="3"/>
+    <rect x="1288" y="613" width="22" height="22" rx="3"/>
+    <rect x="1320" y="613" width="22" height="22" rx="3"/>
+    <rect x="1352" y="613" width="22" height="22" rx="3"/>
+    <rect x="1384" y="613" width="22" height="22" rx="3"/>
+    <rect x="1416" y="613" width="22" height="22" rx="3"/>
+  </g>
+
+  <!-- Bottleneck Explanatory Callout Box to the Left of Funnel Neck -->
+  <rect x="646" y="486" width="376" height="128" rx="12" fill="#FFF1F2" stroke="#BE123C" stroke-width="2"/>
+  <text x="668" y="514" fill="#9F1239" font-size="14.5" font-weight="800">THE CURRENT BOTTLENECK</text>
+  <text x="668" y="535" fill="#BE123C" font-size="12" font-weight="700">How fast can humans review &amp; verify?</text>
+  <text x="668" y="558" fill="#334155" font-size="11.2">• AI agents generate changes 24/7 at light speed</text>
+  <text x="668" y="576" fill="#334155" font-size="11.2">• Reviewers still have only 24h/day attention</text>
+  <text x="668" y="594" fill="#881337" font-size="11.2" font-weight="700">• Solution: Modern verification, evals &amp; WIP caps</text>
+
+  <circle cx="1132" cy="474" r="16" fill="#BE123C" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="1132" y="479" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">5</text>
+
+  <!-- STEP 4: PULL REQUEST -->
+  <rect x="960" y="642" width="560" height="176" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.2"/>
+  <rect x="978" y="652" width="524" height="32" rx="8" fill="#F5F3FF"/>
+  <text x="994" y="673" fill="#4C1D95" font-size="14.5" font-weight="800">PULL REQUEST</text>
+  <rect x="1370" y="657" width="124" height="22" rx="11" fill="#6D28D9"/>
+  <text x="1432" y="672" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">AUTO + AI AGENTS</text>
+
+  <rect x="984" y="692" width="512" height="52" rx="8" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="1240" y="714" text-anchor="middle" fill="#1E293B" font-size="12.4" font-weight="800">Deterministic CI/CD Checks, Unit Tests, Static Analysis &amp; Security</text>
+  <text x="1240" y="733" text-anchor="middle" fill="#475569" font-size="11.2">Supply-chain scanning (Trivy / Checkov / Semgrep) + strict build gates</text>
+
+  <rect x="984" y="752" width="512" height="52" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="1240" y="774" text-anchor="middle" fill="#4C1D95" font-size="12.4" font-weight="800">Reviewer AI Agents: Code Review, Architecture &amp; Regression Evals</text>
+  <text x="1240" y="793" text-anchor="middle" fill="#5B21B6" font-size="11.2">Promptfoo / DeepEval / Ragas rubrics + automated regression detection</text>
+
+  <circle cx="960" cy="642" r="16" fill="#6D28D9" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="960" y="647" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">4</text>
+
+  <!-- ================= CENTER FEEDBACK LOOP (STEP 8) ================= -->
+  <rect x="748" y="196" width="184" height="44" rx="8" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.5"/>
+  <text x="840" y="215" text-anchor="middle" fill="#9F1239" font-size="11.5" font-weight="800">Complaints &amp;</text>
+  <text x="840" y="231" text-anchor="middle" fill="#BE123C" font-size="11.2" font-weight="600">Feature Requests</text>
+
+  <rect x="748" y="274" width="184" height="44" rx="8" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.5"/>
+  <text x="840" y="293" text-anchor="middle" fill="#9F1239" font-size="11.5" font-weight="800">Incidents, Bugs</text>
+  <text x="840" y="309" text-anchor="middle" fill="#BE123C" font-size="11.2" font-weight="600">&amp; Eval Drift</text>
+
+  <!-- Dashed Feedback Arrows from Step 7 -> Step 8 -> Step 2 -->
+  <path d="M 960 218 L 936 218" fill="none" stroke="#BE123C" stroke-width="2"/>
+  <path d="M 960 296 L 936 296" fill="none" stroke="#BE123C" stroke-width="2"/>
+  <path d="M 748 218 L 690 218 L 690 426 L 614 426" fill="none" stroke="#BE123C" stroke-width="2.3" stroke-dasharray="6 4" marker-end="url(#arrRedSF)"/>
+  <path d="M 748 296 L 714 296 L 714 456 L 614 456" fill="none" stroke="#BE123C" stroke-width="2.3" stroke-dasharray="6 4" marker-end="url(#arrRedSF)"/>
+
+  <rect x="646" y="352" width="108" height="24" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="700" y="368" text-anchor="middle" fill="#92400E" font-size="9.5" font-weight="800">HUMAN + AUTO</text>
+
+  <circle cx="700" cy="326" r="16" fill="#BE123C" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="700" y="331" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">8</text>
+
+  <!-- ================= BOTTOM 3 ARCHITECTURAL GUARDRAIL CARDS ================= -->
+  <!-- Card A -->
+  <rect x="36" y="850" width="494" height="166" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="36" y="850" width="494" height="32" rx="12" fill="#FFFBEB"/>
+  <text x="54" y="871" fill="#92400E" font-size="12.5" font-weight="800">1. CHATTING WITH AI ≠ SOFTWARE FACTORY</text>
+  <text x="54" y="902" fill="#0F172A" font-size="11.6" font-weight="700">If every step waits for your prompt, YOU are the factory.</text>
+  <text x="54" y="924" fill="#334155" font-size="11.3">• True factories turn Intent + Queue into autonomous build,</text>
+  <text x="54" y="942" fill="#334155" font-size="11.3">  test, and PR loops with non-technical teams shipping apps.</text>
+  <text x="54" y="964" fill="#334155" font-size="11.3">• Proven outside Big Tech: 233 Academy built CRM, CMS,</text>
+  <text x="54" y="982" fill="#334155" font-size="11.3">  and BI/OKR dashboards in months via agentic workflows.</text>
+  <text x="54" y="1004" fill="#B45309" font-size="10.8" font-weight="700">Shift: From "typing code or prompting every edit" → "operating flows"</text>
+
+  <!-- Card B -->
+  <rect x="553" y="850" width="494" height="166" rx="12" fill="#FFFFFF" stroke="#BE123C" stroke-width="1.6"/>
+  <rect x="553" y="850" width="494" height="32" rx="12" fill="#FFF1F2"/>
+  <text x="571" y="871" fill="#9F1239" font-size="12.5" font-weight="800">2. LIGHT vs. DARK FACTORIES (OSMANI &amp; HORTHY)</text>
+  <text x="571" y="902" fill="#0F172A" font-size="11.6" font-weight="700">Humans move position — they do NOT disappear.</text>
+  <text x="571" y="924" fill="#334155" font-size="11.3">• Addy Osmani: "Dark" lights-off factories build comprehension</text>
+  <text x="571" y="942" fill="#334155" font-size="11.3">  debt; engineers must own the Outer Loop &amp; verification.</text>
+  <text x="571" y="964" fill="#334155" font-size="11.3">• Dex Horthy (AIEWF 2026): "Harness Engineering Is Not Enough"</text>
+  <text x="571" y="982" fill="#334155" font-size="11.3">  — unattended agents rot architecture despite passing local tests.</text>
+  <text x="571" y="1004" fill="#BE123C" font-size="10.8" font-weight="700">Anchor: Human-in-the-loop architecture design + Step 5 gates</text>
+
+  <!-- Card C -->
+  <rect x="1070" y="850" width="494" height="166" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+  <rect x="1070" y="850" width="494" height="32" rx="12" fill="#F0FDFA"/>
+  <text x="1088" y="871" fill="#115E59" font-size="12.5" font-weight="800">3. GOLDEN AGE OF VERIFICATION &amp; DISCOVERY</text>
+  <text x="1088" y="902" fill="#0F172A" font-size="11.6" font-weight="700">Building the factory gets easy; validating &amp; choosing WHAT is hard.</text>
+  <text x="1088" y="924" fill="#334155" font-size="11.3">• Old-school manual QA dies; modern automated Evals, golden</text>
+  <text x="1088" y="942" fill="#334155" font-size="11.3">  datasets, and policy-as-code become the premier frontier.</text>
+  <text x="1088" y="964" fill="#334155" font-size="11.3">• Without continuous Discovery (Cutler / NN/g), AI factories</text>
+  <text x="1088" y="982" fill="#334155" font-size="11.3">  simply resurrect Scrum's "Feature Factory" at light speed.</text>
+  <text x="1088" y="1004" fill="#0F766E" font-size="10.8" font-weight="700">Outcome: Disciplined Discovery (1) + Eval Gates (4–5) = Real Value</text>
+
+  <!-- Footer -->
+  <text x="42" y="1044" fill="#64748B" font-size="11" font-weight="600">nubenetes.com/project-management-methodology/ · Adapted from Javier Garzás (233 Academy), Addy Osmani, Dex Horthy (AIEWF 2026) &amp; Gergely Orosz (Pragmatic Engineer)</text>
+  <text x="1558" y="1044" text-anchor="end" fill="#475569" font-size="11" font-weight="700">Apache-2.0 · Zero-Overlap Vector Blueprint</text>
+</svg>
