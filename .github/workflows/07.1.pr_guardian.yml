@@ -42,6 +42,7 @@ concurrency:
 jobs:
   agentic-presubmit:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     if: |
       github.event_name == 'workflow_dispatch' ||
       github.event_name == 'schedule' ||
@@ -85,7 +86,7 @@ jobs:
 
       - name: Checkout Trusted Master Code Only
         if: steps.queue_check.outputs.has_actionable == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: ${{ github.repository }}
           ref: master
@@ -93,7 +94,7 @@ jobs:
 
       - name: Python Environment
         if: steps.queue_check.outputs.has_actionable == 'true'
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -101,7 +102,6 @@ jobs:
       - name: Install Dependencies
         if: steps.queue_check.outputs.has_actionable == 'true'
         run: |
-          python -m pip install --upgrade pip
           pip install --no-cache-dir pydantic PyGithub httpx fake-useragent pytz python-dotenv pyyaml tenacity beautifulsoup4
 
       - name: Run 4-Gate Safe PR Gatekeeper
@@ -136,6 +136,7 @@ jobs:
     needs: agentic-presubmit
     if: needs.agentic-presubmit.outputs.merged_any == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Dispatch Downstream V2 Sync or Pages Deploy
         env:

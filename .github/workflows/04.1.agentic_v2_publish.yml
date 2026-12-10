@@ -33,6 +33,10 @@ permissions:
 jobs:
   precheck:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: v2-publish-precheck-${{ github.ref }}
+      cancel-in-progress: false
     if: |
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'push' &&
@@ -88,26 +92,27 @@ jobs:
   publish-v2:
     needs: precheck
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: needs.precheck.outputs.should_run == 'true'
     concurrency:
       group: v2-publish-master
       cancel-in-progress: false
     steps:
       - name: Repository Synchronization
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: master
           fetch-depth: 0
 
       - name: Python 3.11 Environment Provisioning
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Restore Incremental Inventory Cache
         if: ${{ github.event.inputs.restore_cache == 'true' }}
-        uses: actions/cache/restore@v6
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: data/inventory.yaml
           key: inventory-v2-${{ github.run_id }}-${{ github.run_attempt }}
@@ -249,7 +254,7 @@ jobs:
 
       - name: Upload Architecture and Decision Logs
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: v2-agentic-logs
           path: |
@@ -260,7 +265,7 @@ jobs:
 
       - name: Persist Incremental Inventory to Cache
         if: always()
-        uses: actions/cache/save@v6
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: data/inventory.yaml
           key: inventory-v2-${{ github.run_id }}-${{ github.run_attempt }}

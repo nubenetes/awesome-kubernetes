@@ -104,7 +104,7 @@ awesome-kubernetes/
 ├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides
 │   ├── 📄 index.md                      # V2 Home Portal with search, category cards, and learning pathways
 │   ├── 📄 microservices.md              # Dedicated microservice architecture & patterns guide
-│   ├── 📄 videos.md                     # Curated Cloud Native video hub with O'Reilly learning paths
+│   ├── 📁 videos/                       # Curated Cloud Native video hub (nubenetes.com/videos/)
 │   └── 📄 *.md                          # Specialized V2 technical guides (Kubernetes, SRE, GitOps, AI/LLMs)
 │
 ├── 📁 docs/                             # 📚 V1 EXHAUSTIVE ARCHIVE: 162 specialized category files (>18,600 links)
@@ -151,14 +151,14 @@ awesome-kubernetes/
 | :--- | :--- | :--- | :--- |
 | **Comprehensive Research & Deep Dives** | **V1: Exhaustive Archive** | [`docs/`](docs/) | 18,600+ links across 162 specialized categories, historical lineage, niche tools |
 | **Production Decisions & Rapid Curation** | **V2: Agentic Elite Portal** | [`v2-docs/`](v2-docs/) | AI-scored (Impact ≥ 3.5), deduplicated, maturity badges, zero abandonware |
-| **Video Learning & Guided Visual Tours** | **V2 Video Hub** | [`v2-docs/videos.md`](v2-docs/videos.md) | O'Reilly-style learning paths, yt-dlp enriched transcripts, categorized playlists |
+| **Video Learning & Guided Visual Tours** | **V2 Video Hub** | [`v2-docs/videos/index.md`](v2-docs/videos/index.md) | O'Reilly-style learning paths, yt-dlp enriched transcripts, categorized playlists |
 | **Automated Knowledge Pipeline** | **Agentic Source Code** | [`src/`](src/) | Python 3.11+ agentic engine leveraging Google Gemini and Model Context Protocol (MCP) |
 
 ---
 <a id="ai-video-shorts"></a>
 ## AI-Generated Technical Video Shorts (YouTube Series)
 
-This repository is accompanied by an educational video series synthesized with **Gemini NotebookLM** based directly on the architectural patterns, agentic curation engine, and cloud-native insights from this project. All technical shorts are freely accessible on YouTube on the [**@nubenetes**](https://youtube.com/@nubenetes) channel.
+This repository is accompanied by an educational video series synthesized with **Gemini NotebookLM** based directly on the architectural patterns, agentic curation engine, and cloud-native insights from this project. All technical shorts are freely accessible on YouTube on the [**@nubenetes**](https://youtube.com/@nubenetes) channel and indexed in the [Nubenetes Video Hub (`nubenetes.com/videos/`)](https://nubenetes.com/videos/).
 
 > [!NOTE]
 > **Multilingual Learning Experience**:  

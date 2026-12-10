@@ -888,6 +888,53 @@ class TestPipelineInvariants(unittest.TestCase):
             updated,
         )
 
+    def test_all_workflows_hardened_permissions_concurrency_timeout_and_sha_pins(self):
+        import glob
+
+        sha_re = re.compile(r"^[0-9a-fA-F]{40}$")
+        wf_dir = os.path.join(REPO_ROOT, ".github/workflows")
+        wf_files = sorted(glob.glob(os.path.join(wf_dir, "*.yml")))
+        self.assertGreaterEqual(len(wf_files), 17)
+
+        for wf_path in wf_files:
+            wf_name = os.path.basename(wf_path)
+            with open(wf_path, "r", encoding="utf-8") as f:
+                raw = f.read()
+            data = yaml.safe_load(raw)
+            self.assertIsInstance(data, dict, f"{wf_name} is not a valid YAML mapping")
+
+            jobs = data.get("jobs", {})
+            self.assertTrue(jobs, f"{wf_name} defines no jobs")
+
+            has_top_perms = "permissions" in data
+            has_top_conc = "concurrency" in data
+
+            for job_id, job in jobs.items():
+                self.assertTrue(
+                    has_top_perms or "permissions" in job,
+                    f"{wf_name} job '{job_id}' missing explicit permissions",
+                )
+                self.assertTrue(
+                    has_top_conc or "concurrency" in job,
+                    f"{wf_name} job '{job_id}' missing explicit concurrency",
+                )
+                self.assertIn(
+                    "timeout-minutes",
+                    job,
+                    f"{wf_name} job '{job_id}' missing timeout-minutes",
+                )
+                for step in job.get("steps", []):
+                    uses = step.get("uses")
+                    if not uses or uses.startswith("./") or uses.startswith("docker://"):
+                        continue
+                    self.assertIn("@", uses, f"{wf_name} uses unpinned action: {uses}")
+                    _, ref = uses.rsplit("@", 1)
+                    self.assertRegex(
+                        ref,
+                        sha_re,
+                        f"{wf_name} action '{uses}' must be pinned to a 40-char commit SHA",
+                    )
+
 
 if __name__ == "__main__":
     unittest.main()
