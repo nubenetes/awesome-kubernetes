@@ -1442,6 +1442,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Kubernetes Security in 9 Layers: Defense-in-Depth Architecture
+
+!!! info "Kubernetes Security Is Not One Tool — Layer Preventive, Detective and Remediation Controls"
+    Operating production **[Kubernetes](https://kubernetes.io/docs/home/)** proves no single control is enough. Chain **9 defense-in-depth layers**: **[Trivy](https://trivy.dev/docs/latest/)** scanning in **[Harbor](https://goharbor.io/docs/)**, **[Sigstore Cosign](https://docs.sigstore.dev/)** immutable digest signing, **[Kyverno](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** / **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** admission, least-privilege **[RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)**, `default-deny` **[Cilium](https://docs.cilium.io/en/stable/security/policy/)** policies, **[Istio `STRICT` mTLS](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/)**, dynamic **[Vault](https://developer.hashicorp.com/vault/docs/auth/kubernetes)** / **[ESO](https://external-secrets.io/latest/)** credentials, **[Falco](https://falco.org/docs/)** / **[Tetragon](https://tetragon.io/docs/)** eBPF syscall detection, and **[`kube-bench`](https://github.com/aquasecurity/kube-bench)** + **[Ansible](https://docs.ansible.com/)** CIS hardening. Expand below or read the full baseline and phased roadmap in [Kubernetes Security](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">9 Layers · Trivy &amp; Cosign · Kyverno / OPA · RBAC · Cilium · Istio mTLS · Vault · Falco · CIS kube-bench</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🛡️ Expand Kubernetes Security in 9 Layers Blueprint &amp; Phased Baseline Roadmap</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page 9-layer Kubernetes Security diagram" }
+
+</div>
+
+1. **Layers 1–3: Supply Chain and Admission Gates ([Trivy](https://trivy.dev/docs/latest/), [Cosign](https://docs.sigstore.dev/), [Kyverno](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/), [Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/), [CEL](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/))**
+    - Block critical CVEs in CI, sign images, verify at admission, pin immutable `@sha256` digests, and enforce **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** (`non-root`, resource bounds) before `etcd` persistence.
+2. **Layers 4–6: Identity, CNI Microsegmentation and mTLS ([RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/), [Cilium](https://docs.cilium.io/en/stable/security/policy/), [Istio `STRICT`](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/))**
+    - Audit permissions via `kubectl auth can-i --list -n <ns>`, apply `default-deny` ingress/egress NetworkPolicies (preserving DNS), and reject plaintext traffic with Istio `PeerAuthentication: STRICT`.
+3. **Layers 7–9: Dynamic Secrets, Runtime eBPF and Host CIS ([Vault](https://developer.hashicorp.com/vault/docs/auth/kubernetes), [ESO](https://external-secrets.io/latest/), [Falco](https://falco.org/docs/), [`kube-bench`](https://github.com/aquasecurity/kube-bench), [Ansible](https://docs.ansible.com/))**
+    - Replace static Git/container secrets with short-lived leases, monitor container syscalls via **[Falco](https://falco.org/docs/)** + **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** (or **[Tetragon](https://tetragon.io/docs/)**), and close **[CIS Benchmark](https://www.cisecurity.org/benchmark/kubernetes)** gaps with validated Ansible playbooks.
+4. **Where to Start (Phase 1 Baseline → Phase 2 Depth)**
+    - Begin Day-1 with **Image Scanning + Least-Privilege RBAC + Default-Deny NetPol + Non-Root Workloads**, then layer **Cosign digests, Vault leases, Istio mTLS, Falco alerts, and CIS hardening**.
+
+👉 [**Explore the full 9-layer reference table, CLI commands &amp; phased roadmap in Kubernetes Security →**](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"

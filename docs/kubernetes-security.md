@@ -38,6 +38,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes covering Trivy, Cosign, Kyverno, RBAC, Cilium, Istio mTLS, Vault, Falco and CIS kube-bench](images/nubenetes_kubernetes_security_9_layers.svg)](images/nubenetes_kubernetes_security_9_layers.svg)
+
+</center>
+
+> **Kubernetes Security in 9 Layers (Defense-in-Depth Blueprint)**: Production infrastructure demands layered preventive, detective, and remediation controls rather than any single tool — uniting **[Trivy](https://trivy.dev/docs/latest/)** + **[Harbor](https://goharbor.io/docs/)** image scanning, **[Sigstore Cosign](https://docs.sigstore.dev/)** immutable `@sha256` signing, **[Kyverno](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** / **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** / **[Kubernetes CEL `ValidatingAdmissionPolicy`](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** admission gates, least-privilege **[RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)** (`kubectl auth can-i --list -n <ns>`), `default-deny` **[Cilium](https://docs.cilium.io/en/stable/security/policy/)** **[NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)**, **[Istio `PeerAuthentication: STRICT` mTLS](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/)**, dynamic **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs/auth/kubernetes)** / **[ESO](https://external-secrets.io/latest/)** credentials, **[Falco](https://falco.org/docs/)** + **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** / **[Tetragon](https://tetragon.io/docs/)** eBPF runtime detection, and **[`kube-bench`](https://github.com/aquasecurity/kube-bench)** + **[OpenSCAP](https://www.open-scap.org/)** + **[Ansible](https://docs.ansible.com/)** **[CIS](https://www.cisecurity.org/benchmark/kubernetes)** node hardening. Start with scanning, RBAC, `default-deny` networking, and **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** (`Phase 1`), then layer signing, Vault, mTLS, runtime, and CIS remediation (`Phase 2`) in the [V2 Kubernetes Security Blueprint](/kubernetes-security/#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
+
 - [cilium.io](https://cilium.io)
     - [github Kyverno - Kubernetes Native Policy Management](https://github.com/nirmata/kyverno)
     - [nirmata.com: Auto-labeling Kubernetes resources with Kyverno](https://nirmata.com/2020/10/30/auto-labeling-kubernetes-resources-with-kyverno)

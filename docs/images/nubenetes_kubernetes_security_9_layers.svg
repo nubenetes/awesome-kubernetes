@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrK8sSec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <marker id="arrSec" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrSecRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrSecGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 98 L 16 98 Z" fill="url(#hdrK8sSec)"/>
+  <text x="40" y="41" fill="#99F6E4" font-size="11.8" font-weight="700" letter-spacing="1.8">NUBENETES HARDENED INFRASTRUCTURE &amp; ZERO-TRUST KUBERNETES BLUEPRINT</text>
+  <text x="40" y="75" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="-0.4">Kubernetes Security in 9 Layers: Defense-in-Depth Architecture</text>
+  <rect x="1084" y="34" width="476" height="42" rx="21" fill="#0F172A" fill-opacity="0.58" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1322" y="60" text-anchor="middle" fill="#CCFBF1" font-size="10.8" font-weight="700" letter-spacing="0.7">SUPPLY CHAIN · ADMISSION · RBAC · CNI · mTLS · VAULT · RUNTIME · CIS</text>
+
+  <!-- ==================== ROW 1 (y=112..376) ==================== -->
+
+  <!-- CARD 1: IMAGE SCANNING (Amber) -->
+  <rect x="36" y="112" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 36 124 Q 36 112 48 112 L 518 112 Q 530 112 530 124 L 530 146 L 36 146 Z" fill="#D97706"/>
+  <text x="54" y="135" fill="#FFFFFF" font-size="15" font-weight="800">1. Image Scanning (Trivy + Harbor)</text>
+  <circle cx="508" cy="129" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="508" y="133" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">1</text>
+
+  <!-- Card 1 Flow -->
+  <rect x="58" y="160" width="120" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="118" y="178" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Code</text>
+  <text x="118" y="193" text-anchor="middle" fill="#64748B" font-size="10.5">git push</text>
+
+  <line x1="178" y1="180" x2="214" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="220" y="160" width="122" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="281" y="178" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">OCI Build</text>
+  <text x="281" y="193" text-anchor="middle" fill="#64748B" font-size="10.5">docker / buildkit</text>
+
+  <line x1="342" y1="180" x2="378" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="384" y="160" width="124" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="446" y="178" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Trivy Scan</text>
+  <text x="446" y="193" text-anchor="middle" fill="#2563EB" font-size="10.5">CVE + OS + SBOM</text>
+
+  <path d="M 418 200 L 418 220 L 160 220 L 160 238" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrSecRed)"/>
+  <path d="M 464 200 L 464 220 L 398 220 L 398 238" fill="none" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+
+  <rect x="64" y="242" width="192" height="46" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4"/>
+  <text x="160" y="262" text-anchor="middle" fill="#BE123C" font-size="12" font-weight="800">✕ Fail CI Pipeline</text>
+  <text x="160" y="278" text-anchor="middle" fill="#9F1239" font-size="10.5">CRITICAL / KEV CVE found</text>
+
+  <rect x="292" y="242" width="212" height="46" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="398" y="262" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">✓ Push to Harbor</text>
+  <text x="398" y="278" text-anchor="middle" fill="#166534" font-size="10.5">0 CRITICAL · Clean SBOM</text>
+
+  <rect x="54" y="302" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="283" y="318" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">trivy image --severity CRITICAL --exit-code 1 app:tag</text>
+
+  <rect x="54" y="334" width="458" height="30" rx="7" fill="#FFFBEB"/>
+  <text x="283" y="353" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="600">Block vulnerable builds in CI (clean scan narrows risk, never guarantees 0-day safety)</text>
+
+  <!-- CARD 2: IMAGE SIGNING (Blue) -->
+  <rect x="553" y="112" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.6"/>
+  <path d="M 553 124 Q 553 112 565 112 L 1035 112 Q 1047 112 1047 124 L 1047 146 L 553 146 Z" fill="#2563EB"/>
+  <text x="571" y="135" fill="#FFFFFF" font-size="15" font-weight="800">2. Image Signing (Cosign + Verify)</text>
+  <circle cx="1025" cy="129" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1025" y="133" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">2</text>
+
+  <!-- Card 2 Flow -->
+  <rect x="575" y="160" width="114" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="632" y="178" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">CI Job</text>
+  <text x="632" y="193" text-anchor="middle" fill="#64748B" font-size="10.5">OIDC / KMS</text>
+
+  <line x1="689" y1="180" x2="725" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="731" y="160" width="130" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="796" y="178" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Cosign Sign</text>
+  <text x="796" y="193" text-anchor="middle" fill="#2563EB" font-size="10.5">keyless / private key</text>
+
+  <line x1="861" y1="180" x2="897" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="903" y="160" width="122" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="964" y="178" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Registry</text>
+  <text x="964" y="193" text-anchor="middle" fill="#64748B" font-size="10.5">img + sig + att</text>
+
+  <path d="M 964 200 L 964 242" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrSec)"/>
+
+  <rect x="850" y="246" width="176" height="42" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="938" y="264" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Kyverno verifyImages</text>
+  <text x="938" y="279" text-anchor="middle" fill="#2563EB" font-size="10.5">check sig &amp; mutate digest</text>
+
+  <path d="M 850 258 L 784 234" fill="none" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+  <path d="M 850 274 L 784 274" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrSecRed)"/>
+
+  <rect x="575" y="213" width="204" height="36" rx="7" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="677" y="230" text-anchor="middle" fill="#15803D" font-size="11.5" font-weight="800">✓ Admitted by Digest</text>
+  <text x="677" y="243" text-anchor="middle" fill="#166534" font-size="10">Verified cryptographic provenance</text>
+
+  <rect x="575" y="255" width="204" height="36" rx="7" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4"/>
+  <text x="677" y="272" text-anchor="middle" fill="#BE123C" font-size="11.5" font-weight="800">✕ Rejected Unsigned</text>
+  <text x="677" y="285" text-anchor="middle" fill="#9F1239" font-size="10">Untrusted key / tampered tag</text>
+
+  <rect x="571" y="302" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="800" y="318" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">image: registry.corp/app@sha256:9f2c... (immutable)</text>
+
+  <rect x="571" y="334" width="458" height="30" rx="7" fill="#EFF6FF"/>
+  <text x="800" y="353" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="600">Sign in CI, verify at admission, and pin immutable SHA-256 digests</text>
+
+  <!-- CARD 3: ADMISSION CONTROL (Amber) -->
+  <rect x="1070" y="112" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 1070 124 Q 1070 112 1082 112 L 1552 112 Q 1564 112 1564 124 L 1564 146 L 1070 146 Z" fill="#D97706"/>
+  <text x="1088" y="135" fill="#FFFFFF" font-size="15" font-weight="800">3. Admission Control (Kyverno / OPA / CEL)</text>
+  <circle cx="1542" cy="129" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1542" y="133" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">3</text>
+
+  <!-- Card 3 Flow -->
+  <rect x="1092" y="158" width="114" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="1149" y="175" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">kubectl apply</text>
+  <text x="1149" y="189" text-anchor="middle" fill="#64748B" font-size="10">GitOps / CLI</text>
+
+  <line x1="1206" y1="177" x2="1244" y2="177" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="1250" y="158" width="118" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="1309" y="181" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">API Server</text>
+
+  <line x1="1368" y1="177" x2="1406" y2="177" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="1412" y="158" width="132" height="38" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="1478" y="175" text-anchor="middle" fill="#92400E" font-size="11.8" font-weight="800">Kyverno / OPA</text>
+  <text x="1478" y="189" text-anchor="middle" fill="#B45309" font-size="10">+ Native K8s CEL</text>
+
+  <!-- Policy guard pills -->
+  <rect x="1096" y="206" width="136" height="24" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1164" y="222" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="700">runAsNonRoot: true</text>
+
+  <rect x="1244" y="206" width="136" height="24" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1312" y="222" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="700">requests + limits</text>
+
+  <rect x="1392" y="206" width="146" height="24" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1465" y="222" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="700">no :latest / digest pin</text>
+
+  <path d="M 1444 230 L 1200 242" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrSecRed)"/>
+  <path d="M 1482 230 L 1430 242" fill="none" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+
+  <rect x="1094" y="246" width="204" height="44" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4"/>
+  <text x="1196" y="265" text-anchor="middle" fill="#BE123C" font-size="12" font-weight="800">✕ Denied Before etcd</text>
+  <text x="1196" y="280" text-anchor="middle" fill="#9F1239" font-size="10.5">Policy violation blocked live</text>
+
+  <rect x="1322" y="246" width="220" height="44" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="1432" y="265" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">✓ Admitted to etcd</text>
+  <text x="1432" y="280" text-anchor="middle" fill="#166534" font-size="10.5">Matches Pod Security Restricted</text>
+
+  <rect x="1088" y="302" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="1317" y="318" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">validationFailureAction: Enforce</text>
+
+  <rect x="1088" y="334" width="458" height="30" rx="7" fill="#FFFBEB"/>
+  <text x="1317" y="353" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="600">Policy-as-code rejects risky workloads before state hits etcd</text>
+
+  <!-- ==================== ROW 2 (y=392..656) ==================== -->
+
+  <!-- CARD 4: RBAC LEAST PRIVILEGE (Blue) -->
+  <rect x="36" y="392" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.6"/>
+  <path d="M 36 404 Q 36 392 48 392 L 518 392 Q 530 392 530 404 L 530 426 L 36 426 Z" fill="#2563EB"/>
+  <text x="54" y="415" fill="#FFFFFF" font-size="15" font-weight="800">4. RBAC — Least Privilege</text>
+  <circle cx="508" cy="409" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="508" y="413" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">4</text>
+
+  <!-- Card 4 Flow -->
+  <rect x="56" y="440" width="124" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="118" y="461" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Human User</text>
+
+  <rect x="56" y="484" width="124" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="118" y="505" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">OIDC Group</text>
+
+  <rect x="56" y="528" width="124" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="118" y="549" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">ServiceAccount</text>
+
+  <line x1="180" y1="457" x2="216" y2="492" stroke="#475569" stroke-width="1.5" marker-end="url(#arrSec)"/>
+  <line x1="180" y1="501" x2="216" y2="501" stroke="#475569" stroke-width="1.5" marker-end="url(#arrSec)"/>
+  <line x1="180" y1="545" x2="216" y2="510" stroke="#475569" stroke-width="1.5" marker-end="url(#arrSec)"/>
+
+  <rect x="222" y="476" width="124" height="50" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="284" y="497" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">RoleBinding</text>
+  <text x="284" y="514" text-anchor="middle" fill="#2563EB" font-size="10.5">namespace-scoped</text>
+
+  <line x1="346" y1="490" x2="378" y2="466" stroke="#475569" stroke-width="1.5" marker-end="url(#arrSec)"/>
+  <line x1="346" y1="502" x2="378" y2="504" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arrSecGrn)"/>
+  <line x1="346" y1="514" x2="378" y2="544" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrSecRed)"/>
+
+  <rect x="384" y="440" width="126" height="40" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="447" y="458" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Role</text>
+  <text x="447" y="473" text-anchor="middle" fill="#64748B" font-size="10">least privilege</text>
+
+  <rect x="384" y="488" width="126" height="32" rx="7" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.3"/>
+  <text x="447" y="508" text-anchor="middle" fill="#15803D" font-size="11.2" font-weight="700">✓ configmaps: get</text>
+
+  <rect x="384" y="528" width="126" height="32" rx="7" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.3"/>
+  <text x="447" y="548" text-anchor="middle" fill="#BE123C" font-size="11.2" font-weight="700">✕ secrets: none</text>
+
+  <rect x="54" y="582" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="283" y="598" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">kubectl auth can-i --list -n &lt;namespace&gt;</text>
+
+  <rect x="54" y="614" width="458" height="30" rx="7" fill="#EFF6FF"/>
+  <text x="283" y="633" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="600">Grant only needed verbs; pods reading ConfigMaps must not read Secrets</text>
+
+  <!-- CARD 5: NETWORK POLICIES (Amber) -->
+  <rect x="553" y="392" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 553 404 Q 553 392 565 392 L 1035 392 Q 1047 392 1047 404 L 1047 426 L 553 426 Z" fill="#D97706"/>
+  <text x="571" y="415" fill="#FFFFFF" font-size="15" font-weight="800">5. Network Policies (Cilium eBPF CNI)</text>
+  <circle cx="1025" cy="409" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1025" y="413" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">5</text>
+
+  <!-- Card 5 Flow -->
+  <rect x="574" y="438" width="452" height="134" rx="10" fill="#FFFBEB" fill-opacity="0.7" stroke="#D97706" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+  <rect x="594" y="452" width="126" height="40" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="657" y="470" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">Frontend Pod</text>
+  <text x="657" y="485" text-anchor="middle" fill="#166534" font-size="10">app: web</text>
+
+  <line x1="720" y1="472" x2="862" y2="472" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+  <text x="791" y="464" text-anchor="middle" fill="#15803D" font-size="10.5" font-weight="700">allow :8080</text>
+
+  <rect x="868" y="452" width="134" height="40" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="935" y="470" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">Backend Pod</text>
+  <text x="935" y="485" text-anchor="middle" fill="#166534" font-size="10">app: api (+ DNS :53)</text>
+
+  <rect x="594" y="514" width="126" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="657" y="532" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Other NS Pod</text>
+  <text x="657" y="547" text-anchor="middle" fill="#64748B" font-size="10">lateral attempt</text>
+
+  <line x1="720" y1="534" x2="804" y2="534" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrSecRed)"/>
+  <circle cx="820" cy="534" r="10" fill="#DC2626"/>
+  <text x="820" y="538" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">✕</text>
+
+  <line x1="935" y1="492" x2="935" y2="510" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+  <text x="965" y="505" fill="#15803D" font-size="10" font-weight="700">:5432</text>
+
+  <rect x="868" y="514" width="134" height="40" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="935" y="532" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">Database Pod</text>
+  <text x="935" y="547" text-anchor="middle" fill="#166534" font-size="10">restricted egress</text>
+
+  <text x="800" y="566" text-anchor="middle" fill="#92400E" font-size="10.2" font-weight="700">Zero-Trust Baseline: Default-Deny (Cilium / Calico Enforced)</text>
+
+  <rect x="571" y="582" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="800" y="598" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">podSelector: {} · policyTypes: [Ingress, Egress]</text>
+
+  <rect x="571" y="614" width="458" height="30" rx="7" fill="#FFFBEB"/>
+  <text x="800" y="633" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="600">Default-deny ingress + egress stops lateral movement (allow DNS &amp; ports)</text>
+
+  <!-- CARD 6: SERVICE MESH mTLS (Blue) -->
+  <rect x="1070" y="392" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.6"/>
+  <path d="M 1070 404 Q 1070 392 1082 392 L 1552 392 Q 1564 392 1564 404 L 1564 426 L 1070 426 Z" fill="#2563EB"/>
+  <text x="1088" y="415" fill="#FFFFFF" font-size="15" font-weight="800">6. Service Mesh mTLS (Istio)</text>
+  <circle cx="1542" cy="409" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1542" y="413" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">6</text>
+
+  <!-- Card 6 Flow -->
+  <rect x="1238" y="440" width="158" height="40" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.4"/>
+  <text x="1317" y="458" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="800">istiod Control Plane</text>
+  <text x="1317" y="473" text-anchor="middle" fill="#6D28D9" font-size="10">SPIFFE X.509 Cert Authority</text>
+
+  <line x1="1272" y1="480" x2="1220" y2="510" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrSec)"/>
+  <line x1="1362" y1="480" x2="1414" y2="510" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrSec)"/>
+
+  <!-- Pod A -->
+  <rect x="1090" y="512" width="182" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1098" y="520" width="66" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="1131" y="540" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="700">app</text>
+  <line x1="1164" y1="536" x2="1182" y2="536" stroke="#475569" stroke-width="1.4"/>
+  <rect x="1182" y="520" width="80" height="32" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="1222" y="540" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="800">envoy / ztunnel</text>
+  <text x="1181" y="576" text-anchor="middle" fill="#64748B" font-size="10" font-weight="700">Pod A (Workload Identity)</text>
+
+  <!-- mTLS link -->
+  <line x1="1272" y1="538" x2="1362" y2="538" stroke="#16A34A" stroke-width="2.4"/>
+  <rect x="1292" y="525" width="50" height="24" rx="12" fill="#16A34A"/>
+  <text x="1317" y="541" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">mTLS</text>
+
+  <!-- Pod B -->
+  <rect x="1362" y="512" width="182" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1370" y="520" width="80" height="32" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="1410" y="540" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="800">envoy / ztunnel</text>
+  <line x1="1450" y1="536" x2="1468" y2="536" stroke="#475569" stroke-width="1.4"/>
+  <rect x="1468" y="520" width="68" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="1502" y="540" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="700">app</text>
+  <text x="1453" y="576" text-anchor="middle" fill="#64748B" font-size="10" font-weight="700">Pod B (Plaintext Rejected)</text>
+
+  <rect x="1088" y="582" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="1317" y="598" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">PeerAuthentication: STRICT</text>
+
+  <rect x="1088" y="614" width="458" height="30" rx="7" fill="#EFF6FF"/>
+  <text x="1317" y="633" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="600">Mutual TLS authenticates pods and encrypts traffic (rejects plaintext)</text>
+
+  <!-- ==================== ROW 3 (y=672..936) ==================== -->
+
+  <!-- CARD 7: SECRETS WITH VAULT (Amber) -->
+  <rect x="36" y="672" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 36 684 Q 36 672 48 672 L 518 672 Q 530 672 530 684 L 530 706 L 36 706 Z" fill="#D97706"/>
+  <text x="54" y="695" fill="#FFFFFF" font-size="15" font-weight="800">7. Secrets Management (Vault + ESO)</text>
+  <circle cx="508" cy="689" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="508" y="693" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">7</text>
+
+  <!-- Card 7 Flow -->
+  <rect x="56" y="720" width="118" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="115" y="738" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Pod Identity</text>
+  <text x="115" y="753" text-anchor="middle" fill="#64748B" font-size="10.2">SA JWT / OIDC</text>
+
+  <line x1="174" y1="740" x2="212" y2="740" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="218" y="720" width="132" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="284" y="738" text-anchor="middle" fill="#1E3A8A" font-size="11.8" font-weight="800">Vault Agent / ESO</text>
+  <text x="284" y="753" text-anchor="middle" fill="#2563EB" font-size="10.2">sidecar / injector</text>
+
+  <line x1="350" y1="740" x2="388" y2="740" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="394" y="720" width="116" height="40" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="452" y="738" text-anchor="middle" fill="#92400E" font-size="12" font-weight="800">Vault</text>
+  <text x="452" y="753" text-anchor="middle" fill="#B45309" font-size="10.2">k8s auth + policy</text>
+
+  <line x1="452" y1="760" x2="452" y2="796" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+
+  <rect x="56" y="802" width="174" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="143" y="821" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">App Hot-Reloads</text>
+  <text x="143" y="836" text-anchor="middle" fill="#64748B" font-size="10.2">zero static Git/img secrets</text>
+
+  <line x1="318" y1="824" x2="236" y2="824" stroke="#16A34A" stroke-width="1.8" marker-end="url(#arrSecGrn)"/>
+  <text x="277" y="814" text-anchor="middle" fill="#15803D" font-size="10" font-weight="700">render / renew</text>
+
+  <rect x="322" y="802" width="188" height="44" rx="8" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="416" y="821" text-anchor="middle" fill="#15803D" font-size="12" font-weight="800">✓ Dynamic DB Creds</text>
+  <text x="416" y="836" text-anchor="middle" fill="#166534" font-size="10.2">short lease · revocable max_ttl</text>
+
+  <rect x="54" y="862" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="283" y="878" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">/vault/secrets/db-creds (workload-identity scoped)</text>
+
+  <rect x="54" y="894" width="458" height="30" rx="7" fill="#FFFBEB"/>
+  <text x="283" y="913" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="600">Use workload identity + short-lived dynamic creds; keep static secrets out</text>
+
+  <!-- CARD 8: RUNTIME SECURITY (Blue) -->
+  <rect x="553" y="672" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.6"/>
+  <path d="M 553 684 Q 553 672 565 672 L 1035 672 Q 1047 672 1047 684 L 1047 706 L 553 706 Z" fill="#2563EB"/>
+  <text x="571" y="695" fill="#FFFFFF" font-size="15" font-weight="800">8. Runtime Security (Falco / Tetragon)</text>
+  <circle cx="1025" cy="689" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1025" y="693" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">8</text>
+
+  <!-- Card 8 Flow -->
+  <rect x="575" y="720" width="120" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="635" y="738" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Container</text>
+  <text x="635" y="753" text-anchor="middle" fill="#64748B" font-size="10.2">exec / net / file</text>
+
+  <line x1="695" y1="740" x2="732" y2="740" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="738" y="720" width="124" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="800" y="738" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">eBPF Probe</text>
+  <text x="800" y="753" text-anchor="middle" fill="#2563EB" font-size="10.2">kernel syscalls</text>
+
+  <line x1="862" y1="740" x2="898" y2="740" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSec)"/>
+
+  <rect x="904" y="720" width="122" height="40" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="965" y="738" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Falco</text>
+  <text x="965" y="753" text-anchor="middle" fill="#2563EB" font-size="10.2">rules engine</text>
+
+  <line x1="965" y1="760" x2="965" y2="796" stroke="#DC2626" stroke-width="1.8" marker-end="url(#arrSecRed)"/>
+
+  <rect x="575" y="802" width="122" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="636" y="821" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">SIEM / Slack</text>
+  <text x="636" y="836" text-anchor="middle" fill="#64748B" font-size="10.2">SOAR / response</text>
+
+  <line x1="736" y1="824" x2="703" y2="824" stroke="#475569" stroke-width="1.6" marker-end="url(#arrSec)"/>
+
+  <rect x="740" y="802" width="124" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="802" y="821" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Falcosidekick</text>
+  <text x="802" y="836" text-anchor="middle" fill="#64748B" font-size="10.2">event fan-out</text>
+
+  <line x1="898" y1="824" x2="870" y2="824" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrSecRed)"/>
+
+  <rect x="902" y="802" width="124" height="44" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4"/>
+  <text x="964" y="821" text-anchor="middle" fill="#BE123C" font-size="12" font-weight="800">! Alert Event</text>
+  <text x="964" y="836" text-anchor="middle" fill="#9F1239" font-size="10.2">priority: NOTICE+</text>
+
+  <rect x="571" y="862" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="800" y="878" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">rule: Terminal shell in container (Tetragon: SIGKILL)</text>
+
+  <rect x="571" y="894" width="458" height="30" rx="7" fill="#EFF6FF"/>
+  <text x="800" y="913" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="600">Preventive controls cannot stop all threats: detect &amp; respond at syscall layer</text>
+
+  <!-- CARD 9: NODE HARDENING (Amber) -->
+  <rect x="1070" y="672" width="494" height="264" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 1070 684 Q 1070 672 1082 672 L 1552 672 Q 1564 672 1564 684 L 1564 706 L 1070 706 Z" fill="#D97706"/>
+  <text x="1088" y="695" fill="#FFFFFF" font-size="15" font-weight="800">9. Node Hardening (kube-bench + Ansible)</text>
+  <circle cx="1542" cy="689" r="11" fill="#0F172A" fill-opacity="0.82"/>
+  <text x="1542" y="693" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">9</text>
+
+  <!-- Card 9 Flow -->
+  <rect x="1090" y="718" width="182" height="94" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="1181" y="736" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Worker &amp; Control Nodes</text>
+  <text x="1104" y="756" fill="#15803D" font-size="10.8" font-weight="600">✓ anonymous-auth=false</text>
+  <text x="1104" y="772" fill="#15803D" font-size="10.8" font-weight="600">✓ authz: Webhook</text>
+  <text x="1104" y="788" fill="#15803D" font-size="10.8" font-weight="600">✓ kubelet config perms</text>
+  <text x="1104" y="804" fill="#DC2626" font-size="10.8" font-weight="700">✕ client cert rotation gap</text>
+
+  <rect x="1090" y="820" width="182" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1181" y="838" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="700">OS Hardening: OpenSCAP CIS</text>
+
+  <line x1="1272" y1="744" x2="1340" y2="744" stroke="#475569" stroke-width="1.7" marker-end="url(#arrSec)"/>
+  <line x1="1346" y1="726" x2="1278" y2="726" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrSecGrn)"/>
+  <text x="1309" y="720" text-anchor="middle" fill="#15803D" font-size="9.5" font-weight="700">re-verify</text>
+
+  <rect x="1346" y="718" width="196" height="82" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="1444" y="736" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">kube-bench (CIS K8s)</text>
+  <text x="1364" y="756" fill="#15803D" font-size="11" font-weight="700">● PASS</text>
+  <text x="1524" y="756" text-anchor="end" fill="#15803D" font-size="11" font-weight="800">112</text>
+  <text x="1364" y="773" fill="#D97706" font-size="11" font-weight="700">● WARN</text>
+  <text x="1524" y="773" text-anchor="end" fill="#D97706" font-size="11" font-weight="800">8</text>
+  <text x="1364" y="790" fill="#DC2626" font-size="11" font-weight="700">● FAIL</text>
+  <text x="1524" y="790" text-anchor="end" fill="#DC2626" font-size="11" font-weight="800">3</text>
+
+  <line x1="1444" y1="800" x2="1444" y2="816" stroke="#16A34A" stroke-width="1.7" marker-end="url(#arrSecGrn)"/>
+
+  <rect x="1346" y="818" width="196" height="32" rx="7" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.4"/>
+  <text x="1444" y="838" text-anchor="middle" fill="#15803D" font-size="11.5" font-weight="800">Ansible Validated Remediation</text>
+
+  <rect x="1088" y="862" width="458" height="24" rx="12" fill="#0F172A"/>
+  <text x="1317" y="878" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">kube-bench run --targets node</text>
+
+  <rect x="1088" y="894" width="458" height="30" rx="7" fill="#FFFBEB"/>
+  <text x="1317" y="913" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="600">Benchmarking does not harden nodes: remediate via Ansible, then re-run</text>
+
+  <!-- ==================== BOTTOM PHASED ADOPTION ROADMAP BAR ==================== -->
+  <rect x="36" y="948" width="690" height="66" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6"/>
+  <rect x="50" y="958" width="176" height="22" rx="11" fill="#1D4ED8"/>
+  <text x="138" y="973" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">PHASE 1: DAY-1 BASELINE</text>
+  <text x="238" y="973" fill="#1E3A8A" font-size="12.2" font-weight="800">Start With the 4 High-ROI Preventive Foundations</text>
+  <text x="52" y="998" fill="#334155" font-size="11.5" font-weight="600">1. Trivy CI Image Scanning · 2. Least-Privilege RBAC · 3. Default-Deny NetPol · 4. Secure Non-Root Workloads</text>
+
+  <line x1="728" y1="981" x2="778" y2="981" stroke="#0F766E" stroke-width="2.6" marker-end="url(#arrSec)"/>
+
+  <rect x="786" y="948" width="778" height="66" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <rect x="800" y="958" width="228" height="22" rx="11" fill="#0F766E"/>
+  <text x="914" y="973" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">PHASE 2: FULL DEFENSE-IN-DEPTH</text>
+  <text x="1040" y="973" fill="#115E59" font-size="12.2" font-weight="800">Layer Prevention + Detection + Verified Response</text>
+  <text x="802" y="998" fill="#334155" font-size="11.5" font-weight="600">Cosign Immutable Digests · Vault/ESO Dynamic Secrets · Istio STRICT mTLS · Falco/Tetragon · CIS kube-bench + Ansible</text>
+
+  <!-- Footer -->
+  <text x="40" y="1042" fill="#64748B" font-size="11" font-weight="600">nubenetes.com/kubernetes-security/ · Defense-in-Depth Architecture: Preventive Controls + Runtime Detection + Closed-Loop Remediation</text>
+  <text x="1560" y="1042" text-anchor="end" fill="#475569" font-size="11" font-weight="700">Apache-2.0 · Zero-Overlap Vector Blueprint</text>
+</svg>
