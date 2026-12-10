@@ -90,7 +90,16 @@ jobs:
 
       - name: Install system libraries for Social Cards (Cairo/Pillow)
         run: |
-          sudo apt-get update && sudo apt-get install -y --no-install-recommends libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev zlib1g-dev
+          sudo apt-get update
+          if ! apt-cache show libcairo2-dev >/dev/null 2>&1; then
+            echo "::warning::Ubuntu APT mirrors missing on runner; restoring fallback archive sources."
+            . /etc/os-release
+            CODENAME="${VERSION_CODENAME:-resolute}"
+            printf 'deb http://archive.ubuntu.com/ubuntu %s main universe\ndeb http://archive.ubuntu.com/ubuntu %s-updates main universe\ndeb http://security.ubuntu.com/ubuntu %s-security main universe\n' \
+              "$CODENAME" "$CODENAME" "$CODENAME" | sudo tee /etc/apt/sources.list.d/ubuntu-fallback.list >/dev/null
+            sudo apt-get update
+          fi
+          sudo apt-get install -y --no-install-recommends libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev zlib1g-dev
 
       - name: Install dependencies
         run: |
