@@ -231,6 +231,33 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 
 *Official Workshop &amp; Cross-Linked Hubs: **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** · [Microsoft Azure AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
 
+## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
+
+!!! info "The Model Was the Easy Part — The 8 Production Layers Behind Enterprise Agents"
+    Shipping a quick LLM demo is straightforward — getting an AI agent to survive real enterprise users requires engineering **8 distinct production layers** starting from the **Business Goal**: model routing (`Gemini Pro / Flash`, `Model Garden`), reasoning loops (`ReAct`, `Plan-and-Execute`, `Reflection`), build frameworks (`ADK`, `Agent Studio`, `LangGraph`), tool &amp; interoperability protocols (`MCP`, `A2A`, `Apigee`), tiered memory (`Sessions`, `Memory Bank`, `AlloyDB`), grounded knowledge (`RAG Engine`, `Agent Search`, `Vector Search`, `BigQuery`), trust &amp; telemetry (`Model Armor`, `Agent Gateway`, `Agent Identity`, `Platform Evals`, `Cloud Trace`), and governed runtime hosting (`Agent Runtime`, `Cloud Run`, `GKE`, `Agent Registry`).
+
+| Production Layer | Google Cloud Stack (Official Docs) | Open Standards and Patterns | Azure Foundry / Kubernetes Equivalents |
+| :--- | :--- | :--- | :--- |
+| **1. The Brain (LLM)** | **[Gemini Pro and Flash](https://cloud.google.com/vertex-ai/generative-ai/docs/models)** · **[Model Garden (200+ models)](https://cloud.google.com/model-garden)** | Right-sized frontier vs. low-latency model routing | Foundry Models / [vLLM](https://docs.vllm.ai/en/latest/) + [LiteLLM](https://docs.litellm.ai/docs/) |
+| **2. Planning and Reasoning** | Multi-step reasoning &amp; native thinking budgets on Gemini | **ReAct**, **Plan-and-Execute**, **Reflection** (self-critique before acting) | LangGraph state cycles / workflow orchestration |
+| **3. Build** | **[Agent Development Kit (ADK)](https://google.github.io/adk-docs/)** (code-first) · **[Agent Studio (Agentspace)](https://cloud.google.com/agentspace/docs/overview)** (low-code) | **[LangGraph](https://langchain-ai.github.io/langgraph/)** graph-based workflows | Foundry Agent Service / CrewAI / PydanticAI |
+| **4. Tools and Protocols** | **[Apigee](https://cloud.google.com/apigee/docs/api-platform/get-started/what-apigee)** API management + structured function calling | **[MCP](https://modelcontextprotocol.io/introduction)** (tool/data access) · **[A2A Protocol](https://a2a-protocol.org/latest/)** (agent-to-agent) | Foundry MCP Toolbox / Azure APIM |
+| **5. Memory** | **[Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)** (Sessions &amp; Memory Bank) · **[AlloyDB](https://cloud.google.com/alloydb/docs/overview)** (Postgres + vectors) | In-chat session state + cross-session episodic recall | Foundry Memory / [Redis](https://redis.io/docs/latest/) + [Mem0](https://docs.mem0.ai/overview) / pgvector |
+| **6. Knowledge (RAG)** | **[RAG Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/rag-engine/rag-overview)** · **[Agent Search](https://cloud.google.com/agentspace/docs/overview)** · **[Vector Search](https://cloud.google.com/vertex-ai/docs/vector-search/overview)** · **[BigQuery](https://cloud.google.com/bigquery/docs/introduction)** | Hybrid vector retrieval &amp; enterprise grounding | Foundry IQ ([Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)) / [Qdrant](https://qdrant.tech/documentation/) |
+| **7. Evals, Guardrails and Observability** | **[Model Armor](https://cloud.google.com/security-command-center/docs/model-armor-overview)** · Agent Gateway · Per-agent IAM Identity · **[Gen AI Evals](https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview)** · **[Cloud Trace](https://cloud.google.com/trace/docs/overview)** | **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)**, policy gateways, regression eval scorecards | App Insights + Foundry Evals / [Langfuse](https://langfuse.com/docs) + [Promptfoo](https://www.promptfoo.dev/docs/intro/) |
+| **8. Deployment** | **[Agent Runtime](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)** · **[Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run)** · **[GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview)** · Agent Registry (agent &amp; MCP catalog) | Managed hosting, scale-to-zero serverless, or sovereign K8s | Foundry Hosted Agents on AKS / EKS + [KEDA](https://keda.sh/docs/latest/) |
+
+!!! warning "Skip Any One Layer and You Will Feel It in Production"
+    Skipping prompt/response shielding (**Model Armor**), tool access policies (**Agent Gateway** + per-agent **Agent Identity**), quality regression gates (**Platform Evals**), reasoning path tracing (**Cloud Trace**), or catalog discovery (**Agent Registry**) guarantees that pilots stall or fail on day one with real users.
+
+<center markdown="1">
+
+[![Enterprise AI Agent Architecture on Google Cloud by Nubenetes showing the 8 Production Layers from Business Goal through Gemini, Planning, ADK, MCP/A2A, Memory, RAG, Model Armor/Evals/Trace and Cloud Run/GKE Deployment](/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg)](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
+
+</center>
+
+*Cross-Linked Hubs: **[Google Cloud Platform](GoogleCloudPlatform.md)** · [Microsoft Foundry Hosted Agents](#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
+
 
 ## AI and Agents
 
