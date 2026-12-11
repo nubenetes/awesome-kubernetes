@@ -599,8 +599,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">20</span></label>
 </div>
 <div class="video-media-tabs__actions">
-<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (19) ↗</a>
-<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (21) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (20) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (22) ↗</a>
 <a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>
 </div>
 </div>
@@ -1842,7 +1842,19 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <p class="devops-stack-caption" markdown="1">
 
-🎙️ Click the cover to play the [**23-Min Podcast (EN)** ↗](https://www.youtube.com/watch?v=q1KWCwww8DI&list=PLBMAtCXWYfZA) · Or listen in Spanish: [**14-Min Podcast (ES)** ↗](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU) · 📺 [**25-Part Playlist (PLdo13p7J73n4)** ↗](https://www.youtube.com/playlist?list=PLdo13p7J73n4)
+🎙️ Click the cover to play the [**23-Min Podcast (EN)** ↗](https://www.youtube.com/watch?v=q1KWCwww8DI&list=PLBMAtCXWYfZA) · 📺 Or explore the full [**25-Part Playlist (PLdo13p7J73n4)** ↗](https://www.youtube.com/playlist?list=PLdo13p7J73n4)
+
+</p>
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Fábricas de Software con IA: Guía Práctica de Arquitectura, Stacks, Seguridad y FinOps — Podcast NotebookLM (14 min, ES) por Nubenetes](images/nubenetes_ai_software_factories_podcast_cover_es.webp){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Escuchar el Podcast en Español (14 min) en YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Haz clic en la portada para escuchar el [**Podcast en Español (14 min)** ↗](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU) dentro de [**Cloud Native Podcasts (Español)** ↗](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) `[SPANISH CONTENT]`
 
 </p>
 
