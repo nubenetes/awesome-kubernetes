@@ -17,9 +17,9 @@
 
   <!-- Top Header Banner -->
   <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 122 L 16 122 Z" fill="url(#hdrGcpAg)"/>
-  <text x="42" y="44" fill="#93C5FD" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES ENTERPRISE AGENTIC ARCHITECTURE  ·  GOOGLE CLOUD PRODUCTION STACK</text>
+  <text x="42" y="44" fill="#93C5FD" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES ENTERPRISE AGENTIC ARCHITECTURE  ·  GEMINI ENTERPRISE AGENT PLATFORM (DEC 2026)</text>
   <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">AI Agent Architecture: The 8-Layer Production Stack on Google Cloud</text>
-  <text x="42" y="106" fill="#DBEAFE" font-size="13.2" font-weight="500">The model was the easy part — every surrounding layer required to carry an enterprise AI agent from pilot demo to real users</text>
+  <text x="42" y="106" fill="#DBEAFE" font-size="13.2" font-weight="500">Beyond legacy Gemini 2.5 — Gemini 4 (Carbon / Argon / Hydrogen) + 3.8 Flash, ADK 2.0, Agent Runtime, Model Armor &amp; Agent Registry</text>
 
   <rect x="1194" y="36" width="362" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#60A5FA" stroke-width="1.5"/>
   <text x="1375" y="64" text-anchor="middle" fill="#DBEAFE" font-size="11.8" font-weight="800" letter-spacing="0.9">BUSINESS GOAL  →  8 PRODUCTION LAYERS</text>
@@ -40,23 +40,23 @@
   <rect x="54" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
   <rect x="218" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
   <text x="244" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
-  <text x="70" y="274" fill="#0F172A" font-size="15" font-weight="800">Gemini Pro</text>
-  <text x="70" y="298" fill="#475569" font-size="12" font-weight="500">Complex multi-step</text>
-  <text x="70" y="315" fill="#475569" font-size="12" font-weight="500">agentic reasoning</text>
+  <text x="70" y="274" fill="#0F172A" font-size="14.2" font-weight="800">Gemini 4 Frontier</text>
+  <text x="70" y="298" fill="#475569" font-size="11.8" font-weight="600">Carbon / Argon / Neon</text>
+  <text x="70" y="315" fill="#475569" font-size="11.8" font-weight="500">Complex agentic reasoning</text>
 
   <rect x="295" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
   <rect x="459" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
   <text x="485" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
-  <text x="311" y="274" fill="#0F172A" font-size="15" font-weight="800">Gemini Flash</text>
-  <text x="311" y="298" fill="#475569" font-size="12" font-weight="500">Low latency &amp; optimized</text>
-  <text x="311" y="315" fill="#475569" font-size="12" font-weight="500">token unit cost</text>
+  <text x="311" y="274" fill="#0F172A" font-size="14.2" font-weight="800">Gemini 4 Fast / Flash</text>
+  <text x="311" y="298" fill="#475569" font-size="11.8" font-weight="600">Hydrogen &amp; 3.8 Flash</text>
+  <text x="311" y="315" fill="#475569" font-size="11.8" font-weight="500">High-volume low-cost ops</text>
 
   <rect x="536" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
   <rect x="700" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
   <text x="726" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
   <text x="552" y="274" fill="#0F172A" font-size="15" font-weight="800">Model Garden</text>
-  <text x="552" y="298" fill="#475569" font-size="12" font-weight="500">200+ foundation &amp; open</text>
-  <text x="552" y="315" fill="#475569" font-size="12" font-weight="500">models via Vertex AI</text>
+  <text x="552" y="298" fill="#475569" font-size="11.8" font-weight="500">200+ foundation &amp; open</text>
+  <text x="552" y="315" fill="#475569" font-size="11.8" font-weight="500">models on Vertex AI</text>
 
   <!-- Layer 2 Container -->
   <rect x="818" y="200" width="746" height="156" rx="12" fill="#ECFDF5" stroke="#0F9D58" stroke-width="1.6"/>
@@ -96,9 +96,9 @@
   <rect x="52" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
   <rect x="128" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
   <text x="152" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
-  <text x="64" y="468" fill="#0F172A" font-size="14" font-weight="800">ADK</text>
-  <text x="64" y="488" fill="#475569" font-size="11.2" font-weight="500">Code-first</text>
-  <text x="64" y="505" fill="#475569" font-size="11.2" font-weight="500">framework</text>
+  <text x="64" y="468" fill="#0F172A" font-size="14" font-weight="800">ADK 2.0</text>
+  <text x="64" y="488" fill="#475569" font-size="11.2" font-weight="500">Code-first &amp;</text>
+  <text x="64" y="505" fill="#475569" font-size="11.2" font-weight="500">graph workflows</text>
 
   <rect x="196" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
   <rect x="272" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
@@ -254,7 +254,7 @@
   <rect x="346" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
   <text x="372" y="938" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
   <text x="74" y="944" fill="#0F172A" font-size="15.5" font-weight="800">Agent Runtime</text>
-  <text x="74" y="969" fill="#475569" font-size="12.2" font-weight="500">Managed Vertex AI Agent Engine hosting</text>
+  <text x="74" y="969" fill="#475569" font-size="12" font-weight="500">GA managed hosting (formerly Agent Engine)</text>
 
   <rect x="432" y="914" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
   <rect x="722" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
@@ -287,7 +287,7 @@
   <text x="334" y="1089.5" fill="#CBD5E1" font-size="12.2" font-weight="600">Google Cloud Product</text>
   <rect x="510" y="1076" width="48" height="18" rx="4" fill="#0F9D58"/>
   <text x="534" y="1088.5" text-anchor="middle" fill="#FFFFFF" font-size="9.2" font-weight="800">OPEN</text>
-  <text x="568" y="1089.5" fill="#CBD5E1" font-size="12.2" font-weight="600">Open Standard, Framework or Pattern (ADK, LangGraph, MCP, A2A, ReAct)</text>
+  <text x="568" y="1089.5" fill="#CBD5E1" font-size="12.2" font-weight="600">Open Standard, Framework or Pattern (ADK 2.0, LangGraph, MCP, A2A, ReAct)</text>
 
   <!-- Footer -->
   <text x="38" y="1132" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/ai-agents-mcp/  ·  Enterprise AI Agent Architecture on Google Cloud (8-Layer Production Stack)</text>
