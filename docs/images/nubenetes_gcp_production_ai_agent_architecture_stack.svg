@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1160" width="1600" height="1160" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGcpAg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1A73E8"/>
+    </linearGradient>
+    <marker id="arrSpine" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1160" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1128" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 122 L 16 122 Z" fill="url(#hdrGcpAg)"/>
+  <text x="42" y="44" fill="#93C5FD" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES ENTERPRISE AGENTIC ARCHITECTURE  ·  GOOGLE CLOUD PRODUCTION STACK</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">AI Agent Architecture: The 8-Layer Production Stack on Google Cloud</text>
+  <text x="42" y="106" fill="#DBEAFE" font-size="13.2" font-weight="500">The model was the easy part — every surrounding layer required to carry an enterprise AI agent from pilot demo to real users</text>
+
+  <rect x="1194" y="36" width="362" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="1375" y="64" text-anchor="middle" fill="#DBEAFE" font-size="11.8" font-weight="800" letter-spacing="0.9">BUSINESS GOAL  →  8 PRODUCTION LAYERS</text>
+
+  <!-- Central Backbone Spine -->
+  <line x1="800" y1="180" x2="800" y2="870" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <rect x="670" y="136" width="260" height="44" rx="22" fill="#0F172A" stroke="#1A73E8" stroke-width="2"/>
+  <text x="800" y="163" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" letter-spacing="0.7">BUSINESS GOAL ENTRYPOINT</text>
+
+  <!-- ROW 1: LAYER 1 (BRAIN) & LAYER 2 (PLANNING & REASONING) -->
+  <!-- Layer 1 Container -->
+  <rect x="36" y="200" width="746" height="156" rx="12" fill="#EFF6FF" stroke="#1A73E8" stroke-width="1.6"/>
+  <rect x="54" y="211" width="220" height="24" rx="6" fill="#1A73E8"/>
+  <text x="164" y="227.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">1. LLM (THE BRAIN)</text>
+  <text x="764" y="227" text-anchor="end" fill="#1E40AF" font-size="11.5" font-weight="700">Right-sized reasoning, latency &amp; 200+ model choice</text>
+
+  <!-- L1 Cards (w=228, gap=13, x=54, 295, 536) -->
+  <rect x="54" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="218" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="244" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="70" y="274" fill="#0F172A" font-size="15" font-weight="800">Gemini Pro</text>
+  <text x="70" y="298" fill="#475569" font-size="12" font-weight="500">Complex multi-step</text>
+  <text x="70" y="315" fill="#475569" font-size="12" font-weight="500">agentic reasoning</text>
+
+  <rect x="295" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="459" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="485" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="311" y="274" fill="#0F172A" font-size="15" font-weight="800">Gemini Flash</text>
+  <text x="311" y="298" fill="#475569" font-size="12" font-weight="500">Low latency &amp; optimized</text>
+  <text x="311" y="315" fill="#475569" font-size="12" font-weight="500">token unit cost</text>
+
+  <rect x="536" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="700" y="254" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="726" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="552" y="274" fill="#0F172A" font-size="15" font-weight="800">Model Garden</text>
+  <text x="552" y="298" fill="#475569" font-size="12" font-weight="500">200+ foundation &amp; open</text>
+  <text x="552" y="315" fill="#475569" font-size="12" font-weight="500">models via Vertex AI</text>
+
+  <!-- Layer 2 Container -->
+  <rect x="818" y="200" width="746" height="156" rx="12" fill="#ECFDF5" stroke="#0F9D58" stroke-width="1.6"/>
+  <rect x="836" y="211" width="250" height="24" rx="6" fill="#0F9D58"/>
+  <text x="961" y="227.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">2. PLANNING &amp; REASONING</text>
+  <text x="1546" y="227" text-anchor="end" fill="#047857" font-size="11.5" font-weight="700">Structured execution loops &amp; pre-action critique</text>
+
+  <!-- L2 Cards (w=228, gap=13, x=836, 1077, 1318) -->
+  <rect x="836" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="994" y="254" width="58" height="20" rx="4" fill="#0F9D58"/>
+  <text x="1023" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">OPEN</text>
+  <text x="852" y="274" fill="#0F172A" font-size="15" font-weight="800">ReAct</text>
+  <text x="852" y="298" fill="#475569" font-size="12" font-weight="500">Iterative reason + act</text>
+  <text x="852" y="315" fill="#475569" font-size="12" font-weight="500">execution loop</text>
+
+  <rect x="1077" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="1235" y="254" width="58" height="20" rx="4" fill="#0F9D58"/>
+  <text x="1264" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">OPEN</text>
+  <text x="1093" y="274" fill="#0F172A" font-size="15" font-weight="800">Plan &amp; Execute</text>
+  <text x="1093" y="298" fill="#475569" font-size="12" font-weight="500">Decompose steps first,</text>
+  <text x="1093" y="315" fill="#475569" font-size="12" font-weight="500">then invoke tools</text>
+
+  <rect x="1318" y="244" width="228" height="98" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="1476" y="254" width="58" height="20" rx="4" fill="#0F9D58"/>
+  <text x="1505" y="268" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">OPEN</text>
+  <text x="1334" y="274" fill="#0F172A" font-size="15" font-weight="800">Reflection</text>
+  <text x="1334" y="298" fill="#475569" font-size="12" font-weight="500">Self-critique outputs</text>
+  <text x="1334" y="315" fill="#475569" font-size="12" font-weight="500">before external action</text>
+
+  <!-- ROW 2: LAYER 3 (BUILD), LAYER 4 (TOOLS & PROTOCOLS), LAYER 5 (MEMORY) -->
+  <!-- Layer 3: Build (x=36..490) -->
+  <rect x="36" y="374" width="454" height="166" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <rect x="52" y="385" width="136" height="24" rx="6" fill="#0F172A"/>
+  <text x="120" y="401.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">3. BUILD</text>
+  <text x="474" y="401" text-anchor="end" fill="#475569" font-size="11.2" font-weight="700">Code-first, low-code &amp; graphs</text>
+
+  <rect x="52" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="128" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="152" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
+  <text x="64" y="468" fill="#0F172A" font-size="14" font-weight="800">ADK</text>
+  <text x="64" y="488" fill="#475569" font-size="11.2" font-weight="500">Code-first</text>
+  <text x="64" y="505" fill="#475569" font-size="11.2" font-weight="500">framework</text>
+
+  <rect x="196" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="272" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
+  <text x="296" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">GCP</text>
+  <text x="208" y="468" fill="#0F172A" font-size="14" font-weight="800">Agent Studio</text>
+  <text x="208" y="488" fill="#475569" font-size="11.2" font-weight="500">Low-code</text>
+  <text x="208" y="505" fill="#475569" font-size="11.2" font-weight="500">visual builder</text>
+
+  <rect x="340" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="416" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="440" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
+  <text x="352" y="468" fill="#0F172A" font-size="14" font-weight="800">LangGraph</text>
+  <text x="352" y="488" fill="#475569" font-size="11.2" font-weight="500">Stateful graph</text>
+  <text x="352" y="505" fill="#475569" font-size="11.2" font-weight="500">workflows</text>
+
+  <!-- Layer 4: Tools & Protocols (x=512..1088) -->
+  <rect x="512" y="374" width="576" height="166" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="528" y="385" width="214" height="24" rx="6" fill="#D97706"/>
+  <text x="635" y="401.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">4. TOOLS &amp; PROTOCOLS</text>
+  <text x="1072" y="401" text-anchor="end" fill="#92400E" font-size="11.2" font-weight="700">Interoperable tool, A2A &amp; API plane</text>
+
+  <rect x="528" y="420" width="128" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="598" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="622" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
+  <text x="540" y="468" fill="#0F172A" font-size="14" font-weight="800">MCP</text>
+  <text x="540" y="488" fill="#475569" font-size="11.2" font-weight="500">Tool &amp; data</text>
+  <text x="540" y="505" fill="#475569" font-size="11.2" font-weight="500">access protocol</text>
+
+  <rect x="666" y="420" width="128" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="736" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="760" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
+  <text x="678" y="468" fill="#0F172A" font-size="14" font-weight="800">A2A</text>
+  <text x="678" y="488" fill="#475569" font-size="11.2" font-weight="500">Agent-to-agent</text>
+  <text x="678" y="505" fill="#475569" font-size="11.2" font-weight="500">communication</text>
+
+  <rect x="804" y="420" width="128" height="106" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="874" y="430" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="898" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">OPEN</text>
+  <text x="816" y="466" fill="#0F172A" font-size="13" font-weight="800">Fn Calling</text>
+  <text x="816" y="488" fill="#475569" font-size="11.2" font-weight="500">Structured</text>
+  <text x="816" y="505" fill="#475569" font-size="11.2" font-weight="500">schema actions</text>
+
+  <rect x="942" y="420" width="130" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1014" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
+  <text x="1038" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">GCP</text>
+  <text x="954" y="468" fill="#0F172A" font-size="14" font-weight="800">Apigee</text>
+  <text x="954" y="488" fill="#475569" font-size="11.2" font-weight="500">Enterprise API</text>
+  <text x="954" y="505" fill="#475569" font-size="11.2" font-weight="500">management</text>
+
+  <!-- Layer 5: Memory (x=1110..1564) -->
+  <rect x="1110" y="374" width="454" height="166" rx="12" fill="#EFF6FF" stroke="#1A73E8" stroke-width="1.6"/>
+  <rect x="1126" y="385" width="146" height="24" rx="6" fill="#1A73E8"/>
+  <text x="1199" y="401.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">5. MEMORY</text>
+  <text x="1548" y="401" text-anchor="end" fill="#1E40AF" font-size="11.2" font-weight="700">Short- &amp; long-term recall</text>
+
+  <rect x="1126" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1202" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
+  <text x="1226" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">GCP</text>
+  <text x="1138" y="468" fill="#0F172A" font-size="14" font-weight="800">Sessions</text>
+  <text x="1138" y="488" fill="#475569" font-size="11.2" font-weight="500">In-chat turn</text>
+  <text x="1138" y="505" fill="#475569" font-size="11.2" font-weight="500">history</text>
+
+  <rect x="1270" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1346" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
+  <text x="1370" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">GCP</text>
+  <text x="1282" y="466" fill="#0F172A" font-size="13.2" font-weight="800">Memory Bank</text>
+  <text x="1282" y="488" fill="#475569" font-size="11.2" font-weight="500">Cross-session</text>
+  <text x="1282" y="505" fill="#475569" font-size="11.2" font-weight="500">persistent recall</text>
+
+  <rect x="1414" y="420" width="134" height="106" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1490" y="430" width="48" height="18" rx="4" fill="#1A73E8"/>
+  <text x="1514" y="442.5" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800">GCP</text>
+  <text x="1426" y="468" fill="#0F172A" font-size="14" font-weight="800">AlloyDB</text>
+  <text x="1426" y="488" fill="#475569" font-size="11.2" font-weight="500">Postgres +</text>
+  <text x="1426" y="505" fill="#475569" font-size="11.2" font-weight="500">vector store</text>
+
+  <!-- ROW 3: LAYER 6 (KNOWLEDGE / RAG) -->
+  <rect x="36" y="558" width="1528" height="138" rx="12" fill="#EFF6FF" stroke="#1A73E8" stroke-width="1.6"/>
+  <rect x="56" y="569" width="380" height="24" rx="6" fill="#1A73E8"/>
+  <text x="246" y="585.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">6. KNOWLEDGE (RAG)  ·  ENTERPRISE GROUNDING</text>
+  <text x="1544" y="585" text-anchor="end" fill="#1E40AF" font-size="11.5" font-weight="700">Ground responses in private documents, structured warehouses &amp; hybrid vector search</text>
+
+  <!-- L6 Cards (4 cards: w=356, gap=20 -> 56, 432, 808, 1184) -->
+  <rect x="56" y="602" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="346" y="612" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="372" y="626" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="74" y="632" fill="#0F172A" font-size="15.5" font-weight="800">RAG Engine</text>
+  <text x="74" y="657" fill="#475569" font-size="12.2" font-weight="500">Managed chunking, indexing &amp; retrieval pipeline</text>
+
+  <rect x="432" y="602" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="722" y="612" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="748" y="626" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="450" y="632" fill="#0F172A" font-size="15.5" font-weight="800">Agent Search</text>
+  <text x="450" y="657" fill="#475569" font-size="12.2" font-weight="500">Enterprise permission-aware document search</text>
+
+  <rect x="808" y="602" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1098" y="612" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1124" y="626" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="826" y="632" fill="#0F172A" font-size="15.5" font-weight="800">Vector Search</text>
+  <text x="826" y="657" fill="#475569" font-size="12.2" font-weight="500">Low-latency high-scale semantic retrieval</text>
+
+  <rect x="1184" y="602" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <rect x="1474" y="612" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1500" y="626" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="1202" y="632" fill="#0F172A" font-size="15.5" font-weight="800">BigQuery</text>
+  <text x="1202" y="657" fill="#475569" font-size="12.2" font-weight="500">Enterprise data warehouse + built-in vectors</text>
+
+  <!-- ROW 4: LAYER 7 (EVALS, GUARDRAILS & OBSERVABILITY) -->
+  <rect x="36" y="714" width="1528" height="138" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="56" y="725" width="446" height="24" rx="6" fill="#DC2626"/>
+  <text x="279" y="741.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">7. EVALS, GUARDRAILS &amp; OBSERVABILITY</text>
+  <text x="1544" y="741" text-anchor="end" fill="#991B1B" font-size="11.5" font-weight="700">Where pilot demos survive or die in real enterprise production</text>
+
+  <!-- L7 Cards (5 cards: w=280, gap=21 -> 56, 357, 658, 959, 1260) -->
+  <rect x="56" y="758" width="280" height="82" rx="9" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.4"/>
+  <rect x="270" y="768" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="296" y="782" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="72" y="788" fill="#0F172A" font-size="15" font-weight="800">Model Armor</text>
+  <text x="72" y="813" fill="#475569" font-size="12" font-weight="500">Prompt &amp; response security shield</text>
+
+  <rect x="357" y="758" width="280" height="82" rx="9" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.4"/>
+  <rect x="571" y="768" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="597" y="782" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="373" y="788" fill="#0F172A" font-size="15" font-weight="800">Agent Gateway</text>
+  <text x="373" y="813" fill="#475569" font-size="12" font-weight="500">Policy-enforced tool access control</text>
+
+  <rect x="658" y="758" width="280" height="82" rx="9" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.4"/>
+  <rect x="872" y="768" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="898" y="782" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="674" y="788" fill="#0F172A" font-size="15" font-weight="800">Agent Identity</text>
+  <text x="674" y="813" fill="#475569" font-size="12" font-weight="500">Dedicated least-privilege IAM per agent</text>
+
+  <rect x="959" y="758" width="280" height="82" rx="9" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.4"/>
+  <rect x="1173" y="768" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1199" y="782" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="975" y="788" fill="#0F172A" font-size="14.5" font-weight="800">Platform Evals</text>
+  <text x="975" y="813" fill="#475569" font-size="12" font-weight="500">Automated quality &amp; safety scoring</text>
+
+  <rect x="1260" y="758" width="280" height="82" rx="9" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.4"/>
+  <rect x="1474" y="768" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1500" y="782" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="1276" y="788" fill="#0F172A" font-size="15" font-weight="800">Cloud Trace</text>
+  <text x="1276" y="813" fill="#475569" font-size="12" font-weight="500">Full reasoning &amp; tool latency spans</text>
+
+  <!-- ROW 5: LAYER 8 (DEPLOYMENT) -->
+  <rect x="36" y="870" width="1528" height="138" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="56" y="881" width="380" height="24" rx="6" fill="#059669"/>
+  <text x="246" y="897.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">8. DEPLOYMENT  ·  RUNTIME &amp; GOVERNANCE</text>
+  <text x="1544" y="897" text-anchor="end" fill="#047857" font-size="11.5" font-weight="700">Managed agent hosting, serverless containers, Kubernetes &amp; catalog discovery</text>
+
+  <!-- L8 Cards (4 cards: w=356, gap=20 -> 56, 432, 808, 1184) -->
+  <rect x="56" y="914" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="346" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="372" y="938" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="74" y="944" fill="#0F172A" font-size="15.5" font-weight="800">Agent Runtime</text>
+  <text x="74" y="969" fill="#475569" font-size="12.2" font-weight="500">Managed Vertex AI Agent Engine hosting</text>
+
+  <rect x="432" y="914" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="722" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="748" y="938" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="450" y="944" fill="#0F172A" font-size="15.5" font-weight="800">Cloud Run</text>
+  <text x="450" y="969" fill="#475569" font-size="12.2" font-weight="500">Scale-to-zero serverless agent containers</text>
+
+  <rect x="808" y="914" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="1098" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1124" y="938" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="826" y="944" fill="#0F172A" font-size="15.5" font-weight="800">GKE</text>
+  <text x="826" y="969" fill="#475569" font-size="12.2" font-weight="500">Managed Kubernetes for sovereign/GPU control</text>
+
+  <rect x="1184" y="914" width="356" height="82" rx="9" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <rect x="1474" y="924" width="52" height="20" rx="4" fill="#1A73E8"/>
+  <text x="1500" y="938" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">GCP</text>
+  <text x="1202" y="944" fill="#0F172A" font-size="15.5" font-weight="800">Agent Registry</text>
+  <text x="1202" y="969" fill="#475569" font-size="12.2" font-weight="500">Central catalog of governed agents &amp; MCP servers</text>
+
+  <!-- Bottom Takeaway & Legend Bar -->
+  <rect x="36" y="1026" width="1528" height="82" rx="14" fill="#0F172A"/>
+  <rect x="36" y="1026" width="9" height="82" rx="4.5" fill="#1A73E8"/>
+  <rect x="64" y="1050" width="194" height="34" rx="8" fill="#1A73E8"/>
+  <text x="161" y="1071.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8">PRODUCTION REALITY</text>
+  <text x="280" y="1062" fill="#FFFFFF" font-size="16" font-weight="800">“Skip any one layer and you will feel it the first time a real user shows up.”</text>
+
+  <!-- Inline Legend -->
+  <rect x="280" y="1076" width="44" height="18" rx="4" fill="#1A73E8"/>
+  <text x="302" y="1088.5" text-anchor="middle" fill="#FFFFFF" font-size="9.2" font-weight="800">GCP</text>
+  <text x="334" y="1089.5" fill="#CBD5E1" font-size="12.2" font-weight="600">Google Cloud Product</text>
+  <rect x="510" y="1076" width="48" height="18" rx="4" fill="#0F9D58"/>
+  <text x="534" y="1088.5" text-anchor="middle" fill="#FFFFFF" font-size="9.2" font-weight="800">OPEN</text>
+  <text x="568" y="1089.5" fill="#CBD5E1" font-size="12.2" font-weight="600">Open Standard, Framework or Pattern (ADK, LangGraph, MCP, A2A, ReAct)</text>
+
+  <!-- Footer -->
+  <text x="38" y="1132" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/ai-agents-mcp/  ·  Enterprise AI Agent Architecture on Google Cloud (8-Layer Production Stack)</text>
+  <text x="1562" y="1132" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion to Managed Hosted LangGraph Agents in Microsoft Foundry &amp; Customer-Managed AKS</text>
+</svg>
