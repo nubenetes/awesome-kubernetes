@@ -539,7 +539,41 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 
 </center>
 
-*Official Workshop &amp; Cross-Linked Hubs: **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** · [Microsoft Azure](azure.md#azure-ai-foundry) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
+### Operating Hosted AI Agents on Customer-Managed AKS and Azure DevOps (Public Preview)
+
+!!! warning "Shared Responsibility and Human-in-the-Loop Governance (Dec 7, 2026 Public Preview)"
+    Deploying AI agents is becoming straightforward — operating them securely in production is the real engineering challenge. On **December 7, 2026**, Microsoft announced the public preview of hosted AI agents running on customer-managed **[Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** clusters. Under this **Shared Responsibility Model**, **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** manages the agent lifecycle, while organizations retain full operational, identity, network, and compliance responsibility for their underlying AKS infrastructure. Crucially, AI agents do **not** eliminate DevOps — they **expand** its responsibilities from automating infrastructure scripts to building secure, observable, human-accountable platforms for intelligent automation.
+
+#### Example Production Use Case: Investigating Failed Azure Pipelines Safely
+
+Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)** deployments, correlate application logs, and recommend infrastructure changes without ever holding unilateral write access to production:
+
+1. **Pipeline Failure (`Azure Pipelines Event`)** — A deployment stage fails on AKS and emits a structured incident context to the triage workflow.
+2. **Analyze Logs (`Scoped Read-Only Access`)** — Running on customer-managed AKS under least-privilege identity, the hosted agent queries **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** traces, and pod events.
+3. **Recommend Fix (`Propose-Only Artifact`)** — The agent isolates the root cause and generates an infrastructure or manifest patch proposal (Pull Request / diff) without mutating live cluster state.
+4. **Human Approval (`Mandatory Safety Boundary`)** — An engineer reviews the recommended change, blast radius, and rollback plan through **[Azure Pipelines Approvals and Checks](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** before authorizing promotion.
+5. **Deploy Safely (`Audited Production Rollout`)** — Only after explicit human sign-off does Azure Pipelines apply the verified fix to the target AKS environment with post-deployment health validation.
+
+#### Five Production Controls Before Deploying DevOps AI Agents
+
+| Production Control | Azure and AKS Implementation | Open-Source / Multi-Cloud Equivalents | Operational Risk Mitigated |
+| :--- | :--- | :--- | :--- |
+| **1. Automate Agent Deployment** | **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)** CI/CD with signed container digests and staged environment promotion | **[GitHub Actions](https://docs.github.com/en/actions)**, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)**, **[Flux](https://fluxcd.io/flux/)** | Configuration drift and unverified agent releases |
+| **2. Zero-Key Identity and Least Privilege** | **[Microsoft Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** federation paired with scoped **[Kubernetes RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)** | **[SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)** + namespace-scoped Pod Identity | Over-privileged agents reading or modifying unrelated workloads |
+| **3. Network and Cluster Policy Enforcement** | **[AKS Network Policies](https://learn.microsoft.com/en-us/azure/aks/use-network-policies)** ([Kubernetes NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)) + **[Azure Policy for AKS](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)** | **[Cilium](https://docs.cilium.io/en/stable/)** L3–L7 isolation + **[Kyverno](https://kyverno.io/docs/)** / **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** | Lateral movement and unauthorized outbound tool/API calls |
+| **4. Continuous Agent Activity Monitoring** | **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** + **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** for agent actions, tool calls, and AKS metrics | **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** + **[Langfuse](https://langfuse.com/docs)** | Silent agent loops, anomalous API bursts, and blind audit trails |
+| **5. Mandatory Human Approval Gate** | **[Azure Pipelines Approvals and Checks](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** gating critical production infrastructure changes | **[GitHub Protected Environments](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments)** / GitOps PR review | Autonomous bad recommendations turning directly into outages |
+
+!!! danger "Why Human Approval Is the Single Most Critical Control"
+    The human-approval gate is the control that matters most in production DevOps automation. An agent that **recommends** an infrastructure change is highly valuable; one that **applies** it without a person in the loop turns a bad suggestion into a live incident — and least-privilege identity and network policy are only as strong as that final human step.
+
+<center markdown="1">
+
+[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes showing Shared Responsibility, 5-Step Pipeline Failure to Safe Deploy Flow, 5 Production Controls and Mandatory Human Approval Gate](/images/nubenetes_ai_agents_azure_devops_aks_foundry.svg)](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)
+
+</center>
+
+*Official Workshop &amp; Cross-Linked Hubs: **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** · [Microsoft Azure AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
 """,
     "terraform.md": """## Architectural Blueprint: AVM, Terraform and GitHub Actions for Azure
 

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAz" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1933"/>
+      <stop offset="52%" stop-color="#0F3A75"/>
+      <stop offset="100%" stop-color="#0078D4"/>
+    </linearGradient>
+    <linearGradient id="respBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0078D4"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrSlateRev" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1.5 L 0 5 L 9 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 126 L 16 126 Z" fill="url(#hdrAz)"/>
+  <text x="42" y="45" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES AGENTIC DEVOPS &amp; AKS BLUEPRINT  ·  PUBLIC PREVIEW (DEC 7, 2026)</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">AI Agents in Azure DevOps &amp; Microsoft Foundry on Customer-Managed AKS</text>
+  <text x="42" y="109" fill="#DBEAFE" font-size="13.5" font-weight="500">Building Secure, Reliable Automation — Shared Responsibility, 5 Production Controls &amp; Mandatory Human Approval</text>
+
+  <rect x="1226" y="39" width="330" height="46" rx="23" fill="#0F172A" fill-opacity="0.55" stroke="#7DD3FC" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="1391" y="67" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="0.9">FOUNDRY + AKS  ·  HUMAN-IN-THE-LOOP</text>
+
+  <!-- Band 1: Shared Responsibility Model -->
+  <rect x="36" y="142" width="1528" height="126" rx="14" fill="url(#respBg)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="56" y="153" width="336" height="25" rx="6" fill="#0F172A"/>
+  <text x="224" y="170" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.9">SHARED RESPONSIBILITY  ·  DEC 7, 2026 PREVIEW</text>
+  <text x="410" y="170" fill="#334155" font-size="12.8" font-weight="700">Foundry manages the hosted agent lifecycle; organizations retain full control &amp; accountability for customer-managed AKS.</text>
+
+  <!-- Foundry Control Plane Box -->
+  <rect x="56" y="188" width="636" height="68" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="56" y="188" width="7" height="68" rx="3.5" fill="#4F46E5"/>
+  <text x="78" y="214" fill="#1E1B4B" font-size="15" font-weight="800">Microsoft Foundry Control Plane (Managed Lifecycle)</text>
+  <text x="78" y="238" fill="#475569" font-size="12.5" font-weight="600">Agent lifecycle &amp; versioning  ·  Model routing &amp; Foundry IQ  ·  MCP Toolbox  ·  Evaluations</text>
+
+  <!-- Bridge Connector -->
+  <line x1="696" y1="222" x2="722" y2="222" stroke="#475569" stroke-width="2" marker-start="url(#arrSlateRev)"/>
+  <rect x="724" y="198" width="152" height="48" rx="24" fill="#0F172A" stroke="#0078D4" stroke-width="1.8"/>
+  <text x="800" y="218" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">Hosted Agents</text>
+  <text x="800" y="235" text-anchor="middle" fill="#7DD3FC" font-size="11" font-weight="700">on Customer AKS</text>
+  <line x1="878" y1="222" x2="904" y2="222" stroke="#475569" stroke-width="2" marker-end="url(#arrSlate)"/>
+
+  <!-- Customer-Managed AKS Box -->
+  <rect x="908" y="188" width="636" height="68" rx="10" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="908" y="188" width="7" height="68" rx="3.5" fill="#0078D4"/>
+  <text x="930" y="214" fill="#0C4A6E" font-size="15" font-weight="800">Customer-Managed AKS Cluster (Platform Team Ownership)</text>
+  <text x="930" y="238" fill="#475569" font-size="12.5" font-weight="600">AKS nodes &amp; VNet  ·  Entra Workload ID  ·  K8s NetworkPolicies &amp; Azure Policy  ·  Azure Monitor</text>
+
+  <!-- Band 2: Example Production Use Case (5-Step Flow) -->
+  <rect x="36" y="284" width="1528" height="270" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="297" width="600" height="26" rx="6" fill="#0078D4"/>
+  <text x="356" y="314.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">EXAMPLE USE CASE  ·  INVESTIGATE FAILED AZURE PIPELINE &amp; DEPLOY SAFELY</text>
+  <text x="1540" y="314" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Read-only diagnostics + propose-only PRs before human sign-off</text>
+
+  <!-- Critical Gate Top Badge above Step 4 -->
+  <rect x="1008" y="325" width="184" height="22" rx="11" fill="#DC2626"/>
+  <text x="1100" y="340" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.6">★ CRITICAL GATE  ·  HITL</text>
+
+  <!-- Step 1 Card -->
+  <rect x="56" y="344" width="270" height="148" rx="12" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.6"/>
+  <rect x="56" y="344" width="270" height="6" rx="3" fill="#4F46E5"/>
+  <circle cx="84" cy="376" r="14" fill="#4F46E5"/>
+  <text x="84" y="381" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">1</text>
+  <!-- Rocket/Pipeline icon -->
+  <rect x="274" y="362" width="32" height="26" rx="6" fill="#EEF2FF"/>
+  <path d="M 283 375 L 291 368 L 291 372 L 298 372 L 298 378 L 291 378 L 291 382 Z" fill="#4F46E5"/>
+  <text x="74" y="416" fill="#0F172A" font-size="16" font-weight="800">Pipeline Failure</text>
+  <text x="74" y="439" fill="#475569" font-size="12.2" font-weight="500">Azure Pipelines flags a</text>
+  <text x="74" y="456" fill="#475569" font-size="12.2" font-weight="500">failed AKS deployment run</text>
+  <text x="74" y="479" fill="#4F46E5" font-size="10.8" font-weight="800">AZURE PIPELINES EVENT</text>
+
+  <line x1="326" y1="418" x2="355" y2="418" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+
+  <!-- Step 2 Card -->
+  <rect x="359" y="344" width="270" height="148" rx="12" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="359" y="344" width="270" height="6" rx="3" fill="#0284C7"/>
+  <circle cx="387" cy="376" r="14" fill="#0284C7"/>
+  <text x="387" y="381" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">2</text>
+  <!-- Search/Log icon -->
+  <rect x="577" y="362" width="32" height="26" rx="6" fill="#E0F2FE"/>
+  <circle cx="591" cy="373" r="6" fill="none" stroke="#0284C7" stroke-width="2.2"/>
+  <line x1="595" y1="378" x2="601" y2="383" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="377" y="416" fill="#0F172A" font-size="16" font-weight="800">Analyze Logs</text>
+  <text x="377" y="439" fill="#475569" font-size="12.2" font-weight="500">Hosted agent queries Azure</text>
+  <text x="377" y="456" fill="#475569" font-size="12.2" font-weight="500">Monitor &amp; AKS pod telemetry</text>
+  <text x="377" y="479" fill="#0284C7" font-size="10.8" font-weight="800">SCOPED READ-ONLY ACCESS</text>
+
+  <line x1="629" y1="418" x2="658" y2="418" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+
+  <!-- Step 3 Card -->
+  <rect x="662" y="344" width="270" height="148" rx="12" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.6"/>
+  <rect x="662" y="344" width="270" height="6" rx="3" fill="#0078D4"/>
+  <circle cx="690" cy="376" r="14" fill="#0078D4"/>
+  <text x="690" y="381" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">3</text>
+  <!-- Gear/Fix icon -->
+  <rect x="880" y="362" width="32" height="26" rx="6" fill="#EFF6FF"/>
+  <circle cx="896" cy="375" r="5.5" fill="none" stroke="#0078D4" stroke-width="2.2"/>
+  <line x1="896" y1="366" x2="896" y2="384" stroke="#0078D4" stroke-width="1.6"/>
+  <line x1="887" y1="375" x2="905" y2="375" stroke="#0078D4" stroke-width="1.6"/>
+  <text x="680" y="416" fill="#0F172A" font-size="16" font-weight="800">Recommend Fix</text>
+  <text x="680" y="439" fill="#475569" font-size="12.2" font-weight="500">Synthesizes root cause &amp;</text>
+  <text x="680" y="456" fill="#475569" font-size="12.2" font-weight="500">opens PR / infra patch diff</text>
+  <text x="680" y="479" fill="#0078D4" font-size="10.8" font-weight="800">PROPOSE-ONLY · NO PROD WRITE</text>
+
+  <line x1="932" y1="418" x2="961" y2="418" stroke="#DC2626" stroke-width="2.6" marker-end="url(#arrRed)"/>
+
+  <!-- Step 4 Card (Highlighted Critical Gate) -->
+  <rect x="965" y="344" width="270" height="148" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.4"/>
+  <rect x="965" y="344" width="270" height="6" rx="3" fill="#DC2626"/>
+  <circle cx="993" cy="376" r="14" fill="#DC2626"/>
+  <text x="993" y="381" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">4</text>
+  <!-- Human Check Icon -->
+  <rect x="1183" y="362" width="32" height="26" rx="6" fill="#FEE2E2"/>
+  <circle cx="1196" cy="371" r="4" fill="#DC2626"/>
+  <path d="M 1189 383 Q 1196 376 1203 383" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 1204 374 L 1207 377 L 1212 370" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <text x="983" y="416" fill="#7F1D1D" font-size="16" font-weight="800">Human Approval</text>
+  <text x="983" y="439" fill="#450A0A" font-size="12.2" font-weight="600">Engineer verifies diff, blast</text>
+  <text x="983" y="456" fill="#450A0A" font-size="12.2" font-weight="600">radius &amp; approves prod stage</text>
+  <text x="983" y="479" fill="#DC2626" font-size="10.8" font-weight="800">MANDATORY SAFETY BOUNDARY</text>
+
+  <line x1="1235" y1="418" x2="1264" y2="418" stroke="#059669" stroke-width="2.6" marker-end="url(#arrGreen)"/>
+
+  <!-- Step 5 Card -->
+  <rect x="1268" y="344" width="270" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="1268" y="344" width="270" height="6" rx="3" fill="#059669"/>
+  <circle cx="1296" cy="376" r="14" fill="#059669"/>
+  <text x="1296" y="381" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">5</text>
+  <!-- Shield/Deploy Icon -->
+  <rect x="1486" y="362" width="32" height="26" rx="6" fill="#D1FAE5"/>
+  <path d="M 1502 367 L 1510 370 L 1510 376 Q 1510 382 1502 385 Q 1494 382 1494 376 L 1494 370 Z" fill="#059669"/>
+  <text x="1286" y="416" fill="#064E3B" font-size="16" font-weight="800">Deploy Safely</text>
+  <text x="1286" y="439" fill="#065F46" font-size="12.2" font-weight="500">Audited Azure Pipeline rolls</text>
+  <text x="1286" y="456" fill="#065F46" font-size="12.2" font-weight="500">out fix to AKS with checks</text>
+  <text x="1286" y="479" fill="#059669" font-size="10.8" font-weight="800">AUDITED PRODUCTION ROLLOUT</text>
+
+  <!-- Band 2 Bottom Callout Quote -->
+  <rect x="56" y="505" width="1482" height="36" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="797" y="527.5" text-anchor="middle" fill="#92400E" font-size="12.8" font-weight="700">“An agent that recommends a change is useful. One that applies it without a person in the loop turns a bad suggestion into an incident.”</text>
+
+  <!-- Band 3: Five Production Controls -->
+  <rect x="36" y="568" width="1528" height="324" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="581" width="526" height="26" rx="6" fill="#0F172A"/>
+  <text x="319" y="598.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">KEY LESSONS  ·  5 PRODUCTION CONTROLS ON CUSTOMER-MANAGED AKS</text>
+  <text x="1540" y="598" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Preventive identity &amp; policy controls paired with observability and human approval</text>
+
+  <!-- Control 1 -->
+  <rect x="56" y="622" width="280" height="254" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="56" y="622" width="280" height="6" rx="3" fill="#0078D4"/>
+  <circle cx="84" cy="652" r="13" fill="#0078D4"/>
+  <text x="84" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">1</text>
+  <text x="108" y="657" fill="#0078D4" font-size="11" font-weight="800">CI/CD AUTOMATION</text>
+  <text x="74" y="688" fill="#0F172A" font-size="15.5" font-weight="800">Automate Agent Deploy</text>
+  <text x="74" y="707" fill="#0F172A" font-size="15.5" font-weight="800">via Azure Pipelines</text>
+  <text x="74" y="736" fill="#475569" font-size="12.2" font-weight="500">• Build &amp; sign agent containers</text>
+  <text x="74" y="758" fill="#475569" font-size="12.2" font-weight="500">• Promote immutable releases</text>
+  <text x="74" y="780" fill="#475569" font-size="12.2" font-weight="500">• Enforce environment gates</text>
+  <text x="74" y="802" fill="#475569" font-size="12.2" font-weight="500">• Eliminate ad-hoc manual pushes</text>
+  <rect x="72" y="836" width="248" height="26" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="196" y="853" text-anchor="middle" fill="#1D4ED8" font-size="10.8" font-weight="700">OSS: GitHub Actions · Argo CD · Flux</text>
+
+  <!-- Control 2 -->
+  <rect x="357" y="622" width="280" height="254" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="357" y="622" width="280" height="6" rx="3" fill="#4F46E5"/>
+  <circle cx="385" cy="652" r="13" fill="#4F46E5"/>
+  <text x="385" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">2</text>
+  <text x="409" y="657" fill="#4F46E5" font-size="11" font-weight="800">IDENTITY GOVERNANCE</text>
+  <text x="375" y="688" fill="#0F172A" font-size="15.5" font-weight="800">Entra Workload ID &amp;</text>
+  <text x="375" y="707" fill="#0F172A" font-size="15.5" font-weight="800">Least Privilege RBAC</text>
+  <text x="375" y="736" fill="#475569" font-size="12.2" font-weight="500">• Passwordless OIDC pod tokens</text>
+  <text x="375" y="758" fill="#475569" font-size="12.2" font-weight="500">• Scope agent identities strictly</text>
+  <text x="375" y="780" fill="#475569" font-size="12.2" font-weight="500">• Separate read vs write roles</text>
+  <text x="375" y="802" fill="#475569" font-size="12.2" font-weight="500">• Zero static secrets or PATs</text>
+  <rect x="373" y="836" width="248" height="26" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="497" y="853" text-anchor="middle" fill="#4338CA" font-size="10.8" font-weight="700">OSS: SPIFFE / SPIRE · K8s RBAC</text>
+
+  <!-- Control 3 -->
+  <rect x="658" y="622" width="280" height="254" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="658" y="622" width="280" height="6" rx="3" fill="#0284C7"/>
+  <circle cx="686" cy="652" r="13" fill="#0284C7"/>
+  <text x="686" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">3</text>
+  <text x="710" y="657" fill="#0284C7" font-size="11" font-weight="800">ISOLATION &amp; GUARDRAILS</text>
+  <text x="676" y="688" fill="#0F172A" font-size="15.5" font-weight="800">K8s Network Policies</text>
+  <text x="676" y="707" fill="#0F172A" font-size="15.5" font-weight="800">&amp; Azure Policy on AKS</text>
+  <text x="676" y="736" fill="#475569" font-size="12.2" font-weight="500">• Default-deny ingress &amp; egress</text>
+  <text x="676" y="758" fill="#475569" font-size="12.2" font-weight="500">• Restrict allowed MCP endpoints</text>
+  <text x="676" y="780" fill="#475569" font-size="12.2" font-weight="500">• Block privileged agent pods</text>
+  <text x="676" y="802" fill="#475569" font-size="12.2" font-weight="500">• Enforce cluster policy compliance</text>
+  <rect x="674" y="836" width="248" height="26" rx="6" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="798" y="853" text-anchor="middle" fill="#0369A1" font-size="10.8" font-weight="700">OSS: Cilium · Kyverno / OPA</text>
+
+  <!-- Control 4 -->
+  <rect x="959" y="622" width="280" height="254" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="959" y="622" width="280" height="6" rx="3" fill="#0D9488"/>
+  <circle cx="987" cy="652" r="13" fill="#0D9488"/>
+  <text x="987" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">4</text>
+  <text x="1011" y="657" fill="#0D9488" font-size="11" font-weight="800">FULL TELEMETRY</text>
+  <text x="977" y="688" fill="#0F172A" font-size="15.5" font-weight="800">Monitor Agent Activity</text>
+  <text x="977" y="707" fill="#0F172A" font-size="15.5" font-weight="800">with Azure Monitor</text>
+  <text x="977" y="736" fill="#475569" font-size="12.2" font-weight="500">• Trace every tool &amp; prompt call</text>
+  <text x="977" y="758" fill="#475569" font-size="12.2" font-weight="500">• Audit identity, latency &amp; cost</text>
+  <text x="977" y="780" fill="#475569" font-size="12.2" font-weight="500">• Alert on anomalous API bursts</text>
+  <text x="977" y="802" fill="#475569" font-size="12.2" font-weight="500">• Pair AKS metrics + App Insights</text>
+  <rect x="975" y="836" width="248" height="26" rx="6" fill="#CCFBF1" stroke="#99F6E4" stroke-width="1"/>
+  <text x="1099" y="853" text-anchor="middle" fill="#0F766E" font-size="10.8" font-weight="700">OSS: OTel GenAI · Langfuse</text>
+
+  <!-- Control 5 (Critical Highlight) -->
+  <rect x="1260" y="622" width="280" height="254" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.2"/>
+  <rect x="1260" y="622" width="280" height="6" rx="3" fill="#DC2626"/>
+  <circle cx="1288" cy="652" r="13" fill="#DC2626"/>
+  <text x="1288" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">5</text>
+  <text x="1312" y="657" fill="#DC2626" font-size="11" font-weight="800">★ STRONGEST CONTROL</text>
+  <text x="1278" y="688" fill="#7F1D1D" font-size="15.5" font-weight="800">Human Approval Before</text>
+  <text x="1278" y="707" fill="#7F1D1D" font-size="15.5" font-weight="800">Critical Prod Changes</text>
+  <text x="1278" y="736" fill="#450A0A" font-size="12.2" font-weight="600">• Gate prod infra &amp; cluster diffs</text>
+  <text x="1278" y="758" fill="#450A0A" font-size="12.2" font-weight="600">• Stop bad suggestions pre-apply</text>
+  <text x="1278" y="780" fill="#450A0A" font-size="12.2" font-weight="600">• Enforce accountability in CI/CD</text>
+  <text x="1278" y="802" fill="#450A0A" font-size="12.2" font-weight="600">• Completes identity &amp; policy layer</text>
+  <rect x="1276" y="836" width="248" height="26" rx="6" fill="#DC2626"/>
+  <text x="1400" y="853" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">Azure Approvals · GitHub Env</text>
+
+  <!-- Band 4: Key Takeaway Strip -->
+  <rect x="36" y="908" width="1528" height="108" rx="14" fill="#0F172A"/>
+  <rect x="36" y="908" width="9" height="108" rx="4.5" fill="#0078D4"/>
+  <rect x="64" y="928" width="176" height="32" rx="8" fill="#0078D4"/>
+  <text x="152" y="948.5" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.9">KEY TAKEAWAY</text>
+  <text x="260" y="946" fill="#FFFFFF" font-size="17" font-weight="800">AI agents do not eliminate DevOps — they expand its responsibilities from automating tasks</text>
+  <text x="260" y="972" fill="#7DD3FC" font-size="17" font-weight="800">to building secure, reliable, human-accountable platforms for intelligent automation.</text>
+  <text x="260" y="998" fill="#94A3B8" font-size="12.2" font-weight="600">Foundry Hosted Agents on Customer-Managed AKS  ·  Azure Pipelines  ·  Entra Workload ID  ·  K8s NetworkPolicies  ·  Azure Monitor  ·  Mandatory Human Approval</text>
+
+  <!-- Footer -->
+  <text x="38" y="1044" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/ai-agents-mcp/  ·  Hosted AI Agents on Customer-Managed AKS &amp; Azure DevOps Reference Architecture</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion to 6-Lab Managed Hosted LangGraph Agents in Foundry Agent Service</text>
+</svg>
