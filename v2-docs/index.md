@@ -1482,6 +1482,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## AWS 3-Tier Architecture Security Checklist: Zero-Internet Data Tier
+
+!!! info "Your Database Should Not Know the Internet Exists — Security Group-to-Security Group Trust Chains"
+    Locking down a 3-tier **[AWS](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)** workload hinges on strict layer isolation: keep **only the External [ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)** in the public subnet (with **[ACM](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)** HTTPS redirect and **[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)**), isolate the Internal ALB and EC2 compute in private subnets (with **[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)**, **[SSM Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html)** instead of SSH, and **`IMDSv2`**), and reach **[Amazon DynamoDB](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-ddb.html)** solely via a **VPC Gateway Endpoint** with **[KMS encryption](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html)** and **[PITR](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery.html)**. Expand below or inspect the full tier-by-tier table in [AWS Cloud](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AWS 3-Tier · ALB + WAF + ACM · SG-to-SG · Private EC2 + SSM + IMDSv2 · DynamoDB VPC Endpoint + KMS + PITR · GuardDuty</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand AWS 3-Tier Architecture Security Checklist &amp; SG-to-SG Trust Chain Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![3-Tier Architecture: AWS Security Checklist by Nubenetes](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AWS 3-Tier Security Checklist diagram" }
+
+</div>
+
+1. **Presentation Tier — Public Subnet ([ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html), [ACM](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html), [WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html))**
+    - Only the External ALB sits in the public subnet; enforce HTTPS-only (`443`) with HTTP-to-HTTPS redirect and AWS WAF managed rules + rate limiting.
+2. **Application Tier — Private Subnets ([SG-to-SG](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html), [SSM](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html), [IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html))**
+    - Internal ALB accepts traffic only from the External ALB Security Group; EC2 instances hold zero public IPs, accept only the Internal ALB SG, use least-privilege IAM instance profiles (no static keys), replace SSH with SSM Session Manager, and enforce `IMDSv2`.
+3. **Data Tier — Zero-Internet DynamoDB ([VPC Gateway Endpoint](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-ddb.html), [KMS](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html), [PITR](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery.html))**
+    - Route database traffic over a private VPC Gateway Endpoint (never the public internet), scope IAM policies per table and action, encrypt at rest via AWS KMS, and enable Point-in-Time Recovery (`PITR`).
+4. **Across All Tiers &amp; The Quiet Hero ([CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html), [Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html), [GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html), [CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html))**
+    - Enable CloudTrail, VPC Flow Logs, GuardDuty, and CloudWatch alarms across every tier — and use **Security Groups referencing other Security Groups** so each tier trusts only the tier directly in front of it.
+
+👉 [**Explore the full AWS 3-Tier Security Checklist &amp; Landing Zone blueprints in AWS Cloud →**](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"

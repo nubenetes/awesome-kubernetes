@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAws" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#232F3E"/>
+    </linearGradient>
+    <marker id="arrDark3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrDarkBoth" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 9 1.5 L 0 5 L 9 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrDashUp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrBlue3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrAws)"/>
+  <text x="42" y="44" fill="#FCD34D" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES AWS SECURITY &amp; NETWORK ARCHITECTURE BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">3-Tier Architecture: AWS Security Checklist</text>
+  <text x="42" y="107" fill="#CBD5E1" font-size="13.5" font-weight="500">Your database should not know the internet exists — Security Group-to-Security Group trust chains across Public, Private &amp; Data tiers</text>
+
+  <rect x="1198" y="37" width="358" height="46" rx="23" fill="#0F172A" stroke="#FF9900" stroke-width="1.6"/>
+  <text x="1377" y="65" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="800" letter-spacing="0.9">ZERO PUBLIC DB  ·  SG-TO-SG TRUST CHAIN</text>
+
+  <!-- Band 1: Architecture Flow -->
+  <rect x="36" y="138" width="1528" height="476" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="150" width="430" height="25" rx="6" fill="#0F172A"/>
+  <text x="271" y="167" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">END-TO-END TRAFFIC &amp; SECURITY BOUNDARIES</text>
+  <text x="1544" y="167" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Strict left-to-right isolation: each tier trusts only the Security Group of the tier immediately in front of it</text>
+
+  <!-- Col 1: User -->
+  <rect x="56" y="222" width="174" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="56" y="222" width="174" height="6" rx="3" fill="#EA580C"/>
+  <circle cx="143" cy="264" r="14" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <path d="M 121 296 Q 143 278 165 296" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="143" y="320" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">User</text>
+  <text x="143" y="340" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="500">HTTPS Client</text>
+  <text x="143" y="356" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">PUBLIC INTERNET</text>
+
+  <!-- User -> External ALB arrow -->
+  <rect x="234" y="256" width="68" height="20" rx="5" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="268" y="270" text-anchor="middle" fill="#1D4ED8" font-size="10.2" font-weight="800">HTTPS :443</text>
+  <line x1="234" y1="292" x2="302" y2="292" stroke="#0F172A" stroke-width="2.4" marker-start="url(#arrDarkBoth)" marker-end="url(#arrDark3)"/>
+
+  <!-- Col 2: Public Subnet -->
+  <rect x="306" y="188" width="320" height="410" rx="12" fill="#FAF5FF" fill-opacity="0.6" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="322" y="198" width="288" height="24" rx="6" fill="#7C3AED"/>
+  <text x="466" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.6">PUBLIC SUBNET  ·  PRESENTATION TIER</text>
+
+  <!-- External ALB Card -->
+  <rect x="324" y="232" width="284" height="126" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+  <rect x="324" y="232" width="284" height="5" rx="2.5" fill="#7C3AED"/>
+  <rect x="340" y="248" width="52" height="26" rx="6" fill="#7C3AED"/>
+  <text x="366" y="265" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">ALB</text>
+  <text x="404" y="266" fill="#0F172A" font-size="16" font-weight="800">External ALB</text>
+  <text x="340" y="294" fill="#475569" font-size="12.2" font-weight="500">Only resource in public subnet</text>
+  <text x="340" y="314" fill="#475569" font-size="12.2" font-weight="500">Port 443 only · HTTP→HTTPS redirect</text>
+  <text x="340" y="338" fill="#6D28D9" font-size="11" font-weight="800">PRESENTATION TIER ENTRYPOINT</text>
+
+  <!-- Upward arrows from WAF & ACM -->
+  <line x1="391" y1="432" x2="391" y2="362" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUp)"/>
+  <text x="401" y="402" fill="#475569" font-size="11.5" font-weight="700">filter</text>
+  <line x1="541" y1="432" x2="541" y2="362" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUp)"/>
+  <text x="551" y="402" fill="#475569" font-size="11.5" font-weight="700">TLS</text>
+
+  <!-- AWS WAF Card -->
+  <rect x="324" y="434" width="134" height="148" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="324" y="434" width="134" height="5" rx="2.5" fill="#DC2626"/>
+  <rect x="356" y="448" width="70" height="26" rx="6" fill="#DC2626"/>
+  <text x="391" y="465" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">WAF</text>
+  <text x="391" y="496" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">AWS WAF</text>
+  <text x="391" y="518" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Web ACL</text>
+  <text x="391" y="537" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Managed rules</text>
+  <text x="391" y="556" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">&amp; rate limiting</text>
+
+  <!-- AWS ACM Card -->
+  <rect x="474" y="434" width="134" height="148" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+  <rect x="474" y="434" width="134" height="5" rx="2.5" fill="#E11D48"/>
+  <rect x="506" y="448" width="70" height="26" rx="6" fill="#E11D48"/>
+  <text x="541" y="465" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">ACM</text>
+  <text x="541" y="496" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">AWS ACM</text>
+  <text x="541" y="518" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">TLS certificate</text>
+  <text x="541" y="537" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">HTTPS enforced</text>
+  <text x="541" y="556" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="500">Managed renew</text>
+
+  <!-- SG-to-SG arrow Col 2 -> Col 3 -->
+  <rect x="633" y="256" width="68" height="22" rx="5" fill="#0F172A"/>
+  <text x="667" y="271" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="800">SG to SG</text>
+  <line x1="630" y1="292" x2="704" y2="292" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arrDark3)"/>
+
+  <!-- Col 3: Private Subnets (Application Tier) -->
+  <rect x="708" y="188" width="420" height="410" rx="12" fill="#FFF7ED" fill-opacity="0.6" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="724" y="198" width="388" height="24" rx="6" fill="#EA580C"/>
+  <text x="918" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.6">PRIVATE SUBNETS  ·  APPLICATION TIER</text>
+
+  <!-- Internal ALB Card -->
+  <rect x="728" y="232" width="380" height="96" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+  <rect x="728" y="232" width="380" height="5" rx="2.5" fill="#7C3AED"/>
+  <rect x="744" y="248" width="52" height="26" rx="6" fill="#7C3AED"/>
+  <text x="770" y="265" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">ALB</text>
+  <text x="808" y="266" fill="#0F172A" font-size="15.5" font-weight="800">Internal ALB (No Public Access)</text>
+  <text x="744" y="294" fill="#475569" font-size="12" font-weight="500">Accepts traffic ONLY from External ALB Security Group</text>
+  <text x="744" y="314" fill="#6D28D9" font-size="11" font-weight="800">PRIVATE ROUTING  ·  NO INTERNET EXPOSURE</text>
+
+  <!-- Downward arrow Internal ALB -> EC2 -->
+  <line x1="918" y1="328" x2="918" y2="358" stroke="#0F172A" stroke-width="2.2" marker-end="url(#arrDark3)"/>
+  <text x="930" y="347" fill="#0F172A" font-size="11.2" font-weight="800">app port (SG to SG)</text>
+
+  <!-- EC2 Card -->
+  <rect x="728" y="362" width="380" height="104" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <rect x="728" y="362" width="380" height="5" rx="2.5" fill="#EA580C"/>
+  <rect x="744" y="378" width="52" height="26" rx="6" fill="#EA580C"/>
+  <text x="770" y="395" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">EC2</text>
+  <text x="808" y="396" fill="#0F172A" font-size="15.5" font-weight="800">Amazon EC2 (Application Tier)</text>
+  <text x="744" y="424" fill="#475569" font-size="12" font-weight="500">No public IPs · SG allows ONLY Internal ALB Security Group</text>
+  <text x="744" y="446" fill="#C2410C" font-size="11" font-weight="800">IMDSv2 ENFORCED  ·  ZERO STORED ACCESS KEYS</text>
+
+  <!-- Upward dashed arrows from IAM Role & SSM -->
+  <line x1="819" y1="504" x2="819" y2="470" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUp)"/>
+  <text x="829" y="492" fill="#475569" font-size="11" font-weight="700">temp creds</text>
+  <line x1="1017" y1="504" x2="1017" y2="470" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUp)"/>
+  <text x="1027" y="492" fill="#475569" font-size="11" font-weight="700">no SSH</text>
+
+  <!-- IAM Role Card -->
+  <rect x="728" y="506" width="182" height="78" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="742" y="518" width="46" height="22" rx="5" fill="#DC2626"/>
+  <text x="765" y="533" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">IAM</text>
+  <text x="796" y="534" fill="#0F172A" font-size="13.5" font-weight="800">IAM Role</text>
+  <text x="742" y="556" fill="#475569" font-size="11.5" font-weight="500">Least-privilege profile</text>
+  <text x="742" y="573" fill="#B91C1C" font-size="10.5" font-weight="700">Short-lived STS tokens</text>
+
+  <!-- SSM Card -->
+  <rect x="926" y="506" width="182" height="78" rx="10" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.5"/>
+  <rect x="940" y="518" width="46" height="22" rx="5" fill="#DB2777"/>
+  <text x="963" y="533" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">SSM</text>
+  <text x="994" y="534" fill="#0F172A" font-size="13.5" font-weight="800">Systems Mgr</text>
+  <text x="940" y="556" fill="#475569" font-size="11.5" font-weight="500">Session Manager</text>
+  <text x="940" y="573" fill="#9D174D" font-size="10.5" font-weight="700">Zero port 22 / bastion</text>
+
+  <!-- Arrow Col 3 -> Col 4 (VPC Gateway Endpoint) -->
+  <rect x="1132" y="382" width="88" height="22" rx="5" fill="#2563EB"/>
+  <text x="1176" y="397" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">VPC Endpoint</text>
+  <line x1="1130" y1="418" x2="1222" y2="418" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arrBlue3)"/>
+  <text x="1176" y="438" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="700">Private AWS</text>
+
+  <!-- Col 4: Data Tier (DynamoDB) -->
+  <rect x="1226" y="188" width="318" height="410" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="1242" y="198" width="286" height="24" rx="6" fill="#2563EB"/>
+  <text x="1385" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.6">DATA TIER  ·  ZERO PUBLIC INTERNET</text>
+
+  <!-- AWS KMS Card -->
+  <rect x="1244" y="232" width="282" height="90" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="1244" y="232" width="282" height="5" rx="2.5" fill="#DC2626"/>
+  <rect x="1260" y="248" width="52" height="24" rx="6" fill="#DC2626"/>
+  <text x="1286" y="264" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">KMS</text>
+  <text x="1322" y="265" fill="#0F172A" font-size="15" font-weight="800">AWS KMS</text>
+  <text x="1260" y="292" fill="#475569" font-size="12" font-weight="500">Encryption at rest with managed</text>
+  <text x="1260" y="309" fill="#475569" font-size="12" font-weight="500">keys &amp; key policy boundaries</text>
+
+  <!-- Downward dashed arrow KMS -> DynamoDB -->
+  <line x1="1385" y1="322" x2="1385" y2="358" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUp)"/>
+  <text x="1396" y="344" fill="#475569" font-size="11.5" font-weight="700">encrypt</text>
+
+  <!-- Amazon DynamoDB Card -->
+  <rect x="1244" y="362" width="282" height="148" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="1244" y="362" width="282" height="5" rx="2.5" fill="#2563EB"/>
+  <rect x="1260" y="378" width="52" height="24" rx="6" fill="#2563EB"/>
+  <text x="1286" y="394" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">DDB</text>
+  <text x="1322" y="395" fill="#0F172A" font-size="15" font-weight="800">Amazon DynamoDB</text>
+  <text x="1260" y="424" fill="#1E293B" font-size="12" font-weight="600">• VPC Gateway Endpoint only</text>
+  <text x="1260" y="444" fill="#1E293B" font-size="12" font-weight="600">• Table- &amp; action-scoped IAM</text>
+  <text x="1260" y="464" fill="#1E293B" font-size="12" font-weight="600">• KMS encryption at rest</text>
+  <text x="1260" y="484" fill="#1E293B" font-size="12" font-weight="600">• Point-in-Time Recovery (PITR)</text>
+
+  <!-- Data Tier Summary Box -->
+  <rect x="1244" y="520" width="282" height="64" rx="8" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1385" y="544" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Zero Internet Route Required</text>
+  <text x="1385" y="564" text-anchor="middle" fill="#1E40AF" font-size="11.5" font-weight="500">Traffic stays on AWS backbone via VPC Endpoint</text>
+
+  <!-- Band 2: Security Checklist By Tier -->
+  <rect x="36" y="628" width="1528" height="296" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="640" width="320" height="24" rx="6" fill="#0F172A"/>
+  <text x="216" y="656.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">SECURITY CHECKLIST BY TIER</text>
+  <text x="1544" y="656.5" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Production hardening controls across network, compute, identity, data, and observability</text>
+
+  <!-- Presentation Checklist -->
+  <rect x="56" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#C4B5FD" stroke-width="1.5"/>
+  <rect x="56" y="674" width="478" height="32" rx="8" fill="#7C3AED"/>
+  <text x="295" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Presentation Tier (Public Subnet)</text>
+  <text x="74" y="732" fill="#0F172A" font-size="12.8" font-weight="600">✓  Only the External ALB sits in the public subnet</text>
+  <text x="74" y="762" fill="#0F172A" font-size="12.8" font-weight="600">✓  HTTPS only: ACM certificate + HTTP→HTTPS redirect</text>
+  <text x="74" y="792" fill="#0F172A" font-size="12.8" font-weight="600">✓  AWS WAF on ALB: managed rules &amp; rate limiting</text>
+  <text x="74" y="822" fill="#0F172A" font-size="12.8" font-weight="600">✓  ALB Security Group allows inbound port 443 only</text>
+
+  <!-- Application Checklist -->
+  <rect x="561" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#FDBA74" stroke-width="1.5"/>
+  <rect x="561" y="674" width="478" height="32" rx="8" fill="#EA580C"/>
+  <text x="800" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Application Tier (Private Subnets)</text>
+  <text x="579" y="732" fill="#0F172A" font-size="12.8" font-weight="600">✓  Internal ALB accepts traffic only from External ALB SG</text>
+  <text x="579" y="762" fill="#0F172A" font-size="12.8" font-weight="600">✓  EC2 in private subnets (no public IPs); SG → Internal ALB</text>
+  <text x="579" y="792" fill="#0F172A" font-size="12.8" font-weight="600">✓  Least-privilege IAM Role (profile) — zero static keys</text>
+  <text x="579" y="822" fill="#0F172A" font-size="12.8" font-weight="600">✓  SSM Session Manager (no SSH) &amp; IMDSv2 enforced</text>
+
+  <!-- Data Checklist -->
+  <rect x="1066" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="1066" y="674" width="478" height="32" rx="8" fill="#2563EB"/>
+  <text x="1305" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Data Tier (Amazon DynamoDB)</text>
+  <text x="1084" y="732" fill="#0F172A" font-size="12.8" font-weight="600">✓  Access via VPC Gateway Endpoint — never internet</text>
+  <text x="1084" y="762" fill="#0F172A" font-size="12.8" font-weight="600">✓  IAM policy scoped strictly to tables and actions</text>
+  <text x="1084" y="792" fill="#0F172A" font-size="12.8" font-weight="600">✓  Encryption at rest enforced with AWS KMS</text>
+  <text x="1084" y="822" fill="#0F172A" font-size="12.8" font-weight="600">✓  Point-in-Time Recovery (PITR) enabled for rollback</text>
+
+  <!-- Across All Tiers Bar -->
+  <rect x="56" y="872" width="1488" height="38" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="800" y="896" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">ACROSS ALL TIERS:   ✓ AWS CloudTrail (API Audit)   ·   ✓ VPC Flow Logs (Network Telemetry)   ·   ✓ Amazon GuardDuty (Threat Detection)   ·   ✓ CloudWatch Alarms (Errors &amp; Unusual Traffic)</text>
+
+  <!-- Band 3: Key Architectural Takeaway -->
+  <rect x="36" y="938" width="1528" height="88" rx="14" fill="#0F172A"/>
+  <rect x="36" y="938" width="9" height="88" rx="4.5" fill="#FF9900"/>
+  <rect x="64" y="965" width="198" height="34" rx="8" fill="#FF9900"/>
+  <text x="163" y="986.5" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800" letter-spacing="0.8">QUIET HERO PRINCIPLE</text>
+  <text x="284" y="974" fill="#FFFFFF" font-size="16.2" font-weight="800">Security groups that reference other security groups — rather than IP ranges — are the quiet heroes here.</text>
+  <text x="284" y="1001" fill="#FDE68A" font-size="14.5" font-weight="600">Each tier trusts only the tier in front of it; commonly skipped controls (IMDSv2, VPC Endpoint policies, PITR) seal the architecture.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1048" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/aws/  ·  3-Tier Architecture: AWS Security Checklist  ·  Zero-Internet Data Tier</text>
+  <text x="1562" y="1048" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion to AWS Landing Zones (Core vs. Platform)</text>
+</svg>

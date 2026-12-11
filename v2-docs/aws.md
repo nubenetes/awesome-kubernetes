@@ -65,6 +65,30 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
 </center>
 
+## Architectural Blueprint: AWS 3-Tier Architecture Security Checklist
+
+!!! info "Your Database Should Not Know the Internet Exists (SG-to-SG Trust Chains)"
+    Hardening a 3-tier AWS workload starts with strict layer isolation: **only the External ALB** sits in a public subnet, application compute runs in private subnets with zero public IPs, and your database sits behind a private **VPC Gateway Endpoint** with no internet route. Crucially, **Security Groups referencing other Security Groups — rather than brittle IP CIDR ranges — ensure each tier trusts only the tier immediately in front of it**.
+
+| Tier | Mandatory Production Security Checklist | Primary AWS Controls and Official Documentation | Commonly Skipped / High-Impact Guardrails |
+| :--- | :--- | :--- | :--- |
+| **Presentation Tier** *(Public Subnet)* | Only the External ALB sits in the public subnet; enforce HTTPS-only with HTTP-to-HTTPS redirect; attach Web Application Firewall rules and rate limiting; allow inbound port `443` only on the ALB Security Group | **[Application Load Balancer (ALB)](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)** · **[AWS Certificate Manager (ACM)](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)** · **[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)** · **[VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)** | Rate limiting and HTTP→HTTPS redirect enforcement |
+| **Application Tier** *(Private Subnets)* | Internal ALB accepts traffic only from External ALB SG; EC2 instances have no public IPs; EC2 SG allows only Internal ALB SG; use least-privilege IAM instance profile with zero stored static access keys; replace SSH with Session Manager and enforce `IMDSv2` | **[Internal ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)** · **[IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)** · **[SSM Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html)** · **[IMDSv2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html)** | **`IMDSv2` enforcement** (blocks SSRF credential theft) and zero SSH bastions |
+| **Data Tier** *(Amazon DynamoDB)* | Route all traffic through a private VPC Gateway Endpoint (never the public internet); scope IAM policies strictly to specific tables and actions; enable encryption at rest with AWS KMS; turn on Point-in-Time Recovery (`PITR`) | **[DynamoDB VPC Gateway Endpoint](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-ddb.html)** · **[DynamoDB KMS Encryption](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html)** · **[Point-in-Time Recovery (PITR)](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/PointInTimeRecovery.html)** | **VPC Gateway Endpoint** policy restrictions and **`PITR`** continuous backups |
+| **Across All Tiers** *(Detection and Response)* | Enable API audit logging, network flow telemetry, continuous threat detection, and proactive operational/anomaly alarms across every tier | **[AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)** · **[VPC Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)** · **[Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)** · **[Amazon CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)** | Actionable alarms on 4xx/5xx spikes and East-West flow anomalies |
+
+!!! tip "The Quiet Hero: Security Group-to-Security Group References"
+    Using chained **[Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)** IDs (`External ALB SG → Internal ALB SG → EC2 SG`) instead of static IP ranges keeps Auto Scaling elasticity safe without manual firewall updates. Paired with **`IMDSv2`** on compute, a private **[VPC Gateway Endpoint](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-ddb.html)** for DynamoDB, and **`PITR`** continuous recovery, attackers cannot jump tiers or pivot from SSRF to cloud credentials.
+
+<center markdown="1">
+
+[![3-Tier Architecture: AWS Security Checklist by Nubenetes showing Public Subnet External ALB with WAF and ACM, Private Subnets Internal ALB and EC2 with IAM Role and SSM, and Zero-Internet DynamoDB Data Tier via VPC Gateway Endpoint and KMS](/images/nubenetes_aws_3tier_security_checklist.svg)](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
+
+</center>
+
+*Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Terraform and IaC](terraform.md) · [DevSecOps](devsecops.md).*
+
+
 
 ## AI Agents And MCP
 
