@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrSec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1933"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0078D4"/>
+    </linearGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrRed2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 126 L 16 126 Z" fill="url(#hdrSec)"/>
+  <text x="42" y="45" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES AZURE DEVSECOPS &amp; AI-ASSISTED IAC BLUEPRINT  ·  COPILOT FUSION ERA</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps</text>
+  <text x="42" y="109" fill="#DBEAFE" font-size="13.5" font-weight="500">AI can create valid configurations that are dangerously insecure — intelligent automation requires intelligent governance</text>
+
+  <rect x="1174" y="39" width="382" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#F87171" stroke-width="1.5"/>
+  <text x="1365" y="67" text-anchor="middle" fill="#FECACA" font-size="11.8" font-weight="800" letter-spacing="0.8">SUCCESSFUL EXECUTION ≠ SECURE EXECUTION</text>
+
+  <!-- Band 1: The DevSecOps Trap -->
+  <rect x="36" y="144" width="1528" height="312" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="157" width="664" height="26" rx="6" fill="#0F172A"/>
+  <text x="388" y="174.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">THE DEVSECOPS TRAP  ·  CONFUSING AI-GENERATED FIXES WITH SECURITY-APPROVED SOLUTIONS</text>
+  <text x="1540" y="174" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Agentic coding (e.g., GitHub Copilot Fusion) still requires DevSecOps verification</text>
+
+  <!-- Card 1: Common Mistake -->
+  <rect x="56" y="198" width="430" height="198" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+  <rect x="56" y="198" width="430" height="6" rx="3" fill="#DC2626"/>
+  <rect x="76" y="217" width="174" height="26" rx="6" fill="#DC2626"/>
+  <text x="163" y="234.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">✕  COMMON MISTAKE</text>
+  <text x="76" y="272" fill="#7F1D1D" font-size="17" font-weight="800">Blindly trusting AI-generated</text>
+  <text x="76" y="295" fill="#7F1D1D" font-size="17" font-weight="800">infrastructure or security</text>
+  <text x="76" y="318" fill="#7F1D1D" font-size="17" font-weight="800">configurations.</text>
+  <text x="76" y="348" fill="#450A0A" font-size="12.5" font-weight="500">Multi-model AI agents optimize for making tests</text>
+  <text x="76" y="366" fill="#450A0A" font-size="12.5" font-weight="500">and deployments pass — not least privilege or</text>
+  <text x="76" y="384" fill="#450A0A" font-size="12.5" font-weight="500">organizational compliance posture.</text>
+
+  <line x1="486" y1="297" x2="522" y2="297" stroke="#0F172A" stroke-width="2.6" marker-end="url(#arrDark)"/>
+
+  <!-- Card 2: Concrete Example (Azure Key Vault 403) -->
+  <rect x="526" y="198" width="548" height="198" rx="12" fill="#FFFFFF" stroke="#0078D4" stroke-width="1.8"/>
+  <rect x="526" y="198" width="548" height="6" rx="3" fill="#0078D4"/>
+  <rect x="546" y="217" width="256" height="26" rx="6" fill="#0078D4"/>
+  <text x="674" y="234.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">EXAMPLE  ·  AZURE KEY VAULT 403</text>
+  <text x="546" y="270" fill="#0F172A" font-size="16" font-weight="800">AI agent troubleshoots a Key Vault 403 Forbidden error</text>
+  <text x="546" y="293" fill="#475569" font-size="13" font-weight="500">Recommends assigning a broader Azure RBAC role (e.g., Contributor or</text>
+  <text x="546" y="312" fill="#475569" font-size="13" font-weight="500">Key Vault Administrator) instead of least-privilege Secrets User.</text>
+
+  <!-- Mini Status Panel inside Example -->
+  <rect x="546" y="328" width="508" height="54" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <circle cx="572" cy="355" r="11" fill="#F59E0B"/>
+  <circle cx="570" cy="353" r="4" fill="#FFFFFF"/>
+  <rect x="572" y="354" width="7" height="3" fill="#FFFFFF"/>
+  <text x="592" y="360" fill="#0C4A6E" font-size="13.5" font-weight="800">Azure Key Vault</text>
+  <rect x="720" y="339" width="144" height="32" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="792" y="359.5" text-anchor="middle" fill="#166534" font-size="12" font-weight="800">✓ Access Fixed</text>
+  <rect x="876" y="339" width="166" height="32" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="959" y="359.5" text-anchor="middle" fill="#991B1B" font-size="12" font-weight="800">⚠ Broad Permissions</text>
+
+  <line x1="1074" y1="297" x2="1110" y2="297" stroke="#DC2626" stroke-width="2.6" marker-end="url(#arrRed2)"/>
+
+  <!-- Card 3: Hidden Result -->
+  <rect x="1114" y="198" width="430" height="198" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+  <rect x="1114" y="198" width="430" height="6" rx="3" fill="#059669"/>
+  <rect x="1134" y="217" width="212" height="26" rx="6" fill="#0F172A"/>
+  <text x="1240" y="234.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">RESULT  ·  HIDDEN EXPOSURE</text>
+
+  <rect x="1134" y="255" width="390" height="54" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3"/>
+  <text x="1152" y="280" fill="#065F46" font-size="14.5" font-weight="800">✓  Application works immediately</text>
+  <text x="1152" y="298" fill="#047857" font-size="12" font-weight="600">HTTP 403 Forbidden error disappears in staging</text>
+
+  <rect x="1134" y="320" width="390" height="62" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="1152" y="346" fill="#991B1B" font-size="14.5" font-weight="800">✕  Introduces unnecessary security risk</text>
+  <text x="1152" y="366" fill="#7F1D1D" font-size="12" font-weight="600">Over-privileged identity expands breach blast radius</text>
+
+  <!-- Band 1 Bottom Quote -->
+  <rect x="56" y="409" width="1488" height="34" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="800" y="430.5" text-anchor="middle" fill="#92400E" font-size="12.8" font-weight="700">“AI-generated infrastructure should undergo the exact same architectural, RBAC, and policy scrutiny as code written by an engineer.”</text>
+
+  <!-- Band 2: Do This Instead (5 Mandatory Controls) -->
+  <rect x="36" y="472" width="1528" height="396" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="485" width="600" height="26" rx="6" fill="#0078D4"/>
+  <text x="356" y="502.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">DO THIS INSTEAD  ·  5 MANDATORY CONTROLS FOR AI-ASSISTED IAC</text>
+  <text x="1540" y="502" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Azure DevOps &amp; Terraform governance guardrails from plan inspection to human sign-off</text>
+
+  <!-- Control 1 -->
+  <rect x="56" y="528" width="280" height="322" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="56" y="528" width="280" height="6" rx="3" fill="#0078D4"/>
+  <circle cx="84" cy="560" r="13.5" fill="#0078D4"/>
+  <text x="84" y="565" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">1</text>
+  <text x="108" y="565" fill="#0078D4" font-size="11" font-weight="800">PLAN INSPECTION</text>
+  <text x="74" y="598" fill="#0F172A" font-size="16" font-weight="800">Review Terraform</text>
+  <text x="74" y="619" fill="#0F172A" font-size="16" font-weight="800">Plans Pre-Apply</text>
+  <text x="74" y="652" fill="#475569" font-size="12.5" font-weight="500">• Generate &amp; publish .tfplan</text>
+  <text x="74" y="676" fill="#475569" font-size="12.5" font-weight="500">• Inspect every diff in the PR</text>
+  <text x="74" y="700" fill="#475569" font-size="12.5" font-weight="500">• Catch broad IAM expansions</text>
+  <text x="74" y="724" fill="#475569" font-size="12.5" font-weight="500">• Spot unintended deletions</text>
+  <text x="74" y="748" fill="#475569" font-size="12.5" font-weight="500">• Apply only the saved plan</text>
+  <rect x="72" y="806" width="248" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="196" y="824" text-anchor="middle" fill="#1D4ED8" font-size="10.8" font-weight="700">terraform plan -out=tfplan</text>
+
+  <!-- Control 2 -->
+  <rect x="357" y="528" width="280" height="322" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="357" y="528" width="280" height="6" rx="3" fill="#4F46E5"/>
+  <circle cx="385" cy="560" r="13.5" fill="#4F46E5"/>
+  <text x="385" y="565" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">2</text>
+  <text x="409" y="565" fill="#4F46E5" font-size="11" font-weight="800">LEAST PRIVILEGE</text>
+  <text x="375" y="598" fill="#0F172A" font-size="16" font-weight="800">Enforce Least-</text>
+  <text x="375" y="619" fill="#0F172A" font-size="16" font-weight="800">Privilege RBAC</text>
+  <text x="375" y="652" fill="#475569" font-size="12.5" font-weight="500">• Reject Contributor quick fixes</text>
+  <text x="375" y="676" fill="#475569" font-size="12.5" font-weight="500">• Use scoped Key Vault roles</text>
+  <text x="375" y="700" fill="#475569" font-size="12.5" font-weight="500">• Bind Entra Workload IDs</text>
+  <text x="375" y="724" fill="#475569" font-size="12.5" font-weight="500">• Separate read vs write scopes</text>
+  <text x="375" y="748" fill="#475569" font-size="12.5" font-weight="500">• Minimize secret blast radius</text>
+  <rect x="373" y="806" width="248" height="28" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="497" y="824" text-anchor="middle" fill="#4338CA" font-size="10.8" font-weight="700">Azure RBAC · Key Vault Secrets User</text>
+
+  <!-- Control 3 -->
+  <rect x="658" y="528" width="280" height="322" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="658" y="528" width="280" height="6" rx="3" fill="#0284C7"/>
+  <circle cx="686" cy="560" r="13.5" fill="#0284C7"/>
+  <text x="686" y="565" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">3</text>
+  <text x="710" y="565" fill="#0284C7" font-size="11" font-weight="800">POLICY GUARDRAILS</text>
+  <text x="676" y="598" fill="#0F172A" font-size="16" font-weight="800">Validate Configs</text>
+  <text x="676" y="619" fill="#0F172A" font-size="16" font-weight="800">With Azure Policy</text>
+  <text x="676" y="652" fill="#475569" font-size="12.5" font-weight="500">• Enforce MG &amp; sub guardrails</text>
+  <text x="676" y="676" fill="#475569" font-size="12.5" font-weight="500">• Reject public endpoints early</text>
+  <text x="676" y="700" fill="#475569" font-size="12.5" font-weight="500">• Require TLS &amp; encryption</text>
+  <text x="676" y="724" fill="#475569" font-size="12.5" font-weight="500">• Catch non-compliant defaults</text>
+  <text x="676" y="748" fill="#475569" font-size="12.5" font-weight="500">• Block unsafe applies pre-run</text>
+  <rect x="674" y="806" width="248" height="28" rx="6" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="798" y="824" text-anchor="middle" fill="#0369A1" font-size="10.8" font-weight="700">Azure Policy · OPA / Kyverno</text>
+
+  <!-- Control 4 -->
+  <rect x="959" y="528" width="280" height="322" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="959" y="528" width="280" height="6" rx="3" fill="#0D9488"/>
+  <circle cx="987" cy="560" r="13.5" fill="#0D9488"/>
+  <text x="987" y="565" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">4</text>
+  <text x="1011" y="565" fill="#0D9488" font-size="11" font-weight="800">STATIC IAC SCAN</text>
+  <text x="977" y="598" fill="#0F172A" font-size="16" font-weight="800">Scan IaC: Checkov &amp;</text>
+  <text x="977" y="619" fill="#0F172A" font-size="16" font-weight="800">Defender for Cloud</text>
+  <text x="977" y="652" fill="#475569" font-size="12.5" font-weight="500">• Scan Terraform &amp; AVM on PRs</text>
+  <text x="977" y="676" fill="#475569" font-size="12.5" font-weight="500">• Flag overly permissive IAM</text>
+  <text x="977" y="700" fill="#475569" font-size="12.5" font-weight="500">• Integrate Defender DevOps</text>
+  <text x="977" y="724" fill="#475569" font-size="12.5" font-weight="500">• Enforce CIS &amp; WAF checks</text>
+  <text x="977" y="748" fill="#475569" font-size="12.5" font-weight="500">• Fail insecure merges cleanly</text>
+  <rect x="975" y="806" width="248" height="28" rx="6" fill="#CCFBF1" stroke="#99F6E4" stroke-width="1"/>
+  <text x="1099" y="824" text-anchor="middle" fill="#0F766E" font-size="10.8" font-weight="700">Checkov · Defender · Trivy</text>
+
+  <!-- Control 5 (Critical Highlight) -->
+  <rect x="1260" y="528" width="280" height="322" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.2"/>
+  <rect x="1260" y="528" width="280" height="6" rx="3" fill="#DC2626"/>
+  <circle cx="1288" cy="560" r="13.5" fill="#DC2626"/>
+  <text x="1288" y="565" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">5</text>
+  <text x="1312" y="565" fill="#DC2626" font-size="11" font-weight="800">★ SENSITIVE GATE</text>
+  <text x="1278" y="598" fill="#7F1D1D" font-size="16" font-weight="800">Require Human</text>
+  <text x="1278" y="619" fill="#7F1D1D" font-size="16" font-weight="800">Approval Pre-Prod</text>
+  <text x="1278" y="652" fill="#450A0A" font-size="12.5" font-weight="600">• Gate Key Vault &amp; RBAC diffs</text>
+  <text x="1278" y="676" fill="#450A0A" font-size="12.5" font-weight="600">• Verify security over speed</text>
+  <text x="1278" y="700" fill="#450A0A" font-size="12.5" font-weight="600">• Enforce named reviewers</text>
+  <text x="1278" y="724" fill="#450A0A" font-size="12.5" font-weight="600">• Equal scrutiny vs engineer code</text>
+  <text x="1278" y="748" fill="#450A0A" font-size="12.5" font-weight="600">• Block silent prod exposures</text>
+  <rect x="1276" y="806" width="248" height="28" rx="6" fill="#DC2626"/>
+  <text x="1400" y="824" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">Azure Approvals · GitHub Env</text>
+
+  <!-- Band 3: Key Takeaway Strip -->
+  <rect x="36" y="886" width="1528" height="124" rx="14" fill="#0F172A"/>
+  <rect x="36" y="886" width="9" height="124" rx="4.5" fill="#0078D4"/>
+  <rect x="64" y="914" width="176" height="32" rx="8" fill="#0078D4"/>
+  <text x="152" y="934.5" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.9">KEY TAKEAWAY</text>
+  <text x="260" y="932" fill="#FFFFFF" font-size="17" font-weight="800">AI should accelerate infrastructure delivery — but security and governance must remain non-negotiable.</text>
+  <text x="260" y="959" fill="#7DD3FC" font-size="17" font-weight="800">The future of Azure DevSecOps depends not only on intelligent automation, but on intelligent governance.</text>
+  <text x="260" y="988" fill="#94A3B8" font-size="12.2" font-weight="600">Review Terraform Plans  ·  Least-Privilege RBAC  ·  Azure Policy  ·  Checkov &amp; Microsoft Defender for Cloud  ·  Mandatory Human Approval</text>
+
+  <!-- Footer -->
+  <text x="38" y="1044" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/terraform/  ·  The Hidden Risk of AI-Generated Infrastructure (Copilot Fusion &amp; Azure DevSecOps Governance)</text>
+  <text x="1562" y="1044" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion to AVM + Terraform + GitHub Actions Enterprise IaC Blueprint</text>
+</svg>

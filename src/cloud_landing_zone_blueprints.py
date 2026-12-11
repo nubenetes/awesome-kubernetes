@@ -623,7 +623,29 @@ module "virtual_network" {
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[Azure Verified Modules](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)** · **[Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)** · **[OpenTofu](https://opentofu.org/docs/)** · **[GitHub Actions Azure OIDC](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · [Microsoft Azure](azure.md) · [DevSecOps](devsecops.md) · [GitHub Actions](github-actions.md).*
+### The Hidden Risk of AI-Generated Infrastructure (Copilot Fusion and Azure DevSecOps)
+
+!!! warning "Successful Execution Does Not Equal Secure Execution"
+    AI-generated infrastructure can be syntactically valid and technically functional while still being dangerously insecure. Intelligent multi-model orchestration in agentic coding workflows such as **[GitHub Copilot](https://github.com/features/copilot)** (`Copilot Fusion` across models, workflows, and reasoning capabilities) significantly accelerates IaC authoring, yet introduces a critical DevSecOps trap: **confusing AI-generated solutions with security-approved solutions**. For example, when an AI agent troubleshoots an **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** `403 Forbidden` error, it may recommend assigning a broader **[Azure RBAC](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)** role (`Contributor` or `Key Vault Administrator`) instead of least-privilege `Key Vault Secrets User`. The application starts working immediately, but those excessive permissions introduce unnecessary security and compliance exposure.
+
+| Governance Control | Azure DevOps and Terraform Implementation | Multi-Cloud / Open-Source Equivalents | AI-Generated Risk Mitigated |
+| :--- | :--- | :--- | :--- |
+| **1. Review Terraform Plans Before Apply** | Generate and inspect saved `.tfplan` diffs via **[Terraform Plan](https://developer.hashicorp.com/terraform/cli/commands/plan)** in Pull Requests before applying changes | **[OpenTofu](https://opentofu.org/docs/)** plan diffs + Atlantis / Digger | Hidden RBAC expansions, public exposures, or destructive diffs in AI patches |
+| **2. Enforce Least-Privilege RBAC** | Follow **[Azure RBAC Best Practices](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)** and scoped **[Key Vault RBAC](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)** roles (`Key Vault Secrets User` vs. broad admin roles) | AWS IAM Access Analyzer / GCP IAM Recommender | AI "quick-fix" over-permissioning to bypass `403 Forbidden` errors |
+| **3. Validate Against Azure Policy** | Enforce **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)** definitions across subscriptions and management groups | **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** / **[Kyverno](https://kyverno.io/docs/)** / Sentinel | Non-compliant network, encryption, and identity configurations |
+| **4. Scan Infrastructure Code in CI/CD** | Run static IaC scanning via **[Checkov](https://www.checkov.io/)** or **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)** (**[Defender for DevOps](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction)**) | **[Trivy](https://trivy.dev/)** IaC scanning | Insecure defaults and misconfigurations merged without automated detection |
+| **5. Require Human Approval for Sensitive Changes** | Require named reviewers via **[Azure Pipelines Approvals and Checks](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** or **[GitHub Protected Environments](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments)** | GitOps PR reviews with `CODEOWNERS` | Unreviewed AI-authored changes reaching production IAM, Key Vault, or networking |
+
+!!! danger "Equal Scrutiny Rule for AI-Generated Infrastructure"
+    AI-generated infrastructure must undergo the exact same architectural, policy, and peer scrutiny as code written by an engineer. AI should accelerate infrastructure delivery, but security and governance must remain non-negotiable — the future of Azure DevSecOps depends not only on intelligent automation, but on **intelligent governance**.
+
+<center markdown="1">
+
+[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes showing Azure Key Vault 403 Over-Permissive RBAC Trap and 5 Mandatory Governance Controls](/images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Azure Verified Modules](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)** · **[Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)** · **[OpenTofu](https://opentofu.org/docs/)** · **[GitHub Actions Azure OIDC](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · [AI Agents in Azure DevOps and AKS](ai-agents-mcp.md#operating-hosted-ai-agents-on-customer-managed-aks-and-azure-devops-public-preview) · [Microsoft Azure](azure.md) · [DevSecOps](devsecops.md) · [GitHub Actions](github-actions.md).*
 """,
     "ai-rag-okf.md": """## Architectural Blueprint: Permission-Aware Enterprise RAG (Foundry IQ)
 
