@@ -1690,28 +1690,34 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
 
-!!! info "From Laptop Prototype to Production: Use → Run → Improve (Microsoft Foundry Agent Service Workshop)"
-    Taking a **[LangGraph](https://langchain-ai.github.io/langgraph/)** shopping assistant into real enterprise scenarios means wrapping the graph in **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** managed hosting (`Lab 01`), **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** + **[Foundry Evaluations](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk)** (`Lab 02`), **[Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** on **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** + Inventory **API &amp; [MCP](https://modelcontextprotocol.io/introduction) Toolbox** (`Lab 03`), **Foundry Memory** (`Lab 04`), **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis)** RBAC (`Lab 05`), and streaming **Web Chat** latency optimization (`Lab 06`). Expand below or explore the full 6-lab reference and Kubernetes/OSS portability matrix in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service).
+!!! info "From Laptop Prototype to Production: Use → Run → Improve (Foundry Agent Service &amp; Customer-Managed AKS)"
+    Taking a **[LangGraph](https://langchain-ai.github.io/langgraph/)** shopping assistant into real enterprise scenarios means wrapping the graph in **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** managed hosting (`Lab 01`), **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** + **[Foundry Evaluations](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk)** (`Lab 02`), **[Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** on **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** + Inventory **API &amp; [MCP](https://modelcontextprotocol.io/introduction) Toolbox** (`Lab 03`), **Foundry Memory** (`Lab 04`), **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis)** RBAC (`Lab 05`), and streaming **Web Chat** latency optimization (`Lab 06`). In addition, as of the **December 7, 2026 Public Preview**, hosted AI agents can run on customer-managed **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** clusters governed through **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)**, **[Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)**, **[AKS Network Policies](https://learn.microsoft.com/en-us/azure/aks/use-network-policies)**, **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, and mandatory **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)**. Expand below or explore both companion blueprints and the Kubernetes/OSS portability matrix in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">LangGraph · Foundry Agent Service · Foundry IQ · MCP Toolbox · Memory · Entra ID · App Insights</span>
+<span class="devops-stack-badge">LangGraph · Foundry Agent Service · Customer-Managed AKS · Azure Pipelines · Entra Workload ID · HITL Approval</span>
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧪 Official 6-Lab Workshop ↗](https://microsoft-foundry.github.io/foundry-agent-service-workshop/){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+[🔍 Diagram 1: 6-Lab Foundry ↗](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🛡️ Diagram 2: Azure DevOps &amp; AKS HITL ↗](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧪 Official 6-Lab Workshop ↗](https://microsoft-foundry.github.io/foundry-agent-service-workshop/){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🤖 Expand Managed Hosted LangGraph in Foundry Agent Service Blueprint (6-Lab Architecture)</summary>
+<summary class="devops-stack-summary">🤖 Expand Managed Hosted LangGraph in Foundry Agent Service &amp; Customer-Managed AKS DevOps Blueprint (2 Companion Diagrams)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
 [![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure DevOps and AKS HITL diagram" }
 
 </div>
 
@@ -1721,8 +1727,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - Enforces **[Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis)** RBAC/managed identity across every tool hop and streams **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** traces &amp; **[Foundry Evaluations](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk)** into **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** (Kubernetes equivalents: **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** + **[Langfuse](https://langfuse.com/docs)** + **[Promptfoo](https://www.promptfoo.dev/docs/intro/)** / **[Ragas](https://docs.ragas.io/en/stable/)**).
 3. **Use → Run → Improve Feedback Loop (`Lab 06`)**
     - Connects Customer Web Chat &amp; **[Foundry Portal](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** telemetry directly back into evals and latency optimizations ([Official 6-Lab Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)) before each next agent version ships.
+4. **Customer-Managed AKS &amp; Azure DevOps Production Operations (`Public Preview — Dec 7, 2026`)**
+    - Microsoft Foundry manages the hosted agent lifecycle while your platform team owns the customer-managed **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** cluster (`Pipeline Failure → Analyze Logs → Recommend Fix → Human Approval → Deploy Safely`): automate deployments via **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)**, scope permissions with **[Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)**, enforce **[K8s Network Policies](https://learn.microsoft.com/en-us/azure/aks/use-network-policies)** and **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, monitor activity in **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, and **require [Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** before critical production changes — because an agent that applies changes unreviewed turns a bad suggestion into an incident.
 
-👉 [**Explore the full 6-lab breakdown &amp; Kubernetes equivalence matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [🧪 **Open Official Workshop** ↗](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
+👉 [**Explore the full 6-lab breakdown, customer-managed AKS DevOps controls &amp; Kubernetes matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [🧪 **Open Official Workshop** ↗](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
 
 </details>
 
