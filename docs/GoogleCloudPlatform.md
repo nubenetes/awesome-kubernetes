@@ -114,6 +114,14 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 
 </center>
 
+<center markdown="1">
+
+[![3-Tier Architecture: GCP Security Checklist by Nubenetes](images/nubenetes_gcp_3tier_security_checklist.svg)](https://cloud.google.com/vpc-service-controls/docs/overview)
+
+</center>
+
+> **Architectural Blueprint — 3-Tier Architecture: GCP Security Checklist**: Unlike subnet-bound edge LBs on AWS/Azure, GCP places the **[Global External App LB](https://cloud.google.com/load-balancing/docs/https)** + **[Cloud Armor](https://cloud.google.com/armor/docs/cloud-armor-overview)** + **[Certificate Manager](https://cloud.google.com/certificate-manager/docs/overview)** at Google's Anycast edge outside your VPC; pairs the regional Envoy **[Internal App LB](https://cloud.google.com/load-balancing/docs/l7-internal)** with a dedicated **Proxy-Only Subnet**; runs private VMs (`zero external IPs`) secured by **[Service Account-targeted VPC Firewalls](https://cloud.google.com/firewall/docs/firewalls)**, **[dedicated Service Accounts](https://cloud.google.com/iam/docs/best-practices-service-accounts)** (`Metadata v1`), and zero-bastion **[IAP TCP Forwarding](https://cloud.google.com/iap/docs/using-tcp-forwarding)**; seals **Cloud Firestore** via **[Private Service Connect (PSC)](https://cloud.google.com/vpc/docs/private-service-connect)**, **[VPC Service Controls](https://cloud.google.com/vpc-service-controls/docs/overview)**, **[CMEK](https://cloud.google.com/firestore/docs/use-cmek)**, and **[PITR](https://cloud.google.com/firestore/docs/pitr)**; and monitors all tiers via **[Cloud Audit Logs](https://cloud.google.com/logging/docs/audit)**, **[VPC Flow Logs](https://cloud.google.com/vpc/docs/flow-logs)**, and **[Security Command Center](https://cloud.google.com/security-command-center/docs/concepts-security-command-center-overview)**.
+
 - [medium.com/google-cloud: Design your Landing Zone — Design Considerations Part 4— IaC, GitOps and CI/CD (Google Cloud Adoption Series)](https://medium.com/google-cloud/design-your-landing-zone-design-considerations-part-4-iac-gitops-and-ci-cd-google-cloud-ae3f533c6dbd)
 
 ## Dev Library

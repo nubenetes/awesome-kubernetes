@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGcp3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1A73E8"/>
+    </linearGradient>
+    <marker id="arrDarkGcp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrDarkBothGcp" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 9 1.5 L 0 5 L 9 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrDashUpGcp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrGreenGcp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F9D58"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrGcp3)"/>
+  <text x="42" y="44" fill="#A7F3D0" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES GOOGLE CLOUD SECURITY &amp; NETWORK ARCHITECTURE BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">3-Tier Architecture: GCP Security Checklist</text>
+  <text x="42" y="107" fill="#DBEAFE" font-size="13.5" font-weight="500">Your database should not know the internet exists — Global Anycast LB, Service Account Firewalls, PSC &amp; VPC Service Controls</text>
+
+  <rect x="1190" y="37" width="366" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-width="1.5"/>
+  <text x="1373" y="65" text-anchor="middle" fill="#D1FAE5" font-size="11.8" font-weight="800" letter-spacing="0.9">ZERO PUBLIC DB  ·  SA FIREWALLS + VPC-SC</text>
+
+  <!-- Band 1: Architecture Flow -->
+  <rect x="36" y="138" width="1528" height="476" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="150" width="468" height="25" rx="6" fill="#0F172A"/>
+  <text x="290" y="167" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">END-TO-END GCP VPC, IDENTITY &amp; PERIMETER BOUNDARIES</text>
+  <text x="1544" y="167" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Unique to GCP: Global External LB sits outside the VPC, Internal Envoy LB uses a Proxy-Only Subnet &amp; VPC-SC blocks exfiltration</text>
+
+  <!-- Col 1: User -->
+  <rect x="56" y="222" width="174" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="56" y="222" width="174" height="6" rx="3" fill="#1A73E8"/>
+  <circle cx="143" cy="264" r="14" fill="none" stroke="#1A73E8" stroke-width="2.4"/>
+  <path d="M 121 296 Q 143 278 165 296" fill="none" stroke="#1A73E8" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="143" y="320" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">User</text>
+  <text x="143" y="340" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="500">HTTPS Client</text>
+  <text x="143" y="356" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">GLOBAL ANYCAST</text>
+
+  <!-- User -> Global LB arrow -->
+  <rect x="234" y="256" width="68" height="20" rx="5" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="268" y="270" text-anchor="middle" fill="#1D4ED8" font-size="10.2" font-weight="800">HTTPS :443</text>
+  <line x1="234" y1="292" x2="302" y2="292" stroke="#0F172A" stroke-width="2.4" marker-start="url(#arrDarkBothGcp)" marker-end="url(#arrDarkGcp)"/>
+
+  <!-- Col 2: Global Edge (Outside VPC!) -->
+  <rect x="306" y="188" width="320" height="410" rx="12" fill="#EFF6FF" fill-opacity="0.6" stroke="#1A73E8" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="322" y="198" width="288" height="24" rx="6" fill="#1A73E8"/>
+  <text x="466" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.5">GLOBAL EDGE  ·  OUTSIDE VPC SUBNETS</text>
+
+  <!-- Global External Application LB Card -->
+  <rect x="324" y="232" width="284" height="126" rx="10" fill="#FFFFFF" stroke="#1A73E8" stroke-width="1.8"/>
+  <rect x="324" y="232" width="284" height="5" rx="2.5" fill="#1A73E8"/>
+  <rect x="340" y="248" width="66" height="26" rx="6" fill="#1A73E8"/>
+  <text x="373" y="265" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">GLB L7</text>
+  <text x="416" y="266" fill="#0F172A" font-size="15.5" font-weight="800">Global External ALB</text>
+  <text x="340" y="294" fill="#475569" font-size="12" font-weight="500">Anycast global frontend (no VPC subnet)</text>
+  <text x="340" y="314" fill="#475569" font-size="12" font-weight="500">Port 443 only · HTTP→HTTPS redirect</text>
+  <text x="340" y="338" fill="#1A73E8" font-size="10.8" font-weight="800">PRESENTATION TIER AT GOOGLE EDGE</text>
+
+  <!-- Upward arrows from Cloud Armor & Cert Manager -->
+  <line x1="391" y1="432" x2="391" y2="362" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUpGcp)"/>
+  <text x="401" y="402" fill="#475569" font-size="11.2" font-weight="700">WAF/DDoS</text>
+  <line x1="541" y1="432" x2="541" y2="362" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUpGcp)"/>
+  <text x="551" y="402" fill="#475569" font-size="11.2" font-weight="700">TLS</text>
+
+  <!-- Cloud Armor Card -->
+  <rect x="324" y="434" width="134" height="148" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="324" y="434" width="134" height="5" rx="2.5" fill="#DC2626"/>
+  <rect x="352" y="448" width="78" height="26" rx="6" fill="#DC2626"/>
+  <text x="391" y="465" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">ARMOR</text>
+  <text x="391" y="496" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Cloud Armor</text>
+  <text x="391" y="518" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">Edge OWASP WAF</text>
+  <text x="391" y="537" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">Rate limiting &amp;</text>
+  <text x="391" y="556" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">Adaptive DDoS</text>
+
+  <!-- Certificate Manager Card -->
+  <rect x="474" y="434" width="134" height="148" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+  <rect x="474" y="434" width="134" height="5" rx="2.5" fill="#0D9488"/>
+  <rect x="506" y="448" width="70" height="26" rx="6" fill="#0D9488"/>
+  <text x="541" y="465" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">CERT</text>
+  <text x="541" y="496" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Cert Manager</text>
+  <text x="541" y="518" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">Google-managed</text>
+  <text x="541" y="537" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">TLS certificates</text>
+  <text x="541" y="556" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="500">&amp; DNS authz</text>
+
+  <!-- GFE / Proxy-Only Subnet arrow Col 2 -> Col 3 -->
+  <rect x="631" y="256" width="72" height="22" rx="5" fill="#0F172A"/>
+  <text x="667" y="271" text-anchor="middle" fill="#A7F3D0" font-size="9.8" font-weight="800">GFE Range</text>
+  <line x1="630" y1="292" x2="704" y2="292" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arrDarkGcp)"/>
+
+  <!-- Col 3: Private Regional Subnet -->
+  <rect x="708" y="188" width="420" height="410" rx="12" fill="#FFFBEB" fill-opacity="0.55" stroke="#D97706" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="724" y="198" width="388" height="24" rx="6" fill="#D97706"/>
+  <text x="918" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.5">PRIVATE VPC SUBNET  ·  NO EXTERNAL IPS + CLOUD NAT</text>
+
+  <!-- Internal Application LB (Envoy + Proxy-Only Subnet) -->
+  <rect x="728" y="232" width="380" height="96" rx="10" fill="#FFFFFF" stroke="#1A73E8" stroke-width="1.6"/>
+  <rect x="728" y="232" width="380" height="5" rx="2.5" fill="#1A73E8"/>
+  <rect x="744" y="248" width="58" height="26" rx="6" fill="#1A73E8"/>
+  <text x="773" y="265" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">ILB</text>
+  <text x="814" y="266" fill="#0F172A" font-size="15" font-weight="800">Internal App LB (Proxy-Only Subnet)</text>
+  <text x="744" y="294" fill="#475569" font-size="12" font-weight="500">Envoy regional proxy · Dedicated proxy-only CIDR required</text>
+  <text x="744" y="314" fill="#1D4ED8" font-size="10.8" font-weight="800">ZERO EXTERNAL ACCESS  ·  HEALTH-CHECK FIREWALLED</text>
+
+  <!-- Downward arrow ILB -> GCE -->
+  <line x1="918" y1="328" x2="918" y2="358" stroke="#0F172A" stroke-width="2.2" marker-end="url(#arrDarkGcp)"/>
+  <text x="930" y="347" fill="#0F172A" font-size="11.2" font-weight="800">SA-targeted VPC Firewall</text>
+
+  <!-- Compute Engine / MIG Card -->
+  <rect x="728" y="362" width="380" height="104" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="728" y="362" width="380" height="5" rx="2.5" fill="#D97706"/>
+  <rect x="744" y="378" width="58" height="26" rx="6" fill="#D97706"/>
+  <text x="773" y="395" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">GCE</text>
+  <text x="814" y="396" fill="#0F172A" font-size="15" font-weight="800">Compute Engine / MIG (App Tier)</text>
+  <text x="744" y="424" fill="#475569" font-size="11.8" font-weight="500">Zero external IPs · Firewall allows Proxy-Only / GFE + SA</text>
+  <text x="744" y="446" fill="#B45309" font-size="10.8" font-weight="800">METADATA v1 (Flavor:Google) + SHIELDED VM ENFORCED</text>
+
+  <!-- Upward dashed arrows from Dedicated SA & IAP -->
+  <line x1="819" y1="504" x2="819" y2="470" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUpGcp)"/>
+  <text x="829" y="492" fill="#475569" font-size="11" font-weight="700">temp OAuth</text>
+  <line x1="1017" y1="504" x2="1017" y2="470" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUpGcp)"/>
+  <text x="1027" y="492" fill="#475569" font-size="11" font-weight="700">no bastion</text>
+
+  <!-- Dedicated Service Account Card -->
+  <rect x="728" y="506" width="182" height="78" rx="10" fill="#FFFFFF" stroke="#0F9D58" stroke-width="1.5"/>
+  <rect x="742" y="518" width="46" height="22" rx="5" fill="#0F9D58"/>
+  <text x="765" y="533" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">IAM SA</text>
+  <text x="796" y="534" fill="#0F172A" font-size="13" font-weight="800">Service Acct</text>
+  <text x="742" y="556" fill="#475569" font-size="11.5" font-weight="500">Dedicated SA (no JSON)</text>
+  <text x="742" y="573" fill="#047857" font-size="10.5" font-weight="700">Firewall target identity</text>
+
+  <!-- IAP TCP Forwarding Card -->
+  <rect x="926" y="506" width="182" height="78" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <rect x="940" y="518" width="46" height="22" rx="5" fill="#7C3AED"/>
+  <text x="963" y="533" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">IAP</text>
+  <text x="994" y="534" fill="#0F172A" font-size="13" font-weight="800">IAP Tunnel</text>
+  <text x="940" y="556" fill="#475569" font-size="11.5" font-weight="500">35.235.240.0/20 only</text>
+  <text x="940" y="573" fill="#6D28D9" font-size="10.5" font-weight="700">Zero bastion or pub SSH</text>
+
+  <!-- Arrow Col 3 -> Col 4 (Private Service Connect) -->
+  <rect x="1132" y="382" width="88" height="22" rx="5" fill="#0F9D58"/>
+  <text x="1176" y="397" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">PSC Tunnel</text>
+  <line x1="1130" y1="418" x2="1222" y2="418" stroke="#0F9D58" stroke-width="2.6" marker-end="url(#arrGreenGcp)"/>
+  <text x="1176" y="438" text-anchor="middle" fill="#047857" font-size="10" font-weight="700">Google Backbone</text>
+
+  <!-- Col 4: Data Tier (Firestore + PSC + VPC-SC) -->
+  <rect x="1226" y="188" width="318" height="410" rx="12" fill="#ECFDF5" stroke="#0F9D58" stroke-width="1.8"/>
+  <rect x="1242" y="198" width="286" height="24" rx="6" fill="#0F9D58"/>
+  <text x="1385" y="214.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.5">DATA TIER · PSC + VPC-SC PERIMETER</text>
+
+  <!-- Cloud KMS (CMEK) -->
+  <rect x="1244" y="232" width="282" height="90" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="1244" y="232" width="282" height="5" rx="2.5" fill="#DC2626"/>
+  <rect x="1260" y="248" width="60" height="24" rx="6" fill="#DC2626"/>
+  <text x="1290" y="264" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800">CMEK</text>
+  <text x="1330" y="265" fill="#0F172A" font-size="15" font-weight="800">Cloud KMS (CMEK)</text>
+  <text x="1260" y="292" fill="#475569" font-size="12" font-weight="500">Customer-Managed Encryption Keys</text>
+  <text x="1260" y="309" fill="#475569" font-size="12" font-weight="500">enforcing cryptographic key ownership</text>
+
+  <!-- Downward dashed arrow CMEK -> Firestore -->
+  <line x1="1385" y1="322" x2="1385" y2="358" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDashUpGcp)"/>
+  <text x="1396" y="344" fill="#475569" font-size="11.5" font-weight="700">encrypt</text>
+
+  <!-- Cloud Firestore Card -->
+  <rect x="1244" y="362" width="282" height="148" rx="10" fill="#FFFFFF" stroke="#0F9D58" stroke-width="2"/>
+  <rect x="1244" y="362" width="282" height="5" rx="2.5" fill="#0F9D58"/>
+  <rect x="1260" y="378" width="76" height="24" rx="6" fill="#0F9D58"/>
+  <text x="1298" y="394" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">FIRESTORE</text>
+  <text x="1346" y="395" fill="#0F172A" font-size="14.5" font-weight="800">Cloud Firestore</text>
+  <text x="1260" y="424" fill="#1E293B" font-size="12" font-weight="600">• Private Service Connect (PSC)</text>
+  <text x="1260" y="444" fill="#1E293B" font-size="12" font-weight="600">• VPC Service Controls (VPC-SC)</text>
+  <text x="1260" y="464" fill="#1E293B" font-size="12" font-weight="600">• Least-privilege IAM + CMEK keys</text>
+  <text x="1260" y="484" fill="#1E293B" font-size="12" font-weight="600">• Point-in-Time Recovery (PITR)</text>
+
+  <!-- VPC-SC Note Box -->
+  <rect x="1244" y="520" width="282" height="64" rx="8" fill="#D1FAE5" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1385" y="544" text-anchor="middle" fill="#064E3B" font-size="11.8" font-weight="800">Unique GCP Advantage: VPC-SC</text>
+  <text x="1385" y="564" text-anchor="middle" fill="#065F46" font-size="11.2" font-weight="500">Blocks stolen creds from outside perimeter</text>
+
+  <!-- Band 2: Security Checklist By Tier -->
+  <rect x="36" y="628" width="1528" height="296" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="640" width="328" height="24" rx="6" fill="#0F172A"/>
+  <text x="220" y="656.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.9">GCP SECURITY CHECKLIST BY TIER</text>
+  <text x="1544" y="656.5" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Adapted for GCP semantics: Anycast Global LB, SA-targeted VPC Firewalls, IAP TCP Tunnel, PSC &amp; VPC Service Controls</text>
+
+  <!-- Presentation Checklist -->
+  <rect x="56" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="56" y="674" width="478" height="32" rx="8" fill="#1A73E8"/>
+  <text x="295" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Presentation Tier (Global Edge)</text>
+  <text x="74" y="732" fill="#0F172A" font-size="12.5" font-weight="600">✓  Only Global External ALB has a public Anycast IP</text>
+  <text x="74" y="762" fill="#0F172A" font-size="12.5" font-weight="600">✓  HTTPS only: Certificate Manager + HTTP→HTTPS redirect</text>
+  <text x="74" y="792" fill="#0F172A" font-size="12.5" font-weight="600">✓  Cloud Armor WAF: OWASP rules, rate limit &amp; DDoS shield</text>
+  <text x="74" y="822" fill="#0F172A" font-size="12.5" font-weight="600">✓  Ingress firewall allows Google edge / health-check IP only</text>
+
+  <!-- Application Checklist -->
+  <rect x="561" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#FCD34D" stroke-width="1.5"/>
+  <rect x="561" y="674" width="478" height="32" rx="8" fill="#D97706"/>
+  <text x="800" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Application Tier (Private Regional VPC)</text>
+  <text x="579" y="732" fill="#0F172A" font-size="12.5" font-weight="600">✓  Internal App LB (Envoy) uses dedicated Proxy-Only Subnet</text>
+  <text x="579" y="762" fill="#0F172A" font-size="12.5" font-weight="600">✓  VMs have zero external IPs; SA-targeted Firewall rules</text>
+  <text x="579" y="792" fill="#0F172A" font-size="12.5" font-weight="600">✓  Dedicated Service Account (zero JSON keys) + Metadata v1</text>
+  <text x="579" y="822" fill="#0F172A" font-size="12.5" font-weight="600">✓  IAP TCP Forwarding (no public SSH / no bastion host needed)</text>
+
+  <!-- Data Checklist -->
+  <rect x="1066" y="674" width="478" height="186" rx="10" fill="#F8FAFC" stroke="#6EE7B7" stroke-width="1.5"/>
+  <rect x="1066" y="674" width="478" height="32" rx="8" fill="#0F9D58"/>
+  <text x="1305" y="695" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Data Tier (Firestore + PSC + VPC-SC)</text>
+  <text x="1084" y="732" fill="#0F172A" font-size="12.5" font-weight="600">✓  Access via Private Service Connect (PSC) over Google network</text>
+  <text x="1084" y="762" fill="#0F172A" font-size="12.5" font-weight="600">✓  VPC Service Controls perimeter + least-privilege IAM</text>
+  <text x="1084" y="792" fill="#0F172A" font-size="12.5" font-weight="600">✓  Encryption at rest with Cloud KMS (CMEK) keys</text>
+  <text x="1084" y="822" fill="#0F172A" font-size="12.5" font-weight="600">✓  Point-in-Time Recovery (PITR) backups turned on</text>
+
+  <!-- Across All Tiers Bar -->
+  <rect x="56" y="872" width="1488" height="38" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+  <text x="800" y="896" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">ACROSS ALL TIERS:   ✓ Cloud Audit Logs (Admin &amp; Data Access)   ·   ✓ VPC Flow Logs   ·   ✓ Security Command Center (SCC)   ·   ✓ Cloud Monitoring Alerts</text>
+
+  <!-- Band 3: Key Difference Takeaway -->
+  <rect x="36" y="938" width="1528" height="88" rx="14" fill="#0F172A"/>
+  <rect x="36" y="938" width="9" height="88" rx="4.5" fill="#0F9D58"/>
+  <rect x="64" y="965" width="210" height="34" rx="8" fill="#0F9D58"/>
+  <text x="169" y="986.5" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.8">GCP KEY DIFFERENCES</text>
+  <text x="294" y="974" fill="#FFFFFF" font-size="16" font-weight="800">GCP replaces SG-to-SG chains with Service Account-targeted VPC Firewalls and eliminates SSH bastions natively using IAP.</text>
+  <text x="294" y="1001" fill="#A7F3D0" font-size="14.5" font-weight="600">Global Anycast LB sits outside the VPC, Envoy Internal LB requires a Proxy-Only Subnet, and VPC-SC blocks data exfiltration even with stolen tokens.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1048" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/GoogleCloudPlatform/  ·  3-Tier Architecture: GCP Security Checklist  ·  Zero-Internet Data Tier</text>
+  <text x="1562" y="1048" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion to AWS &amp; Azure 3-Tier Security Checklists and GCP Landing Zones</text>
+</svg>
