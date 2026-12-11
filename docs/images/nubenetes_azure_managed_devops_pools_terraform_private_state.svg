@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrMdp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1933"/>
+      <stop offset="52%" stop-color="#0F3A75"/>
+      <stop offset="100%" stop-color="#0078D4"/>
+    </linearGradient>
+    <marker id="arrDarkMdp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrBlueMdp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0078D4"/>
+    </marker>
+    <marker id="arrGreenMdp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrMdp)"/>
+  <text x="42" y="44" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES ENTERPRISE TERRAFORM &amp; AZURE DEVOPS EXECUTION BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">From Microsoft-Hosted Agents to Azure Managed DevOps Pools</text>
+  <text x="42" y="107" fill="#DBEAFE" font-size="13.2" font-weight="500">Secure, Scalable and Private Terraform State Automation with VNet Subnet Delegation, Private Link &amp; Workload Identity Federation</text>
+
+  <rect x="1194" y="37" width="362" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#7DD3FC" stroke-width="1.5"/>
+  <text x="1375" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11.8" font-weight="800" letter-spacing="0.9">PRIVATE REMOTE STATE  ·  ZERO VM OVERHEAD</text>
+
+  <!-- Left Column: Challenge & Journey -->
+  <!-- Card A: The Challenge -->
+  <rect x="36" y="140" width="460" height="142" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="36" y="140" width="460" height="6" rx="3" fill="#DC2626"/>
+  <rect x="54" y="156" width="234" height="24" rx="6" fill="#DC2626"/>
+  <text x="171" y="172.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.7">1. THE REAL-WORLD CHALLENGE</text>
+  <text x="54" y="206" fill="#7F1D1D" font-size="14.5" font-weight="800">Private Terraform State With Zero Internet Exposure</text>
+  <text x="54" y="230" fill="#450A0A" font-size="12.5" font-weight="500">Run Terraform deployments through Azure DevOps while</text>
+  <text x="54" y="249" fill="#450A0A" font-size="12.5" font-weight="500">keeping state in a private Azure Storage Account with</text>
+  <text x="54" y="268" fill="#991B1B" font-size="12.5" font-weight="700">publicNetworkAccess: Disabled.</text>
+
+  <!-- Card B: Agent Evaluation Journey -->
+  <rect x="36" y="298" width="460" height="368" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="312" width="236" height="24" rx="6" fill="#0F172A"/>
+  <text x="172" y="328.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800" letter-spacing="0.7">AGENT EVALUATION JOURNEY</text>
+
+  <!-- Option 1: Microsoft-Hosted -->
+  <rect x="54" y="346" width="424" height="84" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="72" y="370" fill="#0F172A" font-size="14.5" font-weight="800">Microsoft-Hosted Agents</text>
+  <rect x="334" y="354" width="128" height="22" rx="5" fill="#FEE2E2"/>
+  <text x="398" y="369" text-anchor="middle" fill="#B91C1C" font-size="10" font-weight="800">NO PRIVATE VNET</text>
+  <text x="72" y="394" fill="#475569" font-size="12" font-weight="500">Fully managed by Microsoft, but cannot directly</text>
+  <text x="72" y="412" fill="#475569" font-size="12" font-weight="500">access Private Endpoints inside our private VNet.</text>
+
+  <line x1="266" y1="430" x2="266" y2="447" stroke="#64748B" stroke-width="2" marker-end="url(#arrDarkMdp)"/>
+
+  <!-- Option 2: Self-Hosted -->
+  <rect x="54" y="450" width="424" height="84" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="72" y="474" fill="#0F172A" font-size="14.5" font-weight="800">Self-Hosted Agents</text>
+  <rect x="334" y="458" width="128" height="22" rx="5" fill="#FEF3C7"/>
+  <text x="398" y="473" text-anchor="middle" fill="#B45309" font-size="10" font-weight="800">HIGH VM OVERHEAD</text>
+  <text x="72" y="498" fill="#475569" font-size="12" font-weight="500">Enables private VNet access, but forces VM setup,</text>
+  <text x="72" y="516" fill="#475569" font-size="12" font-weight="500">OS patching, autoscaling and ongoing maintenance.</text>
+
+  <line x1="266" y1="534" x2="266" y2="551" stroke="#059669" stroke-width="2.2" marker-end="url(#arrGreenMdp)"/>
+
+  <!-- Option 3: Managed DevOps Pools -->
+  <rect x="54" y="554" width="424" height="96" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2.2"/>
+  <text x="72" y="580" fill="#064E3B" font-size="15" font-weight="800">Azure Managed DevOps Pools</text>
+  <rect x="328" y="563" width="134" height="22" rx="5" fill="#059669"/>
+  <text x="395" y="578" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">★ OPTIMAL BALANCE</text>
+  <text x="72" y="605" fill="#065F46" font-size="12" font-weight="600">Combines Microsoft-managed infrastructure with</text>
+  <text x="72" y="623" fill="#065F46" font-size="12" font-weight="600">VNet Subnet Delegation, dynamic scaling &amp; governance.</text>
+
+  <!-- Right Panel: Final Architecture & 6-Step Execution Flow -->
+  <rect x="518" y="140" width="1046" height="526" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="538" y="153" width="546" height="26" rx="6" fill="#0F172A"/>
+  <text x="811" y="170.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.8">2 &amp; 3. FINAL ARCHITECTURE &amp; 6-STEP END-TO-END EXECUTION FLOW</text>
+  <text x="1544" y="170" text-anchor="end" fill="#475569" font-size="12" font-weight="700">Zero static credentials · Private IP path end-to-end</text>
+
+  <!-- Flow Col A: Azure DevOps + Entra WIF -->
+  <rect x="538" y="198" width="210" height="170" rx="10" fill="#FFFFFF" stroke="#0078D4" stroke-width="1.8"/>
+  <rect x="538" y="198" width="210" height="5" rx="2.5" fill="#0078D4"/>
+  <rect x="554" y="212" width="88" height="22" rx="5" fill="#0078D4"/>
+  <text x="598" y="227" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">1. TRIGGER</text>
+  <text x="554" y="256" fill="#0F172A" font-size="15" font-weight="800">Azure DevOps</text>
+  <text x="554" y="275" fill="#0F172A" font-size="15" font-weight="800">Pipelines</text>
+  <text x="554" y="302" fill="#475569" font-size="11.8" font-weight="500">Triggers Terraform CI/CD</text>
+  <text x="554" y="321" fill="#475569" font-size="11.8" font-weight="500">ARM Service Connection</text>
+  <text x="554" y="346" fill="#0369A1" font-size="10.8" font-weight="800">YAML INFRA PIPELINE</text>
+
+  <!-- Up arrow Entra -> DevOps -->
+  <line x1="643" y1="428" x2="643" y2="372" stroke="#059669" stroke-width="2.2" marker-end="url(#arrGreenMdp)"/>
+  <text x="654" y="405" fill="#047857" font-size="11" font-weight="800">3. OIDC Auth</text>
+
+  <rect x="538" y="432" width="210" height="152" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="538" y="432" width="210" height="5" rx="2.5" fill="#059669"/>
+  <rect x="554" y="446" width="112" height="22" rx="5" fill="#059669"/>
+  <text x="610" y="461" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">3. ZERO SECRETS</text>
+  <text x="554" y="489" fill="#064E3B" font-size="14" font-weight="800">Microsoft Entra ID</text>
+  <text x="554" y="511" fill="#065F46" font-size="12" font-weight="600">Workload Identity Fed.</text>
+  <text x="554" y="531" fill="#475569" font-size="11.5" font-weight="500">Short-lived OIDC token</text>
+  <text x="554" y="550" fill="#475569" font-size="11.5" font-weight="500">+ Scoped Azure RBAC</text>
+
+  <!-- Arrow Col A -> Col B -->
+  <line x1="748" y1="283" x2="776" y2="283" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrBlueMdp)"/>
+
+  <!-- Flow Col B: Managed DevOps Pool -->
+  <rect x="780" y="198" width="270" height="386" rx="12" fill="#EFF6FF" fill-opacity="0.7" stroke="#0078D4" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="794" y="208" width="242" height="24" rx="6" fill="#0078D4"/>
+  <text x="915" y="224.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">2. MANAGED DEVOPS POOL</text>
+  <text x="915" y="250" text-anchor="middle" fill="#1E40AF" font-size="11.5" font-weight="800">mdp-terraform-prod · Delegated Subnet</text>
+
+  <rect x="796" y="264" width="238" height="90" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="812" y="289" fill="#0F172A" font-size="13.8" font-weight="800">Managed Build Agents</text>
+  <text x="812" y="311" fill="#475569" font-size="11.8" font-weight="500">Terraform CLI · Azure Tools</text>
+  <text x="812" y="330" fill="#475569" font-size="11.8" font-weight="500">Custom curated images</text>
+
+  <rect x="796" y="368" width="238" height="90" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="812" y="393" fill="#0F172A" font-size="13.8" font-weight="800">Agent Scaling</text>
+  <text x="812" y="415" fill="#475569" font-size="11.8" font-weight="500">Standby warm instances</text>
+  <text x="812" y="434" fill="#475569" font-size="11.8" font-weight="500">+ Dynamic elastic scale-out</text>
+
+  <rect x="796" y="472" width="238" height="96" rx="9" fill="#FFFFFF" stroke="#0078D4" stroke-width="1.6"/>
+  <text x="812" y="497" fill="#0C4A6E" font-size="13.8" font-weight="800">VNet Integration</text>
+  <text x="812" y="519" fill="#475569" font-size="11.8" font-weight="500">Subnet Delegation injected</text>
+  <text x="812" y="538" fill="#475569" font-size="11.8" font-weight="500">Zero agent VM maintenance</text>
+
+  <!-- Arrow Col B -> Col C -->
+  <line x1="1050" y1="391" x2="1078" y2="391" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arrDarkMdp)"/>
+  <text x="1064" y="376" text-anchor="middle" fill="#0F172A" font-size="10.2" font-weight="800">4.</text>
+
+  <!-- Flow Col C: Azure VNet, Private Endpoint, Private DNS -->
+  <rect x="1082" y="198" width="236" height="386" rx="12" fill="#F5F3FF" fill-opacity="0.7" stroke="#6D28D9" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="1096" y="208" width="208" height="24" rx="6" fill="#6D28D9"/>
+  <text x="1200" y="224.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">4 &amp; 5. PRIVATE NETWORKING</text>
+
+  <rect x="1098" y="248" width="204" height="94" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="1114" y="274" fill="#0F172A" font-size="13.8" font-weight="800">Azure VNet</text>
+  <text x="1114" y="296" fill="#475569" font-size="11.8" font-weight="500">Dedicated Subnet Delegation</text>
+  <text x="1114" y="315" fill="#475569" font-size="11.8" font-weight="500">&amp; NSG perimeter controls</text>
+
+  <rect x="1098" y="356" width="204" height="100" rx="9" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.6"/>
+  <text x="1114" y="382" fill="#4C1D95" font-size="13.8" font-weight="800">4. Private Endpoint</text>
+  <text x="1114" y="404" fill="#475569" font-size="11.8" font-weight="500">Azure Private Link NIC IP</text>
+  <text x="1114" y="423" fill="#475569" font-size="11.8" font-weight="500">binds Storage inside VNet</text>
+
+  <rect x="1098" y="470" width="204" height="98" rx="9" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="1114" y="496" fill="#0C4A6E" font-size="13.8" font-weight="800">5. Azure Private DNS</text>
+  <text x="1114" y="518" fill="#475569" font-size="11.8" font-weight="500">Resolves Storage FQDN to</text>
+  <text x="1114" y="537" fill="#0369A1" font-size="11.5" font-weight="700">private IP (no public DNS)</text>
+
+  <!-- Arrow Col C -> Col D -->
+  <line x1="1318" y1="391" x2="1346" y2="391" stroke="#059669" stroke-width="2.4" marker-end="url(#arrGreenMdp)"/>
+  <text x="1332" y="376" text-anchor="middle" fill="#059669" font-size="10.2" font-weight="800">6.</text>
+
+  <!-- Flow Col D: Private Azure Storage Account -->
+  <rect x="1350" y="198" width="194" height="386" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="1364" y="208" width="166" height="24" rx="6" fill="#059669"/>
+  <text x="1447" y="224.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">6. PLAN / APPLY STATE</text>
+
+  <rect x="1366" y="248" width="162" height="252" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="1.6"/>
+  <rect x="1384" y="264" width="126" height="24" rx="6" fill="#0284C7"/>
+  <text x="1447" y="280" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">STORAGE BACKEND</text>
+  <text x="1447" y="314" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800">Azure Storage</text>
+  <text x="1447" y="334" text-anchor="middle" fill="#065F46" font-size="13" font-weight="700">(Private Blob)</text>
+  <text x="1380" y="368" fill="#1E293B" font-size="11.5" font-weight="600">• Public access Off</text>
+  <text x="1380" y="390" fill="#1E293B" font-size="11.5" font-weight="600">• Remote .tfstate</text>
+  <text x="1380" y="412" fill="#1E293B" font-size="11.5" font-weight="600">• Blob Lease Lock</text>
+  <text x="1380" y="434" fill="#1E293B" font-size="11.5" font-weight="600">• Azure RBAC auth</text>
+  <text x="1380" y="456" fill="#1E293B" font-size="11.5" font-weight="600">• Private Link only</text>
+
+  <rect x="1366" y="514" width="162" height="54" rx="8" fill="#D1FAE5" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1447" y="537" text-anchor="middle" fill="#064E3B" font-size="11.2" font-weight="800">Zero Public Route</text>
+  <text x="1447" y="555" text-anchor="middle" fill="#065F46" font-size="10.8" font-weight="600">Plan &amp; Apply on Backbone</text>
+
+  <!-- Right Panel Bottom Execution Summary Bar -->
+  <rect x="538" y="602" width="1006" height="46" rx="9" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="1041" y="629.5" text-anchor="middle" fill="#14532D" font-size="12.8" font-weight="800">✓  End-to-End Flow:  1. Trigger  →  2. Pool Provision  →  3. Entra OIDC  →  4. Private Endpoint  →  5. Private DNS  →  6. Plan / Apply State</text>
+
+  <!-- Lower Row: 3 Cards -->
+  <!-- Card 1: Technology Stack Implemented -->
+  <rect x="36" y="684" width="492" height="278" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="698" width="290" height="24" rx="6" fill="#0078D4"/>
+  <text x="199" y="714.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">4. TECHNOLOGY STACK IMPLEMENTED</text>
+
+  <rect x="54" y="736" width="218" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="68" y="757" fill="#0F172A" font-size="12" font-weight="700">• Microsoft Azure</text>
+  <rect x="288" y="736" width="222" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="302" y="757" fill="#0F172A" font-size="12" font-weight="700">• Azure DevOps Pipelines</text>
+
+  <rect x="54" y="778" width="218" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="68" y="799" fill="#0F172A" font-size="12" font-weight="700">• Terraform &amp; Blob Backend</text>
+  <rect x="288" y="778" width="222" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="302" y="799" fill="#0F172A" font-size="12" font-weight="700">• Managed DevOps Pools</text>
+
+  <rect x="54" y="820" width="218" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="68" y="841" fill="#0F172A" font-size="12" font-weight="700">• Entra Workload Identity</text>
+  <rect x="288" y="820" width="222" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="302" y="841" fill="#0F172A" font-size="12" font-weight="700">• ARM Service Connection</text>
+
+  <rect x="54" y="862" width="218" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="68" y="883" fill="#0F172A" font-size="12" font-weight="700">• VNet Subnet Delegation</text>
+  <rect x="288" y="862" width="222" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="302" y="883" fill="#0F172A" font-size="12" font-weight="700">• Private Link / Endpoint</text>
+
+  <rect x="54" y="904" width="218" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="68" y="925" fill="#0F172A" font-size="12" font-weight="700">• Azure Private DNS</text>
+  <rect x="288" y="904" width="222" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="302" y="925" fill="#0F172A" font-size="12" font-weight="700">• Storage + Azure RBAC</text>
+
+  <!-- Card 2: Business & Engineering Outcomes -->
+  <rect x="550" y="684" width="496" height="278" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="568" y="698" width="318" height="24" rx="6" fill="#059669"/>
+  <text x="727" y="714.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">5. BUSINESS &amp; ENGINEERING OUTCOMES</text>
+
+  <text x="572" y="756" fill="#0F172A" font-size="13.5" font-weight="700">✓  Private Terraform state access (zero internet exposure)</text>
+  <text x="572" y="794" fill="#0F172A" font-size="13.5" font-weight="700">✓  Eliminated long-lived secrets via OIDC federation</text>
+  <text x="572" y="832" fill="#0F172A" font-size="13.5" font-weight="700">✓  Zero agent VM patching &amp; maintenance overhead</text>
+  <text x="572" y="870" fill="#0F172A" font-size="13.5" font-weight="700">✓  Customizable agent environment &amp; dynamic scaling</text>
+  <text x="572" y="908" fill="#0F172A" font-size="13.5" font-weight="700">✓  Scalable, governed &amp; auditable enterprise IaC CI/CD</text>
+  <text x="572" y="942" fill="#047857" font-size="12" font-weight="700">Aligned with AVM, Entra ID Zero-Trust &amp; Azure Private Link baselines</text>
+
+  <!-- Card 3: Final Takeaway -->
+  <rect x="1068" y="684" width="496" height="278" rx="14" fill="#0F172A"/>
+  <rect x="1068" y="684" width="8" height="278" rx="4" fill="#0078D4"/>
+  <rect x="1096" y="704" width="168" height="28" rx="7" fill="#0078D4"/>
+  <text x="1180" y="722.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8">FINAL TAKEAWAY</text>
+
+  <text x="1096" y="772" fill="#FFFFFF" font-size="17" font-weight="800">“We didn't just automate Terraform</text>
+  <text x="1096" y="798" fill="#FFFFFF" font-size="17" font-weight="800">deployments — we engineered the</text>
+  <text x="1096" y="824" fill="#7DD3FC" font-size="17" font-weight="800">secure execution infrastructure</text>
+  <text x="1096" y="850" fill="#7DD3FC" font-size="17" font-weight="800">behind them.”</text>
+  <text x="1096" y="896" fill="#CBD5E1" font-size="12.5" font-weight="500">Modern DevOps &amp; Platform Engineering unite IaC,</text>
+  <text x="1096" y="916" fill="#CBD5E1" font-size="12.5" font-weight="500">private networking, OIDC identity &amp; governed</text>
+  <text x="1096" y="936" fill="#CBD5E1" font-size="12.5" font-weight="500">execution into a single repeatable operating model.</text>
+
+  <!-- Bottom Parity Banner + Footer -->
+  <rect x="36" y="980" width="1528" height="40" rx="9" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="800" y="1004.5" text-anchor="middle" fill="#1E3A8A" font-size="12.5" font-weight="800">Multi-Stack Parity:  Azure DevOps Managed DevOps Pools + Entra OIDC  ≈  GitHub Actions Azure Private Networking / ARC on AKS + OIDC</text>
+
+  <text x="38" y="1048" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/terraform/  ·  From Microsoft-Hosted Agents to Azure Managed DevOps Pools</text>
+  <text x="1562" y="1048" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion Diagram 3 to Enterprise IaC Blueprint (AVM + Terraform + DevSecOps + Private Execution)</text>
+</svg>
