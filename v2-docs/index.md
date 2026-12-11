@@ -1882,24 +1882,24 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
 
-!!! info "Standardize, Govern and Automate Azure Infrastructure (Human &amp; AI-Generated IaC)"
-    **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets deployed, **[Terraform](https://developer.hashicorp.com/terraform/docs)** (with **[OpenTofu](https://opentofu.org/docs/)** compatibility) governs declarative state across Dev/Test/Prod, and **[GitHub Actions](https://docs.github.com/en/actions)** automates **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**-scanned, passwordless **[Entra OIDC](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** delivery with approval gates. As agentic coding workflows (`GitHub Copilot Fusion`) accelerate IaC authoring, teams must apply equal Azure DevSecOps scrutiny — reviewing **[Terraform plans](https://developer.hashicorp.com/terraform/cli/commands/plan)**, enforcing least-privilege **[Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)**, validating **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scanning via **[Checkov](https://www.checkov.io/)** / **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and requiring **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** so *successful execution* is never mistaken for *secure execution*. Expand the blueprint below or jump to the full guide in [Terraform and IaC](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure).
+!!! info "Standardize, Govern and Automate Azure Infrastructure (Human, AI-Generated &amp; Private Execution)"
+    **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets deployed, **[Terraform](https://developer.hashicorp.com/terraform/docs)** (with **[OpenTofu](https://opentofu.org/docs/)** compatibility) governs declarative state across Dev/Test/Prod, and **[GitHub Actions](https://docs.github.com/en/actions)** automates **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**-scanned, passwordless **[Entra OIDC](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** delivery with approval gates. As agentic coding workflows (`GitHub Copilot Fusion`) accelerate IaC authoring, teams must apply equal Azure DevSecOps scrutiny — reviewing **[Terraform plans](https://developer.hashicorp.com/terraform/cli/commands/plan)**, enforcing least-privilege **[Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)**, validating **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scanning via **[Checkov](https://www.checkov.io/)** / **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and requiring **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** so *successful execution* is never mistaken for *secure execution*. For private remote state (`publicNetworkAccess: Disabled`), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** combine managed agent lifecycles with **[VNet Subnet Delegation](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, **[Private Endpoints](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)**, **[Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and **[Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**. Expand the blueprint below or jump to the full guide in [Terraform and IaC](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">AVM · Terraform · GitHub Actions · Azure DevSecOps · AI-Generated IaC Governance · Checkov · Defender for Cloud</span>
+<span class="devops-stack-badge">AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Checkov · Defender</span>
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Diagram 1: AVM + Terraform CI/CD ↗](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🛡️ Diagram 2: AI-Generated IaC Risk ↗](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+[🔍 Diagram 1: AVM + Terraform CI/CD ↗](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🛡️ Diagram 2: AI-Generated IaC Risk ↗](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚙️ Diagram 3: Managed DevOps Pools ↗](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🏗️ Expand AVM + Terraform + GitHub Actions &amp; AI-Generated IaC DevSecOps Governance Blueprint (2 Companion Diagrams)</summary>
+<summary class="devops-stack-summary">🏗️ Expand AVM + Terraform + GitHub Actions, AI-Generated IaC Governance &amp; Managed DevOps Pools Blueprint (3 Companion Diagrams)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
@@ -1913,6 +1913,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 </div>
 
+<div class="devops-stack-visual" markdown="1">
+
+[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Managed DevOps Pools Private Terraform diagram" }
+
+</div>
+
 1. **Core IaC Pillars**
     - **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)**: Reusable Microsoft-aligned Terraform modules with [Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) defaults.
     - **[Terraform](https://developer.hashicorp.com/terraform/docs)** / **[OpenTofu](https://opentofu.org/docs/)**: Declarative state pinned by [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) provider version, backed by [encrypted Azure Storage remote state with locking](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage).
@@ -1923,8 +1929,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - Pin exact AVM and [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) versions; isolate Dev/Test/Prod state; enforce least-privilege [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview); apply only the exact reviewed `.tfplan`; monitor via [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview).
 4. **Governing AI-Generated Infrastructure (`Copilot Fusion` &amp; Azure DevSecOps)**
     - *Successful execution does not equal secure execution*: troubleshooting an **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** `403 Forbidden` with an overly broad **[Azure RBAC](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)** role makes the app pass while introducing breach risk. Always review `.tfplan` diffs, enforce least-privilege RBAC, validate **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scan IaC with **[Checkov](https://www.checkov.io/)** or **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and require **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** for sensitive changes.
+5. **Private Execution Infrastructure (`Azure Managed DevOps Pools` + Private Terraform State)**
+    - Moving beyond Microsoft-hosted agents (no private VNet reachability) and self-hosted agents (high VM patching/scaling overhead), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** execute Terraform inside a **[delegated VNet subnet](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, authenticate passwordlessly via **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**, resolve the private Blob backend via **[Azure Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and access state solely over an **[Azure Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** (`publicNetworkAccess: Disabled`).
 
-👉 [**Explore the full AVM + Terraform + GitHub Actions &amp; AI-Generated IaC DevSecOps blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)
+👉 [**Explore the full AVM + Terraform, AI-Generated IaC &amp; Managed DevOps Pools blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)
 
 </details>
 
