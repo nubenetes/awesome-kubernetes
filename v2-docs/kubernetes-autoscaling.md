@@ -18,6 +18,37 @@ description: "Top Kubernetes Autoscaling resources for 2026, AI-ranked: Karpente
 !!! info "Architectural Context"
     Detailed reference for Autoscaling in the context of The Container Stack.
 
+## Architectural Blueprint: Kubernetes Autoscaling — HPA vs. VPA vs. Cluster Autoscaler
+
+!!! info "Pick the Right Autoscaler — Or Pay in Outages and Cloud Bills"
+    Kubernetes ships three complementary autoscalers, and each scales a different dimension: **[HPA (Horizontal Pod Autoscaler)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** adds **more pods**, **[VPA (Vertical Pod Autoscaler)](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler)** creates **bigger pods** by right-sizing requests, and **[Cluster Autoscaler (`CA`)](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler)** launches **more nodes** when Pods stall in `Pending`. Understanding how they interact prevents both cascading outages and runaway cloud spend.
+
+| Dimension | [HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) (Horizontal Pod Autoscaler) | [VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) (Vertical Pod Autoscaler) | [Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler) (CA) |
+| :--- | :--- | :--- | :--- |
+| **What It Scales** | **Pod replica count** (more/fewer pods) | **Pod `resources.requests`** (bigger/smaller pods) | **Worker node count** (more/fewer cloud VMs) |
+| **Trigger &amp; Exact Mechanics** | Queries **[Metrics Server](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/)** (e.g., 90% CPU vs. 60% target) → computes `ceil(2 × 90 ÷ 60) = 3` replicas → updates Deployment/ReplicaSet | Recommender inspects usage history (e.g., `cpu: 250m → 500m`, `mem: 256Mi → 512Mi`) → Updater evicts stale pod → Admission Controller injects new spec on recreate | Detects `Pending` pods failing scheduling (`Insufficient CPU / memory`) → calls cloud VM pool (ASG/VMSS/MIG) to add a node; removes nodes idle for ~10 min |
+| **Pod Disruption** | **Non-disruptive** on scale-out; graceful termination on scale-in | Evicts and restarts pod to apply changes (mitigated by **[In-Place Pod Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)**) | Drains and terminates underutilized nodes during scale-down |
+| **Best For** | **Spiky, stateless traffic** and queue-backed workers | Workloads with **unknown or misconfigured CPU/memory requests** | Pods stuck in **`Pending`** because existing cluster nodes are full |
+| **Cloud Native Pairs** | **[KEDA](https://keda.sh/docs/latest/)** adds event/lag triggers &amp; scale-to-zero | Use `Off` recommendation mode alongside HPA or **[In-Place Pod Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** | **[Karpenter](https://karpenter.sh/docs/)** offers faster node provisioning than traditional node-group CA |
+
+### The Rules to Remember in Production
+
+1. **Pair HPA + Cluster Autoscaler (or Karpenter) for Spikes**:
+    - Traffic spikes trigger **HPA** to add Pod replicas; once existing nodes saturate (`95%` allocated) and new Pods stall as `Pending`, **Cluster Autoscaler** (or **[Karpenter](https://karpenter.sh/docs/)**) launches nodes so those replicas actually schedule.
+2. **Never Run HPA and VPA on the Same CPU or Memory Metric**:
+    - Running HPA and VPA concurrently on the same CPU or memory signal causes thrashing as both controllers fight each other. Run **VPA in recommendation-only (`Off`) mode** when HPA owns CPU/memory, or drive HPA via external queue/RPS metrics (**[KEDA](https://keda.sh/docs/latest/)**) while VPA manages baseline requests.
+3. **Audit Metrics Server and Explicit Resource Requests First**:
+    - Both HPA utilization calculations and CA/scheduler feasibility checks rely on valid **[Metrics Server](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/)** telemetry and accurate container `resources.requests`.
+
+<center markdown="1">
+
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Kubernetes HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** · **[Kubernetes VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler)** · **[Kubernetes Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler)** · **[Metrics Server &amp; Pipeline](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/)** · **[In-Place Pod Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** · **[KEDA](https://keda.sh/docs/latest/)** · **[Karpenter](https://karpenter.sh/docs/)** · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [Cloud FinOps](finops.md).*
+
+
 ## Apache Flink Autoscaling
 
   - **(2026)** [A Tale of Two Flink Autoscalers](https://netflixtechblog.com/a-tale-of-two-flink-autoscalers-e9f6a1b1492b?source=rss----2615bd06b42e---4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for A Tale of Two Flink Autoscalers covering Apache Flink Autoscaling in Kubernetes Autoscaling (netflixtechblog.com).

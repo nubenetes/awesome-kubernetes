@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1130" width="1600" height="1130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrKS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="35%" stop-color="#15803D"/>
+      <stop offset="70%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="banKS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <marker id="arrGrnKS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrBluKS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrOrgKS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C2410C"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1130" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1098" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrKS)"/>
+  <text x="42" y="44" fill="#BBF7D0" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES KUBERNETES AUTOSCALING &amp; FINOPS BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">HPA vs. VPA vs. Cluster Autoscaler in Kubernetes</text>
+  <rect x="1142" y="38" width="414" height="44" rx="22" fill="#0F172A" fill-opacity="0.60" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1349" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11.8" font-weight="800" letter-spacing="0.7">MORE PODS  ·  BIGGER PODS  ·  MORE NODES</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banKS)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="184" height="26" rx="6" fill="#0F172A"/>
+  <text x="140" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">PICK THE RIGHT LAYER</text>
+  <text x="248" y="145" fill="#1E293B" font-size="13.2" font-weight="700">All three "scale" — pick the wrong one and you pay in outages or cloud bills: HPA adds pods, VPA resizes pods, Cluster Autoscaler adds nodes.</text>
+
+  <!-- ==================== 1. HPA (TOP-LEFT: x=36, y=176, w=752, h=406) ==================== -->
+  <rect x="36" y="176" width="752" height="406" rx="14" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+  <path d="M 36 190 Q 36 176 50 176 L 774 176 Q 788 176 788 190 L 788 222 L 36 222 Z" fill="#16A34A"/>
+  <text x="56" y="205" fill="#FFFFFF" font-size="17" font-weight="800">1. HPA — Horizontal Pod Autoscaler</text>
+  <rect x="614" y="187" width="158" height="24" rx="12" fill="#14532D"/>
+  <text x="693" y="203" text-anchor="middle" fill="#BBF7D0" font-size="10.5" font-weight="800">MORE PODS</text>
+
+  <!-- HPA Schematic Box -->
+  <rect x="54" y="234" width="716" height="300" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.4"/>
+
+  <!-- Traffic Spike pill + HPA box -->
+  <rect x="74" y="252" width="160" height="32" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4"/>
+  <text x="154" y="272" text-anchor="middle" fill="#BE123C" font-size="11.5" font-weight="800">Traffic Spike ↑</text>
+
+  <line x1="154" y1="286" x2="154" y2="314" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+
+  <rect x="74" y="318" width="160" height="58" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="154" y="344" text-anchor="middle" fill="#14532D" font-size="15" font-weight="800">HPA</text>
+  <text x="154" y="363" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="700">Target CPU: 60%</text>
+
+  <!-- Step 1: Query Metrics Server -->
+  <line x1="236" y1="334" x2="414" y2="278" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+  <circle cx="316" cy="296" r="11" fill="#16A34A"/>
+  <text x="316" y="300" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">1</text>
+  <text x="334" y="286" fill="#166534" font-size="10.8" font-weight="800">Query metrics</text>
+
+  <rect x="420" y="248" width="328" height="62" rx="9" fill="#F8FAFC" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="518" y="272" fill="#0F172A" font-size="13" font-weight="800">Metrics Server</text>
+  <rect x="646" y="256" width="88" height="22" rx="11" fill="#FEE2E2"/>
+  <text x="690" y="271" text-anchor="middle" fill="#B91C1C" font-size="10" font-weight="800">CPU 90%</text>
+  <line x1="440" y1="292" x2="728" y2="292" stroke="#16A34A" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="584" y="304" text-anchor="middle" fill="#166534" font-size="9.5" font-weight="700">Observed 90% vs. 60% target</text>
+
+  <!-- Step 2: Calculate replicas -->
+  <rect x="74" y="392" width="290" height="44" rx="8" fill="#0F172A"/>
+  <circle cx="94" cy="414" r="10" fill="#16A34A"/>
+  <text x="94" y="418" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2</text>
+  <text x="228" y="419" text-anchor="middle" fill="#BBF7D0" font-size="12" font-weight="800">ceil(2 × 90 ÷ 60) = 3 pods</text>
+
+  <!-- Step 3: Update Deployment / ReplicaSet -->
+  <line x1="236" y1="354" x2="414" y2="354" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+  <circle cx="316" cy="354" r="11" fill="#16A34A"/>
+  <text x="316" y="358" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">3</text>
+  <text x="334" y="344" fill="#166534" font-size="10.8" font-weight="800">Update replicas</text>
+
+  <rect x="420" y="328" width="328" height="72" rx="9" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="584" y="350" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Deployment</text>
+  <rect x="466" y="360" width="236" height="28" rx="6" fill="#14532D"/>
+  <text x="584" y="379" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">ReplicaSet → Scale to 3</text>
+
+  <!-- Step 4: Scale to 3 Pods -->
+  <line x1="584" y1="402" x2="584" y2="430" stroke="#16A34A" stroke-width="2"/>
+  <line x1="200" y1="430" x2="660" y2="430" stroke="#16A34A" stroke-width="2"/>
+  <line x1="200" y1="430" x2="200" y2="452" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+  <line x1="430" y1="430" x2="430" y2="452" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+  <line x1="660" y1="430" x2="660" y2="452" stroke="#16A34A" stroke-width="2" marker-end="url(#arrGrnKS)"/>
+  <circle cx="430" cy="430" r="11" fill="#16A34A"/>
+  <text x="430" y="434" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">4</text>
+
+  <!-- 3 Pod Cards -->
+  <rect x="108" y="456" width="184" height="64" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="200" y="480" text-anchor="middle" fill="#14532D" font-size="12.5" font-weight="800">Pod 1</text>
+  <rect x="128" y="492" width="144" height="16" rx="8" fill="#BBF7D0"/>
+  <rect x="128" y="492" width="88" height="16" rx="8" fill="#16A34A"/>
+  <text x="200" y="504" text-anchor="middle" fill="#0F172A" font-size="9.2" font-weight="800">CPU ~60%</text>
+
+  <rect x="338" y="456" width="184" height="64" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="430" y="480" text-anchor="middle" fill="#14532D" font-size="12.5" font-weight="800">Pod 2</text>
+  <rect x="358" y="492" width="144" height="16" rx="8" fill="#BBF7D0"/>
+  <rect x="358" y="492" width="88" height="16" rx="8" fill="#16A34A"/>
+  <text x="430" y="504" text-anchor="middle" fill="#0F172A" font-size="9.2" font-weight="800">CPU ~60%</text>
+
+  <rect x="568" y="456" width="184" height="64" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="660" y="480" text-anchor="middle" fill="#14532D" font-size="12.5" font-weight="800">Pod 3 (NEW)</text>
+  <rect x="588" y="492" width="144" height="16" rx="8" fill="#BBF7D0"/>
+  <rect x="588" y="492" width="88" height="16" rx="8" fill="#16A34A"/>
+  <text x="660" y="504" text-anchor="middle" fill="#0F172A" font-size="9.2" font-weight="800">CPU ~60%</text>
+
+  <text x="412" y="560" text-anchor="middle" fill="#14532D" font-size="11.5" font-weight="700">Adds or removes pod replicas from CPU, memory, or custom metrics (KEDA) · Best for: spiky, stateless traffic.</text>
+
+  <!-- ==================== 2. VPA (TOP-RIGHT: x=812, y=176, w=752, h=406) ==================== -->
+  <rect x="812" y="176" width="752" height="406" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+  <path d="M 812 190 Q 812 176 826 176 L 1550 176 Q 1564 176 1564 190 L 1564 222 L 812 222 Z" fill="#1D4ED8"/>
+  <text x="832" y="205" fill="#FFFFFF" font-size="17" font-weight="800">2. VPA — Vertical Pod Autoscaler</text>
+  <rect x="1390" y="187" width="158" height="24" rx="12" fill="#1E3A8A"/>
+  <text x="1469" y="203" text-anchor="middle" fill="#DBEAFE" font-size="10.5" font-weight="800">BIGGER PODS</text>
+
+  <!-- VPA Schematic Box -->
+  <rect x="830" y="234" width="716" height="300" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+
+  <!-- Usage History & Metrics Server (Left Col) -->
+  <rect x="850" y="252" width="144" height="72" rx="10" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="922" y="284" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Usage History</text>
+  <text x="922" y="303" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Time-series window</text>
+
+  <line x1="922" y1="422" x2="922" y2="328" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluKS)"/>
+  <circle cx="922" cy="376" r="11" fill="#1D4ED8"/>
+  <text x="922" y="380" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">1</text>
+  <text x="940" y="380" fill="#1E40AF" font-size="10.5" font-weight="800">Collect</text>
+
+  <rect x="850" y="426" width="144" height="58" rx="9" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="922" y="452" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Metrics Server</text>
+  <text x="922" y="470" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Pod CPU &amp; RAM</text>
+
+  <!-- VPA Controller Container -->
+  <rect x="1030" y="250" width="496" height="96" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="1278" y="270" text-anchor="middle" fill="#1E3A8A" font-size="12.5" font-weight="800">VPA Controller</text>
+  <rect x="1050" y="282" width="212" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="1156" y="305" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Recommender</text>
+  <text x="1156" y="322" text-anchor="middle" fill="#1E40AF" font-size="9.8" font-weight="600">Computes right-sized target</text>
+
+  <rect x="1294" y="282" width="212" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="1400" y="305" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Updater</text>
+  <text x="1400" y="322" text-anchor="middle" fill="#1E40AF" font-size="9.8" font-weight="600">Triggers pod eviction if stale</text>
+
+  <!-- Arrow Usage History -> VPA Controller -->
+  <line x1="996" y1="288" x2="1026" y2="288" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluKS)"/>
+
+  <!-- Step 2: Recommend values -> Admission Controller -->
+  <line x1="1156" y1="346" x2="1156" y2="424" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluKS)"/>
+  <circle cx="1156" cy="364" r="10.5" fill="#1D4ED8"/>
+  <text x="1156" y="368" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2</text>
+
+  <rect x="1032" y="378" width="248" height="38" rx="7" fill="#0F172A"/>
+  <text x="1156" y="394" text-anchor="middle" fill="#93C5FD" font-size="10.5" font-weight="800">cpu: 250m → 500m</text>
+  <text x="1156" y="409" text-anchor="middle" fill="#DBEAFE" font-size="10.5" font-weight="800">mem: 256Mi → 512Mi</text>
+
+  <rect x="1046" y="430" width="220" height="62" rx="9" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="1156" y="457" text-anchor="middle" fill="#1E3A8A" font-size="12.5" font-weight="800">Admission Controller</text>
+  <text x="1156" y="476" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="700">4. Overwrites Pod spec</text>
+
+  <!-- Step 3: Updater -> Evict Old Pod -->
+  <line x1="1400" y1="346" x2="1400" y2="372" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluKS)"/>
+  <circle cx="1370" cy="360" r="10.5" fill="#1D4ED8"/>
+  <text x="1370" y="364" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">3</text>
+  <text x="1442" y="364" fill="#1E40AF" font-size="10.5" font-weight="800">Evict</text>
+
+  <rect x="1322" y="376" width="184" height="44" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <text x="1414" y="396" text-anchor="middle" fill="#9F1239" font-size="11.5" font-weight="800">Old Pod Evicted</text>
+  <text x="1414" y="411" text-anchor="middle" fill="#BE123C" font-size="9.5" font-weight="700">Re-created by controller</text>
+
+  <!-- Step 4: Admission Controller -> New Pod -->
+  <line x1="1268" y1="461" x2="1316" y2="461" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluKS)"/>
+
+  <rect x="1322" y="432" width="184" height="76" rx="9" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="1414" y="454" text-anchor="middle" fill="#14532D" font-size="12.5" font-weight="800">New Pod (Larger)</text>
+  <text x="1414" y="474" text-anchor="middle" fill="#166534" font-size="10.2" font-weight="700">CPU: 500m · MEM: 512Mi</text>
+  <text x="1414" y="494" text-anchor="middle" fill="#0F766E" font-size="9" font-weight="700">In-Place Resize avoids restarts</text>
+
+  <text x="1188" y="560" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="700">Right-sizes CPU and memory requests (restarts pod unless In-Place Resize) · Best for: unknown or wrong requests.</text>
+
+  <!-- ==================== 3. CLUSTER AUTOSCALER (BOTTOM-LEFT: x=36, y=598, w=996, h=382) ==================== -->
+  <rect x="36" y="598" width="996" height="382" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+  <path d="M 36 612 Q 36 598 50 598 L 1018 598 Q 1032 598 1032 612 L 1032 644 L 36 644 Z" fill="#C2410C"/>
+  <text x="56" y="627" fill="#FFFFFF" font-size="17" font-weight="800">3. Cluster Autoscaler (CA)</text>
+  <rect x="738" y="609" width="278" height="24" rx="12" fill="#7C2D12"/>
+  <text x="877" y="625" text-anchor="middle" fill="#FFEDD5" font-size="10.5" font-weight="800">MORE NODES WHEN PODS DON'T FIT</text>
+
+  <!-- Top Flow Row inside CA -->
+  <rect x="56" y="658" width="214" height="72" rx="9" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="163" y="688" text-anchor="middle" fill="#9A3412" font-size="13" font-weight="800">Pending Pods</text>
+  <text x="163" y="708" text-anchor="middle" fill="#B45309" font-size="10.8" font-weight="700">"Insufficient CPU / RAM"</text>
+
+  <line x1="272" y1="694" x2="328" y2="694" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgKS)"/>
+  <circle cx="298" cy="694" r="10.5" fill="#C2410C"/>
+  <text x="298" y="698" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">1</text>
+
+  <rect x="334" y="658" width="166" height="72" rx="9" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="417" y="689" text-anchor="middle" fill="#7C2D12" font-size="14" font-weight="800">CA Detect</text>
+  <text x="417" y="709" text-anchor="middle" fill="#9A3412" font-size="10.5" font-weight="700">Unschedulable queue</text>
+
+  <line x1="502" y1="694" x2="558" y2="694" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgKS)"/>
+  <circle cx="528" cy="694" r="10.5" fill="#C2410C"/>
+  <text x="528" y="698" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2</text>
+
+  <rect x="564" y="658" width="236" height="72" rx="9" fill="#0F172A"/>
+  <text x="682" y="688" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Cloud VM Pool</text>
+  <text x="682" y="708" text-anchor="middle" fill="#93C5FD" font-size="10.5" font-weight="700">AWS ASG · Azure VMSS · GCP MIG</text>
+
+  <line x1="802" y1="694" x2="862" y2="694" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgKS)"/>
+  <circle cx="830" cy="694" r="10.5" fill="#C2410C"/>
+  <text x="830" y="698" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">3</text>
+
+  <rect x="866" y="658" width="146" height="72" rx="9" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="939" y="688" text-anchor="middle" fill="#14532D" font-size="13" font-weight="800">New Node</text>
+  <text x="939" y="708" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="700">Launches &amp; joins</text>
+
+  <!-- Cluster Box -->
+  <rect x="56" y="746" width="956" height="190" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.4"/>
+  <text x="76" y="768" fill="#9A3412" font-size="11.2" font-weight="800" letter-spacing="0.5">KUBERNETES CLUSTER NODES (SCALE UP WHEN PENDING · SCALE DOWN AFTER ~10 MIN IDLE)</text>
+
+  <!-- Node 1 -->
+  <rect x="74" y="782" width="208" height="140" rx="9" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="178" y="804" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">Node 1</text>
+  <rect x="92" y="814" width="172" height="14" rx="7" fill="#FEE2E2"/>
+  <rect x="92" y="814" width="162" height="14" rx="7" fill="#EF4444"/>
+  <text x="178" y="844" text-anchor="middle" fill="#B91C1C" font-size="10" font-weight="800">95% full</text>
+  <rect x="94" y="856" width="76" height="24" rx="5" fill="#1E293B"/>
+  <text x="132" y="872" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="186" y="856" width="76" height="24" rx="5" fill="#1E293B"/>
+  <text x="224" y="872" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="94" y="886" width="76" height="24" rx="5" fill="#FED7AA"/>
+  <text x="132" y="902" text-anchor="middle" fill="#7C2D12" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="186" y="886" width="76" height="24" rx="5" fill="#FED7AA"/>
+  <text x="224" y="902" text-anchor="middle" fill="#7C2D12" font-size="9.5" font-weight="700">Pod</text>
+
+  <!-- Node 2 -->
+  <rect x="304" y="782" width="208" height="140" rx="9" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="408" y="804" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">Node 2</text>
+  <rect x="322" y="814" width="172" height="14" rx="7" fill="#FEE2E2"/>
+  <rect x="322" y="814" width="162" height="14" rx="7" fill="#EF4444"/>
+  <text x="408" y="844" text-anchor="middle" fill="#B91C1C" font-size="10" font-weight="800">95% full</text>
+  <rect x="324" y="856" width="76" height="24" rx="5" fill="#1E293B"/>
+  <text x="362" y="872" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="416" y="856" width="76" height="24" rx="5" fill="#1E293B"/>
+  <text x="454" y="872" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="324" y="886" width="76" height="24" rx="5" fill="#FED7AA"/>
+  <text x="362" y="902" text-anchor="middle" fill="#7C2D12" font-size="9.5" font-weight="700">Pod</text>
+  <rect x="416" y="886" width="76" height="24" rx="5" fill="#FED7AA"/>
+  <text x="454" y="902" text-anchor="middle" fill="#7C2D12" font-size="9.5" font-weight="700">Pod</text>
+
+  <!-- Node 3 (NEW) -->
+  <rect x="534" y="782" width="222" height="140" rx="9" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="614" y="804" text-anchor="middle" fill="#7C2D12" font-size="13" font-weight="800">Node 3</text>
+  <rect x="668" y="790" width="54" height="18" rx="9" fill="#EA580C"/>
+  <text x="695" y="803" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">NEW</text>
+  <text x="645" y="838" text-anchor="middle" fill="#9A3412" font-size="10.2" font-weight="700">Schedules Pending Pods</text>
+  <rect x="556" y="856" width="82" height="46" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="597" y="884" text-anchor="middle" fill="#14532D" font-size="10.2" font-weight="800">Running</text>
+  <rect x="652" y="856" width="82" height="46" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="693" y="884" text-anchor="middle" fill="#14532D" font-size="10.2" font-weight="800">Running</text>
+
+  <!-- Node 4 (Idle removed) -->
+  <rect x="778" y="782" width="214" height="140" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="885" y="804" text-anchor="middle" fill="#9F1239" font-size="13" font-weight="800">Node 4 (Idle)</text>
+  <rect x="814" y="828" width="142" height="42" rx="8" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.2"/>
+  <text x="885" y="847" text-anchor="middle" fill="#BE123C" font-size="10.8" font-weight="800">Scale Down</text>
+  <text x="885" y="863" text-anchor="middle" fill="#9F1239" font-size="9.8" font-weight="700">Removed after ~10m</text>
+  <text x="885" y="902" text-anchor="middle" fill="#881337" font-size="10" font-weight="700">Reclaims idle cloud cost</text>
+
+  <text x="534" y="962" text-anchor="middle" fill="#7C2D12" font-size="11.5" font-weight="700">Scales up when pods can't fit on existing nodes; scales down idle nodes · Fast alternative: Karpenter node provisioning.</text>
+
+  <!-- ==================== 4. QUICK PICK & PAIRING RULE (BOTTOM-RIGHT: x=1052, y=598, w=512, h=382) ==================== -->
+  <rect x="1052" y="598" width="512" height="382" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+  <path d="M 1052 612 Q 1052 598 1066 598 L 1550 598 Q 1564 598 1564 612 L 1564 644 L 1052 644 Z" fill="#0F172A"/>
+  <text x="1308" y="627" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="800">Quick Pick &amp; Pairing Rule</text>
+
+  <rect x="1072" y="660" width="472" height="62" rx="10" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.5"/>
+  <rect x="1088" y="676" width="66" height="30" rx="7" fill="#16A34A"/>
+  <text x="1121" y="696" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">HPA</text>
+  <text x="1172" y="687" fill="#0F172A" font-size="14" font-weight="800">More pods</text>
+  <text x="1172" y="707" fill="#475569" font-size="11.8" font-weight="600">Best for spiky, stateless HTTP / queue traffic.</text>
+
+  <rect x="1072" y="732" width="472" height="62" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="1088" y="748" width="66" height="30" rx="7" fill="#1D4ED8"/>
+  <text x="1121" y="768" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">VPA</text>
+  <text x="1172" y="759" fill="#0F172A" font-size="14" font-weight="800">Bigger pods</text>
+  <text x="1172" y="779" fill="#475569" font-size="11.8" font-weight="600">Best for unknown or misconfigured requests.</text>
+
+  <rect x="1072" y="804" width="472" height="62" rx="10" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5"/>
+  <rect x="1088" y="820" width="66" height="30" rx="7" fill="#C2410C"/>
+  <text x="1121" y="840" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">CA</text>
+  <text x="1172" y="831" fill="#0F172A" font-size="14" font-weight="800">More nodes</text>
+  <text x="1172" y="851" fill="#475569" font-size="11.8" font-weight="600">Best for pods stuck Pending with Insufficient CPU.</text>
+
+  <rect x="1072" y="878" width="472" height="84" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+  <text x="1308" y="904" text-anchor="middle" fill="#9F1239" font-size="13.5" font-weight="800">Golden Production Rule</text>
+  <text x="1308" y="927" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">Pair HPA + CA (or Karpenter) for traffic spikes.</text>
+  <text x="1308" y="947" text-anchor="middle" fill="#BE123C" font-size="11.8" font-weight="800">NEVER run HPA + VPA on the same CPU/memory metric.</text>
+
+  <!-- ==================== BOTTOM TAKEAWAY BAR ==================== -->
+  <rect x="36" y="996" width="1528" height="54" rx="10" fill="#0F172A"/>
+  <rect x="52" y="1010" width="154" height="26" rx="6" fill="#334155"/>
+  <text x="129" y="1027" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">RULE TO REMEMBER</text>
+  <text x="896" y="1028" text-anchor="middle" fill="#E2E8F0" font-size="13.8" font-weight="700">Pair HPA + Cluster Autoscaler for spikes; run VPA in recommendation-only (Off) mode or drive HPA with KEDA custom metrics.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1080" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE KUBERNETES AUTOSCALING &amp; FINOPS PORTAL</text>
+  <text x="1562" y="1080" text-anchor="end" fill="#64748B" font-size="11" font-weight="600">Kubernetes HPA · VPA · Cluster Autoscaler · Metrics Server · In-Place Pod Resize · KEDA &amp; Karpenter</text>
+</svg>

@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 32 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 33 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`6`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`10`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`6`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -1441,6 +1441,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 - **Align grace periods ([Kubernetes](kubernetes.md) · [DevOps](devops.md))**: Pair `stopSignal` with an adequate `terminationGracePeriodSeconds` so in-flight connections drain cleanly before `SIGKILL` is sent.
 
 👉 [**Open the full unfolded guide in Kubernetes Releases →**](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals)
+
+</details>
+
+  </div>
+</div>
+
+### Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler
+
+!!! info "More Pods (HPA) vs. Bigger Pods (VPA) vs. More Nodes (Cluster Autoscaler)"
+    All three Kubernetes autoscalers scale differently: **[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** adds pod replicas for spiky stateless traffic (`ceil(2 × 90 ÷ 60) = 3`), **[VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler)** right-sizes pod CPU/memory requests (`Recommender` → `Updater` → `Admission Controller`, complemented by **[In-Place Pod Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)**), and **[Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler)** (or **[Karpenter](https://karpenter.sh/docs/)**) adds nodes when pods stall in `Pending` and removes ~10m-idle nodes. Pair **HPA + CA** for spikes, and never run HPA and VPA on the same CPU/memory metric. Expand below or read the full scaling matrix in [Kubernetes Autoscaling](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubernetes Autoscaling · HPA (More Pods) · VPA (Bigger Pods) · Cluster Autoscaler (More Nodes) · KEDA &amp; Karpenter</span>
+
+[📈 Open Full-Page Diagram ↗](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📈 Expand Kubernetes HPA vs. VPA vs. Cluster Autoscaler Diagram &amp; Rules</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: HPA vs. VPA vs. Cluster Autoscaler" }
+
+</div>
+
+1. **HPA — More Pods ([HPA Docs](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/), [KEDA](https://keda.sh/docs/latest/))**
+    - Queries [Metrics Server](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/) (or KEDA event triggers), calculates desired replicas (`ceil(2 × 90 ÷ 60) = 3`), and scales the Deployment/ReplicaSet horizontally for spiky stateless workloads.
+2. **VPA — Bigger Pods ([VPA Docs](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler), [In-Place Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/))**
+    - Recommender analyzes usage history (`cpu: 250m → 500m`, `mem: 256Mi → 512Mi`), Updater evicts old Pods, and the Admission Controller sets right-sized requests on re-creation.
+3. **Cluster Autoscaler — More Nodes &amp; Golden Pairing Rule ([CA Docs](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler), [Karpenter](https://karpenter.sh/docs/))**
+    - Detects `Pending` pods (`Insufficient CPU`) and provisions new cloud nodes (reclaiming idle nodes after ~10 minutes). Pair **HPA + CA** for spikes; keep VPA in `Off` mode when HPA scales on CPU/memory.
+
+👉 [**Explore the full HPA vs. VPA vs. Cluster Autoscaler blueprint in Autoscaling →**](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler) · [**View 7-Stage Pod Lifecycle →**](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)
 
 </details>
 
