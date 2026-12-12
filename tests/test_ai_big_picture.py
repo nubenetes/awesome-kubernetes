@@ -213,10 +213,10 @@ class TestAIBigPicture(unittest.TestCase):
         # Verify homepage ordering: DevOps Big Picture -> AI Engineering Big Picture -> Cloud Native Universe
         with open(os.path.join(REPO_ROOT, "v2-docs/index.md"), "r", encoding="utf-8") as f:
             index_txt = f.read()
-        devops_pos = index_txt.index("## The DevOps Big Picture: From ls to kubectl")
-        ai_pos = index_txt.index("## The AI Engineering Big Picture: From Prompts to MCP Agents")
+        devops_pos = index_txt.index("### The DevOps Big Picture: From ls to kubectl")
+        ai_pos = index_txt.index("### The AI Engineering Big Picture: From Prompts to MCP Agents")
         mosaic_pos = index_txt.index("## The Cloud Native Universe We Track")
-        self.assertLess(devops_pos, ai_pos, "AI Big Picture must appear right after DevOps Big Picture")
+        self.assertLess(devops_pos, ai_pos, "AI Big Picture must appear after DevOps Big Picture")
         self.assertLess(ai_pos, mosaic_pos, "AI Big Picture must appear before Cloud Native Universe mosaic")
 
 

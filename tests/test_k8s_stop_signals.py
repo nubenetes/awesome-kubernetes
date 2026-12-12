@@ -161,9 +161,9 @@ class TestK8sStopSignals(unittest.TestCase):
 
         with open(os.path.join(REPO_ROOT, "v2-docs/index.md"), "r", encoding="utf-8") as f:
             index_txt = f.read()
-        self.assertIn("## Kubernetes 1.38 (KEP-4960): Container Stop Signals", index_txt)
-        kep_idx_section = index_txt.split("## Kubernetes 1.38 (KEP-4960): Container Stop Signals", 1)[1].split(
-            "## The Cloud Native Universe We Track", 1
+        self.assertIn("### Kubernetes 1.38 (KEP-4960): Container Stop Signals", index_txt)
+        kep_idx_section = index_txt.split("### Kubernetes 1.38 (KEP-4960): Container Stop Signals", 1)[1].split(
+            "\n### ", 1
         )[0]
         self.assertIn('<details class="devops-stack-details"', kep_idx_section)
         self.assertIn("images/nubenetes_k8s_stop_signals_kep4960.svg", kep_idx_section)

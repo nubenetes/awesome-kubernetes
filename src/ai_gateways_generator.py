@@ -448,32 +448,38 @@ def render_ai_gateways_svg() -> str:
     return "\n".join(lines) + "\n"
 
 
-def build_ai_gateways_section(*, heading_level: str = "##", include_anchor_note: bool = False) -> str:
+def build_ai_gateways_section(
+    *,
+    heading_level: str = "##",
+    folded: bool = False,
+    include_anchor_note: bool = False,
+) -> str:
     """Return the Markdown/HTML section embedding the AI Gateways SVG and breakdown."""
+    sub_heading = "#" * min(len(heading_level) + 1, 6)
     anchor_hint = ""
     if include_anchor_note:
         anchor_hint = (
             "\n    Explore full API and GenAI gateway references in the [APIs Hub](api.md) "
             "or the [AI Agents and MCP Hub](ai-agents-mcp.md)."
         )
-    return (
-        f"{heading_level} AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy\n\n"
-        '!!! info "Not All AI Gateways Do the Same Job"\n'
-        "    **API Gateway**, **LLM Gateway**, and **AI Proxy** may sound interchangeable, but each solves a distinct problem in a growing AI stack: "
-        "managing application traffic, managing model providers, and inspecting/controlling individual AI requests."
-        f"{anchor_hint}\n\n"
-        '<div class="devops-stack-showcase" markdown="1">\n'
-        '  <div class="devops-stack-visual" markdown="1">\n\n'
+
+    visual_block = (
+        '<div class="devops-stack-visual" markdown="1">\n\n'
         "[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack]"
         "(images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }]"
         '(images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }\n\n'
-        "  </div>\n"
+        "</div>\n"
+    )
+
+    toolbar_block = (
         '  <div class="devops-stack-toolbar" markdown="1">\n\n'
         '<span class="devops-stack-badge">LLM Gateway · API Gateway · AI Proxy · AI Architecture</span>\n\n'
         "[🔍 Open Full-Page Diagram ↗](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
         "  </div>\n"
-        '  <div class="devops-stack-guide" markdown="1">\n\n'
-        "### The 3 Main Types of Gateways\n\n"
+    )
+
+    breakdown_block = (
+        f"{sub_heading} The 3 Main Types of Gateways\n\n"
         "- ✅ **1. LLM Gateway — Managing Multiple AI Models** ([AI Infrastructure and Cloud](ai-eng-infra-cloud.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md)): Provides one unified interface between applications/agents and multiple foundation-model providers.\n"
         "    - **Core capabilities**: Routes requests to the right model, switches across OpenAI, Anthropic, Gemini, and open-weight endpoints, enforces virtual-key budgets and rate limits, handles retries and provider failover, and tracks token usage and team costs.\n"
         "    - **Popular tools**: `Portkey`, `Kong AI Gateway`, `OpenRouter`.\n"
@@ -483,13 +489,46 @@ def build_ai_gateways_section(*, heading_level: str = "##", include_anchor_note:
         "- ✅ **3. AI Proxy — Controlling AI Requests** ([Production Evals and Observability](ai-eng-prod-evals.md) · [AI Agents and MCP](ai-agents-mcp.md)): Sits drop-in between an application and LLM APIs (often via a simple base-URL change) to inspect, protect, and monitor AI traffic.\n"
         "    - **Core capabilities**: Inspects incoming prompts and outgoing responses, masks sensitive PII before egress, caches eligible responses to cut latency and cost, forwards misses to model APIs, and logs traces, prompts, and latency.\n"
         "    - **Popular tools**: `Helicone`, `LiteLLM Proxy`, `Cloudflare AI Gateway`.\n\n"
-        "### Key Difference and Architectural Takeaway\n\n"
+        f"{sub_heading} Key Difference and Architectural Takeaway\n\n"
         "- **API Gateway** manages access to **backend services**.\n"
         "- **LLM Gateway** manages access to **AI models**.\n"
         "- **AI Proxy** controls, caches, masks, and monitors **AI requests**.\n\n"
         "Capabilities often overlap—and some platforms cover more than one role—but scaling production AI requires more than wiring an LLM to an API: you need **traffic control, cost visibility, and multi-provider reliability**.\n\n"
-        "  </div>\n"
-        "</div>\n\n"
+    )
+
+    if folded:
+        showcase = (
+            '<div class="devops-stack-showcase" markdown="1">\n'
+            f"{toolbar_block}"
+            '  <div class="devops-stack-guide" markdown="1">\n\n'
+            '<details class="devops-stack-details" markdown="1">\n'
+            '<summary class="devops-stack-summary">🔀 Expand AI Gateways Comparison Diagram (LLM Gateway vs. API Gateway vs. AI Proxy)</summary>\n\n'
+            f"{visual_block}\n"
+            f"{breakdown_block}"
+            "👉 [**Explore the full AI Gateways guide in APIs →**](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
+        )
+    else:
+        unfolded_visual = visual_block[:-len("</div>\n")] + "  </div>\n"
+        showcase = (
+            '<div class="devops-stack-showcase" markdown="1">\n'
+            f"  {unfolded_visual}"
+            f"{toolbar_block}"
+            '  <div class="devops-stack-guide" markdown="1">\n\n'
+            f"{breakdown_block}"
+            "  </div>\n"
+            "</div>\n\n"
+        )
+
+    return (
+        f"{heading_level} AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy\n\n"
+        '!!! info "Not All AI Gateways Do the Same Job"\n'
+        "    **API Gateway**, **LLM Gateway**, and **AI Proxy** may sound interchangeable, but each solves a distinct problem in a growing AI stack: "
+        "managing application traffic, managing model providers, and inspecting/controlling individual AI requests."
+        f"{anchor_hint}\n\n"
+        f"{showcase}"
     )
 
 
