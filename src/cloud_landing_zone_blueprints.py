@@ -1659,7 +1659,7 @@ Building all nine layers simultaneously overwhelms small platform teams. Treat K
 
 </center>
 
-*Cross-Linked Hubs: [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+*Cross-Linked Hubs: **Reference Repo [`nubenetes/openshift-4-20-installation-day0-day2`](https://github.com/nubenetes/openshift-4-20-installation-day0-day2)** · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 """,
     "servicemesh.md": """## Architectural Blueprint: Unified FQDN, the Dual-Plane Boundary Trap and 6-Engine Ingress and Service Mesh Showdown
 
@@ -1699,7 +1699,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 </center>
 
-*Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/cloudnative-ingress-mesh-lab`](https://github.com/nubenetes/cloudnative-ingress-mesh-lab) · [`traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 """,
     "kubernetes-networking.md": """## Architectural Blueprint: Traefik Proxy v3 vs. Kubernetes Gateway API on Red Hat OpenShift and Multi-Cloud
 
@@ -1735,7 +1735,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 </center>
 
-*Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 """,
     "jenkins.md": """## Architectural Blueprint: Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Without Click-Ops
 
@@ -1785,7 +1785,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 </center>
 
-*Cross-Linked Hubs: [Zero-Click-Ops GitOps Blueprint](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+*Cross-Linked Hubs: **Reference Repo [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)** · [Zero-Click-Ops GitOps Blueprint](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
 """,
     "gitops.md": """## Architectural Blueprint: Zero-Click-Ops CI and CD GitOps (Backstage, Jenkins Job DSL and Argo CD)
 
@@ -1807,7 +1807,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 </center>
 
-*Cross-Linked Hubs: [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+*Cross-Linked Hubs: **Reference Repo [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)** · [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
 """,
     "cicd.md": """## Architectural Blueprint: Next-Generation Cloud-Native Platform Lifecycle, Extreme FinOps and Multi-Engine GitOps
 
@@ -1845,6 +1845,6 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 </center>
 
-*Cross-Linked Hubs: [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
 """,
 }

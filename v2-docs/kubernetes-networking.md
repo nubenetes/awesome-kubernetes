@@ -52,7 +52,7 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 
 </center>
 
-*Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 
 
 ## BGP Routing

@@ -209,6 +209,6 @@
   <text x="800" y="1032" text-anchor="middle" fill="#991B1B" font-size="11.5" font-weight="800">Design Guardrails: Mutual Exclusivity (Level 1 BackendTLSPolicy ⊥ Level 2 Mesh CA prevents HTTP 502 collisions) + Capability-Gated Probing (Graceful Fallback)</text>
 
   <!-- Footer -->
-  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/kubernetes-networking/  ·  Traefik Proxy v3 vs. Kubernetes Gateway API Architecture</text>
-  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Part 3 of 3 — Cloud Native Networking &amp; Data Plane Modernization Trilogy</text>
+  <text x="38" y="1084" fill="#64748B" font-size="11.5" font-weight="600">nubenetes.com/kubernetes-networking/  ·  Traefik Proxy v3 vs. Gateway API</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#312E81" font-size="11.5" font-weight="700">Reference Repos: github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws  ·  jenkins-2026  (Part 3 of 3)</text>
 </svg>

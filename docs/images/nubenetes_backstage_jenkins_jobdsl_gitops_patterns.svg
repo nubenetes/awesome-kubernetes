@@ -211,6 +211,6 @@
   <text x="1074" y="1034" fill="#475569" font-size="11" font-weight="500">with zero cluster-admin keys held by Jenkins.</text>
 
   <!-- Footer -->
-  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/jenkins/ · nubenetes.com/gitops/  |  Harmonizing Backstage, Jenkins Job DSL, JCasC &amp; Argo CD Without Click-Ops</text>
-  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Nubenetes Platform Engineering Architecture</text>
+  <text x="38" y="1084" fill="#64748B" font-size="11.5" font-weight="600">nubenetes.com/jenkins/ · nubenetes.com/gitops/  |  Backstage, Jenkins Job DSL, JCasC &amp; Argo CD</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#312E81" font-size="11.5" font-weight="700">Reference Repo: github.com/nubenetes/jenkins-backstage-gitops-patterns</text>
 </svg>

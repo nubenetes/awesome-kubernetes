@@ -166,20 +166,20 @@
   <text x="894" y="789" fill="#FFFFFF" font-size="12.6" font-weight="800">TWO-REPO GITOPS: DELIBERATELY OPPOSITE BRANCH PROTECTIONS</text>
 
   <rect x="892" y="816" width="654" height="106" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
-  <rect x="908" y="828" width="214" height="20" rx="4" fill="#4F46E5"/>
-  <text x="1015" y="842" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">1. INFRA REPO (HUMAN-AUTHORED)</text>
+  <rect x="908" y="828" width="286" height="20" rx="4" fill="#4F46E5"/>
+  <text x="1051" y="842" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">1. INFRA REPO · nubenetes/jenkins-2026</text>
   <text x="908" y="868" fill="#0F172A" font-size="12" font-weight="800">Strict GitFlow Gate on main (gitflow-guard + PR Mandatory)</text>
   <text x="908" y="888" fill="#475569" font-size="11" font-weight="500">Holds Terraform, Helm, scripts &amp; docs; main accepts PRs only from develop with</text>
   <text x="908" y="906" fill="#475569" font-size="11" font-weight="500">enforce_admins enabled and force-pushes/deletions disabled.</text>
 
   <rect x="892" y="934" width="654" height="106" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.4"/>
-  <rect x="908" y="946" width="214" height="20" rx="4" fill="#059669"/>
-  <text x="1015" y="960" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2. GITOPS REPO (MACHINE-MANAGED)</text>
+  <rect x="908" y="946" width="320" height="20" rx="4" fill="#059669"/>
+  <text x="1068" y="960" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2. GITOPS REPO · nubenetes/jenkins-2026-gitops-config</text>
   <text x="908" y="986" fill="#064E3B" font-size="12" font-weight="800">Direct-Push main Allowed for CI Image-Tag Commits (Pull Sync)</text>
   <text x="908" y="1006" fill="#065F46" font-size="11" font-weight="500">Active CI pushes image digests straight to main so Argo CD reconciles cluster state</text>
   <text x="908" y="1024" fill="#065F46" font-size="11" font-weight="500">immediately without blocking deployments; history rewrites remain blocked.</text>
 
   <!-- Footer -->
-  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/cicd/  ·  Next-Generation Cloud-Native Platform Lifecycle (Day 0 to Decommission), FinOps &amp; Multi-Engine GitOps</text>
-  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Nubenetes Platform Engineering Architecture</text>
+  <text x="38" y="1084" fill="#64748B" font-size="11.5" font-weight="600">nubenetes.com/cicd/  ·  Day 0 to Decommission Lifecycle, Extreme FinOps &amp; Multi-Engine GitOps</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#312E81" font-size="11.5" font-weight="700">Reference Repos: github.com/nubenetes/jenkins-2026  +  jenkins-2026-gitops-config</text>
 </svg>

@@ -200,6 +200,6 @@
   <text x="1382" y="1021" text-anchor="middle" fill="#881337" font-size="11.2" font-weight="800">Avoid Ambient Expecting Secondary NIC Coverage</text>
 
   <!-- Footer -->
-  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/openshift/  ·  Red Hat OpenShift 4.20 Data Plane Evolution (OVN-Kubernetes + Gateway API + Istio Ambient)</text>
-  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Part 1 of 3 — Cloud Native Networking &amp; Data Plane Modernization Trilogy</text>
+  <text x="38" y="1084" fill="#64748B" font-size="11.5" font-weight="600">nubenetes.com/openshift/  ·  Red Hat OpenShift 4.20 Data Plane Evolution</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#312E81" font-size="11.5" font-weight="700">Reference Repo: github.com/nubenetes/openshift-4-20-installation-day0-day2  (Part 1 of 3)</text>
 </svg>
