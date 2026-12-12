@@ -215,6 +215,15 @@
   - **(2026)** [A Tale of Two Flink Autoscalers](https://netflixtechblog.com/a-tale-of-two-flink-autoscalers-e9f6a1b1492b?source=rss----2615bd06b42e---4) 🌟 - Netflix explains why it now runs two Apache Flink autoscalers and how it is converging on the open-source one across 30,000+ jobs.
 
 ## Karpenter
+
+> **2026+ Nubenetes Architectural Blueprint — How Karpenter Scales Kubernetes Nodes:** Visualize the 6-step scaling lifecycle (`1. Steady State` → `2. Workload Surge` → `3. Provision NodeClaim` → `4. Schedule Pending Pods` → `5. Scale Down` → `6. FinOps Consolidate`), the clear split between **HPA** (replicas), **VPA** (resource requests), and **Karpenter** (nodes &amp; consolidation), and the resource-request guardrail in the **[Karpenter 6-Step Lifecycle Blueprint](/kubernetes-autoscaling/#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation)**.
+
+<center markdown="1">
+
+[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg)](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg)
+
+</center>
+
   - **(2026)** [Karpenter v1.15.2 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2) 🌟 - Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs.
   - **(2026)** [Karpenter v1.14.4 (LTS) Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4) 🌟 - Long-Term Support patch release for Karpenter v1.14.x backporting NodeClaim state healing and Go security patches.
   - **(2026)** [Karpenter v1.15.1 Release](https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1) 🌟 - Minimal chores cherry-pick patch release on the Karpenter v1.15 minor branch.

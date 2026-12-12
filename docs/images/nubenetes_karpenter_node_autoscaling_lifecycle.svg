@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrKarp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="40%" stop-color="#1E1B4B"/>
+      <stop offset="72%" stop-color="#3730A3"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="banKarp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="50%" stop-color="#161E31"/>
+      <stop offset="100%" stop-color="#0F1F2E"/>
+    </linearGradient>
+    <linearGradient id="cartGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cartPend" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="cartOpt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Dark Chassis -->
+  <rect x="0" y="0" width="1600" height="1180" fill="#070A12"/>
+  <rect x="16" y="16" width="1568" height="1148" rx="18" fill="#0D121F" stroke="#28354E" stroke-width="1.5"/>
+
+  <!-- Header Band -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrKarp)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12.5" font-weight="700" letter-spacing="2.0">KUBERNETES  /  NODE AUTOSCALING  /  FINOPS CONSOLIDATION</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle</text>
+  <rect x="1084" y="38" width="474" height="44" rx="22" fill="#070A12" fill-opacity="0.65" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="1321" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11" font-weight="800" letter-spacing="0.8">STEADY · SURGE · PROVISION · SCHEDULE · SCALE DOWN · CONSOLIDATE</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="120" width="1528" height="44" rx="10" fill="url(#banKarp)" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="48" y="129" width="122" height="26" rx="6" fill="#4F46E5"/>
+  <text x="109" y="146" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.6">NODE LIFECYCLE</text>
+  <text x="186" y="147" fill="#E2E8F0" font-size="13.2" font-weight="700">Karpenter doesn't simply add fixed node-group VMs — it continuously aligns compute capacity with Pod requests &amp; cost efficiency.</text>
+  <text x="1548" y="146" text-anchor="end" fill="#94A3B8" font-size="11.5" font-weight="700">1 CARTRIDGE = 1 POD (1 CPU)</text>
+
+  <!-- ==================== ROW 1: STEPS 01, 02, 03 ==================== -->
+
+  <!-- STEP 01: STEADY -->
+  <rect x="36" y="180" width="494" height="372" rx="14" fill="#13192B" stroke="#4F46E5" stroke-width="1.8"/>
+  <rect x="56" y="196" width="128" height="22" rx="11" fill="#312E81"/>
+  <text x="120" y="211" text-anchor="middle" fill="#C7D2FE" font-size="10.5" font-weight="800">01 / 06 · STEADY</text>
+  <rect x="386" y="196" width="124" height="22" rx="11" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="448" y="211" text-anchor="middle" fill="#93C5FD" font-size="10" font-weight="800">1 READY NODE</text>
+  <text x="56" y="242" fill="#FFFFFF" font-size="18.5" font-weight="800">One Node Fits</text>
+  <text x="56" y="262" fill="#94A3B8" font-size="12" font-weight="600">All 4 pods (1 CPU each) are scheduled onto one 4-CPU node.</text>
+  <text x="56" y="279" fill="#94A3B8" font-size="12" font-weight="600">Available node CPU capacity is 100% allocated cleanly.</text>
+
+  <!-- Bay 01 -->
+  <rect x="56" y="294" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="56" y="294" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Node 1 Board -->
+  <rect x="175" y="314" width="216" height="142" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="1.8"/>
+  <text x="283" y="333" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-weight="800">NODE 1 (4 CPU · READY)</text>
+  <!-- 4 Active Cartridges -->
+  <rect x="193" y="344" width="84" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="235" y="370" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 1</text>
+  <rect x="289" y="344" width="84" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="331" y="370" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 2</text>
+  <rect x="193" y="398" width="84" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="235" y="424" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 3</text>
+  <rect x="289" y="398" width="84" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="331" y="424" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 4</text>
+
+  <!-- Metrics 01 -->
+  <rect x="56" y="486" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="112" y="509" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">4</text>
+  <text x="112" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="224" y="509" text-anchor="middle" fill="#818CF8" font-size="15.5" font-weight="800">4</text>
+  <text x="224" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="336" y="509" text-anchor="middle" fill="#94A3B8" font-size="15.5" font-weight="800">0</text>
+  <text x="336" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Pending</text>
+  <text x="448" y="509" text-anchor="middle" fill="#34D399" font-size="13.5" font-weight="800">4/4 CPU</text>
+  <text x="448" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Allocated</text>
+
+  <!-- STEP 02: SURGE -->
+  <rect x="553" y="180" width="494" height="372" rx="14" fill="#13192B" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="573" y="196" width="128" height="22" rx="11" fill="#78350F"/>
+  <text x="637" y="211" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="800">02 / 06 · SURGE</text>
+  <rect x="888" y="196" width="139" height="22" rx="11" fill="#451A03" stroke="#F59E0B" stroke-width="1"/>
+  <text x="957" y="211" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="800">2 PODS PENDING</text>
+  <text x="573" y="242" fill="#FFFFFF" font-size="18.5" font-weight="800">Workload Surge</text>
+  <text x="573" y="262" fill="#94A3B8" font-size="12" font-weight="600">Application demand spikes (+2 pods). Node 1 has zero spare CPU,</text>
+  <text x="573" y="279" fill="#94A3B8" font-size="12" font-weight="600">so kube-scheduler marks new pods Pending (Insufficient CPU).</text>
+
+  <!-- Bay 02 -->
+  <rect x="573" y="294" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="573" y="294" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Node 1 Full -->
+  <rect x="595" y="314" width="212" height="142" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="1.8"/>
+  <text x="701" y="333" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-weight="800">NODE 1 (FULL · 4/4 CPU)</text>
+  <rect x="612" y="344" width="83" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="653" y="370" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 1</text>
+  <rect x="707" y="344" width="83" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="748" y="370" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 2</text>
+  <rect x="612" y="398" width="83" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="653" y="424" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 3</text>
+  <rect x="707" y="398" width="83" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="748" y="424" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 4</text>
+
+  <!-- Pending Queue -->
+  <rect x="828" y="314" width="180" height="142" rx="10" fill="#1C1917" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="918" y="333" text-anchor="middle" fill="#FCD34D" font-size="10.5" font-weight="800">SCHEDULER QUEUE</text>
+  <rect x="850" y="348" width="136" height="40" rx="7" fill="url(#cartPend)" stroke="#FEF3C7" stroke-width="1.2"/>
+  <text x="918" y="372" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 5 (Pending)</text>
+  <rect x="850" y="400" width="136" height="40" rx="7" fill="url(#cartPend)" stroke="#FEF3C7" stroke-width="1.2"/>
+  <text x="918" y="424" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">Pod 6 (Pending)</text>
+
+  <!-- Metrics 02 -->
+  <rect x="573" y="486" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="629" y="509" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">6</text>
+  <text x="629" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="741" y="509" text-anchor="middle" fill="#818CF8" font-size="15.5" font-weight="800">4</text>
+  <text x="741" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="853" y="509" text-anchor="middle" fill="#FBBF24" font-size="15.5" font-weight="800">2</text>
+  <text x="853" y="527" text-anchor="middle" fill="#F59E0B" font-size="10.5" font-weight="700">Pending</text>
+  <text x="965" y="509" text-anchor="middle" fill="#EF4444" font-size="13.5" font-weight="800">No Slots</text>
+  <text x="965" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Node 1 Full</text>
+
+  <!-- STEP 03: PROVISION -->
+  <rect x="1070" y="180" width="494" height="372" rx="14" fill="#13192B" stroke="#06B6D4" stroke-width="1.8"/>
+  <rect x="1090" y="196" width="146" height="22" rx="11" fill="#164E63"/>
+  <text x="1163" y="211" text-anchor="middle" fill="#A5F3FC" font-size="10.5" font-weight="800">03 / 06 · PROVISION</text>
+  <rect x="1394" y="196" width="150" height="22" rx="11" fill="#083344" stroke="#22D3EE" stroke-width="1"/>
+  <text x="1469" y="211" text-anchor="middle" fill="#67E8F9" font-size="10" font-weight="800">NODECLAIM CREATED</text>
+  <text x="1090" y="242" fill="#FFFFFF" font-size="18.5" font-weight="800">Karpenter Provisions Node</text>
+  <text x="1090" y="262" fill="#94A3B8" font-size="12" font-weight="600">Karpenter inspects requests, constraints &amp; NodePool rules to</text>
+  <text x="1090" y="279" fill="#94A3B8" font-size="12" font-weight="600">launch fit-for-purpose compute directly (no ASG wait).</text>
+
+  <!-- Bay 03 -->
+  <rect x="1090" y="294" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="1090" y="294" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Node 1 Full -->
+  <rect x="1110" y="314" width="196" height="142" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="1.6"/>
+  <text x="1208" y="333" text-anchor="middle" fill="#CBD5E1" font-size="10.2" font-weight="800">NODE 1 (READY)</text>
+  <rect x="1125" y="344" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="1163" y="370" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 1</text>
+  <rect x="1214" y="344" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="1252" y="370" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 2</text>
+  <rect x="1125" y="398" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="1163" y="424" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 3</text>
+  <rect x="1214" y="398" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="1252" y="424" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 4</text>
+
+  <!-- Node 2 Provisioning -->
+  <rect x="1324" y="314" width="200" height="142" rx="10" fill="#0B2230" stroke="#22D3EE" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="1424" y="333" text-anchor="middle" fill="#67E8F9" font-size="10.2" font-weight="800">NODE 2 (PROVISIONING)</text>
+  <rect x="1342" y="346" width="164" height="52" rx="8" fill="#164E63" fill-opacity="0.7" stroke="#22D3EE" stroke-width="1"/>
+  <text x="1424" y="368" text-anchor="middle" fill="#ECFEFF" font-size="11.5" font-weight="800">Bin-Pack Evaluation</text>
+  <text x="1424" y="386" text-anchor="middle" fill="#A5F3FC" font-size="10.2" font-weight="600">NodePool · Instance API</text>
+  <text x="1424" y="424" text-anchor="middle" fill="#67E8F9" font-size="10.8" font-weight="700">Launching Cloud VM</text>
+  <text x="1424" y="440" text-anchor="middle" fill="#94A3B8" font-size="10" font-weight="600">(Spot / On-Demand)</text>
+
+  <!-- Metrics 03 -->
+  <rect x="1090" y="486" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="1150" y="509" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">6</text>
+  <text x="1150" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="1264" y="509" text-anchor="middle" fill="#818CF8" font-size="15.5" font-weight="800">4</text>
+  <text x="1264" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="1374" y="509" text-anchor="middle" fill="#22D3EE" font-size="13.5" font-weight="800">NodePool</text>
+  <text x="1374" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Matched</text>
+  <text x="1486" y="509" text-anchor="middle" fill="#67E8F9" font-size="13.5" font-weight="800">1 → 2</text>
+  <text x="1486" y="527" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Nodes</text>
+
+  <!-- ==================== ROW 2: STEPS 04, 05, 06 ==================== -->
+
+  <!-- STEP 04: SCHEDULE -->
+  <rect x="36" y="570" width="494" height="372" rx="14" fill="#13192B" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="56" y="586" width="142" height="22" rx="11" fill="#064E3B"/>
+  <text x="127" y="601" text-anchor="middle" fill="#A7F3D0" font-size="10.5" font-weight="800">04 / 06 · SCHEDULE</text>
+  <rect x="380" y="586" width="130" height="22" rx="11" fill="#022C22" stroke="#10B981" stroke-width="1"/>
+  <text x="445" y="601" text-anchor="middle" fill="#34D399" font-size="10" font-weight="800">2 READY NODES</text>
+  <text x="56" y="632" fill="#FFFFFF" font-size="18.5" font-weight="800">Scheduler Binds Pending Pods</text>
+  <text x="56" y="652" fill="#94A3B8" font-size="12" font-weight="600">Once Node 2 joins Ready, kube-scheduler places Pod 5 &amp; Pod 6.</text>
+  <text x="56" y="669" fill="#94A3B8" font-size="12" font-weight="600">All 6 desired replicas run smoothly with 0 pending workloads.</text>
+
+  <!-- Bay 04 -->
+  <rect x="56" y="684" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="56" y="684" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Node 1 -->
+  <rect x="76" y="704" width="196" height="142" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="1.6"/>
+  <text x="174" y="723" text-anchor="middle" fill="#CBD5E1" font-size="10.2" font-weight="800">NODE 1 (4/4 CPU)</text>
+  <rect x="91" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="129" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 1</text>
+  <rect x="180" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="218" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 2</text>
+  <rect x="91" y="788" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="129" y="814" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 3</text>
+  <rect x="180" y="788" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="218" y="814" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 4</text>
+
+  <!-- Node 2 Ready + Pod 5, 6 -->
+  <rect x="292" y="704" width="198" height="142" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.8"/>
+  <text x="391" y="723" text-anchor="middle" fill="#6EE7B7" font-size="10.2" font-weight="800">NODE 2 (READY · 2/4 CPU)</text>
+  <rect x="308" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="346" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 5</text>
+  <rect x="397" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1.2"/>
+  <text x="435" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 6</text>
+  <rect x="308" y="788" width="77" height="44" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="346" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Free CPU</text>
+  <rect x="397" y="788" width="77" height="44" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="435" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Free CPU</text>
+
+  <!-- Metrics 04 -->
+  <rect x="56" y="876" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="112" y="899" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">6</text>
+  <text x="112" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="224" y="899" text-anchor="middle" fill="#34D399" font-size="15.5" font-weight="800">6</text>
+  <text x="224" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="336" y="899" text-anchor="middle" fill="#94A3B8" font-size="15.5" font-weight="800">0</text>
+  <text x="336" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Pending</text>
+  <text x="448" y="899" text-anchor="middle" fill="#34D399" font-size="13.5" font-weight="800">75% CPU</text>
+  <text x="448" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">2 Nodes Ready</text>
+
+  <!-- STEP 05: SCALE DOWN -->
+  <rect x="553" y="570" width="494" height="372" rx="14" fill="#13192B" stroke="#8B5CF6" stroke-width="1.8"/>
+  <rect x="573" y="586" width="160" height="22" rx="11" fill="#4C1D95"/>
+  <text x="653" y="601" text-anchor="middle" fill="#DDD6FE" font-size="10.5" font-weight="800">05 / 06 · SCALE DOWN</text>
+  <rect x="888" y="586" width="139" height="22" rx="11" fill="#2E1065" stroke="#A78BFA" stroke-width="1"/>
+  <text x="957" y="601" text-anchor="middle" fill="#C4B5FD" font-size="10" font-weight="800">UNDERUTILIZED</text>
+  <text x="573" y="632" fill="#FFFFFF" font-size="18.5" font-weight="800">Demand Drops, Slack Appears</text>
+  <text x="573" y="652" fill="#94A3B8" font-size="12" font-weight="600">HPA scales replicas down to 2 pods. Node 2 sits empty and</text>
+  <text x="573" y="669" fill="#94A3B8" font-size="12" font-weight="600">Node 1 is half-idle — paying for 8 CPUs while using 2 CPUs.</text>
+
+  <!-- Bay 05 -->
+  <rect x="573" y="684" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="573" y="684" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Node 1 2/4 -->
+  <rect x="593" y="704" width="196" height="142" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="691" y="723" text-anchor="middle" fill="#DDD6FE" font-size="10.2" font-weight="800">NODE 1 (50% IDLE · 2/4)</text>
+  <rect x="608" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="646" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 1</text>
+  <rect x="697" y="734" width="77" height="44" rx="7" fill="url(#cartGlow)" stroke="#E0E7FF" stroke-width="1"/>
+  <text x="735" y="760" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Pod 2</text>
+  <rect x="608" y="788" width="77" height="44" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="646" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Idle CPU</text>
+  <rect x="697" y="788" width="77" height="44" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="735" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Idle CPU</text>
+
+  <!-- Node 2 Empty -->
+  <rect x="809" y="704" width="198" height="142" rx="10" fill="#111827" stroke="#64748B" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="908" y="723" text-anchor="middle" fill="#94A3B8" font-size="10.2" font-weight="800">NODE 2 (EMPTY · 0/4)</text>
+  <rect x="825" y="734" width="77" height="44" rx="7" fill="#0B0F1A" stroke="#334155" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="863" y="760" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Empty</text>
+  <rect x="914" y="734" width="77" height="44" rx="7" fill="#0B0F1A" stroke="#334155" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="952" y="760" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Empty</text>
+  <rect x="825" y="788" width="77" height="44" rx="7" fill="#0B0F1A" stroke="#334155" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="863" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Empty</text>
+  <rect x="914" y="788" width="77" height="44" rx="7" fill="#0B0F1A" stroke="#334155" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="952" y="814" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Empty</text>
+
+  <!-- Metrics 05 -->
+  <rect x="573" y="876" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="629" y="899" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">2</text>
+  <text x="629" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="741" y="899" text-anchor="middle" fill="#C4B5FD" font-size="15.5" font-weight="800">2</text>
+  <text x="741" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="853" y="899" text-anchor="middle" fill="#F59E0B" font-size="13.5" font-weight="800">25% CPU</text>
+  <text x="853" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Waste Flagged</text>
+  <text x="965" y="899" text-anchor="middle" fill="#A78BFA" font-size="13.5" font-weight="800">Disrupt</text>
+  <text x="965" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Candidate</text>
+
+  <!-- STEP 06: CONSOLIDATE -->
+  <rect x="1070" y="570" width="494" height="372" rx="14" fill="#13192B" stroke="#059669" stroke-width="2"/>
+  <rect x="1090" y="586" width="168" height="22" rx="11" fill="#065F46"/>
+  <text x="1174" y="601" text-anchor="middle" fill="#D1FAE5" font-size="10.5" font-weight="800">06 / 06 · CONSOLIDATE</text>
+  <rect x="1396" y="586" width="148" height="22" rx="11" fill="#022C22" stroke="#34D399" stroke-width="1"/>
+  <text x="1470" y="601" text-anchor="middle" fill="#6EE7B7" font-size="10" font-weight="800">FINOPS RIGHT-SIZED</text>
+  <text x="1090" y="632" fill="#FFFFFF" font-size="18.5" font-weight="800">Consolidate &amp; Replace Nodes</text>
+  <text x="1090" y="652" fill="#94A3B8" font-size="12" font-weight="600">Karpenter terminates empty Node 2 and replaces 4-CPU Node 1</text>
+  <text x="1090" y="669" fill="#94A3B8" font-size="12" font-weight="600">with a cheaper 2-CPU node (respecting PodDisruptionBudgets).</text>
+
+  <!-- Bay 06 -->
+  <rect x="1090" y="684" width="454" height="182" rx="10" fill="#090D16" stroke="#28354E" stroke-width="1.2"/>
+  <rect x="1090" y="684" width="454" height="182" rx="10" fill="url(#dotGrid)"/>
+  <!-- Right-sized 2 CPU Node -->
+  <rect x="1116" y="708" width="210" height="134" rx="10" fill="#064E3B" fill-opacity="0.4" stroke="#10B981" stroke-width="2"/>
+  <text x="1221" y="728" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="800">NODE 3 (2 CPU · OPTIMAL)</text>
+  <rect x="1134" y="746" width="80" height="58" rx="7" fill="url(#cartOpt)" stroke="#ECFDF5" stroke-width="1.2"/>
+  <text x="1174" y="780" text-anchor="middle" fill="#022C22" font-size="11.5" font-weight="800">Pod 1</text>
+  <rect x="1228" y="746" width="80" height="58" rx="7" fill="url(#cartOpt)" stroke="#ECFDF5" stroke-width="1.2"/>
+  <text x="1268" y="780" text-anchor="middle" fill="#022C22" font-size="11.5" font-weight="800">Pod 2</text>
+  <text x="1221" y="828" text-anchor="middle" fill="#A7F3D0" font-size="10.2" font-weight="700">100% Bin-Packed</text>
+
+  <!-- Terminated Nodes Outline -->
+  <rect x="1346" y="708" width="178" height="134" rx="10" fill="#0F172A" fill-opacity="0.65" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="1435" y="732" text-anchor="middle" fill="#94A3B8" font-size="10.5" font-weight="800">RECLAIMED BY</text>
+  <text x="1435" y="748" text-anchor="middle" fill="#94A3B8" font-size="10.5" font-weight="800">DISRUPTION LOOP</text>
+  <rect x="1364" y="764" width="142" height="28" rx="6" fill="#1E293B" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="1435" y="782" text-anchor="middle" fill="#FCA5A5" font-size="10.5" font-weight="700">Node 1 (4 CPU) Retired</text>
+  <rect x="1364" y="800" width="142" height="28" rx="6" fill="#1E293B" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="1435" y="818" text-anchor="middle" fill="#FCA5A5" font-size="10.5" font-weight="700">Node 2 (Empty) Terminated</text>
+
+  <!-- Metrics 06 -->
+  <rect x="1090" y="876" width="454" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="1150" y="899" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="800">2</text>
+  <text x="1150" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Desired</text>
+  <text x="1264" y="899" text-anchor="middle" fill="#34D399" font-size="15.5" font-weight="800">2</text>
+  <text x="1264" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">Scheduled</text>
+  <text x="1374" y="899" text-anchor="middle" fill="#34D399" font-size="13.5" font-weight="800">2/2 CPU</text>
+  <text x="1374" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">100% Utilized</text>
+  <text x="1486" y="899" text-anchor="middle" fill="#6EE7B7" font-size="13.5" font-weight="800">-75% Cost</text>
+  <text x="1486" y="917" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="700">FinOps Saved</text>
+
+  <!-- ==================== BOTTOM ZONE: HPA vs VPA vs KARPENTER ==================== -->
+  <rect x="36" y="958" width="494" height="136" rx="12" fill="#13192B" stroke="#334155" stroke-width="1.4"/>
+  <rect x="54" y="974" width="166" height="22" rx="11" fill="#14532D"/>
+  <text x="137" y="989" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="800">HPA · APPLICATION LAYER</text>
+  <text x="54" y="1020" fill="#FFFFFF" font-size="15.5" font-weight="800">Scales Application Replicas</text>
+  <text x="54" y="1044" fill="#94A3B8" font-size="12" font-weight="600">Adds or removes Pod replicas from CPU, memory, or custom</text>
+  <text x="54" y="1062" fill="#94A3B8" font-size="12" font-weight="600">metrics (paired with KEDA for event-driven scale-to-zero).</text>
+  <text x="54" y="1082" fill="#4ADE80" font-size="11" font-weight="700">Role: Match workload concurrency to incoming traffic.</text>
+
+  <rect x="553" y="958" width="494" height="136" rx="12" fill="#13192B" stroke="#334155" stroke-width="1.4"/>
+  <rect x="571" y="974" width="178" height="22" rx="11" fill="#1E3A8A"/>
+  <text x="660" y="989" text-anchor="middle" fill="#BFDBFE" font-size="10.5" font-weight="800">VPA · RESOURCE REQUESTS</text>
+  <text x="571" y="1020" fill="#FFFFFF" font-size="15.5" font-weight="800">Adjusts Workload Resource Requests</text>
+  <text x="571" y="1044" fill="#94A3B8" font-size="12" font-weight="600">Right-sizes CPU and memory requests from real usage history</text>
+  <text x="571" y="1062" fill="#94A3B8" font-size="12" font-weight="600">so schedulers &amp; node autoscalers do not over-provision nodes.</text>
+  <text x="571" y="1082" fill="#60A5FA" font-size="11" font-weight="700">Role: Fix inaccurate requests before node scaling happens.</text>
+
+  <rect x="1070" y="958" width="494" height="136" rx="12" fill="#13192B" stroke="#4F46E5" stroke-width="1.8"/>
+  <rect x="1088" y="974" width="212" height="22" rx="11" fill="#4F46E5"/>
+  <text x="1194" y="989" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">KARPENTER · INFRASTRUCTURE LAYER</text>
+  <text x="1088" y="1020" fill="#FFFFFF" font-size="15.5" font-weight="800">Scales &amp; Optimizes Infrastructure</text>
+  <text x="1088" y="1044" fill="#CBD5E1" font-size="12" font-weight="600">Provisions just-in-time NodeClaims across instance families &amp;</text>
+  <text x="1088" y="1062" fill="#CBD5E1" font-size="12" font-weight="600">continuously consolidates idle or oversized nodes (EKS &amp; AKS NAP).</text>
+  <text x="1088" y="1082" fill="#A5B4FC" font-size="11" font-weight="700">Role: Align cloud compute performance with FinOps efficiency.</text>
+
+  <!-- ==================== GUARDRAIL & FOOTER BAR ==================== -->
+  <rect x="36" y="1108" width="1528" height="44" rx="10" fill="#1E1B4B" stroke="#4338CA" stroke-width="1.2"/>
+  <rect x="48" y="1117" width="164" height="26" rx="6" fill="#D97706"/>
+  <text x="130" y="1134" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">FINOPS GUARDRAIL</text>
+  <text x="228" y="1135" fill="#F8FAFC" font-size="12.5" font-weight="700">Inaccurate Pod resources.requests cause inefficient node decisions even with Karpenter — right-size requests first.</text>
+  <text x="1548" y="1135" text-anchor="end" fill="#A5B4FC" font-size="11" font-weight="700">Nubenetes · nubenetes.com/kubernetes-autoscaling/</text>
+</svg>

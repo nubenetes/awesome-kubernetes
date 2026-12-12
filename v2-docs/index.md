@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 34 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 35 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`10`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -1479,6 +1479,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - Detects `Pending` pods (`Insufficient CPU`) and provisions new cloud nodes (reclaiming idle nodes after ~10 minutes). Pair **HPA + CA** for spikes; keep VPA in `Off` mode when HPA scales on CPU/memory.
 
 👉 [**Explore the full HPA vs. VPA vs. Cluster Autoscaler blueprint in Autoscaling →**](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler) · [**View 7-Stage Pod Lifecycle →**](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)
+
+</details>
+
+  </div>
+</div>
+
+### Node Autoscaling Blueprint: How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle)
+
+!!! info "HPA Scales Replicas · VPA Adjusts Requests · Karpenter Scales and Consolidates Infrastructure"
+    **[Karpenter](https://karpenter.sh/docs/)** ([AWS EKS Best Practices](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html), **[Azure AKS NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)**) executes a continuous 6-step loop — **Steady State** → **Workload Surge** (`Pending`) → **Provision** (evaluating **[NodePools](https://karpenter.sh/docs/concepts/nodepools/)** and **[Scheduling Constraints](https://karpenter.sh/docs/concepts/scheduling/)**) → **Schedule** → **Scale Down** → **[Consolidate](https://karpenter.sh/docs/concepts/disruption/)** — replacing oversized or empty VMs with right-sized compute, provided container **`resources.requests`** are calibrated accurately. Expand below or read the full FinOps breakdown in [Kubernetes Autoscaling](kubernetes-autoscaling.md#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Karpenter · 6-Step Node Lifecycle · NodePool &amp; NodeClaim · Consolidation · EKS &amp; AKS NAP</span>
+
+[⚙️ Open Full-Page Diagram ↗](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚙️ Expand How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle &amp; FinOps) Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: How Karpenter Scales Kubernetes Nodes" }
+
+</div>
+
+1. **Scale Out Path (`Steady → Surge → Provision → Schedule`)**
+    - When demand pushes new Pods into `Pending`, **[Karpenter](https://karpenter.sh/docs/)** inspects `resources.requests` and **[NodePool](https://karpenter.sh/docs/concepts/nodepools/)** constraints to create a right-sized `NodeClaim` directly from cloud APIs so `kube-scheduler` binds Pods rapidly.
+2. **FinOps Path (`Scale Down → Consolidate`)**
+    - When replicas drop and nodes go idle or half-empty, **[Karpenter Disruption](https://karpenter.sh/docs/concepts/disruption/)** terminates empty nodes and swaps oversized nodes for cheaper fit-for-purpose instances while honoring `PodDisruptionBudgets`.
+3. **Clear Split &amp; Resource Request Guardrail**
+    - **HPA** scales replicas, **VPA** tunes `requests`, and **Karpenter** optimizes cloud nodes across **[EKS](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html)** &amp; **[AKS NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** — keep [Pod resource requests](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) accurate so node selection stays cost-optimal.
+
+👉 [**Explore the full 6-Step Karpenter Lifecycle &amp; FinOps blueprint in Autoscaling →**](kubernetes-autoscaling.md#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation) · [**Compare HPA vs. VPA vs. CA →**](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler)
 
 </details>
 
