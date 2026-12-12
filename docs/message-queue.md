@@ -60,6 +60,14 @@
 
 > **Kafka vs. RabbitMQ Mental Model (`Event Streams` vs. `Message Delivery`)**: Both enable asynchronous communication with **different message lifecycles**. **[Apache Kafka](https://kafka.apache.org/documentation/#log) focuses on event streams (a history book)**—storing events in topics and partitions, tracking consumer progress with offsets, and **retaining events after consumption** so consumers can replay them (best for event history, replayability, real-time analytics, and event-driven architectures, though operationally heavier than a job queue). **[RabbitMQ](https://www.rabbitmq.com/docs/queues) focuses on message delivery (a to-do list)**—routing messages through **[exchanges](https://www.rabbitmq.com/docs/exchanges)** into queues so workers process each task once and **remove it after [acknowledgment (`ACK`)](https://www.rabbitmq.com/docs/confirms)** (best for task queues, background jobs like emails or image resizing, workload distribution, flexible routing, and [per-message DLX retries](https://www.rabbitmq.com/docs/dlx)).
 
+<center markdown="1">
+
+[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](images/nubenetes_notification_system_at_scale.svg)](images/nubenetes_notification_system_at_scale.svg)
+
+</center>
+
+> **System Design Blueprint — Notification System at Scale**: Delivering notifications reliably at scale combines event-driven ingestion (`User Actions`, `Business Events`, `Scheduled Jobs`, `External CRM/ERP`), a durable broker (**[Kafka](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, or **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)**), a **Preferences Service** (opt-in/out, frequency caps, categories), horizontally scalable channel workers (**[KEDA](https://keda.sh/docs/latest/)** across `Email`, `SMS`, `Push` [FCM](https://firebase.google.com/docs/cloud-messaging)/[APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns), and `WhatsApp`), **Notification DB** persistence (status logs, idempotency keys, audit), and exponential-backoff retries with **[Dead-Letter Queues (`DLQ`)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)**.
+
 - [Wikipedia: Message Broker](https://en.wikipedia.org/wiki/Message_broker)
 - [Wikipedia: Event-driven messaging](https://en.wikipedia.org/wiki/Event-driven_messaging)
 - [Wikipedia: Streaming Data](https://en.wikipedia.org/wiki/Streaming_data)

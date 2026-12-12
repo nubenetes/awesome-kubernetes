@@ -1286,6 +1286,28 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 </center>
 
 *Read the full breakdown, complexity guardrails, and hybrid checkout architecture in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
+
+## Architectural Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)
+
+!!! info "Deliver the Right Notification, to the Right User, Through the Right Channel"
+    A production-ready notification platform needs far more than a message queue and an email sender. The real engineering challenge is not triggering a send — it is **delivering notifications reliably at scale** across spikes with **event-driven ingestion**, **user preference &amp; frequency governance**, **isolated horizontally scaled channel workers** (Email, SMS, Push, WhatsApp), **idempotency &amp; audit persistence**, and **exponential-backoff retries with Dead-Letter Queues (`DLQ`)**.
+
+| Architectural Layer | Core Responsibility | Production Technologies and Patterns |
+| :--- | :--- | :--- |
+| **1. Producers &amp; API / Event Ingestion** | Accept user actions (post, like), business events (order, payment), scheduled jobs, and CRM/ERP feeds; authenticate &amp; attach idempotency keys | **[CloudEvents](https://cloudevents.io/)**, REST ingestion APIs, edge rate limiting |
+| **2. Message Queue / Event Bus** | Decouple producers from delivery bursts, absorb traffic spikes, and buffer multi-channel fan-out reliably | **[Apache Kafka](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)** |
+| **3. Preferences Service &amp; Router / Dispatcher** | Query channel opt-in/opt-out, per-category settings, quiet hours, and daily frequency caps before selecting eligible target channels | Policy cache, per-user/category suppression, priority rules |
+| **4. Isolated Channel Queues &amp; Workers** | Separate `Email Queue`, `SMS Queue`, and `Push Queue` so slow third-party gateways never starve urgent push alerts; autoscale worker pods independently | **[KEDA](https://keda.sh/docs/latest/)** lag-driven Kubernetes HPA + stateless worker pools |
+| **5. Notification Channels (Providers)** | Adapt internal payloads into provider APIs with circuit breakers and per-vendor throughput limits | **[Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html)** / SMTP (Email), SMS gateways, **[FCM](https://firebase.google.com/docs/cloud-messaging)** &amp; **[APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns)** (Push), WhatsApp |
+| **6. Notification DB, Backoff Retries &amp; DLQ** | Persist delivery status, attempts, idempotency keys, and audit trail; recover transient errors (`1m → 5m → 15m` + jitter) and quarantine failures | **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)**, **[Azure Service Bus DLQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)**, Kafka Dead-Letter Topics |
+
+<center markdown="1">
+
+[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](/images/nubenetes_notification_system_at_scale.svg)](/images/nubenetes_notification_system_at_scale.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)** · **[Service Bus Dead-Letter Queues](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)** · **[KEDA Event-Driven Autoscaler](https://keda.sh/docs/latest/)** · **[Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)** · **[Apple Push Notification service](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns)** · **[Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html)** · [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [Monitoring and Observability](monitoring.md).*
 """,
     "docker.md": """## Architectural Blueprint: Docker and Kubernetes — Packaging vs. Orchestration
 

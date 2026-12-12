@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 30 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 31 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`4`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`5`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2628,6 +2628,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Regulated enterprises expose audited BWCE banking/ERP flows as **governed MCP tools** (via TIBCO Platform MCP Hub or MCP gateways) for safe transactional actions, while **Kafka 4.x** streams live CDC into RAG vector indexes and async multi-agent backbones.
 
 👉 [**Explore the full vendor-neutral TIBCO BWCE vs. Kafka, Brokers &amp; Camel/Temporal matrices in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives)
+
+</details>
+
+  </div>
+</div>
+
+### System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)
+
+!!! info "Delivering Notifications Reliably at Scale — Beyond a Queue and an Email Service"
+    A production notification platform requires reliable event ingestion (`User Actions`, `Business Events`, `Scheduled Jobs`, `CRM/ERP`), **[Kafka](https://kafka.apache.org/documentation/) / [RabbitMQ](https://www.rabbitmq.com/docs) / [Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)** buffering, a **Preferences Service** (opt-in/out, frequency caps, categories), **horizontally scalable channel workers** (**[KEDA](https://keda.sh/docs/latest/)** over isolated `Email`, `SMS`, `Push` [FCM](https://firebase.google.com/docs/cloud-messaging)/[APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns), and `WhatsApp` queues), a **Notification DB** tracking delivery attempts &amp; idempotency keys, and **exponential-backoff retries (`1m → 5m → 15m`) + [Dead-Letter Queues (`DLQ`)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)**. Expand below or read the full 6-layer matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">System Design · Kafka / RabbitMQ / Service Bus · Preferences · KEDA Workers · Email / SMS / Push · Retries &amp; DLQ</span>
+
+[🔔 Open Full-Page Diagram ↗](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔔 Expand Notification System at Scale (Event-Driven Multi-Channel Delivery) Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Notification System at Scale" }
+
+</div>
+
+1. **Ingestion, Event Bus &amp; Preference-Aware Routing ([Kafka](https://kafka.apache.org/documentation/), [RabbitMQ](https://www.rabbitmq.com/docs), [Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview))**
+    - Ingests API/event payloads into durable topics or queues while a Router checks the **Preferences Service** (opt-in/out, max/day frequency limits, category rules) before fanning out.
+2. **Horizontally Scalable Channel Workers ([KEDA](https://keda.sh/docs/latest/), [Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html), [FCM](https://firebase.google.com/docs/cloud-messaging), [APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns))**
+    - Isolates `Email Queue`, `SMS Queue`, and `Push Queue` so slow downstream gateways never block high-priority Push or OTP delivery.
+3. **Idempotency, Backoff Retries &amp; Dead-Letter Recovery ([RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx), [Service Bus DLQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues))**
+    - Tracks logs, outcomes, audit trails, and idempotency keys in the **Notification DB**, applies exponential backoff (`1m → 5m → 15m`) to transient faults, and isolates hard failures into a **DLQ** for triage and replay.
+
+👉 [**Explore the full Notification System at Scale blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery)
 
 </details>
 

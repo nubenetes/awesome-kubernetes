@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrNS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="40%" stop-color="#C2410C"/>
+      <stop offset="75%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="banNS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="50%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <marker id="arrOrgNS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C2410C"/>
+    </marker>
+    <marker id="arrPurpNS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrPurpRevNS" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 1 5 L 10 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrGrnNS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrRedNS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrSkyNS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrNS)"/>
+  <text x="42" y="44" fill="#FED7AA" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES DISTRIBUTED SYSTEM DESIGN BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">Notification System at Scale — Reliable Multi-Channel Delivery</text>
+  <rect x="1150" y="38" width="406" height="44" rx="22" fill="#0F172A" fill-opacity="0.60" stroke="#DDD6FE" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1353" y="65" text-anchor="middle" fill="#F5F3FF" font-size="11.8" font-weight="800" letter-spacing="0.8">INGEST  ·  ROUTE  ·  SCALE  ·  RECOVER</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banNS)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="132" height="26" rx="6" fill="#0F172A"/>
+  <text x="114" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">CORE GOAL</text>
+  <text x="200" y="145" fill="#1E293B" font-size="13.5" font-weight="700">Deliver the right notification, to the right user, through the right channel — reliably at scale with preferences, retries &amp; DLQs.</text>
+
+  <!-- ==================== TOP GOVERNANCE: PREFERENCES SERVICE ==================== -->
+  <rect x="300" y="178" width="860" height="124" rx="14" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="730" y="204" text-anchor="middle" fill="#5B21B6" font-size="15.5" font-weight="800">Preferences Service (User &amp; Channel Governance)</text>
+
+  <rect x="322" y="218" width="194" height="68" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="419" y="246" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Channel Opt-in / Opt-out</text>
+  <text x="419" y="268" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="600">Email · SMS · Push · WA</text>
+
+  <rect x="530" y="218" width="194" height="68" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="627" y="246" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">User Preferences</text>
+  <text x="627" y="268" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="600">Locale &amp; timezone rules</text>
+
+  <rect x="738" y="218" width="194" height="68" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="835" y="246" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Frequency Limits</text>
+  <text x="835" y="268" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="600">Max/day &amp; quiet hours</text>
+
+  <rect x="946" y="218" width="194" height="68" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="1043" y="246" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Category Preferences</text>
+  <text x="1043" y="268" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="600">Security · Billing · Promo</text>
+
+  <!-- Bidirectional Link: Preferences <-> Router -->
+  <line x1="730" y1="306" x2="730" y2="394" stroke="#7C3AED" stroke-width="2.2" marker-start="url(#arrPurpRevNS)" marker-end="url(#arrPurpNS)"/>
+  <rect x="742" y="334" width="144" height="22" rx="6" fill="#EDE9FE"/>
+  <text x="814" y="349" text-anchor="middle" fill="#5B21B6" font-size="10" font-weight="800">POLICY &amp; OPT-OUT CHECK</text>
+
+  <!-- ==================== MAIN HORIZONTAL FLOW ==================== -->
+  <!-- 1. Producers (Event Sources) -->
+  <rect x="36" y="348" width="232" height="296" rx="14" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="152" y="376" text-anchor="middle" fill="#1E3A8A" font-size="15" font-weight="800">Producers</text>
+  <text x="152" y="394" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">(Event Sources)</text>
+
+  <rect x="54" y="408" width="196" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="152" y="429" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">User Actions</text>
+  <text x="152" y="446" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Post, Like, Mention</text>
+
+  <rect x="54" y="466" width="196" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="152" y="487" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Business Events</text>
+  <text x="152" y="504" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Order, Payment, Alert</text>
+
+  <rect x="54" y="524" width="196" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="152" y="545" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Scheduled Jobs</text>
+  <text x="152" y="562" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Reminders, Billing, SLA</text>
+
+  <rect x="54" y="582" width="196" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="152" y="603" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">External Systems</text>
+  <text x="152" y="620" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">CRM, ERP, Webhooks</text>
+
+  <line x1="270" y1="496" x2="294" y2="496" stroke="#C2410C" stroke-width="2.2" marker-end="url(#arrOrgNS)"/>
+
+  <!-- 2. API / Event Ingestion -->
+  <rect x="298" y="400" width="126" height="192" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <rect x="331" y="420" width="60" height="32" rx="7" fill="#0284C7"/>
+  <text x="361" y="441" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">&lt;/&gt;</text>
+  <text x="361" y="476" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">API / Event</text>
+  <text x="361" y="495" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Ingestion</text>
+  <text x="361" y="528" text-anchor="middle" fill="#0369A1" font-size="10.4" font-weight="700">Auth &amp; Schema</text>
+  <text x="361" y="546" text-anchor="middle" fill="#0369A1" font-size="10.4" font-weight="700">Rate Limit &amp;</text>
+  <text x="361" y="564" text-anchor="middle" fill="#0369A1" font-size="10.4" font-weight="700">Idempotency Key</text>
+
+  <!-- Vertical Persistence Arrow: Ingestion -> Notification DB -->
+  <line x1="361" y1="594" x2="361" y2="692" stroke="#0284C7" stroke-width="2.2" marker-end="url(#arrSkyNS)"/>
+  <rect x="256" y="654" width="210" height="22" rx="6" fill="#E0F2FE"/>
+  <text x="361" y="669" text-anchor="middle" fill="#0369A1" font-size="10" font-weight="800">RECORD AUDIT &amp; IDEMPOTENCY</text>
+
+  <line x1="426" y1="496" x2="450" y2="496" stroke="#C2410C" stroke-width="2.2" marker-end="url(#arrOrgNS)"/>
+
+  <!-- 3. Message Queue / Event Bus -->
+  <rect x="454" y="400" width="162" height="192" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="535" y="430" text-anchor="middle" fill="#9A3412" font-size="14" font-weight="800">Message Queue</text>
+  <text x="535" y="448" text-anchor="middle" fill="#C2410C" font-size="11.5" font-weight="700">(Event Bus)</text>
+  <rect x="470" y="466" width="130" height="30" rx="6" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="535" y="485" text-anchor="middle" fill="#0F172A" font-size="11.2" font-weight="800">Apache Kafka</text>
+  <rect x="470" y="504" width="130" height="30" rx="6" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="535" y="523" text-anchor="middle" fill="#0F172A" font-size="11.2" font-weight="800">RabbitMQ</text>
+  <rect x="470" y="542" width="130" height="30" rx="6" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="535" y="561" text-anchor="middle" fill="#0F172A" font-size="11.2" font-weight="800">Azure Service Bus</text>
+
+  <line x1="618" y1="496" x2="642" y2="496" stroke="#7C3AED" stroke-width="2.2" marker-end="url(#arrPurpNS)"/>
+
+  <!-- 4. Notification Router / Dispatcher -->
+  <rect x="646" y="400" width="168" height="192" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="730" y="432" text-anchor="middle" fill="#5B21B6" font-size="13.8" font-weight="800">Notification</text>
+  <text x="730" y="451" text-anchor="middle" fill="#5B21B6" font-size="13.8" font-weight="800">Router /</text>
+  <text x="730" y="470" text-anchor="middle" fill="#5B21B6" font-size="13.8" font-weight="800">Dispatcher</text>
+  <text x="730" y="504" text-anchor="middle" fill="#475569" font-size="10.4" font-weight="600">Selects eligible channels</text>
+  <text x="730" y="522" text-anchor="middle" fill="#475569" font-size="10.4" font-weight="600">by notification type,</text>
+  <text x="730" y="540" text-anchor="middle" fill="#475569" font-size="10.4" font-weight="600">user preferences &amp;</text>
+  <text x="730" y="558" text-anchor="middle" fill="#475569" font-size="10.4" font-weight="600">delivery rules.</text>
+
+  <!-- 3 Split Arrows to Channel Processing -->
+  <line x1="816" y1="436" x2="844" y2="436" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+  <line x1="816" y1="496" x2="844" y2="496" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+  <line x1="816" y1="556" x2="844" y2="556" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+
+  <!-- 5. Channel Processing (Scale Horizontally) -->
+  <rect x="848" y="348" width="424" height="296" rx="14" fill="#FAF5FF" stroke="#8B5CF6" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="1060" y="376" text-anchor="middle" fill="#5B21B6" font-size="14.5" font-weight="800">Channel Processing</text>
+  <text x="1060" y="394" text-anchor="middle" fill="#6D28D9" font-size="11" font-weight="700">(Scale Horizontally · KEDA / HPA Workers)</text>
+
+  <!-- Lane 1: Email -->
+  <rect x="866" y="408" width="166" height="58" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.6"/>
+  <text x="949" y="442" text-anchor="middle" fill="#9A3412" font-size="13" font-weight="800">Email Queue</text>
+  <line x1="1034" y1="437" x2="1082" y2="437" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+  <rect x="1086" y="408" width="168" height="58" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="1170" y="434" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800">Email Worker</text>
+  <text x="1170" y="452" text-anchor="middle" fill="#6D28D9" font-size="10.2" font-weight="600">Stateless Pool</text>
+
+  <!-- Lane 2: SMS -->
+  <rect x="866" y="476" width="166" height="58" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.6"/>
+  <text x="949" y="510" text-anchor="middle" fill="#9A3412" font-size="13" font-weight="800">SMS Queue</text>
+  <line x1="1034" y1="505" x2="1082" y2="505" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+  <rect x="1086" y="476" width="168" height="58" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="1170" y="502" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800">SMS Worker</text>
+  <text x="1170" y="520" text-anchor="middle" fill="#6D28D9" font-size="10.2" font-weight="600">Rate-Capped Pool</text>
+
+  <!-- Lane 3: Push -->
+  <rect x="866" y="544" width="166" height="58" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.6"/>
+  <text x="949" y="578" text-anchor="middle" fill="#9A3412" font-size="13" font-weight="800">Push Queue</text>
+  <line x1="1034" y1="573" x2="1082" y2="573" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrPurpNS)"/>
+  <rect x="1086" y="544" width="168" height="58" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="1170" y="570" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800">Push Worker</text>
+  <text x="1170" y="588" text-anchor="middle" fill="#6D28D9" font-size="10.2" font-weight="600">Low-Latency Pool</text>
+
+  <text x="1060" y="628" text-anchor="middle" fill="#475569" font-size="10.8" font-weight="700">Isolated queues prevent slow SMS providers from stalling urgent Push alerts.</text>
+
+  <!-- 3 Arrows to Channels -->
+  <line x1="1274" y1="437" x2="1320" y2="437" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgNS)"/>
+  <line x1="1274" y1="505" x2="1320" y2="505" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgNS)"/>
+  <line x1="1274" y1="573" x2="1320" y2="573" stroke="#C2410C" stroke-width="2" marker-end="url(#arrOrgNS)"/>
+
+  <!-- 6. Notification Channels (Providers) -->
+  <rect x="1324" y="348" width="240" height="296" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+  <text x="1444" y="376" text-anchor="middle" fill="#065F46" font-size="15" font-weight="800">Notification</text>
+  <text x="1444" y="394" text-anchor="middle" fill="#065F46" font-size="15" font-weight="800">Channels</text>
+
+  <rect x="1342" y="408" width="204" height="50" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <text x="1444" y="429" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Email</text>
+  <text x="1444" y="446" text-anchor="middle" fill="#047857" font-size="10.2" font-weight="700">Amazon SES · SMTP</text>
+
+  <rect x="1342" y="466" width="204" height="50" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <text x="1444" y="487" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">SMS</text>
+  <text x="1444" y="504" text-anchor="middle" fill="#047857" font-size="10.2" font-weight="700">Twilio · Azure Comm</text>
+
+  <rect x="1342" y="524" width="204" height="50" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <text x="1444" y="545" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Push</text>
+  <text x="1444" y="562" text-anchor="middle" fill="#047857" font-size="10.2" font-weight="700">Android FCM · iOS APNs</text>
+
+  <rect x="1342" y="582" width="204" height="50" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+  <text x="1444" y="603" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">WhatsApp (Optional)</text>
+  <text x="1444" y="620" text-anchor="middle" fill="#047857" font-size="10.2" font-weight="700">Business API · Webhooks</text>
+
+  <!-- ==================== BOTTOM PERSISTENCE & FAILURE RECOVERY ==================== -->
+  <!-- Notification DB (Bottom Left) -->
+  <rect x="36" y="700" width="700" height="246" rx="14" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="386" y="728" text-anchor="middle" fill="#0369A1" font-size="15.5" font-weight="800">Notification DB (Persistence, Tracking &amp; Audit)</text>
+
+  <rect x="56" y="746" width="320" height="82" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <text x="216" y="778" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Logs, Status &amp; History</text>
+  <text x="216" y="802" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="600">Queued → Dispatched → Delivered / Failed</text>
+
+  <rect x="396" y="746" width="320" height="82" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <text x="556" y="778" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Delivery Attempts &amp; Outcomes</text>
+  <text x="556" y="802" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="600">Provider responses, latency &amp; retry counts</text>
+
+  <rect x="56" y="844" width="320" height="82" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <text x="216" y="876" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Idempotency Key / Event ID</text>
+  <text x="216" y="900" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="600">Guarantees zero duplicate sends on replay</text>
+
+  <rect x="396" y="844" width="320" height="82" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.4"/>
+  <text x="556" y="876" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Audit &amp; Compliance Trail</text>
+  <text x="556" y="900" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="600">Consent proofs &amp; regulatory retention</text>
+
+  <!-- Down Arrow: Channel Processing -> Retry with Backoff -->
+  <line x1="1120" y1="646" x2="1120" y2="682" stroke="#C2410C" stroke-width="2.2" marker-end="url(#arrOrgNS)"/>
+
+  <!-- Retry with Backoff Box -->
+  <rect x="910" y="688" width="420" height="72" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="1120" y="718" text-anchor="middle" fill="#5B21B6" font-size="14.5" font-weight="800">Retry with Exponential Backoff</text>
+  <text x="1120" y="741" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700">(e.g., 1m → 5m → 15m + jitter)</text>
+
+  <!-- Success Branch: Retry -> Notification DB -->
+  <line x1="908" y1="724" x2="742" y2="724" stroke="#16A34A" stroke-width="2.4" marker-end="url(#arrGrnNS)"/>
+  <rect x="768" y="710" width="110" height="26" rx="13" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="823" y="727" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">✓ Success</text>
+
+  <!-- Max Retries -> Dead-Letter Queue -->
+  <line x1="1120" y1="762" x2="1120" y2="824" stroke="#DC2626" stroke-width="2.4" marker-end="url(#arrRedNS)"/>
+  <rect x="1044" y="780" width="152" height="24" rx="12" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.3"/>
+  <text x="1120" y="796" text-anchor="middle" fill="#9F1239" font-size="10.8" font-weight="800">✗ Max Retries Exhausted</text>
+
+  <!-- Dead-Letter Queue Box -->
+  <rect x="910" y="830" width="654" height="116" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+  <rect x="936" y="866" width="44" height="44" rx="10" fill="#E11D48"/>
+  <text x="958" y="896" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="800">!</text>
+  <text x="1002" y="874" fill="#9F1239" font-size="16" font-weight="800">Dead-Letter Queue (Failed Notifications)</text>
+  <text x="1002" y="898" fill="#334155" font-size="12" font-weight="600">Captures poison messages and hard bounces for alerting, root-cause triage &amp; safe replay.</text>
+  <text x="1002" y="920" fill="#881337" font-size="11" font-weight="700">Kafka Dead-Letter Topics  ·  RabbitMQ DLX  ·  Azure Service Bus DLQ</text>
+
+  <!-- ==================== BOTTOM TAKEAWAY BAR ==================== -->
+  <rect x="36" y="968" width="1528" height="54" rx="10" fill="#0F172A"/>
+  <rect x="52" y="982" width="144" height="26" rx="6" fill="#334155"/>
+  <text x="124" y="999" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">KEY REALITY</text>
+  <text x="890" y="1000" text-anchor="middle" fill="#E2E8F0" font-size="14" font-weight="700">The real challenge isn't sending notifications — it's delivering them reliably at scale with preferences, idempotency, retries &amp; DLQs.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1056" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE SYSTEM DESIGN &amp; EVENT-DRIVEN MESSAGING PORTAL</text>
+  <text x="1562" y="1056" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">Apache Kafka · RabbitMQ · Azure Service Bus · KEDA Horizontal Workers · FCM / APNs / SES · Exponential Backoff &amp; DLQ</text>
+</svg>
