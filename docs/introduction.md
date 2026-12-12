@@ -54,6 +54,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg)](images/nubenetes_eight_architecture_patterns_one_order.svg)
+
+</center>
+
+> **Architectural Pattern Trade-Offs (8 Designs Tracing One Order)**: No single architecture is universally best—start with the simplest design that meets your product and team constraints (**[Modular Monolith](https://martinfowler.com/bliki/MonolithFirst.html)**), isolate domain rules cleanly (**[Hexagonal Ports &amp; Adapters](https://alistair.cockburn.us/hexagonal-architecture/)**), and evolve along the **Scale Ladder** into **[Microservices](https://martinfowler.com/articles/microservices.html)**, **Event-Driven** pub/sub, **Serverless**, **[CQRS + Event Sourcing](https://martinfowler.com/bliki/CQRS.html)**, or **Microkernel** plug-in architectures only when a concrete team or scaling bottleneck justifies the operational cost.
+
 - [developers.redhat.com: Why Kubernetes is The New Application Server](https://developers.redhat.com/blog/2018/06/28/why-kubernetes-is-the-new-application-server)
 - [redhat.com: Why choose Red Hat for microservices?](https://www.redhat.com/en/topics/microservices/why-choose-red-hat-microservices)
 - [==Monoliths are the future | Kelsey Hightower==](https://changelog.com/posts/monoliths-are-the-future)

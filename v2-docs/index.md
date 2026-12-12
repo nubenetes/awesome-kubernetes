@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 31 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 32 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`5`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`6`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2458,6 +2458,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 </div>
 
 ## APIs, Messaging, Streaming and Enterprise Integration
+
+### System Design Blueprint: 8 Architecture Patterns Traced Through One Order
+
+!!! info "Start Simple, Scale Deliberately — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel"
+    Trace the exact same customer order (`Order #7311`) across eight foundational patterns—**[Layered](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/)**, **[Modular Monolith](https://martinfowler.com/bliki/MonolithFirst.html)**, **[Microservices](https://martinfowler.com/articles/microservices.html)**, **Event-Driven**, **Serverless**, **[CQRS + Event Sourcing](https://martinfowler.com/bliki/CQRS.html)**, **[Hexagonal (Ports &amp; Adapters)](https://alistair.cockburn.us/hexagonal-architecture/)**, and **Microkernel**—plus the **Scale Ladder** showing when teams should stay in a Modular Monolith vs. pay the operational cost of distributed services. Expand below or explore the full 8-pattern trade-off table in [Architecture Foundations](introduction.md#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">8 Architecture Patterns · Modular Monolith · Microservices · Event-Driven · Serverless · CQRS · Hexagonal · Microkernel</span>
+
+[🧭 Open Full-Page Diagram ↗](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧭 Expand 8 Architecture Patterns Traced Through One Order (Scale Ladder &amp; Diagram)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: 8 Architecture Patterns, One Customer Order" }
+
+</div>
+
+1. **Monolithic to Distributed Progression (`1. Layered` · `2. Modular Monolith` · `3. Microservices`)**
+    - Move from N-tier CRUD to a **[Modular Monolith](https://martinfowler.com/bliki/MonolithFirst.html)** (recommended Day-0 default: clean module boundaries, single deploy), and adopt **[Microservices](https://martinfowler.com/articles/microservices.html)** only when independent team release cadences or 10× hot-path scaling outweigh network and distributed-data complexity.
+2. **Async, Event and Serverless Styles (`4. Event-Driven` · `5. Serverless` · `6. CQRS + Event Sourcing`)**
+    - Use **Event-Driven** fan-out (`OrderPlaced`) for loose coupling, **Serverless** functions (`API` + `Queue`) for spiky burst tasks, and **[CQRS](https://martinfowler.com/bliki/CQRS.html) + [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html)** where auditability or read/write separation justifies dual models.
+3. **Structural Modularity and Composition (`7. Hexagonal` · `8. Microkernel` · `Scale Ladder`)**
+    - Isolate core domain rules behind **[Hexagonal ports &amp; adapters](https://alistair.cockburn.us/hexagonal-architecture/)** (great inside Modular Monolith modules) or build extensible plug-in cores (**Microkernel**) without prematurely splitting services.
+
+👉 [**Explore the full 8-pattern matrix &amp; Scale Ladder in Architecture Foundations →**](introduction.md#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order) · [**Compare REST APIs vs. Event-Driven →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous)
+
+</details>
+
+  </div>
+</div>
 
 ### Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
 
