@@ -2154,6 +2154,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD
+
+!!! info "Eliminating Click-Ops and the 200-Repo Jenkinsfile PR Bottleneck Under OpenGitOps"
+    Harmonize **[Backstage Software Templates](https://backstage.io/docs/features/software-templates/)**, **[Jenkins `JCasC`](https://www.jenkins.io/projects/jcasc/)** + **[Job DSL](https://plugins.jenkins.io/job-dsl/)**, **[SLSA v1.0](https://slsa.dev/spec/v1.0/)** rootless builds (**[Kaniko](https://github.com/GoogleContainerTools/kaniko)**, **[Syft CycloneDX](https://github.com/anchore/syft)**, **[Sigstore Cosign](https://docs.sigstore.dev/cosign/signing/overview/)**), and **[Argo CD Sync Options](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)** (`ServerSideApply=true`, `PruneLast=true`). Contrast **Pattern A (Multibranch `Jenkinsfile`)** vs. **Pattern B (YAML Inventory Seed Job + Direct CPS Injection)**—preserving **Pipeline Replay**, preventing the 200-repo PR trap, and enabling zero-touch decommissioning (`removedJobAction('DELETE')`). Expand below or explore the full matrices in **[Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops)** and **[GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Backstage Scaffolder · Jenkins JCasC &amp; Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚙️ Expand Backstage, Jenkins Job DSL, JCasC &amp; GitOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Backstage + Jenkins Job DSL + GitOps diagram" }
+
+</div>
+
+1. **Pattern A vs. Pattern B (Eliminating the 200-Repo PR Bottleneck)**
+    - Instead of embedding boilerplate `Jenkinsfile`s in every app repo (**Pattern A**), **Pattern B** keeps application repositories 100% pure business code and drives multi-environment pipelines (`dev.yaml`, `pre.yaml`, `pro.yaml`) from one centralized `SharedJenkinsfile` via **[Job DSL](https://plugins.jenkins.io/job-dsl/)**.
+2. **Fixing the 4 Shared Library Anti-Patterns via Direct CPS Injection**
+    - Calling `readFileFromWorkspace` with `cps { script(...) }` keeps Jenkins **Pipeline Replay** editable in the UI, exposes full declarative stages clearly, isolates changes `dev → pre → pro`, and avoids unsafe script approvals.
+3. **SLSA L3 Supply Chain, Matrix RBAC and OTel Telemetry**
+    - Chains **[Gitleaks](https://github.com/gitleaks/gitleaks)** + rootless **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** + **[Syft](https://github.com/anchore/syft)** SBOM + keyless **[Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** signing, enforces team folder **[`projectMatrix`](https://plugins.jenkins.io/matrix-auth/)** RBAC via **[`JCasC`](https://www.jenkins.io/projects/jcasc/)**, and exports **[OpenTelemetry](https://plugins.jenkins.io/opentelemetry/)** pipeline traces to **[Grafana](https://grafana.com/docs/grafana/latest/)**.
+4. **Zero-Click-Ops Lifecycle and Pull-Based [Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/) Bridge**
+    - **[Backstage](https://backstage.io/docs/features/software-templates/)** opens inventory PRs for Day-2 onboarding, production promotes immutable pre-verified digests under strict **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/)** gates, Argo CD reconciles via `ServerSideApply`, and YAML removal triggers automatic Day-3 cleanup.
+
+👉 [**Explore the full Pattern A/B &amp; JSL matrices in Jenkins →**](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [**View the 4-Stage GitOps Lifecycle →**](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd)
+
+</details>
+
+  </div>
+</div>
+
 ## Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
 
 !!! info "Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability"

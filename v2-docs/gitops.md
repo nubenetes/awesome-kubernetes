@@ -18,6 +18,29 @@ description: "Top GitOps resources for 2026, AI-ranked: Helm, openshift-applier 
 !!! info "Architectural Context"
     Detailed reference for GitOps in the context of Engineering Pipeline.
 
+## Architectural Blueprint: Zero-Click-Ops CI and CD GitOps (Backstage, Jenkins Job DSL and Argo CD)
+
+!!! info "Unifying Self-Service Onboarding, Inventory-Driven CI and Pull-Based Cluster Reconciliation Under OpenGitOps"
+    Following **[OpenGitOps](https://opengitops.dev/)** principles end-to-end means **Git** governs not only Kubernetes runtime manifests via **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, but also CI controller state (**[`JCasC`](https://www.jenkins.io/projects/jcasc/)**) and pipeline provisioning (**[Jenkins Job DSL](https://plugins.jenkins.io/job-dsl/)**). Pairing a **[Backstage Software Template](https://backstage.io/docs/features/software-templates/)** with YAML environment inventories (`dev.yaml`, `pre.yaml`, `pro.yaml`) and declarative Argo CD `ServerSideApply` eliminates every manual UI click across Day-1 bootstrap, Day-2 onboarding, promotion, and Day-3 decommissioning.
+
+### 4-Stage Zero-Click-Ops Platform Lifecycle
+
+| Lifecycle Stage | Control Plane Components | Declarative GitOps Action | Operational Outcome |
+| :--- | :--- | :--- | :--- |
+| **Day 1 — Bootstrap** | **[Helm](https://helm.sh/docs/)** + **[`JCasC`](https://plugins.jenkins.io/configuration-as-code/)** + **[Jenkins K8s Plugin](https://plugins.jenkins.io/kubernetes/)** | Deploys controller, RBAC matrix (`projectMatrix`), pod templates, and Seed Job as code | Zero Jenkins UI clicks; controller state rebuilds deterministically from Git |
+| **Day 2 — Golden Path Onboarding** | **[Backstage Scaffolder](https://backstage.io/docs/features/software-templates/)** + YAML Inventories | Scaffolds clean business repo (zero `Jenkinsfile`) and opens PR adding service to `inventories/dev.yaml` | Approved PR triggers Seed Job (`YamlSlurper` + `readFileFromWorkspace`) in seconds |
+| **Promotion — `dev` to `pro`** | **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** + **[Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** + **[Argo CD Sync Waves](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/)** | CI updates Git manifest digest; Argo CD pulls changes using `ServerSideApply=true` &amp; `PruneLast=true` | Immutable binary promoted end-to-end; CI never holds production cluster-admin keys |
+| **Day 3 — Decommissioning** | Git Inventory PR + Job DSL Garbage Collection | Removing service block from `inventories/*.yaml` invokes `removedJobAction('DELETE')` | Pipeline, build history, and folders purged automatically with zero orphaned jobs |
+
+<center markdown="1">
+
+[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+
+
 ## API Management
 
 ### Gitops (1)
