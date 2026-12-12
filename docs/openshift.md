@@ -46,11 +46,11 @@
 
 <center markdown="1">
 
-[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes](images/nubenetes_openshift_420_data_plane_evolution.svg)](https://www.redhat.com/en/technologies/cloud-computing/openshift/service-mesh)
+[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes](images/nubenetes_openshift_420_data_plane_evolution.svg)](https://github.com/nubenetes/openshift-4-20-installation-day0-day2)
 
 </center>
 
-> **Architectural Blueprint ([V2 OpenShift Hub](/openshift/)):** Red Hat OpenShift 4.20 converges **OVN-Kubernetes** (native BGP, UDN, `EgressIP`, OPI DPU offload), **Kubernetes Gateway API v1** (tri-persona RBAC + Kuadrant), and sidecarless **Istio Ambient Mesh (OSSM 3.x)** (`ztunnel` L4 + on-demand L7 Waypoints) to eliminate the legacy Envoy sidecar tax.
+> **Architectural Blueprint ([V2 OpenShift Hub](/openshift/) · [Reference Repo `nubenetes/openshift-4-20-installation-day0-day2`](https://github.com/nubenetes/openshift-4-20-installation-day0-day2)):** Red Hat OpenShift 4.20 converges **OVN-Kubernetes** (native BGP, UDN, `EgressIP`, OPI DPU offload), **Kubernetes Gateway API v1** (tri-persona RBAC + Kuadrant), and sidecarless **Istio Ambient Mesh (OSSM 3.x)** (`ztunnel` L4 + on-demand L7 Waypoints) to eliminate the legacy Envoy sidecar tax.
 
   - [Red Hat Build of Kueue](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/ai_workloads/red-hat-build-of-kueue) - *(Related to kubernetes-operators-controllers topic)*
 - [Wikipedia.org: OpenShift](https://en.wikipedia.org/wiki/OpenShift)

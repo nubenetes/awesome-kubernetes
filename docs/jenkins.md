@@ -62,11 +62,11 @@
 
 <center markdown="1">
 
-[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](https://www.jenkins.io/projects/jcasc/)
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
 
 </center>
 
-> **Architectural Blueprint ([V2 Jenkins Hub](/jenkins/)):** Harmonizing **Backstage Software Templates**, **Jenkins `JCasC` + Job DSL (`Pattern B`)**, direct CPS pipeline injection (preserving **Pipeline Replay** and eliminating 200-repo `Jenkinsfile` PRs), **SLSA v1.0** supply chain checks (`Gitleaks` + `Kaniko` + `Syft` + `Cosign`), and pull-based **Argo CD `ServerSideApply`** without Click-Ops.
+> **Architectural Blueprint ([V2 Jenkins Hub](/jenkins/) · [Reference Repo `nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)):** Harmonizing **Backstage Software Templates**, **Jenkins `JCasC` + Job DSL (`Pattern B`)**, direct CPS pipeline injection (preserving **Pipeline Replay** and eliminating 200-repo `Jenkinsfile` PRs), **SLSA v1.0** supply chain checks (`Gitleaks` + `Kaniko` + `Syft` + `Cosign`), and pull-based **Argo CD `ServerSideApply`** without Click-Ops.
 
   - [Back of the Napkin Guide to Updating Jenkins](https://www.jenkins.io/blog/2023/10/31/marc-s-napkin-upgrade-guide) - A personal guide detailing the process of updating Jenkins servers, particularly for those less experienced. It covers pre-work like plugin management and changelog review, backup strategies for security roles and user configurations, and emphasizes taking snapshots before starting the upgrade.
 

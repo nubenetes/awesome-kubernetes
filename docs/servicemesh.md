@@ -23,11 +23,11 @@
 
 <center markdown="1">
 
-[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg)](https://gateway-api.sigs.k8s.io/)
+[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg)](https://github.com/nubenetes/cloudnative-ingress-mesh-lab)
 
 </center>
 
-> **Architectural Blueprint ([V2 Service Mesh Hub](/servicemesh/)):** **Unified FQDN** resolves the North-South vs. East-West `NXDOMAIN` Layer Boundary trap across **OpenShift DNS Operator forwarding**, **Split-Horizon Private DNS**, and **Mesh DNS Capture**, comparing **Cilium eBPF**, **Istio Ambient**, **Traefik v3**, **Envoy Gateway**, **Linkerd**, and **Kong + Kuma** to eliminate the per-pod sidecar tax.
+> **Architectural Blueprint ([V2 Service Mesh Hub](/servicemesh/) · [Reference Lab `nubenetes/cloudnative-ingress-mesh-lab`](https://github.com/nubenetes/cloudnative-ingress-mesh-lab) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)):** **Unified FQDN** resolves the North-South vs. East-West `NXDOMAIN` Layer Boundary trap across **OpenShift DNS Operator forwarding**, **Split-Horizon Private DNS**, and **Mesh DNS Capture**, comparing **Cilium eBPF**, **Istio Ambient**, **Traefik v3**, **Envoy Gateway**, **Linkerd**, and **Kong + Kuma** to eliminate the per-pod sidecar tax.
 
 - [infoq.com: Service Mesh Ultimate Guide:](https://www.infoq.com/articles/service-mesh-ultimate-guide)  Managing Service-to-Service Communications in the Era of Microservices
 - [==Service meshes to the rescue: Load balancing and scaling long-lived connections in Kubernetes==](https://learnkube.com/kubernetes-long-lived-connections)

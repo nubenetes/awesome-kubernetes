@@ -41,11 +41,11 @@
 
 <center markdown="1">
 
-[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](https://opengitops.dev/)
+[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
 
 </center>
 
-> **Architectural Blueprint ([V2 GitOps Hub](/gitops/)):** Following **OpenGitOps** end-to-end by combining **Backstage Scaffolder** YAML inventory PRs, declarative **Jenkins `JCasC` + Job DSL** pipelines (`removedJobAction('DELETE')`), and **Argo CD `ServerSideApply` & Sync Waves** across Day-1 bootstrap, immutable `dev → pre → pro` promotion, and Day-3 automated decommissioning.
+> **Architectural Blueprint ([V2 GitOps Hub](/gitops/) · [Reference Repo `nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)):** Following **OpenGitOps** end-to-end by combining **Backstage Scaffolder** YAML inventory PRs, declarative **Jenkins `JCasC` + Job DSL** pipelines (`removedJobAction('DELETE')`), and **Argo CD `ServerSideApply` & Sync Waves** across Day-1 bootstrap, immutable `dev → pre → pro` promotion, and Day-3 automated decommissioning.
 
 - [==gitops.tech== 🌟](https://www.gitops.tech)
 - [==OpenGitOps.dev== 🌟](https://opengitops.dev) OpenGitOps is a set of open-source standards, best practices, and community-focused education to help organizations adopt a structured, standardized approach to implementing GitOps.
