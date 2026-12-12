@@ -1737,4 +1737,76 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 *Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 """,
+    "jenkins.md": """## Architectural Blueprint: Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Without Click-Ops
+
+!!! info "Replacing Manual Jenkins UI Click-Ops and 200-Repo Jenkinsfile Sprawl with Inventory-Driven GitOps"
+    Enterprise platform teams scaling **[Jenkins](https://www.jenkins.io/doc/book/pipeline/syntax/)** alongside developer portals like **[Backstage](https://backstage.io/docs/features/software-templates/)** on **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** and Kubernetes face a defining choice: scatter `Jenkinsfile` boilerplate across hundreds of microservice repos or centralize declarative delivery in Git. By uniting **[Jenkins Configuration as Code (`JCasC`)](https://www.jenkins.io/projects/jcasc/)**, the **[Job DSL Plugin](https://plugins.jenkins.io/job-dsl/)**, **[Kubernetes ephemeral pod agents](https://plugins.jenkins.io/kubernetes/)**, **[Backstage Software Templates](https://backstage.io/docs/features/software-templates/)**, and pull-based **[Argo CD Sync Options](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)** (`ServerSideApply`), engineering teams eliminate manual Click-Ops completely.
+
+### Pattern A (Reactive Multibranch Discovery) vs. Pattern B (Centralized Inventory Seed Job)
+
+| Evaluation Dimension | Pattern A: Reactive Discovery ([GitHub Branch Source](https://plugins.jenkins.io/github-branch-source/)) | Pattern B: Centralized Inventory Seed Job ([Job DSL](https://plugins.jenkins.io/job-dsl/)) |
+| :--- | :--- | :--- |
+| **Day-1 Setup Complexity** | **Low**: Quick folder discovery wired to repository webhooks | **Medium**: Configures **[Helm](https://helm.sh/docs/)**, **[`JCasC`](https://plugins.jenkins.io/configuration-as-code/)**, YAML inventories, and Seed Job |
+| **Day-2 Enterprise Governance** | **High Friction ("200 Repos PR Problem")**: Adding one mandatory security check requires opening and merging 200+ repo PRs | **Near Zero Friction**: One edit to central `SharedJenkinsfile` updates 200+ pipelines on the next Seed run |
+| **Developer Replay UX** | **Limited**: Shared Library `vars/*.groovy` steps often break **Pipeline Replay** | **Superior**: Injected declarative script appears cleanly in Jenkins UI with full **Replay** editing |
+| **Application Repo Hygiene** | **Polluted**: App repositories carry CI boilerplate, credential IDs, and cluster snippets | **Pure Business Code**: App repos contain **zero** `Jenkinsfile`s; CI metadata lives cleanly in Git inventories |
+| **Configuration Drift** | **High**: Individual teams fork local `Jenkinsfile`s or disable quality gates | **Zero**: Standardized centrally via `inventories/dev.yaml`, `pre.yaml`, and `pro.yaml` |
+| **Decommissioning and Cleanup** | **Manual**: Deleted microservice repos leave orphaned jobs and webhook triggers | **Automated**: Deleting the YAML entry runs `removedJobAction('DELETE')` to purge jobs immediately |
+
+### Solving the 4 Jenkins Shared Library (JSL) Anti-Patterns via Direct CPS Injection
+
+| Architectural Dimension | Traditional [`@Library`](https://www.jenkins.io/doc/book/pipeline/shared-libraries/) Shared Library | Pattern B: `readFileFromWorkspace` + Direct `cps { script(...) }` |
+| :--- | :--- | :--- |
+| **Pipeline Replay Button** | Developers can only edit the one-line caller wrapper; library `vars/*.groovy` internals stay locked | **100% Functional**: Full injected declarative **[Pipeline Syntax](https://www.jenkins.io/doc/book/pipeline/syntax/)** stays directly editable during Replay |
+| **Console and GUI Transparency** | Opaque black box displaying a single wrapper call like `standardPipeline()` | **Crystal Clear**: Explicit stages, parameters, and environment bindings render natively in Jenkins UI |
+| **Blast Radius and Rollout Safety** | Breaking changes on `@master` immediately impact every team in production | **Environment Isolation**: Validate template changes in `dev` before promoting cleanly to `pre` and `pro` |
+| **CPS Sandboxing Security** | Custom Groovy classes frequently require unsafe admin script approvals | **Sandbox Compliant**: Standard declarative directives run inside `sandbox(true)` without admin bypasses |
+
+### Multi-Environment Promotion Matrix (`dev` → `pre` → `pro`)
+
+| Attribute | Development (`inventories/dev.yaml`) | Pre-Production (`inventories/pre.yaml`) | Production (`inventories/pro.yaml`) |
+| :--- | :--- | :--- | :--- |
+| **Source Git Branch** | `develop` or `feature/*` | `release/v*` | `main` |
+| **Container Build Mode** | **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** rootless build pushes candidate OCI image | Kaniko rootless release candidate build | **Locked**: Pulls immutable verified digest promoted from `pre` |
+| **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/) Quality Gate** | Informational quality warning | Warning / configurable soft gate | **Strict Failure**: Pipeline aborts immediately on Quality Gate breach |
+
+### 6 Enterprise Platform Engineering Extensions
+
+1. **[SLSA v1.0](https://slsa.dev/spec/v1.0/) Supply Chain Security**: Scan secrets pre-build with **[Gitleaks](https://github.com/gitleaks/gitleaks)**, build rootless via **[Kaniko](https://github.com/GoogleContainerTools/kaniko)**, generate **[CycloneDX](https://cyclonedx.org/)** SBOMs via **[Syft](https://github.com/anchore/syft)**, and sign with keyless **[Sigstore Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** attestations.
+2. **[Backstage Software Catalog](https://backstage.io/docs/features/software-catalog/) and Tech Insights**: Link `jenkins.io/job-full-name` and `sonarqube.org/project-key` annotations directly into Service Scorecards (`>=80%` coverage, SBOM present, signed image).
+3. **CI-for-CI Guardrails**: Validate control-repo PRs with `yamllint`, `JCasC` schema linting, and Job DSL dry-run simulations before mutating the live Jenkins controller.
+4. **Zero-Trust Matrix RBAC**: Use **[Matrix Authorization Strategy (`projectMatrix`)](https://plugins.jenkins.io/matrix-auth/)** via `JCasC` to scope `Job/Read`, `Job/Build`, and `Job/Replay` strictly to owning `group:team-<name>` folders.
+5. **[OpenTelemetry](https://opentelemetry.io/docs/) and [Grafana](https://grafana.com/docs/grafana/latest/) Telemetry**: Enable the **[Jenkins OpenTelemetry Plugin](https://plugins.jenkins.io/opentelemetry/)** to trace pipeline stage durations and ephemeral Kubernetes pod startup p95 latency.
+6. **Hybrid Argo CD GitOps Bridge**: Trigger declarative pull synchronization with **[Argo CD Sync Waves](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/)** (`ServerSideApply=true`, `PruneLast=true`) without exposing cluster-admin tokens to CI runners.
+
+<center markdown="1">
+
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes contrasting Pattern A vs Pattern B, 4 JSL Fixes and 6 Enterprise Extensions](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Zero-Click-Ops GitOps Blueprint](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+""",
+    "gitops.md": """## Architectural Blueprint: Zero-Click-Ops CI and CD GitOps (Backstage, Jenkins Job DSL and Argo CD)
+
+!!! info "Unifying Self-Service Onboarding, Inventory-Driven CI and Pull-Based Cluster Reconciliation Under OpenGitOps"
+    Following **[OpenGitOps](https://opengitops.dev/)** principles end-to-end means **Git** governs not only Kubernetes runtime manifests via **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, but also CI controller state (**[`JCasC`](https://www.jenkins.io/projects/jcasc/)**) and pipeline provisioning (**[Jenkins Job DSL](https://plugins.jenkins.io/job-dsl/)**). Pairing a **[Backstage Software Template](https://backstage.io/docs/features/software-templates/)** with YAML environment inventories (`dev.yaml`, `pre.yaml`, `pro.yaml`) and declarative Argo CD `ServerSideApply` eliminates every manual UI click across Day-1 bootstrap, Day-2 onboarding, promotion, and Day-3 decommissioning.
+
+### 4-Stage Zero-Click-Ops Platform Lifecycle
+
+| Lifecycle Stage | Control Plane Components | Declarative GitOps Action | Operational Outcome |
+| :--- | :--- | :--- | :--- |
+| **Day 1 — Bootstrap** | **[Helm](https://helm.sh/docs/)** + **[`JCasC`](https://plugins.jenkins.io/configuration-as-code/)** + **[Jenkins K8s Plugin](https://plugins.jenkins.io/kubernetes/)** | Deploys controller, RBAC matrix (`projectMatrix`), pod templates, and Seed Job as code | Zero Jenkins UI clicks; controller state rebuilds deterministically from Git |
+| **Day 2 — Golden Path Onboarding** | **[Backstage Scaffolder](https://backstage.io/docs/features/software-templates/)** + YAML Inventories | Scaffolds clean business repo (zero `Jenkinsfile`) and opens PR adding service to `inventories/dev.yaml` | Approved PR triggers Seed Job (`YamlSlurper` + `readFileFromWorkspace`) in seconds |
+| **Promotion — `dev` to `pro`** | **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** + **[Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** + **[Argo CD Sync Waves](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/)** | CI updates Git manifest digest; Argo CD pulls changes using `ServerSideApply=true` &amp; `PruneLast=true` | Immutable binary promoted end-to-end; CI never holds production cluster-admin keys |
+| **Day 3 — Decommissioning** | Git Inventory PR + Job DSL Garbage Collection | Removing service block from `inventories/*.yaml` invokes `removedJobAction('DELETE')` | Pipeline, build history, and folders purged automatically with zero orphaned jobs |
+
+<center markdown="1">
+
+[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+""",
 }

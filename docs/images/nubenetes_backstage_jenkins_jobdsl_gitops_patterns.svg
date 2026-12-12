@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGitOps" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrGoInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrGoTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrGitOps)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES PLATFORM ENGINEERING &amp; GITOPS CI/CD BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">Eliminating Click-Ops and the 200-Repo PR Bottleneck Across OpenShift, Kubernetes and Argo CD</text>
+
+  <rect x="1220" y="37" width="336" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1388" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.8" font-weight="800" letter-spacing="0.9">ZERO CLICK-OPS · PATTERN A vs B</text>
+
+  <!-- BAND 1: PATTERN A vs PATTERN B SIDE-BY-SIDE ARCHITECTURE (y=140..448) -->
+  <!-- Left Card: Pattern A -->
+  <rect x="36" y="140" width="748" height="308" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <path d="M 36 154 Q 36 140 50 140 L 770 140 Q 784 140 784 154 L 784 178 L 36 178 Z" fill="#B45309"/>
+  <text x="56" y="164" fill="#FFFFFF" font-size="13" font-weight="800">PATTERN A  —  Reactive Multibranch &amp; Org Discovery (Repo Jenkinsfile)</text>
+
+  <!-- Flow row inside Pattern A -->
+  <rect x="52" y="192" width="160" height="66" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <text x="132" y="216" text-anchor="middle" fill="#78350F" font-size="12" font-weight="800">Backstage Portal</text>
+  <text x="132" y="236" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="600">Scaffolds + Jenkinsfile</text>
+
+  <line x1="212" y1="225" x2="238" y2="225" stroke="#B45309" stroke-width="2"/>
+
+  <rect x="240" y="192" width="166" height="66" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <text x="323" y="216" text-anchor="middle" fill="#78350F" font-size="12" font-weight="800">App Git Repo</text>
+  <text x="323" y="236" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="600">App Code + CI Boilerplate</text>
+
+  <line x1="406" y1="225" x2="432" y2="225" stroke="#B45309" stroke-width="2"/>
+
+  <rect x="434" y="192" width="164" height="66" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <text x="516" y="216" text-anchor="middle" fill="#78350F" font-size="12" font-weight="800">Org Folder Scan</text>
+  <text x="516" y="236" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="600">Regex + PR Discovery</text>
+
+  <line x1="598" y1="225" x2="624" y2="225" stroke="#B45309" stroke-width="2"/>
+
+  <rect x="626" y="192" width="142" height="66" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <text x="697" y="216" text-anchor="middle" fill="#78350F" font-size="12" font-weight="800">cpsScm Run</text>
+  <text x="697" y="236" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="600">Per-Branch Pipeline</text>
+
+  <rect x="52" y="272" width="716" height="84" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="70" y="294" fill="#991B1B" font-size="12.2" font-weight="800">Day-2 Enterprise Pitfalls at Scale:</text>
+  <text x="70" y="314" fill="#7F1D1D" font-size="11.4" font-weight="600">• The "200 Repos PR Problem": Adding a security scanner demands 200+ separate repo PRs &amp; merges.</text>
+  <text x="70" y="334" fill="#7F1D1D" font-size="11.4" font-weight="600">• Local Drift &amp; Orphaned Jobs: Forked Jenkinsfiles weaken checks; deleted repos leave stale jobs.</text>
+
+  <rect x="52" y="368" width="716" height="64" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="70" y="392" fill="#78350F" font-size="12" font-weight="800">When Pattern A Fits Best:</text>
+  <text x="70" y="414" fill="#475569" font-size="11.4" font-weight="500">Small autonomous teams with heterogeneous polyglot stacks (Go, Rust, Python, Java) owning custom CI.</text>
+
+  <!-- Right Card: Pattern B -->
+  <rect x="802" y="140" width="762" height="308" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <path d="M 802 154 Q 802 140 816 140 L 1550 140 Q 1564 140 1564 154 L 1564 178 L 802 178 Z" fill="#0F766E"/>
+  <text x="822" y="164" fill="#FFFFFF" font-size="13" font-weight="800">PATTERN B  —  Centralized Seed Job &amp; YAML Inventories (Zero CI Code in App Repos)</text>
+
+  <!-- Flow row inside Pattern B -->
+  <rect x="818" y="192" width="170" height="66" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+  <text x="903" y="216" text-anchor="middle" fill="#064E3B" font-size="12" font-weight="800">Backstage Scaffolder</text>
+  <text x="903" y="236" text-anchor="middle" fill="#065F46" font-size="10.8" font-weight="600">Clean App Repo (No CI)</text>
+
+  <line x1="988" y1="225" x2="1012" y2="225" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGoTeal)"/>
+
+  <rect x="1016" y="192" width="174" height="66" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+  <text x="1103" y="216" text-anchor="middle" fill="#064E3B" font-size="12" font-weight="800">inventories/*.yaml</text>
+  <text x="1103" y="236" text-anchor="middle" fill="#065F46" font-size="10.8" font-weight="600">PR to dev / pre / pro</text>
+
+  <line x1="1190" y1="225" x2="1214" y2="225" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGoTeal)"/>
+
+  <rect x="1218" y="192" width="170" height="66" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+  <text x="1303" y="216" text-anchor="middle" fill="#064E3B" font-size="12" font-weight="800">Seed_Job_Pattern_B</text>
+  <text x="1303" y="236" text-anchor="middle" fill="#065F46" font-size="10.8" font-weight="600">YamlSlurper + Template</text>
+
+  <line x1="1388" y1="225" x2="1412" y2="225" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGoTeal)"/>
+
+  <rect x="1416" y="192" width="132" height="66" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="1.4"/>
+  <text x="1482" y="216" text-anchor="middle" fill="#064E3B" font-size="12" font-weight="800">Direct CPS</text>
+  <text x="1482" y="236" text-anchor="middle" fill="#065F46" font-size="10.8" font-weight="600">&lt;env&gt;/&lt;team&gt;/&lt;app&gt;</text>
+
+  <rect x="818" y="272" width="730" height="84" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="836" y="294" fill="#064E3B" font-size="12.2" font-weight="800">Enterprise Day-2 Superpowers (Near-Zero Governance Overhead):</text>
+  <text x="836" y="314" fill="#065F46" font-size="11.4" font-weight="600">• Single SharedJenkinsfile edit updates 200+ microservices automatically on next Seed Job run.</text>
+  <text x="836" y="334" fill="#065F46" font-size="11.4" font-weight="600">• Removed YAML block triggers removedJobAction('DELETE') for instant zero-touch decommission.</text>
+
+  <rect x="818" y="368" width="730" height="64" rx="8" fill="#D1FAE5" stroke="#34D399"/>
+  <text x="836" y="392" fill="#064E3B" font-size="12" font-weight="800">Pure Application Repo Hygiene:</text>
+  <text x="836" y="414" fill="#065F46" font-size="11.4" font-weight="600">App repos stay 100% pure business code (zero Jenkinsfiles, zero drift, clean env variable binding).</text>
+
+  <!-- BAND 2: SOLVING 4 JSL ANTI-PATTERNS & ZERO-CLICK-OPS LIFECYCLE (y=466..766) -->
+  <!-- Left Card: 4 JSL Anti-Patterns -->
+  <rect x="36" y="466" width="748" height="300" rx="14" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.5"/>
+  <path d="M 36 480 Q 36 466 50 466 L 770 466 Q 784 466 784 480 L 784 504 L 36 504 Z" fill="#4338CA"/>
+  <text x="56" y="490" fill="#FFFFFF" font-size="12.8" font-weight="800">SOLVING 4 JENKINS SHARED LIBRARY (JSL) ANTI-PATTERNS VIA DIRECT CPS</text>
+
+  <rect x="52" y="518" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <text x="70" y="539" fill="#312E81" font-size="12.2" font-weight="800">1. Pipeline Replay Restored</text>
+  <text x="70" y="559" fill="#475569" font-size="11.2" font-weight="500">readFileFromWorkspace + cps &#123; script(...) &#125; keeps Replay 100% editable in UI (vs. locked vars/*.groovy).</text>
+
+  <rect x="52" y="580" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <text x="70" y="601" fill="#312E81" font-size="12.2" font-weight="800">2. Crystal-Clear GUI Transparency</text>
+  <text x="70" y="621" fill="#475569" font-size="11.2" font-weight="500">Full declarative pipeline stages &amp; parameters appear in Jenkins console (vs. opaque standardPipeline() black box).</text>
+
+  <rect x="52" y="642" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <text x="70" y="663" fill="#312E81" font-size="12.2" font-weight="800">3. Safe Multi-Environment Blast-Radius Isolation</text>
+  <text x="70" y="683" fill="#475569" font-size="11.2" font-weight="500">Test template upgrades safely in dev before promoting to pre and pro (vs. global @master breakages).</text>
+
+  <rect x="52" y="704" width="716" height="50" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <text x="70" y="725" fill="#312E81" font-size="12.2" font-weight="800">4. Zero CPS Script-Approval Friction</text>
+  <text x="70" y="743" fill="#475569" font-size="11.2" font-weight="500">Standard declarative syntax runs cleanly inside sandbox(true) without insecure admin whitelisting.</text>
+
+  <!-- Right Card: Day-1 -> Day-2 -> Day-3 Zero-Click-Ops Lifecycle -->
+  <rect x="802" y="466" width="762" height="300" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 802 480 Q 802 466 816 466 L 1550 466 Q 1564 466 1564 480 L 1564 504 L 802 504 Z" fill="#1E293B"/>
+  <text x="822" y="490" fill="#FFFFFF" font-size="12.8" font-weight="800">ZERO-CLICK-OPS LIFECYCLE  —  DAY-1 BOOTSTRAP, PROMOTION &amp; DAY-3 CLEANUP</text>
+
+  <rect x="820" y="518" width="354" height="108" rx="9" fill="#F8FAFC" stroke="#94A3B8"/>
+  <rect x="834" y="530" width="134" height="20" rx="4" fill="#334155"/>
+  <text x="901" y="544" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 1 · JCasC BOOTSTRAP</text>
+  <text x="834" y="570" fill="#0F172A" font-size="12" font-weight="800">Declarative Helm + JCasC Init</text>
+  <text x="834" y="590" fill="#475569" font-size="11" font-weight="500">Helm deploys controller + jcasc-config.yaml,</text>
+  <text x="834" y="608" fill="#475569" font-size="11" font-weight="500">Kubernetes Pod Cloud &amp; initial Seed Job.</text>
+
+  <line x1="1174" y1="572" x2="1192" y2="572" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrGoInd)"/>
+
+  <rect x="1196" y="518" width="350" height="108" rx="9" fill="#EEF2FF" stroke="#6366F1"/>
+  <rect x="1210" y="530" width="162" height="20" rx="4" fill="#4F46E5"/>
+  <text x="1291" y="544" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 2 · BACKSTAGE GOLDEN PATH</text>
+  <text x="1210" y="570" fill="#312E81" font-size="12" font-weight="800">Self-Service Scaffolder PR</text>
+  <text x="1210" y="590" fill="#3730A3" font-size="11" font-weight="500">Form creates pure app repo + appends app</text>
+  <text x="1210" y="608" fill="#3730A3" font-size="11" font-weight="500">metadata to inventories/dev.yaml via PR.</text>
+
+  <rect x="820" y="642" width="354" height="110" rx="9" fill="#ECFDF5" stroke="#10B981"/>
+  <rect x="834" y="654" width="166" height="20" rx="4" fill="#059669"/>
+  <text x="917" y="668" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">PROMOTION · DEV → PRE → PRO</text>
+  <text x="834" y="694" fill="#064E3B" font-size="12" font-weight="800">Immutable Artifact Promotion</text>
+  <text x="834" y="714" fill="#065F46" font-size="11" font-weight="500">Dev/Pre build rootless via Kaniko; Pro pulls</text>
+  <text x="834" y="732" fill="#065F46" font-size="11" font-weight="500">pre-verified image + strict SonarQube Gate.</text>
+
+  <line x1="1174" y1="697" x2="1192" y2="697" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGoTeal)"/>
+
+  <rect x="1196" y="642" width="350" height="110" rx="9" fill="#FFF1F2" stroke="#F43F5E"/>
+  <rect x="1210" y="654" width="162" height="20" rx="4" fill="#BE123C"/>
+  <text x="1291" y="668" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 3 · ZERO-TOUCH CLEANUP</text>
+  <text x="1210" y="694" fill="#881337" font-size="12" font-weight="800">Automated Garbage Collection</text>
+  <text x="1210" y="714" fill="#9F1239" font-size="11" font-weight="500">Delete app block in YAML → Seed Job purges</text>
+  <text x="1210" y="732" fill="#9F1239" font-size="11" font-weight="500">pipeline, history &amp; folders automatically.</text>
+
+  <!-- BAND 3: 6 ENTERPRISE PLATFORM ENGINEERING EXTENSIONS (y=784..1056) -->
+  <rect x="36" y="784" width="1528" height="272" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 798 Q 36 784 50 784 L 1550 784 Q 1564 784 1564 798 L 1564 820 L 36 820 Z" fill="#0F172A"/>
+  <text x="56" y="807" fill="#FFFFFF" font-size="12.6" font-weight="800">6 ENTERPRISE PLATFORM ENGINEERING EXTENSIONS FOR PRODUCTION READINESS</text>
+
+  <!-- Row 1 (y=832..934, h=102, w=490) -->
+  <rect x="52" y="832" width="490" height="102" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+  <rect x="68" y="844" width="212" height="20" rx="4" fill="#059669"/>
+  <text x="174" y="858" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">1. SLSA L3 SUPPLY CHAIN</text>
+  <text x="68" y="885" fill="#0F172A" font-size="12" font-weight="700">Gitleaks + Kaniko + Syft SBOM + Cosign</text>
+  <text x="68" y="906" fill="#475569" font-size="11" font-weight="500">Pre-build secret scan, rootless container builds,</text>
+  <text x="68" y="922" fill="#475569" font-size="11" font-weight="500">CycloneDX SBOM &amp; keyless OIDC in-toto attestations.</text>
+
+  <rect x="555" y="832" width="490" height="102" rx="9" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.4"/>
+  <rect x="571" y="844" width="224" height="20" rx="4" fill="#0284C7"/>
+  <text x="683" y="858" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2. BACKSTAGE TECH INSIGHTS</text>
+  <text x="571" y="885" fill="#0F172A" font-size="12" font-weight="700">Live Catalog Links &amp; Readiness Scorecards</text>
+  <text x="571" y="906" fill="#475569" font-size="11" font-weight="500">Auto-links jenkins.io/job-full-name + SonarQube</text>
+  <text x="571" y="922" fill="#475569" font-size="11" font-weight="500">and tracks ≥80% coverage, SBOM &amp; Cosign gates.</text>
+
+  <rect x="1058" y="832" width="490" height="102" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
+  <rect x="1074" y="844" width="212" height="20" rx="4" fill="#4F46E5"/>
+  <text x="1180" y="858" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">3. CI-FOR-CI GUARDRAILS</text>
+  <text x="1074" y="885" fill="#0F172A" font-size="12" font-weight="700">Schema Lint &amp; Job DSL Dry-Run Simulation</text>
+  <text x="1074" y="906" fill="#475569" font-size="11" font-weight="500">Every control-repo PR runs yamllint, JCasC checks</text>
+  <text x="1074" y="922" fill="#475569" font-size="11" font-weight="500">&amp; simulate-seed.sh before touching controller state.</text>
+
+  <!-- Row 2 (y=944..1044, h=100, w=490) -->
+  <rect x="52" y="944" width="490" height="100" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
+  <rect x="68" y="956" width="212" height="20" rx="4" fill="#6D28D9"/>
+  <text x="174" y="970" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">4. ZERO-TRUST MATRIX RBAC</text>
+  <text x="68" y="997" fill="#0F172A" font-size="12" font-weight="700">JCasC projectMatrix Folder Isolation</text>
+  <text x="68" y="1018" fill="#475569" font-size="11" font-weight="500">Scopes Job/Read, Build &amp; Replay to group:team-&lt;name&gt;,</text>
+  <text x="68" y="1034" fill="#475569" font-size="11" font-weight="500">blocking cross-team triggers while keeping SRE governance.</text>
+
+  <rect x="555" y="944" width="490" height="100" rx="9" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.4"/>
+  <rect x="571" y="956" width="224" height="20" rx="4" fill="#C2410C"/>
+  <text x="683" y="970" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">5. OPENTELEMETRY + GRAFANA</text>
+  <text x="571" y="997" fill="#0F172A" font-size="12" font-weight="700">End-to-End CI Pipeline &amp; Agent Traces</text>
+  <text x="571" y="1018" fill="#475569" font-size="11" font-weight="500">Jenkins OTel plugin exports stage traces + queue wait;</text>
+  <text x="571" y="1034" fill="#475569" font-size="11" font-weight="500">Grafana tracks Seed duration &amp; p95 pod startup latency.</text>
+
+  <rect x="1058" y="944" width="490" height="100" rx="9" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/>
+  <rect x="1074" y="956" width="224" height="20" rx="4" fill="#0F766E"/>
+  <text x="1186" y="970" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">6. HYBRID ARGO CD GITOPS BRIDGE</text>
+  <text x="1074" y="997" fill="#0F172A" font-size="12" font-weight="700">ServerSideApply, PruneLast &amp; Sync Waves</text>
+  <text x="1074" y="1018" fill="#475569" font-size="11" font-weight="500">CI updates Git manifests; Argo CD syncs via pull-model</text>
+  <text x="1074" y="1034" fill="#475569" font-size="11" font-weight="500">with zero cluster-admin keys held by Jenkins.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/jenkins/ · nubenetes.com/gitops/  |  Harmonizing Backstage, Jenkins Job DSL, JCasC &amp; Argo CD Without Click-Ops</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Nubenetes Platform Engineering Architecture</text>
+</svg>
