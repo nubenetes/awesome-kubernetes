@@ -29,6 +29,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes](images/nubenetes_kubernetes_pod_lifecycle.svg)](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/)
+
+</center>
+
+> **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/) · [Full Pod Lifecycle](/kubernetes/)):** Pinpoints where real-world Pod failures occur across the 7 lifecycle stages — `Pending` (Scheduler), `ContainerCreating` (CNI/Volumes), `ImagePullBackOff` (Registry/CRI), `CrashLoopBackOff` (Runtime/Probes), and `Terminating` (SIGTERM/Finalizers).
+
 - [==learnk8s.io: A visual guide on troubleshooting Kubernetes deployments== 🌟](https://learnkube.com/troubleshooting-deployments)
 - [medium: 5 tips for troubleshooting apps on Kubernetes](https://medium.com/@alexellisuk/5-tips-for-troubleshooting-apps-on-kubernetes-835b6b539c24)
 - [managedkube.com: Troubleshooting a Kubernetes ingress](https://managedkube.com/kubernetes/trace/ingress/service/port/not/matching/pod/k8sbot/2019/02/13/trace-ingress.html)

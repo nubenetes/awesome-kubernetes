@@ -1847,4 +1847,62 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 *Cross-Linked Hubs: **Reference Repos [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
 """,
+    "kubernetes.md": """## Architectural Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)
+
+!!! info "From `kubectl apply` and `kube-scheduler` to CRI Pod Sandbox, Official Pod Phases and Graceful Cleanup"
+    Deploying a Pod via `kubectl apply -f pod.yaml` triggers a coordinated pipeline across **[Kubernetes Control Plane Components](https://kubernetes.io/docs/concepts/overview/components/)**: validation and storage in **[`etcd`](https://etcd.io/docs/)**, node scoring in **[`kube-scheduler`](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)**, sandbox networking and runtime setup via **[`CRI`](https://kubernetes.io/docs/concepts/architecture/cri/)** and **[`CNI`](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** under `kubelet`, runtime execution across the 5 **[Pod Lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)** phases, and graceful **[Pod Termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)** (`SIGTERM` or Kubernetes 1.38 `stopSignal` → `SIGKILL` + volume and network cleanup).
+
+### 1. Seven-Stage End-to-End Pod Flow
+
+| Stage | Plane &amp; Actor | Key Actions Behind the Scenes | Primary Diagnostic Signals |
+| :---: | :--- | :--- | :--- |
+| **1** | **Pod Manifest → `kube-apiserver` → [`etcd`](https://etcd.io/docs/)** | Authenticates/authorizes YAML, executes admission webhooks, validates schema, persists desired state (`nodeName: ""`) | Admission webhook reject, RBAC `403`, schema validation error |
+| **2** | **`kube-apiserver` → [`kube-scheduler`](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)** | Evaluates unbound Pods against CPU/memory requests, **[node selectors &amp; affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)**, **[taints &amp; tolerations](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)**, and topology spread constraints | Pod stays **`Pending`** (`FailedScheduling` event) |
+| **3** | **Scheduler → `kubelet`** | Scheduler binds `spec.nodeName`; the node's `kubelet` watches the API Server and assumes full Pod ownership | Node `NotReady`, kubelet PLEG stall |
+| **4** | **`kubelet` → Pod Sandbox ([`CRI`](https://kubernetes.io/docs/concepts/architecture/cri/) &amp; [`CNI`](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/))** | Creates Pause sandbox container, configures Linux network namespace (`netns`), attaches **[CNI](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** &amp; Pod IP, and mounts **[Volumes](https://kubernetes.io/docs/concepts/storage/volumes/)** (`ConfigMap`, `Secret`, `PVC`) | Stuck in **`ContainerCreating`** (`FailedCreatePodSandBox`, `FailedMount`) |
+| **5** | **Container Runtime → Image Pull &amp; Start** | Runtime pulls image layers (if uncached), runs **[`initContainers`](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)**, starts app containers, and begins **[startup/readiness/liveness probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)** | **`ImagePullBackOff`**, **`ErrImagePull`**, **`Init:CrashLoopBackOff`** |
+| **6** | **Execution &amp; Lifecycle Monitoring** | `kubelet` reconciles container restart policies and continuously updates `status.phase` and container states via API Server | **`CrashLoopBackOff`**, `OOMKilled` (`137`), Liveness probe restarts |
+| **7** | **[Graceful Termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination) &amp; Cleanup** | Removes Pod IP from Services in parallel, triggers `preStop` hook, sends **`SIGTERM`** (or custom **`stopSignal`**), waits `terminationGracePeriodSeconds` before `SIGKILL`, removes containers, unmounts volumes, and tears down CNI `veth` &amp; IP | Stuck in **`Terminating`** (ignored `SIGTERM`, long grace period, or pending finalizer) |
+
+### 2. Official Pod Lifecycle Phases (`status.phase`) and SRE Failure Mapping
+
+| [Pod Phase](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-phase) | Official Kubernetes Meaning | Common DevOps &amp; SRE Failure State (`kubectl`) | Root Lifecycle Stage &amp; First Inspection Command |
+| :--- | :--- | :--- | :--- |
+| **`Pending`** | Accepted by cluster, not yet runnable on a node (scheduling, volume attach, or image pull) | **`Pending`** / **`ContainerCreating`** / **`ImagePullBackOff`** | Stages 2, 4, or 5 → `kubectl describe pod &lt;pod&gt;` (`Events` table) |
+| **`Running`** | Bound to a node; all containers created and at least one container is running or restarting | **`CrashLoopBackOff`** / `0/1 Ready` | Stages 5–6 → `kubectl logs &lt;pod&gt; --previous` (or `kubectl debug`) |
+| **`Succeeded`** | All containers terminated with exit code `0` and will not restart | Normal `Job` / `CronJob` completion | Stage 6 → `kubectl get pod &lt;pod&gt; -o jsonpath='{.status.containerStatuses}'` |
+| **`Failed`** | All containers terminated, with at least one exiting non-zero or terminated by system | `Error` / `OOMKilled` (`Exit Code 137`) | Stage 6 → Verify resource `limits.memory`, app exit code &amp; probe timing |
+| **`Unknown`** | Control plane cannot obtain Pod state (usually lost communication with node `kubelet`) | `NodeLost` / **`Terminating`** (`Unknown`) | Stages 3 or 7 → `kubectl get node &lt;node&gt; -o wide` &amp; check `finalizers` |
+
+<center markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes showing Stages 1 to 7 from kubectl apply to Graceful Termination and Troubleshooting Diagnostics](/images/nubenetes_kubernetes_pod_lifecycle.svg)](/images/nubenetes_kubernetes_pod_lifecycle.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Kubernetes 1.38 Container Stop Signals (KEP-4960)](kubernetes-releases.md) · [Docker and Kubernetes Packaging vs. Orchestration](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration) · [Kubernetes Networking and Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
+    "kubernetes-troubleshooting.md": """## Architectural Blueprint: Mapping Pod Failures Across the Kubernetes Pod Lifecycle
+
+!!! info "Diagnose Real-World Kubernetes Incidents Faster by Pinpointing the Failing Pod Lifecycle Stage"
+    Every Pod status stall corresponds to a specific handoff inside the 7-stage **[Kubernetes Pod Lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)**: scheduler constraints (`Pending`), CNI/volume sandbox setup (`ContainerCreating`), container registry fetch (`ImagePullBackOff`), runtime/probe failures (`CrashLoopBackOff`), or teardown/finalizer blocks (`Terminating`). Use **[`kubectl debug`](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/)** and lifecycle-mapped checks below to jump straight to root cause.
+
+### Five-State Pod Failure Triage Matrix
+
+| Stuck Pod State | Lifecycle Stage | Typical Production Root Causes | Immediate `kubectl` Verification Commands |
+| :--- | :--- | :--- | :--- |
+| **Stuck in `Pending`** | Stage 2 (**[Scheduler](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)**) | Insufficient cluster CPU/memory, unmatched `nodeSelector` / **[Affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)**, missing **[Toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)**, or unbound PVC | `kubectl describe pod &lt;pod&gt;` (`FailedScheduling` event) · `kubectl describe nodes` |
+| **`ImagePullBackOff`** | Stage 5 (**[CRI Runtime](https://kubernetes.io/docs/concepts/architecture/cri/)**) | Non-existent image tag/digest, missing or expired `imagePullSecrets`, private registry firewall or rate-limit | `kubectl describe pod &lt;pod&gt;` (`ErrImagePull` message) · verify `spec.imagePullSecrets` |
+| **`ContainerCreating`** | Stage 4 (**Pod Sandbox**) | **[CNI IPAM exhaustion](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** or broken CNI agent, **[CSI Volume](https://kubernetes.io/docs/concepts/storage/volumes/)** `Multi-Attach` / `FailedMount`, blocked `Secret` | `kubectl describe pod &lt;pod&gt;` (`FailedCreatePodSandBox` / `FailedMount`) |
+| **`CrashLoopBackOff`** | Stages 5–6 (**App &amp; [Probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)**) | Missing env/ConfigMap, startup exception, OOM (`137`), failed `initContainer`, or overly aggressive `livenessProbe` | `kubectl logs &lt;pod&gt; --previous` · `kubectl debug -it &lt;pod&gt; --image=busybox` |
+| **Stuck in `Terminating`** | Stage 7 (**[Termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)**) | PID 1 ignores `SIGTERM`, long `terminationGracePeriodSeconds`, hung `preStop` hook, dead node `kubelet`, or finalizer | `kubectl get pod &lt;pod&gt; -o yaml` (`metadata.finalizers`, node state) |
+
+<center markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes mapping Pending, ImagePullBackOff, ContainerCreating, CrashLoopBackOff and Terminating to exact lifecycle stages](/images/nubenetes_kubernetes_pod_lifecycle.svg)](/images/nubenetes_kubernetes_pod_lifecycle.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Complete 7-Stage Pod Lifecycle Blueprint](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes 1.38 Container Stop Signals (KEP-4960)](kubernetes-releases.md) · [Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
 }
