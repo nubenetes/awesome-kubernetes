@@ -16,6 +16,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)
+
+</center>
+
+> **Kubernetes Autoscaling Comparison (`HPA` vs. `VPA` vs. `Cluster Autoscaler`)**: **[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** adds more Pods (`ceil(2 × 90 ÷ 60) = 3`) for spiky stateless traffic; **[VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler)** right-sizes Pod CPU/memory requests (`Recommender` → `Updater` → `Admission Controller`); **[Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler)** (or **[Karpenter](https://karpenter.sh/docs/)**) launches more nodes for `Pending` Pods and reclaims ~10m-idle nodes. **Pair HPA + CA** for traffic spikes, and **never run HPA and VPA on the same CPU or memory metric**.
+
 - [levelup.gitconnected.com: Effects of Docker Image Size on AutoScaling w.r.t Single and Multi-Node Kube Cluster](https://levelup.gitconnected.com/effects-of-docker-image-size-on-autoscaling-w-r-t-single-and-multi-node-kube-cluster-29c4f689cd99?gi=295bc518319a)
 - [infracloud.io: 3 Autoscaling Projects to Optimise Kubernetes Costs](https://www.infracloud.io/blogs/3-autoscaling-projects-optimising-kubernetes-costs) Three autoscaling use cases:
     - Autoscaling Event-driven workloads
