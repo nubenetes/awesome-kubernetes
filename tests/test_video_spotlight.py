@@ -200,10 +200,10 @@ class TestVideoSpotlight(unittest.TestCase):
             self.assertIn(spec["id"], index_md, f"Pinned video {spec['id']} missing from v2-docs/index.md")
             self.assertIn(spec["spotlight_label"], index_md)
 
-        # Section order: Trending Now -> Featured and Recent Videos -> The DevOps Big Picture
+        # Section order: Trending Now -> Featured and Recent Videos -> Foundations Track / DevOps Big Picture
         trending_pos = index_md.index("## Trending Now")
         videos_pos = index_md.index("## Featured and Recent Videos")
-        devops_pos = index_md.index("## The DevOps Big Picture: From ls to kubectl")
+        devops_pos = index_md.index("### The DevOps Big Picture: From ls to kubectl")
         self.assertLess(trending_pos, videos_pos)
         self.assertLess(videos_pos, devops_pos)
 

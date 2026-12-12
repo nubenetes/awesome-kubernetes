@@ -1278,7 +1278,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-## The DevOps Big Picture: From ls to kubectl
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 29 Blueprints Folded)"
+    Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`4`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`4`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+
+## Foundations, Kubernetes and Multi-Cloud Security
+
+### The DevOps Big Picture: From ls to kubectl
 
 !!! info "Provider-Agnostic Cloud-Native Stack"
     Every DevOps journey starts with `ls` — and before you know it, you are debugging pod events with `kubectl` at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production **every layer builds on the one before it**.
@@ -1313,7 +1319,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)
+### Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)
 
 !!! info "Not Docker vs. Kubernetes — It Is Docker + Kubernetes Across the Delivery Lifecycle"
     **[Docker](https://docs.docker.com/)** (*the shipping container*) packages application code and dependencies into deterministic **[OCI images](https://opencontainers.org/)** on a single host (`dockerd` → [containerd](https://containerd.io/docs/) → [runc](https://github.com/opencontainers/runc)), whereas **[Kubernetes](https://kubernetes.io/docs/concepts/overview/components/)** (*the cargo ship and port authority*) pulls those images through the **[CRI](https://kubernetes.io/docs/concepts/architecture/cri/)** ([containerd](https://containerd.io/docs/) / [CRI-O](https://cri-o.io/)) to deliver **auto-scaling** ([HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) / [KEDA](https://keda.sh/docs/latest/)), **self-healing**, **[Gateway API](https://gateway-api.sigs.k8s.io/)** load balancing, and zero-downtime updates. Expand below or read the full comparison in [Docker and Containers](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration).
@@ -1351,7 +1357,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)
+### Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)
 
 !!! info "7 Behind-the-Scenes Stages From `kubectl apply` to Graceful Cleanup and Real-World SRE Triage"
     Trace every step of a **[Kubernetes Pod](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)**: YAML validation via `kube-apiserver` and **[`etcd`](https://etcd.io/docs/)**, constraint scoring in **[`kube-scheduler`](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)**, **[CRI](https://kubernetes.io/docs/concepts/architecture/cri/)** / **[CNI](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** Pod sandbox &amp; volume setup under `kubelet`, container image pull and **[probe-checked](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)** execution across the 5 **[Pod Phases](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-phase)** (`Pending`, `Running`, `Succeeded`, `Failed`, `Unknown`), and graceful **[termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)** (`SIGTERM` / KEP-4960 custom `stopSignal` → `SIGKILL` &amp; cleanup). Expand below or explore the full diagnostic matrices in **[Kubernetes](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** and **[Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle)**.
@@ -1391,7 +1397,57 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes
+### Kubernetes 1.38 (KEP-4960): Container Stop Signals
+
+!!! info "Manifest-Level Graceful Shutdown Without Rebuilding Container Images"
+    Many workloads such as NGINX treat `SIGTERM` as a fast shutdown and expect `SIGQUIT` to drain in-flight requests cleanly. **KEP-4960 (Container Stop Signals)**—alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**—lets you set `lifecycle.stopSignal` directly in Pod and Deployment manifests instead of rebuilding container images.
+    Read the full unfolded guide in [Kubernetes Releases](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) or browse the [Kubernetes Hub](kubernetes.md).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🛑 Expand Kubernetes 1.38 (KEP-4960) Container Stop Signals Diagram and Breakdown</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+#### Why SIGTERM Breaks Zero-Downtime Rollouts
+
+- **Abrupt termination during routine cluster events**: Rolling deployments, node drains, autoscaling scale-downs, and spot instance reclamations all send a shutdown signal to containers—historically defaulting to `SIGTERM`.
+- **Workload mismatch (NGINX classic case)**: NGINX treats `SIGTERM` as a fast shutdown trigger instead of a graceful drain, requiring `SIGQUIT` to finish active in-flight requests cleanly; sending `SIGTERM` drops live requests and produces intermittent release errors.
+- **Dockerfile `STOPSIGNAL` limits**: Baking `STOPSIGNAL` into an image fails when consuming vendor images, unmodified public base images, or sharing one image across environments that need different shutdown behavior.
+
+#### How KEP-4960 Works in Kubernetes 1.38
+
+- **Beta graduation (`sig-node`)**: Introduced as alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**, KEP-4960 adds `containers[].lifecycle.stopSignal` to the Pod specification so platform teams control shutdown behavior declaratively in YAML.
+- **Signal precedence order**: **`1.` Pod manifest `lifecycle.stopSignal`** overrides **`2.` container image `STOPSIGNAL`**, which overrides **`3.` runtime default `SIGTERM`**.
+- **CRI propagation and observability**: The `kubelet` passes the resolved signal over the Container Runtime Interface (CRI) to `containerd` or `CRI-O` ([Container Managers](container-managers.md)), and the active signal in use is reported back in `status.containerStatuses[].stopSignal` ([Kubernetes Troubleshooting](kubernetes-troubleshooting.md)).
+
+#### Prerequisites Before Enabling in Production
+
+- **Set `spec.os.name` explicitly**: Required because the Kubernetes API server validates `stopSignal` against the target OS—`linux` supports standard POSIX signals (`SIGTERM`, `SIGINT`, `SIGQUIT`, etc.), whereas `windows` accepts only `SIGTERM` and `SIGKILL`.
+- **Verify container runtime CRI support**: Check your `containerd` or `CRI-O` version before rollout; older runtimes ignore the new CRI field and fall back to image/default behavior.
+- **Align grace periods ([Kubernetes](kubernetes.md) · [DevOps](devops.md))**: Pair `stopSignal` with an adequate `terminationGracePeriodSeconds` so in-flight connections drain cleanly before `SIGKILL` is sent.
+
+👉 [**Open the full unfolded guide in Kubernetes Releases →**](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals)
+
+</details>
+
+  </div>
+</div>
+
+### Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes
 
 !!! info "When to Switch from 1–2 VMs + Docker/Podman to Serverless Containers or AKS / EKS / GKE / OpenShift"
     Running `Nginx + App + AI Engine + Kafka + DB` on 1–2 VMs via **[Docker Compose](https://docs.docker.com/compose/) / [Podman](https://podman.io/docs)** and **[Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/)** minimizes early cost (`~€40–€250/mo`), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax (`~€450+/mo`). Know the exact **FinOps crossover**, **volumetry triggers**, when to use **Serverless Containers** ([ACA](https://learn.microsoft.com/en-us/azure/container-apps/overview) / [Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run) / [Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)), and how to decouple state first before migrating to **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)**, **[EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)**, **[GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview)**, **[OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)**, or **[K3s](https://docs.k3s.io/)**. Expand below, read the full playbook in [Managed Kubernetes in Public Cloud](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes), or watch the [28-Part Video Masterclass (YouTube Playlist)](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) and [26-Min Deep Dive Podcast](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA).
@@ -1444,7 +1500,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint
+### Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint
 
 !!! info "Architecting Shared Kubernetes Platforms on Azure — Kubernetes as an Internal Platform Product"
     Deploying a single cluster is easy — enabling dozens of product teams to ship independently on **[Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** requires a shared **Platform Engineering** model unifying a **[Backstage](https://backstage.io/docs/overview/what-is-backstage/) / Golden Paths IDP**, **multi-tenant AKS** (`Namespace`, `ResourceQuota`, `NetworkPolicy`, dedicated pools), **[Flux](https://fluxcd.io/flux/) / [Argo CD](https://argo-cd.readthedocs.io/en/stable/) GitOps**, **[Microsoft Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** + **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)** + **[Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)**, and **[NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision) / [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about) / [OpenCost](https://www.opencost.io/docs/) FinOps**. Expand below or read the complete 5-pillar reference and multi-cloud matrix in [Microsoft Azure](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks).
@@ -1482,7 +1538,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Kubernetes Security in 9 Layers: Defense-in-Depth Architecture
+### Kubernetes Security in 9 Layers: Defense-in-Depth Architecture
 
 !!! info "Kubernetes Security Is Not One Tool — Layer Preventive, Detective and Remediation Controls"
     Operating production **[Kubernetes](https://kubernetes.io/docs/home/)** proves no single control is enough. Chain **9 defense-in-depth layers**: **[Trivy](https://trivy.dev/docs/latest/)** scanning in **[Harbor](https://goharbor.io/docs/)**, **[Sigstore Cosign](https://docs.sigstore.dev/)** immutable digest signing, **[Kyverno](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** / **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** admission, least-privilege **[RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)**, `default-deny` **[Cilium](https://docs.cilium.io/en/stable/security/policy/)** policies, **[Istio `STRICT` mTLS](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/)**, dynamic **[Vault](https://developer.hashicorp.com/vault/docs/auth/kubernetes)** / **[ESO](https://external-secrets.io/latest/)** credentials, **[Falco](https://falco.org/docs/)** / **[Tetragon](https://tetragon.io/docs/)** eBPF syscall detection, and **[`kube-bench`](https://github.com/aquasecurity/kube-bench)** + **[Ansible](https://docs.ansible.com/)** CIS hardening. Expand below or read the full baseline and phased roadmap in [Kubernetes Security](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
@@ -1522,7 +1578,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP
+### Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP
 
 !!! info "Your Database Should Not Know the Internet Exists — Side-by-Side Hardening Across AWS, Azure and GCP"
     Across every public cloud, 3-tier defense-in-depth isolates your public entrypoint, keeps application compute off the internet, and seals the database behind private backbone endpoints — yet **how** each cloud implements tier trust boundaries differs materially (`AWS SG-to-SG chains` vs. `Azure NSGs + ASGs + Private Link + NAT Gateway` vs. `GCP Global Edge LB + Service Account Firewalls + Proxy-Only Subnet + VPC Service Controls`). Expand below to inspect all three companion architecture diagrams and their cloud-native differences, or explore the complete checklists in [AWS Cloud](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist), [Microsoft Azure](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist), and [Google Cloud Platform](GoogleCloudPlatform.md#architectural-blueprint-gcp-3-tier-architecture-security-checklist).
@@ -1576,7 +1632,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API
+### Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API
 
 !!! info "Sidecarless Data Planes, Unified North-South/East-West FQDNs and Portable Gateway API Routing"
     Enterprise Kubernetes networking is moving decisively beyond legacy `Route` / `Ingress` limitations and per-pod Envoy sidecars (`50–250 MB` RAM/pod). Explore all three architectural pillars across **[Red Hat OpenShift 4.20](https://www.redhat.com/en/technologies/cloud-computing/openshift)** (**[OVN-Kubernetes](https://ovn-kubernetes.io/)** + **[Gateway API v1](https://gateway-api.sigs.k8s.io/)** + **[Istio Ambient Mesh](https://istio.io/latest/docs/ambient/overview/)**), **Unified FQDN** (`Cilium eBPF` · `Istio Ambient` · `Traefik v3` · `Envoy Gateway` · `Linkerd` · `Kong/Kuma`), and **Traefik CRDs vs. Gateway API** with mesh-less East-West mTLS and feature-flag security across **[OpenShift](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh)**, **[Service Mesh](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown)**, and **[Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud)** (**Repos:** [`openshift-4-20-installation-day0-day2`](https://github.com/nubenetes/openshift-4-20-installation-day0-day2), [`cloudnative-ingress-mesh-lab`](https://github.com/nubenetes/cloudnative-ingress-mesh-lab), [`traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws)).
@@ -1629,7 +1685,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## The AI Engineering Big Picture: From Prompts to MCP Agents
+## AI Engineering, Agentic Architectures and RAG
+
+### The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"
     Every AI Engineering journey starts with a single `prompt` — and before you know it, you are operating stateful `MCP` and `A2A` agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, **Ring 4 (`AI Platform Layer`) is a 4-mode continuum, not an all-or-nothing Kubernetes choice**: teams can run **100% Serverless/Edge** or **Managed Cloud AI with zero Kubernetes**, attach **optional Kubernetes compute targets** to managed platforms (`Foundry + AKS`, `Bedrock/SageMaker + EKS`, `Vertex AI + GKE`, `watsonx + OpenShift`, `Snowflake SPCS`), or run **100% self-hosted sovereign Kubernetes** converging directly onto [The DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl) (`Platform Layer` and `Day 2 Operations`).
@@ -1697,7 +1755,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)
+### AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)
 
 !!! info "Interactive Source: Mapa de la IA (#orq) — Expanded Vendor-Neutral &amp; Cloud Native on Nubenetes"
     Built upon the 48-concept, 8-region hexagonal continent in **[Mapa de la IA (`claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**, this AI-agnostic atlas covers **Foundations (`6`)**, **Models (`6`)**, **Interaction (`5`)**, **Knowledge and RAG (`5`)**, **Agents (`9`)**, **Evaluation (`4`)**, **Security and Ethics (`6`)**, and **Production (`7`)**, pairing **[Claude](https://docs.anthropic.com/en/docs/welcome)** and **[Azure](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** primitives with portable equivalents across **[OpenAI](https://platform.openai.com/docs/overview)**, **[Gemini](https://ai.google.dev/gemini-api/docs)**, **[Mistral](https://docs.mistral.ai/)**, **Open Weights ([vLLM](https://docs.vllm.ai/en/latest/))**, **AWS**, **GCP**, and **[Kubernetes](https://kubernetes.io/docs/home/)**. Launch the **[Interactive 48-Concept Atlas in Artificial Intelligence](ai.md#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production)**, expand the static poster below, or watch the [27-Part YouTube Masterclass](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw) and [26-Min Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA).
@@ -1750,17 +1808,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Production Agentic AI System Design (The 9-Layer Blueprint)
+### Production Agentic AI System Design (The 9-Layer Blueprint)
 
 !!! info "Beyond the LLM: 9 Architectural Layers for Enterprise Agentic AI"
     A demo agent only needs an LLM and a few tools — a production agentic system is a **9-layer distributed system** spanning an **AI Gateway**, durable multi-agent **Orchestration**, tiered **Models**, standardized **MCP Tools** with human approval, hybrid **RAG/GraphRAG Memory**, an **Async Kubernetes Backbone**, a cross-cutting **Trust Layer**, and **Eval-Gated CI/CD**. Read the full reference breakdown and comparison matrix in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design).
 
 <div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-visual" markdown="1">
-
-[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-  </div>
   <div class="devops-stack-toolbar" markdown="1">
 
 <span class="devops-stack-badge">9 Layers · AI Gateway · Multi-Agent · MCP · Async K8s · Trust Layer · Eval CI/CD</span>
@@ -1770,12 +1823,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
   <div class="devops-stack-guide" markdown="1">
 
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧠 Expand 9-Layer Production Agentic AI System Design Diagram and Breakdown</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
 !!! tip "Why Kubernetes Matters Here — And Why This Is the Natural Evolution of DevOps and SRE"
     - **Kubernetes as the Structural Backbone (Layers 2, 4, 5, 7, 8 and 9)**: While the LLM itself may live behind a managed API or self-hosted GPU pool ([vLLM](https://docs.vllm.ai/en/latest/)), **Kubernetes** (AKS, EKS, GKE, or OpenShift) is the control plane that keeps the other 8 layers production-grade: running resilient event-driven agent workers ([Kafka](https://kafka.apache.org/documentation/), [Temporal](https://docs.temporal.io/), [KEDA](https://keda.sh/docs/latest/)), sandboxing [MCP](https://modelcontextprotocol.io/introduction) tool servers with NetworkPolicies and per-agent OIDC identities, hosting AI Gateways, and executing progressive canary rollouts with [Helm](https://helm.sh/docs/) and [Argo CD](https://argo-cd.readthedocs.io/en/stable/).
     - **The Natural Evolution of DevOps and SRE Profiles**: Classic DevOps and SRE mastered deterministic systems—GitOps, autoscaling, observability, zero-trust networking, SLOs, and automated rollbacks. Production Agentic AI layers **non-deterministic reasoning** onto those exact same foundations: prompts and agent graphs become versioned code, CI tests expand into automated **Eval Gates** ([Ragas](https://docs.ragas.io/en/stable/)), golden signals expand to **quality, latency, guardrail, and token-cost SLOs** ([OpenTelemetry](https://opentelemetry.io/docs/), [Langfuse](https://langfuse.com/docs)), and DevOps/SRE engineers naturally evolve into **AI Platform and Agentic Reliability Engineers**.
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">📋 9-Layer Production Agentic Breakdown by Category (Click to expand with verified official docs)</summary>
 
 1. **Entry, Traffic Control and Multi-Agent Coordination (Layers 1–3)**
     - **Layer 1 — Channels**: User and system entry points across Web, Mobile, Microsoft Teams, Slack, and REST/Streaming APIs.
@@ -1797,7 +1856,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum
+### Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum
 
 !!! info "Complementing the 9-Layer Stack: End-to-End Request Lifecycle and Right-Sized Autonomy"
     While **[FastAPI](https://fastapi.tiangolo.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/)** is a clean baseline for agent orchestration, production enterprise deployments harden every hop with **Zero-Trust dual identity** (OAuth2 OBO + [SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)), [Envoy AI Gateway](https://aigateway.envoyproxy.io/) / [Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/), [NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), [gVisor](https://gvisor.dev/docs/)-sandboxed [MCP](https://modelcontextprotocol.io/introduction) &amp; [A2A](https://a2a-protocol.org/latest/) tools, [Temporal](https://docs.temporal.io/) async HITL approvals, FinOps token circuit breakers, and explicit **Tier 1 → Tier 3 Autonomy Sizing**. Expand below or read the full upgrade guide in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum).
@@ -1835,7 +1894,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
+### Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
 
 !!! info "From Laptop Prototype to Production: Use → Run → Improve (Foundry Agent Service &amp; Customer-Managed AKS)"
     Taking a **[LangGraph](https://langchain-ai.github.io/langgraph/)** shopping assistant into real enterprise scenarios means wrapping the graph in **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** managed hosting (`Lab 01`), **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** + **[Foundry Evaluations](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk)** (`Lab 02`), **[Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** on **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** + Inventory **API &amp; [MCP](https://modelcontextprotocol.io/introduction) Toolbox** (`Lab 03`), **Foundry Memory** (`Lab 04`), **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis)** RBAC (`Lab 05`), and streaming **Web Chat** latency optimization (`Lab 06`). In addition, as of the **December 7, 2026 Public Preview**, hosted AI agents can run on customer-managed **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** clusters governed through **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)**, **[Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)**, **[AKS Network Policies](https://learn.microsoft.com/en-us/azure/aks/use-network-policies)**, **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, and mandatory **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)**. Expand below or explore both companion blueprints and the Kubernetes/OSS portability matrix in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service).
@@ -1884,7 +1943,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack)
+### Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack)
 
 !!! info "The Model Was the Easy Part — Mapping All 8 Enterprise Agent Layers to Gemini Enterprise Agent Platform (Dec 2026)"
     Picking a model and shipping a pilot demo is the easy part; surviving real enterprise users requires all **8 production layers** from the **Business Goal**: **Brain** (`Gemini 4 Carbon / Argon / Neon`, `Gemini 4 Hydrogen &amp; 3.8 Flash`, `Model Garden 200+`), **Planning** (`ReAct`, `Plan-and-Execute`, `Reflection`), **Build** (`ADK 2.0`, `Agent Studio`, `LangGraph`), **Tools &amp; Protocols** (`MCP`, `A2A`, `Function Calling`, `Apigee`), **Memory** (`Sessions`, `Memory Bank`, `AlloyDB`), **Knowledge / RAG** (`RAG Engine`, `Agent Search`, `Vector Search`, `BigQuery`), **Evals, Guardrails &amp; Observability** (`Model Armor`, `Agent Gateway`, `Agent Identity`, `Platform Evals`, `Cloud Trace`), and **Deployment** (`Agent Runtime`, `Cloud Run`, `GKE`, `Agent Registry`). Expand below or read the complete cross-cloud breakdown in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud).
@@ -1924,7 +1983,622 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
+### Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)
+
+!!! info "Enforce Access Control at Retrieval Time — Not in the Prompt"
+    Enterprise RAG cannot rely on an all-seeing service account ([OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)). **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** with **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis) ([OAuth 2.0 OBO](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow)) token before the LLM ever sees the context. Expand the blueprint below or explore the full guide in [AI RAG and OKF](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand Permission-Aware Enterprise RAG Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Offline Data and Permission Ingestion**
+    - Index enterprise corpora alongside ACL and RBAC metadata via [Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview) into [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search).
+    - **Granularity nuance**: [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control) supports file/directory ACLs + container RBAC; [Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access) enforces container-level RBAC scopes; [SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online) applies source-specific ACLs.
+2. **Online Query-Time Security Trimming &amp; OSS Portability**
+    - User authenticates with [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis); the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) calls Foundry IQ with a delegated [OAuth 2.0 OBO](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token (OSS Kubernetes equivalent: **[OpenFGA](https://openfga.dev/docs/fga)** / **[OPA](https://www.openpolicyagent.org/docs/latest/)** + **[Qdrant](https://qdrant.tech/documentation/)** payload filters).
+    - Unauthorized chunks (e.g., HR salary documents for an Engineering user) are excluded before LLM prompt assembly, aligning RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) and [OWASP LLM security](https://genai.owasp.org/llm-top-10/).
+
+👉 [**Explore the full Permission-Aware RAG blueprint and source matrix in AI RAG and OKF →**](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq)
+
+</details>
+
+  </div>
+</div>
+
+### Agentic MLOps Blueprint: Kubeflow MCP Server v0.2
+
+!!! info "One Conversational MCP Control Plane Across Kubernetes MLOps (59 Tools)"
+    **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) unifies [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and [Agent Skills](https://agentskills.io/) behind one governed [MCP](https://modelcontextprotocol.io/introduction) server ([Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)) with token-efficient Progressive/Semantic tool discovery, [K8s RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/), and [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) tracing. Expand the blueprint below or explore the full guide in [MLOps](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🤖 Expand Kubeflow MCP Server v0.2 Agentic MLOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Unified MLOps Components (59 Tools)**
+    - [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/) (plan/train/monitor), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/) (build/run/inspect), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/) (submit/manage), [Katib](https://www.kubeflow.org/docs/components/katib/) (tune/optimize), and [Agent Skills Catalog (`SKILL.md`)](https://agentskills.io/).
+2. **Token-Efficient Discovery &amp; Shared Controls**
+    - Exposes just **3 tools** (Progressive) or **2 tools** (Semantic) upfront instead of all 59, while enforcing [Kubernetes RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/), mutation confirmation, resilience controls, and optional [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) tracing.
+3. **Kubernetes Deployment &amp; Open Governance**
+    - Supports local `stdio` and in-cluster **[Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)** with [kagent](https://kagent.dev/) and [agentgateway](https://agentgateway.dev/) across [Azure AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks), [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), and [Google GKE](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), governed by the [Kubeflow Agents WG](https://github.com/kubeflow/community/tree/master/wg-agents) and [Linux Foundation AAIF](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation).
+
+👉 [**Explore the full Kubeflow MCP v0.2 blueprint and mode matrix in MLOps →**](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02)
+
+</details>
+
+  </div>
+</div>
+
+### AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
+
+!!! info "Not All AI Gateways Do the Same Job"
+    **API Gateway**, **LLM Gateway**, and **AI Proxy** may sound interchangeable, but each solves a distinct problem in a growing AI stack: managing application traffic, managing model providers, and inspecting/controlling individual AI requests.
+    Explore full API and GenAI gateway references in the [APIs Hub](api.md) or the [AI Agents and MCP Hub](ai-agents-mcp.md).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">LLM Gateway · API Gateway · AI Proxy · AI Architecture</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔀 Expand AI Gateways Comparison Diagram (LLM Gateway vs. API Gateway vs. AI Proxy)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+#### The 3 Main Types of Gateways
+
+- ✅ **1. LLM Gateway — Managing Multiple AI Models** ([AI Infrastructure and Cloud](ai-eng-infra-cloud.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md)): Provides one unified interface between applications/agents and multiple foundation-model providers.
+    - **Core capabilities**: Routes requests to the right model, switches across OpenAI, Anthropic, Gemini, and open-weight endpoints, enforces virtual-key budgets and rate limits, handles retries and provider failover, and tracks token usage and team costs.
+    - **Popular tools**: `Portkey`, `Kong AI Gateway`, `OpenRouter`.
+- ✅ **2. API Gateway — Managing Application Traffic** ([APIs](api.md) · [Kubernetes Networking](kubernetes-networking.md)): Controls how web, mobile, and partner clients communicate with backend microservices at a single public entry point.
+    - **Core capabilities**: Authenticates and authorizes callers, applies client rate limits, routes traffic to microservices, enforces API access policies, and aggregates responses from multiple downstream services.
+    - **Popular tools**: `AWS API Gateway`, `Apigee`, `Azure API Management` (and Kubernetes `Gateway API` / `Envoy` implementations).
+- ✅ **3. AI Proxy — Controlling AI Requests** ([Production Evals and Observability](ai-eng-prod-evals.md) · [AI Agents and MCP](ai-agents-mcp.md)): Sits drop-in between an application and LLM APIs (often via a simple base-URL change) to inspect, protect, and monitor AI traffic.
+    - **Core capabilities**: Inspects incoming prompts and outgoing responses, masks sensitive PII before egress, caches eligible responses to cut latency and cost, forwards misses to model APIs, and logs traces, prompts, and latency.
+    - **Popular tools**: `Helicone`, `LiteLLM Proxy`, `Cloudflare AI Gateway`.
+
+#### Key Difference and Architectural Takeaway
+
+- **API Gateway** manages access to **backend services**.
+- **LLM Gateway** manages access to **AI models**.
+- **AI Proxy** controls, caches, masks, and monitors **AI requests**.
+
+Capabilities often overlap—and some platforms cover more than one role—but scaling production AI requires more than wiring an LLM to an API: you need **traffic control, cost visibility, and multi-provider reliability**.
+
+👉 [**Explore the full AI Gateways guide in APIs →**](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)
+
+</details>
+
+  </div>
+</div>
+
+## Infrastructure as Code, GitOps and Platform Engineering
+
+### Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
+
+!!! info "Standardize, Govern and Automate Azure Infrastructure (Human, AI-Generated &amp; Private Execution)"
+    **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets deployed, **[Terraform](https://developer.hashicorp.com/terraform/docs)** (with **[OpenTofu](https://opentofu.org/docs/)** compatibility) governs declarative state across Dev/Test/Prod, and **[GitHub Actions](https://docs.github.com/en/actions)** automates **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**-scanned, passwordless **[Entra OIDC](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** delivery with approval gates. As agentic coding workflows (`GitHub Copilot Fusion`) accelerate IaC authoring, teams must apply equal Azure DevSecOps scrutiny — reviewing **[Terraform plans](https://developer.hashicorp.com/terraform/cli/commands/plan)**, enforcing least-privilege **[Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)**, validating **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scanning via **[Checkov](https://www.checkov.io/)** / **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and requiring **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** so *successful execution* is never mistaken for *secure execution*. For private remote state (`publicNetworkAccess: Disabled`), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** combine managed agent lifecycles with **[VNet Subnet Delegation](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, **[Private Endpoints](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)**, **[Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and **[Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**. Expand the blueprint below or jump to the full guide in [Terraform and IaC](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Imperative vs. Declarative</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Diagram 1: AVM + Terraform CI/CD ↗](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🛡️ Diagram 2: AI-Generated IaC Risk ↗](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚙️ Diagram 3: Managed DevOps Pools ↗](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚖️ Diagram 4: Imperative vs. Declarative ↗](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏗️ Expand AVM + Terraform + GitHub Actions, AI-Generated IaC Governance, Managed DevOps Pools &amp; Imperative vs. Declarative Blueprint (4 Companion Diagrams)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AI-Generated IaC Governance diagram" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Managed DevOps Pools Private Terraform diagram" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Imperative vs Declarative IaC diagram" }
+
+</div>
+
+1. **Core IaC Pillars**
+    - **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)**: Reusable Microsoft-aligned Terraform modules with [Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) defaults.
+    - **[Terraform](https://developer.hashicorp.com/terraform/docs)** / **[OpenTofu](https://opentofu.org/docs/)**: Declarative state pinned by [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) provider version, backed by [encrypted Azure Storage remote state with locking](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage).
+    - **[GitHub Actions](https://docs.github.com/en/actions)**: Automated PR validation ([Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)), [Checkov](https://www.checkov.io/) / [Trivy](https://trivy.dev/) + [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview) scanning, [Entra OIDC federation](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure), and [protected environment approvals](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
+2. **8-Stage Enterprise Workflow**
+    - `01 Developer (Pinned AVM)` -> `02 Pull Request` -> `03 CI (fmt/init/validate + Checkov/Trivy)` -> `04 Saved .tfplan` -> `05 Manual Approval Gate` -> `06 Entra OIDC (Zero Static Secrets)` -> `07 Apply Exact Plan` -> `08 Governed Azure Deploy & Monitor`.
+3. **Non-Negotiable Production Controls**
+    - Pin exact AVM and [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) versions; isolate Dev/Test/Prod state; enforce least-privilege [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview); apply only the exact reviewed `.tfplan`; monitor via [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview).
+4. **Governing AI-Generated Infrastructure (`Copilot Fusion` &amp; Azure DevSecOps)**
+    - *Successful execution does not equal secure execution*: troubleshooting an **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** `403 Forbidden` with an overly broad **[Azure RBAC](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)** role makes the app pass while introducing breach risk. Always review `.tfplan` diffs, enforce least-privilege RBAC, validate **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scan IaC with **[Checkov](https://www.checkov.io/)** or **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and require **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** for sensitive changes.
+5. **Private Execution Infrastructure (`Azure Managed DevOps Pools` + Private Terraform State)**
+    - Moving beyond Microsoft-hosted agents (no private VNet reachability) and self-hosted agents (high VM patching/scaling overhead), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** execute Terraform inside a **[delegated VNet subnet](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, authenticate passwordlessly via **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**, resolve the private Blob backend via **[Azure Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and access state solely over an **[Azure Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** (`publicNetworkAccess: Disabled`).
+6. **Foundational IaC Shift (`Imperative CLI/Bash` vs. `Declarative Target State`)**
+    - Keep **[Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)**, **[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)**, **[Google Cloud CLI](https://cloud.google.com/sdk/gcloud)**, and Bash scripts for one-off ops &amp; debugging, while adopting **[Terraform](https://developer.hashicorp.com/terraform/language/state)** / **[OpenTofu](https://opentofu.org/docs/)** / **[CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)** / **[Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)** (`terraform plan` → approval → [`terraform apply`](https://developer.hashicorp.com/terraform/cli/commands/apply)) for repeatable Git-reviewed environments (remembering multi-cloud workflow consistency ≠ identical resources across providers).
+
+👉 [**Explore the full AVM + Terraform, AI-Generated IaC &amp; Managed DevOps Pools blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [**Imperative vs. Declarative IaC Guide →**](iac.md#architectural-blueprint-imperative-vs-declarative-cloud-infrastructure-automation)
+
+</details>
+
+  </div>
+</div>
+
+### Enterprise GitOps Blueprint: Argo CD v3.6
+
+!!! info "Server-Side Diff by Default, ~70% Lower Controller Memory and SLSA Level 3"
+    **[Argo CD v3.6.0](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** ([docs](https://argo-cd.readthedocs.io/en/stable/)) removes legacy Structured-Merge Diff in favor of webhook-safe [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/), cuts controller RAM by up to ~70%, adds native CRD health checks for [KServe](https://kserve.github.io/website/), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), [Gateway API](https://gateway-api.sigs.k8s.io/), [AWS ACK](https://aws-controllers-k8s.github.io/community/docs/community/overview/), [Tekton](https://tekton.dev/docs/), and [Kro](https://kro.run/), and ships [Cosign](https://github.com/sigstore/cosign) + [SLSA Level 3](https://slsa.dev/) signed artifacts. Expand below or read the full guide in [Argo GitOps](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🚀 Expand Argo CD v3.6 Enterprise GitOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **Core Engine, ApplicationSets &amp; Scale UI**
+    - Defaults to [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) for `ServerSideApply=true`, reduces controller RAM by ~70%, adds [Progressive Syncs](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/) failure conditions and [Prometheus metrics](https://argo-cd.readthedocs.io/en/stable/operator-manual/metrics/), and ships a virtual-scrolling **Resources Explorer** UI.
+2. **Expanded Native Health Checks (Zero Custom Lua)**
+    - Built-in [health checks](https://argo-cd.readthedocs.io/en/stable/operator-manual/health/) now cover [KServe](https://kserve.github.io/website/) (`LLMInferenceService`), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), [cert-manager](https://cert-manager.io/docs/), [AWS ACK](https://aws-controllers-k8s.github.io/community/docs/community/overview/), [Tekton](https://tekton.dev/docs/), [Prometheus Operator](https://prometheus-operator.dev/docs/getting-started/introduction/), [`TLSRoute` (Gateway API)](https://gateway-api.sigs.k8s.io/), and [Kro](https://kro.run/).
+3. **Supply Chain Security, Dex TLS &amp; v3.3 EOL**
+    - End-to-end [Cosign](https://github.com/sigstore/cosign) signatures with [SLSA Level 3](https://slsa.dev/) provenance, configurable [Dex](https://dexidp.io/docs/) TLS ciphers ([user management docs](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/)), `SIGNATURE-KEYS` -> `SOURCE-INTEGRITY` migration, and official **EOL for v3.3** ([upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/)).
+
+👉 [**Explore the full Argo CD v3.6 blueprint and impact table in Argo GitOps →**](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36)
+
+</details>
+
+  </div>
+</div>
+
+### Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD
+
+!!! info "Eliminating Click-Ops and the 200-Repo Jenkinsfile PR Bottleneck Under OpenGitOps"
+    Harmonize **[Backstage Software Templates](https://backstage.io/docs/features/software-templates/)**, **[Jenkins `JCasC`](https://www.jenkins.io/projects/jcasc/)** + **[Job DSL](https://plugins.jenkins.io/job-dsl/)**, **[SLSA v1.0](https://slsa.dev/spec/v1.0/)** rootless builds (**[Kaniko](https://github.com/GoogleContainerTools/kaniko)**, **[Syft CycloneDX](https://github.com/anchore/syft)**, **[Sigstore Cosign](https://docs.sigstore.dev/cosign/signing/overview/)**), and **[Argo CD Sync Options](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)** (`ServerSideApply=true`, `PruneLast=true`). Contrast **Pattern A (Multibranch `Jenkinsfile`)** vs. **Pattern B (YAML Inventory Seed Job + Direct CPS Injection)**—preserving **Pipeline Replay**, preventing the 200-repo PR trap, and enabling zero-touch decommissioning (`removedJobAction('DELETE')`). Expand below or explore the full matrices in **[Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops)** and **[GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd)** (**Reference Repo:** [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Backstage Scaffolder · Jenkins JCasC &amp; Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚙️ Expand Backstage, Jenkins Job DSL, JCasC &amp; GitOps Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Backstage + Jenkins Job DSL + GitOps diagram" }
+
+</div>
+
+1. **Pattern A vs. Pattern B (Eliminating the 200-Repo PR Bottleneck)**
+    - Instead of embedding boilerplate `Jenkinsfile`s in every app repo (**Pattern A**), **Pattern B** keeps application repositories 100% pure business code and drives multi-environment pipelines (`dev.yaml`, `pre.yaml`, `pro.yaml`) from one centralized `SharedJenkinsfile` via **[Job DSL](https://plugins.jenkins.io/job-dsl/)**.
+2. **Fixing the 4 Shared Library Anti-Patterns via Direct CPS Injection**
+    - Calling `readFileFromWorkspace` with `cps { script(...) }` keeps Jenkins **Pipeline Replay** editable in the UI, exposes full declarative stages clearly, isolates changes `dev → pre → pro`, and avoids unsafe script approvals.
+3. **SLSA L3 Supply Chain, Matrix RBAC and OTel Telemetry**
+    - Chains **[Gitleaks](https://github.com/gitleaks/gitleaks)** + rootless **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** + **[Syft](https://github.com/anchore/syft)** SBOM + keyless **[Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** signing, enforces team folder **[`projectMatrix`](https://plugins.jenkins.io/matrix-auth/)** RBAC via **[`JCasC`](https://www.jenkins.io/projects/jcasc/)**, and exports **[OpenTelemetry](https://plugins.jenkins.io/opentelemetry/)** pipeline traces to **[Grafana](https://grafana.com/docs/grafana/latest/)**.
+4. **Zero-Click-Ops Lifecycle and Pull-Based [Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/) Bridge**
+    - **[Backstage](https://backstage.io/docs/features/software-templates/)** opens inventory PRs for Day-2 onboarding, production promotes immutable pre-verified digests under strict **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/)** gates, Argo CD reconciles via `ServerSideApply`, and YAML removal triggers automatic Day-3 cleanup.
+
+👉 [**Explore the full Pattern A/B &amp; JSL matrices in Jenkins →**](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [**View the 4-Stage GitOps Lifecycle →**](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · **Reference Repo:** [**`nubenetes/jenkins-backstage-gitops-patterns` ↗**](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
+
+</details>
+
+  </div>
+</div>
+
+### Next-Generation Cloud-Native Platform: Day 0 to Decommission, Extreme FinOps and Multi-Engine GitOps
+
+!!! info "End-to-End Platform Orchestration, Rebuild-Safety Guarantees, NAP Spot FinOps and 4-Engine Pluggable GitOps"
+    Deliver a fully reproducible cloud-native platform spanning **`Day0` Root-of-Trust → `Day1` Throwaway Cluster → `Day2` Operations → Guarded `Decom`** using keyless **[WIF](https://cloud.google.com/iam/docs/workload-identity-federation)**, rebuild-safe **[CNPG](https://cloudnative-pg.io/documentation/current/)** / **[Terraform state locking](https://developer.hashicorp.com/terraform/language/state/locking)**, **[FinOps](https://www.finops.org/framework/)** controls (**[NAP `ci-spot`](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** 60–80% savings, `Day2.scale` park-at-zero, orphan PD sweeps, telemetry volume caps), and a pluggable 4-engine CI switchboard (**[Jenkins](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**). Expand below or read the full rebuild-safety &amp; Spot placement matrices in **[CI/CD Pipelines](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops)** (**Reference Repos:** [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Day0 → Decom · Rebuild-Safe · NAP Spot FinOps · 4 CI Engines · Two-Repo GitOps · k6 &amp; Backstage</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">♻️ Expand Next-Gen Cloud-Native Platform Lifecycle, Extreme FinOps &amp; Multi-Engine GitOps Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Next-Generation Cloud-Native Platform Architecture by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Next-Generation Platform Lifecycle diagram" }
+
+</div>
+
+1. **Self-Documenting Lifecycle Ordering &amp; Rebuild-Safety (`Decom + Day1`)**
+    - Alphabetical `DayN.tier.ZZ` workflows serialize Terraform state via **[Workflow Concurrency](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs)**, isolate cloud-admin OIDC gates in **[GitHub Environments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment)**, clear stale `.tflock` &amp; CNPG WAL archives safely on fresh provisions, and tear down L7 LB/NEG chains before VPC destroy.
+2. **Extreme FinOps &amp; Engine-Aware [Spot VM](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms) Placement**
+    - Runs ephemeral **[ARC runners](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)** on scale-to-zero `ci-spot` NAP nodes while keeping RWO-pinned **[Tekton](https://tekton.dev/docs/) / [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, and **[CNPG HA Postgres](https://cloudnative-pg.io/documentation/current/)** on static `pd-standard` nodes (preserving `SSD_TOTAL_GB` quota), plus `Day2.scale` park-at-zero.
+3. **Pluggable 4-Engine Switchboard + Closed-Loop [k6](https://grafana.com/docs/k6/latest/) &amp; [Backstage](https://backstage.io/docs/overview/what-is-backstage/)**
+    - One `config.yaml` toggles **`ci.engine`** (Jenkins/Tekton/ARC/Argo Workflows), **`observability.mode`** ([Grafana](https://grafana.com/docs/grafana/latest/)/[OTel](https://opentelemetry.io/docs/) across Cloud, OSS, Azure, AWS), and **`secrets.backend`** (**[ESO](https://external-secrets.io/latest/)** vs. imperative) backed by **[Semgrep](https://semgrep.dev/docs/)**, **[CodeQL](https://codeql.github.com/docs/)**, and **[Trivy](https://trivy.dev/docs/latest/)**.
+4. **Deliberately Opposite Two-Repo Branch Protections**
+    - The human-authored **Infra Repo** enforces strict GitFlow (`develop → main`), whereas the machine-managed **GitOps Config Repo** allows direct CI image-tag commits on `main` (blocking only history rewrites) so Argo CD deploys seamlessly.
+
+👉 [**Explore the full Rebuild-Safety &amp; Spot FinOps matrices in CI/CD Pipelines →**](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops) · **Reference Repos:** [**`nubenetes/jenkins-2026` ↗**](https://github.com/nubenetes/jenkins-2026) + [**`jenkins-2026-gitops-config` ↗**](https://github.com/nubenetes/jenkins-2026-gitops-config)
+
+</details>
+
+  </div>
+</div>
+
+## Observability and AIOps
+
+### Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
+
+!!! info "Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability"
+    Modern Cloud Native monitoring spans **7 unified pillars** via [Grafana Alloy](https://grafana.com/docs/alloy/latest/) and [OpenTelemetry](https://opentelemetry.io/docs/): Metrics ([Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and AI Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)). Pair self-managed **[Grafana 13.3.2 OSS](https://github.com/grafana/grafana/releases/tag/v13.3.2)** (Cross-Dashboard Variables, Notebooks, CVE hardening) with **[Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)** and Assistant Watchers. Expand below or read the full guide in [Grafana Observability](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📈 Expand 7 Pillars of Observability &amp; Grafana 13.3.2 / Cloud AI Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **The 7 Unified Telemetry Pillars (Collected via [Grafana Alloy](https://grafana.com/docs/alloy/latest/))**
+    - Metrics ([Prometheus](https://prometheus.io/docs/introduction/overview/) / [Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Continuous Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), Frontend RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), Zero-Code eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and GenAI/Agentic Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)).
+2. **Grafana 13.3.2 OSS (Self-Managed Core &amp; Hardening)**
+    - Delivers refreshed visual UX, **Cross-Dashboard Variables**, collaborative **Notebooks**, folder provisioning fixes, and [v13.3.2 security patches](https://github.com/grafana/grafana/releases/tag/v13.3.2) ([What's New](https://grafana.com/docs/grafana/latest/whatsnew/)).
+3. **Grafana Cloud Dual AI Plane (Obs *for* AI + AI *for* Obs)**
+    - **Observability *for* AI**: Full LLM/agent trace chains, token spend, and online LLM-as-a-judge evaluations in [Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/); **AI *for* Observability**: Grafana Assistant &amp; Watchers summarizing traces, investigating latency spikes, and drafting dashboard plans into Notebooks.
+
+👉 [**Explore the full 7-Pillar Observability blueprint and OSS vs. Cloud matrix in Grafana →**](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud)
+
+</details>
+
+  </div>
+</div>
+
+### Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI
+
+!!! info "Turnkey SaaS Telemetry, eBPF Runtime Security, LLM/GPU Observability and Autonomous Bits AI"
+    **[Datadog](https://docs.datadoghq.com/)** unifies all **7 Cloud Native observability pillars** via a single DaemonSet Agent and native [OpenTelemetry OTLP](https://docs.datadoghq.com/opentelemetry/) pipeline: [Metrics](https://docs.datadoghq.com/infrastructure/), [Logs](https://docs.datadoghq.com/logs/), [APM Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiling](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) &amp; [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM/NPM/CWS](https://docs.datadoghq.com/universal_service_monitoring/), and full-stack [LLM Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/) paired with autonomous **[Bits AI](https://docs.datadoghq.com/bits_ai/)** SRE. Expand below or read the full guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">7 Pillars · Datadog · eBPF USM/CWS · LLM &amp; GPU Obs · Bits AI · Datadog MCP</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🐶 Expand 7 Pillars of Observability &amp; Datadog AI / Bits AI Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **The 7 Pillars via Single Agent + OTel ([Kubernetes Monitoring](https://docs.datadoghq.com/containers/kubernetes/))**
+    - Combines [Infrastructure Metrics](https://docs.datadoghq.com/infrastructure/), [Log Management](https://docs.datadoghq.com/logs/), [APM &amp; OTel Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiler](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) / [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM](https://docs.datadoghq.com/universal_service_monitoring/) / [NPM](https://docs.datadoghq.com/network_monitoring/performance/) / [CWS](https://docs.datadoghq.com/security/workload_protection/), and [LLM &amp; GPU Telemetry](https://docs.datadoghq.com/llm_observability/).
+2. **Observability *for* AI (Agents, Tokens, Guardrails &amp; GPUs)**
+    - Captures multi-agent reasoning &amp; MCP tool spans, token costs, and hallucination/drift checks in [LLM Observability](https://docs.datadoghq.com/llm_observability/), linked directly to neocloud/cluster GPU utilization and zombie-process waste in [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/).
+3. **AI *for* Observability (Autonomous SRE with [Bits AI](https://docs.datadoghq.com/bits_ai/))**
+    - Powered by Scout 1.0, Bits AI and [Watchdog](https://docs.datadoghq.com/watchdog/) automate alert triage, root-cause analysis, and governed Slack remediations while exposing telemetry to coding agents via the [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/).
+
+👉 [**Explore the full 7-Pillar Datadog blueprint and comparison matrix in Monitoring →**](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai)
+
+</details>
+
+  </div>
+</div>
+
+### Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot
+
+!!! info "Troubleshooting in the Flow of Coding — Detect → Investigate → Remediate → Validate on Azure Monitor &amp; Microsoft Foundry"
+    Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), the **Azure Observability Skills Plugin** eliminates manual telemetry, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, API, KQL query, and skill wiring inside **[VS Code Copilot](https://code.visualstudio.com/docs/copilot/overview)** — turning plain-language questions across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** into governed engineering actions. Expand below or read the full walkthrough in [Monitoring and Observability](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧩 Azure Skills Marketplace ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🩺 Expand Azure Observability Skills Plugin (VS Code + GitHub Copilot) Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure Observability Skills Plugin diagram" }
+
+</div>
+
+1. **Zero-Assembly In-Flow Troubleshooting ([`GitHub-Copilot-for-Azure`](https://github.com/microsoft/GitHub-Copilot-for-Azure), [Agent Skills](https://agentskills.io/))**
+    - Unifies troubleshooting instructions, specialist guidance, and telemetry connection workflows directly inside **[GitHub Copilot](https://code.visualstudio.com/docs/copilot/overview)** so teams no longer wire **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** tools, KQL queries, or APIs manually before diagnosing an incident.
+2. **Closed-Loop Recovery (`Detect → Investigate → Remediate → Validate`)**
+    - **Detect** evidence-backed health findings → **Investigate** focused dependency paths across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, and **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)** → **Remediate** with mitigation/prevention options → **Validate** post-fix recovery baselines.
+3. **Built on Azure Monitor, AKS &amp; Microsoft Foundry Guidance**
+    - Targets slow Azure APIs, failing **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** agents, **[AKS Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** pod issues, and fired production alerts while preserving Entra ID and RBAC control.
+4. **5-Step VS Code Quick Start ([Ignite 2026 Blog](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940))**
+    - Install via the README → open your app in VS Code → start a fresh Copilot chat → point to an Azure App/API/AKS/Foundry agent → ask in plain language.
+
+👉 [**Explore the full 4-stage table &amp; open-source counterparts in Monitoring →**](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot) · [🧩 **Open Azure Skills Repo** ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure)
+
+</details>
+
+  </div>
+</div>
+
+## APIs, Messaging, Streaming and Enterprise Integration
+
+### Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
+
+!!! info "Good Architecture Combines Both — REST for Direct Responses, Events for Downstream Reactions"
+    Not every service needs to know about every other service, and not every operation needs an immediate response. **[REST APIs](https://www.rfc-editor.org/rfc/rfc9110)** ([OpenAPI](https://spec.openapis.org/oas/latest.html)) shine for **immediate request/response**, straightforward contracts, and predictable execution when a caller needs an answer right now; **Event-Driven Architecture** ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/)) excels at **asynchronous communication**, looser coupling, independent processing, and multi-system fan-out (with explicit engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**). Expand below or read the full hybrid guide in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[⚖️ Open Full-Page Diagram ↗](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚖️ Expand REST APIs vs. Event-Driven Architecture &amp; Hybrid Order Flow Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST APIs vs. Event-Driven Architecture" }
+
+</div>
+
+1. **Synchronous REST APIs ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110), [OpenAPI 3.1](https://spec.openapis.org/oas/latest.html))**
+    - Deliver immediate request/response, straightforward communication, and predictable execution when callers need instant validation, reads, or command acceptance (e.g., `POST /orders` returning `201 Created`).
+2. **Asynchronous Event-Driven Architecture &amp; Hybrid Order Flow ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/), [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html))**
+    - Combine synchronous checkout acceptance with asynchronous `OrderPlaced` events on Kafka/RabbitMQ/NATS so confirmation emails, analytics processing, loyalty points, and notifications react independently without blocking the user.
+3. **Event-Driven Operational Guardrails ([OpenTelemetry Messaging SemConv](https://opentelemetry.io/docs/specs/semconv/messaging/))**
+    - Account for asynchronous complexity upfront: bounded **retries &amp; Dead-Letter Queues**, **idempotency keys**, **partition ordering**, and end-to-end trace propagation.
+
+👉 [**Explore the full REST vs. Event-Driven guide in APIs →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [**Compare Messaging &amp; Streaming Brokers →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+
+</details>
+
+  </div>
+</div>
+
+### Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes
+
+!!! info "Zero ZooKeeper (KRaft-Only), Tiered Storage, Share Groups (KIP-932) and Real-Time AI Spine"
+    Modern **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** eliminates ZooKeeper via [KRaft](https://kafka.apache.org/documentation/#kraft), offloads cold segments to S3/GCS/Blob with [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage), adds queue-style **[Share Groups (KIP-932)](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)**, and runs declaratively on [Kubernetes](https://kubernetes.io/docs/home/) via [Strimzi](https://strimzi.io/documentation/) alongside [Cruise Control](https://github.com/linkedin/cruise-control), [Debezium CDC](https://debezium.io/documentation/), [Apicurio Registry](https://www.apicur.io/registry/), [CloudEvents](https://cloudevents.io/), and [Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/). Expand below or read the full guide in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium &amp; Flink · AI Backbone</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🌊 Expand Modern Apache Kafka 4.x on Kubernetes Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+
+</div>
+
+1. **KRaft-Only Core &amp; Tiered Object Storage ([Kafka Docs](https://kafka.apache.org/documentation/), [KRaft](https://kafka.apache.org/documentation/#kraft), [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage))**
+    - Native Raft metadata quorum removes ZooKeeper operational complexity while [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage) bounds local NVMe costs by offloading older log segments to S3, GCS, or Azure Blob.
+2. **Kubernetes-Native Strimzi, CDC &amp; Flink ([Strimzi](https://strimzi.io/documentation/), [Cruise Control](https://github.com/linkedin/cruise-control), [Debezium](https://debezium.io/documentation/), [Apicurio](https://www.apicur.io/registry/), [Flink](https://nightlies.apache.org/flink/flink-docs-stable/))**
+    - Declarative `KafkaNodePool` GitOps CRDs, automated mTLS certificates, [Cruise Control](https://github.com/linkedin/cruise-control) partition rebalancing, and stateful event-time processing pipelines landing into [Apache Iceberg](https://iceberg.apache.org/docs/latest/) lakehouse tables.
+3. **Queues for Kafka &amp; AI Agent Async Backbone ([CloudEvents](https://cloudevents.io/), [KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka), [KEDA](https://keda.sh/docs/latest/), [OpenTelemetry](https://opentelemetry.io/docs/))**
+    - [Share Groups](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka) bridge pub/sub streaming with [KEDA](https://keda.sh/docs/latest/)-autoscaled worker queues while real-time CDC feeds live RAG vector indexes and [OpenTelemetry](https://opentelemetry.io/docs/) SLO dashboards.
+
+👉 [**Explore the full Modern Kafka 4.x blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes)
+
+</details>
+
+  </div>
+</div>
+
+### Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives
+
+!!! info "Event Streams vs. Message Delivery (Different Message Lifecycles) — Kafka vs. RabbitMQ, Redpanda, Diskless S3, NATS and Pulsar"
+    Both enable asynchronous communication between services with different **message lifecycles**: **[Apache Kafka 4.x](https://kafka.apache.org/documentation/#log) focuses on event streams (a history book)**—storing events in topics/partitions indexed by offsets so **events remain retained** after reading for replayability, real-time analytics, and event-driven architectures; **[RabbitMQ](https://www.rabbitmq.com/docs/queues) focuses on message delivery (a to-do list)**—routing messages via [exchanges](https://www.rabbitmq.com/docs/exchanges) into queues so workers process each task once and **remove it on [acknowledgment (`ACK`)](https://www.rabbitmq.com/docs/confirms)** (ideal for task queues, background jobs, workload distribution, flexible routing, and [DLX retries](https://www.rabbitmq.com/docs/dlx)). Beyond that split, compare **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3 engines (**[WarpStream](https://docs.warpstream.com/)**, **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[⚖️ Diagram 1: Event Streams vs. Message Delivery ↗](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 Diagram 2: 6-Engine Matrix ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. RabbitMQ &amp; Modern Streaming Alternatives (2 Companion Diagrams)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Event Streams vs. Message Delivery)" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: 6-Archetype Streaming Alternatives Matrix" }
+
+</div>
+
+1. **Message Lifecycle Split: [Apache Kafka](https://kafka.apache.org/documentation/#log) (Event Streams / History Book) vs. [RabbitMQ](https://www.rabbitmq.com/docs/queues) (Message Delivery / To-Do List)**
+    - Choose **[Kafka 4.x](https://kafka.apache.org/documentation/)** (`Producer` → `Topic/Partition` → `Consumer by Offset` → **Event Retained**) when you need event history, replayability, real-time analytics, event-driven architectures, and multi-service fan-out. Choose **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** (`Producer` → [Exchange](https://www.rabbitmq.com/docs/exchanges) → [Queue](https://www.rabbitmq.com/docs/queues) → worker [`ACK`](https://www.rabbitmq.com/docs/confirms) → **Message Removed**, plus [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues), [DLX retries](https://www.rabbitmq.com/docs/dlx), and [Streams](https://www.rabbitmq.com/docs/streams)) for reliable task delivery, background jobs, workload distribution, and flexible routing—without paying Kafka's ops overhead for a plain job queue.
+2. **Kafka-Compatible &amp; Cloud Native Engines ([Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/), [AutoMQ](https://docs.automq.com/), [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [Pulsar](https://pulsar.apache.org/docs/))**
+    - Pick **Redpanda** for zero-JVM C++ tail latency, **Diskless S3** (`WarpStream`/`AutoMQ`) to cut cross-AZ replication bills, **NATS JetStream** for lightweight Go/Edge/AI buses, and **Pulsar** for decoupled BookKeeper multi-tenancy.
+3. **Cloud-Managed Streaming Tier ([Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
+    - Managed serverless engines offload broker patching and cross-AZ operations when zero stateful Kubernetes overhead outweighs multi-cloud OSS portability.
+
+👉 [**Explore the full RabbitMQ vs. Kafka mental model &amp; 6-archetype matrix in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+
+</details>
+
+  </div>
+</div>
+
+### Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives
+
+!!! info "Objective Two-Axis Guide for Banking, Insurance and Omnichannel Retail — Integration Engine (EAI) vs. Event Log"
+    **[TIBCO BusinessWorks Container Edition (`BWCE`)](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** and unified **[TIBCO BusinessWorks 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks)** now integrate natively with **Kubernetes** and **Red Hat OpenShift** via slimmer [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker) OCI images, **[OpenTelemetry](https://opentelemetry.io/docs/)** OTLP traces, **[TIBCO Platform](https://docs.tibco.com/products/tibco-platform)** Data Planes &amp; **MCP Hub**, or pure **[Argo CD](https://argo-cd.readthedocs.io/en/stable/) + [Backstage](https://backstage.io/docs/overview/what-is-backstage/) GitOps** ([`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)). Because **BWCE is an EAI/orchestration engine** while **[Kafka 4.x](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, **[Redpanda](https://docs.redpanda.com/current/home/)**, **[NATS](https://docs.nats.io/nats-concepts/jetstream)**, and **[Pulsar](https://pulsar.apache.org/docs/)** are **transport brokers**, evaluate BWCE across both **Transport vs. Mediation** and **Direct Integration Peers** (**[Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/)**, **[Temporal](https://docs.temporal.io/)**, **[Quarkus](https://quarkus.io/guides/)/[Spring](https://spring.io/projects/spring-integration)**, **[MuleSoft](https://docs.mulesoft.com/general/)**, **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)**). Expand below or read the complete vendor-neutral matrices in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🏦 Diagram 1: BWCE vs. Kafka ↗](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧭 Diagram 2: Two-Axis Alternatives Matrix ↗](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏦 Expand Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka, Brokers &amp; Cloud-Native Integration Peers (2 Companion Diagrams)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Modern TIBCO BWCE vs. Apache Kafka 4.x" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: TIBCO BWCE Two-Axis Alternatives Matrix" }
+
+</div>
+
+1. **Cloud-Native BWCE on Kubernetes &amp; OpenShift ([BW 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks), [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker), [TIBCO Platform](https://docs.tibco.com/products/tibco-platform))**
+    - Combines slimmer Java 17+ OCI images, native **[OpenTelemetry](https://opentelemetry.io/docs/)** (`bw.engine.opentelemetry.enable=true`), and `bw5ToCE` migration with either vendor Data Planes or pure OpenShift `4.20+` GitOps (**[`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)**, **[`jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce)**, **[`global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)**).
+2. **Objective Split: [TIBCO BWCE](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition) (EAI Mediator) vs. [Apache Kafka 4.x](https://kafka.apache.org/documentation/) (Event Log) — and Hybrid Synergy**
+    - Choose **BWCE** for SAP/Mainframe/SWIFT/EDI/SOAP mediation and protecting 500+ audited BW flows; choose **Kafka + code** for multi-TB replay, high-volume fan-out, and AI-coded microservices; **combine both** ([BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka)) so BWCE adapts legacy cores into clean Kafka streams.
+3. **Two-Axis Comparison vs. Brokers &amp; Direct EAI Peers ([Camel Quarkus](https://camel.apache.org/camel-quarkus/next/), [Temporal](https://docs.temporal.io/), [RabbitMQ](https://www.rabbitmq.com/docs), [NATS](https://docs.nats.io/nats-concepts/jetstream))**
+    - **Axis A (Brokers)**: RabbitMQ/[EMS](https://docs.tibco.com/products/tibco-enterprise-message-service), Redpanda, WarpStream, NATS, and Pulsar handle message transport underneath or beside EAI; **Axis B (True EAI/Workflow Peers)**: **Apache Camel Quarkus** leads OSS license-exit (`€0`, 300+ EIPs), **Temporal** leads code-first durable sagas, and **MuleSoft / Logic Apps** lead SaaS iPaaS.
+4. **Agentic AI &amp; [MCP](https://modelcontextprotocol.io/introduction) Positioning**
+    - Regulated enterprises expose audited BWCE banking/ERP flows as **governed MCP tools** (via TIBCO Platform MCP Hub or MCP gateways) for safe transactional actions, while **Kafka 4.x** streams live CDC into RAG vector indexes and async multi-agent backbones.
+
+👉 [**Explore the full vendor-neutral TIBCO BWCE vs. Kafka, Brokers &amp; Camel/Temporal matrices in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives)
+
+</details>
+
+  </div>
+</div>
+
+## AI-Era Delivery, Methodologies and Engineering Roles
+
+### Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
 
 !!! info "Beyond Ceremonial Scrum: Kanban Flow, AWS AI-DLC, Spec-Driven Development, DevOps/SRE/IaC and DORA"
     As highlighted by **[Javier Garzás](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia)** ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), autonomous AI coding agents shift the delivery bottleneck from typing code to **[Spec-Driven Development (`SDD`)](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)**, **[Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)**, WIP-capped PR/`.tfplan` verification, and platform stability (**[DORA 2025](https://dora.dev/research/2025/)**). Across **Software Engineering, DevOps, SRE, and IaC**, teams are pairing **[Kanban continuous flow &amp; WIP limits](https://kanbanguides.org/english/)** (which survive AI where fixed 2-week **[Scrum](https://scrumguides.org/scrum-guide.html)** sprints break) with **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)**, **[Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents)**, **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[AWS Kiro](https://kiro.dev/)**, **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**, and **[OpenGitOps](https://opengitops.dev/)**. Expand below or read the complete 4-way comparison, cross-discipline DevOps/SRE/IaC playbook, and curated reference library in [Project Management Methodology](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams), or watch the [25-Part AI Software Factories Masterclass (YouTube Playlist)](https://www.youtube.com/playlist?list=PLdo13p7J73n4), [23-Min Podcast (EN)](https://www.youtube.com/watch?v=q1KWCwww8DI&list=PLBMAtCXWYfZA), and [14-Min Podcast (ES)](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU).
@@ -2013,387 +2687,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
-## Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
-
-!!! info "Standardize, Govern and Automate Azure Infrastructure (Human, AI-Generated &amp; Private Execution)"
-    **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/)** standardize *what* gets deployed, **[Terraform](https://developer.hashicorp.com/terraform/docs)** (with **[OpenTofu](https://opentofu.org/docs/)** compatibility) governs declarative state across Dev/Test/Prod, and **[GitHub Actions](https://docs.github.com/en/actions)** automates **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**-scanned, passwordless **[Entra OIDC](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** delivery with approval gates. As agentic coding workflows (`GitHub Copilot Fusion`) accelerate IaC authoring, teams must apply equal Azure DevSecOps scrutiny — reviewing **[Terraform plans](https://developer.hashicorp.com/terraform/cli/commands/plan)**, enforcing least-privilege **[Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)**, validating **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scanning via **[Checkov](https://www.checkov.io/)** / **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and requiring **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** so *successful execution* is never mistaken for *secure execution*. For private remote state (`publicNetworkAccess: Disabled`), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** combine managed agent lifecycles with **[VNet Subnet Delegation](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, **[Private Endpoints](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)**, **[Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and **[Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**. Expand the blueprint below or jump to the full guide in [Terraform and IaC](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Imperative vs. Declarative</span>
-
-  <div class="devops-stack-actions" markdown="1">
-
-[🔍 Diagram 1: AVM + Terraform CI/CD ↗](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🛡️ Diagram 2: AI-Generated IaC Risk ↗](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚙️ Diagram 3: Managed DevOps Pools ↗](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚖️ Diagram 4: Imperative vs. Declarative ↗](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🏗️ Expand AVM + Terraform + GitHub Actions, AI-Generated IaC Governance, Managed DevOps Pools &amp; Imperative vs. Declarative Blueprint (4 Companion Diagrams)</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AI-Generated IaC Governance diagram" }
-
-</div>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Managed DevOps Pools Private Terraform diagram" }
-
-</div>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Imperative vs Declarative IaC diagram" }
-
-</div>
-
-1. **Core IaC Pillars**
-    - **[Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)**: Reusable Microsoft-aligned Terraform modules with [Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) defaults.
-    - **[Terraform](https://developer.hashicorp.com/terraform/docs)** / **[OpenTofu](https://opentofu.org/docs/)**: Declarative state pinned by [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) provider version, backed by [encrypted Azure Storage remote state with locking](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage).
-    - **[GitHub Actions](https://docs.github.com/en/actions)**: Automated PR validation ([Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)), [Checkov](https://www.checkov.io/) / [Trivy](https://trivy.dev/) + [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview) scanning, [Entra OIDC federation](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure), and [protected environment approvals](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
-2. **8-Stage Enterprise Workflow**
-    - `01 Developer (Pinned AVM)` -> `02 Pull Request` -> `03 CI (fmt/init/validate + Checkov/Trivy)` -> `04 Saved .tfplan` -> `05 Manual Approval Gate` -> `06 Entra OIDC (Zero Static Secrets)` -> `07 Apply Exact Plan` -> `08 Governed Azure Deploy & Monitor`.
-3. **Non-Negotiable Production Controls**
-    - Pin exact AVM and [`azurerm`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) versions; isolate Dev/Test/Prod state; enforce least-privilege [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview); apply only the exact reviewed `.tfplan`; monitor via [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview).
-4. **Governing AI-Generated Infrastructure (`Copilot Fusion` &amp; Azure DevSecOps)**
-    - *Successful execution does not equal secure execution*: troubleshooting an **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** `403 Forbidden` with an overly broad **[Azure RBAC](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)** role makes the app pass while introducing breach risk. Always review `.tfplan` diffs, enforce least-privilege RBAC, validate **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)**, scan IaC with **[Checkov](https://www.checkov.io/)** or **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)**, and require **[Human Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** for sensitive changes.
-5. **Private Execution Infrastructure (`Azure Managed DevOps Pools` + Private Terraform State)**
-    - Moving beyond Microsoft-hosted agents (no private VNet reachability) and self-hosted agents (high VM patching/scaling overhead), **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** execute Terraform inside a **[delegated VNet subnet](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking)**, authenticate passwordlessly via **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**, resolve the private Blob backend via **[Azure Private DNS](https://learn.microsoft.com/en-us/azure/dns/private-dns-overview)**, and access state solely over an **[Azure Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** (`publicNetworkAccess: Disabled`).
-6. **Foundational IaC Shift (`Imperative CLI/Bash` vs. `Declarative Target State`)**
-    - Keep **[Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)**, **[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)**, **[Google Cloud CLI](https://cloud.google.com/sdk/gcloud)**, and Bash scripts for one-off ops &amp; debugging, while adopting **[Terraform](https://developer.hashicorp.com/terraform/language/state)** / **[OpenTofu](https://opentofu.org/docs/)** / **[CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)** / **[Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)** (`terraform plan` → approval → [`terraform apply`](https://developer.hashicorp.com/terraform/cli/commands/apply)) for repeatable Git-reviewed environments (remembering multi-cloud workflow consistency ≠ identical resources across providers).
-
-👉 [**Explore the full AVM + Terraform, AI-Generated IaC &amp; Managed DevOps Pools blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [**Imperative vs. Declarative IaC Guide →**](iac.md#architectural-blueprint-imperative-vs-declarative-cloud-infrastructure-automation)
-
-</details>
-
-  </div>
-</div>
-
-## Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)
-
-!!! info "Enforce Access Control at Retrieval Time — Not in the Prompt"
-    Enterprise RAG cannot rely on an all-seeing service account ([OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)). **[Microsoft Foundry IQ](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry)** with **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller's delegated [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis) ([OAuth 2.0 OBO](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow)) token before the LLM ever sees the context. Expand the blueprint below or explore the full guide in [AI RAG and OKF](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🔐 Expand Permission-Aware Enterprise RAG Blueprint &amp; Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **Offline Data and Permission Ingestion**
-    - Index enterprise corpora alongside ACL and RBAC metadata via [Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview) into [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search).
-    - **Granularity nuance**: [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-access-control) supports file/directory ACLs + container RBAC; [Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access) enforces container-level RBAC scopes; [SharePoint Online](https://learn.microsoft.com/en-us/azure/search/search-howto-index-sharepoint-online) applies source-specific ACLs.
-2. **Online Query-Time Security Trimming &amp; OSS Portability**
-    - User authenticates with [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/whatis); the [Foundry Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) calls Foundry IQ with a delegated [OAuth 2.0 OBO](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow) token (OSS Kubernetes equivalent: **[OpenFGA](https://openfga.dev/docs/fga)** / **[OPA](https://www.openpolicyagent.org/docs/latest/)** + **[Qdrant](https://qdrant.tech/documentation/)** payload filters).
-    - Unauthorized chunks (e.g., HR salary documents for an Engineering user) are excluded before LLM prompt assembly, aligning RAG with [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) and [OWASP LLM security](https://genai.owasp.org/llm-top-10/).
-
-👉 [**Explore the full Permission-Aware RAG blueprint and source matrix in AI RAG and OKF →**](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq)
-
-</details>
-
-  </div>
-</div>
-
-## Agentic MLOps Blueprint: Kubeflow MCP Server v0.2
-
-!!! info "One Conversational MCP Control Plane Across Kubernetes MLOps (59 Tools)"
-    **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) unifies [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and [Agent Skills](https://agentskills.io/) behind one governed [MCP](https://modelcontextprotocol.io/introduction) server ([Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)) with token-efficient Progressive/Semantic tool discovery, [K8s RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/), and [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) tracing. Expand the blueprint below or explore the full guide in [MLOps](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🤖 Expand Kubeflow MCP Server v0.2 Agentic MLOps Blueprint &amp; Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **Unified MLOps Components (59 Tools)**
-    - [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/) (plan/train/monitor), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/) (build/run/inspect), [Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/) (submit/manage), [Katib](https://www.kubeflow.org/docs/components/katib/) (tune/optimize), and [Agent Skills Catalog (`SKILL.md`)](https://agentskills.io/).
-2. **Token-Efficient Discovery &amp; Shared Controls**
-    - Exposes just **3 tools** (Progressive) or **2 tools** (Semantic) upfront instead of all 59, while enforcing [Kubernetes RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/), mutation confirmation, resilience controls, and optional [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) tracing.
-3. **Kubernetes Deployment &amp; Open Governance**
-    - Supports local `stdio` and in-cluster **[Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)** with [kagent](https://kagent.dev/) and [agentgateway](https://agentgateway.dev/) across [Azure AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks), [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html), and [Google GKE](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview), governed by the [Kubeflow Agents WG](https://github.com/kubeflow/community/tree/master/wg-agents) and [Linux Foundation AAIF](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation).
-
-👉 [**Explore the full Kubeflow MCP v0.2 blueprint and mode matrix in MLOps →**](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02)
-
-</details>
-
-  </div>
-</div>
-
-## Enterprise GitOps Blueprint: Argo CD v3.6
-
-!!! info "Server-Side Diff by Default, ~70% Lower Controller Memory and SLSA Level 3"
-    **[Argo CD v3.6.0](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** ([docs](https://argo-cd.readthedocs.io/en/stable/)) removes legacy Structured-Merge Diff in favor of webhook-safe [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/), cuts controller RAM by up to ~70%, adds native CRD health checks for [KServe](https://kserve.github.io/website/), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), [Gateway API](https://gateway-api.sigs.k8s.io/), [AWS ACK](https://aws-controllers-k8s.github.io/community/docs/community/overview/), [Tekton](https://tekton.dev/docs/), and [Kro](https://kro.run/), and ships [Cosign](https://github.com/sigstore/cosign) + [SLSA Level 3](https://slsa.dev/) signed artifacts. Expand below or read the full guide in [Argo GitOps](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🚀 Expand Argo CD v3.6 Enterprise GitOps Blueprint &amp; Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **Core Engine, ApplicationSets &amp; Scale UI**
-    - Defaults to [Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/) for `ServerSideApply=true`, reduces controller RAM by ~70%, adds [Progressive Syncs](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/) failure conditions and [Prometheus metrics](https://argo-cd.readthedocs.io/en/stable/operator-manual/metrics/), and ships a virtual-scrolling **Resources Explorer** UI.
-2. **Expanded Native Health Checks (Zero Custom Lua)**
-    - Built-in [health checks](https://argo-cd.readthedocs.io/en/stable/operator-manual/health/) now cover [KServe](https://kserve.github.io/website/) (`LLMInferenceService`), [CloudNativePG](https://cloudnative-pg.io/documentation/current/), [Velero](https://velero.io/docs/), [Kyverno](https://kyverno.io/docs/introduction/), [cert-manager](https://cert-manager.io/docs/), [AWS ACK](https://aws-controllers-k8s.github.io/community/docs/community/overview/), [Tekton](https://tekton.dev/docs/), [Prometheus Operator](https://prometheus-operator.dev/docs/getting-started/introduction/), [`TLSRoute` (Gateway API)](https://gateway-api.sigs.k8s.io/), and [Kro](https://kro.run/).
-3. **Supply Chain Security, Dex TLS &amp; v3.3 EOL**
-    - End-to-end [Cosign](https://github.com/sigstore/cosign) signatures with [SLSA Level 3](https://slsa.dev/) provenance, configurable [Dex](https://dexidp.io/docs/) TLS ciphers ([user management docs](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/)), `SIGNATURE-KEYS` -> `SOURCE-INTEGRITY` migration, and official **EOL for v3.3** ([upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/)).
-
-👉 [**Explore the full Argo CD v3.6 blueprint and impact table in Argo GitOps →**](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36)
-
-</details>
-
-  </div>
-</div>
-
-## Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD
-
-!!! info "Eliminating Click-Ops and the 200-Repo Jenkinsfile PR Bottleneck Under OpenGitOps"
-    Harmonize **[Backstage Software Templates](https://backstage.io/docs/features/software-templates/)**, **[Jenkins `JCasC`](https://www.jenkins.io/projects/jcasc/)** + **[Job DSL](https://plugins.jenkins.io/job-dsl/)**, **[SLSA v1.0](https://slsa.dev/spec/v1.0/)** rootless builds (**[Kaniko](https://github.com/GoogleContainerTools/kaniko)**, **[Syft CycloneDX](https://github.com/anchore/syft)**, **[Sigstore Cosign](https://docs.sigstore.dev/cosign/signing/overview/)**), and **[Argo CD Sync Options](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)** (`ServerSideApply=true`, `PruneLast=true`). Contrast **Pattern A (Multibranch `Jenkinsfile`)** vs. **Pattern B (YAML Inventory Seed Job + Direct CPS Injection)**—preserving **Pipeline Replay**, preventing the 200-repo PR trap, and enabling zero-touch decommissioning (`removedJobAction('DELETE')`). Expand below or explore the full matrices in **[Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops)** and **[GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd)** (**Reference Repo:** [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Backstage Scaffolder · Jenkins JCasC &amp; Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">⚙️ Expand Backstage, Jenkins Job DSL, JCasC &amp; GitOps Blueprint &amp; Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Backstage + Jenkins Job DSL + GitOps diagram" }
-
-</div>
-
-1. **Pattern A vs. Pattern B (Eliminating the 200-Repo PR Bottleneck)**
-    - Instead of embedding boilerplate `Jenkinsfile`s in every app repo (**Pattern A**), **Pattern B** keeps application repositories 100% pure business code and drives multi-environment pipelines (`dev.yaml`, `pre.yaml`, `pro.yaml`) from one centralized `SharedJenkinsfile` via **[Job DSL](https://plugins.jenkins.io/job-dsl/)**.
-2. **Fixing the 4 Shared Library Anti-Patterns via Direct CPS Injection**
-    - Calling `readFileFromWorkspace` with `cps { script(...) }` keeps Jenkins **Pipeline Replay** editable in the UI, exposes full declarative stages clearly, isolates changes `dev → pre → pro`, and avoids unsafe script approvals.
-3. **SLSA L3 Supply Chain, Matrix RBAC and OTel Telemetry**
-    - Chains **[Gitleaks](https://github.com/gitleaks/gitleaks)** + rootless **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** + **[Syft](https://github.com/anchore/syft)** SBOM + keyless **[Cosign](https://docs.sigstore.dev/cosign/signing/overview/)** signing, enforces team folder **[`projectMatrix`](https://plugins.jenkins.io/matrix-auth/)** RBAC via **[`JCasC`](https://www.jenkins.io/projects/jcasc/)**, and exports **[OpenTelemetry](https://plugins.jenkins.io/opentelemetry/)** pipeline traces to **[Grafana](https://grafana.com/docs/grafana/latest/)**.
-4. **Zero-Click-Ops Lifecycle and Pull-Based [Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/) Bridge**
-    - **[Backstage](https://backstage.io/docs/features/software-templates/)** opens inventory PRs for Day-2 onboarding, production promotes immutable pre-verified digests under strict **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/)** gates, Argo CD reconciles via `ServerSideApply`, and YAML removal triggers automatic Day-3 cleanup.
-
-👉 [**Explore the full Pattern A/B &amp; JSL matrices in Jenkins →**](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [**View the 4-Stage GitOps Lifecycle →**](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · **Reference Repo:** [**`nubenetes/jenkins-backstage-gitops-patterns` ↗**](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
-
-</details>
-
-  </div>
-</div>
-
-## Next-Generation Cloud-Native Platform: Day 0 to Decommission, Extreme FinOps and Multi-Engine GitOps
-
-!!! info "End-to-End Platform Orchestration, Rebuild-Safety Guarantees, NAP Spot FinOps and 4-Engine Pluggable GitOps"
-    Deliver a fully reproducible cloud-native platform spanning **`Day0` Root-of-Trust → `Day1` Throwaway Cluster → `Day2` Operations → Guarded `Decom`** using keyless **[WIF](https://cloud.google.com/iam/docs/workload-identity-federation)**, rebuild-safe **[CNPG](https://cloudnative-pg.io/documentation/current/)** / **[Terraform state locking](https://developer.hashicorp.com/terraform/language/state/locking)**, **[FinOps](https://www.finops.org/framework/)** controls (**[NAP `ci-spot`](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** 60–80% savings, `Day2.scale` park-at-zero, orphan PD sweeps, telemetry volume caps), and a pluggable 4-engine CI switchboard (**[Jenkins](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**). Expand below or read the full rebuild-safety &amp; Spot placement matrices in **[CI/CD Pipelines](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops)** (**Reference Repos:** [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Day0 → Decom · Rebuild-Safe · NAP Spot FinOps · 4 CI Engines · Two-Repo GitOps · k6 &amp; Backstage</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">♻️ Expand Next-Gen Cloud-Native Platform Lifecycle, Extreme FinOps &amp; Multi-Engine GitOps Blueprint</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Next-Generation Cloud-Native Platform Architecture by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Next-Generation Platform Lifecycle diagram" }
-
-</div>
-
-1. **Self-Documenting Lifecycle Ordering &amp; Rebuild-Safety (`Decom + Day1`)**
-    - Alphabetical `DayN.tier.ZZ` workflows serialize Terraform state via **[Workflow Concurrency](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs)**, isolate cloud-admin OIDC gates in **[GitHub Environments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment)**, clear stale `.tflock` &amp; CNPG WAL archives safely on fresh provisions, and tear down L7 LB/NEG chains before VPC destroy.
-2. **Extreme FinOps &amp; Engine-Aware [Spot VM](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms) Placement**
-    - Runs ephemeral **[ARC runners](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)** on scale-to-zero `ci-spot` NAP nodes while keeping RWO-pinned **[Tekton](https://tekton.dev/docs/) / [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, and **[CNPG HA Postgres](https://cloudnative-pg.io/documentation/current/)** on static `pd-standard` nodes (preserving `SSD_TOTAL_GB` quota), plus `Day2.scale` park-at-zero.
-3. **Pluggable 4-Engine Switchboard + Closed-Loop [k6](https://grafana.com/docs/k6/latest/) &amp; [Backstage](https://backstage.io/docs/overview/what-is-backstage/)**
-    - One `config.yaml` toggles **`ci.engine`** (Jenkins/Tekton/ARC/Argo Workflows), **`observability.mode`** ([Grafana](https://grafana.com/docs/grafana/latest/)/[OTel](https://opentelemetry.io/docs/) across Cloud, OSS, Azure, AWS), and **`secrets.backend`** (**[ESO](https://external-secrets.io/latest/)** vs. imperative) backed by **[Semgrep](https://semgrep.dev/docs/)**, **[CodeQL](https://codeql.github.com/docs/)**, and **[Trivy](https://trivy.dev/docs/latest/)**.
-4. **Deliberately Opposite Two-Repo Branch Protections**
-    - The human-authored **Infra Repo** enforces strict GitFlow (`develop → main`), whereas the machine-managed **GitOps Config Repo** allows direct CI image-tag commits on `main` (blocking only history rewrites) so Argo CD deploys seamlessly.
-
-👉 [**Explore the full Rebuild-Safety &amp; Spot FinOps matrices in CI/CD Pipelines →**](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops) · **Reference Repos:** [**`nubenetes/jenkins-2026` ↗**](https://github.com/nubenetes/jenkins-2026) + [**`jenkins-2026-gitops-config` ↗**](https://github.com/nubenetes/jenkins-2026-gitops-config)
-
-</details>
-
-  </div>
-</div>
-
-## Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
-
-!!! info "Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability"
-    Modern Cloud Native monitoring spans **7 unified pillars** via [Grafana Alloy](https://grafana.com/docs/alloy/latest/) and [OpenTelemetry](https://opentelemetry.io/docs/): Metrics ([Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and AI Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)). Pair self-managed **[Grafana 13.3.2 OSS](https://github.com/grafana/grafana/releases/tag/v13.3.2)** (Cross-Dashboard Variables, Notebooks, CVE hardening) with **[Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)** and Assistant Watchers. Expand below or read the full guide in [Grafana Observability](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">📈 Expand 7 Pillars of Observability &amp; Grafana 13.3.2 / Cloud AI Blueprint</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **The 7 Unified Telemetry Pillars (Collected via [Grafana Alloy](https://grafana.com/docs/alloy/latest/))**
-    - Metrics ([Prometheus](https://prometheus.io/docs/introduction/overview/) / [Mimir](https://grafana.com/oss/mimir/)), Logs ([Loki](https://grafana.com/oss/loki/)), Traces ([Tempo](https://grafana.com/oss/tempo/)), Continuous Profiling ([Pyroscope](https://grafana.com/oss/pyroscope/)), Frontend RUM &amp; Synthetics ([Faro](https://grafana.com/oss/faro/) / [k6](https://grafana.com/docs/k6/latest/)), Zero-Code eBPF ([Beyla](https://grafana.com/oss/beyla-ebpf/)), and GenAI/Agentic Telemetry ([OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) / [OpenLIT](https://github.com/openlit/openlit)).
-2. **Grafana 13.3.2 OSS (Self-Managed Core &amp; Hardening)**
-    - Delivers refreshed visual UX, **Cross-Dashboard Variables**, collaborative **Notebooks**, folder provisioning fixes, and [v13.3.2 security patches](https://github.com/grafana/grafana/releases/tag/v13.3.2) ([What's New](https://grafana.com/docs/grafana/latest/whatsnew/)).
-3. **Grafana Cloud Dual AI Plane (Obs *for* AI + AI *for* Obs)**
-    - **Observability *for* AI**: Full LLM/agent trace chains, token spend, and online LLM-as-a-judge evaluations in [Grafana Cloud AI Observability](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/); **AI *for* Observability**: Grafana Assistant &amp; Watchers summarizing traces, investigating latency spikes, and drafting dashboard plans into Notebooks.
-
-👉 [**Explore the full 7-Pillar Observability blueprint and OSS vs. Cloud matrix in Grafana →**](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud)
-
-</details>
-
-  </div>
-</div>
-
-## Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI
-
-!!! info "Turnkey SaaS Telemetry, eBPF Runtime Security, LLM/GPU Observability and Autonomous Bits AI"
-    **[Datadog](https://docs.datadoghq.com/)** unifies all **7 Cloud Native observability pillars** via a single DaemonSet Agent and native [OpenTelemetry OTLP](https://docs.datadoghq.com/opentelemetry/) pipeline: [Metrics](https://docs.datadoghq.com/infrastructure/), [Logs](https://docs.datadoghq.com/logs/), [APM Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiling](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) &amp; [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM/NPM/CWS](https://docs.datadoghq.com/universal_service_monitoring/), and full-stack [LLM Observability](https://docs.datadoghq.com/llm_observability/) + [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/) paired with autonomous **[Bits AI](https://docs.datadoghq.com/bits_ai/)** SRE. Expand below or read the full guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">7 Pillars · Datadog · eBPF USM/CWS · LLM &amp; GPU Obs · Bits AI · Datadog MCP</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🐶 Expand 7 Pillars of Observability &amp; Datadog AI / Bits AI Blueprint</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **The 7 Pillars via Single Agent + OTel ([Kubernetes Monitoring](https://docs.datadoghq.com/containers/kubernetes/))**
-    - Combines [Infrastructure Metrics](https://docs.datadoghq.com/infrastructure/), [Log Management](https://docs.datadoghq.com/logs/), [APM &amp; OTel Traces](https://docs.datadoghq.com/tracing/), [Continuous Profiler](https://docs.datadoghq.com/profiler/), [RUM](https://docs.datadoghq.com/real_user_monitoring/) / [Synthetics](https://docs.datadoghq.com/synthetics/), eBPF [USM](https://docs.datadoghq.com/universal_service_monitoring/) / [NPM](https://docs.datadoghq.com/network_monitoring/performance/) / [CWS](https://docs.datadoghq.com/security/workload_protection/), and [LLM &amp; GPU Telemetry](https://docs.datadoghq.com/llm_observability/).
-2. **Observability *for* AI (Agents, Tokens, Guardrails &amp; GPUs)**
-    - Captures multi-agent reasoning &amp; MCP tool spans, token costs, and hallucination/drift checks in [LLM Observability](https://docs.datadoghq.com/llm_observability/), linked directly to neocloud/cluster GPU utilization and zombie-process waste in [GPU Monitoring](https://docs.datadoghq.com/gpu_monitoring/).
-3. **AI *for* Observability (Autonomous SRE with [Bits AI](https://docs.datadoghq.com/bits_ai/))**
-    - Powered by Scout 1.0, Bits AI and [Watchdog](https://docs.datadoghq.com/watchdog/) automate alert triage, root-cause analysis, and governed Slack remediations while exposing telemetry to coding agents via the [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/).
-
-👉 [**Explore the full 7-Pillar Datadog blueprint and comparison matrix in Monitoring →**](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai)
-
-</details>
-
-  </div>
-</div>
-
-## Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot
-
-!!! info "Troubleshooting in the Flow of Coding — Detect → Investigate → Remediate → Validate on Azure Monitor &amp; Microsoft Foundry"
-    Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), the **Azure Observability Skills Plugin** eliminates manual telemetry, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, API, KQL query, and skill wiring inside **[VS Code Copilot](https://code.visualstudio.com/docs/copilot/overview)** — turning plain-language questions across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** into governed engineering actions. Expand below or read the full walkthrough in [Monitoring and Observability](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP</span>
-
-  <div class="devops-stack-actions" markdown="1">
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧩 Azure Skills Marketplace ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🩺 Expand Azure Observability Skills Plugin (VS Code + GitHub Copilot) Blueprint &amp; Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure Observability Skills Plugin diagram" }
-
-</div>
-
-1. **Zero-Assembly In-Flow Troubleshooting ([`GitHub-Copilot-for-Azure`](https://github.com/microsoft/GitHub-Copilot-for-Azure), [Agent Skills](https://agentskills.io/))**
-    - Unifies troubleshooting instructions, specialist guidance, and telemetry connection workflows directly inside **[GitHub Copilot](https://code.visualstudio.com/docs/copilot/overview)** so teams no longer wire **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** tools, KQL queries, or APIs manually before diagnosing an incident.
-2. **Closed-Loop Recovery (`Detect → Investigate → Remediate → Validate`)**
-    - **Detect** evidence-backed health findings → **Investigate** focused dependency paths across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, and **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)** → **Remediate** with mitigation/prevention options → **Validate** post-fix recovery baselines.
-3. **Built on Azure Monitor, AKS &amp; Microsoft Foundry Guidance**
-    - Targets slow Azure APIs, failing **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** agents, **[AKS Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** pod issues, and fired production alerts while preserving Entra ID and RBAC control.
-4. **5-Step VS Code Quick Start ([Ignite 2026 Blog](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940))**
-    - Install via the README → open your app in VS Code → start a fresh Copilot chat → point to an Azure App/API/AKS/Foundry agent → ask in plain language.
-
-👉 [**Explore the full 4-stage table &amp; open-source counterparts in Monitoring →**](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot) · [🧩 **Open Azure Skills Repo** ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure)
-
-</details>
-
-  </div>
-</div>
-
-## Career and Architecture Blueprint: AI Engineer vs. ML Engineer
+### Career and Architecture Blueprint: AI Engineer vs. ML Engineer
 
 !!! info "Model Layer vs. Product Layer — Shared Overlap Bridge and Engineering On-Ramp"
     **ML Engineers** build and optimize the **model and GPU compute layer** ([PyTorch](https://pytorch.org/docs/stable/index.html), [Hugging Face Transformers](https://huggingface.co/docs/transformers/index), [PEFT](https://huggingface.co/docs/peft/index), [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html), [vLLM](https://docs.vllm.ai/en/latest/), [KServe](https://kserve.github.io/website/)), whereas **AI Engineers** build the **product and agentic layer** ([LlamaIndex](https://docs.llamaindex.ai/en/stable/), [Qdrant](https://qdrant.tech/documentation/), [LangGraph](https://langchain-ai.github.io/langgraph/), [Google ADK](https://google.github.io/adk-docs/), [MCP](https://modelcontextprotocol.io/introduction), [Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html), [Promptfoo](https://www.promptfoo.dev/docs/intro/), [DeepEval](https://docs.confident-ai.com/), [Ragas](https://docs.ragas.io/en/stable/)). Both share CI/CD, evals, and [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) on [Kubernetes](https://kubernetes.io/docs/home/). Expand below or read the full comparison in [AI Engineering](ai-engineering.md#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer).
@@ -2425,275 +2719,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - Roles overlap across evals, containers, targeted fine-tuning, and FinOps telemetry—always read the JD beyond the title; engineers from Software, IT, DevOps, and SRE backgrounds enter fastest via AI Engineering.
 
 👉 [**Explore the full AI Engineer vs. ML Engineer matrix and blueprint in AI Engineering →**](ai-engineering.md#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer)
-
-</details>
-
-  </div>
-</div>
-
-## Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes
-
-!!! info "Zero ZooKeeper (KRaft-Only), Tiered Storage, Share Groups (KIP-932) and Real-Time AI Spine"
-    Modern **[Apache Kafka 4.x](https://kafka.apache.org/documentation/)** eliminates ZooKeeper via [KRaft](https://kafka.apache.org/documentation/#kraft), offloads cold segments to S3/GCS/Blob with [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage), adds queue-style **[Share Groups (KIP-932)](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)**, and runs declaratively on [Kubernetes](https://kubernetes.io/docs/home/) via [Strimzi](https://strimzi.io/documentation/) alongside [Cruise Control](https://github.com/linkedin/cruise-control), [Debezium CDC](https://debezium.io/documentation/), [Apicurio Registry](https://www.apicur.io/registry/), [CloudEvents](https://cloudevents.io/), and [Apache Flink](https://nightlies.apache.org/flink/flink-docs-stable/). Expand below or read the full guide in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium &amp; Flink · AI Backbone</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🌊 Expand Modern Apache Kafka 4.x on Kubernetes Blueprint</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-1. **KRaft-Only Core &amp; Tiered Object Storage ([Kafka Docs](https://kafka.apache.org/documentation/), [KRaft](https://kafka.apache.org/documentation/#kraft), [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage))**
-    - Native Raft metadata quorum removes ZooKeeper operational complexity while [Tiered Storage](https://kafka.apache.org/documentation/#tiered_storage) bounds local NVMe costs by offloading older log segments to S3, GCS, or Azure Blob.
-2. **Kubernetes-Native Strimzi, CDC &amp; Flink ([Strimzi](https://strimzi.io/documentation/), [Cruise Control](https://github.com/linkedin/cruise-control), [Debezium](https://debezium.io/documentation/), [Apicurio](https://www.apicur.io/registry/), [Flink](https://nightlies.apache.org/flink/flink-docs-stable/))**
-    - Declarative `KafkaNodePool` GitOps CRDs, automated mTLS certificates, [Cruise Control](https://github.com/linkedin/cruise-control) partition rebalancing, and stateful event-time processing pipelines landing into [Apache Iceberg](https://iceberg.apache.org/docs/latest/) lakehouse tables.
-3. **Queues for Kafka &amp; AI Agent Async Backbone ([CloudEvents](https://cloudevents.io/), [KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka), [KEDA](https://keda.sh/docs/latest/), [OpenTelemetry](https://opentelemetry.io/docs/))**
-    - [Share Groups](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka) bridge pub/sub streaming with [KEDA](https://keda.sh/docs/latest/)-autoscaled worker queues while real-time CDC feeds live RAG vector indexes and [OpenTelemetry](https://opentelemetry.io/docs/) SLO dashboards.
-
-👉 [**Explore the full Modern Kafka 4.x blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes)
-
-</details>
-
-  </div>
-</div>
-
-## Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives
-
-!!! info "Event Streams vs. Message Delivery (Different Message Lifecycles) — Kafka vs. RabbitMQ, Redpanda, Diskless S3, NATS and Pulsar"
-    Both enable asynchronous communication between services with different **message lifecycles**: **[Apache Kafka 4.x](https://kafka.apache.org/documentation/#log) focuses on event streams (a history book)**—storing events in topics/partitions indexed by offsets so **events remain retained** after reading for replayability, real-time analytics, and event-driven architectures; **[RabbitMQ](https://www.rabbitmq.com/docs/queues) focuses on message delivery (a to-do list)**—routing messages via [exchanges](https://www.rabbitmq.com/docs/exchanges) into queues so workers process each task once and **remove it on [acknowledgment (`ACK`)](https://www.rabbitmq.com/docs/confirms)** (ideal for task queues, background jobs, workload distribution, flexible routing, and [DLX retries](https://www.rabbitmq.com/docs/dlx)). Beyond that split, compare **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3 engines (**[WarpStream](https://docs.warpstream.com/)**, **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
-
-  <div class="devops-stack-actions" markdown="1">
-
-[⚖️ Diagram 1: Event Streams vs. Message Delivery ↗](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 Diagram 2: 6-Engine Matrix ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">⚖️ Expand Apache Kafka vs. RabbitMQ &amp; Modern Streaming Alternatives (2 Companion Diagrams)</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Event Streams vs. Message Delivery)" }
-
-</div>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: 6-Archetype Streaming Alternatives Matrix" }
-
-</div>
-
-1. **Message Lifecycle Split: [Apache Kafka](https://kafka.apache.org/documentation/#log) (Event Streams / History Book) vs. [RabbitMQ](https://www.rabbitmq.com/docs/queues) (Message Delivery / To-Do List)**
-    - Choose **[Kafka 4.x](https://kafka.apache.org/documentation/)** (`Producer` → `Topic/Partition` → `Consumer by Offset` → **Event Retained**) when you need event history, replayability, real-time analytics, event-driven architectures, and multi-service fan-out. Choose **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** (`Producer` → [Exchange](https://www.rabbitmq.com/docs/exchanges) → [Queue](https://www.rabbitmq.com/docs/queues) → worker [`ACK`](https://www.rabbitmq.com/docs/confirms) → **Message Removed**, plus [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues), [DLX retries](https://www.rabbitmq.com/docs/dlx), and [Streams](https://www.rabbitmq.com/docs/streams)) for reliable task delivery, background jobs, workload distribution, and flexible routing—without paying Kafka's ops overhead for a plain job queue.
-2. **Kafka-Compatible &amp; Cloud Native Engines ([Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/), [AutoMQ](https://docs.automq.com/), [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [Pulsar](https://pulsar.apache.org/docs/))**
-    - Pick **Redpanda** for zero-JVM C++ tail latency, **Diskless S3** (`WarpStream`/`AutoMQ`) to cut cross-AZ replication bills, **NATS JetStream** for lightweight Go/Edge/AI buses, and **Pulsar** for decoupled BookKeeper multi-tenancy.
-3. **Cloud-Managed Streaming Tier ([Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
-    - Managed serverless engines offload broker patching and cross-AZ operations when zero stateful Kubernetes overhead outweighs multi-cloud OSS portability.
-
-👉 [**Explore the full RabbitMQ vs. Kafka mental model &amp; 6-archetype matrix in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
-
-</details>
-
-  </div>
-</div>
-
-## Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives
-
-!!! info "Objective Two-Axis Guide for Banking, Insurance and Omnichannel Retail — Integration Engine (EAI) vs. Event Log"
-    **[TIBCO BusinessWorks Container Edition (`BWCE`)](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** and unified **[TIBCO BusinessWorks 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks)** now integrate natively with **Kubernetes** and **Red Hat OpenShift** via slimmer [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker) OCI images, **[OpenTelemetry](https://opentelemetry.io/docs/)** OTLP traces, **[TIBCO Platform](https://docs.tibco.com/products/tibco-platform)** Data Planes &amp; **MCP Hub**, or pure **[Argo CD](https://argo-cd.readthedocs.io/en/stable/) + [Backstage](https://backstage.io/docs/overview/what-is-backstage/) GitOps** ([`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)). Because **BWCE is an EAI/orchestration engine** while **[Kafka 4.x](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, **[Redpanda](https://docs.redpanda.com/current/home/)**, **[NATS](https://docs.nats.io/nats-concepts/jetstream)**, and **[Pulsar](https://pulsar.apache.org/docs/)** are **transport brokers**, evaluate BWCE across both **Transport vs. Mediation** and **Direct Integration Peers** (**[Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/)**, **[Temporal](https://docs.temporal.io/)**, **[Quarkus](https://quarkus.io/guides/)/[Spring](https://spring.io/projects/spring-integration)**, **[MuleSoft](https://docs.mulesoft.com/general/)**, **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)**). Expand below or read the complete vendor-neutral matrices in [Message Queue and Streaming](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub</span>
-
-  <div class="devops-stack-actions" markdown="1">
-
-[🏦 Diagram 1: BWCE vs. Kafka ↗](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧭 Diagram 2: Two-Axis Alternatives Matrix ↗](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🏦 Expand Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka, Brokers &amp; Cloud-Native Integration Peers (2 Companion Diagrams)</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Modern TIBCO BWCE vs. Apache Kafka 4.x" }
-
-</div>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: TIBCO BWCE Two-Axis Alternatives Matrix" }
-
-</div>
-
-1. **Cloud-Native BWCE on Kubernetes &amp; OpenShift ([BW 6.12 LTS / 6.13](https://docs.tibco.com/products/tibco-activematrix-businessworks), [`bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker), [TIBCO Platform](https://docs.tibco.com/products/tibco-platform))**
-    - Combines slimmer Java 17+ OCI images, native **[OpenTelemetry](https://opentelemetry.io/docs/)** (`bw.engine.opentelemetry.enable=true`), and `bw5ToCE` migration with either vendor Data Planes or pure OpenShift `4.20+` GitOps (**[`nubenetes/jenkins-without-git-parameter-bwce`](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)**, **[`jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce)**, **[`global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)**).
-2. **Objective Split: [TIBCO BWCE](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition) (EAI Mediator) vs. [Apache Kafka 4.x](https://kafka.apache.org/documentation/) (Event Log) — and Hybrid Synergy**
-    - Choose **BWCE** for SAP/Mainframe/SWIFT/EDI/SOAP mediation and protecting 500+ audited BW flows; choose **Kafka + code** for multi-TB replay, high-volume fan-out, and AI-coded microservices; **combine both** ([BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka)) so BWCE adapts legacy cores into clean Kafka streams.
-3. **Two-Axis Comparison vs. Brokers &amp; Direct EAI Peers ([Camel Quarkus](https://camel.apache.org/camel-quarkus/next/), [Temporal](https://docs.temporal.io/), [RabbitMQ](https://www.rabbitmq.com/docs), [NATS](https://docs.nats.io/nats-concepts/jetstream))**
-    - **Axis A (Brokers)**: RabbitMQ/[EMS](https://docs.tibco.com/products/tibco-enterprise-message-service), Redpanda, WarpStream, NATS, and Pulsar handle message transport underneath or beside EAI; **Axis B (True EAI/Workflow Peers)**: **Apache Camel Quarkus** leads OSS license-exit (`€0`, 300+ EIPs), **Temporal** leads code-first durable sagas, and **MuleSoft / Logic Apps** lead SaaS iPaaS.
-4. **Agentic AI &amp; [MCP](https://modelcontextprotocol.io/introduction) Positioning**
-    - Regulated enterprises expose audited BWCE banking/ERP flows as **governed MCP tools** (via TIBCO Platform MCP Hub or MCP gateways) for safe transactional actions, while **Kafka 4.x** streams live CDC into RAG vector indexes and async multi-agent backbones.
-
-👉 [**Explore the full vendor-neutral TIBCO BWCE vs. Kafka, Brokers &amp; Camel/Temporal matrices in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives)
-
-</details>
-
-  </div>
-</div>
-
-## Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
-
-!!! info "Good Architecture Combines Both — REST for Direct Responses, Events for Downstream Reactions"
-    Not every service needs to know about every other service, and not every operation needs an immediate response. **[REST APIs](https://www.rfc-editor.org/rfc/rfc9110)** ([OpenAPI](https://spec.openapis.org/oas/latest.html)) shine for **immediate request/response**, straightforward contracts, and predictable execution when a caller needs an answer right now; **Event-Driven Architecture** ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/)) excels at **asynchronous communication**, looser coupling, independent processing, and multi-system fan-out (with explicit engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**). Expand below or read the full hybrid guide in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents</span>
-
-  <div class="devops-stack-actions" markdown="1">
-
-[⚖️ Open Full-Page Diagram ↗](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">⚖️ Expand REST APIs vs. Event-Driven Architecture &amp; Hybrid Order Flow Diagram</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST APIs vs. Event-Driven Architecture" }
-
-</div>
-
-1. **Synchronous REST APIs ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110), [OpenAPI 3.1](https://spec.openapis.org/oas/latest.html))**
-    - Deliver immediate request/response, straightforward communication, and predictable execution when callers need instant validation, reads, or command acceptance (e.g., `POST /orders` returning `201 Created`).
-2. **Asynchronous Event-Driven Architecture &amp; Hybrid Order Flow ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/), [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html))**
-    - Combine synchronous checkout acceptance with asynchronous `OrderPlaced` events on Kafka/RabbitMQ/NATS so confirmation emails, analytics processing, loyalty points, and notifications react independently without blocking the user.
-3. **Event-Driven Operational Guardrails ([OpenTelemetry Messaging SemConv](https://opentelemetry.io/docs/specs/semconv/messaging/))**
-    - Account for asynchronous complexity upfront: bounded **retries &amp; Dead-Letter Queues**, **idempotency keys**, **partition ordering**, and end-to-end trace propagation.
-
-👉 [**Explore the full REST vs. Event-Driven guide in APIs →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [**Compare Messaging &amp; Streaming Brokers →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
-
-</details>
-
-  </div>
-</div>
-
-## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
-
-!!! info "Not All AI Gateways Do the Same Job"
-    **API Gateway**, **LLM Gateway**, and **AI Proxy** may sound interchangeable, but each solves a distinct problem in a growing AI stack: managing application traffic, managing model providers, and inspecting/controlling individual AI requests.
-    Explore full API and GenAI gateway references in the [APIs Hub](api.md) or the [AI Agents and MCP Hub](ai-agents-mcp.md).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-visual" markdown="1">
-
-[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-  </div>
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">LLM Gateway · API Gateway · AI Proxy · AI Architecture</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-### The 3 Main Types of Gateways
-
-- ✅ **1. LLM Gateway — Managing Multiple AI Models** ([AI Infrastructure and Cloud](ai-eng-infra-cloud.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md)): Provides one unified interface between applications/agents and multiple foundation-model providers.
-    - **Core capabilities**: Routes requests to the right model, switches across OpenAI, Anthropic, Gemini, and open-weight endpoints, enforces virtual-key budgets and rate limits, handles retries and provider failover, and tracks token usage and team costs.
-    - **Popular tools**: `Portkey`, `Kong AI Gateway`, `OpenRouter`.
-- ✅ **2. API Gateway — Managing Application Traffic** ([APIs](api.md) · [Kubernetes Networking](kubernetes-networking.md)): Controls how web, mobile, and partner clients communicate with backend microservices at a single public entry point.
-    - **Core capabilities**: Authenticates and authorizes callers, applies client rate limits, routes traffic to microservices, enforces API access policies, and aggregates responses from multiple downstream services.
-    - **Popular tools**: `AWS API Gateway`, `Apigee`, `Azure API Management` (and Kubernetes `Gateway API` / `Envoy` implementations).
-- ✅ **3. AI Proxy — Controlling AI Requests** ([Production Evals and Observability](ai-eng-prod-evals.md) · [AI Agents and MCP](ai-agents-mcp.md)): Sits drop-in between an application and LLM APIs (often via a simple base-URL change) to inspect, protect, and monitor AI traffic.
-    - **Core capabilities**: Inspects incoming prompts and outgoing responses, masks sensitive PII before egress, caches eligible responses to cut latency and cost, forwards misses to model APIs, and logs traces, prompts, and latency.
-    - **Popular tools**: `Helicone`, `LiteLLM Proxy`, `Cloudflare AI Gateway`.
-
-### Key Difference and Architectural Takeaway
-
-- **API Gateway** manages access to **backend services**.
-- **LLM Gateway** manages access to **AI models**.
-- **AI Proxy** controls, caches, masks, and monitors **AI requests**.
-
-Capabilities often overlap—and some platforms cover more than one role—but scaling production AI requires more than wiring an LLM to an API: you need **traffic control, cost visibility, and multi-provider reliability**.
-
-  </div>
-</div>
-
-## Kubernetes 1.38 (KEP-4960): Container Stop Signals
-
-!!! info "Manifest-Level Graceful Shutdown Without Rebuilding Container Images"
-    Many workloads such as NGINX treat `SIGTERM` as a fast shutdown and expect `SIGQUIT` to drain in-flight requests cleanly. **KEP-4960 (Container Stop Signals)**—alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**—lets you set `lifecycle.stopSignal` directly in Pod and Deployment manifests instead of rebuilding container images.
-    Read the full unfolded guide in [Kubernetes Releases](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) or browse the [Kubernetes Hub](kubernetes.md).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🛑 Expand Kubernetes 1.38 (KEP-4960) Container Stop Signals Diagram and Breakdown</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
-
-</div>
-
-### Why SIGTERM Breaks Zero-Downtime Rollouts
-
-- **Abrupt termination during routine cluster events**: Rolling deployments, node drains, autoscaling scale-downs, and spot instance reclamations all send a shutdown signal to containers—historically defaulting to `SIGTERM`.
-- **Workload mismatch (NGINX classic case)**: NGINX treats `SIGTERM` as a fast shutdown trigger instead of a graceful drain, requiring `SIGQUIT` to finish active in-flight requests cleanly; sending `SIGTERM` drops live requests and produces intermittent release errors.
-- **Dockerfile `STOPSIGNAL` limits**: Baking `STOPSIGNAL` into an image fails when consuming vendor images, unmodified public base images, or sharing one image across environments that need different shutdown behavior.
-
-### How KEP-4960 Works in Kubernetes 1.38
-
-- **Beta graduation (`sig-node`)**: Introduced as alpha in Kubernetes `1.33` and graduating to beta in **`1.38`**, KEP-4960 adds `containers[].lifecycle.stopSignal` to the Pod specification so platform teams control shutdown behavior declaratively in YAML.
-- **Signal precedence order**: **`1.` Pod manifest `lifecycle.stopSignal`** overrides **`2.` container image `STOPSIGNAL`**, which overrides **`3.` runtime default `SIGTERM`**.
-- **CRI propagation and observability**: The `kubelet` passes the resolved signal over the Container Runtime Interface (CRI) to `containerd` or `CRI-O` ([Container Managers](container-managers.md)), and the active signal in use is reported back in `status.containerStatuses[].stopSignal` ([Kubernetes Troubleshooting](kubernetes-troubleshooting.md)).
-
-### Prerequisites Before Enabling in Production
-
-- **Set `spec.os.name` explicitly**: Required because the Kubernetes API server validates `stopSignal` against the target OS—`linux` supports standard POSIX signals (`SIGTERM`, `SIGINT`, `SIGQUIT`, etc.), whereas `windows` accepts only `SIGTERM` and `SIGKILL`.
-- **Verify container runtime CRI support**: Check your `containerd` or `CRI-O` version before rollout; older runtimes ignore the new CRI field and fall back to image/default behavior.
-- **Align grace periods ([Kubernetes](kubernetes.md) · [DevOps](devops.md))**: Pair `stopSignal` with an adequate `terminationGracePeriodSeconds` so in-flight connections drain cleanly before `SIGKILL` is sent.
-
-👉 [**Open the full unfolded guide in Kubernetes Releases →**](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals)
 
 </details>
 

@@ -123,15 +123,19 @@ class TestAIGateways(unittest.TestCase):
                 f"Linked V2 target v2-docs/{target} does not exist",
             )
 
-        for rel in ("v2-docs/index.md", "v2-docs/api.md"):
+        for rel, expected_heading in (
+            ("v2-docs/index.md", "### AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy"),
+            ("v2-docs/api.md", "## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy"),
+        ):
             with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
                 txt = f.read()
             self.assertIn("images/nubenetes_ai_gateways_comparison.svg", txt, f"{rel} missing SVG embed")
-            self.assertIn(
-                "## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy",
-                txt,
-                f"{rel} missing heading",
-            )
+            self.assertIn(expected_heading, txt, f"{rel} missing heading")
+            section_txt = txt.split(expected_heading, 1)[1].split("\n## ", 1)[0]
+            if rel == "v2-docs/index.md":
+                self.assertIn('<details class="devops-stack-details"', section_txt)
+            else:
+                self.assertNotIn("<details", section_txt)
             for h in re.findall(r"^#{1,6}\s+(.+)$", txt, re.MULTILINE):
                 if "AI Gateways Compared" in h or "The 3 Main Types of Gateways" in h or "Key Difference" in h:
                     self.assertNotIn("&", h)

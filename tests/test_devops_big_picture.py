@@ -166,11 +166,14 @@ class TestDevOpsBigPicture(unittest.TestCase):
                 f"Linked V2 target v2-docs/{target} does not exist",
             )
 
-        for rel in ("v2-docs/index.md", "v2-docs/devops.md"):
+        for rel, expected_heading in (
+            ("v2-docs/index.md", "### The DevOps Big Picture: From ls to kubectl"),
+            ("v2-docs/devops.md", "## The DevOps Big Picture: From ls to kubectl"),
+        ):
             with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
                 txt = f.read()
             self.assertIn("images/devops-big-picture.svg", txt, f"{rel} missing SVG embed")
-            self.assertIn("## The DevOps Big Picture: From ls to kubectl", txt, f"{rel} missing heading")
+            self.assertIn(expected_heading, txt, f"{rel} missing heading")
             self.assertIn("Platform Layer", txt, f"{rel} missing Platform Layer bullet")
             self.assertIn("Day 2 Operations", txt, f"{rel} missing Day 2 Operations bullet")
             # Ensure heading complies with Mandate 32 (no & or emoji in headings)
@@ -183,10 +186,11 @@ class TestDevOpsBigPicture(unittest.TestCase):
         self.assertIn("/images/container_with_cars_v2.png", index_txt)
         self.assertIn("The High-Density Vision", index_txt)
 
-        # Ensure standalone digest refresh marker preserves the DevOps Big Picture section
+        # Ensure standalone digest refresh marker preserves the Foundations category / DevOps Big Picture section
         with open(os.path.join(REPO_ROOT, "src/v2_optimizer.py"), "r", encoding="utf-8") as f:
             opt_src = f.read()
-        self.assertIn("## The DevOps Big Picture: From ls to kubectl", opt_src)
+        self.assertIn("## Foundations, Kubernetes and Multi-Cloud Security", opt_src)
+        self.assertIn("build_devops_big_picture_section", opt_src)
 
 
 if __name__ == "__main__":
