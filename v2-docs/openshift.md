@@ -21,6 +21,41 @@ description: "Top OpenShift resources for 2026, AI-ranked: Amazon Red Hat OpenSh
 !!! abstract "Deep-Dive Topic Pages"
     [OCP 5 (Latest)](ocp5.md) · [OCP 4](ocp4.md) · [OCP 3 (Legacy)](ocp3.md) · [OpenShift Pipelines](openshift-pipelines.md) · [OpenShift AI (RHOAI)](enterprise-ai-platforms.md)
 
+## Architectural Blueprint: Red Hat OpenShift 4.20 Data Plane Evolution (OVN-Kubernetes, Gateway API and Istio Ambient Mesh)
+
+!!! info "From Legacy HAProxy Routes and Envoy Sidecars to a Converged, Sidecarless OpenShift Data Plane"
+    In **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) 4.20**, platform networking converges across three complementary layers: **[OVN-Kubernetes](https://ovn-kubernetes.io/)** (adding native BGP pod and User-Defined Network announcements, deterministic `EgressIP` / `EgressFirewall`, and multivendor **[OPI DPU](https://opiproject.org/)** hardware offload over Geneve), **[Kubernetes Gateway API v1](https://gateway-api.sigs.k8s.io/)** (tri-persona RBAC via `GatewayClass` → `Gateway` → `HTTPRoute` / `GRPCRoute` / `TLSRoute` paired with **[Kuadrant](https://docs.kuadrant.io/)** policy attachment and **[cert-manager](https://cert-manager.io/docs/)**), and **[Red Hat OpenShift Service Mesh 3.x](https://www.redhat.com/en/technologies/cloud-computing/openshift/service-mesh)** powered by sidecarless **[Istio Ambient Mesh](https://istio.io/latest/docs/ambient/overview/)** (per-node Rust **[`ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** at `~15 MB`/node over **[HBONE](https://istio.io/latest/docs/ambient/architecture/hbone/)** TCP `15008` plus on-demand Envoy **[Waypoint proxies](https://istio.io/latest/docs/ambient/usage/waypoint/)**).
+
+### 3-Way OpenShift 4.20 Data Plane Comparison
+
+| Capability or Dimension | Legacy OpenShift `Route` (`route.openshift.io`) | Kubernetes Gateway API (`gateway.networking.k8s.io`) | Istio Ambient Mesh (`OSSM 3.x`) |
+| :--- | :--- | :--- | :--- |
+| **Primary Traffic Scope** | **North-South Only**: External cluster edge ingress | **North-South and Cross-Namespace**: Ingress, egress, multi-cloud | **East-West and North-South**: Zero-trust pod/VM/AI mesh + ingress |
+| **Proxy Data Plane Engine** | HAProxy managed by cluster Ingress Operator | Envoy proxies or cloud-native Gateways (**[AWS VPC Lattice](https://docs.aws.amazon.com/vpc-lattice/latest/ug/what-is-vpc-lattice.html)**, **[Azure AGC](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)**, **[GKE Gateway](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)**) | **[`ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** (Rust L4 DaemonSet) + on-demand Envoy L7 **[Waypoints](https://istio.io/latest/docs/ambient/usage/waypoint/)** |
+| **mTLS and Identity** | `edge`, `reencrypt`, `passthrough` (no pod-to-pod mTLS) | Listener TLS and backend validation via **[TLS / Backend TLS](https://gateway-api.sigs.k8s.io/guides/tls/)** | Automated full-mesh **[SPIFFE](https://spiffe.io/docs/latest/spiffe-about/overview/)** X.509 mTLS (`24h` cert rotation) |
+| **Per-Pod Overhead and Restarts** | Negligible (central HAProxy router pods only) | Low (dedicated Envoy pods scaled per edge gateway) | **0 MB pod sidecars** (`~15 MB/node` L4); zero pod restarts on enrollment |
+| **Persona RBAC Separation** | Monolithic host-bound `Route` in developer namespace | **Tri-Persona Separation**: Platform (`GatewayClass`) → Admin (`Gateway`) → Dev (`Route`) | Infra owns `ztunnel`; app teams bind `HTTPRoute` via **[Cross-Namespace `ReferenceGrant`](https://gateway-api.sigs.k8s.io/guides/multiple-ns/)** |
+| **Advanced Workloads and Protocols** | HTTP/HTTPS/WebSockets; brittle HAProxy snippets | **[HTTP](https://gateway-api.sigs.k8s.io/guides/http-routing/)**, **[Canary Splits](https://gateway-api.sigs.k8s.io/guides/traffic-splitting/)**, **[gRPC (`vLLM`)](https://gateway-api.sigs.k8s.io/guides/grpc-routing/)** and `TLSRoute` (`KubeVirt`) | Full L7 policies via Waypoints + agentless **[KubeVirt](https://kubevirt.io/user-guide/)** VMs and streaming **[`vLLM`](https://docs.vllm.ai/en/latest/)** gRPC |
+
+### Architectural Decision Guide: When to Adopt Istio Ambient vs. Alternatives
+
+| Operational Scenario | Recommended Data Plane Choice | Engineering Rationale |
+| :--- | :--- | :--- |
+| **Brownfield Enterprise Microservices, Batch Jobs, Databases** | **Adopt Istio Ambient (`OSSM 3.x`)** | Namespace label (`istio.io/dataplane-mode=ambient`) enables immediate SPIFFE mTLS with zero YAML edits, zero pod restarts, and eliminates legacy Envoy sidecar `Job` exit deadlocks. |
+| **Converged KubeVirt VMs, `vLLM` AI Inference, Single Node OpenShift (`SNO`)** | **Adopt Istio Ambient (`OSSM 3.x`)** | Agentless encryption across **[OVN-Kubernetes](https://docs.okd.io/latest/networking/ovn_kubernetes_network_provider/about-ovn-kubernetes.html)** Geneve tunnels, zero-copy L4 streaming for gRPC without L7 proxy buffering, and `~15 MB` edge footprint. |
+| **Pure North-South API Ingress, Canaries and Multi-Cloud Parity** | **Standalone [Gateway API v1](https://gateway-api.sigs.k8s.io/)** | Delivers `90/10` weighted splits, header overrides, **[Kuadrant](https://docs.kuadrant.io/)** OIDC/rate-limits, and cross-cloud portability without East-West mesh operational scope. |
+| **Hostile Untrusted Multi-Tenancy or Custom In-Pod `Wasm` Filters** | **Retain Legacy Sidecar Mesh** | When tenants on shared worker nodes cannot share a node-level `ztunnel` cryptographic trust boundary or require in-pod localhost `EnvoyFilter` / `Wasm` hooks. |
+| **Secondary CNI Interfaces (`Multus`, `SR-IOV`, `DPDK`, `IPVLAN`)** | **OVN `NetworkPolicy` or App TLS** | Istio CNI intercepts primary `eth0` only; traffic traversing secondary telco interfaces bypasses `ztunnel` unencrypted and requires CNI or application TLS controls. |
+
+<center markdown="1">
+
+[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes showing OVN-Kubernetes CNI, Gateway API v1 and Sidecarless Istio Ambient Mesh](/images/nubenetes_openshift_420_data_plane_evolution.svg)](/images/nubenetes_openshift_420_data_plane_evolution.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+
 ## AI
 
 ### Enterprise AI Platforms

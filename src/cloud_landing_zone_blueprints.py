@@ -1627,4 +1627,114 @@ Building all nine layers simultaneously overwhelms small platform teams. Treat K
 
 *Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero Trust Security](zero-trust-security.md) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
 """,
+    "openshift.md": """## Architectural Blueprint: Red Hat OpenShift 4.20 Data Plane Evolution (OVN-Kubernetes, Gateway API and Istio Ambient Mesh)
+
+!!! info "From Legacy HAProxy Routes and Envoy Sidecars to a Converged, Sidecarless OpenShift Data Plane"
+    In **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) 4.20**, platform networking converges across three complementary layers: **[OVN-Kubernetes](https://ovn-kubernetes.io/)** (adding native BGP pod and User-Defined Network announcements, deterministic `EgressIP` / `EgressFirewall`, and multivendor **[OPI DPU](https://opiproject.org/)** hardware offload over Geneve), **[Kubernetes Gateway API v1](https://gateway-api.sigs.k8s.io/)** (tri-persona RBAC via `GatewayClass` → `Gateway` → `HTTPRoute` / `GRPCRoute` / `TLSRoute` paired with **[Kuadrant](https://docs.kuadrant.io/)** policy attachment and **[cert-manager](https://cert-manager.io/docs/)**), and **[Red Hat OpenShift Service Mesh 3.x](https://www.redhat.com/en/technologies/cloud-computing/openshift/service-mesh)** powered by sidecarless **[Istio Ambient Mesh](https://istio.io/latest/docs/ambient/overview/)** (per-node Rust **[`ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** at `~15 MB`/node over **[HBONE](https://istio.io/latest/docs/ambient/architecture/hbone/)** TCP `15008` plus on-demand Envoy **[Waypoint proxies](https://istio.io/latest/docs/ambient/usage/waypoint/)**).
+
+### 3-Way OpenShift 4.20 Data Plane Comparison
+
+| Capability or Dimension | Legacy OpenShift `Route` (`route.openshift.io`) | Kubernetes Gateway API (`gateway.networking.k8s.io`) | Istio Ambient Mesh (`OSSM 3.x`) |
+| :--- | :--- | :--- | :--- |
+| **Primary Traffic Scope** | **North-South Only**: External cluster edge ingress | **North-South and Cross-Namespace**: Ingress, egress, multi-cloud | **East-West and North-South**: Zero-trust pod/VM/AI mesh + ingress |
+| **Proxy Data Plane Engine** | HAProxy managed by cluster Ingress Operator | Envoy proxies or cloud-native Gateways (**[AWS VPC Lattice](https://docs.aws.amazon.com/vpc-lattice/latest/ug/what-is-vpc-lattice.html)**, **[Azure AGC](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)**, **[GKE Gateway](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)**) | **[`ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** (Rust L4 DaemonSet) + on-demand Envoy L7 **[Waypoints](https://istio.io/latest/docs/ambient/usage/waypoint/)** |
+| **mTLS and Identity** | `edge`, `reencrypt`, `passthrough` (no pod-to-pod mTLS) | Listener TLS and backend validation via **[TLS / Backend TLS](https://gateway-api.sigs.k8s.io/guides/tls/)** | Automated full-mesh **[SPIFFE](https://spiffe.io/docs/latest/spiffe-about/overview/)** X.509 mTLS (`24h` cert rotation) |
+| **Per-Pod Overhead and Restarts** | Negligible (central HAProxy router pods only) | Low (dedicated Envoy pods scaled per edge gateway) | **0 MB pod sidecars** (`~15 MB/node` L4); zero pod restarts on enrollment |
+| **Persona RBAC Separation** | Monolithic host-bound `Route` in developer namespace | **Tri-Persona Separation**: Platform (`GatewayClass`) → Admin (`Gateway`) → Dev (`Route`) | Infra owns `ztunnel`; app teams bind `HTTPRoute` via **[Cross-Namespace `ReferenceGrant`](https://gateway-api.sigs.k8s.io/guides/multiple-ns/)** |
+| **Advanced Workloads and Protocols** | HTTP/HTTPS/WebSockets; brittle HAProxy snippets | **[HTTP](https://gateway-api.sigs.k8s.io/guides/http-routing/)**, **[Canary Splits](https://gateway-api.sigs.k8s.io/guides/traffic-splitting/)**, **[gRPC (`vLLM`)](https://gateway-api.sigs.k8s.io/guides/grpc-routing/)** and `TLSRoute` (`KubeVirt`) | Full L7 policies via Waypoints + agentless **[KubeVirt](https://kubevirt.io/user-guide/)** VMs and streaming **[`vLLM`](https://docs.vllm.ai/en/latest/)** gRPC |
+
+### Architectural Decision Guide: When to Adopt Istio Ambient vs. Alternatives
+
+| Operational Scenario | Recommended Data Plane Choice | Engineering Rationale |
+| :--- | :--- | :--- |
+| **Brownfield Enterprise Microservices, Batch Jobs, Databases** | **Adopt Istio Ambient (`OSSM 3.x`)** | Namespace label (`istio.io/dataplane-mode=ambient`) enables immediate SPIFFE mTLS with zero YAML edits, zero pod restarts, and eliminates legacy Envoy sidecar `Job` exit deadlocks. |
+| **Converged KubeVirt VMs, `vLLM` AI Inference, Single Node OpenShift (`SNO`)** | **Adopt Istio Ambient (`OSSM 3.x`)** | Agentless encryption across **[OVN-Kubernetes](https://docs.okd.io/latest/networking/ovn_kubernetes_network_provider/about-ovn-kubernetes.html)** Geneve tunnels, zero-copy L4 streaming for gRPC without L7 proxy buffering, and `~15 MB` edge footprint. |
+| **Pure North-South API Ingress, Canaries and Multi-Cloud Parity** | **Standalone [Gateway API v1](https://gateway-api.sigs.k8s.io/)** | Delivers `90/10` weighted splits, header overrides, **[Kuadrant](https://docs.kuadrant.io/)** OIDC/rate-limits, and cross-cloud portability without East-West mesh operational scope. |
+| **Hostile Untrusted Multi-Tenancy or Custom In-Pod `Wasm` Filters** | **Retain Legacy Sidecar Mesh** | When tenants on shared worker nodes cannot share a node-level `ztunnel` cryptographic trust boundary or require in-pod localhost `EnvoyFilter` / `Wasm` hooks. |
+| **Secondary CNI Interfaces (`Multus`, `SR-IOV`, `DPDK`, `IPVLAN`)** | **OVN `NetworkPolicy` or App TLS** | Istio CNI intercepts primary `eth0` only; traffic traversing secondary telco interfaces bypasses `ztunnel` unencrypted and requires CNI or application TLS controls. |
+
+<center markdown="1">
+
+[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes showing OVN-Kubernetes CNI, Gateway API v1 and Sidecarless Istio Ambient Mesh](/images/nubenetes_openshift_420_data_plane_evolution.svg)](/images/nubenetes_openshift_420_data_plane_evolution.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
+    "servicemesh.md": """## Architectural Blueprint: Unified FQDN, the Dual-Plane Boundary Trap and 6-Engine Ingress and Service Mesh Showdown
+
+!!! info "Eliminating Split-Brain DNS Across North-South Ingress and East-West Microservices Without the Sidecar Tax"
+    Most enterprises fall into an accidental networking split-brain: external clients call `https://billing.corp.internal` while internal pods hardcode `http://billing-svc.payments-ns.svc.cluster.local:8080`. **Unified FQDN** standardizes on one canonical corporate hostname for both **North-South** and **East-West** calls—eliminating `EXTERNAL_URL` vs. `INTERNAL_URL` configuration drift, enforcing **[Gateway API](https://gateway-api.sigs.k8s.io/)** WAF/JWT/rate-limit rules universally, validating real corporate X.509 SANs (ending `insecureSkipVerify: true`), and decoupling applications from cluster/namespace topology.
+
+### Why Gateway API Alone Fails East-West FQDNs: The L4 vs. L7 Boundary Trap
+
+Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **North-South** calls succeed (`Client → Public DNS → Ingress VIP → TCP 3-way handshake → L7 Host header match`), yet **East-West** pod calls fail before any L7 proxy sees a packet:
+
+1. **Kernel DNS Precondition**: Pod A invokes `getaddrinfo(3)` against `/etc/resolv.conf` (**[Kubernetes DNS](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/)** / CoreDNS).
+2. **CoreDNS Immutability Barrier**: On OpenShift 4.x, the **[Cluster DNS Operator](https://docs.okd.io/latest/networking/networking_operators/dns-operator.html)** keeps the default Corefile immutable; unknown corporate FQDNs return `NXDOMAIN`, so the kernel aborts the TCP socket immediately (`L7 middlewares never run`).
+
+### Three Battle-Tested Patterns to Solve East-West Unified FQDNs
+
+1. **Pattern A — OpenShift DNS Operator Zone Forwarding**: Configure `spec.servers[].forwardPlugin` in the **[DNS Operator](https://docs.okd.io/latest/networking/networking_operators/dns-operator.html)** to forward `.corp.internal` to an unprivileged auxiliary CoreDNS pod running the **[CoreDNS `rewrite` plugin](https://coredns.io/plugins/rewrite/)** (`rewrite name exact`).
+2. **Pattern B — Split-Horizon Ingress via Private DNS**: Map internal FQDNs (for example via **[AWS Route 53 Private Hosted Zones](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-private.html)**) directly to the Gateway's internal `ClusterIP`, requiring zero CoreDNS changes and zero `hostAliases` pod patches.
+3. **Pattern C — Mesh-Native DNS Interception**: **[Istio Ambient `ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** intercepts DNS port `53`, returns a virtual VIP (`240.240.0.0/16`), and encapsulates traffic over **[HBONE](https://istio.io/latest/docs/ambient/architecture/hbone/)**, while **[Cilium eBPF `toFQDNs`](https://docs.cilium.io/en/stable/security/policy/language/#dns-based)** dynamically populates kernel IP lookup maps.
+
+### 2026 Multi-Engine Comparison Matrix (Ingress and Service Mesh)
+
+| Engine | Primary Core Strength | Per-Pod RAM Tax | P99 Latency | OpenShift `restricted-v2` Fit | Critical Operational Trade-Off |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Cilium eBPF](https://docs.cilium.io/en/stable/network/servicemesh/gateway-api/gateway-api/)** | Kernel `sockops` fast-path + transparent WireGuard; `0ms` CI/CD boot penalty | **0 MB** (eBPF) | **`&lt;0.15 ms`** | Requires CNI replacement (`CAP_BPF`) | Managed **[GKE Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2)** hides `cilium` CLI, Hubble UI, and SPIFFE workload IDs |
+| **[Istio Ambient (`OSSM 3.x`)](https://istio.io/latest/docs/ambient/overview/)** | Decoupled Rust `ztunnel` L4 SPIFFE mTLS + on-demand L7 **[Waypoint](https://istio.io/latest/docs/ambient/usage/waypoint/)** | **0 MB** (`~15MB`/node) | `0.4–0.7 ms` | Supported via Istio CNI + Sail Operator | Shared per-node daemon trust domain; slight extra hop when Waypoints are active |
+| **[Traefik Proxy v3](https://doc.traefik.io/traefik/providers/kubernetes-gateway/)** | Single `~50–100 MB` Go binary, `0ms` atomic reload, fast dev velocity | **0 MB** | `0.6–1.2 ms` | Runs 100% unprivileged (`restricted-v2`) | Minor Go garbage-collection tail jitter vs. pure C++ Envoy or kernel eBPF |
+| **[Envoy Gateway](https://gateway.envoyproxy.io/docs/)** | Pure CNCF **[Gateway API](https://gateway-api.sigs.k8s.io/implementations/)** reference with dynamic xDS v3 ADS streaming | **0 MB** | `0.6–1.2 ms` | Runs cleanly under **[`restricted-v2`](https://docs.okd.io/latest/authentication/managing-security-context-constraints.html)** | Two-tier Go controller + C++ Envoy proxy fleet adds xDS debugging complexity |
+| **[Linkerd (`linkerd2-proxy`)](https://linkerd.io/2-edge/overview/)** | Memory-safe Rust micro-proxy with per-pod blast-radius isolation | `15–30 MB/pod` | `0.5–1.0 ms` | Unprivileged sidecars / Helm profiles | Retains sidecar lifecycle coupling and `2.15+` commercial stable artifact licensing |
+| **[Kong](https://docs.konghq.com/gateway/latest/) + [Kuma](https://kuma.io/docs/latest/)** | Multi-zone VM + K8s federation (`*.mesh` DNS) and enterprise API portal | Dual-plane Envoy | `1.0–1.8 ms` | Requires dual-tier resource tuning | Highest aggregate compute footprint (OpenResty C/Lua gateway + Envoy sidecars) |
+
+!!! warning "Quantified Sidecar Tax TCO and 3-Phase Zero-Downtime Migration"
+    Across a 5,000-pod fleet, traditional per-pod Envoy sidecars tie up roughly **500 GB RAM** and up to **2,500 vCPUs**, plus `5–10s` of startup latency on ephemeral CI/CD build pods. Adopting sidecarless data planes (**Istio Ambient**, **Cilium eBPF**, or **Traefik Gateway API**) reclaims **85–90%+** of mesh compute via a clean 3-phase rollout: **(1) Dual Control Plane** (`gateway.networking.k8s.io/v1` CRDs beside legacy Ingress/Routes) → **(2) Shadow and Canary Validation** (`HTTPRoute` traffic splits) → **(3) DNS Cutover and Legacy Retirement**.
+
+<center markdown="1">
+
+[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes covering Dual-Plane Resolution Patterns and 6 Data Plane Engines](/images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg)](/images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
+    "kubernetes-networking.md": """## Architectural Blueprint: Traefik Proxy v3 vs. Kubernetes Gateway API on Red Hat OpenShift and Multi-Cloud
+
+!!! info "Bypassing Legacy HAProxy Route Bottlenecks with Zero-Reload Ingress, Mesh-Less mTLS and Feature-Flag Security"
+    Enterprise teams scaling **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** hit four structural limits with legacy `route.openshift.io/v1` HAProxy routers: daemon reload p99 tail jitter under churn, missing per-route client X.509 verification (`RequireAndVerifyClientCert`), SecOps-banned HAProxy snippets, no HTTP/3 QUIC, and `*.apps` wildcard sprawl forcing costly multi-`IngressController` load balancers. Deploying **[Traefik Proxy v3](https://doc.traefik.io/traefik/providers/kubernetes-gateway/)** (single `~50–100 MB` Go binary running unprivileged under **[`restricted-v2`](https://docs.okd.io/latest/authentication/managing-security-context-constraints.html)** on default OVN-Kubernetes with `0 ms` atomic hot-swaps behind **[AWS NLB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)** + `PROXY Protocol v2` and **[ExternalDNS](https://kubernetes-sigs.github.io/external-dns/)**) unlocks both rapid Traefik CRDs and portable **[Kubernetes Gateway API v1](https://kubernetes.io/docs/concepts/services-networking/gateway/)**.
+
+### Comparison: Solution A (Traefik CRDs) vs. Solution B (Gateway API v1) vs. Native OpenShift Routes
+
+| Evaluation Dimension | Solution A: [Traefik CRDs](https://doc.traefik.io/traefik/providers/kubernetes-crd/) (`IngressRoute`) | Solution B: [Kubernetes Gateway API v1](https://gateway-api.sigs.k8s.io/) | Native OpenShift Routes (`HAProxy`) |
+| :--- | :--- | :--- | :--- |
+| **Standardization and Portability** | Proprietary to `traefik.io/v1alpha1` | **CNCF De Jure Standard** — portable across ROSA, EKS, AKS, **[GKE Gateway](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)** | Proprietary to OpenShift (non-portable to EKS/GKE) |
+| **Multi-Tenancy and RBAC** | Shared namespace CRDs; needs RBAC/webhook discipline | **Tri-Persona Separation**: `GatewayClass` (Platform) → `Gateway` (Admin) → `HTTPRoute` (Dev) + **[`ReferenceGrant`](https://gateway-api.sigs.k8s.io/guides/multiple-ns/)** | Monolithic namespace-bound Route; hard delegation |
+| **L7 Mutations and Middlewares** | Modular **[Middleware CRDs](https://doc.traefik.io/traefik/middlewares/overview/)** (`HSTS`, `CORS`, `ipAllowList`, `ForwardAuth`) | Declarative `RequestHeaderModifier`, `URLRewrite`, weighted canaries + `ExtensionRef` hooks | Highly constrained or dependent on banned HAProxy snippets |
+| **East-West Traffic and mTLS** | Mesh-less mTLS via **[`TLSOption`](https://doc.traefik.io/traefik/https/tls/)** and **[`ServersTransport`](https://doc.traefik.io/traefik/routing/services/#serverstransport)** | Standardized via **[Backend TLS Policy](https://gateway-api.sigs.k8s.io/guides/tls/)** (`SNI` + `SAN` validation) | Perimeter-only; requires full sidecar Service Mesh |
+| **Configuration Reload Churn** | **0 ms** (concurrent Go atomic pointer table swap) | **0 ms** (same in-memory proxy control loop) | Periodic HAProxy reload events under high route churn |
+
+### Mesh-Less East-West mTLS and Concurrent Multi-Provider Coexistence
+
+* **Mesh-Less East-West Compliance (PCI-DSS / HIPAA)**: An internal Traefik listener enforces `clientAuthType: RequireAndVerifyClientCert` via `TLSOption` against an internal Corporate Root CA, restricts source CIDRs via `ipAllowList` across OpenShift pod networks, injects `X-Forwarded-Host`, and verifies backend SANs with `ServersTransport` / `BackendTLSPolicy` — achieving mutual TLS **with zero Envoy sidecars and zero modifications to immutable OpenShift CoreDNS**.
+* **Zero-Downtime Migration Toggle**: Enable `--providers.kubernetescrd=true` and `--providers.kubernetesgateway=true` simultaneously on one Traefik v3 fleet so high-churn workloads migrate immediately via `IngressRoute` while new services adopt portable `HTTPRoute` manifests over time.
+
+### Multi-Cloud Progressive Security Postures via Feature Flags (ROSA, EKS and GKE)
+
+| Feature-Flag Posture | Ingress → Pod Security | East-West Pod-to-Pod Traffic | Sidecar Compute Overhead | Mandatory Guardrail / Caveat |
+| :--- | :--- | :--- | :--- | :--- |
+| **Level 0: `none` (Default)** | Edge TLS 1.3 + IAP/Gateway | Plain VPC HTTP over WireGuard &amp; **[NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)** | **0 MB** (0 sidecars) | Node-layer WireGuard provides **no per-workload X.509 identity** |
+| **Level 1: `backend-tls`** | Re-encrypted HTTPS (`BackendTLSPolicy` SNI/SAN + **[cert-manager](https://cert-manager.io/docs/)**) | HTTPS via `<svc>.<ns>.svc.cluster.local` trusting `ca.crt` ConfigMap | **0 MB** (0 sidecars) | Strictly **1-way server auth**; **mutually exclusive with Level 2** (prevents HTTP `502` collisions) |
+| **Level 2: `service-mesh`** | Edge **[Gateway](https://gateway-api.sigs.k8s.io/concepts/security-model/)** with `portLevelMtls: PERMISSIVE` (`curl exit 56` fix) | **[Cloud Service Mesh](https://cloud.google.com/service-mesh/docs/overview)** / Istio **[`PeerAuthentication: STRICT`](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/)** (SPIFFE) | `+100–250 MB` RAM (`500m`/`512Mi` capped) | Gate activation with capability probes so missing webhooks fail safe to HTTP |
+
+<center markdown="1">
+
+[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes comparing IngressRoutes, Gateway API, Mesh-Less mTLS and Feature-Flag Security](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
 }

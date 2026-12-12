@@ -31,6 +31,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)](https://doc.traefik.io/traefik/providers/kubernetes-gateway/)
+
+</center>
+
+> **Architectural Blueprint ([V2 Kubernetes Networking Hub](/kubernetes-networking/)):** Comparing **Traefik Proxy v3 CRDs** (`IngressRoute`, `Middleware`, `TLSOption`) against the portable **Kubernetes Gateway API v1** (`GatewayClass`, `Gateway`, `HTTPRoute`, `BackendTLSPolicy`)—delivering zero-reload `restricted-v2` ingress on OpenShift, mesh-less East-West mTLS, and mutually exclusive feature-flag security postures (`none`, `backend-tls`, `service-mesh`).
+
 - [kubernetes.io: The Kubernetes network model. How to implement the Kubernetes networking model](https://kubernetes.io/docs/concepts/cluster-administration/networking)
 - [==learnk8s.io: Load balancing and scaling long-lived connections in Kubernetes== 🌟🌟🌟](https://learnkube.com/kubernetes-long-lived-connections) **Kubernetes doesn't load balance long-lived connections, and some Pods might receive more requests than others. If you're using HTTP/2, gRPC, etc. or any other long-lived connection, you might want to consider client-side load balancing**
 - [stackrox.com: Kubernetes Networking Demystified: A Brief Guide](https://www.stackrox.io/blog/kubernetes-networking-demystified)

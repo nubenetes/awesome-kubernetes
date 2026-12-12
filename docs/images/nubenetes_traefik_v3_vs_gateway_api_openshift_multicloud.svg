@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGwApi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrGwBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrGwInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrGwTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrGwApi)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES KUBERNETES NETWORKING &amp; GATEWAY API BLUEPRINT (PART 3 OF 3)</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">Bypassing HAProxy Route Limits, Mesh-Less East-West mTLS and Feature-Flag Progressive Security Postures</text>
+
+  <rect x="1228" y="37" width="328" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1392" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.8" font-weight="800" letter-spacing="0.9">ZERO-RELOAD &amp; MULTI-CLOUD PORTABLE</text>
+
+  <!-- BAND 1: NORTH-SOUTH BYPASS & SOLUTION A vs SOLUTION B -->
+  <rect x="36" y="140" width="1528" height="332" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 154 Q 36 140 50 140 L 1550 140 Q 1564 140 1564 154 L 1564 176 L 36 176 Z" fill="#1E293B"/>
+  <text x="56" y="163" fill="#FFFFFF" font-size="12.8" font-weight="800">NORTH-SOUTH EDGE INGRESS BYPASS  —  Route 53 + AWS NLB (PROXY v2) Direct to Unprivileged Traefik v3</text>
+
+  <!-- 5-Step Ingress Bypass Row (y=188..244) -->
+  <rect x="54" y="188" width="218" height="56" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+  <text x="163" y="211" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">External Client + DNS</text>
+  <text x="163" y="231" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">Route 53 + ExternalDNS</text>
+
+  <line x1="272" y1="216" x2="300" y2="216" stroke="#0284C7" stroke-width="2" marker-end="url(#arrGwBlue)"/>
+
+  <rect x="304" y="188" width="268" height="56" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.4"/>
+  <text x="438" y="211" text-anchor="middle" fill="#9A3412" font-size="12.5" font-weight="800">AWS NLB (Layer 4 TCP)</text>
+  <text x="438" y="231" text-anchor="middle" fill="#C2410C" font-size="11" font-weight="600">PROXY Protocol v2 (Real Client IP)</text>
+
+  <line x1="572" y1="216" x2="600" y2="216" stroke="#0284C7" stroke-width="2" marker-end="url(#arrGwBlue)"/>
+
+  <rect x="604" y="188" width="286" height="56" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="747" y="211" text-anchor="middle" fill="#991B1B" font-size="12.5" font-weight="800">Bypass OpenShift HAProxy</text>
+  <text x="747" y="231" text-anchor="middle" fill="#B91C1C" font-size="11" font-weight="600">Avoids Reload Jitter &amp; *.apps Trap</text>
+
+  <line x1="890" y1="216" x2="918" y2="216" stroke="#0284C7" stroke-width="2" marker-end="url(#arrGwBlue)"/>
+
+  <rect x="922" y="188" width="356" height="56" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="1100" y="211" text-anchor="middle" fill="#0C4A6E" font-size="12.5" font-weight="800">Traefik Proxy v3 (traefik-system)</text>
+  <text x="1100" y="231" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="600">UID 65532 · restricted-v2 · 50MB Go · 0ms Reload</text>
+
+  <line x1="1278" y1="216" x2="1306" y2="216" stroke="#0284C7" stroke-width="2" marker-end="url(#arrGwBlue)"/>
+
+  <rect x="1310" y="188" width="236" height="56" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <text x="1428" y="211" text-anchor="middle" fill="#064E3B" font-size="12.5" font-weight="800">Backend Microservice</text>
+  <text x="1428" y="231" text-anchor="middle" fill="#065F46" font-size="11" font-weight="600">OVN-K8s · Direct Upstream</text>
+
+  <!-- Solution A vs Solution B Cards (y=258..424, h=166) -->
+  <rect x="54" y="258" width="734" height="166" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6"/>
+  <rect x="70" y="272" width="290" height="24" rx="5" fill="#0369A1"/>
+  <text x="215" y="288" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800">SOLUTION A: TRAEFIK CRDs (traefik.io)</text>
+  <text x="772" y="288" text-anchor="end" fill="#0369A1" font-size="11.2" font-weight="700">High Velocity · Mature Go Engine</text>
+  <text x="70" y="318" fill="#0F172A" font-size="12" font-weight="700">Primitives: IngressRoute · Middleware · TLSOption · ServersTransport</text>
+  <text x="70" y="342" fill="#475569" font-size="11.5" font-weight="500">• Sub-second concurrent Go atomic table hot-swap with zero dropped TCP handshakes.</text>
+  <text x="70" y="362" fill="#475569" font-size="11.5" font-weight="500">• Modular reusable Middlewares: HSTS preload, CORS, ipAllowList &amp; ForwardAuth chains.</text>
+  <text x="70" y="388" fill="#B45309" font-size="11.5" font-weight="700">Trade-Off: Proprietary traefik.io CRDs create vendor coupling across non-Traefik clusters.</text>
+  <text x="70" y="408" fill="#64748B" font-size="11.2" font-weight="600">Ideal when a unified platform team prioritizes immediate Day-1 velocity on OpenShift.</text>
+
+  <rect x="812" y="258" width="734" height="166" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6"/>
+  <rect x="828" y="272" width="322" height="24" rx="5" fill="#4F46E5"/>
+  <text x="989" y="288" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800">SOLUTION B: KUBERNETES GATEWAY API v1 (GA)</text>
+  <text x="1530" y="288" text-anchor="end" fill="#4F46E5" font-size="11.2" font-weight="700">CNCF Standard · Zero Lock-In</text>
+  <text x="828" y="318" fill="#0F172A" font-size="12" font-weight="700">Primitives: GatewayClass · Gateway · HTTPRoute · BackendTLSPolicy · ReferenceGrant</text>
+  <text x="828" y="342" fill="#475569" font-size="11.5" font-weight="500">• Tri-persona RBAC isolates Infra Provider (GatewayClass), Admin (Gateway) &amp; Dev (HTTPRoute).</text>
+  <text x="828" y="362" fill="#475569" font-size="11.5" font-weight="500">• Portable 100% across ROSA, EKS, AKS, GKE; native URLRewrite &amp; Canary traffic weights.</text>
+  <text x="828" y="388" fill="#059669" font-size="11.5" font-weight="700">Extension: Supports ExtensionRef Middleware attachments &amp; swap-ready data planes.</text>
+  <text x="828" y="408" fill="#64748B" font-size="11.2" font-weight="600">Ideal for multi-cloud portability, strict multi-tenancy &amp; long-term CNCF standardization.</text>
+
+  <!-- Concurrent Multi-Provider Coexistence Bar -->
+  <rect x="54" y="434" width="1492" height="28" rx="6" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="800" y="452" text-anchor="middle" fill="#312E81" font-size="11.5" font-weight="800">Concurrent Zero-Downtime Migration in Traefik v3:   --providers.kubernetescrd=true  +  --providers.kubernetesgateway=true   (Same NLB, Zero Drops)</text>
+
+  <!-- BAND 2: MESH-LESS EAST-WEST mTLS & 4 ENTERPRISE FQDN DRIVERS -->
+  <!-- Left Card: Mesh-Less East-West mTLS -->
+  <rect x="36" y="488" width="800" height="290" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <path d="M 36 502 Q 36 488 50 488 L 822 488 Q 836 488 836 502 L 836 524 L 36 524 Z" fill="#0F766E"/>
+  <text x="56" y="511" fill="#FFFFFF" font-size="12.8" font-weight="800">EAST-WEST MESH-LESS mTLS  —  Cryptographic Verification Without Sidecars or CoreDNS Edits</text>
+
+  <!-- 4 vertical flow steps inside left card (y=542..682) -->
+  <rect x="52" y="542" width="168" height="140" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+  <rect x="64" y="554" width="144" height="18" rx="4" fill="#064E3B"/>
+  <text x="136" y="567" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">1. CALLER POD</text>
+  <text x="136" y="592" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Service-A</text>
+  <text x="64" y="614" fill="#475569" font-size="10.8" font-weight="500">Resolves internal FQDN</text>
+  <text x="64" y="632" fill="#475569" font-size="10.8" font-weight="500">(.svc.cluster.local or</text>
+  <text x="64" y="650" fill="#475569" font-size="10.8" font-weight="500">Private Zone) &amp; sends</text>
+  <text x="64" y="668" fill="#475569" font-size="10.8" font-weight="500">Client X.509 cert.</text>
+
+  <line x1="220" y1="612" x2="238" y2="612" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGwTeal)"/>
+
+  <rect x="242" y="542" width="182" height="140" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+  <rect x="254" y="554" width="158" height="18" rx="4" fill="#047857"/>
+  <text x="333" y="567" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">2. TLS CLIENT AUTH</text>
+  <text x="333" y="592" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Internal Listener</text>
+  <text x="254" y="614" fill="#475569" font-size="10.8" font-weight="500">TLSOption binds corporate</text>
+  <text x="254" y="632" fill="#475569" font-size="10.8" font-weight="500">Root CA with strict</text>
+  <text x="254" y="650" fill="#065F46" font-size="10.4" font-family="monospace" font-weight="700">RequireAndVerify</text>
+  <text x="254" y="668" fill="#065F46" font-size="10.4" font-family="monospace" font-weight="700">ClientCert</text>
+
+  <line x1="424" y1="612" x2="442" y2="612" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGwTeal)"/>
+
+  <rect x="446" y="542" width="182" height="140" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+  <rect x="458" y="554" width="158" height="18" rx="4" fill="#0284C7"/>
+  <text x="537" y="567" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">3. SECURITY MIDDLEWARE</text>
+  <text x="537" y="592" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">L4 + L7 Guards</text>
+  <text x="458" y="614" fill="#475569" font-size="10.8" font-weight="500">Enforces OVN pod CIDR</text>
+  <text x="458" y="632" fill="#475569" font-size="10.8" font-weight="500">ipAllowList + mutates</text>
+  <text x="458" y="650" fill="#0369A1" font-size="10.4" font-family="monospace" font-weight="700">X-Forwarded-Host</text>
+  <text x="458" y="668" fill="#475569" font-size="10.8" font-weight="500">for canonical JWT checks.</text>
+
+  <line x1="628" y1="612" x2="646" y2="612" stroke="#0F766E" stroke-width="2" marker-end="url(#arrGwTeal)"/>
+
+  <rect x="650" y="542" width="170" height="140" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+  <rect x="662" y="554" width="146" height="18" rx="4" fill="#4F46E5"/>
+  <text x="735" y="567" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">4. BACKEND RE-ENCRYPT</text>
+  <text x="735" y="592" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Service-B Pod</text>
+  <text x="662" y="614" fill="#475569" font-size="10.8" font-weight="500">ServersTransport /</text>
+  <text x="662" y="632" fill="#475569" font-size="10.8" font-weight="500">BackendTLSPolicy checks</text>
+  <text x="662" y="650" fill="#312E81" font-size="10.4" font-weight="700">SNI &amp; SAN Trust</text>
+  <text x="662" y="668" fill="#065F46" font-size="10.8" font-weight="600">0% Envoy sidecar tax</text>
+
+  <rect x="52" y="696" width="768" height="66" rx="8" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="68" y="720" fill="#064E3B" font-size="12" font-weight="800">Engineering Outcome on OpenShift 4.14–4.20+:</text>
+  <text x="68" y="742" fill="#065F46" font-size="11.4" font-weight="600">Full PCI-DSS 4.0 / HIPAA / SOC 2 cryptographic mTLS verification without modifying immutable OpenShift CoreDNS or injecting sidecars.</text>
+
+  <!-- Right Card: 4 Enterprise FQDN Drivers -->
+  <rect x="854" y="488" width="710" height="290" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 854 502 Q 854 488 868 488 L 1550 488 Q 1564 488 1564 502 L 1564 524 L 854 524 Z" fill="#312E81"/>
+  <text x="874" y="511" fill="#FFFFFF" font-size="12.8" font-weight="800">4 ENTERPRISE DRIVERS THAT JUSTIFY REPLACING OPENSHIFT ROUTES</text>
+
+  <rect x="872" y="538" width="674" height="50" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="888" y="559" fill="#312E81" font-size="12" font-weight="800">1. Multi-Tenant &amp; White-Label B2B Vanity Domains (North-South)</text>
+  <text x="888" y="577" fill="#475569" font-size="11.2" font-weight="500">Multiplexes 150+ brand FQDNs over 1 AWS NLB with ExternalDNS, avoiding per-IngressController NLB cost sprawl.</text>
+
+  <rect x="872" y="596" width="674" height="50" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="888" y="617" fill="#312E81" font-size="12" font-weight="800">2. Regulated Banking &amp; Healthcare Zero-Trust (East-West)</text>
+  <text x="888" y="635" fill="#475569" font-size="11.2" font-weight="500">Per-route mTLS client verification against Corporate Root CAs without hairpinning out to public load balancers.</text>
+
+  <rect x="872" y="654" width="674" height="50" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="888" y="675" fill="#312E81" font-size="12" font-weight="800">3. Monolith Modernization &amp; Canonical Internal APIs</text>
+  <text x="888" y="693" fill="#475569" font-size="11.2" font-weight="500">Native URLRewrite + 80/20 Canary splits across EC2 legacy and pods with zero SecOps-banned HAProxy snippets.</text>
+
+  <rect x="872" y="712" width="674" height="50" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="888" y="733" fill="#312E81" font-size="12" font-weight="800">4. Multi-Cloud DR, HTTP/3 (QUIC) &amp; Workload Portability</text>
+  <text x="888" y="751" fill="#475569" font-size="11.2" font-weight="500">Identical HTTPRoute manifests deploy seamlessly across Red Hat OpenShift ROSA, AWS EKS, Azure AKS &amp; GCP GKE.</text>
+
+  <!-- BAND 3: MULTI-CLOUD PROGRESSIVE SECURITY FEATURE FLAGS -->
+  <rect x="36" y="796" width="1528" height="260" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 810 Q 36 796 50 796 L 1550 796 Q 1564 796 1564 810 L 1564 832 L 36 832 Z" fill="#0F172A"/>
+  <text x="56" y="819" fill="#FFFFFF" font-size="12.6" font-weight="800">MULTI-CLOUD MIRROR  —  TOGGLING 3 PROGRESSIVE SECURITY POSTURES VIA PLATFORM FEATURE FLAGS (GKE / EKS / ROSA)</text>
+
+  <!-- Level 0 -->
+  <rect x="52" y="846" width="486" height="156" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="68" y="858" width="210" height="22" rx="5" fill="#475569"/>
+  <text x="173" y="873" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">LEVEL 0 · BASELINE (none)</text>
+  <rect x="382" y="858" width="140" height="22" rx="5" fill="#F1F5F9"/>
+  <text x="452" y="873" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="800">0 Sidecars · 0% Tax</text>
+  <text x="68" y="902" fill="#0F172A" font-size="12.2" font-weight="800">Edge Gateway TLS + VPC / WireGuard Transport</text>
+  <text x="68" y="924" fill="#475569" font-size="11.2" font-weight="500">• Edge Gateway terminates external TLS 1.3 + IAP auth.</text>
+  <text x="68" y="943" fill="#475569" font-size="11.2" font-weight="500">• LB → Pod &amp; East-West travel plain HTTP over VPC +</text>
+  <text x="68" y="962" fill="#475569" font-size="11.2" font-weight="500">  eBPF WireGuard &amp; L3/L4 NetworkPolicies.</text>
+  <text x="68" y="986" fill="#64748B" font-size="11" font-weight="700">Limit: Node-level crypto only; no per-workload X.509 identity.</text>
+
+  <!-- Level 1 -->
+  <rect x="556" y="846" width="488" height="156" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+  <rect x="572" y="858" width="234" height="22" rx="5" fill="#4F46E5"/>
+  <text x="689" y="873" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">LEVEL 1 · BACKEND-TLS (FLAG ON)</text>
+  <rect x="888" y="858" width="140" height="22" rx="5" fill="#E0E7FF"/>
+  <text x="958" y="873" text-anchor="middle" fill="#312E81" font-size="10.5" font-weight="800">0 Sidecars · FQDN SAN</text>
+  <text x="572" y="902" fill="#312E81" font-size="12.2" font-weight="800">Gateway API BackendTLSPolicy + cert-manager CA</text>
+  <text x="572" y="924" fill="#3730A3" font-size="11.2" font-weight="500">• Re-encrypts LB → Pod HTTPS validating Service FQDN as SNI/SAN.</text>
+  <text x="572" y="943" fill="#3730A3" font-size="11.2" font-weight="500">• East-West callers mount cluster ca.crt to verify servers.</text>
+  <text x="572" y="962" fill="#3730A3" font-size="11.2" font-weight="500">• Closes namespace spoofing with zero Envoy sidecar overhead.</text>
+  <text x="572" y="986" fill="#4338CA" font-size="11" font-weight="700">Limit: 1-way server TLS only (no client X.509 cert mutual auth).</text>
+
+  <!-- Level 2 -->
+  <rect x="1062" y="846" width="486" height="156" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="1078" y="858" width="246" height="22" rx="5" fill="#059669"/>
+  <text x="1201" y="873" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">LEVEL 2 · CLOUD SERVICE MESH</text>
+  <rect x="1394" y="858" width="138" height="22" rx="5" fill="#D1FAE5"/>
+  <text x="1463" y="873" text-anchor="middle" fill="#064E3B" font-size="10.5" font-weight="800">SPIFFE STRICT mTLS</text>
+  <text x="1078" y="902" fill="#064E3B" font-size="12.2" font-weight="800">Managed Mesh CA + L7 AuthorizationPolicy</text>
+  <text x="1078" y="924" fill="#065F46" font-size="11.2" font-weight="500">• Enforces mutual TLS via SPIFFE IDs &amp; PeerAuthentication STRICT.</text>
+  <text x="1078" y="943" fill="#065F46" font-size="11.2" font-weight="500">• Prevents curl exit 56 using portLevelMtls: PERMISSIVE at edge.</text>
+  <text x="1078" y="962" fill="#065F46" font-size="11.2" font-weight="500">• Caps sidecar limits (500m CPU / 512Mi) to protect rollouts.</text>
+  <text x="1078" y="986" fill="#047857" font-size="11" font-weight="700">Fit: PCI-DSS 4.0 / SOC 2 Type II L7 URI authorization compliance.</text>
+
+  <!-- Bottom Safety Guardrail Strip -->
+  <rect x="52" y="1012" width="1496" height="32" rx="7" fill="#FEF2F2" stroke="#F87171"/>
+  <text x="800" y="1032" text-anchor="middle" fill="#991B1B" font-size="11.5" font-weight="800">Design Guardrails: Mutual Exclusivity (Level 1 BackendTLSPolicy ⊥ Level 2 Mesh CA prevents HTTP 502 collisions) + Capability-Gated Probing (Graceful Fallback)</text>
+
+  <!-- Footer -->
+  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/kubernetes-networking/  ·  Traefik Proxy v3 vs. Kubernetes Gateway API Architecture</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Part 3 of 3 — Cloud Native Networking &amp; Data Plane Modernization Trilogy</text>
+</svg>
