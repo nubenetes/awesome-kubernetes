@@ -9,6 +9,46 @@ and every Nubenetes-branded diagram is stored in ``docs/images/`` (symlinked int
 """
 
 CLOUD_LANDING_ZONE_BLUEPRINTS = {
+    "api.md": """## Architectural Blueprint: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
+
+!!! info "Not Choosing a Side — Understanding Where Each Pattern Belongs"
+    Not every service needs to know about every other service, and not every operation needs an immediate response. Understanding when to use **synchronous APIs** versus **asynchronous events** is a core distributed-systems architecture skill. Neither approach is inherently better — **good architecture combines both**, using **[REST APIs](https://www.rfc-editor.org/rfc/rfc9110)** for direct responses when the caller needs an answer now, and **Event-Driven Architecture** ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/)) for loosely coupled downstream reactions.
+
+| Decision Axis | [REST APIs](https://www.rfc-editor.org/rfc/rfc9110) — Synchronous Request / Response | Event-Driven Architecture — Asynchronous Events |
+| :--- | :--- | :--- |
+| **Communication Model** | **Immediate request and response** over HTTP (`Client` → `API` → `Service` → `200 OK` / `201 Created`) | **Asynchronous communication** — producer emits an event to a queue or event bus (`App` → `Event` → `Queue / Bus` → consumers) |
+| **Service Coupling** | Caller explicitly invokes and waits for the target service or API Gateway | **Looser coupling** — producers publish domain facts without knowing every downstream consumer |
+| **Execution Flow** | **Straightforward communication** and **predictable execution flow** with immediate `4xx` / `5xx` feedback | **Independent processing** — each subscriber consumes, scales, and fails independently at its own pace |
+| **Ideal Workloads** | **Best when the caller needs an answer now** (authentication, validation, synchronous reads, immediate checkout confirmation) | **Best when multiple systems need to react** to something that happened (emails, analytics, loyalty points, notifications) |
+| **Operational Complexity** | Simpler linear debugging and timeouts, though tight call chains risk cascading failures | Introduces operational complexity around **retries &amp; DLQs**, **idempotency**, **ordering**, and **distributed observability** |
+| **Core Standards &amp; Tooling** | [HTTP Semantics (RFC 9110)](https://www.rfc-editor.org/rfc/rfc9110), [OpenAPI 3.1](https://spec.openapis.org/oas/latest.html), API Gateways | [AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/), [Apache Kafka](https://kafka.apache.org/documentation/), [RabbitMQ](https://www.rabbitmq.com/docs), [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) |
+
+### Hybrid Pattern in Practice: Customer Order Placement
+
+Great distributed systems frequently pair both patterns in the same user workflow:
+
+1. **Synchronous REST Acceptance (`POST /orders`)**:
+    - When a customer places an order, they need immediate confirmation that their order was accepted. A synchronous **[REST API](https://spec.openapis.org/oas/latest.html)** validates the request, persists the order atomically alongside an outbox record (**[Transactional Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)**), and returns `201 Created` right away.
+2. **Asynchronous Event Fan-Out (`OrderPlaced`)**:
+    - The customer does not need to wait on the checkout spinner for side effects. Publishing `OrderPlaced` via **[CloudEvents](https://cloudevents.io/)** to an event bus triggers **confirmation emails**, **analytics processing**, **loyalty points**, and **downstream notifications** independently without blocking the REST response.
+
+### Event-Driven Complexity Guardrails
+
+Before decoupling workflows across message brokers or event buses, engineer these four operational requirements upfront:
+
+- **Retries and Dead-Letter Queues (`DLQ`)**: Configure bounded exponential backoff and route poison-pill messages to a `DLQ` instead of blocking partition consumers.
+- **Idempotency**: Deliveries are typically *at-least-once*; attach unique event/idempotency keys so replayed or retried messages never double-charge or double-credit state.
+- **Ordering and Causality**: Preserve partition keys (`order_id`, `customer_id`) and sequence versions when state transitions depend on order.
+- **Distributed Observability**: Propagate trace context (`traceparent`) across async broker headers following **[OpenTelemetry Messaging Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/messaging/)** and **[OpenTelemetry Traces](https://opentelemetry.io/docs/concepts/signals/traces/)** so multi-hop flows stay debuggable end to end.
+
+<center markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg)](/images/nubenetes_rest_vs_event_driven_architecture.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[RFC 9110 HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)** · **[OpenAPI Specification](https://spec.openapis.org/oas/latest.html)** · **[AsyncAPI Docs](https://www.asyncapi.com/docs)** · **[CNCF CloudEvents](https://cloudevents.io/)** · **[Transactional Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)** · **[OpenTelemetry Traces](https://opentelemetry.io/docs/concepts/signals/traces/)** · **[OpenTelemetry Messaging SemConv](https://opentelemetry.io/docs/specs/semconv/messaging/)** · [Message Queue and Streaming](message-queue.md) · [Service Mesh](servicemesh.md) · [Kubernetes Networking](kubernetes-networking.md).*
+""",
     "azure.md": """## Architectural Blueprint: Azure Landing Zones (Core vs. Platform)
 
 !!! info "Operating Model Boundary (Microsoft CAF Alignment)"
@@ -1190,6 +1230,19 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 </center>
 
 *Official Docs &amp; Nubenetes Reference Repos: **[TIBCO BWCE Docs](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** · **[Unified TIBCO BW 6.12/6.13 Docs](https://docs.tibco.com/products/tibco-activematrix-businessworks)** · **[TIBCO Platform Docs](https://docs.tibco.com/products/tibco-platform)** · **[BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka)** · **[`TIBCOSoftware/bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker)** · **[`nubenetes/jenkins-without-git-parameter-bwce` (Pure GitOps OpenShift 4.20+)](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)** · **[`nubenetes/jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce)** · **[`nubenetes/jenkins-git-parameter-bwce-global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)** · **[Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/)** · **[Temporal](https://docs.temporal.io/)** · Cross-Linked Hubs: [Red Hat OpenShift](openshift.md) · [Argo GitOps](argo.md) · [Developer Portals](developerportals.md) · [AI Agents and MCP](ai-agents-mcp.md).*
+
+## Architectural Blueprint: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
+
+!!! info "Pairing Synchronous APIs with Event-Driven Messaging Brokers"
+    Choosing a broker such as **[Apache Kafka](https://kafka.apache.org/documentation/)** or **[RabbitMQ](https://www.rabbitmq.com/docs)** starts one layer earlier: deciding which interactions require **synchronous REST** (`Client` → `API` → immediate response) and which belong on an **asynchronous event bus** (email confirmation, analytics pipelines, loyalty points, downstream notifications). Use REST for immediate confirmation (`POST /orders` → `201 Created`) and events for decoupled fan-out while engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**.
+
+<center markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg)](/images/nubenetes_rest_vs_event_driven_architecture.svg)
+
+</center>
+
+*Read the full breakdown, complexity guardrails, and hybrid checkout architecture in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
 """,
     "docker.md": """## Architectural Blueprint: Docker and Kubernetes — Packaging vs. Orchestration
 

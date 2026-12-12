@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrRE" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="banRE" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+    <marker id="arrBluRE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrAmbRE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrTealRE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1100" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1068" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrRE)"/>
+  <text x="42" y="44" fill="#93C5FD" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES DISTRIBUTED SYSTEMS &amp; MICROSERVICES PATTERNS</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">REST APIs vs. Event-Driven Architecture — Sync vs. Async</text>
+  <rect x="1150" y="38" width="406" height="44" rx="22" fill="#0F172A" fill-opacity="0.60" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1353" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11.8" font-weight="800" letter-spacing="0.7">TWO PATTERNS  ·  DIFFERENT STRENGTHS</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banRE)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="206" height="26" rx="6" fill="#0F172A"/>
+  <text x="151" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">ARCHITECTURAL PRINCIPLE</text>
+  <text x="270" y="145" fill="#1E293B" font-size="13.2" font-weight="700">Not every service needs to know about every other service, and not every operation needs an immediate response — great systems combine both.</text>
+
+  <!-- ==================== LEFT PANEL: REST APIs (SYNCHRONOUS) ==================== -->
+  <rect x="36" y="176" width="750" height="468" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+  <path d="M 36 190 Q 36 176 50 176 L 772 176 Q 786 176 786 190 L 786 224 L 36 224 Z" fill="#1D4ED8"/>
+  <text x="58" y="206" fill="#FFFFFF" font-size="17" font-weight="800">REST APIs (Synchronous Request / Response)</text>
+  <rect x="550" y="187" width="218" height="26" rx="13" fill="#1E3A8A"/>
+  <text x="659" y="204" text-anchor="middle" fill="#DBEAFE" font-size="10.6" font-weight="800" letter-spacing="0.5">DIRECT RESPONSE NOW</text>
+
+  <!-- Left Schematic Box -->
+  <rect x="56" y="236" width="710" height="154" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="411" y="255" text-anchor="middle" fill="#1E40AF" font-size="11" font-weight="800" letter-spacing="0.6">REQUEST / RESPONSE LIFECYCLE: CALLER WAITS FOR IMMEDIATE ANSWER</text>
+
+  <!-- Client -> API -> Service -->
+  <rect x="104" y="270" width="136" height="46" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="172" y="290" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">Client</text>
+  <text x="172" y="307" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Web / Mobile / Caller</text>
+
+  <line x1="242" y1="293" x2="282" y2="293" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrBluRE)"/>
+
+  <rect x="288" y="270" width="182" height="46" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="379" y="290" text-anchor="middle" fill="#1E3A8A" font-size="13" font-weight="800">&lt;/&gt;  REST API</text>
+  <text x="379" y="307" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="700">HTTP · OpenAPI · Gateway</text>
+
+  <line x1="472" y1="293" x2="512" y2="293" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrBluRE)"/>
+
+  <rect x="518" y="270" width="154" height="46" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="595" y="290" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800">Service</text>
+  <text x="595" y="307" text-anchor="middle" fill="#475569" font-size="10.2" font-weight="600">Validates &amp; processes</text>
+
+  <!-- Return Response Loop -->
+  <path d="M 595 316 L 595 356 L 172 356 L 172 322" fill="none" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrBluRE)"/>
+  <rect x="278" y="343" width="222" height="24" rx="12" fill="#1E3A8A"/>
+  <text x="389" y="359" text-anchor="middle" fill="#FFFFFF" font-size="10.6" font-weight="800">Response: 200 OK / 201 Created</text>
+
+  <!-- Left Strength Cards (2x2 Grid) -->
+  <rect x="56" y="402" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <circle cx="80" cy="430" r="11" fill="#1D4ED8"/>
+  <polyline points="75,430 79,434 86,425" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="102" y="434" fill="#0F172A" font-size="14" font-weight="800">Immediate Request &amp; Response</text>
+  <text x="72" y="460" fill="#334155" font-size="12" font-weight="500">Caller receives immediate success or error</text>
+  <text x="72" y="476" fill="#334155" font-size="12" font-weight="500">feedback over standard HTTP status codes.</text>
+
+  <rect x="419" y="402" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <circle cx="443" cy="430" r="11" fill="#1D4ED8"/>
+  <polyline points="438,430 442,434 449,425" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="465" y="434" fill="#0F172A" font-size="14" font-weight="800">Straightforward Communication</text>
+  <text x="435" y="460" fill="#334155" font-size="12" font-weight="500">Explicit endpoint contracts via OpenAPI</text>
+  <text x="435" y="476" fill="#334155" font-size="12" font-weight="500">with zero broker infrastructure to operate.</text>
+
+  <rect x="56" y="500" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <circle cx="80" cy="528" r="11" fill="#1D4ED8"/>
+  <polyline points="75,528 79,532 86,523" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="102" y="532" fill="#0F172A" font-size="14" font-weight="800">Predictable Execution Flow</text>
+  <text x="72" y="558" fill="#334155" font-size="12" font-weight="500">Linear request path makes debugging, auth,</text>
+  <text x="72" y="574" fill="#334155" font-size="12" font-weight="500">rate limiting, and SLA timeouts simple.</text>
+
+  <rect x="419" y="500" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <circle cx="443" cy="528" r="11" fill="#1D4ED8"/>
+  <polyline points="438,528 442,532 449,523" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="465" y="532" fill="#0F172A" font-size="14" font-weight="800">Best When Caller Needs Answer Now</text>
+  <text x="435" y="558" fill="#334155" font-size="12" font-weight="500">Reads, validation, authentication checks,</text>
+  <text x="435" y="574" fill="#334155" font-size="12" font-weight="500">and synchronous command acceptance.</text>
+
+  <!-- Left Panel Footer -->
+  <rect x="56" y="598" width="710" height="34" rx="8" fill="#1E3A8A"/>
+  <text x="411" y="619" text-anchor="middle" fill="#DBEAFE" font-size="11.4" font-weight="700">HTTP/2–3 (RFC 9110)  ·  OpenAPI 3.1  ·  API Gateways  ·  Immediate 4xx / 5xx Feedback</text>
+
+  <!-- ==================== RIGHT PANEL: EVENT-DRIVEN ARCHITECTURE (ASYNC) ==================== -->
+  <rect x="814" y="176" width="750" height="468" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <path d="M 814 190 Q 814 176 828 176 L 1550 176 Q 1564 176 1564 190 L 1564 224 L 814 224 Z" fill="#B45309"/>
+  <text x="836" y="206" fill="#FFFFFF" font-size="17" font-weight="800">Event-Driven Architecture (Asynchronous Events)</text>
+  <rect x="1308" y="187" width="236" height="26" rx="13" fill="#78350F"/>
+  <text x="1426" y="204" text-anchor="middle" fill="#FEF3C7" font-size="10.6" font-weight="800" letter-spacing="0.5">LOOSELY COUPLED REACTIONS</text>
+
+  <!-- Right Schematic Box -->
+  <rect x="834" y="236" width="710" height="154" rx="12" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <text x="1189" y="255" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800" letter-spacing="0.6">EVENT LIFECYCLE: PUBLISH ONCE → MULTIPLE INDEPENDENT SERVICES REACT</text>
+
+  <!-- App -> Event -> Queue/Bus -> Fan-out -->
+  <rect x="850" y="294" width="126" height="50" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8"/>
+  <text x="913" y="315" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">App / Producer</text>
+  <text x="913" y="332" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Emits domain fact</text>
+
+  <line x1="978" y1="319" x2="1004" y2="319" stroke="#B45309" stroke-width="2.2" marker-end="url(#arrAmbRE)"/>
+
+  <rect x="1010" y="294" width="128" height="50" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="1074" y="315" text-anchor="middle" fill="#92400E" font-size="12.5" font-weight="800">Event</text>
+  <text x="1074" y="332" text-anchor="middle" fill="#78350F" font-size="10" font-weight="700">CloudEvents payload</text>
+
+  <line x1="1140" y1="319" x2="1166" y2="319" stroke="#B45309" stroke-width="2.2" marker-end="url(#arrAmbRE)"/>
+
+  <rect x="1172" y="294" width="144" height="50" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8"/>
+  <text x="1244" y="315" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">Queue / Bus</text>
+  <text x="1244" y="332" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Kafka · RabbitMQ · NATS</text>
+
+  <!-- 4 Fan-out Arrows & Consumer Boxes -->
+  <path d="M 1316 310 L 1344 310 L 1344 274 L 1368 274" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+  <path d="M 1316 316 L 1352 316 L 1352 304 L 1368 304" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+  <path d="M 1316 322 L 1352 322 L 1352 334 L 1368 334" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+  <path d="M 1316 328 L 1344 328 L 1344 364 L 1368 364" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+
+  <rect x="1374" y="261" width="154" height="25" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="1451" y="278" text-anchor="middle" fill="#78350F" font-size="10.8" font-weight="800">Confirmation Email</text>
+
+  <rect x="1374" y="291" width="154" height="25" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="1451" y="308" text-anchor="middle" fill="#78350F" font-size="10.8" font-weight="800">Analytics Pipeline</text>
+
+  <rect x="1374" y="321" width="154" height="25" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="1451" y="338" text-anchor="middle" fill="#78350F" font-size="10.8" font-weight="800">Loyalty Points</text>
+
+  <rect x="1374" y="351" width="154" height="25" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="1451" y="368" text-anchor="middle" fill="#78350F" font-size="10.8" font-weight="800">Notifications</text>
+
+  <!-- Right Strength Cards (2x2 Grid) -->
+  <rect x="834" y="402" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <circle cx="858" cy="430" r="11" fill="#B45309"/>
+  <polyline points="853,430 857,434 864,425" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="880" y="434" fill="#0F172A" font-size="14" font-weight="800">Asynchronous Communication</text>
+  <text x="850" y="460" fill="#334155" font-size="12" font-weight="500">Producers publish events and continue without</text>
+  <text x="850" y="476" fill="#334155" font-size="12" font-weight="500">blocking user latency on downstream work.</text>
+
+  <rect x="1197" y="402" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <circle cx="1221" cy="430" r="11" fill="#B45309"/>
+  <polyline points="1216,430 1220,434 1227,425" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="1243" y="434" fill="#0F172A" font-size="14" font-weight="800">Looser Coupling Between Services</text>
+  <text x="1213" y="460" fill="#334155" font-size="12" font-weight="500">Producers don't need to know every consumer;</text>
+  <text x="1213" y="476" fill="#334155" font-size="12" font-weight="500">new subscribers attach without code edits.</text>
+
+  <rect x="834" y="500" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <circle cx="858" cy="528" r="11" fill="#B45309"/>
+  <polyline points="853,528 857,532 864,523" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="880" y="532" fill="#0F172A" font-size="14" font-weight="800">Independent Processing &amp; Scaling</text>
+  <text x="850" y="558" fill="#334155" font-size="12" font-weight="500">Each consumer reads at its own pace, scales via</text>
+  <text x="850" y="574" fill="#334155" font-size="12" font-weight="500">queue/lag metrics (KEDA), and isolates faults.</text>
+
+  <rect x="1197" y="500" width="347" height="86" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <circle cx="1221" cy="528" r="11" fill="#B45309"/>
+  <polyline points="1216,528 1220,532 1227,523" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="1243" y="532" fill="#0F172A" font-size="14" font-weight="800">Best When Many Systems React</text>
+  <text x="1213" y="558" fill="#334155" font-size="12" font-weight="500">Ideal when one business action triggers email,</text>
+  <text x="1213" y="574" fill="#334155" font-size="12" font-weight="500">analytics, loyalty points, and webhooks.</text>
+
+  <!-- Right Panel Footer -->
+  <rect x="834" y="598" width="710" height="34" rx="8" fill="#78350F"/>
+  <text x="1189" y="619" text-anchor="middle" fill="#FEF3C7" font-size="11.4" font-weight="700">AsyncAPI  ·  CloudEvents  ·  Kafka / RabbitMQ / NATS  ·  Transactional Outbox</text>
+
+  <!-- ==================== HYBRID REAL-WORLD EXAMPLE: ORDER PLACEMENT ==================== -->
+  <rect x="36" y="658" width="1528" height="196" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.6"/>
+  <path d="M 36 672 Q 36 658 50 658 L 1550 658 Q 1564 658 1564 672 L 1564 696 L 36 696 Z" fill="#0F766E"/>
+  <text x="58" y="683" fill="#FFFFFF" font-size="14" font-weight="800" letter-spacing="0.4">HYBRID IN PRACTICE: CUSTOMER ORDER PLACEMENT — THE BEST ARCHITECTURES USE BOTH</text>
+  <text x="1542" y="683" text-anchor="end" fill="#CCFBF1" font-size="11.5" font-weight="700">Synchronous Acceptance + Asynchronous Fan-Out</text>
+
+  <!-- Hybrid Left: Sync Path -->
+  <rect x="56" y="710" width="724" height="128" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+  <text x="76" y="732" fill="#1E40AF" font-size="11.8" font-weight="800">1. SYNC REST PATH — CALLER NEEDS IMMEDIATE CONFIRMATION</text>
+
+  <rect x="76" y="746" width="124" height="48" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="138" y="768" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="800">Customer</text>
+  <text x="138" y="784" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Clicks "Place Order"</text>
+
+  <line x1="202" y1="770" x2="236" y2="770" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBluRE)"/>
+  <text x="219" y="760" text-anchor="middle" fill="#1E40AF" font-size="9.5" font-weight="800">POST</text>
+
+  <rect x="242" y="746" width="252" height="48" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="368" y="767" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800">Order Service (/orders)</text>
+  <text x="368" y="784" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="700">Validate + Persist + Transactional Outbox</text>
+
+  <line x1="496" y1="770" x2="532" y2="770" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTealRE)"/>
+
+  <rect x="538" y="746" width="222" height="48" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="649" y="767" text-anchor="middle" fill="#166534" font-size="12" font-weight="800">201 Created: Accepted</text>
+  <text x="649" y="784" text-anchor="middle" fill="#166534" font-size="10" font-weight="700">Immediate answer for customer</text>
+
+  <text x="76" y="820" fill="#475569" font-size="11.4" font-weight="600">Customer only waits for durable order acceptance — not for emails or analytics.</text>
+
+  <!-- Hybrid Right: Async Fan-out -->
+  <rect x="800" y="710" width="744" height="128" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <text x="820" y="732" fill="#92400E" font-size="11.8" font-weight="800">2. ASYNC EVENT FAN-OUT — DOWNSTREAM SYSTEMS REACT WITHOUT BLOCKING</text>
+
+  <rect x="820" y="746" width="144" height="48" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="892" y="767" text-anchor="middle" fill="#92400E" font-size="11.8" font-weight="800">OrderPlaced</text>
+  <text x="892" y="784" text-anchor="middle" fill="#78350F" font-size="10" font-weight="700">Emitted from Outbox</text>
+
+  <line x1="966" y1="770" x2="996" y2="770" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmbRE)"/>
+
+  <rect x="1002" y="746" width="144" height="48" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6"/>
+  <text x="1074" y="767" text-anchor="middle" fill="#0F172A" font-size="11.8" font-weight="800">Event Bus</text>
+  <text x="1074" y="784" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Topics / Queues</text>
+
+  <line x1="1148" y1="758" x2="1178" y2="758" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+  <line x1="1148" y1="784" x2="1178" y2="784" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmbRE)"/>
+
+  <!-- 4 compact downstream chips (2x2) -->
+  <rect x="1184" y="742" width="164" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1266" y="758" text-anchor="middle" fill="#78350F" font-size="10.4" font-weight="800">Confirmation Email</text>
+
+  <rect x="1360" y="742" width="164" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1442" y="758" text-anchor="middle" fill="#78350F" font-size="10.4" font-weight="800">Analytics Processing</text>
+
+  <rect x="1184" y="774" width="164" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1266" y="790" text-anchor="middle" fill="#78350F" font-size="10.4" font-weight="800">Loyalty Points</text>
+
+  <rect x="1360" y="774" width="164" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1442" y="790" text-anchor="middle" fill="#78350F" font-size="10.4" font-weight="800">Downstream Alerts</text>
+
+  <text x="820" y="820" fill="#475569" font-size="11.4" font-weight="600">Decoupled consumers process independently without slowing checkout API responses.</text>
+
+  <!-- ==================== COMPLEXITY GUARDRAILS STRIP ==================== -->
+  <rect x="36" y="868" width="1528" height="100" rx="12" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.5"/>
+  <rect x="52" y="878" width="236" height="22" rx="6" fill="#BE123C"/>
+  <text x="170" y="893" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800" letter-spacing="0.4">EVENT-DRIVEN COMPLEXITY GUARDRAILS</text>
+  <text x="304" y="893" fill="#881337" font-size="12" font-weight="700">Asynchronous architectures trade direct simplicity for decoupling — engineer these 4 pillars upfront:</text>
+
+  <rect x="52" y="908" width="364" height="48" rx="8" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.3"/>
+  <text x="68" y="928" fill="#9F1239" font-size="12.5" font-weight="800">1. Retries &amp; Dead-Letter Queues</text>
+  <text x="68" y="945" fill="#475569" font-size="11" font-weight="600">Bounded backoff + DLQ isolation for poison pills</text>
+
+  <rect x="430" y="908" width="364" height="48" rx="8" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.3"/>
+  <text x="446" y="928" fill="#9F1239" font-size="12.5" font-weight="800">2. Idempotency Keys</text>
+  <text x="446" y="945" fill="#475569" font-size="11" font-weight="600">At-least-once delivery must be safe to re-run</text>
+
+  <rect x="808" y="908" width="364" height="48" rx="8" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.3"/>
+  <text x="824" y="928" fill="#9F1239" font-size="12.5" font-weight="800">3. Ordering &amp; Causality</text>
+  <text x="824" y="945" fill="#475569" font-size="11" font-weight="600">Partition keys, versions &amp; sequence guards</text>
+
+  <rect x="1186" y="908" width="364" height="48" rx="8" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.3"/>
+  <text x="1202" y="928" fill="#9F1239" font-size="12.5" font-weight="800">4. Distributed Observability</text>
+  <text x="1202" y="945" fill="#475569" font-size="11" font-weight="600">OpenTelemetry trace context across async hops</text>
+
+  <!-- ==================== BOTTOM TAKEAWAY BAR ==================== -->
+  <rect x="36" y="982" width="1528" height="54" rx="10" fill="#0F172A"/>
+  <rect x="52" y="996" width="144" height="26" rx="6" fill="#334155"/>
+  <text x="124" y="1013" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">KEY TAKEAWAY</text>
+  <rect x="218" y="993" width="376" height="32" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="406" y="1014" text-anchor="middle" fill="#DBEAFE" font-size="13.5" font-weight="800">Use REST for direct responses</text>
+  <text x="616" y="1014" text-anchor="middle" fill="#94A3B8" font-size="13" font-weight="800">+</text>
+  <rect x="638" y="993" width="420" height="32" rx="8" fill="#78350F" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="848" y="1014" text-anchor="middle" fill="#FEF3C7" font-size="13.5" font-weight="800">Use Events for downstream reactions</text>
+  <text x="1312" y="1014" text-anchor="middle" fill="#E2E8F0" font-size="13" font-weight="700">Good architecture knows where each belongs.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1066" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE API &amp; EVENT-DRIVEN ARCHITECTURE PORTAL</text>
+  <text x="1562" y="1066" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">REST (OpenAPI · RFC 9110)  ·  Event-Driven (AsyncAPI · CloudEvents · Transactional Outbox · OpenTelemetry)</text>
+</svg>

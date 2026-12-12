@@ -173,6 +173,19 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 *Official Docs &amp; Nubenetes Reference Repos: **[TIBCO BWCE Docs](https://docs.tibco.com/products/tibco-activematrix-businessworks-container-edition)** · **[Unified TIBCO BW 6.12/6.13 Docs](https://docs.tibco.com/products/tibco-activematrix-businessworks)** · **[TIBCO Platform Docs](https://docs.tibco.com/products/tibco-platform)** · **[BW Kafka Plug-in](https://docs.tibco.com/products/tibco-activematrix-businessworks-plug-in-for-apache-kafka)** · **[`TIBCOSoftware/bwce-docker`](https://github.com/TIBCOSoftware/bwce-docker)** · **[`nubenetes/jenkins-without-git-parameter-bwce` (Pure GitOps OpenShift 4.20+)](https://github.com/nubenetes/jenkins-without-git-parameter-bwce)** · **[`nubenetes/jenkins-git-parameter-bwce`](https://github.com/nubenetes/jenkins-git-parameter-bwce)** · **[`nubenetes/jenkins-git-parameter-bwce-global-vars`](https://github.com/nubenetes/jenkins-git-parameter-bwce-global-vars)** · **[Apache Camel Quarkus](https://camel.apache.org/camel-quarkus/next/)** · **[Temporal](https://docs.temporal.io/)** · Cross-Linked Hubs: [Red Hat OpenShift](openshift.md) · [Argo GitOps](argo.md) · [Developer Portals](developerportals.md) · [AI Agents and MCP](ai-agents-mcp.md).*
 
+## Architectural Blueprint: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
+
+!!! info "Pairing Synchronous APIs with Event-Driven Messaging Brokers"
+    Choosing a broker such as **[Apache Kafka](https://kafka.apache.org/documentation/)** or **[RabbitMQ](https://www.rabbitmq.com/docs)** starts one layer earlier: deciding which interactions require **synchronous REST** (`Client` → `API` → immediate response) and which belong on an **asynchronous event bus** (email confirmation, analytics pipelines, loyalty points, downstream notifications). Use REST for immediate confirmation (`POST /orders` → `201 Created`) and events for decoupled fan-out while engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**.
+
+<center markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg)](/images/nubenetes_rest_vs_event_driven_architecture.svg)
+
+</center>
+
+*Read the full breakdown, complexity guardrails, and hybrid checkout architecture in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
+
 
 ## Apache Airflow
 
