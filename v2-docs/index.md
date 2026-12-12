@@ -2565,6 +2565,47 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
+
+!!! info "Good Architecture Combines Both — REST for Direct Responses, Events for Downstream Reactions"
+    Not every service needs to know about every other service, and not every operation needs an immediate response. **[REST APIs](https://www.rfc-editor.org/rfc/rfc9110)** ([OpenAPI](https://spec.openapis.org/oas/latest.html)) shine for **immediate request/response**, straightforward contracts, and predictable execution when a caller needs an answer right now; **Event-Driven Architecture** ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/)) excels at **asynchronous communication**, looser coupling, independent processing, and multi-system fan-out (with explicit engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**). Expand below or read the full hybrid guide in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[⚖️ Open Full-Page Diagram ↗](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚖️ Expand REST APIs vs. Event-Driven Architecture &amp; Hybrid Order Flow Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST APIs vs. Event-Driven Architecture" }
+
+</div>
+
+1. **Synchronous REST APIs ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110), [OpenAPI 3.1](https://spec.openapis.org/oas/latest.html))**
+    - Deliver immediate request/response, straightforward communication, and predictable execution when callers need instant validation, reads, or command acceptance (e.g., `POST /orders` returning `201 Created`).
+2. **Asynchronous Event-Driven Architecture &amp; Hybrid Order Flow ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/), [Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html))**
+    - Combine synchronous checkout acceptance with asynchronous `OrderPlaced` events on Kafka/RabbitMQ/NATS so confirmation emails, analytics processing, loyalty points, and notifications react independently without blocking the user.
+3. **Event-Driven Operational Guardrails ([OpenTelemetry Messaging SemConv](https://opentelemetry.io/docs/specs/semconv/messaging/))**
+    - Account for asynchronous complexity upfront: bounded **retries &amp; Dead-Letter Queues**, **idempotency keys**, **partition ordering**, and end-to-end trace propagation.
+
+👉 [**Explore the full REST vs. Event-Driven guide in APIs →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [**Compare Messaging &amp; Streaming Brokers →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+
+</details>
+
+  </div>
+</div>
+
 ## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
 
 !!! info "Not All AI Gateways Do the Same Job"

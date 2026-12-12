@@ -121,6 +121,14 @@
 
 ## RPC vs Messaging
 
+<center markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg)](images/nubenetes_rest_vs_event_driven_architecture.svg)
+
+</center>
+
+> **Synchronous APIs (`REST` / `RPC`) vs. Asynchronous Event-Driven Messaging**: Not every service needs to know about every other service, and not every operation needs an immediate response. Use synchronous **[REST](https://www.rfc-editor.org/rfc/rfc9110)/RPC** for direct request/response interactions where the caller requires instant feedback (`Order Accepted`); emit asynchronous **events** ([CloudEvents](https://cloudevents.io/), [AsyncAPI](https://www.asyncapi.com/docs)) to Kafka/RabbitMQ/NATS when downstream reactions (confirmation emails, analytics, loyalty points, notifications) should run independently, backed by **retries/DLQs, idempotency, partition ordering, and [OpenTelemetry tracing](https://opentelemetry.io/docs/specs/semconv/messaging/)**.
+
 - [particular.net: RPC vs. Messaging – which is faster?](https://particular.net/blog/rpc-vs-messaging-which-is-faster)
 
 ## Tibco Business Works BWCE

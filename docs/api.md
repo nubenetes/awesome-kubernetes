@@ -87,6 +87,14 @@
 
 ## From RESTful to Event-Driven APIs
 
+<center markdown="1">
+
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg)](images/nubenetes_rest_vs_event_driven_architecture.svg)
+
+</center>
+
+> **REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)**: Neither pattern is inherently better—great systems use both. Use synchronous **[REST APIs](https://spec.openapis.org/oas/latest.html)** (`Client` → `API` → `Service` → `Response`) when the caller needs an immediate, predictable answer (e.g., accepting a customer order); use **Event-Driven Architecture** ([AsyncAPI](https://www.asyncapi.com/docs), [CloudEvents](https://cloudevents.io/)) via queues or event buses when multiple systems react asynchronously (confirmation emails, analytics, loyalty points, notifications), while engineering for **retries/DLQs, idempotency, ordering, and [OpenTelemetry observability](https://opentelemetry.io/docs/specs/semconv/messaging/)**.
+
 - [foojay.io: The Evolution of APIs: From RESTful to Event-Driven](https://foojay.io/today/the-evolution-of-apis-from-restful-to-event-driven)
 
 ## API Gateway vs. Load Balancer: What's The Difference?
