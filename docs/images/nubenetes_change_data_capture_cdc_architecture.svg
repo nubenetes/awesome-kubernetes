@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1140" width="1600" height="1140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrCDC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="38%" stop-color="#1D4ED8"/>
+      <stop offset="72%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="banCDC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="52%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="dbCyl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="brkCyl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <marker id="arrBluCDC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrPurCDC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrOrgCDC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrSltCDC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1140" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1108" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Band -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrCDC)"/>
+  <text x="42" y="44" fill="#BFDBFE" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES DATA &amp; EVENT-DRIVEN ARCHITECTURE BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="26.5" font-weight="800" letter-spacing="-0.4">Change Data Capture (CDC) — From Database Log to Real-Time Event Stream</text>
+  <rect x="1148" y="39" width="410" height="44" rx="22" fill="#0F172A" fill-opacity="0.62" stroke="#DDD6FE" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1353" y="66" text-anchor="middle" fill="#F5F3FF" font-size="11.5" font-weight="800" letter-spacing="0.8">SOURCE  ·  CONNECTOR  ·  TRANSPORT  ·  TARGET</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="120" width="1528" height="44" rx="10" fill="url(#banCDC)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="128" height="26" rx="6" fill="#0F172A"/>
+  <text x="112" y="146" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">WHAT IS CDC</text>
+  <text x="192" y="147" fill="#1E293B" font-size="13.2" font-weight="700">Track INSERT, UPDATE &amp; DELETE rows from ordered transaction logs and stream them in near real time — replacing nightly batch reloads &amp; polling.</text>
+
+  <!-- ==================== ZONE 1: 4-PART CDC PIPELINE ==================== -->
+  <rect x="36" y="178" width="1528" height="430" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="192" width="38" height="24" rx="6" fill="#1D4ED8"/>
+  <text x="73" y="208" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">01</text>
+  <text x="104" y="209" fill="#0F172A" font-size="15.5" font-weight="800">End-to-End 4-Part CDC Architecture (Zero Application-Code Changes)</text>
+  <text x="1544" y="208" text-anchor="end" fill="#64748B" font-size="12" font-weight="600">Decoupled Event Sourcing from System-of-Record Logs</text>
+
+  <!-- Step 1: Source (Order System dashed container) -->
+  <rect x="56" y="228" width="316" height="360" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <rect x="74" y="240" width="98" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="123" y="255" text-anchor="middle" fill="#1E40AF" font-size="10.5" font-weight="800">1. SOURCE</text>
+  <text x="354" y="255" text-anchor="end" fill="#475569" font-size="11.5" font-weight="700">Order System (OLTP)</text>
+
+  <!-- Order Service Card -->
+  <rect x="78" y="274" width="272" height="106" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="214" y="306" text-anchor="middle" fill="#1E3A8A" font-size="16" font-weight="800">Order Service</text>
+  <text x="214" y="330" text-anchor="middle" fill="#1E40AF" font-size="12.2" font-weight="600">Handles business writes (OLTP)</text>
+  <rect x="98" y="344" width="232" height="24" rx="5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="214" y="360" text-anchor="middle" fill="#1D4ED8" font-size="11" font-weight="700">INSERT · UPDATE · DELETE</text>
+
+  <!-- Arrow Order Service -> Orders DB -->
+  <line x1="214" y1="380" x2="214" y2="420" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBluCDC)"/>
+  <rect x="224" y="390" width="54" height="20" rx="4" fill="#FFFFFF"/>
+  <text x="251" y="404" text-anchor="middle" fill="#1E40AF" font-size="11.5" font-weight="700">Writes</text>
+
+  <!-- Orders DB Cylinder -->
+  <path d="M 78 442 L 78 548 A 136 18 0 0 0 350 548 L 350 442 Z" fill="url(#dbCyl)" stroke="#2563EB" stroke-width="1.8"/>
+  <ellipse cx="214" cy="442" rx="136" ry="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="214" y="484" text-anchor="middle" fill="#1E3A8A" font-size="16" font-weight="800">Orders DB</text>
+  <text x="214" y="506" text-anchor="middle" fill="#1E40AF" font-size="12" font-weight="600">System of Record · Transaction Log</text>
+  <rect x="96" y="518" width="236" height="24" rx="5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="214" y="534" text-anchor="middle" fill="#1D4ED8" font-size="11" font-weight="700">PostgreSQL WAL · MySQL binlog</text>
+
+  <!-- Dashed Arrow Orders DB -> CDC Connector -->
+  <line x1="352" y1="496" x2="462" y2="412" stroke="#334155" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrSltCDC)"/>
+  <rect x="374" y="438" width="76" height="22" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="412" y="453" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="700">Reads log</text>
+
+  <!-- Steps 2 & 3: CDC Platform dashed container -->
+  <rect x="448" y="256" width="668" height="298" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <rect x="466" y="268" width="196" height="22" rx="11" fill="#EDE9FE"/>
+  <text x="564" y="283" text-anchor="middle" fill="#5B21B6" font-size="10.5" font-weight="800">2. CONNECTOR &amp; 3. TRANSPORT</text>
+  <text x="1096" y="283" text-anchor="end" fill="#475569" font-size="11.5" font-weight="700">CDC Platform</text>
+
+  <!-- Step 2 Card: CDC Connector -->
+  <rect x="470" y="328" width="268" height="162" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <rect x="486" y="340" width="112" height="20" rx="10" fill="#7C3AED"/>
+  <text x="542" y="354" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2. CONNECTOR</text>
+  <text x="604" y="384" text-anchor="middle" fill="#4C1D95" font-size="16" font-weight="800">CDC Connector</text>
+  <text x="604" y="408" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="600">Reads transaction log &amp;</text>
+  <text x="604" y="426" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="600">emits structured change events</text>
+  <rect x="488" y="446" width="232" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="604" y="464" text-anchor="middle" fill="#5B21B6" font-size="11.2" font-weight="700">Debezium · AWS DMS · Fivetran</text>
+
+  <!-- Arrow CDC Connector -> Event Broker -->
+  <line x1="738" y1="409" x2="818" y2="409" stroke="#7C3AED" stroke-width="2.4" marker-end="url(#arrPurCDC)"/>
+  <rect x="746" y="382" width="66" height="20" rx="4" fill="#FFFFFF"/>
+  <text x="779" y="396" text-anchor="middle" fill="#5B21B6" font-size="11.2" font-weight="700">Publishes</text>
+
+  <!-- Step 3 Card: Event Broker Cylinder -->
+  <path d="M 824 346 L 824 478 A 136 18 0 0 0 1096 478 L 1096 346 Z" fill="url(#brkCyl)" stroke="#D97706" stroke-width="2"/>
+  <ellipse cx="960" cy="346" rx="136" ry="18" fill="#FFF7ED" stroke="#D97706" stroke-width="2"/>
+  <rect x="904" y="328" width="112" height="20" rx="10" fill="#D97706"/>
+  <text x="960" y="342" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">3. TRANSPORT</text>
+  <text x="960" y="390" text-anchor="middle" fill="#9A3412" font-size="16" font-weight="800">Event Broker</text>
+  <text x="960" y="414" text-anchor="middle" fill="#B45309" font-size="12" font-weight="600">Durable, ordered,</text>
+  <text x="960" y="432" text-anchor="middle" fill="#B45309" font-size="12" font-weight="600">replayable event topics</text>
+  <rect x="844" y="446" width="232" height="28" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="960" y="464" text-anchor="middle" fill="#9A3412" font-size="11.2" font-weight="700">Apache Kafka · Redpanda · Event Hubs</text>
+
+  <!-- Step 4 Badge -->
+  <rect x="1220" y="226" width="110" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="1275" y="241" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">4. TARGET</text>
+  <text x="1542" y="241" text-anchor="end" fill="#475569" font-size="11.5" font-weight="700">Downstream Consumers</text>
+
+  <!-- Consumes Label -->
+  <rect x="1126" y="458" width="76" height="22" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1164" y="473" text-anchor="middle" fill="#334155" font-size="11.5" font-weight="700">Consumes</text>
+
+  <!-- Fan-out arrows from Event Broker to 4 Targets -->
+  <path d="M 1098 386 Q 1165 316 1216 289" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrSltCDC)"/>
+  <path d="M 1098 402 Q 1160 385 1216 376" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrSltCDC)"/>
+  <path d="M 1098 422 Q 1160 448 1216 462" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrSltCDC)"/>
+  <path d="M 1098 440 Q 1165 516 1216 550" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrSltCDC)"/>
+
+  <!-- Target 1: Search Index -->
+  <rect x="1220" y="252" width="322" height="74" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+  <rect x="1234" y="264" width="6" height="50" rx="3" fill="#0EA5E9"/>
+  <text x="1252" y="282" fill="#0F172A" font-size="15" font-weight="800">Search Index</text>
+  <text x="1252" y="302" fill="#475569" font-size="11.8" font-weight="600">Full-text search sync</text>
+  <text x="1252" y="318" fill="#0369A1" font-size="11" font-weight="700">Elasticsearch · OpenSearch</text>
+
+  <!-- Target 2: Cache -->
+  <rect x="1220" y="338" width="322" height="74" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+  <rect x="1234" y="350" width="6" height="50" rx="3" fill="#DC2626"/>
+  <text x="1252" y="368" fill="#0F172A" font-size="15" font-weight="800">Cache</text>
+  <text x="1252" y="388" fill="#475569" font-size="11.8" font-weight="600">Real-time invalidate / refresh</text>
+  <text x="1252" y="404" fill="#B91C1C" font-size="11" font-weight="700">Redis · Valkey</text>
+
+  <!-- Target 3: Microservices -->
+  <rect x="1220" y="424" width="322" height="74" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+  <rect x="1234" y="436" width="6" height="50" rx="3" fill="#7C3AED"/>
+  <text x="1252" y="454" fill="#0F172A" font-size="15" font-weight="800">Microservices</text>
+  <text x="1252" y="474" fill="#475569" font-size="11.8" font-weight="600">React to state changes asynchronously</text>
+  <text x="1252" y="490" fill="#6D28D9" font-size="11" font-weight="700">Pair with Transactional Outbox Pattern</text>
+
+  <!-- Target 4: Data Warehouse -->
+  <rect x="1220" y="510" width="322" height="76" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+  <rect x="1234" y="522" width="6" height="52" rx="3" fill="#059669"/>
+  <text x="1252" y="540" fill="#0F172A" font-size="15" font-weight="800">Data Warehouse &amp; Lakehouse</text>
+  <text x="1252" y="560" fill="#475569" font-size="11.8" font-weight="600">Incremental Analytics / OLAP ingestion</text>
+  <text x="1252" y="576" fill="#047857" font-size="11" font-weight="700">Apache Iceberg · BigQuery · Snowflake</text>
+
+  <!-- ==================== ZONE 2: 4 WAYS TO CAPTURE CHANGES ==================== -->
+  <rect x="36" y="622" width="1528" height="176" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="636" width="38" height="24" rx="6" fill="#6D28D9"/>
+  <text x="73" y="652" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">02</text>
+  <text x="104" y="653" fill="#0F172A" font-size="15.5" font-weight="800">4 Ways to Capture Database Changes (Trade-Offs &amp; Production Default)</text>
+
+  <!-- Method 1: Log-Based -->
+  <rect x="56" y="672" width="358" height="112" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="72" y="698" fill="#065F46" font-size="14.5" font-weight="800">Log-Based CDC</text>
+  <rect x="242" y="681" width="158" height="22" rx="11" fill="#059669"/>
+  <text x="321" y="696" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">PRODUCTION DEFAULT</text>
+  <text x="72" y="724" fill="#1E293B" font-size="12" font-weight="600">Reads DB transaction log (WAL / binlog).</text>
+  <text x="72" y="744" fill="#1E293B" font-size="12" font-weight="600">Lowest overhead; captures every INSERT,</text>
+  <text x="72" y="764" fill="#047857" font-size="12" font-weight="700">UPDATE &amp; hard DELETE in commit order.</text>
+
+  <!-- Method 2: Trigger-Based -->
+  <rect x="432" y="672" width="358" height="112" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="448" y="698" fill="#0F172A" font-size="14.5" font-weight="800">Trigger-Based CDC</text>
+  <rect x="652" y="681" width="124" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="714" y="696" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">WRITE OVERHEAD</text>
+  <text x="448" y="724" fill="#334155" font-size="12" font-weight="600">Database triggers fire on every DML write</text>
+  <text x="448" y="744" fill="#334155" font-size="12" font-weight="600">to write shadow audit rows. Captures deletes</text>
+  <text x="448" y="764" fill="#92400E" font-size="12" font-weight="700">but adds write latency &amp; schema coupling.</text>
+
+  <!-- Method 3: Polling -->
+  <rect x="808" y="672" width="358" height="112" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="824" y="698" fill="#0F172A" font-size="14.5" font-weight="800">Query Polling</text>
+  <rect x="1032" y="681" width="120" height="22" rx="11" fill="#FEE2E2"/>
+  <text x="1092" y="696" text-anchor="middle" fill="#991B1B" font-size="10" font-weight="800">LEGACY / HEAVY</text>
+  <text x="824" y="724" fill="#334155" font-size="12" font-weight="600">Periodically runs SELECT queries asking</text>
+  <text x="824" y="744" fill="#334155" font-size="12" font-weight="600">"anything new?" Simple to prototype, but</text>
+  <text x="824" y="764" fill="#991B1B" font-size="12" font-weight="700">adds read load &amp; misses hard deletes.</text>
+
+  <!-- Method 4: Timestamp-Based -->
+  <rect x="1184" y="672" width="360" height="112" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="1200" y="698" fill="#0F172A" font-size="14.5" font-weight="800">Timestamp-Based</text>
+  <rect x="1408" y="681" width="122" height="22" rx="11" fill="#E0F2FE"/>
+  <text x="1469" y="696" text-anchor="middle" fill="#075985" font-size="10" font-weight="800">CURSOR DELTA</text>
+  <text x="1200" y="724" fill="#334155" font-size="12" font-weight="600">Selects rows where updated_at &gt; cursor.</text>
+  <text x="1200" y="744" fill="#334155" font-size="12" font-weight="600">Lightweight when schema cooperates, but</text>
+  <text x="1200" y="764" fill="#075985" font-size="12" font-weight="700">misses deletes without soft-delete flags.</text>
+
+  <!-- ==================== ZONE 3: WHERE CDC PAYS OFF (6 USE CASES) ==================== -->
+  <rect x="36" y="812" width="1528" height="236" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="826" width="38" height="24" rx="6" fill="#0F766E"/>
+  <text x="73" y="842" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">03</text>
+  <text x="104" y="843" fill="#0F172A" font-size="15.5" font-weight="800">Where CDC Pays Off — 6 High-ROI Production Use Cases</text>
+
+  <!-- Row 1 of Use Cases -->
+  <rect x="56" y="862" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="68" y="874" width="6" height="54" rx="3" fill="#059669"/>
+  <text x="86" y="894" fill="#0F172A" font-size="13.8" font-weight="800">1. Analytics &amp; Lakehouses</text>
+  <text x="86" y="914" fill="#475569" font-size="11.8" font-weight="600">Feed warehouses &amp; Apache Iceberg with small incremental</text>
+  <text x="86" y="930" fill="#475569" font-size="11.8" font-weight="600">loads instead of heavy nightly full-table batch reloads.</text>
+
+  <rect x="558" y="862" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="570" y="874" width="6" height="54" rx="3" fill="#7C3AED"/>
+  <text x="588" y="894" fill="#0F172A" font-size="13.8" font-weight="800">2. Event-Driven Microservices (+ Outbox Pattern)</text>
+  <text x="588" y="914" fill="#475569" font-size="11.8" font-weight="600">Let downstream services react to committed state changes</text>
+  <text x="588" y="930" fill="#475569" font-size="11.8" font-weight="600">atomically without distributed two-phase commits (2PC).</text>
+
+  <rect x="1060" y="862" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1072" y="874" width="6" height="54" rx="3" fill="#0EA5E9"/>
+  <text x="1090" y="894" fill="#0F172A" font-size="13.8" font-weight="800">3. Search Index Synchronization</text>
+  <text x="1090" y="914" fill="#475569" font-size="11.8" font-weight="600">Keep Elasticsearch or OpenSearch indexes continuously</text>
+  <text x="1090" y="930" fill="#475569" font-size="11.8" font-weight="600">aligned with authoritative relational database tables.</text>
+
+  <!-- Row 2 of Use Cases -->
+  <rect x="56" y="954" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="68" y="966" width="6" height="54" rx="3" fill="#DC2626"/>
+  <text x="86" y="986" fill="#0F172A" font-size="13.8" font-weight="800">4. Real-Time Caching (Redis)</text>
+  <text x="86" y="1006" fill="#475569" font-size="11.8" font-weight="600">Invalidate or refresh hot Redis keys within milliseconds</text>
+  <text x="86" y="1022" fill="#475569" font-size="11.8" font-weight="600">the moment underlying records change in the primary DB.</text>
+
+  <rect x="558" y="954" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="570" y="966" width="6" height="54" rx="3" fill="#D97706"/>
+  <text x="588" y="986" fill="#0F172A" font-size="13.8" font-weight="800">5. Zero-Downtime Migrations (+ Strangler Fig)</text>
+  <text x="588" y="1006" fill="#475569" font-size="11.8" font-weight="600">Keep legacy and new systems synchronized until cutover,</text>
+  <text x="588" y="1022" fill="#475569" font-size="11.8" font-weight="600">enabling safe Strangler Fig monolith decomposition.</text>
+
+  <rect x="1060" y="954" width="484" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1072" y="966" width="6" height="54" rx="3" fill="#2563EB"/>
+  <text x="1090" y="986" fill="#0F172A" font-size="13.8" font-weight="800">6. Audit &amp; Compliance Trails</text>
+  <text x="1090" y="1006" fill="#475569" font-size="11.8" font-weight="600">Preserve a continuous, ordered, tamper-evident history of</text>
+  <text x="1090" y="1022" fill="#475569" font-size="11.8" font-weight="600">every row mutation across regulated enterprise workloads.</text>
+
+  <!-- Footer Band -->
+  <rect x="36" y="1060" width="1528" height="48" rx="10" fill="#0F172A"/>
+  <rect x="48" y="1071" width="166" height="26" rx="6" fill="#1D4ED8"/>
+  <text x="131" y="1088" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">ARCHITECT'S TAKEAWAY</text>
+  <text x="230" y="1089" fill="#F8FAFC" font-size="12.5" font-weight="700">CDC turns your database from a passive store into an event source without changing application code — decoupling systems safely.</text>
+  <text x="1548" y="1088" text-anchor="end" fill="#94A3B8" font-size="11" font-weight="600">Nubenetes · nubenetes.com/databases/</text>
+</svg>

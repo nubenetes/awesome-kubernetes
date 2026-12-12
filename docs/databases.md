@@ -47,6 +47,14 @@
 
 ## Introduction
 
+> **2026+ Nubenetes Architectural Blueprint — Change Data Capture (CDC):** Stream `INSERT`, `UPDATE`, and `DELETE` changes directly from ordered database transaction logs (**PostgreSQL WAL**, **MySQL binlog**) through **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)**, **[AWS DMS](https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html)**, or **[Fivetran](https://fivetran.com/docs/core-concepts/architecture)** and **[Apache Kafka](https://kafka.apache.org/documentation/)** to Search (**OpenSearch / Elasticsearch**), **Redis** Caches, Microservices (**Outbox Pattern**), and **Apache Iceberg** Lakehouses. Explore the capture-method matrix and tooling comparison in the **[V2 CDC Blueprint](/databases/#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream)**.
+
+<center markdown="1">
+
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](/images/nubenetes_change_data_capture_cdc_architecture.svg)](/images/nubenetes_change_data_capture_cdc_architecture.svg)
+
+</center>
+
 - [thenewstack.io: How Database Load Balancing Completes the 3-Tiered Architecture 🌟](https://thenewstack.io/database-load-balancing-and-the-delusion-of-3-tiered-architecture)
 - [sqlshack.com: SQL Database on Kubernetes: Considerations and Best Practices 🌟](https://www.sqlshack.com/sql-database-on-kubernetes-considerations-and-best-practices)
 - [theregister.com: 75% of databases to be cloud-hosted by 2022, says Gartner while dishing on the weak points of each provider](https://www.theregister.com/software/2020/12/02/75-of-databases-to-be-cloud-hosted-by-2022-says-gartner-while-dishing-on-the-weak-points-of-each-provider/495782)

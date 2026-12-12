@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 33 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 34 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`10`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`6`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`10`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2742,6 +2742,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Tracks logs, outcomes, audit trails, and idempotency keys in the **Notification DB**, applies exponential backoff (`1m → 5m → 15m`) to transient faults, and isolates hard failures into a **DLQ** for triage and replay.
 
 👉 [**Explore the full Notification System at Scale blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery)
+
+</details>
+
+  </div>
+</div>
+
+### Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events
+
+!!! info "Turning Your Database from a Passive Store into an Event Source — Zero Application-Code Changes"
+    Instead of nightly batch jobs, full table reloads, or repetitive database polling, **Change Data Capture (CDC)** reads `INSERT`, `UPDATE`, and `DELETE` changes directly from ordered transaction logs (**[PostgreSQL WAL](https://www.postgresql.org/docs/current/logicaldecoding.html)** / MySQL `binlog`) via **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)**, **[AWS DMS](https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html)**, or **[Fivetran](https://fivetran.com/docs/core-concepts/architecture)** and streams them over **[Apache Kafka](https://kafka.apache.org/documentation/)** to **[Elasticsearch](https://www.elastic.co/docs/)** / **[OpenSearch](https://opensearch.org/docs/latest/)**, **[Redis](https://redis.io/docs/latest/)**, **Microservices** (**[Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)**), and **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** lakehouses — also powering **[Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html)** zero-downtime migrations. Expand below or read the complete capture-method matrix and tooling comparison in [Databases on Kubernetes and Database DevOps](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">CDC · Source WAL / Binlog · Debezium / DMS / Fivetran · Kafka Transport · Search / Redis / Outbox / Iceberg</span>
+
+[🔄 Open Full-Page Diagram ↗](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔄 Expand Change Data Capture (CDC) Architecture, 4 Capture Methods &amp; 6 Use Cases Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Change Data Capture (CDC) Architecture" }
+
+</div>
+
+1. **4-Part CDC Pipeline (`Source` → `Connector` → `Transport` → `Target`)**
+    - OLTP writes commit into **[PostgreSQL WAL](https://www.postgresql.org/docs/current/logicaldecoding.html)** / MySQL binlog, **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)** serializes row events into **[Apache Kafka](https://kafka.apache.org/documentation/)**, and downstream consumers update independently.
+2. **4 Ways to Capture Changes (`Log-Based` Default)**
+    - Prefer **Log-Based CDC** (lowest source overhead, captures hard `DELETE`s in commit order) over **Trigger-Based** (write latency), **Polling** (read load, misses deletes), and **Timestamp-Based** (requires soft deletes).
+3. **6 High-ROI Production Use Cases**
+    - Incremental analytics &amp; **[Iceberg](https://iceberg.apache.org/docs/latest/)** lakehouses, event-driven microservices with the **[Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html)**, **[OpenSearch](https://opensearch.org/docs/latest/)** sync, **[Redis](https://redis.io/docs/latest/)** cache invalidation, **[Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html)** migrations, and continuous audit trails.
+
+👉 [**Explore the full Change Data Capture (CDC) blueprint in Databases on Kubernetes and Database DevOps →**](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream)
 
 </details>
 

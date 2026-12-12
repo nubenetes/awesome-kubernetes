@@ -18,6 +18,67 @@ description: "Top Databases resources for 2026, AI-ranked: Patroni, Zalando Post
 !!! info "Architectural Context"
     Detailed reference for Databases on Kubernetes. Database DevOps in the context of Data & Advanced Analytics.
 
+## Architectural Blueprint: Change Data Capture (CDC) — From Database Log to Real-Time Event Stream
+
+> **Your database is already recording every state transition in its transaction log.** Instead of relying on nightly batch jobs, full table reloads, or wasteful `SELECT` polling loops every few seconds, **Change Data Capture (CDC)** continuously reads `INSERT`, `UPDATE`, and `DELETE` mutations directly from the database engine's append-only log and streams them as ordered events in near real time.
+
+<center markdown="1">
+
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](/images/nubenetes_change_data_capture_cdc_architecture.svg)](/images/nubenetes_change_data_capture_cdc_architecture.svg)
+
+</center>
+
+### The 4-Part CDC Pipeline
+
+| Pipeline Stage | Core Component | Operational Mechanics and Protocols |
+| :--- | :--- | :--- |
+| **1. Source** | **OLTP Service &amp; System of Record DB** | Application writes land atomically inside an ordered append-only transaction log such as **[PostgreSQL Logical Decoding / WAL](https://www.postgresql.org/docs/current/logicaldecoding.html)** or MySQL `binlog`. |
+| **2. Connector** | **CDC Log Reader** | Tails committed log records asynchronously with minimal lock impact and serializes each row delta into structured change events (e.g., **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)**, **[AWS DMS](https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html)**, **[Fivetran](https://fivetran.com/docs/core-concepts/architecture)**). |
+| **3. Transport** | **Durable Streaming Backbone** | Buffers, partitions, and retains ordered change topics with consumer offsets and replayability via **[Apache Kafka](https://kafka.apache.org/documentation/)**, Redpanda, or cloud event hubs. |
+| **4. Target** | **Downstream Consumers** | Independently feeds search indexes (**[Elasticsearch](https://www.elastic.co/docs/)** / **[OpenSearch](https://opensearch.org/docs/latest/)**), caches (**[Redis](https://redis.io/docs/latest/)**), **Microservices**, and **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** lakehouses. |
+
+### 4 Ways to Capture Changes — Trade-Off Matrix
+
+| Capture Mechanism | How It Works | Source DB Overhead | Captures Hard Deletes | Best Production Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **Log-Based CDC (Production Default)** | Reads the database's native transaction log (WAL, binlog, redo log) asynchronously | Very low (sequential log tail, no SQL queries on live tables) | Yes (full before/after row images where configured) | Mission-critical OLTP replication, microservices, lakehouses, and audit streams |
+| **Trigger-Based CDC** | Database `AFTER INSERT/UPDATE/DELETE` triggers insert deltas into shadow audit tables | Moderate to high (executes synchronously inside every write transaction) | Yes | Legacy databases lacking accessible replication logs |
+| **Query Polling** | Scheduled SQL queries ask `"anything new?"` by diffing tables or scanning flags | High on hot tables (periodic table/index scans) | No (unless application retains soft-delete rows) | Low-volume prototypes or external SaaS tables without webhooks |
+| **Timestamp-Based** | Queries rows where `updated_at &gt; last_cursor` using an indexed timestamp column | Low to moderate (requires maintained `updated_at` index) | No (misses `DELETE` statements and mid-interval overwrites) | Append-heavy reporting tables with strict soft-delete discipline |
+
+### 6 High-ROI Production Use Cases
+
+1. **Incremental Analytics and Lakehouses**: Replace brittle overnight ETL batch reloads with small, continuous change streams into data warehouses and **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** tables.
+2. **Event-Driven Microservices and the [Transactional Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)**: Let services react to committed state transitions reliably without distributed two-phase commits (`2PC`) or dual-write race conditions.
+3. **Full-Text Search Synchronization**: Keep **[Elasticsearch](https://www.elastic.co/docs/)** or **[OpenSearch](https://opensearch.org/docs/latest/)** indexes continuously aligned with transactional product catalogs and order records.
+4. **Real-Time Caching Invalidation**: Evict, invalidate, or refresh hot **[Redis](https://redis.io/docs/latest/)** keys within milliseconds of primary database commits.
+5. **Zero-Downtime Migrations and the [Strangler Fig Pattern](https://martinfowler.com/bliki/StranglerFigApplication.html)**: Synchronize legacy monolith tables with target cloud-native datastores continuously until DNS/traffic cutover completes.
+6. **Audit and Compliance Trails**: Persist an ordered, replayable, tamper-evident ledger of every data mutation without instrumenting every application repository.
+
+### Vendor-Neutral Production Tooling Snapshot
+
+| Tool | Operating Model | Key Trade-Offs and Production Strengths |
+| :--- | :--- | :--- |
+| **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)** | Open-source distributed CDC platform (Kafka Connect or standalone Server) | Deep connector catalog (**[PostgreSQL WAL](https://debezium.io/documentation/reference/stable/connectors/postgresql.html)**, **[MySQL binlog](https://debezium.io/documentation/reference/stable/connectors/mysql.html)**, SQL Server, Oracle); full control on Kubernetes with zero license lock-in, balanced by Kafka Connect operations. |
+| **[AWS DMS](https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html)** | Managed AWS migration and continuous CDC replication service | Fast setup for homogeneous/heterogeneous AWS RDS, Aurora, S3, and Kinesis targets; abstracts log readers at managed-instance cost. |
+| **[Fivetran](https://fivetran.com/docs/core-concepts/architecture)** | Fully managed SaaS ELT and log-based CDC connector platform | Automated schema drift evolution and zero-ops ingestion into cloud warehouses and Iceberg lakehouses, balanced by consumption-based SaaS pricing. |
+
+!!! tip "Architect's Takeaway"
+    **CDC turns your database from a passive store into an event source without changing application code.** Combined with log-based connectors like **[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)** and durable logs like **[Apache Kafka](https://kafka.apache.org/documentation/)**, teams decouple downstream search, caching, analytics, and microservices safely while preserving transactional consistency.
+
+### Official Documentation and References
+
+- **[Debezium Architecture Documentation](https://debezium.io/documentation/reference/stable/architecture.html)** — Distributed log-based CDC connector internals and event envelopes.
+- **[Debezium PostgreSQL Connector](https://debezium.io/documentation/reference/stable/connectors/postgresql.html)** &amp; **[PostgreSQL Logical Decoding](https://www.postgresql.org/docs/current/logicaldecoding.html)** — Replication slots, `pgoutput`, and WAL streaming mechanics.
+- **[Debezium MySQL Connector](https://debezium.io/documentation/reference/stable/connectors/mysql.html)** — Binlog position tracking and schema history topics.
+- **[Apache Kafka Documentation](https://kafka.apache.org/documentation/)** — Partitioned, ordered, replayable transport for CDC streams.
+- **[AWS Database Migration Service (DMS)](https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html)** &amp; **[Fivetran Architecture](https://fivetran.com/docs/core-concepts/architecture)** — Managed cloud CDC and warehouse/lakehouse ingestion patterns.
+- **[Transactional Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)** &amp; **[Strangler Fig Application Pattern](https://martinfowler.com/bliki/StranglerFigApplication.html)** — Reliable microservice state propagation and zero-downtime monolith decomposition.
+- **[Elasticsearch](https://www.elastic.co/docs/)** · **[OpenSearch](https://opensearch.org/docs/latest/)** · **[Redis](https://redis.io/docs/latest/)** · **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** — Authoritative documentation for search, caching, and open lakehouse CDC targets.
+
+*Cross-Linked Hubs: [Message Queue and Streaming (Kafka, RabbitMQ, Debezium, TIBCO BWCE)](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes) · [APIs, REST vs. Event-Driven Architecture](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [8 Software Architecture Patterns Traced Through One Order](introduction.md#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order).*
+
+
 ## Apache Ignite
 
   - [dzone: Stateful Microservices With Apache Ignite](https://dzone.com/articles/stateful-microservices-with-apache-ignite)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Stateful Microservices With Apache Ignite covering Apache Ignite in Databases (dzone.com).
