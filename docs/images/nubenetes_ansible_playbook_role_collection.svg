@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrAN" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="35%" stop-color="#1E3A8A"/>
+      <stop offset="70%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="banAN" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+    <marker id="arrBluAN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrTealAN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrAmbAN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdrAN)"/>
+  <text x="42" y="44" fill="#93C5FD" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES CONFIGURATION MANAGEMENT &amp; AUTOMATION PATTERNS</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">Ansible Playbook vs. Role vs. Collection</text>
+  <rect x="1152" y="38" width="404" height="44" rx="22" fill="#0F172A" fill-opacity="0.60" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1354" y="65" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="0.8">EXECUTE  ·  REUSE  ·  DISTRIBUTE</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#banAN)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="174" height="26" rx="6" fill="#0F172A"/>
+  <text x="135" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">THREE CORE LAYERS</text>
+  <text x="240" y="145" fill="#1E293B" font-size="13.2" font-weight="700">Writing automation is one thing; organizing, reusing, and distributing it across RHEL, Linux, Kubernetes &amp; cloud fleets is another.</text>
+
+  <!-- ==================== TIER 01: PLAYBOOK (EXECUTE) ==================== -->
+  <rect x="36" y="176" width="1528" height="244" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+  <rect x="56" y="192" width="44" height="28" rx="7" fill="#1D4ED8"/>
+  <text x="78" y="211" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">01</text>
+  <text x="114" y="212" fill="#0F172A" font-size="21" font-weight="800">Playbook</text>
+  <text x="232" y="211" fill="#1E40AF" font-size="13" font-weight="700">— Defines and executes automation tasks across managed hosts</text>
+  <rect x="1354" y="191" width="190" height="28" rx="14" fill="#1E3A8A"/>
+  <text x="1449" y="209" text-anchor="middle" fill="#DBEAFE" font-size="10.8" font-weight="800" letter-spacing="0.5">EXECUTE AUTOMATION</text>
+
+  <!-- Playbook Flow Box -->
+  <rect x="56" y="232" width="1488" height="128" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+
+  <rect x="86" y="256" width="320" height="80" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="246" y="290" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">Playbook</text>
+  <rect x="176" y="302" width="140" height="22" rx="6" fill="#DBEAFE"/>
+  <text x="246" y="317" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="700">site.yml / deploy.yml</text>
+
+  <line x1="408" y1="296" x2="508" y2="296" stroke="#1D4ED8" stroke-width="2.4" marker-end="url(#arrBluAN)"/>
+  <text x="458" y="285" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="800">ORCHESTRATES</text>
+
+  <rect x="516" y="246" width="490" height="100" rx="10" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.6"/>
+  <text x="761" y="268" text-anchor="middle" fill="#1E40AF" font-size="11" font-weight="800" letter-spacing="0.5">PLAYS, TASKS &amp; ROLE REFERENCES</text>
+  <rect x="538" y="280" width="212" height="24" rx="5" fill="#DBEAFE"/>
+  <text x="644" y="296" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="700">• Install &amp; patch packages</text>
+  <rect x="768" y="280" width="216" height="24" rx="5" fill="#DBEAFE"/>
+  <text x="876" y="296" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="700">• Configure OS &amp; services</text>
+  <rect x="538" y="312" width="212" height="24" rx="5" fill="#DBEAFE"/>
+  <text x="644" y="328" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="700">• Start &amp; validate daemons</text>
+  <rect x="768" y="312" width="216" height="24" rx="5" fill="#DBEAFE"/>
+  <text x="876" y="328" text-anchor="middle" fill="#1E3A8A" font-size="11.2" font-weight="700">• Invoke reusable roles</text>
+
+  <line x1="1008" y1="296" x2="1110" y2="296" stroke="#1D4ED8" stroke-width="2.4" marker-end="url(#arrBluAN)"/>
+  <text x="1059" y="285" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="800">APPLIES TO</text>
+
+  <rect x="1118" y="256" width="396" height="80" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="1316" y="290" text-anchor="middle" fill="#1E3A8A" font-size="16" font-weight="800">Managed Hosts</text>
+  <text x="1316" y="314" text-anchor="middle" fill="#1E40AF" font-size="11.8" font-weight="700">RHEL · Linux Fleets · Cloud VMs · K8s Nodes</text>
+
+  <!-- Playbook Metadata Footer -->
+  <text x="60" y="384" fill="#0F172A" font-size="12.5" font-weight="800">Contains:</text>
+  <text x="130" y="384" fill="#334155" font-size="12.5" font-weight="500">Plays, tasks, variables, handlers, inventories, and role references.</text>
+  <text x="60" y="405" fill="#0F172A" font-size="12.5" font-weight="800">Use for:</text>
+  <text x="130" y="405" fill="#334155" font-size="12.5" font-weight="500">Executing deterministic automation workflows across target host groups.</text>
+
+  <!-- ==================== TIER 02: ROLE (REUSE) ==================== -->
+  <rect x="36" y="434" width="1528" height="244" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="56" y="450" width="44" height="28" rx="7" fill="#0F766E"/>
+  <text x="78" y="469" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">02</text>
+  <text x="114" y="470" fill="#0F172A" font-size="21" font-weight="800">Role</text>
+  <text x="184" y="469" fill="#0F766E" font-size="13" font-weight="700">— Organizes automation into reusable, standardized components</text>
+  <rect x="1354" y="449" width="190" height="28" rx="14" fill="#115E59"/>
+  <text x="1449" y="467" text-anchor="middle" fill="#CCFBF1" font-size="10.8" font-weight="800" letter-spacing="0.5">REUSE AUTOMATION</text>
+
+  <!-- Role Flow Box -->
+  <rect x="56" y="490" width="1488" height="128" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+
+  <rect x="86" y="514" width="320" height="80" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="246" y="548" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">Role</text>
+  <rect x="176" y="560" width="140" height="22" rx="6" fill="#CCFBF1"/>
+  <text x="246" y="575" text-anchor="middle" fill="#115E59" font-size="11.5" font-weight="700">webserver / hardening</text>
+
+  <line x1="408" y1="554" x2="508" y2="554" stroke="#0F766E" stroke-width="2.4" marker-end="url(#arrTealAN)"/>
+  <text x="458" y="543" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="800">STRUCTURES</text>
+
+  <rect x="516" y="504" width="490" height="100" rx="10" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1.6"/>
+  <text x="761" y="526" text-anchor="middle" fill="#0F766E" font-size="11" font-weight="800" letter-spacing="0.5">STANDARDIZED DIRECTORY STRUCTURE</text>
+  <rect x="538" y="538" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="606" y="554" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">tasks/</text>
+  <rect x="692" y="538" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="760" y="554" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">handlers/</text>
+  <rect x="846" y="538" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="914" y="554" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">templates/</text>
+  <rect x="538" y="570" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="606" y="586" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">defaults/</text>
+  <rect x="692" y="570" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="760" y="586" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">files/</text>
+  <rect x="846" y="570" width="136" height="24" rx="5" fill="#CCFBF1"/>
+  <text x="914" y="586" text-anchor="middle" fill="#115E59" font-size="11.2" font-weight="700">vars/ · meta/</text>
+
+  <line x1="1008" y1="554" x2="1110" y2="554" stroke="#0F766E" stroke-width="2.4" marker-end="url(#arrTealAN)"/>
+  <text x="1059" y="543" text-anchor="middle" fill="#0F766E" font-size="10" font-weight="800">REUSED IN</text>
+
+  <rect x="1118" y="514" width="396" height="80" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="1316" y="548" text-anchor="middle" fill="#115E59" font-size="16" font-weight="800">Multiple Playbooks</text>
+  <text x="1316" y="572" text-anchor="middle" fill="#0F766E" font-size="11.8" font-weight="700">dev.yml · staging.yml · prod.yml (Zero Copy-Paste)</text>
+
+  <!-- Role Metadata Footer -->
+  <text x="60" y="642" fill="#0F172A" font-size="12.5" font-weight="800">Contains:</text>
+  <text x="130" y="642" fill="#334155" font-size="12.5" font-weight="500">Tasks, handlers, defaults, variables, Jinja2 templates, static files, and dependencies (meta/).</text>
+  <text x="60" y="663" fill="#0F172A" font-size="12.5" font-weight="800">Use for:</text>
+  <text x="130" y="663" fill="#334155" font-size="12.5" font-weight="500">Reusing standardized, drop-in configurations consistently across multiple playbooks.</text>
+
+  <!-- ==================== TIER 03: COLLECTION (DISTRIBUTE) ==================== -->
+  <rect x="36" y="692" width="1528" height="244" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <rect x="56" y="708" width="44" height="28" rx="7" fill="#B45309"/>
+  <text x="78" y="727" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">03</text>
+  <text x="114" y="728" fill="#0F172A" font-size="21" font-weight="800">Collection</text>
+  <text x="242" y="727" fill="#92400E" font-size="13" font-weight="700">— Packages, versions, and distributes automation content across teams</text>
+  <rect x="1354" y="707" width="190" height="28" rx="14" fill="#78350F"/>
+  <text x="1449" y="725" text-anchor="middle" fill="#FEF3C7" font-size="10.8" font-weight="800" letter-spacing="0.5">DISTRIBUTE AUTOMATION</text>
+
+  <!-- Collection Flow Box -->
+  <rect x="56" y="748" width="1488" height="128" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+
+  <rect x="86" y="772" width="320" height="80" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8"/>
+  <text x="246" y="806" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">Collection</text>
+  <rect x="166" y="818" width="160" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="246" y="833" text-anchor="middle" fill="#92400E" font-size="11.5" font-weight="700">namespace.name (v1.x)</text>
+
+  <line x1="408" y1="812" x2="508" y2="812" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrAmbAN)"/>
+  <text x="458" y="801" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">BUNDLES</text>
+
+  <rect x="516" y="762" width="490" height="100" rx="10" fill="#F8FAFC" stroke="#FCD34D" stroke-width="1.6"/>
+  <text x="761" y="784" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800" letter-spacing="0.5">PORTABLE GALAXY PACKAGE (galaxy.yml)</text>
+  <rect x="538" y="796" width="212" height="24" rx="5" fill="#FEF3C7"/>
+  <text x="644" y="812" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="700">• Playbooks &amp; Roles</text>
+  <rect x="768" y="796" width="216" height="24" rx="5" fill="#FEF3C7"/>
+  <text x="876" y="812" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="700">• Custom Modules</text>
+  <rect x="538" y="828" width="212" height="24" rx="5" fill="#FEF3C7"/>
+  <text x="644" y="844" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="700">• Plugins &amp; Filters</text>
+  <rect x="768" y="828" width="216" height="24" rx="5" fill="#FEF3C7"/>
+  <text x="876" y="844" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="700">• Docs &amp; Molecule Tests</text>
+
+  <line x1="1008" y1="812" x2="1110" y2="812" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrAmbAN)"/>
+  <text x="1059" y="801" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">SHARES ACROSS</text>
+
+  <rect x="1118" y="772" width="396" height="80" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="1316" y="806" text-anchor="middle" fill="#78350F" font-size="16" font-weight="800">Multiple Teams &amp; Projects</text>
+  <text x="1316" y="830" text-anchor="middle" fill="#92400E" font-size="11.8" font-weight="700">Ansible Galaxy · Private Automation Hub · SemVer</text>
+
+  <!-- Collection Metadata Footer -->
+  <text x="60" y="900" fill="#0F172A" font-size="12.5" font-weight="800">Contains:</text>
+  <text x="130" y="900" fill="#334155" font-size="12.5" font-weight="500">Roles, playbooks, custom Python modules, plugins, docs, and galaxy.yml version manifest.</text>
+  <text x="60" y="921" fill="#0F172A" font-size="12.5" font-weight="800">Use for:</text>
+  <text x="130" y="921" fill="#334155" font-size="12.5" font-weight="500">Sharing, semantically versioning, and distributing automation content across teams and repositories.</text>
+
+  <!-- ==================== BOTTOM QUICK-MEMORY BAR ==================== -->
+  <rect x="36" y="952" width="1528" height="58" rx="10" fill="#0F172A"/>
+  <rect x="52" y="968" width="166" height="26" rx="6" fill="#334155"/>
+  <text x="135" y="985" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">SIMPLY REMEMBER</text>
+
+  <rect x="242" y="963" width="388" height="36" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="436" y="986" text-anchor="middle" fill="#DBEAFE" font-size="14" font-weight="800">Playbook → Execute Automation</text>
+
+  <rect x="656" y="963" width="388" height="36" rx="8" fill="#115E59" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="850" y="986" text-anchor="middle" fill="#CCFBF1" font-size="14" font-weight="800">Role → Reuse Automation</text>
+
+  <rect x="1070" y="963" width="388" height="36" rx="8" fill="#78350F" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1264" y="986" text-anchor="middle" fill="#FEF3C7" font-size="14" font-weight="800">Collection → Distribute Automation</text>
+
+  <!-- Footer -->
+  <text x="38" y="1042" fill="#64748B" font-size="11.2" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE CONFIGURATION MANAGEMENT &amp; DEVOPS PORTAL</text>
+  <text x="1562" y="1042" text-anchor="end" fill="#64748B" font-size="11.2" font-weight="600">Ansible Playbook Guide  ·  Roles Reuse Guide  ·  Ansible Collections &amp; Galaxy (SemVer Distribution)</text>
+</svg>
