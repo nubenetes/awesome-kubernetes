@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 29 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 30 Blueprints Folded)"
     Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`4`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`4`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`9`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`4`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2174,6 +2174,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Keep **[Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)**, **[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)**, **[Google Cloud CLI](https://cloud.google.com/sdk/gcloud)**, and Bash scripts for one-off ops &amp; debugging, while adopting **[Terraform](https://developer.hashicorp.com/terraform/language/state)** / **[OpenTofu](https://opentofu.org/docs/)** / **[CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)** / **[Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)** (`terraform plan` → approval → [`terraform apply`](https://developer.hashicorp.com/terraform/cli/commands/apply)) for repeatable Git-reviewed environments (remembering multi-cloud workflow consistency ≠ identical resources across providers).
 
 👉 [**Explore the full AVM + Terraform, AI-Generated IaC &amp; Managed DevOps Pools blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [**Imperative vs. Declarative IaC Guide →**](iac.md#architectural-blueprint-imperative-vs-declarative-cloud-infrastructure-automation)
+
+</details>
+
+  </div>
+</div>
+
+### Ansible Architecture Blueprint: Playbook vs. Role vs. Collection
+
+!!! info "Playbook → Execute · Role → Reuse · Collection → Distribute"
+    Scale configuration management across **RHEL**, Linux fleets, and Kubernetes infrastructure by separating three layers: **[Playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)** define and **execute** workflows against managed hosts; **[Roles](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)** (`tasks/`, `handlers/`, `templates/`, `defaults/`, `files/`) package standardized components to **reuse** across playbooks; **[Collections](https://docs.ansible.com/projects/ansible/latest/collections_guide/)** (`namespace.name` + `galaxy.yml`) bundle roles, playbooks, modules, and plugins to version and **distribute** across teams via **[Ansible Galaxy](https://docs.ansible.com/projects/ansible/latest/galaxy/user_guide.html)**. Expand below or read the full directory guide in [Ansible Configuration Management](ansible.md#architectural-blueprint-ansible-playbook-vs-role-vs-collection).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Ansible · Playbook (Execute) · Role (Reuse) · Collection (Distribute) · RHEL &amp; DevOps</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚙️ Expand Ansible Playbook vs. Role vs. Collection Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Ansible Playbook vs. Role vs. Collection" }
+
+</div>
+
+1. **Playbook — Execute Automation ([Playbook Guide](https://docs.ansible.com/projects/ansible/latest/playbook_guide/))**
+    - Defines plays, tasks, variables, and role invocations (`site.yml`) to install packages, configure services, and orchestrate Managed Hosts.
+2. **Role — Reuse Automation ([Reusing Roles](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html))**
+    - Organizes tasks, handlers, templates, defaults, and files into a predictable layout consumed across dev, staging, and production playbooks.
+3. **Collection — Distribute Automation ([Collections Guide](https://docs.ansible.com/projects/ansible/latest/collections_guide/), [Galaxy User Guide](https://docs.ansible.com/projects/ansible/latest/galaxy/user_guide.html))**
+    - Bundles playbooks, roles, custom modules, and plugins into a versioned `namespace.name` artifact distributed across projects and teams.
+
+👉 [**Explore the full Ansible Playbook vs. Role vs. Collection blueprint →**](ansible.md#architectural-blueprint-ansible-playbook-vs-role-vs-collection)
 
 </details>
 

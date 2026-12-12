@@ -41,6 +41,14 @@
 
 ## Configuration Management with Ansible DevOps Tool
 
+<center markdown="1">
+
+[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](images/nubenetes_ansible_playbook_role_collection.svg)](images/nubenetes_ansible_playbook_role_collection.svg)
+
+</center>
+
+> **Ansible Playbook vs. Role vs. Collection (`Execute` · `Reuse` · `Distribute`)**: **[Playbook](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)** → **Execute Automation** (runs plays, tasks, and role references across managed hosts); **[Role](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)** → **Reuse Automation** (organizes `tasks/`, `handlers/`, `templates/`, `defaults/`, and `files/` into standardized components shared across playbooks); **[Collection](https://docs.ansible.com/projects/ansible/latest/collections_guide/)** → **Distribute Automation** (packages roles, playbooks, custom modules, and plugins under `namespace.name` for versioned distribution via Ansible Galaxy and across teams).
+
 - [ansible.com](https://www.redhat.com/en/ansible-collaborative)
 - [docs.ansible.com](https://docs.ansible.com)
 - [dureka.co: What Is Ansible?](https://www.edureka.co/blog/what-is-ansible) Configuration Management And Automation With Ansible
