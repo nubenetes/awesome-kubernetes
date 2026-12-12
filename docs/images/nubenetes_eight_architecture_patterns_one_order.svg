@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1320" width="1600" height="1320" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdr8P" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="40%" stop-color="#1E3A8A"/>
+      <stop offset="75%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="ban8P" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <marker id="arrBlu8P" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrTeal8P" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrAmb8P" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrPurp8P" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6D28D9"/>
+    </marker>
+    <marker id="arrSlate8P" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1320" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1288" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 106 L 16 106 Z" fill="url(#hdr8P)"/>
+  <text x="42" y="44" fill="#93C5FD" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES SOFTWARE ARCHITECTURE &amp; DISTRIBUTED SYSTEM PATTERNS</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="27" font-weight="800" letter-spacing="-0.4">8 Architecture Patterns, One Customer Order</text>
+  <rect x="1126" y="38" width="430" height="44" rx="22" fill="#0F172A" fill-opacity="0.60" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1341" y="65" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="800" letter-spacing="0.6">ORDER #7311 · 2× RUNNING SHOES ($148)</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="118" width="1528" height="44" rx="10" fill="url(#ban8P)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="127" width="156" height="26" rx="6" fill="#0F172A"/>
+  <text x="126" y="144" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">TRADE-OFF LENS</text>
+  <text x="222" y="145" fill="#1E293B" font-size="13.2" font-weight="700">The same order can flow through 8 system designs — start simple and scale up only when a real team or load bottleneck justifies the cost.</text>
+
+  <!-- ==================== 01. LAYERED ARCHITECTURE (Top-Left: x=36, y=176) ==================== -->
+  <rect x="36" y="176" width="752" height="214" rx="14" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.8"/>
+  <rect x="52" y="188" width="32" height="24" rx="6" fill="#1D4ED8"/>
+  <text x="68" y="205" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">1</text>
+  <text x="96" y="205" fill="#0F172A" font-size="16" font-weight="800">Layered Architecture</text>
+  <rect x="612" y="188" width="160" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="692" y="203" text-anchor="middle" fill="#1E40AF" font-size="10" font-weight="800">N-TIER · 3 LAYERS</text>
+
+  <rect x="50" y="220" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <rect x="68" y="253" width="66" height="28" rx="14" fill="#1D4ED8"/>
+  <text x="101" y="271" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="136" y1="267" x2="174" y2="267" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrBlu8P)"/>
+
+  <rect x="180" y="227" width="320" height="24" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="208" y="243" fill="#1E40AF" font-size="10.2" font-weight="800">UI</text>
+  <text x="348" y="243" text-anchor="middle" fill="#0F172A" font-size="10.8" font-weight="700">OrderController</text>
+  <rect x="180" y="256" width="320" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="208" y="272" fill="#1E40AF" font-size="10.2" font-weight="800">Business</text>
+  <text x="348" y="272" text-anchor="middle" fill="#0F172A" font-size="10.8" font-weight="700">OrderService</text>
+  <rect x="180" y="285" width="320" height="24" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="208" y="301" fill="#1E40AF" font-size="10.2" font-weight="800">Data</text>
+  <text x="348" y="301" text-anchor="middle" fill="#0F172A" font-size="10.8" font-weight="700">OrderRepo</text>
+
+  <line x1="502" y1="239" x2="554" y2="239" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrBlu8P)"/>
+  <rect x="560" y="226" width="144" height="26" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="632" y="243" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">201 Created</text>
+
+  <line x1="502" y1="297" x2="574" y2="297" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrBlu8P)"/>
+  <rect x="580" y="276" width="104" height="34" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.4"/>
+  <text x="632" y="297" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="800">SQL DB</text>
+
+  <text x="54" y="338" fill="#1E40AF" font-size="11" font-weight="800">USE:</text>
+  <text x="116" y="338" fill="#334155" font-size="11.2" font-weight="600">Traditional CRUD applications, familiar and straightforward</text>
+  <text x="54" y="357" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="116" y="357" fill="#0F172A" font-size="11.2" font-weight="700">Changes may ripple across presentation, business, and data layers</text>
+  <text x="54" y="376" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="116" y="376" fill="#475569" font-size="10.6" font-weight="600">Classic enterprise Java / .NET / Python N-tier web applications</text>
+
+  <!-- ==================== 02. MODULAR MONOLITH (Top-Right: x=812, y=176) ==================== -->
+  <rect x="812" y="176" width="752" height="214" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="828" y="188" width="32" height="24" rx="6" fill="#0F766E"/>
+  <text x="844" y="205" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">2</text>
+  <text x="872" y="205" fill="#0F172A" font-size="16" font-weight="800">Modular Monolith</text>
+  <rect x="1372" y="188" width="176" height="22" rx="11" fill="#CCFBF1"/>
+  <text x="1460" y="203" text-anchor="middle" fill="#115E59" font-size="10" font-weight="800">1 DEPLOY · CLEAR MODULES</text>
+
+  <rect x="826" y="220" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+  <rect x="840" y="253" width="66" height="28" rx="14" fill="#0F766E"/>
+  <text x="873" y="271" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="908" y1="267" x2="932" y2="267" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal8P)"/>
+
+  <rect x="938" y="227" width="468" height="82" rx="8" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="1172" y="241" text-anchor="middle" fill="#115E59" font-size="9.8" font-weight="800">ONE PROCESS / SINGLE DEPLOYABLE ARTIFACT (shop.jar / app)</text>
+  <rect x="952" y="248" width="136" height="52" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+  <text x="1020" y="266" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Orders</text>
+  <text x="1020" y="282" text-anchor="middle" fill="#0F766E" font-size="9.6" font-weight="700">place()</text>
+  <text x="1020" y="295" text-anchor="middle" fill="#64748B" font-size="8.8" font-weight="700">orders schema</text>
+
+  <rect x="1104" y="248" width="136" height="52" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+  <text x="1172" y="266" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Payments</text>
+  <text x="1172" y="282" text-anchor="middle" fill="#0F766E" font-size="9.6" font-weight="700">charge()</text>
+  <text x="1172" y="295" text-anchor="middle" fill="#64748B" font-size="8.8" font-weight="700">payments schema</text>
+
+  <rect x="1256" y="248" width="136" height="52" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+  <text x="1324" y="266" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Inventory</text>
+  <text x="1324" y="282" text-anchor="middle" fill="#0F766E" font-size="9.6" font-weight="700">reserve()</text>
+  <text x="1324" y="295" text-anchor="middle" fill="#64748B" font-size="8.8" font-weight="700">stock schema</text>
+
+  <line x1="1408" y1="267" x2="1434" y2="267" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal8P)"/>
+  <rect x="1440" y="254" width="96" height="26" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="1488" y="271" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">200 OK</text>
+
+  <text x="830" y="338" fill="#0F766E" font-size="11" font-weight="800">USE:</text>
+  <text x="892" y="338" fill="#334155" font-size="11.2" font-weight="600">Most new products — clear module boundaries with one deployment</text>
+  <text x="830" y="357" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="892" y="357" fill="#0F172A" font-size="11.2" font-weight="700">Modules share a process and typically scale together as one unit</text>
+  <text x="830" y="376" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="892" y="376" fill="#475569" font-size="10.6" font-weight="600">Shopify modular Rails monolith, practical default for most teams</text>
+
+  <!-- ==================== 03. MICROSERVICES (Row 2 Left: x=36, y=406) ==================== -->
+  <rect x="36" y="406" width="752" height="214" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+  <rect x="52" y="418" width="32" height="24" rx="6" fill="#334155"/>
+  <text x="68" y="435" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">3</text>
+  <text x="96" y="435" fill="#0F172A" font-size="16" font-weight="800">Microservices</text>
+  <rect x="572" y="418" width="200" height="22" rx="11" fill="#E2E8F0"/>
+  <text x="672" y="433" text-anchor="middle" fill="#334155" font-size="10" font-weight="800">GATEWAY + INDEPENDENT SERVICES</text>
+
+  <rect x="50" y="450" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="64" y="468" width="66" height="28" rx="14" fill="#334155"/>
+  <text x="97" y="486" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <rect x="64" y="504" width="66" height="24" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.1"/>
+  <text x="97" y="520" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">201 OK</text>
+
+  <line x1="132" y1="482" x2="156" y2="482" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate8P)"/>
+  <rect x="160" y="460" width="102" height="76" rx="7" fill="#E2E8F0" stroke="#475569" stroke-width="1.4"/>
+  <text x="211" y="488" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">API Gateway</text>
+  <text x="211" y="506" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="700">Auth · Route</text>
+
+  <line x1="264" y1="496" x2="294" y2="496" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate8P)"/>
+  <rect x="298" y="458" width="126" height="44" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="361" y="476" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Orders Service</text>
+  <text x="361" y="492" text-anchor="middle" fill="#1E40AF" font-size="9.5" font-weight="700">/orders</text>
+  <rect x="316" y="510" width="90" height="24" rx="5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.1"/>
+  <text x="361" y="526" text-anchor="middle" fill="#0369A1" font-size="9.5" font-weight="800">Orders DB</text>
+
+  <line x1="426" y1="480" x2="454" y2="480" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate8P)"/>
+  <rect x="458" y="458" width="134" height="44" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="525" y="476" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Payments Svc</text>
+  <text x="525" y="492" text-anchor="middle" fill="#1E40AF" font-size="9.5" font-weight="700">/charge</text>
+  <rect x="476" y="510" width="98" height="24" rx="5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.1"/>
+  <text x="525" y="526" text-anchor="middle" fill="#0369A1" font-size="9.5" font-weight="800">Payments DB</text>
+
+  <line x1="594" y1="480" x2="622" y2="480" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate8P)"/>
+  <rect x="626" y="458" width="134" height="44" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="693" y="476" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">Inventory Svc</text>
+  <text x="693" y="492" text-anchor="middle" fill="#1E40AF" font-size="9.5" font-weight="700">/reserve</text>
+  <rect x="644" y="510" width="98" height="24" rx="5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.1"/>
+  <text x="693" y="526" text-anchor="middle" fill="#0369A1" font-size="9.5" font-weight="800">Inventory DB</text>
+
+  <text x="54" y="568" fill="#334155" font-size="11" font-weight="800">USE:</text>
+  <text x="116" y="568" fill="#334155" font-size="11.2" font-weight="600">Many autonomous teams deploying &amp; scaling services independently</text>
+  <text x="54" y="587" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="116" y="587" fill="#0F172A" font-size="11.2" font-weight="700">Adds network hops, distributed data consistency &amp; Kubernetes ops overhead</text>
+  <text x="54" y="606" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="116" y="606" fill="#475569" font-size="10.6" font-weight="600">Netflix, Uber — large engineering orgs requiring isolated release cadences</text>
+
+  <!-- ==================== 04. EVENT-DRIVEN (Row 2 Right: x=812, y=406) ==================== -->
+  <rect x="812" y="406" width="752" height="214" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <rect x="828" y="418" width="32" height="24" rx="6" fill="#B45309"/>
+  <text x="844" y="435" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">4</text>
+  <text x="872" y="435" fill="#0F172A" font-size="16" font-weight="800">Event-Driven</text>
+  <rect x="1372" y="418" width="176" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="1460" y="433" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">PUB/SUB · ASYNC FAN-OUT</text>
+
+  <rect x="826" y="450" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.3"/>
+  <rect x="840" y="484" width="66" height="28" rx="14" fill="#B45309"/>
+  <text x="873" y="502" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="908" y1="498" x2="934" y2="498" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmb8P)"/>
+
+  <rect x="938" y="476" width="124" height="44" rx="7" fill="#FFFBEB" stroke="#B45309" stroke-width="1.4"/>
+  <text x="1000" y="495" text-anchor="middle" fill="#0F172A" font-size="11.2" font-weight="800">Orders Service</text>
+  <text x="1000" y="511" text-anchor="middle" fill="#92400E" font-size="9.6" font-weight="700">publish()</text>
+
+  <line x1="1064" y1="498" x2="1096" y2="498" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmb8P)"/>
+  <rect x="1100" y="470" width="196" height="56" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="1198" y="491" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800">OrderPlaced Event</text>
+  <text x="1198" y="512" text-anchor="middle" fill="#78350F" font-size="9.8" font-weight="700">Kafka Topic / Event Bus</text>
+
+  <path d="M 1296 488 L 1344 468" fill="none" stroke="#B45309" stroke-width="1.7" marker-end="url(#arrAmb8P)"/>
+  <line x1="1296" y1="498" x2="1344" y2="498" stroke="#B45309" stroke-width="1.7" marker-end="url(#arrAmb8P)"/>
+  <path d="M 1296 508 L 1344 528" fill="none" stroke="#B45309" stroke-width="1.7" marker-end="url(#arrAmb8P)"/>
+
+  <rect x="1350" y="456" width="180" height="23" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1440" y="472" text-anchor="middle" fill="#78350F" font-size="10.5" font-weight="800">Payments Service</text>
+  <rect x="1350" y="486" width="180" height="23" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1440" y="502" text-anchor="middle" fill="#78350F" font-size="10.5" font-weight="800">Inventory Service</text>
+  <rect x="1350" y="516" width="180" height="23" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.2"/>
+  <text x="1440" y="532" text-anchor="middle" fill="#78350F" font-size="10.5" font-weight="800">Email &amp; Analytics</text>
+
+  <text x="830" y="568" fill="#B45309" font-size="11" font-weight="800">USE:</text>
+  <text x="892" y="568" fill="#334155" font-size="11.2" font-weight="600">Decoupling &amp; async processing so consumers react independently</text>
+  <text x="830" y="587" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="892" y="587" fill="#0F172A" font-size="11.2" font-weight="700">Eventual consistency, retries, and harder end-to-end failure tracing</text>
+  <text x="830" y="606" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="892" y="606" fill="#475569" font-size="10.6" font-weight="600">LinkedIn, Uber — real-time order pipelines &amp; event notifications</text>
+
+  <!-- ==================== 05. SERVERLESS (Row 3 Left: x=36, y=636) ==================== -->
+  <rect x="36" y="636" width="752" height="214" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+  <rect x="52" y="648" width="32" height="24" rx="6" fill="#C2410C"/>
+  <text x="68" y="665" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">5</text>
+  <text x="96" y="665" fill="#0F172A" font-size="16" font-weight="800">Serverless</text>
+  <rect x="612" y="648" width="160" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="692" y="663" text-anchor="middle" fill="#9A3412" font-size="10" font-weight="800">FUNCTIONS + QUEUE</text>
+
+  <rect x="50" y="680" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.3"/>
+  <rect x="64" y="704" width="66" height="28" rx="14" fill="#C2410C"/>
+  <text x="97" y="722" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="132" y1="718" x2="156" y2="718" stroke="#C2410C" stroke-width="1.8" marker-end="url(#arrAmb8P)"/>
+
+  <rect x="160" y="694" width="90" height="48" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="205" y="715" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">API GW</text>
+  <text x="205" y="732" text-anchor="middle" fill="#64748B" font-size="9.2" font-weight="700">HTTP trigger</text>
+
+  <line x1="252" y1="718" x2="278" y2="718" stroke="#C2410C" stroke-width="1.8" marker-end="url(#arrAmb8P)"/>
+  <rect x="282" y="694" width="142" height="48" rx="7" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.5"/>
+  <text x="353" y="714" text-anchor="middle" fill="#9A3412" font-size="11" font-weight="800">Fn placeOrder</text>
+  <text x="353" y="731" text-anchor="middle" fill="#475569" font-size="9.2" font-weight="700">Lambda / Cloud Run</text>
+
+  <line x1="426" y1="718" x2="452" y2="718" stroke="#C2410C" stroke-width="1.8" marker-end="url(#arrAmb8P)"/>
+  <rect x="456" y="694" width="112" height="48" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="512" y="715" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800">SQS Buffer</text>
+  <text x="512" y="731" text-anchor="middle" fill="#78350F" font-size="9.2" font-weight="700">Event queue</text>
+
+  <line x1="570" y1="718" x2="596" y2="718" stroke="#C2410C" stroke-width="1.8" marker-end="url(#arrAmb8P)"/>
+  <rect x="600" y="694" width="156" height="48" rx="7" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.5"/>
+  <text x="678" y="714" text-anchor="middle" fill="#9A3412" font-size="11" font-weight="800">Fn chargeCard</text>
+  <text x="678" y="731" text-anchor="middle" fill="#475569" font-size="9.2" font-weight="700">Pay/call · Scales to 0</text>
+
+  <text x="412" y="766" text-anchor="middle" fill="#9A3412" font-size="10" font-weight="700">Managed runtime · Pay per invocation · Zero idle VM patching · Runs on HTTP or Queue events</text>
+
+  <text x="54" y="798" fill="#C2410C" font-size="11" font-weight="800">USE:</text>
+  <text x="116" y="798" fill="#334155" font-size="11.2" font-weight="600">Variable traffic, spikes &amp; focused event-driven tasks with minimal ops</text>
+  <text x="54" y="817" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="116" y="817" fill="#0F172A" font-size="11.2" font-weight="700">Watch cold starts, vendor limits, and cost inversion under steady heavy load</text>
+  <text x="54" y="836" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="116" y="836" fill="#475569" font-size="10.6" font-weight="600">AWS Lambda / Azure Functions / Cloud Run (hybridized when high steady load hits)</text>
+
+  <!-- ==================== 06. CQRS + EVENT SOURCING (Row 3 Right: x=812, y=636) ==================== -->
+  <rect x="812" y="636" width="752" height="214" rx="14" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.8"/>
+  <rect x="828" y="648" width="32" height="24" rx="6" fill="#6D28D9"/>
+  <text x="844" y="665" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">6</text>
+  <text x="872" y="665" fill="#0F172A" font-size="16" font-weight="800">CQRS + Event Sourcing</text>
+  <rect x="1372" y="648" width="176" height="22" rx="11" fill="#EDE9FE"/>
+  <text x="1460" y="663" text-anchor="middle" fill="#5B21B6" font-size="10" font-weight="800">WRITE ≠ READ · APPEND LOG</text>
+
+  <rect x="826" y="680" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+  <rect x="840" y="690" width="66" height="26" rx="13" fill="#6D28D9"/>
+  <text x="873" y="707" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800">#7311</text>
+  <line x1="908" y1="703" x2="934" y2="703" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#arrPurp8P)"/>
+
+  <rect x="938" y="687" width="174" height="32" rx="6" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
+  <text x="1025" y="707" text-anchor="middle" fill="#5B21B6" font-size="10.5" font-weight="800">Command: PlaceOrder</text>
+
+  <line x1="1114" y1="703" x2="1152" y2="703" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#arrPurp8P)"/>
+  <rect x="1156" y="687" width="268" height="32" rx="6" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="1290" y="707" text-anchor="middle" fill="#4C1D95" font-size="10.5" font-weight="800">Event Store (Append-Only): OrderPlaced</text>
+  <text x="1484" y="707" text-anchor="middle" fill="#6D28D9" font-size="10" font-weight="800">WRITE</text>
+
+  <!-- Project down arrow -->
+  <line x1="1290" y1="720" x2="1290" y2="736" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#arrPurp8P)"/>
+  <text x="1332" y="731" fill="#6D28D9" font-size="9" font-weight="800">project</text>
+
+  <rect x="938" y="738" width="174" height="30" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.3"/>
+  <text x="1025" y="757" text-anchor="middle" fill="#1E40AF" font-size="10.5" font-weight="800">Query: GET /orders</text>
+
+  <line x1="1114" y1="753" x2="1152" y2="753" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrBlu8P)"/>
+  <rect x="1156" y="738" width="268" height="30" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.3"/>
+  <text x="1290" y="757" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800">Read View: #7311 · placed · $148</text>
+  <text x="1484" y="757" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="800">READ</text>
+
+  <text x="830" y="798" fill="#6D28D9" font-size="11" font-weight="800">USE:</text>
+  <text x="892" y="798" fill="#334155" font-size="11.2" font-weight="600">Full immutable audit trails, complex workflows &amp; tailored read views</text>
+  <text x="830" y="817" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="892" y="817" fill="#0F172A" font-size="11.2" font-weight="700">Separate write/read models, schema versioning &amp; eventual consistency</text>
+  <text x="830" y="836" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="892" y="836" fill="#475569" font-size="10.6" font-weight="600">Banking ledgers, financial settlements, regulatory audit pipelines</text>
+
+  <!-- ==================== 07. HEXAGONAL ARCHITECTURE (Row 4 Left: x=36, y=866) ==================== -->
+  <rect x="36" y="866" width="752" height="214" rx="14" fill="#F0FDFA" stroke="#2DD4BF" stroke-width="1.8"/>
+  <rect x="52" y="878" width="32" height="24" rx="6" fill="#0F766E"/>
+  <text x="68" y="895" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">7</text>
+  <text x="96" y="895" fill="#0F172A" font-size="16" font-weight="800">Hexagonal (Ports &amp; Adapters)</text>
+  <rect x="602" y="878" width="170" height="22" rx="11" fill="#CCFBF1"/>
+  <text x="687" y="893" text-anchor="middle" fill="#115E59" font-size="10" font-weight="800">DOMAIN AT THE CENTER</text>
+
+  <rect x="50" y="910" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+  <rect x="66" y="944" width="66" height="28" rx="14" fill="#0F766E"/>
+  <text x="99" y="962" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="134" y1="958" x2="164" y2="958" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arrTeal8P)"/>
+
+  <rect x="168" y="936" width="122" height="44" rx="7" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.4"/>
+  <text x="229" y="955" text-anchor="middle" fill="#115E59" font-size="11" font-weight="800">HTTP Adapter</text>
+  <text x="229" y="971" text-anchor="middle" fill="#475569" font-size="9.4" font-weight="700">Driving port</text>
+
+  <line x1="292" y1="958" x2="334" y2="958" stroke="#0F766E" stroke-width="2" marker-end="url(#arrTeal8P)"/>
+
+  <!-- Hexagon Core -->
+  <polygon points="338,958 368,918 476,918 506,958 476,998 368,998" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="422" y="952" text-anchor="middle" fill="#115E59" font-size="12" font-weight="800">Core</text>
+  <text x="422" y="970" text-anchor="middle" fill="#0F766E" font-size="10.2" font-weight="700">Order Rules</text>
+
+  <line x1="506" y1="944" x2="554" y2="934" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arrTeal8P)"/>
+  <line x1="506" y1="972" x2="554" y2="982" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arrTeal8P)"/>
+
+  <rect x="558" y="918" width="194" height="32" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="655" y="938" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800">DB Adapter (PostgreSQL)</text>
+  <rect x="558" y="964" width="194" height="32" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="655" y="984" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800">Pay Adapter (Stripe / Adyen)</text>
+
+  <text x="54" y="1028" fill="#0F766E" font-size="11" font-weight="800">USE:</text>
+  <text x="116" y="1028" fill="#334155" font-size="11.2" font-weight="600">Highly testable business rules with easily swappable databases &amp; APIs</text>
+  <text x="54" y="1047" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="116" y="1047" fill="#0F172A" font-size="11.2" font-weight="700">Requires clear port interfaces and extra adapter boilerplate upfront</text>
+  <text x="54" y="1066" fill="#64748B" font-size="10.6" font-weight="700">ORIGIN:</text>
+  <text x="116" y="1066" fill="#475569" font-size="10.6" font-weight="600">Alistair Cockburn (2005) — pairs naturally inside Modular Monolith modules</text>
+
+  <!-- ==================== 08. MICROKERNEL (Row 4 Right: x=812, y=866) ==================== -->
+  <rect x="812" y="866" width="752" height="214" rx="14" fill="#EFF6FF" stroke="#818CF8" stroke-width="1.8"/>
+  <rect x="828" y="878" width="32" height="24" rx="6" fill="#4338CA"/>
+  <text x="844" y="895" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">8</text>
+  <text x="872" y="895" fill="#0F172A" font-size="16" font-weight="800">Microkernel (Plug-in Architecture)</text>
+  <rect x="1386" y="878" width="162" height="22" rx="11" fill="#E0E7FF"/>
+  <text x="1467" y="893" text-anchor="middle" fill="#3730A3" font-size="10" font-weight="800">MINIMAL CORE + PLUG-INS</text>
+
+  <rect x="826" y="910" width="724" height="96" rx="9" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.3"/>
+  <rect x="840" y="944" width="66" height="28" rx="14" fill="#4338CA"/>
+  <text x="873" y="962" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">#7311</text>
+  <line x1="908" y1="958" x2="940" y2="958" stroke="#4338CA" stroke-width="2" marker-end="url(#arrBlu8P)"/>
+
+  <rect x="944" y="924" width="228" height="68" rx="8" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.6"/>
+  <text x="1058" y="944" text-anchor="middle" fill="#3730A3" font-size="12" font-weight="800">Core Engine</text>
+  <text x="1058" y="962" text-anchor="middle" fill="#1E1B4B" font-size="10.2" font-weight="700">checkout() · total $149.84</text>
+  <text x="1058" y="979" text-anchor="middle" fill="#4338CA" font-size="9.4" font-weight="800">Stable Plug-in API Contract</text>
+
+  <path d="M 1172 942 L 1252 928" fill="none" stroke="#4338CA" stroke-width="1.7" marker-end="url(#arrBlu8P)"/>
+  <line x1="1172" y1="958" x2="1252" y2="958" stroke="#4338CA" stroke-width="1.7" marker-end="url(#arrBlu8P)"/>
+  <path d="M 1172 974 L 1252 988" fill="none" stroke="#4338CA" stroke-width="1.7" marker-end="url(#arrBlu8P)"/>
+
+  <rect x="1258" y="916" width="272" height="23" rx="5" fill="#F8FAFC" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1394" y="932" text-anchor="middle" fill="#1E1B4B" font-size="10.5" font-weight="800">Tax Plug-in (+$11.84)</text>
+  <rect x="1258" y="946" width="272" height="23" rx="5" fill="#F8FAFC" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1394" y="962" text-anchor="middle" fill="#1E1B4B" font-size="10.5" font-weight="800">Discount Plug-in (-$10.00)</text>
+  <rect x="1258" y="976" width="272" height="23" rx="5" fill="#F8FAFC" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1394" y="992" text-anchor="middle" fill="#1E1B4B" font-size="10.5" font-weight="800">Shipping Plug-in (free)</text>
+
+  <text x="830" y="1028" fill="#4338CA" font-size="11" font-weight="800">USE:</text>
+  <text x="892" y="1028" fill="#334155" font-size="11.2" font-weight="600">Extensible products adding country tax, promo, or shipping plug-ins</text>
+  <text x="830" y="1047" fill="#B45309" font-size="11" font-weight="800">COST:</text>
+  <text x="892" y="1047" fill="#0F172A" font-size="11.2" font-weight="700">Plug-in APIs and versioning contracts must be carefully maintained</text>
+  <text x="830" y="1066" fill="#64748B" font-size="10.6" font-weight="700">E.G.:</text>
+  <text x="892" y="1066" fill="#475569" font-size="10.6" font-weight="600">VS Code extensions, Eclipse, Terraform providers, Backstage plug-ins</text>
+
+  <!-- ==================== SCALE LADDER STRIP ==================== -->
+  <rect x="36" y="1096" width="1528" height="96" rx="12" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.6"/>
+  <rect x="52" y="1108" width="140" height="24" rx="6" fill="#0F766E"/>
+  <text x="122" y="1124" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.5">SCALE LADDER</text>
+  <text x="52" y="1152" fill="#0F172A" font-size="12" font-weight="700">No pattern is universally "best":</text>
+  <text x="52" y="1172" fill="#475569" font-size="11.5" font-weight="600">each trades simplicity for independent scale.</text>
+
+  <rect x="444" y="1108" width="290" height="46" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="589" y="1128" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="800">1. Layered Monolith</text>
+  <text x="589" y="1145" text-anchor="middle" fill="#64748B" font-size="10.2" font-weight="600">1 deploy · 1 DB · fast Day-0 CRUD</text>
+
+  <line x1="736" y1="1131" x2="778" y2="1131" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrTeal8P)"/>
+
+  <rect x="782" y="1108" width="340" height="46" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="952" y="1128" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="800">2. Modular Monolith (Start Here)</text>
+  <text x="952" y="1145" text-anchor="middle" fill="#0F766E" font-size="10.2" font-weight="700">1 deploy · clear boundaries + Hexagonal core</text>
+
+  <line x1="1124" y1="1131" x2="1166" y2="1131" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrTeal8P)"/>
+
+  <rect x="1170" y="1108" width="374" height="46" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="1357" y="1128" text-anchor="middle" fill="#1E3A8A" font-size="12.5" font-weight="800">3. Microservices + Event-Driven</text>
+  <text x="1357" y="1145" text-anchor="middle" fill="#1D4ED8" font-size="10.2" font-weight="700">Independent teams · 10× isolated scaling</text>
+
+  <text x="994" y="1178" text-anchor="middle" fill="#115E59" font-size="11.5" font-weight="800">Move right ONLY when teams block each other's deployments or one component needs independent 10× scaling.</text>
+
+  <!-- ==================== BOTTOM KEY LESSON BAR ==================== -->
+  <rect x="36" y="1206" width="1528" height="54" rx="10" fill="#0F172A"/>
+  <rect x="52" y="1220" width="136" height="26" rx="6" fill="#334155"/>
+  <text x="120" y="1237" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="800">KEY LESSON</text>
+  <text x="880" y="1238" text-anchor="middle" fill="#E2E8F0" font-size="13.8" font-weight="700">Start with the simplest architecture that meets your needs — and combine patterns cleanly (e.g., Modular Monolith with Hexagonal internals).</text>
+
+  <!-- Footer -->
+  <text x="38" y="1290" fill="#64748B" font-size="11" font-weight="700">NUBENETES.COM  ·  CLOUD NATIVE ARCHITECTURE &amp; DISTRIBUTED SYSTEMS PORTAL</text>
+  <text x="1562" y="1290" text-anchor="end" fill="#64748B" font-size="10.8" font-weight="600">References: Martin Fowler (MonolithFirst · Microservices · CQRS · Event Sourcing) · Alistair Cockburn (Hexagonal) · Azure Architecture Styles</text>
+</svg>
