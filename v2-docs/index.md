@@ -2169,6 +2169,49 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot
+
+!!! info "Troubleshooting in the Flow of Coding — Detect → Investigate → Remediate → Validate on Azure Monitor &amp; Microsoft Foundry"
+    Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), the **Azure Observability Skills Plugin** eliminates manual telemetry, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, API, KQL query, and skill wiring inside **[VS Code Copilot](https://code.visualstudio.com/docs/copilot/overview)** — turning plain-language questions across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** into governed engineering actions. Expand below or read the full walkthrough in [Monitoring and Observability](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧩 Azure Skills Marketplace ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🩺 Expand Azure Observability Skills Plugin (VS Code + GitHub Copilot) Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure Observability Skills Plugin diagram" }
+
+</div>
+
+1. **Zero-Assembly In-Flow Troubleshooting ([`GitHub-Copilot-for-Azure`](https://github.com/microsoft/GitHub-Copilot-for-Azure), [Agent Skills](https://agentskills.io/))**
+    - Unifies troubleshooting instructions, specialist guidance, and telemetry connection workflows directly inside **[GitHub Copilot](https://code.visualstudio.com/docs/copilot/overview)** so teams no longer wire **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** tools, KQL queries, or APIs manually before diagnosing an incident.
+2. **Closed-Loop Recovery (`Detect → Investigate → Remediate → Validate`)**
+    - **Detect** evidence-backed health findings → **Investigate** focused dependency paths across **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, and **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)** → **Remediate** with mitigation/prevention options → **Validate** post-fix recovery baselines.
+3. **Built on Azure Monitor, AKS &amp; Microsoft Foundry Guidance**
+    - Targets slow Azure APIs, failing **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** agents, **[AKS Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** pod issues, and fired production alerts while preserving Entra ID and RBAC control.
+4. **5-Step VS Code Quick Start ([Ignite 2026 Blog](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940))**
+    - Install via the README → open your app in VS Code → start a fresh Copilot chat → point to an Azure App/API/AKS/Foundry agent → ask in plain language.
+
+👉 [**Explore the full 4-stage table &amp; open-source counterparts in Monitoring →**](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot) · [🧩 **Open Azure Skills Repo** ↗](https://github.com/microsoft/GitHub-Copilot-for-Azure)
+
+</details>
+
+  </div>
+</div>
+
 ## Career and Architecture Blueprint: AI Engineer vs. ML Engineer
 
 !!! info "Model Layer vs. Product Layer — Shared Overlap Bridge and Engineering On-Ramp"
