@@ -240,6 +240,14 @@
 
 ## Debezium open source distributed platform for Change Data Capture (CDC) software design pattern
 
+> **2026+ Nubenetes Architectural Blueprint — Change Data Capture (CDC):** See the full 4-part `Source → Connector → Transport → Target` pipeline, `Log-Based` vs. `Trigger-Based` vs. `Polling` vs. `Timestamp-Based` trade-off matrix, and vendor-neutral tooling comparison (**Debezium**, **AWS DMS**, **Fivetran**) in the **[Databases & CDC Architectural Blueprint](/databases/#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream)**.
+
+<center markdown="1">
+
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](/images/nubenetes_change_data_capture_cdc_architecture.svg)](/images/nubenetes_change_data_capture_cdc_architecture.svg)
+
+</center>
+
 - **Change Data Capture**, or **CDC**, is a well-established **software design pattern** for a system that monitors and captures the changes in data so that other software can respond to those changes. CDC captures row-level changes to database tables and passes corresponding change events to a data streaming bus. Applications can read these change event streams and access these change events in the order in which they occurred.
 - [**Debezium**:](https://debezium.io) Stream changes from your database
 - [developers.redhat.com: Decoupling microservices with Apache Camel and Debezium](https://developers.redhat.com/blog/2019/11/19/decoupling-microservices-with-apache-camel-and-debezium)
