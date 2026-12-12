@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrIac" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrTealIac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arrDrift" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrIac)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES INFRASTRUCTURE AS CODE &amp; CLOUD AUTOMATION BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">Imperative vs. Declarative Cloud Infrastructure Automation</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">Two Approaches That Can Create the Same Infrastructure — Running Sequential Commands vs. Maintaining Desired State</text>
+
+  <rect x="1192" y="37" width="364" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1374" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.8" font-weight="800" letter-spacing="0.9">HOW TO DO IT  vs.  WHAT SHOULD EXIST</text>
+
+  <!-- BAND 1: 1. IMPERATIVE AUTOMATION -->
+  <rect x="36" y="140" width="1528" height="302" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 154 Q 36 140 50 140 L 1550 140 Q 1564 140 1564 154 L 1564 178 L 36 178 Z" fill="#B45309"/>
+  <text x="56" y="164" fill="#FFFFFF" font-size="13.5" font-weight="800" letter-spacing="0.4">1. IMPERATIVE AUTOMATION  —  You describe HOW to perform the task (Step-by-step execution sequence)</text>
+  <text x="1544" y="164" text-anchor="end" fill="#FEF3C7" font-size="11.8" font-weight="700">Imperative focuses on the commands &amp; order</text>
+
+  <!-- Step Boxes (y=194..274) -->
+  <rect x="56" y="194" width="318" height="80" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <circle cx="84" cy="222" r="13" fill="#B45309"/>
+  <text x="84" y="227" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">1</text>
+  <text x="108" y="227" fill="#0F172A" font-size="15.5" font-weight="800">Create Virtual Machine</text>
+  <text x="74" y="254" fill="#475569" font-size="12" font-weight="500">Issue explicit compute create command</text>
+
+  <line x1="374" y1="234" x2="418" y2="234" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrAmb)"/>
+
+  <rect x="422" y="194" width="318" height="80" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <circle cx="450" cy="222" r="13" fill="#B45309"/>
+  <text x="450" y="227" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">2</text>
+  <text x="474" y="227" fill="#0F172A" font-size="15.5" font-weight="800">Install Software</text>
+  <text x="440" y="254" fill="#475569" font-size="12" font-weight="500">Run package installs &amp; OS setup</text>
+
+  <line x1="740" y1="234" x2="784" y2="234" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrAmb)"/>
+
+  <rect x="788" y="194" width="318" height="80" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+  <circle cx="816" cy="222" r="13" fill="#B45309"/>
+  <text x="816" y="227" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">3</text>
+  <text x="840" y="227" fill="#0F172A" font-size="15.5" font-weight="800">Configure Network</text>
+  <text x="806" y="254" fill="#475569" font-size="12" font-weight="500">Attach VNet/VPC subnets &amp; rules</text>
+
+  <line x1="1106" y1="234" x2="1150" y2="234" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrAmb)"/>
+
+  <rect x="1154" y="194" width="390" height="80" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="1349" y="225" text-anchor="middle" fill="#78350F" font-size="15.5" font-weight="800">Result: Infrastructure Built</text>
+  <text x="1349" y="252" text-anchor="middle" fill="#92400E" font-size="12" font-weight="600">No tracked target state or built-in drift diff</text>
+
+  <!-- Code snippet + CLI Tooling Row (y=290..380) -->
+  <rect x="56" y="290" width="684" height="90" rx="10" fill="#0F172A"/>
+  <text x="76" y="317" fill="#FCD34D" font-size="12.2" font-family="monospace" font-weight="600">$ az vm create --resource-group rg-prod --name app-vm-01 --image Ubuntu2404</text>
+  <text x="76" y="340" fill="#E2E8F0" font-size="12.2" font-family="monospace" font-weight="600">$ sudo apt-get update &amp;&amp; sudo apt-get install -y nginx</text>
+  <text x="76" y="363" fill="#93C5FD" font-size="12.2" font-family="monospace" font-weight="600">$ az network vnet create --resource-group rg-prod --name vnet-prod</text>
+
+  <rect x="760" y="290" width="784" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="778" y="304" width="128" height="28" rx="6" fill="#0078D4"/>
+  <text x="842" y="322" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Azure CLI</text>
+  <rect x="918" y="304" width="128" height="28" rx="6" fill="#EA580C"/>
+  <text x="982" y="322" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">AWS CLI</text>
+  <rect x="1058" y="304" width="150" height="28" rx="6" fill="#1A73E8"/>
+  <text x="1133" y="322" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Google Cloud CLI</text>
+  <rect x="1220" y="304" width="180" height="28" rx="6" fill="#334155"/>
+  <text x="1310" y="322" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Bash / Shell Scripts</text>
+  <text x="778" y="362" fill="#475569" font-size="12.2" font-weight="600">If step 2 fails mid-run, scripts leave partial infrastructure unless custom rollback logic is written.</text>
+
+  <!-- Band 1 Bottom Focus Strip -->
+  <rect x="56" y="394" width="1488" height="34" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="800" y="415.5" text-anchor="middle" fill="#78350F" font-size="12.8" font-weight="800">Focus: The execution steps   ·   Best for: One-off tasks, emergency troubleshooting, and direct ad-hoc operations</text>
+
+  <!-- Transition Divider -->
+  <line x1="36" y1="468" x2="1564" y2="468" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="615" y="452" width="370" height="32" rx="16" fill="#0F172A"/>
+  <text x="800" y="472.5" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800" letter-spacing="0.9">THE SHIFT IN AUTOMATION  ·  COMMANDS → STATE</text>
+
+  <!-- BAND 2: 2. DECLARATIVE AUTOMATION -->
+  <rect x="36" y="496" width="1528" height="392" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 510 Q 36 496 50 496 L 1550 496 Q 1564 496 1564 510 L 1564 534 L 36 534 Z" fill="#0F766E"/>
+  <text x="56" y="520" fill="#FFFFFF" font-size="13.5" font-weight="800" letter-spacing="0.4">2. DECLARATIVE AUTOMATION  —  You define WHAT the system should look like (Desired end state)</text>
+  <text x="1544" y="520" text-anchor="end" fill="#CCFBF1" font-size="11.8" font-weight="700">Declarative focuses on desired state &amp; safe diffs</text>
+
+  <!-- Left Inputs: Desired State & Current State -->
+  <rect x="56" y="550" width="380" height="94" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+  <rect x="74" y="564" width="140" height="22" rx="5" fill="#4F46E5"/>
+  <text x="144" y="579" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">DESIRED STATE</text>
+  <text x="226" y="579" fill="#312E81" font-size="12" font-family="monospace" font-weight="700">main.tf</text>
+  <text x="74" y="608" fill="#0F172A" font-size="14" font-weight="800">Define 3 Virtual Machines</text>
+  <text x="74" y="628" fill="#475569" font-size="12" font-weight="500">Exact sizes, networks, RBAC &amp; tags in Git</text>
+
+  <rect x="56" y="658" width="380" height="94" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="74" y="672" width="144" height="22" rx="5" fill="#475569"/>
+  <text x="146" y="687" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">CURRENT STATE</text>
+  <text x="228" y="687" fill="#334155" font-size="12" font-family="monospace" font-weight="700">.tfstate</text>
+  <text x="74" y="716" fill="#0F172A" font-size="14" font-weight="800">Managed Infrastructure Status</text>
+  <text x="74" y="736" fill="#475569" font-size="12" font-weight="500">Live cloud resource inventory checked pre-plan</text>
+
+  <!-- Converging arrows Left -> Center Engine -->
+  <line x1="436" y1="597" x2="496" y2="628" stroke="#4F46E5" stroke-width="2.4" marker-end="url(#arrInd)"/>
+  <line x1="436" y1="705" x2="496" y2="674" stroke="#4F46E5" stroke-width="2.4" marker-end="url(#arrInd)"/>
+
+  <!-- Center Engine: Terraform Plan & Apply -->
+  <rect x="500" y="550" width="590" height="202" rx="12" fill="#F5F3FF" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="520" y="564" width="214" height="24" rx="6" fill="#4F46E5"/>
+  <text x="627" y="580" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">TERRAFORM / OPENTOFU</text>
+  <text x="1070" y="580" text-anchor="end" fill="#3730A3" font-size="11.5" font-weight="700">Compares Desired vs. Current State</text>
+
+  <rect x="520" y="600" width="550" height="60" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
+  <circle cx="546" cy="630" r="12" fill="#4F46E5"/>
+  <text x="546" y="634.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">A</text>
+  <text x="570" y="635" fill="#312E81" font-size="13.5" font-family="monospace" font-weight="800">terraform plan</text>
+  <text x="716" y="634" fill="#475569" font-size="12.2" font-weight="500">Previews creates, changes &amp; destroys cleanly</text>
+
+  <line x1="795" y1="660" x2="795" y2="675" stroke="#059669" stroke-width="2" marker-end="url(#arrTealIac)"/>
+
+  <rect x="520" y="678" width="550" height="60" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="546" cy="708" r="12" fill="#059669"/>
+  <text x="546" y="712.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">B</text>
+  <text x="570" y="713" fill="#064E3B" font-size="13.5" font-family="monospace" font-weight="800">terraform apply</text>
+  <text x="716" y="712" fill="#065F46" font-size="12.2" font-weight="600">Executes planned diff upon peer approval</text>
+
+  <!-- Arrow Engine -> Right Outcome -->
+  <line x1="1090" y1="651" x2="1150" y2="651" stroke="#059669" stroke-width="2.6" marker-end="url(#arrTealIac)"/>
+
+  <!-- Right Box: Desired State Achieved -->
+  <rect x="1154" y="566" width="390" height="162" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="1224" y="582" width="250" height="24" rx="6" fill="#059669"/>
+  <text x="1349" y="598" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">DESIRED STATE ACHIEVED</text>
+  <text x="1349" y="634" text-anchor="middle" fill="#064E3B" font-size="16" font-weight="800">3 Configured VMs Running</text>
+  <text x="1182" y="666" fill="#065F46" font-size="12.2" font-weight="600">• Versioned in Git + peer reviewed pre-apply</text>
+  <text x="1182" y="688" fill="#065F46" font-size="12.2" font-weight="600">• Repeatable across Dev / Staging / Prod</text>
+  <text x="1182" y="710" fill="#065F46" font-size="12.2" font-weight="600">• Consistent workflow across cloud providers</text>
+
+  <!-- Dashed Drift Reconciliation Loop -->
+  <path d="M 1349 728 L 1349 774 L 246 774 L 246 755" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrDrift)"/>
+  <rect x="646" y="762" width="308" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="800" y="777" text-anchor="middle" fill="#334155" font-size="11" font-weight="800">State Drift Reconciliation Loop</text>
+
+  <!-- Tooling & Multi-Cloud Nuance Row (y=796..828) -->
+  <rect x="56" y="796" width="124" height="28" rx="6" fill="#5B21B6"/>
+  <text x="118" y="814" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Terraform</text>
+  <rect x="192" y="796" width="124" height="28" rx="6" fill="#0D9488"/>
+  <text x="254" y="814" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">OpenTofu</text>
+  <rect x="328" y="796" width="160" height="28" rx="6" fill="#EA580C"/>
+  <text x="408" y="814" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">CloudFormation</text>
+  <rect x="500" y="796" width="136" height="28" rx="6" fill="#0078D4"/>
+  <text x="568" y="814" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">Azure Bicep</text>
+
+  <rect x="656" y="796" width="888" height="28" rx="6" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="1100" y="814" text-anchor="middle" fill="#92400E" font-size="11.8" font-weight="700">Important nuance: Multi-cloud support ≠ identical infra everywhere — each cloud retains distinct resources &amp; configuration rules.</text>
+
+  <!-- Band 2 Bottom Focus Strip -->
+  <rect x="56" y="838" width="1488" height="34" rx="8" fill="#CCFBF1" stroke="#14B8A6" stroke-width="1.2"/>
+  <text x="800" y="859.5" text-anchor="middle" fill="#134E4A" font-size="12.8" font-weight="800">Focus: The desired state   ·   Best for: Repeatability, PR reviews, version control, and cross-environment consistency</text>
+
+  <!-- BAND 3: KEY TAKEAWAY STRIP -->
+  <rect x="36" y="904" width="1528" height="112" rx="14" fill="#0F172A"/>
+  <rect x="36" y="904" width="9" height="112" rx="4.5" fill="#4F46E5"/>
+  <rect x="64" y="934" width="186" height="34" rx="8" fill="#4F46E5"/>
+  <text x="157" y="955.5" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.8">KEY IAC TAKEAWAY</text>
+  <text x="272" y="948" fill="#FFFFFF" font-size="16.5" font-weight="800">Infrastructure as Code shifts automation beyond executing commands faster —</text>
+  <text x="272" y="975" fill="#A5B4FC" font-size="16.5" font-weight="800">it lets teams define the system they want, preview every change safely, and maintain that target state.</text>
+  <text x="272" y="1001" fill="#94A3B8" font-size="12" font-weight="600">Imperative (CLI / Bash) for one-off ops &amp; debugging   +   Declarative (Terraform / OpenTofu / Bicep / CloudFormation) for production environments</text>
+
+  <!-- Footer -->
+  <text x="38" y="1048" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/iac/  ·  Imperative vs. Declarative Cloud Infrastructure Automation</text>
+  <text x="1562" y="1048" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Companion Diagram 4 to Enterprise IaC Blueprint (AVM + Terraform + DevSecOps + Private Execution)</text>
+</svg>
