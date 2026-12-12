@@ -1809,4 +1809,42 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 *Cross-Linked Hubs: [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
 """,
+    "cicd.md": """## Architectural Blueprint: Next-Generation Cloud-Native Platform Lifecycle, Extreme FinOps and Multi-Engine GitOps
+
+!!! info "End-to-End Orchestration From Day 0 to Decommission, Rebuild-Safety Guarantees, Spot FinOps and Pluggable Two-Repo GitOps"
+    Modern Kubernetes platforms go far beyond running one pipeline: they orchestrate an entire **Day 0 → Day 1 → Day 2 → Decommission** lifecycle across clean IaC boundaries, survive repeated cluster destroy-and-rebuild cycles (`Decom + Day 1`), enforce aggressive **[FinOps](https://www.finops.org/framework/)** guardrails without compromising production stability, and decouple application delivery across four interchangeable CI engines (**[Jenkins `JCasC`](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, and **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**) sharing one pipeline contract.
+
+### 1. End-to-End Lifecycle Ordering (`DayN.tier.ZZ`) and Rebuild-Safety Matrix
+
+| Lifecycle Tier | Persistent Across `Decom.cluster`? | Scope and Keyless Security Boundary | Primary Rebuild-Safety Safeguard (Collisions vs. Residue) |
+| :--- | :--- | :--- | :--- |
+| **`Day0` Root of Trust and Backends** | **Yes** (human `bootstrap` or `Decom.infra.*`) | Keyless **[Workload Identity Federation (WIF)](https://cloud.google.com/iam/docs/workload-identity-federation)**; isolated cloud-admin gates via **[GitHub Environments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment)** | Unique bucket prefixes, `random_string` stack slugs, and guarded fresh-provision WAL path cleanup before `initdb` |
+| **`Day1` Throwaway Cluster (`Day1.cluster`)** | **No** (created and torn down cleanly on demand) | Ephemeral VPC, **[GKE Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2)** + WireGuard, **[Gateway API](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)** + **[Google IAP](https://cloud.google.com/iap/docs/concepts-overview)** | `ignore_changes` on autoscaled node counts + immutable datapath constants prevent accidental ForceNew churn |
+| **`Day2` Platform Operations (`Day2.*`)** | Runs against live cluster | Serialized via **[Workflow Concurrency](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs)**; publishes **[OpenTelemetry](https://opentelemetry.io/docs/)** / **[Grafana](https://grafana.com/docs/grafana/latest/)** SLIs &amp; **[k6](https://grafana.com/docs/k6/latest/)** load runs | Digest-safe container retention + pre-`init` stale **[Terraform `.tflock`](https://developer.hashicorp.com/terraform/language/state/locking)** cleanup |
+| **`Decom` Guarded Teardown (`Decom.*`)** | Manual approval + typed `confirm="destroy"` | **Zero auto-chaining** across teardown workflows so human operators gate every destructive phase | Releases cloud L7 LB/NEG chains while cluster is alive, force-finalizes `Terminating` objects, sweeps orphan PDs |
+
+### 2. Extreme FinOps Controls and Per-Engine Spot Placement
+
+Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** custom `ComputeClass` (`ci-spot` scaling to zero with `ScaleUpAnyway` fallback), **`Day2.scale` park-at-zero node-pool pausing**, regional `SSD_TOTAL_GB` quota isolation (`pd-standard` static nodes stay exempt from the 500 GB SSD quota cap), orphan PD sweeps, and OpenTelemetry volume budgets (`leanMetrics`, `log_min_severity`) cuts non-active cluster run costs dramatically while placing each workload on the right compute tier:
+
+| Workload or CI Engine | Default Placement (`runNodePool`) | **[Spot VM](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms)** Preemption &amp; Architectural Rationale |
+| :--- | :--- | :--- |
+| **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)** | **`ci-spot` (Default)** | Each ephemeral runner pod executes one isolated job and exits cleanly — textbook Spot citizen capturing 60–80% savings |
+| **[Jenkins](https://www.jenkins.io/projects/jcasc/) Agents** | `static` (low-risk `ci-spot` opt-in) | Single Kubernetes agent pod restarts cleanly if reclaimed with ~30s Spot notice |
+| **[Tekton](https://tekton.dev/docs/) and [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)** | **`static` (Default)** | Shared `ReadWriteOnce` workspace PVC pins multi-step pods to one node; mid-run preemption aborts the entire DAG |
+| **Platform Core ([Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/), [CNPG](https://cloudnative-pg.io/documentation/current/), [Backstage](https://backstage.io/docs/overview/what-is-backstage/), [Headlamp](https://headlamp.dev/docs/latest/))** | **`static` (Locked Non-Preemptible)** | Stateful HA Postgres databases, IDP portal, GitOps controllers, and telemetry collectors stay completely off Spot nodes |
+
+### 3. Multi-Engine Switchboard and Opposite Two-Repo Branch Protections
+
+* **3 Orthogonal Feature Flags (`config.yaml`)**: Select one of four **`ci.engine`** modes (Jenkins, Tekton, ARC, Argo Workflows sharing one ~11-stage contract + **[Semgrep](https://semgrep.dev/docs/)** / **[CodeQL](https://codeql.github.com/docs/)** / **[Trivy](https://trivy.dev/docs/latest/)** DevSecOps gates and parameterized **k6** `smoke → breakpoint` traffic runs), one of four **`observability.mode`** backends (Grafana Cloud, OSS, Azure, AWS), and **`secrets.backend`** (`imperative` vs. **[External Secrets Operator](https://external-secrets.io/latest/)**). Switching engines automatically retires sibling engine namespaces while keeping Backstage tabs and **[Argo Rollouts](https://argo-rollouts.readthedocs.io/en/stable/)** untouched.
+* **Two-Repo **[OpenGitOps](https://opengitops.dev/)** Protection Split**: The human-authored **Infra Repo** enforces strict GitFlow (`develop → main` via `gitflow-guard`, mandatory PR, `enforce_admins`), whereas the machine-managed **GitOps Config Repo** intentionally permits direct CI image-tag pushes on `main` (while blocking force-pushes and deletions) so Argo CD reconciles new builds continuously without self-blocking deployments.
+
+<center markdown="1">
+
+[![Next-Generation Cloud-Native Platform Architecture by Nubenetes showing Day 0 to Decommission Lifecycle, Rebuild-Safety, Extreme FinOps and Multi-Engine Two-Repo GitOps](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
+""",
 }

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrNextGen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrNgInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrNgTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNgRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#BE123C"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrNextGen)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES END-TO-END PLATFORM ENGINEERING BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">Next-Generation Cloud-Native Platform Architecture</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">End-to-End Lifecycle Orchestration (Day 0 to Decommission), Extreme FinOps and Multi-Engine GitOps</text>
+
+  <rect x="1196" y="37" width="360" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1376" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.5" font-weight="800" letter-spacing="0.8">DAY 0 → DECOM · FINOPS · MULTI-ENGINE</text>
+
+  <!-- BAND 1: LIFECYCLE ORCHESTRATION & REBUILD-SAFETY (y=140..428) -->
+  <rect x="36" y="140" width="1528" height="288" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 154 Q 36 140 50 140 L 1550 140 Q 1564 140 1564 154 L 1564 176 L 36 176 Z" fill="#1E293B"/>
+  <text x="56" y="163" fill="#FFFFFF" font-size="12.6" font-weight="800">END-TO-END LIFECYCLE (DayN.tier.ZZ-resource Alphabetical Ordering)  &amp;  REBUILD-SAFETY DESIGN</text>
+  <text x="1544" y="163" text-anchor="end" fill="#A5B4FC" font-size="11.4" font-weight="700">Keyless OIDC / WIF · Shared State Concurrency · Zero Auto-Chaining</text>
+
+  <!-- 4 Lifecycle Phase Cards (y=188..288, h=100) -->
+  <rect x="52" y="188" width="352" height="100" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="66" y="200" width="160" height="20" rx="4" fill="#312E81"/>
+  <text x="146" y="214" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 0 · ROOT &amp; BACKENDS</text>
+  <text x="66" y="239" fill="#0F172A" font-size="12.2" font-weight="800">Day0.infra.* (Persistent State)</text>
+  <text x="66" y="259" fill="#475569" font-size="11" font-weight="500">WIF/OIDC trust, TF state/WAL buckets, static IP</text>
+  <text x="66" y="276" fill="#475569" font-size="11" font-weight="500">+ cert, Grafana stack; isolated aws/azure gates.</text>
+
+  <line x1="404" y1="238" x2="430" y2="238" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrNgInd)"/>
+
+  <rect x="434" y="188" width="352" height="100" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="448" y="200" width="166" height="20" rx="4" fill="#4F46E5"/>
+  <text x="531" y="214" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 1 · THROWAWAY CLUSTER</text>
+  <text x="448" y="239" fill="#312E81" font-size="12.2" font-weight="800">Day1.cluster.* (Full Stack Up)</text>
+  <text x="448" y="259" fill="#3730A3" font-size="11" font-weight="500">Ephemeral GKE/K8s VPC, Dataplane V2 + WG,</text>
+  <text x="448" y="276" fill="#3730A3" font-size="11" font-weight="500">Argo CD, Backstage, CNPG &amp; active CI engine.</text>
+
+  <line x1="786" y1="238" x2="812" y2="238" stroke="#0F766E" stroke-width="2" marker-end="url(#arrNgTeal)"/>
+
+  <rect x="816" y="188" width="352" height="100" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="830" y="200" width="168" height="20" rx="4" fill="#059669"/>
+  <text x="914" y="214" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DAY 2 · PLATFORM OPS</text>
+  <text x="830" y="239" fill="#064E3B" font-size="12.2" font-weight="800">Day2.{redeploy,publish,scale,k6}</text>
+  <text x="830" y="259" fill="#065F46" font-size="11" font-weight="500">Publish Grafana/SLIs, k6 synthetic load profiles,</text>
+  <text x="830" y="276" fill="#065F46" font-size="11" font-weight="500">GHCR image prune &amp; pause/resume node pools.</text>
+
+  <line x1="1168" y1="238" x2="1194" y2="238" stroke="#BE123C" stroke-width="2" marker-end="url(#arrNgRed)"/>
+
+  <rect x="1198" y="188" width="350" height="100" rx="9" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.5"/>
+  <rect x="1212" y="200" width="166" height="20" rx="4" fill="#BE123C"/>
+  <text x="1295" y="214" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DECOM · CLEAN TEARDOWN</text>
+  <text x="1212" y="239" fill="#881337" font-size="12.2" font-weight="800">Decom.{cluster,infra}.* Guarded</text>
+  <text x="1212" y="259" fill="#9F1239" font-size="11" font-weight="500">Manual typed confirm="destroy", gke-production</text>
+  <text x="1212" y="276" fill="#9F1239" font-size="11" font-weight="500">reviewer gate &amp; strict state serialization.</text>
+
+  <!-- Rebuild-Safety Bottom Row (y=302..414, h=112) -->
+  <rect x="52" y="302" width="740" height="112" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="68" y="314" width="248" height="20" rx="4" fill="#B45309"/>
+  <text x="192" y="328" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">REBUILD MODE A · COLLISION PREVENTION</text>
+  <text x="68" y="352" fill="#0F172A" font-size="11.6" font-weight="700">Surviving Repeated Decom + Fresh Day1 Rebuilds:</text>
+  <text x="68" y="372" fill="#475569" font-size="11" font-weight="500">• CNPG WAL Fix: Guarded clean of stale WALs only when zero live Clusters exist.</text>
+  <text x="68" y="390" fill="#475569" font-size="11" font-weight="500">• random_string slugs + SHA build-tag entropy + ignore_changes(initial_node_count).</text>
+
+  <rect x="808" y="302" width="740" height="112" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="824" y="314" width="248" height="20" rx="4" fill="#0F766E"/>
+  <text x="948" y="328" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">REBUILD MODE B · ZERO-RESIDUE TEARDOWN</text>
+  <text x="824" y="352" fill="#0F172A" font-size="11.6" font-weight="700">Preventing Orphan Locks, Disks &amp; Finalizer Deadlocks:</text>
+  <text x="824" y="372" fill="#475569" font-size="11" font-weight="500">• Clear stale .tflock pre-init; release L7 LB/NEG chain while cluster is still alive.</text>
+  <text x="824" y="390" fill="#475569" font-size="11" font-weight="500">• Force-finalize stuck Argo/ns objects + orphan PD disk sweeps + digest-safe prune.</text>
+
+  <!-- BAND 2: EXTREME FINOPS ENGINE & SPOT SUITABILITY MATRIX (y=446..748) -->
+  <!-- Left Card: Extreme FinOps Controls -->
+  <rect x="36" y="446" width="748" height="302" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <path d="M 36 460 Q 36 446 50 446 L 770 446 Q 784 446 784 460 L 784 484 L 36 484 Z" fill="#0F766E"/>
+  <text x="56" y="470" fill="#FFFFFF" font-size="12.8" font-weight="800">EXTREME FINOPS CONTROLS  —  Compute, Quota, Disks &amp; Telemetry Budgets</text>
+
+  <rect x="52" y="498" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="70" y="519" fill="#064E3B" font-size="12" font-weight="800">1. Custom ComputeClass (ci-spot) + Elastic NAP</text>
+  <text x="70" y="539" fill="#475569" font-size="11.2" font-weight="500">Targets Spot c3/n2/c2/e2 (~60–80% cheaper) with ScaleUpAnyway on-demand fallback &amp; scale-to-zero.</text>
+
+  <rect x="52" y="560" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="70" y="581" fill="#064E3B" font-size="12" font-weight="800">2. Park-at-Zero Cluster Pausing (Day2.scale.*)</text>
+  <text x="70" y="601" fill="#475569" font-size="11.2" font-weight="500">Scales node pools to 0 between work sessions, deleting ephemeral node VMs &amp; boot disks cleanly.</text>
+
+  <rect x="52" y="622" width="716" height="54" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="70" y="643" fill="#064E3B" font-size="12" font-weight="800">3. Regional SSD_TOTAL_GB Quota &amp; Orphan PD Sweeps</text>
+  <text x="70" y="663" fill="#475569" font-size="11.2" font-weight="500">Static pool uses pd-standard (exempt from 500 GB SSD quota); orphan PD sweeps prevent cost leaks.</text>
+
+  <rect x="52" y="684" width="716" height="50" rx="8" fill="#D1FAE5" stroke="#34D399"/>
+  <text x="70" y="705" fill="#064E3B" font-size="12" font-weight="800">4. Telemetry Volume Budgeting (grafana_cloud_tier &amp; leanMetrics)</text>
+  <text x="70" y="723" fill="#065F46" font-size="11.2" font-weight="500">Collector filters (log_min_severity) &amp; leanMetrics prevent SaaS ingestion spikes before billing occurs.</text>
+
+  <!-- Right Card: Per-Engine Spot Suitability -->
+  <rect x="802" y="446" width="762" height="302" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 802 460 Q 802 446 816 446 L 1550 446 Q 1564 446 1564 460 L 1564 484 L 802 484 Z" fill="#4338CA"/>
+  <text x="822" y="470" fill="#FFFFFF" font-size="12.8" font-weight="800">PER-ENGINE SPOT PLACEMENT STRATEGY  (&lt;engine&gt;.runNodePool: static | ci-spot)</text>
+
+  <rect x="818" y="498" width="730" height="54" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <rect x="832" y="514" width="164" height="22" rx="5" fill="#059669"/>
+  <text x="914" y="529" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">GITHUB ACTIONS (ARC)</text>
+  <text x="1010" y="521" fill="#064E3B" font-size="12" font-weight="800">Default: ci-spot  (Textbook Ephemeral Spot Workload)</text>
+  <text x="1010" y="539" fill="#065F46" font-size="11" font-weight="500">1 runner pod = 1 isolated job; zero shared state; Spot preemption cleanly retries elsewhere.</text>
+
+  <rect x="818" y="560" width="730" height="54" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <rect x="832" y="576" width="164" height="22" rx="5" fill="#0284C7"/>
+  <text x="914" y="591" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">JENKINS AGENTS</text>
+  <text x="1010" y="583" fill="#0C4A6E" font-size="12" font-weight="800">Default: static  (Low-Risk ci-spot Opt-In)</text>
+  <text x="1010" y="601" fill="#0369A1" font-size="11" font-weight="500">Single Kubernetes agent pod; ~30s Spot notice restarts build without wedging PVC volumes.</text>
+
+  <rect x="818" y="622" width="730" height="54" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+  <rect x="832" y="638" width="164" height="22" rx="5" fill="#B45309"/>
+  <text x="914" y="653" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">TEKTON &amp; ARGO WF</text>
+  <text x="1010" y="645" fill="#78350F" font-size="12" font-weight="800">Default: static  (Shared RWO Workspace Affinity)</text>
+  <text x="1010" y="663" fill="#92400E" font-size="11" font-weight="500">Pins multi-step tasks onto 1 node via RWO PVC; preemption aborts full DAG pipeline execution.</text>
+
+  <rect x="818" y="684" width="730" height="50" rx="8" fill="#FEF2F2" stroke="#F87171"/>
+  <rect x="832" y="698" width="164" height="22" rx="5" fill="#991B1B"/>
+  <text x="914" y="713" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">PLATFORM CORE</text>
+  <text x="1010" y="705" fill="#7F1D1D" font-size="12" font-weight="800">Locked: static  (Zero Preemption Risk on Control Plane)</text>
+  <text x="1010" y="723" fill="#991B1B" font-size="11" font-weight="500">Argo CD, CI controllers, CNPG HA Postgres, Backstage, Headlamp &amp; OTel stay isolated on static nodes.</text>
+
+  <!-- BAND 3: MULTI-ENGINE SWITCHBOARD & TWO-REPO GITOPS (y=766..1056) -->
+  <rect x="36" y="766" width="820" height="290" rx="14" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.5"/>
+  <path d="M 36 780 Q 36 766 50 766 L 842 766 Q 856 766 856 780 L 856 802 L 36 802 Z" fill="#312E81"/>
+  <text x="56" y="789" fill="#FFFFFF" font-size="12.6" font-weight="800">MULTI-ENGINE FEATURE-FLAG SWITCHBOARD (config.yaml → Shared 11-Stage Contract)</text>
+
+  <rect x="52" y="816" width="788" height="66" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <rect x="66" y="828" width="154" height="20" rx="4" fill="#4F46E5"/>
+  <text x="143" y="842" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">AXIS 1 · ci.engine</text>
+  <text x="232" y="843" fill="#0F172A" font-size="12" font-weight="800">Jenkins (JCasC)  |  Tekton  |  GitHub Actions ARC  |  Argo Workflows</text>
+  <text x="66" y="868" fill="#475569" font-size="11" font-weight="500">Mutually exclusive namespaces; retires sibling engines cleanly while keeping identical Backstage CI &amp; k6 contracts.</text>
+
+  <rect x="52" y="890" width="788" height="66" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <rect x="66" y="902" width="154" height="20" rx="4" fill="#0284C7"/>
+  <text x="143" y="916" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">AXIS 2 · obs.mode</text>
+  <text x="232" y="917" fill="#0F172A" font-size="12" font-weight="800">Grafana Cloud  |  In-Cluster OSS  |  Azure Managed  |  Amazon Managed</text>
+  <text x="66" y="942" fill="#475569" font-size="11" font-weight="500">Unified OpenTelemetry collector pipelines, Headlamp UI, and parameterized k6 load tests (smoke → breakpoint).</text>
+
+  <rect x="52" y="964" width="788" height="76" rx="8" fill="#FFFFFF" stroke="#A5B4FC"/>
+  <rect x="66" y="976" width="154" height="20" rx="4" fill="#059669"/>
+  <text x="143" y="990" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">AXIS 3 · secrets.backend</text>
+  <text x="232" y="991" fill="#0F172A" font-size="12" font-weight="800">Imperative Secrets  |  External Secrets Operator (ESO) via Keyless WIF</text>
+  <text x="66" y="1016" fill="#475569" font-size="11" font-weight="500">Paired with DevSecOps SARIF gates (Semgrep + CodeQL + Trivy), GKE Gateway API + Google IAP, and Argo Rollouts.</text>
+
+  <!-- Right Card: Two-Repo GitOps Protection -->
+  <rect x="874" y="766" width="690" height="290" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 874 780 Q 874 766 888 766 L 1550 766 Q 1564 766 1564 780 L 1564 802 L 874 802 Z" fill="#0F172A"/>
+  <text x="894" y="789" fill="#FFFFFF" font-size="12.6" font-weight="800">TWO-REPO GITOPS: DELIBERATELY OPPOSITE BRANCH PROTECTIONS</text>
+
+  <rect x="892" y="816" width="654" height="106" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
+  <rect x="908" y="828" width="214" height="20" rx="4" fill="#4F46E5"/>
+  <text x="1015" y="842" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">1. INFRA REPO (HUMAN-AUTHORED)</text>
+  <text x="908" y="868" fill="#0F172A" font-size="12" font-weight="800">Strict GitFlow Gate on main (gitflow-guard + PR Mandatory)</text>
+  <text x="908" y="888" fill="#475569" font-size="11" font-weight="500">Holds Terraform, Helm, scripts &amp; docs; main accepts PRs only from develop with</text>
+  <text x="908" y="906" fill="#475569" font-size="11" font-weight="500">enforce_admins enabled and force-pushes/deletions disabled.</text>
+
+  <rect x="892" y="934" width="654" height="106" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.4"/>
+  <rect x="908" y="946" width="214" height="20" rx="4" fill="#059669"/>
+  <text x="1015" y="960" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">2. GITOPS REPO (MACHINE-MANAGED)</text>
+  <text x="908" y="986" fill="#064E3B" font-size="12" font-weight="800">Direct-Push main Allowed for CI Image-Tag Commits (Pull Sync)</text>
+  <text x="908" y="1006" fill="#065F46" font-size="11" font-weight="500">Active CI pushes image digests straight to main so Argo CD reconciles cluster state</text>
+  <text x="908" y="1024" fill="#065F46" font-size="11" font-weight="500">immediately without blocking deployments; history rewrites remain blocked.</text>
+
+  <!-- Footer -->
+  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/cicd/  ·  Next-Generation Cloud-Native Platform Lifecycle (Day 0 to Decommission), FinOps &amp; Multi-Engine GitOps</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Nubenetes Platform Engineering Architecture</text>
+</svg>

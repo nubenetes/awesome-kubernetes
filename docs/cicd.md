@@ -20,6 +20,15 @@
 18. [Tweets](#tweets)
 
 ## Introduction
+
+<center markdown="1">
+
+[![Next-Generation Cloud-Native Platform Architecture by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)](https://opengitops.dev/)
+
+</center>
+
+> **Architectural Blueprint ([V2 CI/CD Hub](/cicd/)):** End-to-end **Day 0 to Decommission** platform orchestration (`DayN.tier.ZZ`), **Rebuild-Safety** guarantees across repeated teardown/rebuild loops, **Extreme FinOps** (`ci-spot` NAP autoscaling, `Day2.scale` park-at-zero, orphan PD sweeps, OTel budgets), **4-engine pluggable CI/Observability**, and deliberately opposite **two-repo GitOps** branch protections.
+
   - [The 12-Factor App: An Updated Guide](https://newsletter.francofernando.com/p/the-12-factor-app-an-updated-guide) - *(Related to introduction topic)*
 
 - [opensource.com: What is CI/CD?](https://opensource.com/article/18/8/what-cicd)

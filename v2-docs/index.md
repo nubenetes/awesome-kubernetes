@@ -2194,6 +2194,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Next-Generation Cloud-Native Platform: Day 0 to Decommission, Extreme FinOps and Multi-Engine GitOps
+
+!!! info "End-to-End Platform Orchestration, Rebuild-Safety Guarantees, NAP Spot FinOps and 4-Engine Pluggable GitOps"
+    Deliver a fully reproducible cloud-native platform spanning **`Day0` Root-of-Trust → `Day1` Throwaway Cluster → `Day2` Operations → Guarded `Decom`** using keyless **[WIF](https://cloud.google.com/iam/docs/workload-identity-federation)**, rebuild-safe **[CNPG](https://cloudnative-pg.io/documentation/current/)** / **[Terraform state locking](https://developer.hashicorp.com/terraform/language/state/locking)**, **[FinOps](https://www.finops.org/framework/)** controls (**[NAP `ci-spot`](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** 60–80% savings, `Day2.scale` park-at-zero, orphan PD sweeps, telemetry volume caps), and a pluggable 4-engine CI switchboard (**[Jenkins](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**). Expand below or read the full rebuild-safety &amp; Spot placement matrices in **[CI/CD Pipelines](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Day0 → Decom · Rebuild-Safe · NAP Spot FinOps · 4 CI Engines · Two-Repo GitOps · k6 &amp; Backstage</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">♻️ Expand Next-Gen Cloud-Native Platform Lifecycle, Extreme FinOps &amp; Multi-Engine GitOps Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Next-Generation Cloud-Native Platform Architecture by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Next-Generation Platform Lifecycle diagram" }
+
+</div>
+
+1. **Self-Documenting Lifecycle Ordering &amp; Rebuild-Safety (`Decom + Day1`)**
+    - Alphabetical `DayN.tier.ZZ` workflows serialize Terraform state via **[Workflow Concurrency](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs)**, isolate cloud-admin OIDC gates in **[GitHub Environments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment)**, clear stale `.tflock` &amp; CNPG WAL archives safely on fresh provisions, and tear down L7 LB/NEG chains before VPC destroy.
+2. **Extreme FinOps &amp; Engine-Aware [Spot VM](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms) Placement**
+    - Runs ephemeral **[ARC runners](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)** on scale-to-zero `ci-spot` NAP nodes while keeping RWO-pinned **[Tekton](https://tekton.dev/docs/) / [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, and **[CNPG HA Postgres](https://cloudnative-pg.io/documentation/current/)** on static `pd-standard` nodes (preserving `SSD_TOTAL_GB` quota), plus `Day2.scale` park-at-zero.
+3. **Pluggable 4-Engine Switchboard + Closed-Loop [k6](https://grafana.com/docs/k6/latest/) &amp; [Backstage](https://backstage.io/docs/overview/what-is-backstage/)**
+    - One `config.yaml` toggles **`ci.engine`** (Jenkins/Tekton/ARC/Argo Workflows), **`observability.mode`** ([Grafana](https://grafana.com/docs/grafana/latest/)/[OTel](https://opentelemetry.io/docs/) across Cloud, OSS, Azure, AWS), and **`secrets.backend`** (**[ESO](https://external-secrets.io/latest/)** vs. imperative) backed by **[Semgrep](https://semgrep.dev/docs/)**, **[CodeQL](https://codeql.github.com/docs/)**, and **[Trivy](https://trivy.dev/docs/latest/)**.
+4. **Deliberately Opposite Two-Repo Branch Protections**
+    - The human-authored **Infra Repo** enforces strict GitFlow (`develop → main`), whereas the machine-managed **GitOps Config Repo** allows direct CI image-tag commits on `main` (blocking only history rewrites) so Argo CD deploys seamlessly.
+
+👉 [**Explore the full Rebuild-Safety &amp; Spot FinOps matrices in CI/CD Pipelines →**](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops)
+
+</details>
+
+  </div>
+</div>
+
 ## Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
 
 !!! info "Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability"
