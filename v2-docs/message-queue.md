@@ -71,20 +71,26 @@ description: "Top Message Queue resources for 2026, AI-ranked: **Debezium**, Apa
 | **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** | AMQP 1.0 / MQTT · Erlang + Khepri | [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues) + append-only [Streams](https://www.rabbitmq.com/docs/streams) | Complex routing topologies, RPC &amp; task queues | Lower multi-TB log replay throughput than Kafka |
 | **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Pulsar/Kafka-on-Pulsar · JVM | Stateless Brokers + BookKeeper ledgers | Strict multi-tenant isolation &amp; geo-replication | Higher component count for self-managed K8s ops |
 
-### Mental Model Spotlight: RabbitMQ (Queue) vs. Kafka (Log)
+### Mental Model Spotlight: Kafka (Event Stream / Log) vs. RabbitMQ (Message Broker / Queue)
 
-Both **[RabbitMQ](https://www.rabbitmq.com/docs)** and **[Apache Kafka](https://kafka.apache.org/documentation/#intro_concepts_and_terms)** move messages, and that is largely where the similarity ends. Before evaluating advanced alternatives, anchor your architecture on the fundamental mental model: **a queue is a to-do list; a log is a history book**.
+Both **[Apache Kafka](https://kafka.apache.org/documentation/#intro_concepts_and_terms)** and **[RabbitMQ](https://www.rabbitmq.com/docs)** enable asynchronous communication between services, share the same goal of decoupled messaging, and yet solve different problems because they follow **different message lifecycles**: **Kafka focuses on event streams (a distributed log / history book)**, whereas **RabbitMQ focuses on message delivery (a smart broker / to-do list)**.
 
-| Decision Axis | [RabbitMQ](https://www.rabbitmq.com/docs/queues) — Queue ("A To-Do List") | [Apache Kafka](https://kafka.apache.org/documentation/#log) — Distributed Log ("A History Book") |
+| Decision Axis | [Apache Kafka](https://kafka.apache.org/documentation/#log) — Event Streaming Platform ("History Book") | [RabbitMQ](https://www.rabbitmq.com/docs/queues) — Message Broker ("To-Do List") |
 | :--- | :--- | :--- |
-| **Core Semantics** | Message goes to a worker, the worker acknowledges (`ack`) it, and the message is removed from the queue | Events are appended in strict partition order and retained; every consumer reads at its own pace and tracks its own offset |
-| **Reach For It When** | **1.** You have background jobs to hand out (sending emails, image resizing, PDF generation).<br>**2.** Each job should be processed **once, by one worker**.<br>**3.** You need flexible exchange routing rules, per-message TTL, or [dead-letter retries (`DLX`)](https://www.rabbitmq.com/docs/dlx). | **1.** Multiple independent services need to read the **same event stream**.<br>**2.** You want to **replay last week's (or last month's) data** for backfills, audits, or new consumers.<br>**3.** Event volume is huge and **ordering guarantees** matter. |
-| **Operational Catch** | Lightweight to run for job queues, but classic queues are not designed for multi-terabyte historical replay | Significantly more complex to operate and understand — **for a simple background job queue, Kafka is usually more than you need** |
-| **Modern 4.x Convergence** | [RabbitMQ Streams](https://www.rabbitmq.com/docs/streams) adds append-only non-destructive replay for moderate fan-out workloads | [Kafka 4.x Share Groups (`KIP-932`)](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka) adds point-to-point worker queues on top of Kafka when you already run a Kafka cluster |
+| **Message Lifecycle** | `Producer` → `Topic / Partition` (`E1..E4` at offsets `0..3`) → `Consumer` reads by offset → **Event Retained** (remains available after consumption for replay) | `Producer` → **[Exchange](https://www.rabbitmq.com/docs/exchanges)** → **[Queue](https://www.rabbitmq.com/docs/queues)** → `Consumer / Worker` sends **[ACK](https://www.rabbitmq.com/docs/confirms)** → **Message Removed** (typically removed after successful acknowledgment) |
+| **Core Mechanics** | Event streaming platform storing events in ordered **topics and partitions**; uses consumer **offsets** to track each consumer group's independent progress | Message broker routing messages through flexible **[exchanges](https://www.rabbitmq.com/docs/exchanges)** (direct, topic, fanout, headers) into queues for worker-based processing |
+| **Best For / Reach For It When** | **1.** **Event streaming, real-time analytics, and event-driven architectures**.<br>**2.** **Event history and replayability** — multiple independent services need the same stream or you want to replay last week's data for backfills and audits.<br>**3.** High-throughput volume with strict **per-partition ordering guarantees**. | **1.** **Task queues, background jobs, and workload distribution** (emails, image resizing, PDFs, webhooks).<br>**2.** **Reliable task delivery** — each job should be processed **once, by one worker**.<br>**3.** **Flexible message routing**, per-message TTL, and **[dead-letter retries (`DLX`)](https://www.rabbitmq.com/docs/dlx)**. |
+| **Operational Catch** | Significantly more complex to operate and understand — **for a simple background job queue, Kafka is usually more than you need** | Lightweight to run for job queues, though classic queues are not designed for multi-terabyte historical log replay |
+| **Modern 4.x Convergence** | [Kafka 4.x Share Groups (`KIP-932`)](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka) adds point-to-point worker queues on top of Kafka when you already run a Kafka cluster | [RabbitMQ Streams](https://www.rabbitmq.com/docs/streams) adds append-only non-destructive replay for moderate fan-out workloads |
+
+- **When Should You Use What?**
+    - **Choose [Apache Kafka](https://kafka.apache.org/documentation/)** when you need **event history, replayability, and high-throughput event streaming** across multiple consumer services.
+    - **Choose [RabbitMQ](https://www.rabbitmq.com/docs)** when you need **reliable task delivery, flexible exchange-to-queue routing, and worker-based processing**.
+    - **Remember:** **Kafka focuses on event streams** (retained in partitions, read by offset); **RabbitMQ focuses on message delivery** (routed through exchanges, removed on worker acknowledgment).
 
 <center markdown="1">
 
-[![Kafka vs. RabbitMQ — Distributed Log (History Book) vs. Smart Queue (To-Do List) Mental Model by Nubenetes](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
+[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
 
 </center>
 
@@ -94,7 +100,7 @@ Both **[RabbitMQ](https://www.rabbitmq.com/docs)** and **[Apache Kafka](https://
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[RabbitMQ Queues](https://www.rabbitmq.com/docs/queues)** · **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)** · **[RabbitMQ Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues)** · **[RabbitMQ Streams](https://www.rabbitmq.com/docs/streams)** · **[Kafka Concepts &amp; Log](https://kafka.apache.org/documentation/#log)** · **[Kafka KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)** · [AI Agents and MCP](ai-agents-mcp.md) · [Data Engineering](data-engineering.md).*
+*Official References &amp; Cross-Linked Hubs: **[RabbitMQ Exchanges](https://www.rabbitmq.com/docs/exchanges)** · **[RabbitMQ Queues](https://www.rabbitmq.com/docs/queues)** · **[RabbitMQ Confirms &amp; ACKs](https://www.rabbitmq.com/docs/confirms)** · **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)** · **[RabbitMQ Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues)** · **[RabbitMQ Streams](https://www.rabbitmq.com/docs/streams)** · **[Kafka Concepts &amp; Log](https://kafka.apache.org/documentation/#log)** · **[Kafka KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)** · [AI Agents and MCP](ai-agents-mcp.md) · [Data Engineering](data-engineering.md).*
 
 ## Architectural Blueprint: Modern TIBCO BWCE on Kubernetes and OpenShift vs. Kafka and Cloud-Native Alternatives
 
