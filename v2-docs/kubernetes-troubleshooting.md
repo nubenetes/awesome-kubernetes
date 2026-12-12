@@ -18,6 +18,30 @@ description: "Top Kubernetes Troubleshooting resources for 2026, AI-ranked: Awes
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Troubleshooting in the context of The Container Stack.
 
+## Architectural Blueprint: Mapping Pod Failures Across the Kubernetes Pod Lifecycle
+
+!!! info "Diagnose Real-World Kubernetes Incidents Faster by Pinpointing the Failing Pod Lifecycle Stage"
+    Every Pod status stall corresponds to a specific handoff inside the 7-stage **[Kubernetes Pod Lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)**: scheduler constraints (`Pending`), CNI/volume sandbox setup (`ContainerCreating`), container registry fetch (`ImagePullBackOff`), runtime/probe failures (`CrashLoopBackOff`), or teardown/finalizer blocks (`Terminating`). Use **[`kubectl debug`](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/)** and lifecycle-mapped checks below to jump straight to root cause.
+
+### Five-State Pod Failure Triage Matrix
+
+| Stuck Pod State | Lifecycle Stage | Typical Production Root Causes | Immediate `kubectl` Verification Commands |
+| :--- | :--- | :--- | :--- |
+| **Stuck in `Pending`** | Stage 2 (**[Scheduler](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)**) | Insufficient cluster CPU/memory, unmatched `nodeSelector` / **[Affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)**, missing **[Toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)**, or unbound PVC | `kubectl describe pod &lt;pod&gt;` (`FailedScheduling` event) · `kubectl describe nodes` |
+| **`ImagePullBackOff`** | Stage 5 (**[CRI Runtime](https://kubernetes.io/docs/concepts/architecture/cri/)**) | Non-existent image tag/digest, missing or expired `imagePullSecrets`, private registry firewall or rate-limit | `kubectl describe pod &lt;pod&gt;` (`ErrImagePull` message) · verify `spec.imagePullSecrets` |
+| **`ContainerCreating`** | Stage 4 (**Pod Sandbox**) | **[CNI IPAM exhaustion](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** or broken CNI agent, **[CSI Volume](https://kubernetes.io/docs/concepts/storage/volumes/)** `Multi-Attach` / `FailedMount`, blocked `Secret` | `kubectl describe pod &lt;pod&gt;` (`FailedCreatePodSandBox` / `FailedMount`) |
+| **`CrashLoopBackOff`** | Stages 5–6 (**App &amp; [Probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)**) | Missing env/ConfigMap, startup exception, OOM (`137`), failed `initContainer`, or overly aggressive `livenessProbe` | `kubectl logs &lt;pod&gt; --previous` · `kubectl debug -it &lt;pod&gt; --image=busybox` |
+| **Stuck in `Terminating`** | Stage 7 (**[Termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)**) | PID 1 ignores `SIGTERM`, long `terminationGracePeriodSeconds`, hung `preStop` hook, dead node `kubelet`, or finalizer | `kubectl get pod &lt;pod&gt; -o yaml` (`metadata.finalizers`, node state) |
+
+<center markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes mapping Pending, ImagePullBackOff, ContainerCreating, CrashLoopBackOff and Terminating to exact lifecycle stages](/images/nubenetes_kubernetes_pod_lifecycle.svg)](/images/nubenetes_kubernetes_pod_lifecycle.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Complete 7-Stage Pod Lifecycle Blueprint](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes 1.38 Container Stop Signals (KEP-4960)](kubernetes-releases.md) · [Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+
 ## Architecture
 
 ### Pod Lifecycle

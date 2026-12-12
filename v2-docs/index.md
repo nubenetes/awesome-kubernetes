@@ -1351,6 +1351,46 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)
+
+!!! info "7 Behind-the-Scenes Stages From `kubectl apply` to Graceful Cleanup and Real-World SRE Triage"
+    Trace every step of a **[Kubernetes Pod](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)**: YAML validation via `kube-apiserver` and **[`etcd`](https://etcd.io/docs/)**, constraint scoring in **[`kube-scheduler`](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)**, **[CRI](https://kubernetes.io/docs/concepts/architecture/cri/)** / **[CNI](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)** Pod sandbox &amp; volume setup under `kubelet`, container image pull and **[probe-checked](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)** execution across the 5 **[Pod Phases](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-phase)** (`Pending`, `Running`, `Succeeded`, `Failed`, `Unknown`), and graceful **[termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)** (`SIGTERM` / KEP-4960 custom `stopSignal` → `SIGKILL` &amp; cleanup). Expand below or explore the full diagnostic matrices in **[Kubernetes](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** and **[Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">7 Lifecycle Stages · API Server &amp; etcd · Scheduler · Kubelet CRI/CNI · 5 Pod Phases · Graceful Cleanup</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔄 Expand Complete Kubernetes Pod Lifecycle Diagram &amp; 5-State SRE Troubleshooting Map</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Kubernetes Pod Lifecycle diagram" }
+
+</div>
+
+1. **Control Plane Ingestion &amp; Scheduling (`Stages 1–2`: `kubectl apply` → API Server → `etcd` → Scheduler)**
+    - `kube-apiserver` validates the manifest and persists desired state in `etcd`; **[`kube-scheduler`](https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/)** filters and scores nodes by CPU/RAM requests, **[node selectors/affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)**, and **[taints/tolerations](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)**.
+2. **Node Execution, Pod Sandbox &amp; Container Startup (`Stages 3–5`: `kubelet` → CRI / CNI → Registry)**
+    - Once bound, `kubelet` prepares the **[CRI](https://kubernetes.io/docs/concepts/architecture/cri/)** Pause sandbox, attaches Linux `netns` and a Pod IP via **[CNI](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)**, mounts **[Volumes](https://kubernetes.io/docs/concepts/storage/volumes/)**, pulls OCI images, and launches `initContainers` + app containers.
+3. **Official Pod Phases &amp; Graceful Termination (`Stages 6–7`: `Pending`..`Unknown` → `SIGTERM` / Cleanup)**
+    - Kubernetes tracks `Pending`, `Running`, `Succeeded`, `Failed`, and `Unknown`; on deletion, traffic drains while containers receive **`SIGTERM`** (or custom `stopSignal`) before `SIGKILL` and volume/CNI teardown.
+4. **SRE Failure Triage by Stage ([Debugging Docs](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/))**
+    - Pinpoint `Pending` (`Stage 2`), `ContainerCreating` (`Stage 4`), `ImagePullBackOff` (`Stage 5`), `CrashLoopBackOff` (`Stages 5–6`), and `Terminating` (`Stage 7`) on first inspection.
+
+👉 [**Explore the full 7-stage walkthrough in Kubernetes →**](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [**View 5-State Pod Failure Triage →**](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [**KEP-4960 Stop Signals →**](kubernetes-releases.md)
+
+</details>
+
+  </div>
+</div>
+
 ## Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes
 
 !!! info "When to Switch from 1–2 VMs + Docker/Podman to Serverless Containers or AKS / EKS / GKE / OpenShift"

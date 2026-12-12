@@ -122,6 +122,15 @@
 - Networking: Ingress, Service, Network Policy
 
 ## Introduction
+
+<center markdown="1">
+
+[![The Lifecycle of a Kubernetes Pod by Nubenetes](images/nubenetes_kubernetes_pod_lifecycle.svg)](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)
+
+</center>
+
+> **Architectural Blueprint ([V2 Kubernetes Hub](/kubernetes/) · [Failure Triage](/kubernetes-troubleshooting/)):** Complete 7-stage Kubernetes Pod lifecycle from `kubectl apply` and `kube-scheduler` node scoring through `kubelet` CRI/CNI Pod sandbox creation, container startup, the 5 official Pod phases (`Pending`, `Running`, `Succeeded`, `Failed`, `Unknown`), and graceful `SIGTERM` / cleanup.
+
   - [Development Environments for Cloud Agents](https://cursor.com/blog/cloud-agent-development-environments) - *(Related to ai topic)*
   - [Level Up Your Agents: Announcing Google's Official Skills Repository](https://cloud.google.com/blog/topics/developers-practitioners/level-up-your-agents-announcing-googles-official-skills-repository) - *(Related to ai-agents-mcp topic)*
   - [Introducing Kiro: AWS Agentic AI-Based IDE](https://markrosscloud.medium.com/introducing-kiro-aws-agentic-ai-based-ide-cded711b1409) - *(Related to ai topic)*

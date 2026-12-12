@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrPodLc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrPodInd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrPodTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrPodRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#BE123C"/>
+    </marker>
+    <marker id="arrPodSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrPodLc)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES KUBERNETES FOUNDATIONS &amp; TROUBLESHOOTING BLUEPRINT</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">The Lifecycle of a Kubernetes Pod</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">From kubectl apply Manifest Validation to Pod Sandbox Creation, Execution Phases, Graceful Termination and Cleanup</text>
+
+  <rect x="1220" y="37" width="336" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1388" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.8" font-weight="800" letter-spacing="0.9">7 STAGES · 5 PHASES · SRE TRIAGE</text>
+
+  <!-- BAND 1: CONTROL PLANE INGESTION & SCHEDULING (y=140..372) -->
+  <rect x="36" y="140" width="1528" height="232" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 154 Q 36 140 50 140 L 1550 140 Q 1564 140 1564 154 L 1564 174 L 36 174 Z" fill="#1E293B"/>
+  <text x="56" y="161.5" fill="#FFFFFF" font-size="12.5" font-weight="800">STAGES 1 – 3: CONTROL PLANE INGESTION, DESIRED STATE PERSISTENCE &amp; NODE SCHEDULING</text>
+
+  <!-- Top Row: User -> API Server -> etcd (y=186..254) -->
+  <rect x="64" y="186" width="356" height="68" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="92" cy="211" r="12" fill="#334155"/>
+  <text x="92" y="215" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">1</text>
+  <text x="114" y="215" fill="#0F172A" font-size="13.5" font-weight="800">User · kubectl apply -f pod.yaml</text>
+  <text x="82" y="240" fill="#475569" font-size="11.4" font-weight="600">Submits declarative YAML PodSpec manifest</text>
+
+  <line x1="420" y1="220" x2="544" y2="220" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrPodInd)"/>
+  <rect x="442" y="207" width="82" height="19" rx="4" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="483" y="220" text-anchor="middle" fill="#312E81" font-size="10" font-weight="800">Pod manifest</text>
+
+  <rect x="548" y="186" width="464" height="68" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+  <text x="780" y="212" text-anchor="middle" fill="#312E81" font-size="14.5" font-weight="800">kube-apiserver (API Server)</text>
+  <text x="780" y="236" text-anchor="middle" fill="#3730A3" font-size="11.4" font-weight="600">Authenticates, runs Admission Controllers, validates &amp; writes desired state</text>
+
+  <line x1="1012" y1="220" x2="1136" y2="220" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrPodTeal)"/>
+  <rect x="1032" y="207" width="84" height="19" rx="4" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="1074" y="220" text-anchor="middle" fill="#065F46" font-size="10" font-weight="800">Store state</text>
+
+  <rect x="1140" y="186" width="396" height="68" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <text x="1338" y="212" text-anchor="middle" fill="#064E3B" font-size="14.5" font-weight="800">etcd Cluster State Store</text>
+  <text x="1338" y="236" text-anchor="middle" fill="#065F46" font-size="11.4" font-weight="600">Persists Pod object (metadata, spec, nodeName=&quot;&quot;)</text>
+
+  <!-- Vertical arrow API Server -> Scheduler -->
+  <line x1="780" y1="254" x2="780" y2="282" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrPodInd)"/>
+  <!-- Dashed Watch loop etcd <-> Scheduler -->
+  <path d="M 1338 254 L 1338 320 L 1068 320" fill="none" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrPodSlate)"/>
+  <rect x="1156" y="309" width="126" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="1219" y="323" text-anchor="middle" fill="#334155" font-size="10" font-weight="800">Fetch pod details</text>
+
+  <!-- Second Row: Worker Nodes <- Scheduler -> Kubelet (y=286..356) -->
+  <rect x="64" y="286" width="356" height="70" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+  <text x="242" y="311" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="800">Candidate Worker Nodes</text>
+  <text x="242" y="335" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="600">Filtered &amp; scored for capacity, affinity &amp; taints</text>
+
+  <line x1="548" y1="320" x2="424" y2="320" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrPodInd)"/>
+  <rect x="444" y="307" width="84" height="19" rx="4" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="486" y="320" text-anchor="middle" fill="#312E81" font-size="10" font-weight="800">Select node</text>
+
+  <rect x="548" y="286" width="516" height="70" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <circle cx="576" cy="311" r="12" fill="#B45309"/>
+  <text x="576" y="315" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">2</text>
+  <text x="598" y="315" fill="#78350F" font-size="13.5" font-weight="800">kube-scheduler · Watches Unassigned Pods</text>
+  <text x="568" y="340" fill="#92400E" font-size="11.2" font-weight="600">Evaluates CPU/RAM requests · Node selectors &amp; affinity · Taints &amp; tolerations · Spread rules</text>
+
+  <!-- BAND 2: NODE EXECUTION, POD SANDBOX & POD PHASES (y=390..692) -->
+  <rect x="36" y="390" width="1528" height="302" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 404 Q 36 390 50 390 L 1550 390 Q 1564 390 1564 404 L 1564 424 L 36 424 Z" fill="#0F766E"/>
+  <text x="56" y="411.5" fill="#FFFFFF" font-size="12.5" font-weight="800">STAGES 4 – 6: NODE KUBELET, POD SANDBOX (CRI / CNI / VOLUMES), CONTAINER STARTUP &amp; OFFICIAL POD PHASES</text>
+
+  <!-- Transition arrow Scheduler -> Kubelet -->
+  <line x1="800" y1="356" x2="800" y2="432" stroke="#0F766E" stroke-width="2.4" marker-end="url(#arrPodTeal)"/>
+
+  <!-- Left Card: Image Registry -->
+  <rect x="54" y="492" width="290" height="126" rx="10" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+  <rect x="70" y="504" width="166" height="20" rx="4" fill="#4338CA"/>
+  <text x="153" y="518" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">OCI IMAGE REGISTRY</text>
+  <text x="70" y="546" fill="#0F172A" font-size="13.5" font-weight="800">Container Registry</text>
+  <text x="70" y="568" fill="#475569" font-size="11.2" font-weight="500">Pulls container images via</text>
+  <text x="70" y="586" fill="#475569" font-size="11.2" font-weight="500">ImagePullSecrets (if absent</text>
+  <text x="70" y="604" fill="#475569" font-size="11.2" font-weight="500">on node cache)</text>
+
+  <!-- Arrow Sandbox -> Registry & back -->
+  <line x1="454" y1="555" x2="348" y2="555" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrPodInd)"/>
+  <rect x="356" y="542" width="88" height="19" rx="4" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="400" y="555" text-anchor="middle" fill="#312E81" font-size="9.8" font-weight="800">Fetch images</text>
+
+  <!-- Center Box: Kubelet + Pod Sandbox (Stages 3, 4, 5) -->
+  <rect x="536" y="436" width="528" height="44" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="562" cy="458" r="12" fill="#059669"/>
+  <text x="562" y="462" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">3</text>
+  <text x="584" y="462" fill="#064E3B" font-size="13.5" font-weight="800">kubelet (Node Agent)  —  Takes ownership of bound Pod</text>
+
+  <line x1="800" y1="480" x2="800" y2="500" stroke="#0F766E" stroke-width="2" marker-end="url(#arrPodTeal)"/>
+
+  <rect x="458" y="504" width="684" height="172" rx="12" fill="#F8FAFC" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="478" y="527" fill="#0F766E" font-size="12.5" font-weight="800">STAGES 4 &amp; 5: POD SANDBOX SETUP (CRI) + APPLICATION CONTAINER STARTUP</text>
+
+  <rect x="476" y="538" width="318" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="492" y="560" fill="#0F172A" font-size="12.2" font-weight="800">Container Runtime (containerd / CRI-O)</text>
+  <text x="492" y="580" fill="#475569" font-size="11" font-weight="500">Creates Pause sandbox, Init Containers &amp; App Containers</text>
+
+  <rect x="808" y="538" width="316" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="824" y="560" fill="#0F172A" font-size="12.2" font-weight="800">Prepare Volumes (CSI / Kubelet)</text>
+  <text x="824" y="580" fill="#475569" font-size="11" font-weight="500">Mounts ConfigMaps, Secrets, emptyDir &amp; PVCs</text>
+
+  <rect x="476" y="604" width="318" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="492" y="626" fill="#0F172A" font-size="12.2" font-weight="800">Network Namespace &amp; CNI Setup</text>
+  <text x="492" y="646" fill="#475569" font-size="11" font-weight="500">Configures pod netns, veth pairs &amp; CNI plugin rules</text>
+
+  <rect x="808" y="604" width="316" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="824" y="626" fill="#0F172A" font-size="12.2" font-weight="800">Pod IP Address Allocation (IPAM)</text>
+  <text x="824" y="646" fill="#475569" font-size="11" font-weight="500">Assigns cluster Pod CIDR IP &amp; readiness probes start</text>
+
+  <!-- Arrow Sandbox -> Pod Phases -->
+  <line x1="1142" y1="590" x2="1182" y2="590" stroke="#334155" stroke-width="2" marker-end="url(#arrPodSlate)"/>
+
+  <!-- Right Card: 6. Pod Lifecycle Phases (x=1186..1546) -->
+  <rect x="1186" y="438" width="360" height="238" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="1202" y="450" width="328" height="24" rx="5" fill="#1E293B"/>
+  <text x="1366" y="466" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">6. POD LIFECYCLE PHASES (status.phase)</text>
+
+  <rect x="1202" y="484" width="96" height="26" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="1250" y="501" text-anchor="middle" fill="#92400E" font-size="11.2" font-weight="800">Pending</text>
+  <text x="1308" y="501" fill="#334155" font-size="11" font-weight="600">Scheduling, volume or image pull</text>
+
+  <rect x="1202" y="520" width="96" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="1250" y="537" text-anchor="middle" fill="#1E40AF" font-size="11.2" font-weight="800">Running</text>
+  <text x="1308" y="537" fill="#334155" font-size="11" font-weight="600">Bound; ≥1 container running/start</text>
+
+  <rect x="1202" y="556" width="96" height="26" rx="6" fill="#D1FAE5" stroke="#059669"/>
+  <text x="1250" y="573" text-anchor="middle" fill="#065F46" font-size="11.2" font-weight="800">Succeeded</text>
+  <text x="1308" y="573" fill="#334155" font-size="11" font-weight="600">All containers exited with code 0</text>
+
+  <rect x="1202" y="592" width="96" height="26" rx="6" fill="#FFE4E6" stroke="#E11D48"/>
+  <text x="1250" y="609" text-anchor="middle" fill="#9F1239" font-size="11.2" font-weight="800">Failed</text>
+  <text x="1308" y="609" fill="#334155" font-size="11" font-weight="600">All stopped; ≥1 exited non-zero</text>
+
+  <rect x="1202" y="628" width="96" height="26" rx="6" fill="#E2E8F0" stroke="#64748B"/>
+  <text x="1250" y="645" text-anchor="middle" fill="#334155" font-size="11.2" font-weight="800">Unknown</text>
+  <text x="1308" y="645" fill="#334155" font-size="11" font-weight="600">Lost node / kubelet communication</text>
+
+  <!-- BAND 3: TERMINATION & CLEANUP (y=710..926) -->
+  <rect x="36" y="710" width="1528" height="216" rx="14" fill="#FFF7F7" stroke="#FECACA" stroke-width="1.5"/>
+  <path d="M 36 724 Q 36 710 50 710 L 1550 710 Q 1564 710 1564 724 L 1564 744 L 36 744 Z" fill="#BE123C"/>
+  <text x="56" y="731.5" fill="#FFFFFF" font-size="12.5" font-weight="800">STAGE 7: GRACEFUL POD TERMINATION (SIGTERM / KEP-4960 CUSTOM stopSignal → SIGKILL) &amp; NODE CLEANUP</text>
+
+  <!-- Arrow Sandbox -> Termination -->
+  <line x1="800" y1="676" x2="800" y2="752" stroke="#BE123C" stroke-width="2.2" marker-end="url(#arrPodRed)"/>
+  <rect x="810" y="688" width="84" height="18" rx="4" fill="#FFE4E6" stroke="#F43F5E"/>
+  <text x="852" y="700" text-anchor="middle" fill="#881337" font-size="9.8" font-weight="800">Delete Pod</text>
+
+  <!-- Left Containers receiving SIGTERM -->
+  <rect x="54" y="756" width="388" height="72" rx="9" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.3"/>
+  <text x="72" y="780" fill="#881337" font-size="12.5" font-weight="800">Running App &amp; Sidecar Containers</text>
+  <text x="72" y="801" fill="#475569" font-size="11.2" font-weight="500">Execute preStop hook → flush connections → exit cleanly</text>
+  <text x="72" y="818" fill="#475569" font-size="11" font-weight="500">before terminationGracePeriodSeconds expires.</text>
+
+  <line x1="594" y1="792" x2="446" y2="792" stroke="#BE123C" stroke-width="2" marker-end="url(#arrPodRed)"/>
+  <rect x="462" y="779" width="122" height="19" rx="4" fill="#FFE4E6" stroke="#FB7185"/>
+  <text x="523" y="792" text-anchor="middle" fill="#881337" font-size="10" font-weight="800">SIGTERM / stopSignal</text>
+
+  <!-- Center Termination Box -->
+  <rect x="598" y="756" width="404" height="72" rx="9" fill="#FFFFFF" stroke="#BE123C" stroke-width="1.6"/>
+  <text x="800" y="782" text-anchor="middle" fill="#881337" font-size="14" font-weight="800">Graceful Termination &amp; Endpoint Drain</text>
+  <text x="800" y="806" text-anchor="middle" fill="#9F1239" font-size="11.2" font-weight="600">Removes Pod IP from Endpoints / Service LB in parallel</text>
+
+  <line x1="1002" y1="792" x2="1126" y2="792" stroke="#0F766E" stroke-width="2" marker-end="url(#arrPodTeal)"/>
+
+  <!-- Right Cleanup Controller -->
+  <rect x="1130" y="756" width="416" height="72" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <text x="1338" y="782" text-anchor="middle" fill="#064E3B" font-size="14" font-weight="800">Clean Up Node &amp; API Resources</text>
+  <text x="1338" y="806" text-anchor="middle" fill="#065F46" font-size="11.2" font-weight="600">Deletes Pod from etcd once grace period &amp; finalizers clear</text>
+
+  <!-- Bottom 3 Cleanup Action Cards (y=842..910) -->
+  <rect x="54" y="842" width="484" height="68" rx="9" fill="#FFFFFF" stroke="#10B981" stroke-width="1.3"/>
+  <text x="296" y="868" text-anchor="middle" fill="#064E3B" font-size="13" font-weight="800">1. Remove Containers &amp; Sandbox</text>
+  <text x="296" y="892" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="500">SIGKILL if timeout hit; CRI destroys containers &amp; Pause pod</text>
+
+  <rect x="558" y="842" width="484" height="68" rx="9" fill="#FFFFFF" stroke="#10B981" stroke-width="1.3"/>
+  <text x="800" y="868" text-anchor="middle" fill="#064E3B" font-size="13" font-weight="800">2. Unmount &amp; Release Volumes</text>
+  <text x="800" y="892" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="500">Detaches ConfigMaps, Secrets &amp; CSI/PVC block mounts</text>
+
+  <rect x="1062" y="842" width="484" height="68" rx="9" fill="#FFFFFF" stroke="#10B981" stroke-width="1.3"/>
+  <text x="1304" y="868" text-anchor="middle" fill="#064E3B" font-size="13" font-weight="800">3. Clean Up CNI Network Interface</text>
+  <text x="1304" y="892" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="500">Deletes veth pair, netns &amp; returns Pod IP to IPAM pool</text>
+
+  <!-- BAND 4: DEVOPS / SRE TROUBLESHOOTING DIAGNOSTICS BAR (y=942..1056) -->
+  <rect x="36" y="942" width="1528" height="114" rx="12" fill="#0F172A"/>
+  <text x="56" y="968" fill="#A5B4FC" font-size="11.8" font-weight="800" letter-spacing="0.8">WHY THIS MATTERS FOR DEVOPS &amp; SREs  —  PINPOINTING WHERE REAL-WORLD FAILURES OCCUR:</text>
+
+  <rect x="54" y="982" width="286" height="58" rx="8" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="70" y="1004" fill="#FCD34D" font-size="12.2" font-weight="800">Stuck in Pending</text>
+  <text x="70" y="1026" fill="#E2E8F0" font-size="10.8" font-weight="500">Stage 2: CPU/RAM shortfall, Taints, Affinity</text>
+
+  <rect x="356" y="982" width="286" height="58" rx="8" fill="#1E293B" stroke="#818CF8"/>
+  <text x="372" y="1004" fill="#A5B4FC" font-size="12.2" font-weight="800">ImagePullBackOff</text>
+  <text x="372" y="1026" fill="#E2E8F0" font-size="10.8" font-weight="500">Stage 5: Missing pullSecret, bad tag/network</text>
+
+  <rect x="658" y="982" width="286" height="58" rx="8" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="674" y="1004" fill="#7DD3FC" font-size="12.2" font-weight="800">ContainerCreating</text>
+  <text x="674" y="1026" fill="#E2E8F0" font-size="10.8" font-weight="500">Stage 4: CNI IPAM exhaustion or PVC mount</text>
+
+  <rect x="960" y="982" width="286" height="58" rx="8" fill="#1E293B" stroke="#FB7185"/>
+  <text x="976" y="1004" fill="#FDA4AF" font-size="12.2" font-weight="800">CrashLoopBackOff</text>
+  <text x="976" y="1026" fill="#E2E8F0" font-size="10.8" font-weight="500">Stage 5–6: App exit non-0, OOM, Liveness</text>
+
+  <rect x="1262" y="982" width="286" height="58" rx="8" fill="#1E293B" stroke="#34D399"/>
+  <text x="1278" y="1004" fill="#6EE7B7" font-size="12.2" font-weight="800">Stuck in Terminating</text>
+  <text x="1278" y="1026" fill="#E2E8F0" font-size="10.8" font-weight="500">Stage 7: Ignored SIGTERM or Finalizer</text>
+
+  <!-- Footer -->
+  <text x="38" y="1084" fill="#64748B" font-size="11.5" font-weight="600">nubenetes.com/kubernetes/ · nubenetes.com/kubernetes-troubleshooting/  |  The Lifecycle of a Kubernetes Pod</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#312E81" font-size="11.5" font-weight="700">Nubenetes Kubernetes Foundations Blueprint (incl. KEP-4960 Stop Signals)</text>
+</svg>
