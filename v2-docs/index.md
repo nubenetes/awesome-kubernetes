@@ -2471,17 +2471,17 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives
 
-!!! info "Queue (To-Do List) vs. Log (History Book) — Kafka vs. RabbitMQ, Redpanda, Diskless S3, NATS and Pulsar"
-    Start with the core mental model: **[RabbitMQ](https://www.rabbitmq.com/docs/queues) is a queue (a to-do list)**—a job goes to one worker, gets acknowledged, and is gone (ideal for emails, image resizing, routing rules, and [per-message retries](https://www.rabbitmq.com/docs/dlx)); **[Apache Kafka 4.x](https://kafka.apache.org/documentation/#log) is an ordered log (a history book)**—events stay retained so multiple services read at their own pace and replay past data (overkill for a simple background job queue). Beyond that split, compare **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3 engines (**[WarpStream](https://docs.warpstream.com/)**, **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
+!!! info "Event Streams vs. Message Delivery (Different Message Lifecycles) — Kafka vs. RabbitMQ, Redpanda, Diskless S3, NATS and Pulsar"
+    Both enable asynchronous communication between services with different **message lifecycles**: **[Apache Kafka 4.x](https://kafka.apache.org/documentation/#log) focuses on event streams (a history book)**—storing events in topics/partitions indexed by offsets so **events remain retained** after reading for replayability, real-time analytics, and event-driven architectures; **[RabbitMQ](https://www.rabbitmq.com/docs/queues) focuses on message delivery (a to-do list)**—routing messages via [exchanges](https://www.rabbitmq.com/docs/exchanges) into queues so workers process each task once and **remove it on [acknowledgment (`ACK`)](https://www.rabbitmq.com/docs/confirms)** (ideal for task queues, background jobs, workload distribution, flexible routing, and [DLX retries](https://www.rabbitmq.com/docs/dlx)). Beyond that split, compare **[Redpanda](https://docs.redpanda.com/current/home/)**, Diskless S3 engines (**[WarpStream](https://docs.warpstream.com/)**, **[AutoMQ](https://docs.automq.com/)**), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)**, **[Apache Pulsar](https://pulsar.apache.org/docs/)**, and Cloud-Managed services (**[Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html)**, **[AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html)**, **[Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)**, **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)**). Expand below or read the full comparison matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">Queue vs. Log · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
+<span class="devops-stack-badge">Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
 
   <div class="devops-stack-actions" markdown="1">
 
-[⚖️ Diagram 1: Queue vs. Log ↗](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 Diagram 2: 6-Engine Matrix ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+[⚖️ Diagram 1: Event Streams vs. Message Delivery ↗](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 Diagram 2: 6-Engine Matrix ↗](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
   </div>
   </div>
@@ -2492,7 +2492,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kafka vs. RabbitMQ — Distributed Log (History Book) vs. Smart Queue (To-Do List) by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Queue vs. Log)" }
+[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Event Streams vs. Message Delivery)" }
 
 </div>
 
@@ -2502,8 +2502,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 </div>
 
-1. **Core Mental Model: [RabbitMQ](https://www.rabbitmq.com/docs/queues) (Queue / To-Do List) vs. [Kafka](https://kafka.apache.org/documentation/#log) (Log / History Book)**
-    - Reach for **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** ([Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues), [DLX retries](https://www.rabbitmq.com/docs/dlx), [Streams](https://www.rabbitmq.com/docs/streams)) for background jobs (emails, image resizing), once-per-worker tasks, and smart AMQP routing; reach for **[Kafka 4.x](https://kafka.apache.org/documentation/)** for multi-service fan-out, week-old data replay, and ordered high-volume streams—don't pay Kafka's ops overhead for a plain job queue.
+1. **Message Lifecycle Split: [Apache Kafka](https://kafka.apache.org/documentation/#log) (Event Streams / History Book) vs. [RabbitMQ](https://www.rabbitmq.com/docs/queues) (Message Delivery / To-Do List)**
+    - Choose **[Kafka 4.x](https://kafka.apache.org/documentation/)** (`Producer` → `Topic/Partition` → `Consumer by Offset` → **Event Retained**) when you need event history, replayability, real-time analytics, event-driven architectures, and multi-service fan-out. Choose **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** (`Producer` → [Exchange](https://www.rabbitmq.com/docs/exchanges) → [Queue](https://www.rabbitmq.com/docs/queues) → worker [`ACK`](https://www.rabbitmq.com/docs/confirms) → **Message Removed**, plus [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues), [DLX retries](https://www.rabbitmq.com/docs/dlx), and [Streams](https://www.rabbitmq.com/docs/streams)) for reliable task delivery, background jobs, workload distribution, and flexible routing—without paying Kafka's ops overhead for a plain job queue.
 2. **Kafka-Compatible &amp; Cloud Native Engines ([Redpanda](https://docs.redpanda.com/current/home/), [WarpStream](https://docs.warpstream.com/), [AutoMQ](https://docs.automq.com/), [NATS JetStream](https://docs.nats.io/nats-concepts/jetstream), [Pulsar](https://pulsar.apache.org/docs/))**
     - Pick **Redpanda** for zero-JVM C++ tail latency, **Diskless S3** (`WarpStream`/`AutoMQ`) to cut cross-AZ replication bills, **NATS JetStream** for lightweight Go/Edge/AI buses, and **Pulsar** for decoupled BookKeeper multi-tenancy.
 3. **Cloud-Managed Streaming Tier ([Confluent Cloud](https://docs.confluent.io/cloud/current/overview.html), [AWS MSK](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html), [Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
