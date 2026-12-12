@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrObs" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1933"/>
+      <stop offset="52%" stop-color="#0F3A75"/>
+      <stop offset="100%" stop-color="#0078D4"/>
+    </linearGradient>
+    <marker id="arrDarkObs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrBlueObs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0078D4"/>
+    </marker>
+    <marker id="arrGreenObs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1080" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1048" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrObs)"/>
+  <text x="42" y="44" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES AGENTIC OBSERVABILITY &amp; IDE TROUBLESHOOTING BLUEPRINT  ·  AZURE SKILLS MARKETPLACE</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">Azure Observability Skills Plugin in VS Code &amp; GitHub Copilot</text>
+  <text x="42" y="106" fill="#DBEAFE" font-size="13.2" font-weight="500">In-Flow Troubleshooting Built on Azure Monitor &amp; Microsoft Foundry — Turning Plain-Language Questions Into Actionable Recovery</text>
+
+  <rect x="1166" y="37" width="390" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#7DD3FC" stroke-width="1.5"/>
+  <text x="1361" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-weight="800" letter-spacing="0.8">DETECT → INVESTIGATE → REMEDIATE → VALIDATE</text>
+
+  <!-- Band 1: Before vs. After -->
+  <!-- Left Card: Before -->
+  <rect x="36" y="140" width="664" height="146" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="36" y="140" width="664" height="6" rx="3" fill="#DC2626"/>
+  <rect x="56" y="156" width="256" height="24" rx="6" fill="#DC2626"/>
+  <text x="184" y="172.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.6">BEFORE  ·  MANUAL ASSEMBLY TAX</text>
+  <text x="56" y="204" fill="#7F1D1D" font-size="15.5" font-weight="800">Wiring Telemetry, MCP Servers &amp; Queries by Hand</text>
+  <text x="56" y="229" fill="#450A0A" font-size="12.5" font-weight="500">When an API slows, an agent fails, or an alert fires, teams lose time</text>
+  <text x="56" y="248" fill="#450A0A" font-size="12.5" font-weight="500">figuring out which telemetry source, MCP server, API, KQL query, or</text>
+  <text x="56" y="267" fill="#991B1B" font-size="12.5" font-weight="700">skill needs to be connected first before troubleshooting can start.</text>
+
+  <!-- Center Transition Pill -->
+  <line x1="700" y1="213" x2="714" y2="213" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrBlueObs)"/>
+  <rect x="716" y="185" width="168" height="56" rx="28" fill="#0F172A" stroke="#0078D4" stroke-width="2"/>
+  <text x="800" y="210" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">AzObs Skills</text>
+  <text x="800" y="227" text-anchor="middle" fill="#7DD3FC" font-size="11.2" font-weight="700">In Copilot Chat</text>
+  <line x1="884" y1="213" x2="896" y2="213" stroke="#059669" stroke-width="2.4" marker-end="url(#arrGreenObs)"/>
+
+  <!-- Right Card: After -->
+  <rect x="900" y="140" width="664" height="146" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="900" y="140" width="664" height="6" rx="3" fill="#059669"/>
+  <rect x="920" y="156" width="290" height="24" rx="6" fill="#059669"/>
+  <text x="1065" y="172.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" letter-spacing="0.6">AFTER  ·  IN-FLOW CODING AGENT</text>
+  <text x="920" y="204" fill="#064E3B" font-size="15.5" font-weight="800">Zero-Assembly Diagnosis Right Inside VS Code</text>
+  <text x="920" y="229" fill="#065F46" font-size="12.5" font-weight="500">Unifies specialist skills, troubleshooting instructions, and connection</text>
+  <text x="920" y="248" fill="#065F46" font-size="12.5" font-weight="500">workflows inside GitHub Copilot — turning plain-language prompts into</text>
+  <text x="920" y="267" fill="#047857" font-size="12.5" font-weight="700">actionable Azure Monitor &amp; Foundry steps with full RBAC control.</text>
+
+  <!-- Band 2: 4-Stage Closed-Loop Workflow -->
+  <rect x="36" y="304" width="1528" height="310" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="317" width="490" height="25" rx="6" fill="#0F172A"/>
+  <text x="301" y="334" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="0.8">CLOSED-LOOP TROUBLESHOOTING  ·  HOW IT HELPS</text>
+  <text x="1544" y="334" text-anchor="end" fill="#475569" font-size="12" font-weight="700">No need to pick a skill, wire an MCP server, or hand-write KQL first</text>
+
+  <!-- Stage 1: Detect -->
+  <rect x="56" y="354" width="348" height="196" rx="12" fill="#FFFFFF" stroke="#0078D4" stroke-width="1.8"/>
+  <rect x="56" y="354" width="348" height="6" rx="3" fill="#0078D4"/>
+  <circle cx="84" cy="386" r="14" fill="#0078D4"/>
+  <text x="84" y="391" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">1</text>
+  <text x="110" y="391" fill="#0078D4" font-size="12" font-weight="800" letter-spacing="0.5">STAGE 1  ·  DETECT</text>
+  <text x="74" y="424" fill="#0F172A" font-size="16" font-weight="800">Evidence-Backed Health</text>
+  <text x="74" y="444" fill="#0F172A" font-size="16" font-weight="800">Findings</text>
+  <text x="74" y="472" fill="#475569" font-size="12.2" font-weight="500">• Discovers relevant Azure Monitor alerts</text>
+  <text x="74" y="494" fill="#475569" font-size="12.2" font-weight="500">• Inspects App Insights error spikes</text>
+  <text x="74" y="516" fill="#475569" font-size="12.2" font-weight="500">• Flags AKS pods &amp; Foundry agent drops</text>
+
+  <line x1="404" y1="452" x2="432" y2="452" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arrDarkObs)"/>
+
+  <!-- Stage 2: Investigate -->
+  <rect x="436" y="354" width="348" height="196" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+  <rect x="436" y="354" width="348" height="6" rx="3" fill="#4F46E5"/>
+  <circle cx="464" cy="386" r="14" fill="#4F46E5"/>
+  <text x="464" y="391" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">2</text>
+  <text x="490" y="391" fill="#4F46E5" font-size="12" font-weight="800" letter-spacing="0.5">STAGE 2  ·  INVESTIGATE</text>
+  <text x="454" y="424" fill="#0F172A" font-size="16" font-weight="800">Focused Diagnosis of</text>
+  <text x="454" y="444" fill="#0F172A" font-size="16" font-weight="800">the Affected Path</text>
+  <text x="454" y="472" fill="#475569" font-size="12.2" font-weight="500">• Correlates metrics, logs &amp; spans</text>
+  <text x="454" y="494" fill="#475569" font-size="12.2" font-weight="500">• Runs scoped Log Analytics KQL auto</text>
+  <text x="454" y="516" fill="#475569" font-size="12.2" font-weight="500">• Pinpoints failing dependency hop</text>
+
+  <line x1="784" y1="452" x2="812" y2="452" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arrDarkObs)"/>
+
+  <!-- Stage 3: Remediate -->
+  <rect x="816" y="354" width="348" height="196" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="816" y="354" width="348" height="6" rx="3" fill="#D97706"/>
+  <circle cx="844" cy="386" r="14" fill="#D97706"/>
+  <text x="844" y="391" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">3</text>
+  <text x="870" y="391" fill="#D97706" font-size="12" font-weight="800" letter-spacing="0.5">STAGE 3  ·  REMEDIATE</text>
+  <text x="834" y="424" fill="#0F172A" font-size="16" font-weight="800">Fix, Mitigation &amp;</text>
+  <text x="834" y="444" fill="#0F172A" font-size="16" font-weight="800">Prevention Options</text>
+  <text x="834" y="472" fill="#475569" font-size="12.2" font-weight="500">• Synthesizes root-cause code/config fix</text>
+  <text x="834" y="494" fill="#475569" font-size="12.2" font-weight="500">• Surfaces mitigation &amp; rollback steps</text>
+  <text x="834" y="516" fill="#475569" font-size="12.2" font-weight="500">• Keeps humans in control before apply</text>
+
+  <line x1="1164" y1="452" x2="1192" y2="452" stroke="#059669" stroke-width="2.4" marker-end="url(#arrGreenObs)"/>
+
+  <!-- Stage 4: Validate -->
+  <rect x="1196" y="354" width="348" height="196" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="1196" y="354" width="348" height="6" rx="3" fill="#059669"/>
+  <circle cx="1224" cy="386" r="14" fill="#059669"/>
+  <text x="1224" y="391" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">4</text>
+  <text x="1250" y="391" fill="#059669" font-size="12" font-weight="800" letter-spacing="0.5">STAGE 4  ·  VALIDATE</text>
+  <text x="1214" y="424" fill="#064E3B" font-size="16" font-weight="800">Recovery Checks &amp;</text>
+  <text x="1214" y="444" fill="#064E3B" font-size="16" font-weight="800">Monitoring Guidance</text>
+  <text x="1214" y="472" fill="#065F46" font-size="12.2" font-weight="600">• Re-checks latency &amp; error baselines</text>
+  <text x="1214" y="494" fill="#065F46" font-size="12.2" font-weight="600">• Verifies post-fix service recovery</text>
+  <text x="1214" y="516" fill="#065F46" font-size="12.2" font-weight="600">• Hardens durable alert &amp; SLO rules</text>
+
+  <!-- Band 2 Bottom Bar -->
+  <rect x="56" y="564" width="1488" height="36" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="800" y="586.5" text-anchor="middle" fill="#1E3A8A" font-size="12.8" font-weight="800">✓ Closed-Loop Recovery:  Evidence-backed findings  →  Focused path trace  →  Controlled remediation  →  Post-recovery validation</text>
+
+  <!-- Band 3: 3 Cards (Target Workloads, Foundation, 5-Step Quick Start) -->
+  <!-- Card 1 -->
+  <rect x="36" y="632" width="492" height="288" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="56" y="647" width="246" height="24" rx="6" fill="#0078D4"/>
+  <text x="179" y="663.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">TARGET AZURE WORKLOADS</text>
+  <text x="56" y="706" fill="#0F172A" font-size="14" font-weight="800">• Azure Apps &amp; Web APIs</text>
+  <text x="70" y="726" fill="#475569" font-size="12.2" font-weight="500">Pinpoints HTTP 5xx bursts, cold starts &amp; tail latency</text>
+  <text x="56" y="758" fill="#0F172A" font-size="14" font-weight="800">• Azure Kubernetes Service (AKS)</text>
+  <text x="70" y="778" fill="#475569" font-size="12.2" font-weight="500">Triages pod restarts, OOMKills, CNI &amp; node pressure</text>
+  <text x="56" y="810" fill="#0F172A" font-size="14" font-weight="800">• Microsoft Foundry Agents</text>
+  <text x="70" y="830" fill="#475569" font-size="12.2" font-weight="500">Diagnoses failing tool calls, eval drops &amp; latency</text>
+  <text x="56" y="862" fill="#0F172A" font-size="14" font-weight="800">• Live Production Alerts</text>
+  <text x="70" y="882" fill="#475569" font-size="12.2" font-weight="500">Turns fired alerts directly into root-cause next steps</text>
+
+  <!-- Card 2 -->
+  <rect x="554" y="632" width="492" height="288" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="574" y="647" width="286" height="24" rx="6" fill="#4F46E5"/>
+  <text x="717" y="663.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">PLATFORM &amp; PROTOCOL FOUNDATION</text>
+  <text x="574" y="706" fill="#0F172A" font-size="14" font-weight="800">• Azure Monitor &amp; Log Analytics</text>
+  <text x="588" y="726" fill="#475569" font-size="12.2" font-weight="500">Unified metrics, workspace logs &amp; alert correlation</text>
+  <text x="574" y="758" fill="#0F172A" font-size="14" font-weight="800">• App Insights &amp; Container Insights</text>
+  <text x="588" y="778" fill="#475569" font-size="12.2" font-weight="500">Distributed OTel spans, dependency maps &amp; pod stats</text>
+  <text x="574" y="810" fill="#0F172A" font-size="14" font-weight="800">• Azure MCP Server &amp; Agent Skills</text>
+  <text x="588" y="830" fill="#475569" font-size="12.2" font-weight="500">Auto-discovers capabilities via GitHub-Copilot-for-Azure</text>
+  <text x="574" y="862" fill="#0F172A" font-size="14" font-weight="800">• Entra ID &amp; Azure RBAC Governance</text>
+  <text x="588" y="882" fill="#475569" font-size="12.2" font-weight="500">All read/remediate calls honor least-privilege RBAC</text>
+
+  <!-- Card 3 -->
+  <rect x="1072" y="632" width="492" height="288" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="1092" y="647" width="290" height="24" rx="6" fill="#059669"/>
+  <text x="1237" y="663.5" text-anchor="middle" fill="#FFFFFF" font-size="10.8" font-weight="800">GETTING STARTED IN VS CODE (5 STEPS)</text>
+  <text x="1092" y="704" fill="#064E3B" font-size="13.2" font-weight="800">1. Install plugin via Azure Skills README</text>
+  <text x="1092" y="742" fill="#064E3B" font-size="13.2" font-weight="800">2. Open your application workspace in VS Code</text>
+  <text x="1092" y="780" fill="#064E3B" font-size="13.2" font-weight="800">3. Start a fresh GitHub Copilot chat session</text>
+  <text x="1092" y="818" fill="#064E3B" font-size="13.2" font-weight="800">4. Point to an Azure App, API, AKS or Foundry Agent</text>
+  <text x="1092" y="856" fill="#047857" font-size="13.2" font-weight="800">5. Ask your question in plain language</text>
+  <rect x="1092" y="876" width="452" height="28" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="1318" y="894" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="700">Zero manual skill selection, MCP wiring, or KQL needed</text>
+
+  <!-- Band 4: Key Takeaway Strip -->
+  <rect x="36" y="936" width="1528" height="90" rx="14" fill="#0F172A"/>
+  <rect x="36" y="936" width="9" height="90" rx="4.5" fill="#0078D4"/>
+  <rect x="64" y="964" width="246" height="34" rx="8" fill="#0078D4"/>
+  <text x="187" y="985.5" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.7">AI FOR OBSERVABILITY IN THE IDE</text>
+  <text x="330" y="974" fill="#FFFFFF" font-size="15.8" font-weight="800">Removes the telemetry, MCP, and query assembly step so teams move faster — with full human control.</text>
+  <text x="330" y="1001" fill="#7DD3FC" font-size="14" font-weight="600">Announced at Microsoft Ignite 2026  ·  Azure Skills Marketplace  ·  Built on Azure Monitor with Microsoft Foundry Guidance</text>
+
+  <!-- Footer -->
+  <text x="38" y="1048" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/monitoring/  ·  Azure Observability Skills Plugin (GitHub Copilot for Azure · Azure Monitor · Microsoft Foundry)</text>
+  <text x="1562" y="1048" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">In-Flow IDE Troubleshooting Complementing 7-Pillar Cloud Native Observability</text>
+</svg>

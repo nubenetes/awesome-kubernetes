@@ -944,6 +944,36 @@ module "virtual_network" {
 [![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](/images/nubenetes_observability_7_pillars_datadog.svg)](https://docs.datadoghq.com/llm_observability/)
 
 </center>
+
+## Architectural Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot
+
+!!! info "Troubleshooting in the Flow of Coding Right Inside VS Code (Azure Monitor and Microsoft Foundry)"
+    When an API slows, an AI agent fails, or a production alert fires, engineers typically waste precious minutes deciding which telemetry source, **[MCP server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, API, KQL query, or skill to wire up first. Announced at Ignite 2026 ([**Azure Observability Skills Plugin Announcement**](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)) and published on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)**, the **Azure Observability Skills Plugin** removes that assembly step inside **[GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview)** by unifying troubleshooting instructions, specialist guidance, and connection workflows built on **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** guidance.
+
+### Four-Stage Closed-Loop Recovery (`Detect → Investigate → Remediate → Validate`)
+
+| Stage | In-Flow Copilot Capability | Underlying Azure Monitor and Foundry Signals | Open / Multi-Cloud Counterparts |
+| :--- | :--- | :--- | :--- |
+| **1. Detect** | Surfaces **evidence-backed health findings** directly in chat from plain-language prompts | **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** alerts · **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** anomalies · **[Container Insights (AKS)](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** | [Grafana Assistant](https://grafana.com/docs/grafana-cloud/) / [Datadog Bits AI](https://docs.datadoghq.com/bits_ai/) |
+| **2. Investigate** | Performs **focused diagnosis of the affected path** without manual skill or KQL assembly | **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)** KQL · distributed traces · **[Foundry Agents](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** tool spans | [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) + [Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/) |
+| **3. Remediate** | Proposes **fix, mitigation, and prevention options** respecting Entra ID and RBAC control | **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** · **[Agent Skills (`SKILL.md`)](https://agentskills.io/)** · **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** / App config patches | Human-reviewed GitOps / IaC pull requests |
+| **4. Validate** | Executes **recovery checks and durable monitoring guidance** against baseline SLOs | Post-fix error/latency checks &amp; alert hardening in Azure Monitor | Post-deploy synthetic &amp; SLO burn checks |
+
+### Getting Started in VS Code (5 Steps)
+
+1. **Install via the Marketplace README**: Follow the setup instructions in **[`microsoft/GitHub-Copilot-for-Azure`](https://github.com/microsoft/GitHub-Copilot-for-Azure)** (`Azure Skills Marketplace`).
+2. **Open Your Application Workspace**: Open your service, API, AKS, or agent repository in **[VS Code](https://code.visualstudio.com/docs/copilot/overview)**.
+3. **Start a Fresh Copilot Chat**: Launch a clean **[GitHub Copilot](https://code.visualstudio.com/docs/copilot/overview)** agent session with the plugin enabled.
+4. **Point to Your Target Workload**: Reference an existing **Azure App / Web API**, **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** cluster, or **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** agent.
+5. **Ask in Plain Language**: Describe the symptom directly — no need to manually pick a specialist skill, wire an MCP server, or write KQL queries upfront.
+
+<center markdown="1">
+
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes showing Before vs After Assembly Shift, Detect-Investigate-Remediate-Validate Loop, Azure Monitor and Microsoft Foundry Foundation, and 5-Step Quick Start](/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg)](https://github.com/microsoft/GitHub-Copilot-for-Azure)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Azure Observability Skills Plugin (Ignite 2026 Blog)](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)** · **[GitHub Copilot for Azure Marketplace](https://github.com/microsoft/GitHub-Copilot-for-Azure)** · **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** · **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** · [Microsoft Azure](azure.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Grafana 13.3.2 OSS](grafana.md).*
 """,
     "ai-engineering.md": """## Architectural Blueprint: AI Engineer vs. ML Engineer — Model Layer vs. Product Layer
 

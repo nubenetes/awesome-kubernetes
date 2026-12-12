@@ -84,6 +84,14 @@
 
 </center>
 
+<center markdown="1">
+
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg)](https://github.com/microsoft/GitHub-Copilot-for-Azure)
+
+</center>
+
+> **Architectural Blueprint — Azure Observability Skills Plugin in VS Code &amp; GitHub Copilot**: Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), this plugin brings in-flow troubleshooting directly into **[GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview)** on top of **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)**, **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)**, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** guidance — removing manual skill/MCP/KQL assembly across a closed **`Detect → Investigate → Remediate → Validate`** recovery loop under full RBAC control.
+
   - [Monitoring Distributed Systems - Google SRE Book](https://sre.google/sre-book/monitoring-distributed-systems) 🌟 - This chapter from the Google SRE book provides fundamental principles and best practices for building robust monitoring and alerting systems within distributed environments. It outlines guidelines on what constitutes an actionable alert that should interrupt a human and strategies for handling less critical issues.
   - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor) - *(Related to azure topic)*
 
