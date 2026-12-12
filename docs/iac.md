@@ -10,6 +10,15 @@
 7. [Tweets](#tweets)
 
 ## Introduction
+
+<center markdown="1">
+
+[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes](images/nubenetes_imperative_vs_declarative_iac_automation.svg)](https://developer.hashicorp.com/terraform/language/state)
+
+</center>
+
+> **Architectural Blueprint — Imperative vs. Declarative Cloud Infrastructure Automation**: Imperative tools (**[Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)**, **[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)**, **[gcloud](https://cloud.google.com/sdk/gcloud)**, Bash) tell the cloud *how* to run sequential steps (`Create VM → Install Software → Configure Network`), which excels for one-off operational fixes and debugging. Declarative IaC (**[Terraform](https://developer.hashicorp.com/terraform/language/state)**, **[OpenTofu](https://opentofu.org/docs/)**, **[CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)**, **[Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)**) defines *what* the target state should look like, comparing configuration against managed state so **[`terraform plan`](https://developer.hashicorp.com/terraform/cli/commands/plan)** previews diffs and **[`terraform apply`](https://developer.hashicorp.com/terraform/cli/commands/apply)** reconciles changes after peer approval — keeping in mind that consistent multi-cloud workflows do not make cloud resources identical across providers.
+
   - [Platform Engineering Guide - 5 Key Use Cases of Internal Developer Platforms](https://www.techworld-with-nana.com/post/platform-engineering-guide) - *(Related to devops topic)*
 
 - [stackoverflow.blog: Infrastructure as code: Create and configure infrastructure elements in seconds](https://stackoverflow.blog/2021/03/08/infrastructure-as-code-create-and-configure-infrastructure-elements-in-seconds) IaC allows developers to supply IT environments with multiple lines of code and can be deployed in a matter of minutes (in contrast to manual infrastructure, which can take hours if not days to be deployed).
