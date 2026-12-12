@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrOcp420" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 124 L 16 124 Z" fill="url(#hdrOcp420)"/>
+  <text x="42" y="44" fill="#A5B4FC" font-size="12" font-weight="800" letter-spacing="1.8">NUBENETES ENTERPRISE KUBERNETES &amp; OPENSHIFT DATA PLANE BLUEPRINT (PART 1 OF 3)</text>
+  <text x="42" y="80" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.4">Red Hat OpenShift 4.20 Data Plane Evolution</text>
+  <text x="42" y="106" fill="#E0E7FF" font-size="13.2" font-weight="500">From Legacy HAProxy Routes &amp; Envoy Sidecars to OVN-Kubernetes CNI, Gateway API v1 and Sidecarless Istio Ambient Mesh (OSSM 3.x)</text>
+
+  <rect x="1220" y="37" width="336" height="46" rx="23" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1388" y="65" text-anchor="middle" fill="#E0E7FF" font-size="11.8" font-weight="800" letter-spacing="0.9">CONVERGED ZERO-SIDECAR DATA PLANE</text>
+
+  <!-- BAND 1: LEGACY VS MODERN OPENSHIFT 4.20 STACK -->
+  <!-- Left Card: Legacy Stack -->
+  <rect x="36" y="140" width="708" height="308" rx="14" fill="#FFF7F7" stroke="#FECACA" stroke-width="1.6"/>
+  <path d="M 36 154 Q 36 140 50 140 L 730 140 Q 744 140 744 154 L 744 178 L 36 178 Z" fill="#B91C1C"/>
+  <text x="56" y="164" fill="#FFFFFF" font-size="13.2" font-weight="800">LEGACY STACK  —  OpenShift Route (HAProxy) + Sidecar Mesh (OSSM 2.x)</text>
+
+  <rect x="54" y="192" width="672" height="54" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="72" y="214" fill="#991B1B" font-size="13.2" font-weight="800">1. Heavy Per-Pod "Sidecar Tax" (OSSM 2.x Envoy Injection)</text>
+  <text x="72" y="234" fill="#475569" font-size="11.8" font-weight="500">Injects Envoy containers into every pod (~50–250 MB RAM &amp; ~0.1–0.2 vCPU/pod), draining fleet compute.</text>
+
+  <rect x="54" y="254" width="672" height="54" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="72" y="276" fill="#991B1B" font-size="13.2" font-weight="800">2. Operational Fragility &amp; Broken Workloads</text>
+  <text x="72" y="296" fill="#475569" font-size="11.8" font-weight="500">Proxy CVE patches force cluster-wide pod restarts; batch Jobs hang open &amp; initContainers hit race conditions.</text>
+
+  <rect x="54" y="316" width="672" height="54" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="72" y="338" fill="#991B1B" font-size="13.2" font-weight="800">3. Legacy OpenShift Route Bottlenecks</text>
+  <text x="72" y="358" fill="#475569" font-size="11.8" font-weight="500">HAProxy reload p99 jitter, *.apps wildcard trap, multi-IngressController AWS NLB sprawl &amp; banned snippets.</text>
+
+  <rect x="54" y="378" width="672" height="54" rx="8" fill="#FEF2F2" stroke="#F87171" stroke-width="1.2"/>
+  <text x="72" y="400" fill="#7F1D1D" font-size="13.2" font-weight="800">4. Perimeter-Only Governance &amp; Proprietary APIs</text>
+  <text x="72" y="420" fill="#475569" font-size="11.8" font-weight="500">No native East-West L7 policies, HTTP/3 QUIC, or tri-persona RBAC; route.openshift.io/v1 locks manifests.</text>
+
+  <!-- Center Evolution Connector -->
+  <line x1="744" y1="294" x2="848" y2="294" stroke="#0F766E" stroke-width="3" marker-end="url(#arrTeal)"/>
+  <rect x="752" y="270" width="90" height="24" rx="12" fill="#0F172A"/>
+  <text x="797" y="286" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">EVOLVES TO</text>
+
+  <!-- Right Card: Modern OpenShift 4.20 Converged Stack -->
+  <rect x="854" y="140" width="710" height="308" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.6"/>
+  <path d="M 854 154 Q 854 140 868 140 L 1550 140 Q 1564 140 1564 154 L 1564 178 L 854 178 Z" fill="#0F766E"/>
+  <text x="874" y="164" fill="#FFFFFF" font-size="13.2" font-weight="800">OPENSHIFT 4.20 CONVERGED STACK  —  3 Complementary Networking Planes</text>
+
+  <rect x="872" y="192" width="674" height="74" rx="9" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.4"/>
+  <rect x="886" y="206" width="164" height="22" rx="5" fill="#0F766E"/>
+  <text x="968" y="221" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">1. OVN-KUBERNETES CNI</text>
+  <text x="1062" y="222" fill="#0F172A" font-size="13.2" font-weight="800">Native BGP, User-Defined Networks &amp; OPI DPU Offload</text>
+  <text x="886" y="248" fill="#475569" font-size="11.8" font-weight="500">Geneve L3/L4 overlay with native BGP pod/UDN route announcements, EgressIP/EgressFirewall &amp; hardware acceleration.</text>
+
+  <rect x="872" y="276" width="674" height="74" rx="9" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="886" y="290" width="164" height="22" rx="5" fill="#4F46E5"/>
+  <text x="968" y="305" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">2. GATEWAY API v1 (GA)</text>
+  <text x="1062" y="306" fill="#0F172A" font-size="13.2" font-weight="800">Tri-Persona RBAC &amp; Multi-Protocol L4/L7 Routing</text>
+  <text x="886" y="332" fill="#475569" font-size="11.8" font-weight="500">GatewayClass → Gateway → HTTPRoute / GRPCRoute (vLLM) / TLSRoute (KubeVirt VMs) + Kuadrant Policy Attachment.</text>
+
+  <rect x="872" y="360" width="674" height="74" rx="9" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.4"/>
+  <rect x="886" y="374" width="164" height="22" rx="5" fill="#047857"/>
+  <text x="968" y="389" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">3. ISTIO AMBIENT (OSSM 3)</text>
+  <text x="1062" y="390" fill="#0F172A" font-size="13.2" font-weight="800">Zero-Sidecar Rust ztunnel L4 + On-Demand L7 Waypoints</text>
+  <text x="886" y="416" fill="#475569" font-size="11.8" font-weight="500">~15 MB/node shared Rust DaemonSet handles SPIFFE mTLS over HBONE (:15008); slashes mesh RAM by &gt;90%.</text>
+
+  <!-- BAND 2: END-TO-END CONVERGED PACKET PATH -->
+  <rect x="36" y="466" width="1528" height="300" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 36 480 Q 36 466 50 466 L 1550 466 Q 1564 466 1564 480 L 1564 504 L 36 504 Z" fill="#1E293B"/>
+  <text x="56" y="490" fill="#FFFFFF" font-size="13.2" font-weight="800">END-TO-END CONVERGED PACKET PATH  —  Non-Disruptive Enrollment (oc label ns ... istio.io/dataplane-mode=ambient)</text>
+  <text x="1544" y="490" text-anchor="end" fill="#93C5FD" font-size="11.5" font-weight="700">Zero YAML Pod Mutation · Zero Restarts</text>
+
+  <!-- 6 Horizontal Flow Nodes (y=522..656, h=134) -->
+  <rect x="54" y="522" width="196" height="134" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="68" y="534" width="168" height="20" rx="4" fill="#334155"/>
+  <text x="152" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">EXTERNAL CONSUMER</text>
+  <text x="152" y="576" text-anchor="middle" fill="#0F172A" font-size="14" font-weight="800">Client Traffic</text>
+  <text x="68" y="600" fill="#475569" font-size="11.4" font-weight="600">• HTTPS (:443)</text>
+  <text x="68" y="619" fill="#475569" font-size="11.4" font-weight="600">• gRPC AI Streams</text>
+  <text x="68" y="638" fill="#475569" font-size="11.4" font-weight="600">• SNI TLS Passthrough</text>
+
+  <line x1="250" y1="589" x2="274" y2="589" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrIndigo)"/>
+
+  <rect x="278" y="522" width="224" height="134" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+  <rect x="292" y="534" width="196" height="20" rx="4" fill="#4F46E5"/>
+  <text x="390" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">GATEWAY API INGRESS</text>
+  <text x="390" y="576" text-anchor="middle" fill="#312E81" font-size="13.8" font-weight="800">Envoy + Kuadrant</text>
+  <text x="292" y="600" fill="#3730A3" font-size="11.4" font-weight="600">• cert-manager TLS 1.3</text>
+  <text x="292" y="619" fill="#3730A3" font-size="11.4" font-weight="600">• Authorino OIDC / OPA</text>
+  <text x="292" y="638" fill="#3730A3" font-size="11.4" font-weight="600">• Limitador Rate Limits</text>
+
+  <line x1="502" y1="589" x2="526" y2="589" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <rect x="530" y="522" width="232" height="134" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="544" y="534" width="204" height="20" rx="4" fill="#059669"/>
+  <text x="646" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">NODE 1 ZTUNNEL (L4)</text>
+  <text x="646" y="576" text-anchor="middle" fill="#064E3B" font-size="13.8" font-weight="800">Rust DaemonSet</text>
+  <text x="544" y="600" fill="#065F46" font-size="11.4" font-weight="600">• HBONE Tunnel (:15008)</text>
+  <text x="544" y="619" fill="#065F46" font-size="11.4" font-weight="600">• SPIFFE X.509 mTLS</text>
+  <text x="544" y="638" fill="#065F46" font-size="11.4" font-weight="600">• L4 AuthorizationPolicy</text>
+
+  <line x1="762" y1="589" x2="786" y2="589" stroke="#334155" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <rect x="790" y="522" width="208" height="134" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="804" y="534" width="180" height="20" rx="4" fill="#0F172A"/>
+  <text x="894" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">APP POD A (SIDECARLESS)</text>
+  <text x="894" y="576" text-anchor="middle" fill="#0F172A" font-size="13.8" font-weight="800">Unmodified App</text>
+  <text x="804" y="600" fill="#475569" font-size="11.4" font-weight="600">• restricted-v2 SCC</text>
+  <text x="804" y="619" fill="#475569" font-size="11.4" font-weight="600">• 0 MB proxy container</text>
+  <text x="804" y="638" fill="#475569" font-size="11.4" font-weight="600">• Local veth via Istio CNI</text>
+
+  <line x1="998" y1="589" x2="1022" y2="589" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrIndigo)"/>
+
+  <rect x="1026" y="522" width="246" height="134" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <rect x="1040" y="534" width="218" height="20" rx="4" fill="#6D28D9"/>
+  <text x="1149" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">WAYPOINT PROXY (OPTIONAL L7)</text>
+  <text x="1149" y="576" text-anchor="middle" fill="#4C1D95" font-size="13.8" font-weight="800">Envoy L7 Deployment</text>
+  <text x="1040" y="600" fill="#5B21B6" font-size="11.4" font-weight="600">• istio-waypoint GatewayClass</text>
+  <text x="1040" y="619" fill="#5B21B6" font-size="11.4" font-weight="600">• 90/10 Canary &amp; JWT Auth</text>
+  <text x="1040" y="638" fill="#5B21B6" font-size="11.4" font-weight="600">• OpenTelemetry Trace Spans</text>
+
+  <line x1="1272" y1="589" x2="1296" y2="589" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <rect x="1300" y="522" width="246" height="134" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="1314" y="534" width="218" height="20" rx="4" fill="#059669"/>
+  <text x="1423" y="548" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">NODE 2 ZTUNNEL + TARGETS</text>
+  <text x="1423" y="576" text-anchor="middle" fill="#064E3B" font-size="13.8" font-weight="800">Pod / VM / AI Pod</text>
+  <text x="1314" y="600" fill="#065F46" font-size="11.4" font-weight="600">• Microservices (Pod B)</text>
+  <text x="1314" y="619" fill="#065F46" font-size="11.4" font-weight="600">• KubeVirt VMs (Agentless)</text>
+  <text x="1314" y="638" fill="#065F46" font-size="11.4" font-weight="600">• vLLM gRPC (Zero Buffering)</text>
+
+  <!-- Underlay Fabric Bar -->
+  <rect x="54" y="678" width="1492" height="68" rx="10" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="800" y="704" text-anchor="middle" fill="#312E81" font-size="13.5" font-weight="800">UNDERLAY FABRIC: OVN-KUBERNETES CNI  (Geneve Overlay UDP 6081 · Cluster MTU Sizing)</text>
+  <text x="800" y="728" text-anchor="middle" fill="#3730A3" font-size="12.2" font-weight="600">Native BGP Pod &amp; User-Defined Network (UDN) Routes   ·   Deterministic EgressIP &amp; EgressFirewall   ·   Multivendor OPI DPU / IPU Offload</text>
+
+  <!-- BAND 3: 4-SCENARIO ARCHITECTURE DECISION STRIP -->
+  <rect x="36" y="786" width="364" height="268" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <path d="M 36 798 Q 36 786 48 786 L 388 786 Q 400 786 400 798 L 400 822 L 36 822 Z" fill="#047857"/>
+  <text x="218" y="809" text-anchor="middle" fill="#FFFFFF" font-size="11.8" font-weight="800">ADOPT ISTIO AMBIENT (OSSM 3.x)</text>
+  <text x="54" y="846" fill="#064E3B" font-size="12.5" font-weight="800">Best-Fit Production Workloads:</text>
+  <text x="54" y="870" fill="#065F46" font-size="11.8" font-weight="600">• Brownfield fleets (0 pod restarts)</text>
+  <text x="54" y="892" fill="#065F46" font-size="11.8" font-weight="600">• Batch Jobs, CronJobs &amp; Stateful DBs</text>
+  <text x="54" y="914" fill="#065F46" font-size="11.8" font-weight="600">• KubeVirt VMs &amp; vLLM streaming gRPC</text>
+  <text x="54" y="936" fill="#065F46" font-size="11.8" font-weight="600">• PCI-DSS / HIPAA mTLS (&gt;90% RAM cut)</text>
+  <text x="54" y="958" fill="#065F46" font-size="11.8" font-weight="600">• Single Node OpenShift (SNO) &amp; Edge</text>
+  <rect x="54" y="998" width="328" height="38" rx="7" fill="#D1FAE5"/>
+  <text x="218" y="1021" text-anchor="middle" fill="#065F46" font-size="11.2" font-weight="800">Node ztunnel (~15MB) + L7 Waypoints Only Needed</text>
+
+  <rect x="424" y="786" width="364" height="268" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.6"/>
+  <path d="M 424 798 Q 424 786 436 786 L 776 786 Q 788 786 788 798 L 788 822 L 424 822 Z" fill="#4338CA"/>
+  <text x="606" y="809" text-anchor="middle" fill="#FFFFFF" font-size="11.8" font-weight="800">STANDALONE GATEWAY API v1</text>
+  <text x="442" y="846" fill="#312E81" font-size="12.5" font-weight="800">Edge Ingress Without Mesh Tax:</text>
+  <text x="442" y="870" fill="#3730A3" font-size="11.8" font-weight="600">• Pure North-South API &amp; web ingress</text>
+  <text x="442" y="892" fill="#3730A3" font-size="11.8" font-weight="600">• Weighted 90/10 Canary + headers</text>
+  <text x="442" y="914" fill="#3730A3" font-size="11.8" font-weight="600">• Kuadrant Authorino + Limitador limits</text>
+  <text x="442" y="936" fill="#3730A3" font-size="11.8" font-weight="600">• Multi-cloud ROSA / EKS / GKE parity</text>
+  <text x="442" y="958" fill="#3730A3" font-size="11.8" font-weight="600">• Replaces Route snippet workarounds</text>
+  <rect x="442" y="998" width="328" height="38" rx="7" fill="#E0E7FF"/>
+  <text x="606" y="1021" text-anchor="middle" fill="#312E81" font-size="11.2" font-weight="800">Avoid Full Mesh When East-West mTLS Not Needed</text>
+
+  <rect x="812" y="786" width="364" height="268" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6"/>
+  <path d="M 812 798 Q 812 786 824 786 L 1164 786 Q 1176 786 1176 798 L 1176 822 L 812 822 Z" fill="#B45309"/>
+  <text x="994" y="809" text-anchor="middle" fill="#FFFFFF" font-size="11.8" font-weight="800">RETAIN LEGACY SIDECAR MESH</text>
+  <text x="830" y="846" fill="#78350F" font-size="12.5" font-weight="800">Strict Per-Pod Isolation Cases:</text>
+  <text x="830" y="870" fill="#92400E" font-size="11.8" font-weight="600">• Hostile untrusted tenants on same node</text>
+  <text x="830" y="892" fill="#92400E" font-size="11.8" font-weight="600">• Requires isolated per-pod FIPS keys</text>
+  <text x="830" y="914" fill="#92400E" font-size="11.8" font-weight="600">• Shared node ztunnel trust unaccepted</text>
+  <text x="830" y="936" fill="#92400E" font-size="11.8" font-weight="600">• Custom in-pod EnvoyFilter / Wasm</text>
+  <text x="830" y="958" fill="#92400E" font-size="11.8" font-weight="600">• Legacy Lua localhost memory hooks</text>
+  <rect x="830" y="998" width="328" height="38" rx="7" fill="#FEF3C7"/>
+  <text x="994" y="1021" text-anchor="middle" fill="#78350F" font-size="11.2" font-weight="800">Dedicated Per-Pod Proxy Boundary Remains Valid</text>
+
+  <rect x="1200" y="786" width="364" height="268" rx="12" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.6"/>
+  <path d="M 1200 798 Q 1200 786 1212 786 L 1552 786 Q 1564 786 1564 798 L 1564 822 L 1200 822 Z" fill="#BE123C"/>
+  <text x="1382" y="809" text-anchor="middle" fill="#FFFFFF" font-size="11.8" font-weight="800">SECONDARY CNI NIC GUARDRAIL</text>
+  <text x="1218" y="846" fill="#881337" font-size="12.5" font-weight="800">Multus / SR-IOV / DPDK Exception:</text>
+  <text x="1218" y="870" fill="#9F1239" font-size="11.8" font-weight="600">• Istio CNI protects default eth0 only</text>
+  <text x="1218" y="892" fill="#9F1239" font-size="11.8" font-weight="600">• Secondary NICs bypass ztunnel unencrypted</text>
+  <text x="1218" y="914" fill="#9F1239" font-size="11.8" font-weight="600">• Enforce OVN NetworkPolicy / EgressFW</text>
+  <text x="1218" y="936" fill="#9F1239" font-size="11.8" font-weight="600">• Apply native TLS inside telco apps</text>
+  <text x="1218" y="958" fill="#9F1239" font-size="11.8" font-weight="600">• Verify interfaces before mesh labeling</text>
+  <rect x="1218" y="998" width="328" height="38" rx="7" fill="#FFE4E6"/>
+  <text x="1382" y="1021" text-anchor="middle" fill="#881337" font-size="11.2" font-weight="800">Avoid Ambient Expecting Secondary NIC Coverage</text>
+
+  <!-- Footer -->
+  <text x="38" y="1084" fill="#64748B" font-size="11.8" font-weight="600">nubenetes.com/openshift/  ·  Red Hat OpenShift 4.20 Data Plane Evolution (OVN-Kubernetes + Gateway API + Istio Ambient)</text>
+  <text x="1562" y="1084" text-anchor="end" fill="#64748B" font-size="11.8" font-weight="600">Part 1 of 3 — Cloud Native Networking &amp; Data Plane Modernization Trilogy</text>
+</svg>

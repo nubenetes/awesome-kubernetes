@@ -1536,6 +1536,59 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </div>
 
+## Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API
+
+!!! info "Sidecarless Data Planes, Unified North-South/East-West FQDNs and Portable Gateway API Routing"
+    Enterprise Kubernetes networking is moving decisively beyond legacy `Route` / `Ingress` limitations and per-pod Envoy sidecars (`50–250 MB` RAM/pod). Explore all three architectural pillars across **[Red Hat OpenShift 4.20](https://www.redhat.com/en/technologies/cloud-computing/openshift)** (**[OVN-Kubernetes](https://ovn-kubernetes.io/)** + **[Gateway API v1](https://gateway-api.sigs.k8s.io/)** + **[Istio Ambient Mesh](https://istio.io/latest/docs/ambient/overview/)**), **Unified FQDN** (`Cilium eBPF` · `Istio Ambient` · `Traefik v3` · `Envoy Gateway` · `Linkerd` · `Kong/Kuma`), and **Traefik CRDs vs. Gateway API** with mesh-less East-West mTLS and feature-flag security across **[OpenShift](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh)**, **[Service Mesh](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown)**, and **[Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">OpenShift 4.20 · OVN-K8s · Istio Ambient · Unified FQDN · Cilium eBPF · Traefik v3 · Gateway API v1</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔴 Diagram 1: OpenShift 4.20 Data Plane ↗](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🌐 Diagram 2: Unified FQDN &amp; 6 Engines ↗](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [⚡ Diagram 3: Traefik v3 vs. Gateway API ↗](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🌐 Expand Cloud Native Networking Trilogy: OpenShift 4.20 Data Plane, Unified FQDN &amp; Gateway API (3 Companion Diagrams)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 1: Red Hat OpenShift 4.20 Data Plane Evolution" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 2: Unified FQDN and 6-Engine Showdown" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 3: Traefik Proxy v3 vs. Kubernetes Gateway API" }
+
+</div>
+
+1. **Part 1 — [OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) ([OVN-Kubernetes](https://ovn-kubernetes.io/), [Gateway API v1](https://gateway-api.sigs.k8s.io/), [Istio Ambient `OSSM 3.x`](https://www.redhat.com/en/technologies/cloud-computing/openshift/service-mesh))**
+    - Native BGP &amp; UDN announcements plus **[OPI DPU](https://opiproject.org/)** offload under OVN-K8s; per-node Rust **[`ztunnel`](https://istio.io/latest/docs/ambient/architecture/data-plane/)** (`~15 MB/node` HBONE) + on-demand **[Waypoints](https://istio.io/latest/docs/ambient/usage/waypoint/)** cut mesh RAM by `&gt;90%` while securing **[KubeVirt](https://kubevirt.io/user-guide/)** VMs and **[`vLLM`](https://docs.vllm.ai/en/latest/)** gRPC cleanly.
+2. **Part 2 — [Unified FQDN &amp; 6-Engine Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) ([Cilium](https://docs.cilium.io/en/stable/network/servicemesh/), [Ambient](https://istio.io/latest/docs/ambient/overview/), [Traefik v3](https://doc.traefik.io/traefik/providers/kubernetes-gateway/), [Envoy GW](https://gateway.envoyproxy.io/docs/), [Linkerd](https://linkerd.io/2-edge/overview/), [Kong/Kuma](https://kuma.io/docs/latest/))**
+    - Resolves the East-West `NXDOMAIN` L4/L7 trap via OpenShift **[DNS Operator `forwardPlugin`](https://docs.okd.io/latest/networking/networking_operators/dns-operator.html)**, Private Hosted Zone Split-Horizon DNS, or mesh DNS capture (`240.240.0.0/16` / `toFQDNs`), reclaiming `85–90%+` compute at 5k-pod scale.
+3. **Part 3 — [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) ([Traefik CRDs](https://doc.traefik.io/traefik/providers/kubernetes-crd/), [Gateway API v1](https://kubernetes.io/docs/concepts/services-networking/gateway/), Mesh-Less mTLS &amp; Feature Flags)**
+    - Bypasses HAProxy reloads via unprivileged **[`restricted-v2`](https://docs.okd.io/latest/authentication/managing-security-context-constraints.html)** Traefik v3 (`0 ms` atomic swaps, `TLSOption` East-West mTLS) while unifying multi-cloud ROSA/EKS/GKE routing and mutually exclusive security postures (`none` vs. `backend-tls` vs. `service-mesh`).
+
+👉 **Full Networking Blueprints:** [**OpenShift 4.20 Data Plane →**](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [**Unified FQDN &amp; 6-Engine Showdown →**](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [**Traefik v3 vs. Gateway API →**](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud)
+
+</details>
+
+  </div>
+</div>
+
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
 !!! info "Serverless, Managed Cloud, Hybrid Cloud-plus-K8s and Sovereign AI Stack"
