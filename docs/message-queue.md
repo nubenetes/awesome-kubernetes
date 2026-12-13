@@ -62,6 +62,14 @@
 
 <center markdown="1">
 
+[![Kafka Isn't Always the Right Answer — 6 Message Brokers by Delivery Pattern and Stateful Event-Pushing CSP Coroutines by Nubenetes](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)
+
+</center>
+
+> **6 Brokers by Delivery Pattern &amp; Modern Stateful CSP Push ([V2 Comparison Matrix](/message-queue/#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives))**: **Choose by delivery pattern, not popularity** — **[Kafka](https://kafka.apache.org/documentation/)** (`partitioned replay log`), **[RabbitMQ](https://www.rabbitmq.com/docs)** (`complex exchange routing`), **[Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)** (`zero-ops serverless decoupling`), **[Apache Pulsar](https://pulsar.apache.org/docs/)** (`split storage &amp; geo-replication`), **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** (`ultra-low latency`), and **[Redis Streams](https://redis.io/docs/latest/develop/data-types/streams/)** (`in-memory consumer groups`). For interactive sub-millisecond hot paths, **Distributed Stateful Event-Pushing Services** (**[WebSocket](https://www.rfc-editor.org/rfc/rfc6455)** / **[QUIC](https://www.rfc-editor.org/rfc/rfc9000)** / **[MQTT](https://mqtt.org/)**) share ultra-fast in-process **Hash Tables** across I/O-Event, CPU-Task, and Thread workers via linear **[CSP Coroutines](https://go.dev/doc/effective_go#concurrency)** — bypassing expensive remote HTTP queues and Actor-heavy external clusters unless durable multi-day log replay is needed.
+
+<center markdown="1">
+
 [![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](images/nubenetes_notification_system_at_scale.svg)](images/nubenetes_notification_system_at_scale.svg)
 
 </center>
