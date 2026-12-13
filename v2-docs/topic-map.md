@@ -100,7 +100,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row">
 <div class="topic-heatmap__dim">Hardened Infrastructure</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 435 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">435</span></a>
+<a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 436 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">436</span></a>
 <a class="topic-heatcell th-6" href="/devsecops/" title="DevSecOps — 365 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">365</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 209 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">209</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 191 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">191</span></a>
@@ -125,7 +125,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/aws-serverless/" title="AWS Serverless — 48 resources"><span class="topic-heatcell__name">AWS Serverless</span><span class="topic-heatcell__n">48</span></a>
 <a class="topic-heatcell th-4" href="/public-cloud-solutions/" title="Public Cloud Solutions — 37 resources"><span class="topic-heatcell__name">Public Cloud Solutions</span><span class="topic-heatcell__n">37</span></a>
 <a class="topic-heatcell th-4" href="/aws-storage/" title="AWS Storage — 26 resources"><span class="topic-heatcell__name">AWS Storage</span><span class="topic-heatcell__n">26</span></a>
-<a class="topic-heatcell th-3" href="/aws-iac/" title="AWS IaC — 21 resources"><span class="topic-heatcell__name">AWS IaC</span><span class="topic-heatcell__n">21</span></a>
+<a class="topic-heatcell th-3" href="/aws-iac/" title="AWS IaC — 22 resources"><span class="topic-heatcell__name">AWS IaC</span><span class="topic-heatcell__n">22</span></a>
 <a class="topic-heatcell th-3" href="/edge-computing/" title="Edge Computing — 19 resources"><span class="topic-heatcell__name">Edge Computing</span><span class="topic-heatcell__n">19</span></a>
 <a class="topic-heatcell th-3" href="/aws-backup/" title="AWS Backup — 17 resources"><span class="topic-heatcell__name">AWS Backup</span><span class="topic-heatcell__n">17</span></a>
 <a class="topic-heatcell th-3" href="/ibm_cloud/" title="IBM Cloud — 15 resources"><span class="topic-heatcell__name">IBM Cloud</span><span class="topic-heatcell__n">15</span></a>
@@ -376,7 +376,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Liquibase](./liquibase.md)** <span class="topic-count">11</span>
 - **[Pulumi](./pulumi.md)** <span class="topic-count">21</span>
 - **[Security as Code](./securityascode.md)** <span class="topic-count">63</span>
-- **[Terraform](./terraform.md)** <span class="topic-count">435</span>
+- **[Terraform](./terraform.md)** <span class="topic-count">436</span>
 
 </section>
 
@@ -386,7 +386,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)** <span class="topic-count">77</span>
 - **[AWS Backup](./aws-backup.md)** <span class="topic-count">17</span>
-- **[AWS IaC](./aws-iac.md)** <span class="topic-count">21</span>
+- **[AWS IaC](./aws-iac.md)** <span class="topic-count">22</span>
 - **[AWS Networking](./aws-networking.md)** <span class="topic-count">59</span>
 - **[AWS New Features](./aws-newfeatures.md)** <span class="topic-count">136</span>
 - **[AWS Security](./aws-security.md)** <span class="topic-count">89</span>

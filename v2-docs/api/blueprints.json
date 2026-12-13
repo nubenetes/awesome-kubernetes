@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 59,
+  "count": 60,
   "blueprints": [
     {
       "id": "bp-01",
@@ -1191,6 +1191,32 @@
     },
     {
       "id": "bp-43",
+      "title": "Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport",
+      "anchor": "terraform-and-opentofu-state-recovery-and-hcp-exit-terrafound-vs-terraformer-vs-aztfexport",
+      "home_url": "https://nubenetes.com/#terraform-and-opentofu-state-recovery-and-hcp-exit-terrafound-vs-terraformer-vs-aztfexport",
+      "track_number": 4,
+      "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
+      "is_flagship_open": false,
+      "badge": "indent-com/terrafound · Read-Only AWS Recovery · HCP → S3 Exit · random_password Rescue · SKILL.md · Terraformer & aztfexport",
+      "primary_svg": "/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg",
+      "svg_urls": [
+        "/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/terraform/#architectural-blueprint-terraform-and-opentofu-state-disaster-recovery-and-hcp-migration-terrafound-vs-terraformer-vs-aztfexport",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "AWS",
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "Platform & IaC"
+      ],
+      "summary": "indent-com/terrafound (Apache-2.0, PyPI) reconstructs lost .tfstate directly from existing .tf code, --from CI plan logs/old state files, 90+ config rules, and read-only AWS API lookups without running apply or editing HCL — even recovering state-only..."
+    },
+    {
+      "id": "bp-44",
       "title": "Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability",
       "anchor": "observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability",
       "home_url": "https://nubenetes.com/#observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability",
@@ -1216,7 +1242,7 @@
       "summary": "Modern Cloud Native monitoring spans 7 unified pillars via Grafana Alloy and OpenTelemetry: Metrics (Mimir), Logs (Loki), Traces (Tempo), Profiling (Pyroscope), RUM & Synthetics (Faro / k6), eBPF (Beyla), and AI Telemetry (OTel GenAI / OpenLIT). Pair..."
     },
     {
-      "id": "bp-44",
+      "id": "bp-45",
       "title": "Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI",
       "anchor": "observability-blueprint-7-pillars-with-datadog-gpu-monitoring-and-bits-ai",
       "home_url": "https://nubenetes.com/#observability-blueprint-7-pillars-with-datadog-gpu-monitoring-and-bits-ai",
@@ -1244,7 +1270,7 @@
       "summary": "Datadog unifies all 7 Cloud Native observability pillars via a single DaemonSet Agent and native OpenTelemetry OTLP pipeline: Metrics, Logs, APM Traces, Continuous Profiling, RUM & Synthetics, eBPF USM/NPM/CWS, and full-stack LLM Observability + GPU..."
     },
     {
-      "id": "bp-45",
+      "id": "bp-46",
       "title": "Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot",
       "anchor": "observability-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot",
       "home_url": "https://nubenetes.com/#observability-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot",
@@ -1270,7 +1296,7 @@
       "summary": "Available on the Azure Skills Marketplace (GitHub-Copilot-for-Azure) (Ignite 2026 Announcement), the Azure Observability Skills Plugin eliminates manual telemetry, Azure MCP Server, API, KQL query, and skill wiring inside VS Code Copilot — turning..."
     },
     {
-      "id": "bp-46",
+      "id": "bp-47",
       "title": "OpenTelemetry Collector Architecture and Telemetry FinOps: Agent vs. Gateway, eBPF and Tail Sampling",
       "anchor": "opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling",
       "home_url": "https://nubenetes.com/#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling",
@@ -1297,7 +1323,7 @@
       "summary": "Pair OpenTelemetry Collector (OTLP) SDKs and zero-code kernel eBPF (Grafana Beyla) with a decoupled two-tier deployment: lightweight node Agents (k8sattributes + loadbalancing hashed by traceID) feeding scalable Gateway pools performing Tail Sampling (100%..."
     },
     {
-      "id": "bp-47",
+      "id": "bp-48",
       "title": "AIOps Blueprint: Regulated Amazon EKS Troubleshooting with Amazon Bedrock AgentCore",
       "anchor": "aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore",
       "home_url": "https://nubenetes.com/#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore",
@@ -1324,7 +1350,7 @@
       "summary": "Built on Amazon Bedrock AgentCore (featured in the Invesco AWS FinServ case study), a Coordinator + 7 specialist multi-agent swarm backed by 44 custom read-only Python tools compresses multi-cluster Amazon EKS troubleshooting from ~30 minutes to <15s (p90)..."
     },
     {
-      "id": "bp-48",
+      "id": "bp-49",
       "title": "System Design Blueprint: 8 Architecture Patterns Traced Through One Order",
       "anchor": "system-design-blueprint-8-architecture-patterns-traced-through-one-order",
       "home_url": "https://nubenetes.com/#system-design-blueprint-8-architecture-patterns-traced-through-one-order",
@@ -1349,7 +1375,7 @@
       "summary": "Trace the exact same customer order (Order #7311) across eight foundational patterns—Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS + Event Sourcing, Hexagonal (Ports & Adapters), and Microkernel—plus the Scale Ladder showing when..."
     },
     {
-      "id": "bp-49",
+      "id": "bp-50",
       "title": "Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)",
       "anchor": "architecture-pattern-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous",
       "home_url": "https://nubenetes.com/#architecture-pattern-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous",
@@ -1374,7 +1400,7 @@
       "summary": "Not every service needs to know about every other service, and not every operation needs an immediate response. REST APIs (OpenAPI) shine for immediate request/response, straightforward contracts, and predictable execution when a caller needs an answer..."
     },
     {
-      "id": "bp-50",
+      "id": "bp-51",
       "title": "API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)",
       "anchor": "api-design-blueprint-rest-vs-restful-richardson-maturity-model-and-hateoas",
       "home_url": "https://nubenetes.com/#api-design-blueprint-rest-vs-restful-richardson-maturity-model-and-hateoas",
@@ -1400,7 +1426,7 @@
       "summary": "Coined by Roy Fielding (2000) as 6 architectural constraints (not a protocol), true RESTful compliance culminates at Richardson Maturity Model Level 3 by embedding HATEOAS links in responses so servers can evolve URLs without breaking clients. In practice,..."
     },
     {
-      "id": "bp-51",
+      "id": "bp-52",
       "title": "Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes",
       "anchor": "streaming-blueprint-modern-apache-kafka-4x-on-kubernetes",
       "home_url": "https://nubenetes.com/#streaming-blueprint-modern-apache-kafka-4x-on-kubernetes",
@@ -1426,7 +1452,7 @@
       "summary": "Modern Apache Kafka 4.x eliminates ZooKeeper via KRaft, offloads cold segments to S3/GCS/Blob with Tiered Storage, adds queue-style Share Groups (KIP-932), and runs declaratively on Kubernetes via Strimzi alongside Cruise Control, Debezium CDC, Apicurio..."
     },
     {
-      "id": "bp-52",
+      "id": "bp-53",
       "title": "Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives",
       "anchor": "architecture-comparison-apache-kafka-vs-modern-streaming-alternatives",
       "home_url": "https://nubenetes.com/#architecture-comparison-apache-kafka-vs-modern-streaming-alternatives",
@@ -1453,7 +1479,7 @@
       "summary": "Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for..."
     },
     {
-      "id": "bp-53",
+      "id": "bp-54",
       "title": "Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives",
       "anchor": "enterprise-integration-blueprint-modern-tibco-bwce-on-kubernetesopenshift-vs-kafka-and-alternatives",
       "home_url": "https://nubenetes.com/#enterprise-integration-blueprint-modern-tibco-bwce-on-kubernetesopenshift-vs-kafka-and-alternatives",
@@ -1486,7 +1512,7 @@
       "summary": "TIBCO BusinessWorks Container Edition (BWCE) and unified TIBCO BusinessWorks 6.12 LTS / 6.13 now integrate natively with Kubernetes and Red Hat OpenShift via slimmer bwce-docker OCI images, OpenTelemetry OTLP traces, TIBCO Platform Data Planes & MCP Hub,..."
     },
     {
-      "id": "bp-54",
+      "id": "bp-55",
       "title": "System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)",
       "anchor": "system-design-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery",
       "home_url": "https://nubenetes.com/#system-design-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery",
@@ -1514,7 +1540,7 @@
       "summary": "A production notification platform requires reliable event ingestion (User Actions, Business Events, Scheduled Jobs, CRM/ERP), Kafka / RabbitMQ / Azure Service Bus buffering, a Preferences Service (opt-in/out, frequency caps, categories), horizontally..."
     },
     {
-      "id": "bp-55",
+      "id": "bp-56",
       "title": "Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern",
       "anchor": "messaging-pattern-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern",
       "home_url": "https://nubenetes.com/#messaging-pattern-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern",
@@ -1539,7 +1565,7 @@
       "summary": "Even when Azure Service Bus Premium permits messages up to 100 MB (256 KB on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (DLQ) replay risk. Using the Claim-Check Pattern, producers..."
     },
     {
-      "id": "bp-56",
+      "id": "bp-57",
       "title": "Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events",
       "anchor": "streaming-blueprint-change-data-capture-cdc-database-logs-as-real-time-events",
       "home_url": "https://nubenetes.com/#streaming-blueprint-change-data-capture-cdc-database-logs-as-real-time-events",
@@ -1565,7 +1591,7 @@
       "summary": "Instead of nightly batch jobs, full table reloads, or repetitive database polling, Change Data Capture (CDC) reads INSERT, UPDATE, and DELETE changes directly from ordered transaction logs (PostgreSQL WAL / MySQL binlog) via Debezium, AWS DMS, or Fivetran..."
     },
     {
-      "id": "bp-57",
+      "id": "bp-58",
       "title": "Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server",
       "anchor": "databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server",
       "home_url": "https://nubenetes.com/#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server",
@@ -1594,7 +1620,7 @@
       "summary": "Compare CloudNativePG (CNCF Incubating) (docs) — running declarative Primary + Streaming Replicas on fast OpenEBS LocalPV NVMe with continuous Barman WAL archiving/PITR to object storage — against managed hyperscaler DBaaS (AWS RDS/Aurora, GCP Cloud..."
     },
     {
-      "id": "bp-58",
+      "id": "bp-59",
       "title": "Post-Scrum Methodologies and Role Evolution for AI-Agent Teams",
       "anchor": "post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
       "home_url": "https://nubenetes.com/#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
@@ -1632,7 +1658,7 @@
       "summary": "As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025)...."
     },
     {
-      "id": "bp-59",
+      "id": "bp-60",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",

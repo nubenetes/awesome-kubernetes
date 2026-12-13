@@ -4,8 +4,8 @@
   "title": "Terraform",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/terraform/",
-  "resource_count": 435,
-  "fresh_2025_2026_count": 114,
+  "resource_count": 436,
+  "fresh_2025_2026_count": 115,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",

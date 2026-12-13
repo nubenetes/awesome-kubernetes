@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AWS IaC"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 21
-fresh_2025_2026_count: 3
+resource_count: 22
+fresh_2025_2026_count: 4
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-iac.md"
@@ -81,9 +81,14 @@ description: "Curated, AI-ranked AWS IaC resources for the 2026 Cloud Native arc
 
   - **(2022)** [cloudkatha.com: How to Create an S3 Bucket using CloudFormation](https://cloudkatha.com/how-to-create-an-s3-bucket-using-cloudformation) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A foundational tutorial detailing the YAML patterns required to create and lock down basic AWS S3 buckets inside CloudFormation templates. It details parameters for versioning rules, basic access controls, and server-side encryption.
   - **(2022)** [cloudkatha.com: How to Setup S3 Bucket CORS Configuration using CloudFormation](https://cloudkatha.com/how-to-setup-s3-bucket-cors-configuration-using-cloudformation) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical step-by-step developer tutorial outlining how to declare and format AWS S3 Bucket CORS rules using declarative CloudFormation YAML schemas. Explains proper syntax structures for configuring origins, allowed methods, headers, and security metrics.
+### State Management
+
+#### State Recovery And HCP Migration
+
+  - **(2026)** [**indent-com/terrafound**](https://github.com/indent-com/terrafound) <span class='md-tag md-tag--info'>⭐ 15</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-b94303c9" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 8 L 10 10 L 20 11 L 30 3 L 40 10 L 50 12" fill="none" stroke="url(#spark-grad-b94303c9)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="12" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENT-SKILLS]</span> <span class='md-tag md-tag--primary'>[AWS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — Rebuilds lost Terraform, OpenTofu, and HCP Terraform state files strictly read-only from existing `.tf` code, CI plan logs, prior state snapshots, 90+ config rules, and AWS read-only API lookups without running `apply` or modifying HCL sources. Uses multi-pass `import {}` plan capture plus marker-value diffing to recover state-only `random_password` secrets and HCP workspace variables without forcing credential rotation. Includes `terrafound push` for safe migration to encrypted S3 state backends (`use_lockfile = true`) and a bundled `skills/terrafound/SKILL.md` workflow for AI coding agents.
 
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [Terraform](./terraform.md) | [DevSecOps](./devsecops.md)
 

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="tf-rec-title tf-rec-desc">
+  <title id="tf-rec-title">Terraform and OpenTofu State Disaster Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport</title>
+  <desc id="tf-rec-desc">Nubenetes architectural blueprint showing the 6-step read-only Terraform and OpenTofu state reconstruction pipeline in indent-com/terrafound, a 4-way decision matrix against native import blocks, GoogleCloudPlatform/terraformer, and Azure/aztfexport, and 3 production state DR guardrails.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="tf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="tf-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <marker id="arr-tf-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <filter id="tf-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#tf-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#tf-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25.5" font-weight="800" fill="#F8FAFC">Terraform &amp; OpenTofu State Disaster Recovery &amp; HCP Exit</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Read-Only State Reconstruction (indent-com/terrafound) vs. Native import {} vs. Terraformer vs. aztfexport</text>
+
+  <rect x="1220" y="36" width="340" height="36" rx="18" fill="#064E3B" stroke="#10B981" stroke-width="1.4" />
+  <text x="1390" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#A7F3D0">READ-ONLY · ZERO APPLY · APACHE-2.0</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="340" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="210" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Rebuild State From Existing .tf + Live Cloud</text>
+
+  <rect x="394" y="104" width="350" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="569" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">4-Tier ID Lookup (Logs · State · Rules · AWS API)</text>
+
+  <rect x="758" y="104" width="380" height="28" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="948" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Recovers State-Only Secrets Without Rotation</text>
+
+  <rect x="1152" y="104" width="360" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="1332" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Agent Skill Ready (skills/terrafound/SKILL.md)</text>
+
+  <!-- ZONE 1: 6-STEP READ-ONLY PIPELINE -->
+  <rect x="36" y="148" width="1528" height="390" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.6" filter="url(#tf-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.7" fill="#C4B5FD">1. 6-STEP READ-ONLY RECONSTRUCTION PIPELINE (indent-com/terrafound · uvx terrafound rebuild)</text>
+
+  <!-- Row 1 of steps (1..3) -->
+  <rect x="56" y="196" width="462" height="148" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <rect x="74" y="212" width="34" height="26" rx="13" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+  <text x="91" y="225" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#BAE6FD">01</text>
+  <text x="120" y="225" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Empty-State Config Plan</text>
+  <text x="74" y="256" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Plans existing .tf code against an empty state</text>
+  <text x="74" y="277" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">so count, for_each &amp; module addresses expand.</text>
+  <text x="74" y="308" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#7DD3FC">Temp terrafound_override.tf cleaned on exit</text>
+
+  <line x1="518" y1="270" x2="564" y2="270" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-tf-sky)" />
+
+  <rect x="568" y="196" width="462" height="148" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4" />
+  <rect x="586" y="212" width="34" height="26" rx="13" fill="#2E1065" stroke="#8B5CF6" stroke-width="1" />
+  <text x="603" y="225" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#DDD6FE">02</text>
+  <text x="632" y="225" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">4-Tier Import ID Lookup</text>
+  <text x="586" y="256" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Resolves IDs in strict priority order:</text>
+  <text x="586" y="278" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#DDD6FE">1. --ids  2. --from (CI logs / old .tfstate)</text>
+  <text x="586" y="300" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#DDD6FE">3. 90+ config rules  4. Read-only AWS APIs</text>
+
+  <line x1="1030" y1="270" x2="1076" y2="270" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-tf-sky)" />
+
+  <rect x="1080" y="196" width="464" height="148" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <rect x="1098" y="212" width="34" height="26" rx="13" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+  <text x="1115" y="225" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#A7F3D0">03</text>
+  <text x="1144" y="225" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">import {} Plan Capture (No Apply)</text>
+  <text x="1098" y="256" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Generates declarative import {} blocks, saves a</text>
+  <text x="1098" y="277" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">single read plan, and copies objects into .tfstate.</text>
+  <text x="1098" y="308" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#6EE7B7">Zero apply executed · Zero .tf source edits</text>
+
+  <!-- Step 3 -> Step 4 connector -->
+  <path d="M 1312 344 L 1312 362 L 287 362 L 287 374" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-tf-sky)" />
+
+  <!-- Row 2 of steps (4..6) -->
+  <rect x="56" y="378" width="462" height="142" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <rect x="74" y="394" width="34" height="26" rx="13" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+  <text x="91" y="407" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#BAE6FD">04</text>
+  <text x="120" y="407" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Multi-Pass Parent → Child Loop</text>
+  <text x="74" y="438" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Re-plans iteratively until parent objects (VPCs,</text>
+  <text x="74" y="459" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">clusters) unlock child IDs (Subnets, node groups).</text>
+  <text x="74" y="490" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#7DD3FC">Converges automatically across dependency tiers</text>
+
+  <line x1="518" y1="449" x2="564" y2="449" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-tf-sky)" />
+
+  <rect x="568" y="378" width="462" height="142" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+  <rect x="586" y="394" width="34" height="26" rx="13" fill="#451A03" stroke="#F59E0B" stroke-width="1" />
+  <text x="603" y="407" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#FDE68A">05</text>
+  <text x="632" y="407" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">State-Only Value Recovery</text>
+  <text x="586" y="438" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Marker-value plan diffing inspects live SSM /</text>
+  <text x="586" y="459" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Secrets Manager updates to extract prior values.</text>
+  <text x="586" y="490" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FCD34D">Preserves random_password &amp; HCP vars without rotation</text>
+
+  <line x1="1030" y1="449" x2="1076" y2="449" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-tf-sky)" />
+
+  <rect x="1080" y="378" width="464" height="142" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <rect x="1098" y="394" width="34" height="26" rx="13" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+  <text x="1115" y="407" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#A7F3D0">06</text>
+  <text x="1144" y="407" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Diff Report &amp; Safe S3 Push</text>
+  <text x="1098" y="438" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Emits report.md / report.json; AI agent solves</text>
+  <text x="1098" y="459" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">remaining gaps via SKILL.md, then pushes to S3.</text>
+  <text x="1098" y="490" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#6EE7B7">backend "s3" { encrypt = true, use_lockfile = true }</text>
+
+  <!-- ZONE 2: 4-WAY TOOL DECISION MATRIX -->
+  <rect x="36" y="558" width="1528" height="390" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#tf-shadow)" />
+  <text x="56" y="582" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.7" fill="#7DD3FC">2. ARCHITECTURE DECISION MATRIX — WHEN TO USE EACH STATE RECOVERY OR REVERSE-IAC TOOL</text>
+
+  <!-- Card 1: terrafound -->
+  <rect x="56" y="604" width="356" height="324" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.8" />
+  <rect x="74" y="620" width="320" height="28" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+  <text x="234" y="634" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#A7F3D0">BEST WHEN YOU HAVE .TF + LOST STATE</text>
+  <text x="74" y="672" dominant-baseline="central" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">indent-com/terrafound</text>
+  <text x="74" y="698" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#6EE7B7">Python CLI · Apache-2.0 · AWS-First + OpenTofu</text>
+  <text x="74" y="734" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Rebuilds state, not HCL</text>
+  <text x="74" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Ideal for HCP Terraform exit to S3</text>
+  <text x="74" y="788" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Multi-source ID mining</text>
+  <text x="74" y="812" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">CI logs, prior state, 90 rules, AWS API</text>
+  <text x="74" y="842" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Recovers state-only secrets</text>
+  <text x="74" y="866" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Safely recovers random_password values</text>
+  <text x="74" y="902" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#94A3B8">Limit: Azure/GCP rely on --from/--ids</text>
+
+  <!-- Card 2: Native import {} -->
+  <rect x="432" y="604" width="356" height="324" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="450" y="620" width="320" height="28" rx="8" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+  <text x="610" y="634" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#BAE6FD">BEST FOR SMALL / KNOWN ID IMPORTS</text>
+  <text x="450" y="672" dominant-baseline="central" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Native import {} Blocks</text>
+  <text x="450" y="698" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#7DD3FC">Terraform 1.5+ &amp; OpenTofu · Zero Extra CLI</text>
+  <text x="450" y="734" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Plan-previewable imports</text>
+  <text x="450" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Works across every cloud provider</text>
+  <text x="450" y="788" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Git-reviewed import PRs</text>
+  <text x="450" y="812" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Optional -generate-config-out HCL</text>
+  <text x="450" y="842" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Requires apply to commit state</text>
+  <text x="450" y="866" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Manual resource ID lookup per block</text>
+  <text x="450" y="902" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#94A3B8">Limit: Slow for 500+ resource estates</text>
+
+  <!-- Card 3: Terraformer -->
+  <rect x="808" y="604" width="356" height="324" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5" />
+  <rect x="826" y="620" width="320" height="28" rx="8" fill="#2E1065" stroke="#8B5CF6" stroke-width="1" />
+  <text x="986" y="634" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#DDD6FE">BEST FOR CLICK-OPS → NEW HCL CODE</text>
+  <text x="826" y="672" dominant-baseline="central" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">GoogleCloudPlatform/terraformer</text>
+  <text x="826" y="698" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#C4B5FD">Go CLI · Apache-2.0 · Multi-Cloud Reverse IaC</text>
+  <text x="826" y="734" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Generates HCL + tfstate</text>
+  <text x="826" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Covers AWS, GCP, K8s &amp; 25+ providers</text>
+  <text x="826" y="788" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Useful when no .tf exists</text>
+  <text x="826" y="812" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Extracts legacy UI-created stacks</text>
+  <text x="826" y="842" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Not for existing module code</text>
+  <text x="826" y="866" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Generated HCL still needs refactoring</text>
+  <text x="826" y="902" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#94A3B8">Limit: Legacy release cadence on new APIs</text>
+
+  <!-- Card 4: Azure aztfexport -->
+  <rect x="1184" y="604" width="360" height="324" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5" />
+  <rect x="1202" y="620" width="324" height="28" rx="8" fill="#451A03" stroke="#F59E0B" stroke-width="1" />
+  <text x="1364" y="634" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FDE68A">BEST FOR AZURE SUBSCRIPTION EXPORT</text>
+  <text x="1202" y="672" dominant-baseline="central" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Azure/aztfexport</text>
+  <text x="1202" y="698" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#FCD34D">Microsoft Official · Go CLI · AzureRM / AzAPI</text>
+  <text x="1202" y="734" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Azure Resource Graph scope</text>
+  <text x="1202" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Exports RG, subscription, or ARG queries</text>
+  <text x="1202" y="788" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Emits HCL + clean state</text>
+  <text x="1202" y="812" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Supports interactive &amp; batch mapping</text>
+  <text x="1202" y="842" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">• Azure-only focus</text>
+  <text x="1202" y="866" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Ideal companion to AVM / CAF migrations</text>
+  <text x="1202" y="902" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#94A3B8">Limit: AzureRM &amp; AzAPI resources only</text>
+
+  <!-- FOOTER GUARDRAILS -->
+  <rect x="36" y="968" width="496" height="114" rx="12" fill="#052E16" stroke="#10B981" stroke-width="1.4" />
+  <text x="58" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">1. ZERO APPLY UNTIL PLAN MATCHES REPORT</text>
+  <text x="58" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Run terraform init -reconfigure &amp; terraform plan after push;</text>
+  <text x="58" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">resolve any unexpected destroy/replace diff in report.md first.</text>
+
+  <rect x="552" y="968" width="496" height="114" rx="12" fill="#450A0A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="574" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FECACA">2. TREAT REBUILT STATE &amp; TFVARS AS SECRETS</text>
+  <text x="574" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#FEE2E2">terraform.tfstate &amp; recovered.tfvars.json contain live secrets.</text>
+  <text x="574" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#FEE2E2">Keep out of Git; enable S3 KMS &amp; OpenTofu state encryption.</text>
+
+  <rect x="1068" y="968" width="496" height="114" rx="12" fill="#0C1B2A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1090" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">3. LOCKED REMOTE STATE &amp; OVERWRITE SAFETY</text>
+  <text x="1090" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">terrafound push refuses to overwrite existing S3 keys by default.</text>
+  <text x="1090" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">Enable S3 bucket versioning &amp; native use_lockfile = true locking.</text>
+</svg>
