@@ -874,6 +874,41 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 </center>
 
 *Cross-Linked Hubs: [Terraform Enterprise Blueprint (AVM, DevSecOps &amp; Managed DevOps Pools)](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Multi-Cloud 3-Tier Security](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist) · [Microsoft Azure](azure.md) · [Google Cloud Platform](GoogleCloudPlatform.md).*
+
+## Architectural Blueprint: IaC Provisioning Control Planes (Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO)
+
+!!! info "Push-Based CI/CD State Machines vs. Pull-Based Continuous Kubernetes Reconciliation"
+    Modern platform engineering does not ask **"Terraform or Crossplane?"** — it separates **Day-0 foundation provisioning** from **Day-2 self-service application infrastructure**. **[Terraform](https://developer.hashicorp.com/terraform/docs)** / **[OpenTofu](https://opentofu.org/docs/)** execute push-based `plan → review → apply` state machines ideal for bootstrapping accounts, VPCs, and clusters, whereas **[Crossplane (CNCF Graduated)](https://www.cncf.io/projects/crossplane/)** and vendor-native Kubernetes controllers (**Kro**, **AWS ACK**, **Azure ASO**, **GCP Config Connector**) continuously reconcile cloud APIs from Kubernetes CRDs (`24/7` drift healing) inside GitOps loops.
+
+<center markdown="1">
+
+[![IaC Control Planes Compared — Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO by Nubenetes](/images/nubenetes_terraform_vs_crossplane_control_planes.svg)](/images/nubenetes_terraform_vs_crossplane_control_planes.svg)
+
+</center>
+
+### Provisioning Control Planes Comparison Matrix
+
+| Dimension | Terraform / OpenTofu (`Push CI/CD`) | Crossplane (`CNCF Graduated · Pull K8s`) | Kro + ACK / ASO / KCC (`Cloud-Native CRDs`) |
+| :--- | :--- | :--- | :--- |
+| **Execution Trigger** | Git PR → CI runner runs `plan` / `apply` | Always-on K8s controller reconciles `Claim` CRDs | Always-on K8s controller reconciles resource CRDs |
+| **Drift Detection** | On next CI run (or scheduled drift detection) | Continuous (`24/7` reconcile loop auto-reverts console edits) | Continuous (`24/7` reconcile loop via vendor controller) |
+| **Bootstrap Dependency** | Zero — bootstraps the very first cluster &amp; VPC | Requires an existing management Kubernetes cluster | Requires an existing management Kubernetes cluster |
+| **Platform Composition** | Terraform / OpenTofu reusable Modules &amp; Stacks | **`XRD` + `Composition`** (clean developer `Claim` APIs) | **`Kro ResourceGraphDefinition`** with pure CEL DAGs |
+| **Multi-Cloud Abstraction** | Consistent workflow across providers (different HCL schemas) | Can expose a single internal `Claim` schema across clouds | Deliberately cloud-specific `1:1` cloud API schemas |
+| **Best Production Role** | **Day-0 Foundations**: Org IAM, VPC/VNet, KMS, GKE/EKS/AKS | **Day-2 Multi-Cloud IDP**: Backstage self-service databases/queues | **Day-2 Single-Cloud Lean Stack**: minimal CRD footprint |
+
+### Production Golden Rule: Keep Ownership Boundaries Strictly Mutually Exclusive
+
+1. **Use Terraform / OpenTofu for Day-0 Foundations**: Networks, firewalls, IAM roots, DNS zones, KMS keys, and Kubernetes clusters belong in GitHub Actions / Pipelines with explicit `terraform plan` peer approval before changes hit production.
+2. **Use Crossplane or Kro + ACK / ASO for Day-2 App Resources**: Expose pre-governed application databases, queues, object buckets, and workload identities as GitOps-synced YAML alongside each microservice's `Deployment` and `HTTPRoute`.
+3. **Never Share Ownership of One Resource**: Do not let both Terraform and Crossplane reconcile the same bucket, VPC, or database — conflicting state controllers will fight continuously.
+
+### Official Documentation and References
+
+- **[Terraform Documentation](https://developer.hashicorp.com/terraform/docs)** &amp; **[OpenTofu Documentation](https://opentofu.org/docs/)** — Declarative state-driven infrastructure provisioning and `plan`/`apply` workflows.
+- **[Crossplane Documentation](https://docs.crossplane.io/latest/)** &amp; **[CNCF Crossplane Project](https://www.cncf.io/projects/crossplane/)** — CNCF Graduated Kubernetes-native control plane framework (`XRD`, `Composition`, `Claim`).
+
+*Cross-Linked Hubs: [Terraform and AVM Enterprise Blueprint](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Zero-Click-Ops GitOps Platform](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Managed Kubernetes vs. Serverless](managed-kubernetes-in-public-cloud.md).*
 """,
     "introduction.md": """## Architectural Blueprint: 8 Software Architecture Patterns Traced Through One Order
 
@@ -1287,6 +1322,54 @@ stringData:
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Observability Skills Plugin (Ignite 2026 Blog)](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)** · **[GitHub Copilot for Azure Marketplace](https://github.com/microsoft/GitHub-Copilot-for-Azure)** · **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** · **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** · [Microsoft Azure](azure.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Grafana 13.3.2 OSS](grafana.md).*
+
+## Architectural Blueprint: OpenTelemetry Collector Architecture and Telemetry FinOps
+
+!!! info "Own Your Telemetry Economics With Two-Tier Collector Pipelines (`Agent DaemonSet → Gateway Pool`)"
+    Instrumenting applications cleanly with **[OpenTelemetry Collector (`OTLP`)](https://opentelemetry.io/docs/collector/)** and zero-code kernel `eBPF` (**[Grafana Beyla](https://grafana.com/docs/beyla/latest/)**) is only half the architecture. The biggest operational and FinOps lever lies inside the **[Collector Deployment Topology](https://opentelemetry.io/docs/collector/deployment/)**: separate lightweight per-node **`Agent` DaemonSets** (`k8sattributes` + `memory_limiter` + `loadbalancingexporter` keyed by `TraceID`) from horizontally scaled **`Gateway` Deployments** running stateful **Tail Sampling**, PII redaction, cardinality pruning, and vendor-neutral fan-out — cutting observability ingest spend by **40–70%** without re-coding applications.
+
+<center markdown="1">
+
+[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes showing Agent DaemonSet, TraceID Load Balancing, Gateway Tail Sampling, eBPF Beyla, and Multi-Backend Exporters](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)
+
+</center>
+
+### Two-Tier Topology and Telemetry FinOps Levers
+
+| FinOps / Architecture Lever | Where It Runs | Concrete Production Policy | Typical Impact |
+| :--- | :--- | :--- | :--- |
+| **Node Metadata &amp; Backpressure** | **Tier 1 Agent (`DaemonSet`)** | Always keep `memory_limiter` first and `k8sattributes` local so pods never traverse cross-AZ links for metadata enrichment | Prevents OOMKills &amp; saves cross-AZ egress |
+| **Trace-Aware Load Balancing** | **Tier 1 → Tier 2 Edge** | Export OTLP spans via `loadbalancing` hashed on `traceID` so every span in one trace lands on the same Gateway pod | Prerequisite for accurate **Tail Sampling** |
+| **Smart Tail Sampling + `spanmetrics`** | **Tier 2 Gateway (`Deployment`)** | Derive `RED` metrics first, then keep `100%` of errors/`5xx` + slow traces (`&gt; 1s`) and only `5–10%` of healthy `200 OK` baseline spans | **70–90%** trace storage savings with `100%` exact SLOs |
+| **High-Cardinality Label Drop** | **Tier 2 Gateway (`Deployment`)** | Strip unbounded `user_id`, `request_uuid`, or ephemeral pod IP labels via `transform` / `filter` processors before Prometheus export | Prevents TSDB cardinality explosions &amp; overages |
+| **Zero-Code Kernel `eBPF`** | **Kernel / Host (`DaemonSet`)** | Run **[Grafana Beyla](https://grafana.com/docs/beyla/latest/)** or Cilium Hubble alongside OTel Agents to emit `HTTP/gRPC` RED metrics automatically | Instant coverage for legacy &amp; polyglot services |
+
+```yaml
+# Conceptual Tier-2 OTel Gateway Pipeline (Tail Sampling + Cardinality Guard)
+processors:
+  memory_limiter:
+    check_interval: 1s
+    limit_mib: 1536
+  tail_sampling:
+    decision_wait: 10s
+    policies:
+      - name: errors-always
+        type: status_code
+        status_code: { status_codes: [ERROR] }
+      - name: slow-traces
+        type: latency
+        latency: { threshold_ms: 1000 }
+      - name: baseline-sample
+        type: probabilistic
+        probabilistic: { sampling_percentage: 5 }
+```
+
+### Official Documentation and References
+
+- **[OpenTelemetry Collector Overview](https://opentelemetry.io/docs/collector/)** &amp; **[Collector Deployment Patterns](https://opentelemetry.io/docs/collector/deployment/)** — Canonical Agent vs. Gateway architecture, receivers, processors, and OTLP fan-out.
+- **[Grafana Beyla eBPF Auto-Instrumentation](https://grafana.com/docs/beyla/latest/)** — Zero-code `eBPF` HTTP/gRPC span and RED metric generation natively exported via OpenTelemetry `OTLP`.
+
+*Cross-Linked Hubs: [7 Pillars with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Datadog and Bits AI](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai) · [FinOps Architecture](finops.md).*
 """,
     "ai-engineering.md": """## Architectural Blueprint: AI Engineer vs. ML Engineer — Model Layer vs. Product Layer
 
@@ -2197,6 +2280,75 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 </center>
 
 *Cross-Linked Hubs: **Reference Repo [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)** · [Pattern A vs. Pattern B &amp; 4 JSL Fixes in Jenkins](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
+
+## Architectural Blueprint: GitOps Secrets Management Compared (ESO vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI)
+
+!!! info "Step 0: Eliminate Static Credentials With OIDC Workload Identity Before Syncing Any Secret"
+    Every compliant GitOps architecture enforces **zero plaintext secrets in Git**. Before picking a secret controller, replace static cloud API keys using native **OIDC Workload Identity** (EKS Pod Identity/IRSA, GKE Workload Identity, Azure Workload ID) or **SPIFFE/SPIRE**. For remaining runtime credentials and TLS certificates, choose between **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** (CNCF Incubating enterprise default), **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)**, **[Mozilla SOPS](https://getsops.io/)** with KMS/Age, and the **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)**.
+
+<center markdown="1">
+
+[![GitOps Secrets Management on Kubernetes Compared — External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI Driver by Nubenetes](/images/nubenetes_gitops_secrets_management_compared.svg)](/images/nubenetes_gitops_secrets_management_compared.svg)
+
+</center>
+
+### Four-Way Architectural Comparison
+
+| Dimension | External Secrets Operator (`ESO` · Preferred Default) | Bitnami Sealed Secrets | Mozilla SOPS + KMS / Age | Secrets Store CSI Driver |
+| :--- | :--- | :--- | :--- | :--- |
+| **Source of Truth** | External vault (`Vault`, AWS/GCP/Azure KMS/SM) | Encrypted `SealedSecret` YAML inside Git | Partially encrypted YAML inside Git | External vault read directly at Pod startup |
+| **Persisted in `etcd`?** | Yes (as native Kubernetes `Secret` with KMS encryption) | Yes (unsealed into Kubernetes `Secret`) | Yes (decrypted into Kubernetes `Secret` at sync) | **No (`tmpfs` RAM mount)** unless `secretObjects` enabled |
+| **Auto-Rotation** | Native polling via `refreshInterval` + Reloader | Manual re-encryption via `kubeseal` CLI | Manual re-encryption &amp; new Git commit | Supported via controller `enable-secret-rotation` |
+| **Air-Gapped / Edge Fit** | Needs reachable secret backend | **Excellent** (zero external network dependencies) | Good if Age key stays local/HSM-backed | Needs reachable secret backend |
+| **Best Production Role** | **Multi-cluster enterprise GitOps** + dynamic DB creds | Standalone / homelab / single-cluster edge | **Multi-cluster bootstrap** (Flux native `sops`) | High-security **PCI/EU workloads** avoiding `etcd` |
+
+```yaml
+# Example ExternalSecret pointer committed safely to Git (placeholders only)
+apiVersion: external-secrets.io/v1beta1
+kind: ExternalSecret
+metadata:
+  name: payments-db-credentials
+spec:
+  refreshInterval: 1h
+  secretStoreRef:
+    name: vault-backend.example
+    kind: ClusterSecretStore
+  target:
+    name: payments-db-secret
+  data:
+    - secretKey: CONNECTION_URI
+      remoteRef:
+        key: secret/data/payments/example-placeholder
+        property: uri
+```
+
+## Architectural Blueprint: Progressive Delivery and GitOps Engines (Argo CD and Argo Rollouts vs. Flux and Flagger)
+
+!!! info "Closed-Loop Canary and Blue/Green Promotions Driven by Gateway API and Live SLOs"
+    Standard Kubernetes `RollingUpdate` blindly replaces Pods even when p99 latency doubles or `5xx` errors spike cleanly past health-check probes. Combining **[Argo Rollouts (`CNCF Graduated`)](https://argoproj.github.io/argo-rollouts/)** with Argo CD — or **[Flagger (`CNCF Graduated`)](https://docs.flagger.app/)** with **[Flux CD](https://fluxcd.io/flux/)** — closes the deployment loop: traffic shifts incrementally (`5% → 25% → 50% → 100%`) over **Kubernetes Gateway API `HTTPRoute`**, **Istio**, or **Cilium**, while live **Prometheus / Datadog / OTel** metric checks auto-promote healthy builds or abort in seconds with zero manual intervention.
+
+<center markdown="1">
+
+[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)
+
+</center>
+
+### Argo CD and Argo Rollouts vs. Flux and Flagger
+
+| Capability | Argo CD + Argo Rollouts (`CNCF Graduated`) | Flux CD + Flagger (`CNCF Graduated`) |
+| :--- | :--- | :--- |
+| **Kubernetes Workload Model** | Replaces `kind: Deployment` with **`kind: Rollout`** CRD (or attaches via `workloadRef`) | Keeps upstream **`kind: Deployment`** untouched; adds a sibling **`Canary`** CRD |
+| **Routing Integrations** | Gateway API plugin, Istio, NGINX, AWS ALB, Traefik, Cilium | First-class Gateway API, Istio, Linkerd, Cilium, Contour, NGINX |
+| **Visibility and Controls** | Rich **Argo CD UI** + `kubectl argo rollouts` live dashboard + manual pause gates | Controller-first GitOps; webhook notifications (GitHub, Slack, Teams) + Grafana UI |
+| **Canary and Blue/Green Depth** | Multi-step Canary, Blue/Green (`preview` + `active` Services), traffic mirroring &amp; `Experiment` | Canary, Blue/Green, A/B header testing &amp; automated k6/hey load-test webhooks |
+| **Chart Adoption Friction** | Moderate when wrapping third-party Helm charts unless `workloadRef` is used | Low — Flagger wraps existing Deployments non-invasively |
+
+### Official Documentation and References
+
+- **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** · **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)** · **[Mozilla SOPS](https://getsops.io/)** · **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)** — Authoritative GitOps secrets management engines.
+- **[Argo Rollouts](https://argoproj.github.io/argo-rollouts/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Flagger](https://docs.flagger.app/)** — CNCF Graduated GitOps and progressive delivery controllers.
+
+*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-argo-cd-multi-org-github-app-authentication-repo-creds-and-emu-migrations) · [Zero-Click-Ops CI/CD GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Kubernetes Gateway API](kubernetes-networking.md).*
 """,
     "cicd.md": """## Architectural Blueprint: Next-Generation Cloud-Native Platform Lifecycle, Extreme FinOps and Multi-Engine GitOps
 
@@ -2491,6 +2643,38 @@ stages:
 - **[Elasticsearch](https://www.elastic.co/docs/)** · **[OpenSearch](https://opensearch.org/docs/latest/)** · **[Redis](https://redis.io/docs/latest/)** · **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** — Authoritative documentation for search, caching, and open lakehouse CDC targets.
 
 *Cross-Linked Hubs: [Message Queue and Streaming (Kafka, RabbitMQ, Debezium, TIBCO BWCE)](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes) · [APIs, REST vs. Event-Driven Architecture](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [8 Software Architecture Patterns Traced Through One Order](introduction.md#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order).*
+
+## Architectural Blueprint: Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS
+
+!!! info "CNCF CloudNativePG + LocalPV NVMe vs. Managed Hyperscaler DBaaS (`RDS`, `Cloud SQL`, `Azure Flexible`)"
+    Running stateful databases inside Kubernetes is no longer taboo — provided teams avoid legacy anti-patterns such as layering `3x` network-replicated Ceph/Longhorn volumes underneath `3x` synchronous PostgreSQL WAL streaming (`9x` write amplification). **[CloudNativePG (`CNCF Incubating`)](https://www.cncf.io/projects/cloudnativepg/)** integrates directly with the Kubernetes API to manage Primary + Streaming Replicas on fast local NVMe (`OpenEBS LocalPV`) with continuous **[WAL archiving and Point-in-Time Recovery (`PITR`)](https://cloudnative-pg.io/documentation/current/)** to S3/GCS/Blob — delivering cloud portability and huge multi-database FinOps savings where platform maturity justifies owning stateful Day-2 SRE operations.
+
+<center markdown="1">
+
+[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)
+
+</center>
+
+### CloudNativePG on Kubernetes vs. Managed Cloud DBaaS
+
+| Architectural Dimension | CloudNativePG (`CNCF Incubating`) on Kubernetes | Managed Cloud DBaaS (`RDS / Cloud SQL / Azure Flexible`) |
+| :--- | :--- | :--- |
+| **Control Plane &amp; Portability** | Open Kubernetes Operator (`Cluster` CRD) — runs identically on EKS, GKE, AKS, OpenShift &amp; bare metal | Provider-managed APIs (optional Crossplane/Terraform wrappers); ties to cloud VPC &amp; proprietary extensions |
+| **Storage Strategy** | Pair with **`OpenEBS LocalPV` / NVMe** to eliminate double replication penalty (`WAL` handles quorum) | Cloud-managed block tier (Aurora distributed storage, AlloyDB intelligent storage, GP3/Ultra Disk) |
+| **Backup &amp; PITR** | Continuous `Barman Cloud` WAL streaming + `VolumeSnapshot` recovery to S3/GCS/Blob Object Lock | Automated snapshots + cross-region replicas with turnkey console restore |
+| **Unit Economics (FinOps)** | Massive **30–60% savings** on high-density microservice fleets (50+ DBs &amp; ephemeral preview clones) | Base per-instance markup, provisioned IOPS fees, and costly non-prod instance sprawl |
+| **Operational / SRE Ownership** | Platform team owns storage sizing, major PG upgrades, PDBs, and quarterly PITR restore Game Days | Hyperscaler owns OS patching, hardware replacement, Multi-AZ failover &amp; financial SLA |
+
+### 2026 Enterprise Golden Hybrid Rule
+
+1. **Standardize Dev, RAG (`pgvector`), CI Previews and High-Density App DBs on `CloudNativePG`**: Clone entire databases from WAL snapshots in seconds cleanly inside your GitOps workflow without per-instance cloud tax.
+2. **Keep Tier-0 Core Ledgers and Lean-Team Critical DBs on Managed Cloud DBaaS**: Attach via **Private Endpoints (`PrivateLink` / `PSC`)**, enforce IAM/OIDC database auth, and sync connection descriptors through **External Secrets Operator**.
+
+### Official Documentation and References
+
+- **[CloudNativePG Official Documentation](https://cloudnative-pg.io/documentation/current/)** &amp; **[CNCF CloudNativePG Project](https://www.cncf.io/projects/cloudnativepg/)** — Declarative PostgreSQL operator architecture, WAL archiving, Barman Cloud, and Kubernetes-native HA.
+
+*Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn and OpenEBS](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [Change Data Capture (`CDC`)](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream).*
 """,
     "kubernetes-releases.md": """## Architectural Blueprint: Kubernetes 1.38 (KEP-3541) — StatefulSet Recreate Update Strategy
 
@@ -2978,5 +3162,72 @@ volumeBindingMode: WaitForFirstConsumer
 - **[OpenEBS Website](https://openebs.io/)** &amp; **[`openebs/openebs` Repository](https://github.com/openebs/openebs)** — CNCF Sandbox Container Attached Storage (`LocalPV`, `ZFS`, `Mayastor`).
 
 *Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh).*
+""",
+    "ai-eng-infra-cloud.md": """## Architectural Blueprint: AI Inference Serving and GPU Scheduling on Kubernetes
+
+!!! info "Moving Beyond Round-Robin Inference: Model-Aware Routing, Kueue Quotas and Kubernetes DRA"
+    Deploying open-weight LLMs on Kubernetes fails in production when treated like standard stateless REST containers. High-efficiency inference fleets unify four layers: **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool` routing by KV-cache prefix &amp; live queue depth), **[vLLM](https://docs.vllm.ai/en/latest/)** / **[KServe](https://kserve.github.io/website/)** / `llm-d` engines with decoupled weights and `LeaderWorkerSet` multi-node orchestration, **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** fair-share GPU queueing, and **[Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** for structured VRAM, NVLink topology, and dynamic MIG slicing.
+
+<center markdown="1">
+
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes showing Gateway API Inference Extension, vLLM, KServe, llm-d, LeaderWorkerSet, Kueue and DRA](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)
+
+</center>
+
+### Four-Layer Kubernetes AI Inference and Scheduling Stack
+
+| Layer | Core Cloud Native Components | Operational Problem Solved |
+| :--- | :--- | :--- |
+| **1. Model-Aware Routing** | **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool`, `EndpointPicker`) | Replaces blind round-robin HTTP balancing with **KV-cache prefix affinity**, LoRA-adapter awareness, and priority load shedding |
+| **2. Inference Runtimes &amp; Multi-Node** | **[vLLM](https://docs.vllm.ai/en/latest/)** (`PagedAttention`) · **[KServe](https://kserve.github.io/website/)** · `llm-d` · `LeaderWorkerSet (LWS)` | Maximizes token throughput via continuous batching, disaggregated Prefill/Decode pools, and atomic multi-node tensor parallelism |
+| **3. GPU Queueing &amp; Device Selection** | **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** + **[Kubernetes `DRA`](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** (`DeviceClass`, `ResourceClaim`) | Stops multi-node Pending deadlocks via gang quotas &amp; upgrades rigid `nvidia.com/gpu` counts into topology/MIG-aware allocation |
+| **4. GPU Observability &amp; FinOps** | `DCGM` metrics + `TTFT`, `TPOT`, `KV-Cache %` &amp; `KEDA` / `Karpenter` | Scales replicas on live waiting-queue &amp; KV-cache saturation and spins down idle GPU nodes in seconds |
+
+### Production SLO Signals and Decision Matrix
+
+- **Scale on `KV-Cache Usage` and `TTFT`/`TPOT`, Not CPU%**: Traditional CPU-based HPAs fail completely for LLMs. Autoscale prefill capacity when **Time To First Token (`TTFT`)** rises, and tune tensor parallelism / FP8 quantization when **Time Per Output Token (`TPOT`)** degrades.
+- **Hybrid Golden Rule**: Route frontier reasoning models and unpredictable bursts through managed API gateways (`LiteLLM` → Bedrock / Vertex AI / Azure AI Foundry), and self-host predictable open-weight traffic on Kubernetes (`vLLM` + `KServe` + `DRA`) once sustained GPU utilization lowers unit token cost.
+
+### Official Documentation and References
+
+- **[vLLM Documentation](https://docs.vllm.ai/en/latest/)** &amp; **[KServe Documentation](https://kserve.github.io/website/)** — PagedAttention continuous batching and Kubernetes-native model serving control plane.
+- **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** — Model-aware Kubernetes Gateway routing (`InferencePool` &amp; `InferenceObjective`).
+- **[Kueue Overview](https://kueue.sigs.k8s.io/docs/overview/)** &amp; **[Kubernetes Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** — Job queueing, GPU borrowing, and next-generation structured hardware allocation.
+
+*Cross-Linked Hubs: [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Gateways Compared](ai-gateways.md) · [Neoclouds and GPU AI Clouds](neoclouds.md) · [Agentic MLOps](mlops.md).*
+""",
+    "kubernetes-backup-migrations.md": """## Architectural Blueprint: Kubernetes Backup, Disaster Recovery and Multi-Region Resilience
+
+!!! info "Why Raw etcd Backups Are Never Enough: Reconcile Control Planes With GitOps, Protect PVCs With Velero and VolSync"
+    Resilient Kubernetes platforms protect workloads across **three distinct recovery planes**: **GitOps (`Argo CD` / `Flux`)** rebuilds stateless workloads and RBAC declaratively (`RPO = 0`); **[Velero](https://velero.io/docs/)** (`CSI VolumeSnapshots` + Kopia data mover to immutable S3/GCS/Blob Object Lock) and **[VolSync](https://volsync.readthedocs.io/en/stable/)** asynchronously protect persistent volumes against node failure and ransomware; and application-native WAL/Kafka replication paired with **[ExternalDNS](https://kubernetes-sigs.github.io/external-dns/latest/)** GSLB cutover meets **EU DORA** and **NIS2** operational resilience mandates.
+
+<center markdown="1">
+
+[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes showing GitOps Stateless Recovery, Velero + CSI Snapshots + VolSync, ExternalDNS GSLB and EU DORA RPO/RTO Tiers](/images/nubenetes_k8s_backup_dr_multi_region.svg)](/images/nubenetes_k8s_backup_dr_multi_region.svg)
+
+</center>
+
+### Disaster Recovery Topology Tiers (Cost vs. RPO and RTO)
+
+| Recovery Tier | Target `RPO` | Target `RTO` | Standby Multiplier | Architecture Stack |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tier A: Backup and Cold Restore** | `1 – 24 hours` | `1 – 4 hours` | `1.0x` (backup storage only) | Terraform / CAPI spins fresh DR cluster + **[Velero](https://velero.io/docs/)** restores PVCs from cross-region **Object Lock (WORM)** buckets + GitOps resyncs apps |
+| **Tier B: Pilot Light / Warm Standby** | `5 – 15 mins` | `15 – 30 mins` | `~1.3 – 1.5x` | Minimal live DR cluster synced continuously via GitOps + **[VolSync](https://volsync.readthedocs.io/en/stable/)** async PVC replication + DB streaming replicas + `Karpenter` burst scale |
+| **Tier C: Active-Active Multi-Region** | `~0` (sync/sharded) | `&lt; 60 sec` | `2.0 – 2.4x` | Multi-region GSLB / **[ExternalDNS](https://kubernetes-sigs.github.io/external-dns/latest/)** Geo routing + globally distributed DBs / sharded writes + Kafka MirrorMaker 2 |
+
+### 4 Operational Guardrails for Verified DR (EU DORA Readiness)
+
+1. **Ransomware Isolation (`WORM` Object Lock)**: Replicate Velero backup buckets to a **separate cloud account/subscription** with immutable Object Lock retention enabled and zero delete permissions from workload clusters.
+2. **Database Consistency Over Raw Snapshots**: Crash-consistent `CSI VolumeSnapshots` do not replace transaction-log backups; pair **[CloudNativePG](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas)** WAL archiving (`PITR`) or managed DB cross-region replicas with `fsfreeze` hooks where legacy filesystems remain.
+3. **Never Restore Stateful `etcd` Across Heterogeneous Clusters**: Rebuild clusters cleanly with IaC + Cluster API and let GitOps + Velero rehydrate workloads and volumes.
+4. **Automate Quarterly Restore Game Days**: Untested backups fail silently under pressure — schedule automated restore drills into isolated namespaces verifying checksums, Ingress/TLS, and actual `RTO` end-to-end.
+
+### Official Documentation and References
+
+- **[Velero Documentation](https://velero.io/docs/)** — Kubernetes backup, restore, CSI `VolumeSnapshot` orchestration, and Kopia file-level movers.
+- **[VolSync Documentation](https://volsync.readthedocs.io/en/stable/)** — Asynchronous Kubernetes `PersistentVolumeClaim` replication across clusters.
+- **[Kubernetes ExternalDNS Documentation](https://kubernetes-sigs.github.io/external-dns/latest/)** — Automated multi-region DNS and traffic endpoint synchronization.
+
+*Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [CloudNativePG vs. Managed DBaaS](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md).*
 """,
 }

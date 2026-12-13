@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="cnpg-title cnpg-desc">
+  <title id="cnpg-title">Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS</title>
+  <desc id="cnpg-desc">Nubenetes architectural comparison between running CloudNativePG (CNCF Incubating) with Local NVMe storage and WAL PITR on Kubernetes versus Managed Cloud DBaaS platforms such as AWS RDS/Aurora, GCP Cloud SQL/AlloyDB, and Azure Flexible Server.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="pg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="pg-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <filter id="pg-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#pg-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#pg-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#7DD3FC">CNCF CloudNativePG + LocalPV NVMe + WAL/PITR vs. AWS RDS / Aurora · GCP Cloud SQL / AlloyDB · Azure Flexible Server</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#BAE6FD">STATEFUL K8S · CNCF CLOUDNATIVEPG</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="295" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="187" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Declarative Cluster CRD &amp; Direct WAL</text>
+
+  <rect x="347" y="104" width="315" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="504" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Avoid Double Replication via LocalPV</text>
+
+  <rect x="674" y="104" width="315" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="831" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Sovereign &amp; Zero-Lock-In vs. SaaS SLA</text>
+
+  <rect x="1001" y="104" width="250" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1126" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Same GitOps Flow for App + DB</text>
+
+  <!-- ZONE 1: SPLIT ARCHITECTURE COMPARISON -->
+  <rect x="36" y="148" width="750" height="536" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.6" filter="url(#pg-shadow)" />
+  <text x="56" y="176" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">OPTION A: CLOUDNATIVEPG (CNCF INCUBATING) ON KUBERNETES</text>
+  <text x="56" y="199" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#BAE6FD">postgresql.cnpg.io/v1 · Operator-Managed Primary + Streaming Replicas</text>
+
+  <rect x="56" y="220" width="710" height="114" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="74" y="244" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E0F2FE">1. Operator-Managed Architecture (No Patroni / External etcd Needed)</text>
+  <text x="74" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Operator interacts directly with Kubernetes API + Pod anti-affinity across AZs/nodes.</text>
+  <text x="74" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Auto-exposes separate Kubernetes Services: cluster-rw (Primary) &amp; cluster-ro (Replicas).</text>
+  <text x="74" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Built-in PgBouncer connection pooling CRDs &amp; automated rolling minor version upgrades.</text>
+
+  <rect x="56" y="348" width="710" height="132" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.2" />
+  <text x="74" y="372" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">2. Storage Golden Rule: Prefer LocalPV NVMe Over Network-Replicated Storage</text>
+  <text x="74" y="396" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• PostgreSQL already replicates synchronously/asynchronously via native WAL streaming.</text>
+  <text x="74" y="418" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Layering Ceph / Longhorn 3x block replication UNDER 3x Postgres pods = 9x write penalty!</text>
+  <text x="74" y="440" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Best Practice: OpenEBS LocalPV / TopoLVM on fast NVMe + cross-AZ quorum (3 nodes)</text>
+  <text x="74" y="460" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">  or CSI volumes only when single-node rapid rescheduling outweighs raw IOPS.</text>
+
+  <rect x="56" y="494" width="710" height="114" rx="10" fill="#0F172A" stroke="#64748B" stroke-width="1.2" />
+  <text x="74" y="518" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">3. Continuous Backup, WAL Archiving &amp; PITR to S3 / GCS / Azure Blob</text>
+  <text x="74" y="542" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Barman Cloud Plugin &amp; VolumeSnapshot CRDs stream continuous WAL logs to Object Storage.</text>
+  <text x="74" y="564" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Instant Point-in-Time Recovery (PITR) or declarative clone clusters for ephemeral QA.</text>
+  <text x="74" y="586" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Native Prometheus metrics (:9187) + OIDC/TLS mTLS client auth out of the box.</text>
+
+  <rect x="56" y="622" width="710" height="44" rx="8" fill="#0C4A6E" />
+  <text x="411" y="644" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#E0F2FE">Best For: Sovereignty, Multi-Cloud Portability, On-Prem Bare Metal &amp; Consolidation FinOps</text>
+
+  <!-- RIGHT: MANAGED CLOUD DBaaS -->
+  <rect x="814" y="148" width="750" height="536" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.6" filter="url(#pg-shadow)" />
+  <text x="834" y="176" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">OPTION B: MANAGED CLOUD DBaaS (RDS / CLOUD SQL / AZURE FLEXIBLE)</text>
+  <text x="834" y="199" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#C4B5FD">AWS RDS &amp; Aurora · Google Cloud SQL &amp; AlloyDB · Azure PostgreSQL Flexible</text>
+
+  <rect x="834" y="220" width="710" height="114" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="852" y="244" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#EDE9FE">1. Offloaded Day-2 Stateful Operations &amp; Provider SLA</text>
+  <text x="852" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Cloud vendor owns OS security patching, kernel upgrades, hardware swap &amp; Multi-AZ HA.</text>
+  <text x="852" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Financially backed SLA (99.95%–99.99%) shifts 3 AM storage/WAL incidents away from SREs.</text>
+  <text x="852" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Deep native integration with IAM database authentication, KMS CMK &amp; Cloud Audit logs.</text>
+
+  <rect x="834" y="348" width="710" height="132" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="852" y="372" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCD34D">2. Provisioned via IaC / GitOps Into Private VPC Endpoints</text>
+  <text x="852" y="396" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Provision instances through Terraform / OpenTofu or Crossplane / ACK / ASO claims.</text>
+  <text x="852" y="418" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Zero public IP: attach AWS PrivateLink, GCP Private Service Connect or Azure Private Link.</text>
+  <text x="852" y="440" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Sync connection endpoints &amp; rotated credentials into K8s Pods via ESO + Workload ID.</text>
+
+  <rect x="834" y="494" width="710" height="114" rx="10" fill="#0F172A" stroke="#64748B" stroke-width="1.2" />
+  <text x="852" y="518" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">3. Trade-Offs: Per-Instance Cost Premium &amp; Multi-Cloud Friction</text>
+  <text x="852" y="542" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• 30–60% compute/IOPS markup over raw EC2/GCE/VM nodes + costly dev/preview sprawl.</text>
+  <text x="852" y="564" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Proprietary extensions (Aurora I/O, AlloyDB columnar) increase provider lock-in.</text>
+  <text x="852" y="586" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Still requires client-side connection pooling &amp; schema migration discipline (Atlas/Liquibase).</text>
+
+  <rect x="834" y="622" width="710" height="44" rx="8" fill="#2E1065" />
+  <text x="1189" y="644" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#F3E8FF">Best For: Lean Teams, Regulated Hyperscaler Production &amp; Zero Stateful K8s Toil</text>
+
+  <!-- ZONE 2: DECISION MATRIX -->
+  <rect x="36" y="704" width="1528" height="340" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#pg-shadow)" />
+  <text x="56" y="730" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. ARCHITECTURAL DECISION MATRIX: WHEN TO PICK CLOUDNATIVEPG VS. MANAGED CLOUD DBaaS</text>
+
+  <rect x="56" y="756" width="484" height="266" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
+  <text x="74" y="782" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">Pick CloudNativePG on K8s When:</text>
+  <text x="74" y="814" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ On-prem, Sovereign EU or Air-Gapped clusters.</text>
+  <text x="74" y="838" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Multi-cloud parity without proprietary APIs.</text>
+  <text x="74" y="862" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ High fleet count (50+ DBs) where per-RDS</text>
+  <text x="86" y="880" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">base costs wreck unit FinOps economics.</text>
+  <text x="74" y="904" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Ephemeral preview DBs cloned via GitOps PRs.</text>
+  <rect x="74" y="968" width="448" height="36" rx="6" fill="#064E3B" />
+  <text x="298" y="986" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Requires disciplined storage + restore Game Days</text>
+
+  <rect x="558" y="756" width="484" height="266" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.3" />
+  <text x="576" y="782" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#DDD6FE">Pick Managed DBaaS When:</text>
+  <text x="576" y="814" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">✓ Small platform team (&lt; 6 engineers) with</text>
+  <text x="588" y="832" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">no dedicated stateful Kubernetes DBA skills.</text>
+  <text x="576" y="856" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">✓ Core transactional ledger on single cloud</text>
+  <text x="588" y="874" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">requiring vendor-backed HA SLA &amp; compliance.</text>
+  <text x="576" y="898" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">✓ Cluster upgrades happen via tear-down &amp; rebuild.</text>
+  <rect x="576" y="968" width="448" height="36" rx="6" fill="#2E1065" />
+  <text x="800" y="986" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#F3E8FF">Zero stateful pod risk during K8s upgrades</text>
+
+  <rect x="1060" y="756" width="484" height="266" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="1078" y="782" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FCD34D">The 2026 Hybrid Enterprise Pattern</text>
+  <text x="1078" y="814" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">1. Keep Dev / CI / RAG pgvector / Microservice DBs</text>
+  <text x="1090" y="832" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">on CloudNativePG inside Kubernetes (cheap &amp; fast).</text>
+  <text x="1078" y="856" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">2. Run Tier-0 Billing / Identity / ERP ledgers on</text>
+  <text x="1090" y="874" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Managed Multi-AZ DBaaS behind Private Endpoints.</text>
+  <text x="1078" y="898" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">3. Expose both uniformly to devs via Backstage</text>
+  <text x="1090" y="916" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">&amp; Crossplane / Terraform templates + ESO.</text>
+  <rect x="1078" y="968" width="448" height="36" rx="6" fill="#78350F" />
+  <text x="1302" y="986" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FEF3C7">Matches workload criticality to operational cost</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">CloudNativePG · LocalPV · WAL/PITR · RDS · Cloud SQL · Azure</text>
+</svg>

@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="aiinf-title aiinf-desc">
+  <title id="aiinf-title">AI Inference Serving and GPU Scheduling on Kubernetes</title>
+  <desc id="aiinf-desc">Nubenetes architectural blueprint for Kubernetes AI inference serving using Gateway API Inference Extension, vLLM, KServe, llm-d, LeaderWorkerSet, Kueue, and Dynamic Resource Allocation (DRA).</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ai-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="35%" stop-color="#8B5CF6" />
+      <stop offset="70%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10B981" />
+    </marker>
+    <filter id="ai-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ai-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ai-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">AI Inference Serving &amp; GPU Scheduling on Kubernetes</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Gateway API Inference Extension · vLLM / KServe / llm-d · LeaderWorkerSet · Kueue &amp; DRA (2026)</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#DDD6FE">K8S AI INFERENCE · GPU FINOPS</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="290" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="185" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Gateway API: KV-Cache &amp; LoRA Routing</text>
+
+  <rect x="342" y="104" width="305" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="494" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">vLLM / KServe / llm-d Disaggregated P/D</text>
+
+  <rect x="659" y="104" width="285" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="801" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Kueue Quotas + K8s DRA Devices</text>
+
+  <rect x="956" y="104" width="280" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1096" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">LWS Multi-Node + TTFT / TPOT FinOps</text>
+
+  <!-- ZONE 1: REQUEST & MODEL-AWARE INFERENCE ROUTING -->
+  <rect x="36" y="148" width="1528" height="232" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ai-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. INGRESS &amp; MODEL-AWARE ROUTING PLANE (REPLACING BLIND ROUND-ROBIN LOAD BALANCING)</text>
+
+  <rect x="56" y="194" width="270" height="164" rx="10" fill="#0F172A" stroke="#64748B" stroke-width="1.4" />
+  <text x="74" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F1F5F9">Apps, Agents &amp; Gateways</text>
+  <text x="74" y="241" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#94A3B8">OpenAI /v1/chat · LiteLLM Proxy</text>
+  <text x="74" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Streams SSE token responses.</text>
+  <text x="74" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Sends model + LoRA adapter ID.</text>
+  <text x="74" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Critical vs. batch SLO priority.</text>
+  <rect x="74" y="330" width="234" height="20" rx="5" fill="#1E293B" />
+  <text x="191" y="340" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#BAE6FD">Priority: realtime vs. async</text>
+
+  <line x1="326" y1="276" x2="368" y2="276" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-sky)" />
+
+  <rect x="372" y="194" width="560" height="164" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="392" y="218" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Gateway API Inference Extension (InferencePool + EPP)</text>
+  <text x="392" y="241" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">InferenceObjective · InferencePool · Endpoint Picker (EPP)</text>
+  <text x="392" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Prefix / KV-Cache Affinity: routes prompts to pods already holding matching prefix blocks.</text>
+  <text x="392" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Saturation-Aware Picking: reads live vLLM queue depth &amp; KV-cache % before dispatching.</text>
+  <text x="392" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• LoRA Multiplexing &amp; Load Shedding: protects critical requests from batch queue spikes.</text>
+  <rect x="392" y="330" width="520" height="20" rx="5" fill="#0C4A6E" />
+  <text x="652" y="340" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#E0F2FE">Eliminates cold prompt prefill recomputation across replicas</text>
+
+  <line x1="932" y1="276" x2="974" y2="276" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-sky)" />
+
+  <rect x="978" y="194" width="566" height="164" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.6" />
+  <text x="998" y="218" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#DDD6FE">Model Weights &amp; Runtime Serving Layer</text>
+  <text x="998" y="241" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#C4B5FD">vLLM · SGLang · KServe InferenceService · llm-d</text>
+  <text x="998" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Continuous Batching + PagedAttention / RadixAttention maximizes token/sec/GPU.</text>
+  <text x="998" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• llm-d Disaggregated Serving: splits compute-bound Prefill from memory-bound Decode.</text>
+  <text x="998" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Decoupled Weights: streamed from NVMe cache, OCI artifacts, or S3/GCS ModelCar.</text>
+  <rect x="998" y="330" width="526" height="20" rx="5" fill="#2E1065" />
+  <text x="1261" y="340" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#EDE9FE">Never bake multi-GB Safetensors inside application container images</text>
+
+  <!-- ZONE 2: SCHEDULING, QUEUEING & HARDWARE ALLOCATION -->
+  <rect x="36" y="396" width="1528" height="318" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ai-shadow)" />
+  <text x="56" y="420" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. GPU QUEUEING, TOPOLOGY &amp; HARDWARE ORCHESTRATION PLANE</text>
+
+  <!-- Card A: Kueue & Multi-Tenant Quotas -->
+  <rect x="56" y="442" width="484" height="252" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="76" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Kueue (Queueing &amp; Multi-Tenant Fair Sharing)</text>
+  <text x="76" y="491" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">LocalQueue · ClusterQueue · ResourceFlavor</text>
+  <text x="76" y="520" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Prevents deadlocks by admitting gang-scheduled jobs</text>
+  <text x="86" y="539" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">only when full GPU quota is free.</text>
+  <text x="76" y="564" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Borrows idle GPUs across teams and preempts</text>
+  <text x="86" y="583" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">low-priority fine-tuning during traffic spikes.</text>
+  <text x="76" y="608" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Supports spot/preemptible vs. reserved H100/B200 tiers.</text>
+  <rect x="76" y="638" width="444" height="36" rx="8" fill="#064E3B" />
+  <text x="298" y="656" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Queue admission before Pod creation stops Pending chaos</text>
+
+  <!-- Card B: Dynamic Resource Allocation (DRA) -->
+  <rect x="558" y="442" width="484" height="252" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="578" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Dynamic Resource Allocation (DRA)</text>
+  <text x="578" y="491" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">ResourceClaim · DeviceClass · CDI Drivers</text>
+  <text x="578" y="520" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Replaces rigid integer limits (nvidia.com/gpu: 1)</text>
+  <text x="588" y="539" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">with structured DeviceClass capability queries.</text>
+  <text x="578" y="564" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Selects VRAM capacity, NVLink / RoCE domains,</text>
+  <text x="588" y="583" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">and dynamic MIG profiles (1g.10gb to 7g.80gb).</text>
+  <text x="578" y="608" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Enables safe multi-container GPU sharing &amp; isolation.</text>
+  <rect x="578" y="638" width="444" height="36" rx="8" fill="#0C4A6E" />
+  <text x="800" y="656" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#E0F2FE">Topology-aware accelerator allocation in core K8s</text>
+
+  <!-- Card C: LeaderWorkerSet & Node Autoscaling -->
+  <rect x="1060" y="442" width="484" height="252" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.6" />
+  <text x="1080" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCD34D">LeaderWorkerSet (LWS) &amp; Node Provisioners</text>
+  <text x="1080" y="491" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FDE68A">LWS CRD · Karpenter GPU NodePool · GKE/EKS</text>
+  <text x="1080" y="520" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Treats multi-node tensor/pipeline parallel replicas</text>
+  <text x="1090" y="539" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">as a single atomic unit during rollouts &amp; failures.</text>
+  <text x="1080" y="564" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Coordinates RDMA / NCCL / EFA fabric across nodes</text>
+  <text x="1090" y="583" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">when 70B–671B MoE weights exceed 1 node.</text>
+  <text x="1080" y="608" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Karpenter scales &amp; consolidates GPU VMs in seconds.</text>
+  <rect x="1080" y="638" width="444" height="36" rx="8" fill="#78350F" />
+  <text x="1302" y="656" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FEF3C7">Atomic multi-host serving + rapid GPU node scale-down</text>
+
+  <!-- ZONE 3: GPU TELEMETRY, SLO METRICS & COST OPTIMIZATION -->
+  <rect x="36" y="730" width="1528" height="314" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ai-shadow)" />
+  <text x="56" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">3. GPU OBSERVABILITY, SLO AUTOSCALING METRICS &amp; INFERENCE FINOPS MATRIX</text>
+
+  <!-- Left 4 Metrics -->
+  <rect x="56" y="776" width="740" height="248" rx="10" fill="#0F172A" stroke="#475569" stroke-width="1.4" />
+  <text x="76" y="802" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">4 Production Signals That Drive Autoscale &amp; Alerting</text>
+
+  <rect x="76" y="822" width="338" height="86" rx="8" fill="#0B1528" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="92" y="844" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#7DD3FC">TTFT (Time To First Token)</text>
+  <text x="92" y="866" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Prefill latency &amp; queue wait time.</text>
+  <text x="92" y="886" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Fix: prefix caching + prefill replicas.</text>
+
+  <rect x="434" y="822" width="342" height="86" rx="8" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="450" y="844" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#DDD6FE">TPOT (Time Per Output Token)</text>
+  <text x="450" y="866" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Memory bandwidth &amp; batch pressure.</text>
+  <text x="450" y="886" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Fix: tensor parallelism or FP8/NVFP4.</text>
+
+  <rect x="76" y="922" width="338" height="86" rx="8" fill="#052E2B" stroke="#10B981" stroke-width="1.2" />
+  <text x="92" y="944" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#6EE7B7">KV-Cache Usage &amp; Wait Queue</text>
+  <text x="92" y="966" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">Primary signal for KEDA / HPA scaling.</text>
+  <text x="92" y="986" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#A7F3D0">Scale before requests spill or swap.</text>
+
+  <rect x="434" y="922" width="342" height="86" rx="8" fill="#1F160A" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="450" y="944" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#FCD34D">DCGM SM Occupancy &amp; ECC</text>
+  <text x="450" y="966" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">Detects CPU bottlenecks &amp; GPU health.</text>
+  <text x="450" y="986" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FDE68A">Auto-cordon nodes on Xid / SRAM faults.</text>
+
+  <!-- Right Decision Matrix -->
+  <rect x="816" y="776" width="728" height="248" rx="10" fill="#0F172A" stroke="#475569" stroke-width="1.4" />
+  <text x="836" y="802" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">Architectural Decision Guide: Managed API vs. Self-Hosted K8s</text>
+
+  <rect x="836" y="824" width="688" height="58" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+  <text x="852" y="844" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#7DD3FC">Managed API / Serverless (Bedrock, Vertex AI, Azure AI Foundry)</text>
+  <text x="852" y="865" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Best for frontier reasoning models, spiky traffic, and rapid prototyping without GPU ops overhead.</text>
+
+  <rect x="836" y="892" width="688" height="58" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1" />
+  <text x="852" y="912" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Kubernetes Inference Stack (vLLM + KServe + Gateway API + DRA)</text>
+  <text x="852" y="933" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Wins on sustained high-volume open-weight traffic, strict EU data residency, and custom LoRA SLAs.</text>
+
+  <rect x="836" y="960" width="688" height="48" rx="8" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1" />
+  <text x="1180" y="984" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Hybrid Golden Rule: Route frontier/fallback via LiteLLM/AI Gateway; self-host predictable open weights on K8s.</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · AI Inference Serving &amp; GPU Scheduling on Kubernetes</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">vLLM · KServe · Kueue · DRA · LWS · Gateway API</text>
+</svg>

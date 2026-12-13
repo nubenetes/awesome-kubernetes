@@ -36,6 +36,14 @@ Containerizing AI services (`11.5%`) requires balancing image size, security, an
 
 ## Kubernetes Inference Serving and Gateway Routing
 
+<center markdown="1">
+
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes](images/nubenetes_k8s_ai_inference_gpu_serving.svg)](images/nubenetes_k8s_ai_inference_gpu_serving.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — AI Inference Serving and GPU Scheduling on Kubernetes:** Self-host open-weight LLMs efficiently using **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool` KV-cache &amp; LoRA routing), **[vLLM](https://docs.vllm.ai/en/latest/)** / **[KServe](https://kserve.github.io/website/)** / `llm-d` with `LeaderWorkerSet` multi-node serving, **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** gang queueing, and Kubernetes **[Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** scaled on `TTFT`, `TPOT`, and `KV-Cache %`. See the **[V2 AI Inference Blueprint](/ai-eng-infra-cloud/#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes)**.
+
 When unit economics, privacy, or air-gapped sovereignty require self-hosted models on **Kubernetes (`14.9%`)**, AI Engineers deploy:
 
 - **High-Throughput Inference Engines**: **[vLLM](https://github.com/vllm-project/vllm)** (PagedAttention, continuous batching) and **[SGLang](https://github.com/sgl-project/sglang)** (RadixAttention KV-cache reuse).

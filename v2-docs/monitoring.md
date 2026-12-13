@@ -82,6 +82,54 @@ description: "Top Monitoring resources for 2026, AI-ranked: Awesome Sysadmin, Gl
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Observability Skills Plugin (Ignite 2026 Blog)](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)** · **[GitHub Copilot for Azure Marketplace](https://github.com/microsoft/GitHub-Copilot-for-Azure)** · **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** · **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** · [Microsoft Azure](azure.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Grafana 13.3.2 OSS](grafana.md).*
 
+## Architectural Blueprint: OpenTelemetry Collector Architecture and Telemetry FinOps
+
+!!! info "Own Your Telemetry Economics With Two-Tier Collector Pipelines (`Agent DaemonSet → Gateway Pool`)"
+    Instrumenting applications cleanly with **[OpenTelemetry Collector (`OTLP`)](https://opentelemetry.io/docs/collector/)** and zero-code kernel `eBPF` (**[Grafana Beyla](https://grafana.com/docs/beyla/latest/)**) is only half the architecture. The biggest operational and FinOps lever lies inside the **[Collector Deployment Topology](https://opentelemetry.io/docs/collector/deployment/)**: separate lightweight per-node **`Agent` DaemonSets** (`k8sattributes` + `memory_limiter` + `loadbalancingexporter` keyed by `TraceID`) from horizontally scaled **`Gateway` Deployments** running stateful **Tail Sampling**, PII redaction, cardinality pruning, and vendor-neutral fan-out — cutting observability ingest spend by **40–70%** without re-coding applications.
+
+<center markdown="1">
+
+[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes showing Agent DaemonSet, TraceID Load Balancing, Gateway Tail Sampling, eBPF Beyla, and Multi-Backend Exporters](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)
+
+</center>
+
+### Two-Tier Topology and Telemetry FinOps Levers
+
+| FinOps / Architecture Lever | Where It Runs | Concrete Production Policy | Typical Impact |
+| :--- | :--- | :--- | :--- |
+| **Node Metadata &amp; Backpressure** | **Tier 1 Agent (`DaemonSet`)** | Always keep `memory_limiter` first and `k8sattributes` local so pods never traverse cross-AZ links for metadata enrichment | Prevents OOMKills &amp; saves cross-AZ egress |
+| **Trace-Aware Load Balancing** | **Tier 1 → Tier 2 Edge** | Export OTLP spans via `loadbalancing` hashed on `traceID` so every span in one trace lands on the same Gateway pod | Prerequisite for accurate **Tail Sampling** |
+| **Smart Tail Sampling + `spanmetrics`** | **Tier 2 Gateway (`Deployment`)** | Derive `RED` metrics first, then keep `100%` of errors/`5xx` + slow traces (`&gt; 1s`) and only `5–10%` of healthy `200 OK` baseline spans | **70–90%** trace storage savings with `100%` exact SLOs |
+| **High-Cardinality Label Drop** | **Tier 2 Gateway (`Deployment`)** | Strip unbounded `user_id`, `request_uuid`, or ephemeral pod IP labels via `transform` / `filter` processors before Prometheus export | Prevents TSDB cardinality explosions &amp; overages |
+| **Zero-Code Kernel `eBPF`** | **Kernel / Host (`DaemonSet`)** | Run **[Grafana Beyla](https://grafana.com/docs/beyla/latest/)** or Cilium Hubble alongside OTel Agents to emit `HTTP/gRPC` RED metrics automatically | Instant coverage for legacy &amp; polyglot services |
+
+```yaml
+# Conceptual Tier-2 OTel Gateway Pipeline (Tail Sampling + Cardinality Guard)
+processors:
+  memory_limiter:
+    check_interval: 1s
+    limit_mib: 1536
+  tail_sampling:
+    decision_wait: 10s
+    policies:
+      - name: errors-always
+        type: status_code
+        status_code: { status_codes: [ERROR] }
+      - name: slow-traces
+        type: latency
+        latency: { threshold_ms: 1000 }
+      - name: baseline-sample
+        type: probabilistic
+        probabilistic: { sampling_percentage: 5 }
+```
+
+### Official Documentation and References
+
+- **[OpenTelemetry Collector Overview](https://opentelemetry.io/docs/collector/)** &amp; **[Collector Deployment Patterns](https://opentelemetry.io/docs/collector/deployment/)** — Canonical Agent vs. Gateway architecture, receivers, processors, and OTLP fan-out.
+- **[Grafana Beyla eBPF Auto-Instrumentation](https://grafana.com/docs/beyla/latest/)** — Zero-code `eBPF` HTTP/gRPC span and RED metric generation natively exported via OpenTelemetry `OTLP`.
+
+*Cross-Linked Hubs: [7 Pillars with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Datadog and Bits AI](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai) · [FinOps Architecture](finops.md).*
+
 
 ## Application Performance Management APM
 

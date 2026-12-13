@@ -45,6 +45,22 @@
 
 </center>
 
+<center markdown="1">
+
+[![GitOps Secrets Management on Kubernetes Compared by Nubenetes](images/nubenetes_gitops_secrets_management_compared.svg)](images/nubenetes_gitops_secrets_management_compared.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — GitOps Secrets Management Compared**: Anchor credentials on **OIDC Workload Identity / SPIFFE**, then choose between **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** (CNCF Incubating enterprise default), **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)**, **[Mozilla SOPS](https://getsops.io/)** (`KMS` / `Age`), and the **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)** (`tmpfs` RAM isolation). Explore the **[V2 GitOps Secrets Matrix](/gitops/#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)**.
+
+<center markdown="1">
+
+[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`)**: Automate closed-loop Canary and Blue/Green rollouts over **Kubernetes Gateway API `HTTPRoute`** with live Prometheus/OTel rollbacks via **[Argo Rollouts](https://argoproj.github.io/argo-rollouts/)** or **[Flux CD](https://fluxcd.io/flux/) + [Flagger](https://docs.flagger.app/)**. Explore the **[V2 Progressive Delivery Comparison](/gitops/#architectural-blueprint-progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)**.
+
 > **Architectural Blueprint ([V2 GitOps Hub](/gitops/) · [Reference Repo `nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)):** Following **OpenGitOps** end-to-end by combining **Backstage Scaffolder** YAML inventory PRs, declarative **Jenkins `JCasC` + Job DSL** pipelines (`removedJobAction('DELETE')`), and **Argo CD `ServerSideApply` & Sync Waves** across Day-1 bootstrap, immutable `dev → pre → pro` promotion, and Day-3 automated decommissioning.
 
 - [==gitops.tech== 🌟](https://www.gitops.tech)

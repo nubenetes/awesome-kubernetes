@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="pd-title pd-desc">
+  <title id="pd-title">Progressive Delivery and GitOps Engines: Argo CD and Argo Rollouts vs. Flux and Flagger</title>
+  <desc id="pd-desc">Nubenetes architectural blueprint comparing GitOps progressive delivery stacks: Argo CD with Argo Rollouts vs. Flux CD with Flagger, using Kubernetes Gateway API weighted traffic splitting and automated Prometheus/OTel rollbacks.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="pd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="pd-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="40%" stop-color="#38BDF8" />
+      <stop offset="75%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <marker id="arr-pd-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <filter id="pd-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#pd-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#pd-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Progressive Delivery &amp; GitOps: Argo CD + Argo Rollouts vs. Flux + Flagger</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#FCD34D">Canary &amp; Blue/Green Traffic Shifting via Kubernetes Gateway API · Automated Metric Gates · Instant Zero-Human Rollbacks</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#BAE6FD">CNCF GRADUATED GITOPS + CANARY</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="290" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="185" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Gateway API HTTPRoute Weight Shifting</text>
+
+  <rect x="342" y="104" width="305" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="494" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Prometheus / Datadog / OTel SLO Gates</text>
+
+  <rect x="659" y="104" width="305" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="811" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Argo Rollouts: Rich UI + Rollout CRD</text>
+
+  <rect x="976" y="104" width="300" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="1126" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Flux + Flagger: Wraps Standard Deployments</text>
+
+  <!-- ZONE 1: CLOSED-LOOP CANARY EXECUTION PIPELINE -->
+  <rect x="36" y="148" width="1528" height="296" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#pd-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. CLOSED-LOOP PROGRESSIVE DELIVERY EXECUTION LIFECYCLE (REPLACING BLIND ROLLINGUPDATE)</text>
+
+  <!-- 5 Pipeline Boxes -->
+  <rect x="56" y="200" width="256" height="220" rx="10" fill="#0F172A" stroke="#64748B" stroke-width="1.4" />
+  <text x="74" y="226" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#F8FAFC">1. GitOps Trigger</text>
+  <text x="74" y="248" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#94A3B8">Argo CD / Flux Image Auto</text>
+  <text x="74" y="280" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• CI pushes new tag/digest</text>
+  <text x="84" y="298" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">into Gitops repo.</text>
+  <text x="74" y="324" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Argo CD / Flux syncs new</text>
+  <text x="84" y="342" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">revision cleanly to cluster.</text>
+  <rect x="74" y="376" width="220" height="28" rx="6" fill="#1E293B" />
+  <text x="184" y="390" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11" fill="#BAE6FD">Audited Git SHA History</text>
+
+  <line x1="312" y1="310" x2="346" y2="310" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-pd-sky)" />
+
+  <rect x="350" y="200" width="270" height="220" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="368" y="226" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">2. Progressive Controller</text>
+  <text x="368" y="248" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">Argo Rollouts / Flagger</text>
+  <text x="368" y="280" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Spawns Canary pods alongside</text>
+  <text x="378" y="298" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Stable baseline ReplicaSet.</text>
+  <text x="368" y="324" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Pauses full promotion until</text>
+  <text x="378" y="342" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">step weights &amp; checks pass.</text>
+  <rect x="368" y="376" width="234" height="28" rx="6" fill="#0C4A6E" />
+  <text x="485" y="390" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11" fill="#E0F2FE">5% -&gt; 25% -&gt; 50% -&gt; 100%</text>
+
+  <line x1="620" y1="310" x2="654" y2="310" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-pd-sky)" />
+
+  <rect x="658" y="200" width="276" height="220" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="676" y="226" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FCD34D">3. Gateway API Splitting</text>
+  <text x="676" y="248" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FDE68A">HTTPRoute · Envoy / Cilium / Istio</text>
+  <text x="676" y="280" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Mutates HTTPRoute backend</text>
+  <text x="686" y="298" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">weights at L7 precision.</text>
+  <text x="676" y="324" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Supports header mirroring &amp;</text>
+  <text x="686" y="342" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">internal QA header routing.</text>
+  <rect x="676" y="376" width="240" height="28" rx="6" fill="#78350F" />
+  <text x="796" y="390" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11" fill="#FEF3C7">Sub-percent L7 traffic control</text>
+
+  <line x1="934" y1="310" x2="968" y2="310" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-pd-sky)" />
+
+  <rect x="972" y="200" width="276" height="220" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.5" />
+  <text x="990" y="226" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">4. Live Metric Analysis</text>
+  <text x="990" y="248" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">Prometheus · OTel · Datadog</text>
+  <text x="990" y="280" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Evaluates HTTP 5xx rate,</text>
+  <text x="1000" y="298" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">p99 latency &amp; error budgets.</text>
+  <text x="990" y="324" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Compares canary slice vs.</text>
+  <text x="1000" y="342" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">stable baseline in real time.</text>
+  <rect x="990" y="376" width="240" height="28" rx="6" fill="#064E3B" />
+  <text x="1110" y="390" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11" fill="#ECFDF5">SLO &lt; 0.5% 5xx · p99 &lt; 250ms</text>
+
+  <line x1="1248" y1="310" x2="1282" y2="310" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-pd-sky)" />
+
+  <rect x="1286" y="200" width="258" height="220" rx="10" fill="#1F1215" stroke="#EF4444" stroke-width="1.5" />
+  <text x="1304" y="226" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FCA5A5">5. Promote or Abort</text>
+  <text x="1304" y="248" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FECACA">Automated Closed-Loop Gate</text>
+  <text x="1304" y="280" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Pass: Traffic shifts to 100%,</text>
+  <text x="1316" y="298" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">old ReplicaSet scales to zero.</text>
+  <text x="1304" y="324" dominant-baseline="central" class="font-sans" font-size="12" fill="#FECACA">✗ Fail: Instant 0% traffic cut</text>
+  <text x="1316" y="342" dominant-baseline="central" class="font-sans" font-size="12" fill="#FECACA">&amp; Slack / PagerDuty webhook.</text>
+  <rect x="1304" y="376" width="222" height="28" rx="6" fill="#450A0A" />
+  <text x="1415" y="390" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11" fill="#FECACA">Zero Blast Radius Recovery</text>
+
+  <!-- ZONE 2: STACK COMPARISON -->
+  <rect x="36" y="466" width="750" height="578" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.6" filter="url(#pd-shadow)" />
+  <text x="56" y="494" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">STACK A: ARGO CD + ARGO ROLLOUTS (CNCF GRADUATED)</text>
+  <text x="56" y="518" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#BAE6FD">Rollout CRD · AnalysisTemplate · Argo CD UI &amp; CLI Visual Inspector</text>
+
+  <text x="56" y="556" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#E0F2FE">Architectural Design</text>
+  <text x="56" y="582" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Replaces Kubernetes `Deployment` manifest with custom `Rollout` CRD.</text>
+  <text x="56" y="606" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Decouples metric definitions via reusable `AnalysisTemplate` &amp; `ClusterAnalysisTemplate`.</text>
+  <text x="56" y="630" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Natively embedded inside Argo CD Resource Tree UI and dedicated `kubectl argo rollouts` plugin.</text>
+
+  <text x="56" y="672" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#E0F2FE">Key Capabilities</text>
+  <text x="56" y="698" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Canary, Blue/Green (preview vs. active Service), Traffic Mirroring &amp; A/B Experiments.</text>
+  <text x="56" y="722" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Native Gateway API plugin (`argoproj-labs/rollouts-plugin-trafficrouter-gatewayapi`).</text>
+  <text x="56" y="746" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Pause steps (`pause: {}` or `pause: {duration: 10m}`) for manual approval gates.</text>
+  <text x="56" y="770" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Metric providers: Prometheus, Datadog, Kayenta, Wavefront, Webhooks &amp; K8s Jobs.</text>
+
+  <text x="56" y="812" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#FDE68A">Watch-Out</text>
+  <text x="56" y="836" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">- Replacing `kind: Deployment` with `kind: Rollout` requires updating third-party Helm charts</text>
+  <text x="66" y="856" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">or referencing `workloadRef` to point back at an existing Deployment.</text>
+
+  <rect x="56" y="968" width="710" height="48" rx="8" fill="#0C4A6E" />
+  <text x="411" y="992" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#E0F2FE">Best When Standardizing on Argo CD + Developer UI &amp; Blue/Green Preview Environments</text>
+
+  <!-- STACK B: FLUX + FLAGGER -->
+  <rect x="814" y="466" width="750" height="578" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.6" filter="url(#pd-shadow)" />
+  <text x="834" y="494" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#DDD6FE">STACK B: FLUX CD + FLAGGER (CNCF GRADUATED)</text>
+  <text x="834" y="518" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#C4B5FD">Canary CRD Wrapper · Zero Deployment Mutation · Controller-First GitOps</text>
+
+  <text x="834" y="556" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#EDE9FE">Architectural Design</text>
+  <text x="834" y="582" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Keeps your upstream `kind: Deployment` untouched — adds a sibling `Canary` CRD.</text>
+  <text x="834" y="606" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Flagger generates primary/canary Services &amp; routes automatically without chart edits.</text>
+  <text x="834" y="630" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Minimal memory footprint paired with Flux Kustomization / HelmRelease reconciliation.</text>
+
+  <text x="834" y="672" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#EDE9FE">Key Capabilities</text>
+  <text x="834" y="698" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Canary, Blue/Green, A/B Header Testing &amp; Automated Load Testing webhooks (k6 / hey).</text>
+  <text x="834" y="722" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ First-class Gateway API, Istio, Linkerd, Cilium, Contour, and NGINX Ingress support.</text>
+  <text x="834" y="746" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Native Flux Notification Controller alerts to GitHub PR status, Slack, and MS Teams.</text>
+  <text x="834" y="770" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">+ Easy zero-lock-in adoption or removal on existing production Helm workloads.</text>
+
+  <text x="834" y="812" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#FDE68A">Watch-Out</text>
+  <text x="834" y="836" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">- No built-in Argo-style web GUI out of the box (pairs with Grafana / Headlamp / Capacitor);</text>
+  <text x="844" y="856" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">Flagger clones the target Deployment into `-primary`, requiring HPA target alignment.</text>
+
+  <rect x="834" y="968" width="710" height="48" rx="8" fill="#2E1065" />
+  <text x="1189" y="992" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#F3E8FF">Best When Standardizing on Flux + Pure Kubernetes APIs &amp; Untouched Helm Charts</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Progressive Delivery &amp; GitOps: Argo Rollouts vs. Flagger</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">Argo CD · Argo Rollouts · Flux · Flagger · Gateway API</text>
+</svg>
