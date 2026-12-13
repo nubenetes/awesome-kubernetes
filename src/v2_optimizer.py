@@ -2519,7 +2519,7 @@ class V2VisionEngine:
             "    - Use Serverless Containers (`5–25` apps) for scale-to-zero burst savings; adopt **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)/[EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)/[GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview)/[OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** when `15+` services, GPU fleets, or `>60–100` steady vCPUs let Karpenter Spot bin-packing beat per-second premiums by `30–55%`.\n"
             "3. **Safe 4-Step Migration Path ([Argo CD](https://argo-cd.readthedocs.io/en/stable/), [FinOps Foundation](https://www.finops.org/framework/))**\n"
             "    - Decouple PostgreSQL &amp; Kafka off the app VM first, keep Bitbucket CI for signed OCI builds while moving CD to Argo CD GitOps, and enforce OpenCost + request limits from Day 1.\n\n"
-            "👉 [**Explore the full FinOps thresholds and migration playbook in Managed Kubernetes →**](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [📺 **Watch 28-Part YouTube Masterclass (PLfL-UbeVCZqs)** ↗](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast** ↗](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA)\n\n"
+            "👉 [**Explore the full FinOps thresholds and migration playbook in Managed Kubernetes →**](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [📺 **Watch 28-Part YouTube Masterclass (PLfL-UbeVCZqs)** ↗](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast** ↗](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA) · [🎓 **Microsoft Learn: AKS for IT Admins (36 Eps)** ↗](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8)\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
@@ -2530,7 +2530,9 @@ class V2VisionEngine:
             "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
             "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
             "<span class=\"devops-stack-badge\">Shared AKS · IDP &amp; Backstage · Multi-Tenancy · Flux / Argo CD · Entra ID &amp; Policy · FinOps</span>\n\n"
-            "[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  <div class=\"devops-stack-actions\" markdown=\"1\">\n\n"
+            "[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" } [🎓 MS Learn AKS Course (36 Eps) ↗](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
             "  </div>\n"
             "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
             "<details class=\"devops-stack-details\" markdown=\"1\">\n"
@@ -2544,7 +2546,7 @@ class V2VisionEngine:
             "    - Declarative GitOps cluster state and progressive app rollouts paired with **[Azure Policy](https://learn.microsoft.com/en-us/azure/aks/use-azure-policy)**, **[Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)**, and CSI Key Vault secrets.\n"
             "3. **Platform Operations, Fleet &amp; FinOps ([NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision), [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about), [Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview))**\n"
             "    - Centralized **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** telemetry, Karpenter/NAP autoscaling, multi-cluster lifecycle, and team cost allocation.\n\n"
-            "👉 [**Explore the full 5-pillar Shared AKS Platform guide and multi-cloud matrix in Azure →**](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks)\n\n"
+            "👉 [**Explore the full 5-pillar Shared AKS Platform guide and multi-cloud matrix in Azure →**](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [🎓 **Official Microsoft Learn: AKS for IT Admins (36 Eps)** ↗](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [📚 **7-Module Syllabus**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists)\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
@@ -5370,7 +5372,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "",
             "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
             f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
-            "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC.",
+            "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
             f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
             "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",

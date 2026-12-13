@@ -1326,7 +1326,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIJp39MsvkeWYYNwMso-HeNT" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIJp39MsvkeWYYNwMso-HeNT" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Cloud at Google I/O 2026</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -1345,7 +1345,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Agent-first workflows from prompt to production</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -2182,7 +2182,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">The Shift Podcast by Microsoft Azure—Agentic Edition</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -2936,7 +2936,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Agentic DevOps Live</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -2976,7 +2976,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">What's new in Android</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -2997,7 +2997,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Developer Keynote (Google I/O '24)</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -3056,7 +3056,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIJuxYe1znksQlhLJ4w8GKCu" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIJuxYe1znksQlhLJ4w8GKCu" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Dialogues at Google I/O 2026</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -3077,7 +3077,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">What's new in Android development tools</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>

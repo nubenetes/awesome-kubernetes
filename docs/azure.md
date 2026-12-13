@@ -361,6 +361,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [freecodecamp.org: Azure Fundamentals Certification (AZ-900) – Pass the Exam With This Free 8-Hour Course](https://www.freecodecamp.org/news/azure-fundamentals-certification-az-900-exam-course)
 - [learn.microsoft.com: Practice Assessments for Microsoft Certifications](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 - [marketplace.visualstudio.com: Learn Cloud 🌟](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud) Guiding first-time cloud users to deploy to Azure PaaS
+- **(2026)** [Microsoft Learn: AKS for IT Admins — Introduction to AKS for IT/Ops Admins (36-Episode Official Video Course by Vinicius Apolinario)](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟 - Official 7-module (~10.5-hour) Microsoft Learn YouTube playlist helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) through hands-on demos.
 
 ## Azure Naming Convention
 

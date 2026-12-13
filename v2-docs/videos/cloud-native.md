@@ -5,6 +5,27 @@
 
 Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curated high-density videos with architectural summaries.
 
+## Azure Kubernetes Service AKS for IT Admins
+
+??? note "🎬 AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)"
+    !!! info "Architectural Summary"
+        Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfdgU1_-HAx8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">Microsoft Learn · Official Vendor Video Playlist</span>
+        <div class="video-lazy-playlist-title">AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Kubernetes
 
 <div id="video-HlAXp0-M6SY" class="v2-video-anchor"></div>

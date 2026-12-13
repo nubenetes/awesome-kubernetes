@@ -233,6 +233,9 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 *Reference Architecture &amp; Credit: **[AKS Microservices Reference Architecture](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices)** · Conceptual inspiration by **[Jesse Wilker (`jessewilker.com`)](https://jessewilker.com/)** · Cross-linked Hubs: [Managed Kubernetes in Public Cloud](managed-kubernetes-in-public-cloud.md) · [Argo CD GitOps](argo.md) · [Terraform and IaC](terraform.md) · [FinOps](finops.md).*
 
+!!! tip "Official Hands-On Video Course — Microsoft Learn: AKS for IT Admins (36 Episodes)"
+    Moving from VMs to shared AKS clusters? Watch Microsoft Principal Cloud Advocate **Vinicius Apolinario's** official 36-episode (7-module, ~10.5-hour) hands-on video series **[AKS for IT Admins on YouTube (Microsoft Learn)](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8)** covering containers, Kubernetes primitives, AKS architecture, networking &amp; storage, Container Insights &amp; Managed Prometheus/Grafana, **AKS Automatic**, **Azure Copilot**, **Azure SRE Agent**, and defense-in-depth cluster security — or [**Browse the Full 7-Module Syllabus in the Video Hub**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists).
+
 ## Architectural Blueprint: Azure 3-Tier Architecture Security Checklist
 
 !!! info "Your Database Should Not Know the Internet Exists (Azure Private Link, ASGs and Managed Identity)"
@@ -2103,6 +2106,8 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 </center>
 
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **28-Part VMs & Docker to Kubernetes FinOps Playlist (1 Podcast + 6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
+
+**Official Vendor Hands-On Course (Microsoft Learn)**: [🎓 **AKS for IT Admins — 36-Episode Series by Vinicius Apolinario (Starts with Ep 1.1: Why Containers? A VM Admin's Perspective)**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [📚 **7-Module Syllabus in Video Hub**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists)
 """,
     "ai.md": """## Architectural Blueprint: The 48-Concept AI Atlas (AI-Agnostic Map from Foundations to Production)
 

@@ -518,7 +518,7 @@ def merge_pinned_videos_into_inventory(
         target_url = spec_url if spec_url in merged else id_to_url.get(spec_vid, spec_url)
         existing = dict(merged.get(target_url) or {})
 
-        for key in ("title", "category", "technology", "year", "language", "stars", "ai_summary", "description"):
+        for key in ("title", "category", "technology", "year", "language", "stars", "ai_summary", "description", "company"):
             if not existing.get(key) and spec.get(key) is not None:
                 existing[key] = spec[key]
 
@@ -530,6 +530,10 @@ def merge_pinned_videos_into_inventory(
             existing["spotlight_label"] = spec["spotlight_label"]
         if spec.get("badge"):
             existing["pin_badge"] = spec["badge"]
+        if spec.get("thumb_video_id"):
+            existing["thumb_video_id"] = spec["thumb_video_id"]
+        if spec.get("hub_href"):
+            existing["hub_href"] = spec["hub_href"]
         if str(existing.get("status") or "").lower() == "dead":
             existing["status"] = "online"
 
@@ -1129,7 +1133,10 @@ def build_video_spotlight_md(
         )
         hub_slug = filename[:-3] if filename.endswith(".md") else filename
         clean_tech = clean_header(entry.get("technology", "Cloud Native")) or "Cloud Native"
-        if video_id:
+        if entry.get("hub_href"):
+            hub_href = str(entry["hub_href"]).strip()
+            watch_href = f"https://www.youtube.com/watch?v={video_id}" if video_id else url
+        elif video_id:
             hub_href = f"/videos/{hub_slug}/#video-{video_id}"
             watch_href = f"https://www.youtube.com/watch?v={video_id}"
         else:
@@ -1171,17 +1178,20 @@ def build_video_spotlight_md(
         dur_str = _format_video_duration(entry)
         dur_badge = f'<span class="video-spotlight-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
 
-        if video_id:
+        thumb_id = video_id or str(entry.get("thumb_video_id") or "").strip()
+        if thumb_id:
+            open_title = f"Open {html_title} in Video Hub"
+            play_label = "▶ Watch" if video_id else "▶ Open Course"
             media_lines = [
-                f'<a href="{hub_href}" class="video-spotlight-card__media" title="Open {html_title} in Video Hub">',
-                f'<img src="https://i.ytimg.com/vi/{video_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />',
+                f'<a href="{hub_href}" class="video-spotlight-card__media" title="{open_title}">',
+                f'<img src="https://i.ytimg.com/vi/{thumb_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />',
                 f'<span class="video-spotlight-card__badge">📌 {badge_text}</span>',
                 lang_badge,
             ]
             if dur_badge:
                 media_lines.append(dur_badge)
             media_lines.extend([
-                '<span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>',
+                f'<span class="video-spotlight-card__play" aria-hidden="true">{play_label}</span>',
                 '</a>',
             ])
         else:
@@ -1737,6 +1747,10 @@ def generate_v2_videos():
                 "discovered_at": entry.get("discovered_at", ""),
                 "stars": entry.get("stars") or 0,
                 "language": entry.get("language", ""),
+                "company": entry.get("company", ""),
+                "source_provenance": entry.get("source_provenance", ""),
+                "is_nubenetes": bool(entry.get("is_nubenetes")),
+                "thumb_video_id": entry.get("thumb_video_id", ""),
             })
 
     if not featured_videos:
@@ -1836,9 +1850,19 @@ def generate_v2_videos():
                     plist_id = extract_playlist_id(v["url"])
                     embed_url = f"https://www.youtube-nocookie.com/embed/videoseries?list={plist_id}" if plist_id else v["url"].replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
                     poster_id = f"playlist-{plist_id}" if plist_id else "embed-lazy"
+                    is_nub = is_nubenetes_video(
+                        v["raw_url"],
+                        {
+                            "company": v.get("company", ""),
+                            "source_provenance": v.get("source_provenance", ""),
+                            "is_nubenetes": v.get("is_nubenetes", False),
+                            "title": v.get("title", ""),
+                        },
+                    )
+                    playlist_badge = "@nubenetes · Curated Architectural Playlist" if is_nub else f"{v.get('company') or 'Official Vendor'} · Official Vendor Video Playlist"
                     content.append(f'    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="{poster_id}" data-video-url="{embed_url}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
                     content.append('      <div class="video-lazy-playlist-poster">')
-                    content.append('        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>')
+                    content.append(f'        <span class="video-lazy-playlist-badge">{playlist_badge}</span>')
                     content.append(f'        <div class="video-lazy-playlist-title">{v["title"]}</div>')
                     content.append('        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>')
                     content.append('      </div>')
@@ -1905,6 +1929,88 @@ def generate_v2_videos():
         overview_content.append(hub_drawers_md)
         overview_content.append("")
     overview_content.extend([
+        "## Official Cloud Vendor Video Courses and Learning Playlists",
+        "",
+        '!!! info "First-Party Hands-On Courses from Cloud Providers (Separate from @nubenetes NotebookLM Tracks)"',
+        '    First-party official video masterclasses from cloud providers (kept strictly independent from `@nubenetes` NotebookLM tracks, Shorts, and Podcasts). Ideal for IT/Ops engineers, VM administrators, and architects moving from traditional infrastructure to managed Kubernetes.',
+        "",
+        "| Provider | Official Course Playlist | Format and Scope | Target Audience and Companion Blueprints |",
+        "| :--- | :--- | :---: | :--- |",
+        "| **Microsoft Learn** | [**AKS for IT Admins — Introduction to AKS for IT/Ops Admins**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) *(by Principal Cloud Advocate Vinicius Apolinario)* | `36 Episodes · 7 Modules (~10.5 Hours) · Nov 2026` | Helps infrastructure & VM admins map VMs, networking, storage, identity, monitoring, **AKS Automatic**, **Azure Copilot**, **Azure SRE Agent**, and defense-in-depth security onto containers, Kubernetes, and **Azure Kubernetes Service (AKS)** via hands-on demos. Companions: [`Shared Multi-Tenant AKS Blueprint`](/azure/#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [`VMs & Docker to Kubernetes FinOps`](/managed-kubernetes-in-public-cloud/#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [`Kubernetes Security in 9 Layers`](/kubernetes-security/#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [`Monitoring & Observability`](/monitoring/) |",
+        "",
+        '<div id="playlist-PLfdgU1_-HAx8" class="v2-video-anchor"></div>',
+        "",
+        '<center markdown="1">',
+        "",
+        '<div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfdgU1_-HAx8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">',
+        '  <img src="https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="Microsoft Learn AKS for IT Admins — 36-Episode Official Playlist" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;">',
+        '  <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">',
+        '    <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>',
+        '  </div>',
+        '</div>',
+        "",
+        '**Microsoft Learn Official Playlist**: Click above to load the embedded 36-episode player, or [**Open `AKS for IT Admins` on YouTube ↗**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8)',
+        "",
+        '</center>',
+        "",
+        '??? note "📚 Expand Complete 36-Episode Syllabus Across 7 Modules (Ep 1.1 – 7.7 · Microsoft Learn)"',
+        "    **Module 1 — Containers for VM Admins (5 Episodes)**",
+        "",
+        "    - **Ep 1.1 (`21:52`)**: [Why Containers? A VM Admin's Perspective](https://www.youtube.com/watch?v=U-0idLC4JKA&list=PLfdgU1_-HAx8)",
+        "    - **Ep 1.2 (`23:22`)**: [How Containers Work Under the Hood](https://www.youtube.com/watch?v=ceLEAGgMkDw&list=PLfdgU1_-HAx8)",
+        "    - **Ep 1.3 (`18:04`)**: [Container Networking Explained for VM Admins](https://www.youtube.com/watch?v=_DRyeD9_joo&list=PLfdgU1_-HAx8)",
+        "    - **Ep 1.4 (`13:27`)**: [Container Storage and Persistence](https://www.youtube.com/watch?v=hwJpmOOfslk&list=PLfdgU1_-HAx8)",
+        "    - **Ep 1.5 (`15:03`)**: [Build and Run Your First Container with Docker](https://www.youtube.com/watch?v=VjNLf_khLmg&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 2 — Kubernetes Core Concepts (6 Episodes)**",
+        "",
+        "    - **Ep 2.1 (`22:19`)**: [Why Kubernetes? From Managing Hosts to Workloads](https://www.youtube.com/watch?v=WWZl7ToHano&list=PLfdgU1_-HAx8)",
+        "    - **Ep 2.2 (`15:25`)**: [Kubernetes Pods: The New Unit of Deployment](https://www.youtube.com/watch?v=DNJDtJiPbQw&list=PLfdgU1_-HAx8)",
+        "    - **Ep 2.3 (`14:17`)**: [Kubernetes Deployments and Scaling](https://www.youtube.com/watch?v=qqTWDG4o3cY&list=PLfdgU1_-HAx8)",
+        "    - **Ep 2.4 (`16:44`)**: [Kubernetes Services and Load Balancing](https://www.youtube.com/watch?v=kNJcUWYEYm0&list=PLfdgU1_-HAx8)",
+        "    - **Ep 2.5 (`11:27`)**: [Kubernetes Namespaces and Multi-Tenancy](https://www.youtube.com/watch?v=LYp1McsbHdc&list=PLfdgU1_-HAx8)",
+        "    - **Ep 2.6 (`18:43`)**: [Kubernetes Ingress and Gateway API: Layer 7 Routing](https://www.youtube.com/watch?v=z9-p1EO4EVs&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 3 — Azure Kubernetes Service (AKS) Foundations (5 Episodes)**",
+        "",
+        "    - **Ep 3.1 (`17:38`)**: [What Is AKS and Why It Matters for IT/Ops](https://www.youtube.com/watch?v=fZd7SSwGDPU&list=PLfdgU1_-HAx8)",
+        "    - **Ep 3.2 (`22:18`)**: [AKS Architecture and Components](https://www.youtube.com/watch?v=lYpc6KUwkkU&list=PLfdgU1_-HAx8)",
+        "    - **Ep 3.3 (`29:56`)**: [Deploying Your First AKS Cluster](https://www.youtube.com/watch?v=jP-S1jlbb8k&list=PLfdgU1_-HAx8)",
+        "    - **Ep 3.4 (`17:36`)**: [Upgrading and Scaling AKS Clusters](https://www.youtube.com/watch?v=0fzQ0WQQ6Gk&list=PLfdgU1_-HAx8)",
+        "    - **Ep 3.5 (`24:54`)**: [Identity and Access in AKS](https://www.youtube.com/watch?v=VVq9le95a4A&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 4 — AKS Networking and Storage (4 Episodes)**",
+        "",
+        "    - **Ep 4.1 (`12:03`)**: [AKS Networking Models Explained](https://www.youtube.com/watch?v=uRGHW4uVQMU&list=PLfdgU1_-HAx8)",
+        "    - **Ep 4.2 (`11:17`)**: [Connecting AKS to Azure Networks](https://www.youtube.com/watch?v=OwZW0AeTL-I&list=PLfdgU1_-HAx8)",
+        "    - **Ep 4.3 (`25:06`)**: [AKS Ingress, Egress and Traffic Flow](https://www.youtube.com/watch?v=poiy3rdiNvI&list=PLfdgU1_-HAx8)",
+        "    - **Ep 4.4 (`17:25`)**: [Persistent Storage in AKS](https://www.youtube.com/watch?v=in-Z4GBl0RE&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 5 — Monitoring, Logging and Troubleshooting (6 Episodes)**",
+        "",
+        "    - **Ep 5.1 (`08:53`)**: [Why Monitoring Is Different in Kubernetes](https://www.youtube.com/watch?v=8HEqiljx9cw&list=PLfdgU1_-HAx8)",
+        "    - **Ep 5.2 (`15:20`)**: [Azure Monitor and Container Insights for AKS](https://www.youtube.com/watch?v=nTiIUCu-SKE&list=PLfdgU1_-HAx8)",
+        "    - **Ep 5.3 (`17:33`)**: [Logging Strategies in Kubernetes](https://www.youtube.com/watch?v=Ts3dORdqhpQ&list=PLfdgU1_-HAx8)",
+        "    - **Ep 5.4 (`19:01`)**: [Kubernetes Health Probes and Self-Healing](https://www.youtube.com/watch?v=U84c_0CJgSo&list=PLfdgU1_-HAx8)",
+        "    - **Ep 5.5 (`24:00`)**: [Managed Prometheus and Grafana for AKS](https://www.youtube.com/watch?v=U1PxFGY8p7M&list=PLfdgU1_-HAx8)",
+        "    - **Ep 5.6 (`31:21`)**: [Troubleshooting Applications on AKS](https://www.youtube.com/watch?v=Z8WCm88RYUY&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 6 — Modern Operations, AKS Automatic and AI SRE (3 Episodes)**",
+        "",
+        "    - **Ep 6.1 (`11:23`)**: [Introduction to AKS Automatic](https://www.youtube.com/watch?v=yZh3kxvFLqY&list=PLfdgU1_-HAx8)",
+        "    - **Ep 6.2 (`18:32`)**: [Using Azure Copilot for AKS](https://www.youtube.com/watch?v=B0XteMMXPx8&list=PLfdgU1_-HAx8)",
+        "    - **Ep 6.3 (`22:06`)**: [Troubleshoot AKS with Azure SRE Agent](https://www.youtube.com/watch?v=IxXqn3F7x5U&list=PLfdgU1_-HAx8)",
+        "",
+        "    **Module 7 — Container and Kubernetes Security (7 Episodes)**",
+        "",
+        "    - **Ep 7.1 (`15:44`)**: [Containers vs. VMs: What Changes for Security](https://www.youtube.com/watch?v=udcvycY_Fu4&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.2 (`12:32`)**: [Container Image Security and Supply Chain Basics](https://www.youtube.com/watch?v=jvRMCg9-M_4&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.3 (`21:55`)**: [Securing Container Registries and Images](https://www.youtube.com/watch?v=0XyEwZ_cT5Y&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.4 (`19:24`)**: [Patching, Updating and Rebuilding Containers](https://www.youtube.com/watch?v=3ESIEJwr5Zc&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.5 (`10:18`)**: [Securing Kubernetes Nodes and Clusters](https://www.youtube.com/watch?v=TsX1Bb5AalA&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.6 (`13:15`)**: [Workload Security in Kubernetes](https://www.youtube.com/watch?v=zdms1OKMn-s&list=PLfdgU1_-HAx8)",
+        "    - **Ep 7.7 (`09:37`)**: [Network Security in Kubernetes](https://www.youtube.com/watch?v=JzLqOAckWHA&list=PLfdgU1_-HAx8)",
+        "",
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
         '!!! info "62 Curated Architectural Tracks · Verified through December 2026"',

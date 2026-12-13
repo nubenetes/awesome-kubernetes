@@ -193,6 +193,7 @@ description: "Interactive visual catalog of all 71 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/azure/#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_azure_shared_aks_platform.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
 </div>
 </div>
 </article>

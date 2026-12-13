@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Microsoft Azure"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 414
-fresh_2025_2026_count: 134
+resource_count: 415
+fresh_2025_2026_count: 135
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md"
@@ -96,6 +96,9 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 </center>
 
 *Reference Architecture &amp; Credit: **[AKS Microservices Reference Architecture](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices)** · Conceptual inspiration by **[Jesse Wilker (`jessewilker.com`)](https://jessewilker.com/)** · Cross-linked Hubs: [Managed Kubernetes in Public Cloud](managed-kubernetes-in-public-cloud.md) · [Argo CD GitOps](argo.md) · [Terraform and IaC](terraform.md) · [FinOps](finops.md).*
+
+!!! tip "Official Hands-On Video Course — Microsoft Learn: AKS for IT Admins (36 Episodes)"
+    Moving from VMs to shared AKS clusters? Watch Microsoft Principal Cloud Advocate **Vinicius Apolinario's** official 36-episode (7-module, ~10.5-hour) hands-on video series **[AKS for IT Admins on YouTube (Microsoft Learn)](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8)** covering containers, Kubernetes primitives, AKS architecture, networking &amp; storage, Container Insights &amp; Managed Prometheus/Grafana, **AKS Automatic**, **Azure Copilot**, **Azure SRE Agent**, and defense-in-depth cluster security — or [**Browse the Full 7-Module Syllabus in the Video Hub**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists).
 
 ## Architectural Blueprint: Azure 3-Tier Architecture Security Checklist
 
@@ -327,6 +330,9 @@ az storage account blob-service-properties update \
 ## Azure Run Command
 
   - [docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands covering Azure Run Command in Azure (learn.microsoft.com).
+## Azure Training And Certifications
+
+  - **(2026)** [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
 ## Azure Virtual Machines
 
   - **(2026)** [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — General availability announcement for Azure Cobalt 200 VMs built on custom 132-core TSMC 3nm Arm Neoverse CSS V3 silicon, delivering up to 50% higher CPU performance and native AKS node pool support.

@@ -567,6 +567,7 @@
 ## Videos
 
 - [youtube: The AKS Community](https://www.youtube.com/@theakscommunity)
+- **(2026)** [Microsoft Learn: AKS for IT Admins — Introduction to AKS for IT/Ops Admins (36-Episode Official Video Course by Vinicius Apolinario)](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟 - Official 7-module (~10.5-hour) Microsoft Learn YouTube playlist helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) through hands-on demos.
 
 <details>
   <summary>Click to expand!</summary>
