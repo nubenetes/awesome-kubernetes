@@ -54,6 +54,89 @@ description: "Curated, AI-ranked Argo resources for the 2026 Cloud Native archit
 
 *Official References &amp; Cross-Linked Hubs: **[Argo CD v3.6.0 Release](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** · **[Argo CD Docs](https://argo-cd.readthedocs.io/en/stable/)** · **[SLSA Framework](https://slsa.dev/)** · **[Sigstore Cosign](https://github.com/sigstore/cosign)** · [Kubernetes GitOps](gitops.md) · [Microsoft Azure](azure.md) · [DevSecOps](devsecops.md).*
 
+## Architectural Blueprint: Multi-Organization GitHub App Authentication in Argo CD (repo-creds and EMU Migrations)
+
+!!! info "One Argo CD Instance, Two GitHub Organizations, Zero Credential Sprawl During GitHub EMU Migrations"
+    When migrating repositories from an existing GitHub organization (`Org A`) to a new **GitHub Enterprise Managed Users (`EMU`)** organization (`Org B`), teams rarely move every repository in a single big-bang cutover. **[Argo CD Repository Credential Templates (`repo-creds`)](https://argo-cd.readthedocs.io/en/stable/user-guide/private-repositories/)** let a single Argo CD instance authenticate cleanly to both organizations using separate **[GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps)**—eliminating per-repository Secrets via **longest URL prefix matching**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Argo CD · Multi-Org GitHub Apps · secret-type: repo-creds · Longest URL Prefix · GitHub EMU Migrations</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
+
+  </div>
+</div>
+
+### How `repo-creds` Credential Templates and Longest URL Prefix Matching Work
+
+1. **Declarative Credential Templates (`argocd.argoproj.io/secret-type: repo-creds`)**:
+   - Store one Kubernetes `Secret` per GitHub organization (or repository subgroup) labeled with `argocd.argoproj.io/secret-type: repo-creds` in the `argocd` namespace, containing `type: git`, the URL prefix (`url`), `githubAppID`, `githubAppInstallationID`, and `githubAppPrivateKey`.
+2. **Longest Matching URL Prefix Tie-Breaking**:
+   - Whenever an `Application` or `ApplicationSet` references a `repoURL`, Argo CD compares it against all `repo-creds` Secrets and selects the template with the **longest matching URL prefix** (e.g., `https://github.com/org-b-emu/core-sec` overrides `https://github.com/org-b-emu`).
+3. **Explicit Repository Overrides Take Top Precedence**:
+   - If a specific repository also has a dedicated `argocd.argoproj.io/secret-type: repository` Secret registered, that exact repository Secret takes precedence over `repo-creds` templates.
+
+### Declarative Multi-Org `repo-creds` Kubernetes Secrets (Placeholders Only)
+
+```yaml
+apiVersion: v1
+kind: Secret
+metadata:
+  name: repo-creds-github-org-a-legacy
+  namespace: argocd
+  labels:
+    argocd.argoproj.io/secret-type: repo-creds
+stringData:
+  type: git
+  url: https://github.com/org-a
+  githubAppID: "<APP_A_ID>"
+  githubAppInstallationID: "<INSTALL_A_ID>"
+  githubAppPrivateKey: |
+    -----BEGIN RSA PRIVATE KEY-----
+    <MANAGED_VIA_EXTERNAL_SECRETS_OPERATOR>
+    -----END RSA PRIVATE KEY-----
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: repo-creds-github-org-b-emu
+  namespace: argocd
+  labels:
+    argocd.argoproj.io/secret-type: repo-creds
+stringData:
+  type: git
+  url: https://github.com/org-b-emu
+  githubAppID: "<APP_B_ID>"
+  githubAppInstallationID: "<INSTALL_B_ID>"
+  githubAppPrivateKey: |
+    -----BEGIN RSA PRIVATE KEY-----
+    <MANAGED_VIA_EXTERNAL_SECRETS_OPERATOR>
+    -----END RSA PRIVATE KEY-----
+```
+
+### Credential Precedence and Gradual GitHub EMU Migration Guide
+
+| Precedence Tier | Secret Label | Matching Scope | Recommended Usage During EMU Migration |
+| :--- | :--- | :--- | :--- |
+| **1. Repository Override** | `argocd.argoproj.io/secret-type: repository` | Exact repository URL | Exception handling when a single critical repo requires isolated credentials or custom TLS/SSH settings. |
+| **2. Scoped Prefix Template** | `argocd.argoproj.io/secret-type: repo-creds` | Longer URL prefix (`https://github.com/org-b-emu/platform-*` or team prefix) | Scopes an elevated GitHub App strictly to sensitive platform/security repos inside the new EMU org. |
+| **3. Org-Wide Template** | `argocd.argoproj.io/secret-type: repo-creds` | Organization URL prefix (`https://github.com/org-a`, `https://github.com/org-b-emu`) | Keeps both organizations simultaneously reachable so teams migrate `Application` URLs gradually, then delete `Org A` Secret post-cutover. |
+
+### Official Documentation and References
+
+- **[Argo CD Private Repositories Guide](https://argo-cd.readthedocs.io/en/stable/user-guide/private-repositories/)** &amp; **[Declarative Setup (`repo-creds` Secrets)](https://argo-cd.readthedocs.io/en/stable/operator-manual/declarative-setup/#repository-credentials)** — Official Argo CD credential template matching, GitHub App keys, and Secret label specification.
+- **[About Creating GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps)** — Fine-grained permissions and short-lived installation access tokens vs. static PATs.
+- **[About GitHub Enterprise Managed Users (`EMU`)](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/understanding-iam-for-enterprises/about-enterprise-managed-users)** — Enterprise identity isolation model driving staged multi-organization repository migrations.
+
+*Cross-Linked Hubs: [Argo CD v3.6 Blueprint](#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Zero-Click-Ops GitOps (`gitops.md`)](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Jenkins &amp; Backstage Patterns](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops).*
+
 
 ## Argo CD
 
