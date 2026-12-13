@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Harness Architecture: Agent = Model + Harness</title>
+  <desc id="desc">Visualizing why Agent = Model + Harness (The Model Reasons, The Harness Acts), covering the 4 core harness responsibilities (Loop, Memory, Guardrails, Observability), Framework vs Harness vs Runtime taxonomy, and Microsoft Agent Framework Harness, Foundry Hosted Agents GA, Ignite 2026 AKS Deployment, and Multi-Cloud equivalents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #A78BFA; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 19px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15.5px; font-weight: 800; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12.5px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 700; fill: #7DD3FC; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="36" y="22" width="1528" height="102" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="36" width="380" height="24" rx="6" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-width="1"/>
+  <text x="70" y="53" class="t-badge">BLUEPRINT #70 · TRACK 3 · AI AGENT HARNESS</text>
+  <text x="58" y="87" class="t-h1">AI Agent Harness Architecture: Agent = Model + Harness</text>
+  <text x="58" y="111" class="t-sub">The Model Reasons, The Harness Acts — Same LLM + Different Harness = Radically Different Production Results</text>
+
+  <!-- Section 1: Core Equation (Model + Harness = Production Agent) -->
+  <!-- Left Card: The Model -->
+  <rect x="36" y="144" width="380" height="390" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="56" y="162" width="196" height="24" rx="12" fill="#38BDF8"/>
+  <text x="154" y="178" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">HALF 1 · THE MODEL</text>
+  <text x="56" y="212" class="t-card-h">Foundation LLM (Reasons)</text>
+  <text x="56" y="236" class="t-muted">Generates plans, next tokens &amp; tool calls</text>
+
+  <rect x="56" y="256" width="340" height="92" rx="12" fill="#111C33" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="282" class="t-sec-h">Frontier &amp; Open-Weight Models</text>
+  <text x="74" y="305" class="t-body">Foundry Models · Gemini 4 / 3.8 Flash</text>
+  <text x="74" y="326" class="t-body">Claude · GPT · vLLM Self-Hosted</text>
+
+  <rect x="56" y="362" width="340" height="150" rx="12" fill="#0D192E" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="5,3"/>
+  <text x="74" y="388" class="t-sec-h" fill="#7DD3FC">Why Model Alone Is Only Half</text>
+  <text x="74" y="412" class="t-body">Stateless between API calls</text>
+  <text x="74" y="434" class="t-body">Cannot execute tools safely alone</text>
+  <text x="74" y="456" class="t-body">Context window overflows quickly</text>
+  <text x="74" y="486" style="font-family:Inter,sans-serif;font-size:13px;font-weight:800;fill:#FBBF24;">The harness shapes results just as much!</text>
+
+  <!-- Plus Sign -->
+  <circle cx="444" cy="339" r="20" fill="#1E293B" stroke="#FBBF24" stroke-width="2"/>
+  <text x="444" y="346" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:24px;font-weight:800;fill:#FBBF24;">+</text>
+
+  <!-- Right Card: The Harness (4 Core Pillars) -->
+  <rect x="472" y="144" width="1092" height="390" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="494" y="162" width="290" height="24" rx="12" fill="#34D399"/>
+  <text x="639" y="178" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">HALF 2 · THE HARNESS (ACTS AROUND LLM)</text>
+  <text x="802" y="179" style="font-family:Inter,sans-serif;font-size:14px;font-weight:700;fill:#A7F3D0;">Software layer turning reasoning tokens into controlled, auditable production actions</text>
+
+  <!-- 4 Harness Cards -->
+  <rect x="494" y="204" width="252" height="308" rx="12" fill="#0B1E1B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="512" y="232" class="t-sec-h" fill="#6EE7B7">1. The Loop</text>
+  <text x="512" y="254" class="t-muted">Reason -> Act -> Observe</text>
+  <rect x="512" y="272" width="216" height="54" rx="8" fill="#112A25" stroke="#34D399" stroke-width="1"/>
+  <text x="524" y="294" class="t-mono">Call Tool -&gt; Read Result</text>
+  <text x="524" y="314" class="t-body">Plan / Execute modes</text>
+  <text x="512" y="352" class="t-body">Parses structured tool calls</text>
+  <text x="512" y="376" class="t-body">Feeds tool stdout/errors back</text>
+  <text x="512" y="400" class="t-body">into next turn until done</text>
+  <text x="512" y="446" class="t-muted">Deterministic orchestration</text>
+  <text x="512" y="468" class="t-muted">around non-deterministic LLMs</text>
+
+  <rect x="760" y="204" width="252" height="308" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="778" y="232" class="t-sec-h" fill="#7DD3FC">2. Memory &amp; Compaction</text>
+  <text x="778" y="254" class="t-muted">What to Keep vs Summarize</text>
+  <rect x="778" y="272" width="216" height="54" rx="8" fill="#162544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="790" y="294" class="t-mono">Sliding + Compacted Context</text>
+  <text x="790" y="314" class="t-body">Episodic / Session state</text>
+  <text x="778" y="352" class="t-body">Summarizes stale tool output</text>
+  <text x="778" y="376" class="t-body">Preserves key constraints &amp; IDs</text>
+  <text x="778" y="400" class="t-body">Avoids context-rot &amp; OOM spend</text>
+  <text x="778" y="446" class="t-muted">Keeps latency &amp; token bill</text>
+  <text x="778" y="468" class="t-muted">predictable on long tasks</text>
+
+  <rect x="1026" y="204" width="252" height="308" rx="12" fill="#21180E" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="1044" y="232" class="t-sec-h" fill="#FDE68A">3. Guardrails &amp; Approvals</text>
+  <text x="1044" y="254" class="t-muted">Safety Boundaries Before Mutate</text>
+  <rect x="1044" y="272" width="216" height="54" rx="8" fill="#2C2012" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1056" y="294" class="t-mono">Tool Approval + Loop Cap</text>
+  <text x="1056" y="314" class="t-body">HITL on sensitive actions</text>
+  <text x="1044" y="352" class="t-body">Enforces max_iterations &amp; USD</text>
+  <text x="1044" y="376" class="t-body">Blocks unapproved write tools</text>
+  <text x="1044" y="400" class="t-body">Scopes permissions per role</text>
+  <text x="1044" y="446" class="t-muted">Turns wild loops into</text>
+  <text x="1044" y="468" class="t-muted">auditable enterprise workflows</text>
+
+  <rect x="1292" y="204" width="252" height="308" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="1310" y="232" class="t-sec-h" fill="#DDD6FE">4. Observability</text>
+  <text x="1310" y="254" class="t-muted">Every Reasoning &amp; Tool Step Traced</text>
+  <rect x="1310" y="272" width="216" height="54" rx="8" fill="#211D44" stroke="#A78BFA" stroke-width="1"/>
+  <text x="1322" y="294" class="t-mono">OTel GenAI + Eval Traces</text>
+  <text x="1322" y="314" class="t-body">App Insights / Cloud Trace</text>
+  <text x="1310" y="352" class="t-body">Logs prompt, model, latency &amp;</text>
+  <text x="1310" y="376" class="t-body">every tool input/output payload</text>
+  <text x="1310" y="400" class="t-body">Feeds offline &amp; online evals</text>
+  <text x="1310" y="446" class="t-muted">Makes regression debugging</text>
+  <text x="1310" y="468" class="t-muted">deterministic across deploys</text>
+
+  <!-- Section 2: 2026 Taxonomy Disambiguation (Framework vs Harness vs Runtime) -->
+  <rect x="36" y="552" width="1528" height="202" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="58" y="582" class="t-card-h">Clearing Up 2026 Industry Terminology: Framework vs. Harness vs. Runtime (Why Vendors Draw Lines Differently)</text>
+
+  <rect x="58" y="600" width="474" height="136" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="76" y="626" class="t-sec-h" fill="#7DD3FC">Agent Framework (Code / SDK Layer)</text>
+  <text x="76" y="650" class="t-body">Graph abstractions, prompt templates &amp; workflow builders</text>
+  <text x="76" y="672" class="t-body">used by engineers to wire states and tool schemas.</text>
+  <text x="76" y="704" class="t-mono">Examples: LangGraph · Google ADK 2.0 · MS Agent Framework</text>
+
+  <rect x="563" y="600" width="474" height="136" rx="12" fill="#0D2622" stroke="#34D399" stroke-width="1.3"/>
+  <text x="581" y="626" class="t-sec-h" fill="#A7F3D0">Agent Harness (Execution Control Layer)</text>
+  <text x="581" y="650" class="t-body">Out-of-the-box loop, plan/execute modes, context compaction,</text>
+  <text x="581" y="672" class="t-body">tool approval gates &amp; tracing around the LLM.</text>
+  <text x="581" y="704" class="t-mono">Examples: MS Agent Framework Harness · GitHub Copilot SDK</text>
+
+  <rect x="1068" y="600" width="474" height="136" rx="12" fill="#1C1838" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="1086" y="626" class="t-sec-h" fill="#DDD6FE">Agent Runtime (Managed Hosting Plane)</text>
+  <text x="1086" y="650" class="t-body">Runs ANY chosen harness in production with scaling, isolation,</text>
+  <text x="1086" y="672" class="t-body">Entra / IAM identity, MCP endpoints &amp; durable sessions.</text>
+  <text x="1086" y="704" class="t-mono">Examples: Foundry Hosted Agents (GA) · Customer AKS · AgentCore</text>
+
+  <!-- Section 3: What's Moving on Azure (2026) & Multi-Cloud Parity -->
+  <rect x="36" y="772" width="1528" height="278" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="58" y="802" class="t-card-h">What Is Moving on Azure (2026) — Ready-to-Use Harnesses, Managed Foundry GA &amp; Ignite 2026 AKS Deployment</text>
+
+  <rect x="58" y="822" width="356" height="210" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="76" y="848" class="t-sec-h" fill="#7DD3FC">1. Microsoft Agent Framework Harness</text>
+  <text x="76" y="872" class="t-muted">.NET · Python · Go SDKs</text>
+  <text x="76" y="898" class="t-body">Ships ready-to-use harness:</text>
+  <text x="76" y="920" class="t-body">· Plan / Execute modes</text>
+  <text x="76" y="942" class="t-body">· Context compaction &amp; memory</text>
+  <text x="76" y="964" class="t-body">· Explicit tool approval callbacks</text>
+  <text x="76" y="1008" class="t-mono">learn.microsoft.com/agent-framework</text>
+
+  <line x1="414" y1="927" x2="444" y2="927" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="448" y="822" width="356" height="210" rx="12" fill="#0B1E1B" stroke="#34D399" stroke-width="1.4"/>
+  <text x="466" y="848" class="t-sec-h" fill="#A7F3D0">2. Foundry Hosted Agents (GA July 2026)</text>
+  <text x="466" y="872" class="t-muted">Bring the Harness of Your Choice</text>
+  <text x="466" y="898" class="t-body">Run hosted agents natively on Foundry:</text>
+  <text x="466" y="920" class="t-body">· Microsoft Agent Framework</text>
+  <text x="466" y="942" class="t-body">· LangGraph · GitHub Copilot SDK</text>
+  <text x="466" y="964" class="t-body">· Managed scaling, memory &amp; evals</text>
+  <text x="466" y="1008" class="t-mono">azure/foundry/agents/hosted-agents</text>
+
+  <line x1="804" y1="927" x2="834" y2="927" stroke="#34D399" stroke-width="2" marker-end="url(#arrEmerald)"/>
+
+  <rect x="838" y="822" width="356" height="210" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="856" y="848" class="t-sec-h" fill="#DDD6FE">3. Customer-Managed AKS (Ignite 2026)</text>
+  <text x="856" y="872" class="t-muted">Sovereign &amp; Private K8s Execution</text>
+  <text x="856" y="898" class="t-body">Deploy Hosted Agents on your AKS:</text>
+  <text x="856" y="920" class="t-body">· Private cluster + NetworkPolicies</text>
+  <text x="856" y="942" class="t-body">· Entra Workload ID + Key Vault</text>
+  <text x="856" y="964" class="t-body">· Foundry lifecycle + K8s compliance</text>
+  <text x="856" y="1008" class="t-mono">devblogs.microsoft.com/foundry/ignite-2026</text>
+
+  <rect x="1216" y="822" width="326" height="210" rx="12" fill="#1A1710" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="1234" y="848" class="t-sec-h" fill="#FDE68A">4. Multi-Cloud &amp; OSS Parity</text>
+  <text x="1234" y="872" class="t-muted">Vendor-Neutral Production Equivalents</text>
+  <text x="1234" y="898" class="t-body">· GCP: ADK 2.0 + Agent Runtime / GKE</text>
+  <text x="1234" y="920" class="t-body">· AWS: Strands / LangGraph + AgentCore</text>
+  <text x="1234" y="942" class="t-body">· OSS K8s: LangGraph + Temporal + OTel</text>
+  <text x="1234" y="976" style="font-family:Inter,sans-serif;font-size:12.5px;font-weight:700;fill:#FBBF24;">Eval the harness before switching LLMs!</text>
+
+  <!-- Footer -->
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Track 3 (nubenetes.com/ai-agents-mcp/)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: Microsoft Learn (Agent Framework Harness · Foundry Hosted Agents GA) · Microsoft Foundry Blog (Ignite 2026)</text>
+</svg>

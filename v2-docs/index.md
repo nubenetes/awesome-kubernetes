@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">69 Blueprints</div>
+      <div class="hero-badge-title">70 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1291,11 +1291,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **69 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **65 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `69` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **70 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **66 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `70` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`16` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`9` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
-3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
+3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`11` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`15` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
 5. **[Observability and AIOps](#observability-and-aiops)** (`7` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), and **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
@@ -1309,7 +1309,7 @@ Nubenetes curates **69 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `69` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `70` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1330,7 +1330,7 @@ Nubenetes curates **69 original, vendor-neutral visual architecture blueprints**
 | **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Chaos Engineering &amp; Resilience](#cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, automated abort-gated Chaos drills, and quarterly restore proof. |
 | **Dense multi-tenancy or KaaS control planes** | **[Multi-Tenancy: Capsule vs. vCluster vs. Kamaji](#kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift)** · **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** | Pick **Capsule** for shared namespaces, **vCluster** for self-service CRD sandboxes, and **Kamaji / HyperShift** (`Control-Plane-as-Pods`) to cut CP VM overhead `60–75%` across dedicated workers. |
 | **Zero-Trust CNI, PKI, Policy &amp; SLSA L3** | **[CNI &amp; eBPF (`Cilium`)](#kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis)** · **[Zero-Trust PKI (`cert-manager`/`SPIFFE`)](#zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)** · **[Azure Defense-in-Depth (`App GW` / `Private AKS`)](#azure-defense-in-depth-security-checklist-app-gateway-waf-app-service-private-aks-and-private-data-tier)** · **[Policy-as-Code (`CEL`/`Kyverno`/`OPA`)](#kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper)** · **[SLSA L3 Supply Chain](#cloud-native-software-supply-chain-security-slsa-l3-syft-sbom-trivy-sigstore-cosign-and-kyverno)** | Replace `iptables` with **Cilium eBPF**, attest workloads via **SPIFFE/cert-manager OIDC**, lock down Azure PaaS/AKS tiers (`WAF` + `Key Vault` + `Private Link`), gate YAML via **Native CEL/Kyverno**, and enforce **Cosign `@sha256`** digests end-to-end. |
-| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, keep GitOps repos read-only for AI (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |
+| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[AI Agent Harness (`Model + Harness`)](#ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, enforce harness loop limits &amp; tool approvals (`Model + Harness`), keep GitOps repos read-only for AI (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |
 
 </details>
 
@@ -2560,6 +2560,43 @@ Nubenetes curates **69 original, vendor-neutral visual architecture blueprints**
     - Start at **Tier 1 (Deterministic Workflow)**, use **Tier 2 (Single Scoped Agent)** for ~80% of dynamic enterprise tasks, and escalate to **Tier 3 (Multi-Agent Graph)** only when eval metrics justify the latency and token cost.
 
 👉 [**Explore the full Zero-Trust Request Path &amp; Autonomy matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum)
+
+</details>
+
+  </div>
+</div>
+
+### AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS
+
+!!! info "Agent = Model + Harness — The Model Reasons, The Harness Acts (`Microsoft Agent Framework · Foundry Hosted Agents GA · Ignite 2026 AKS`)"
+    The foundation model is only half of a production agent: the surrounding **agent harness** handles **1. The Loop** (`tool call → result → repeat`), **2. Memory** (`retention &amp; context compaction`), **3. Guardrails** (`tool approvals &amp; iteration caps`), and **4. Observability** (`every step traced`)—so `same LLM + different harness = radically different results`. On Azure, **[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** ships a ready-to-use harness (`.NET`, `Python`, `Go`), **[Foundry Hosted Agents (GA July 2026)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** run the harness of your choice (`Agent Framework`, `LangGraph`, `GitHub Copilot SDK`), and **[Ignite 2026](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/)** brings Hosted Agents to your own **AKS** clusters. Expand below or read the full taxonomy (`Framework vs. Harness vs. Runtime`) in [AI Agents and MCP](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Agent = Model + Harness · Loop · Compaction · Tool Approvals · MS Agent Framework · Foundry GA · Ignite 2026 AKS</span>
+
+[⚙️ Open Full-Page Diagram ↗](images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚙️ Expand AI Agent Harness Architecture (Model + Harness, Foundry GA &amp; AKS)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS by Nubenetes](images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AI Agent Harness Architecture" }
+
+</div>
+
+1. **The 4-Pillar Harness Around the LLM (`Loop`, `Memory`, `Guardrails`, `Observability`)**
+    - Turns raw model tokens into reliable software via `plan/execute` loops, automated context compaction, explicit tool approvals + iteration caps, and step-level **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** traces.
+2. **Framework vs. Harness vs. Runtime &amp; Azure 2026 Stack ([MS Agent Framework](https://learn.microsoft.com/en-us/agent-framework/concepts/harness), [Foundry Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents), [Ignite 2026 AKS](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/))**
+    - Combines SDK graph builders (**Frameworks**), built-in execution loops/compaction/approvals (**Harnesses** in `.NET`/`Python`/`Go` or `GitHub Copilot SDK`), and managed/AKS hosting planes (**Runtimes** GA since July 2026, now deployable on customer AKS).
+3. **Production Pitfall to Avoid**: Do not swap foundation models blindly when reliability drops—evaluate and harden the **harness** (loop caps, compaction, tool feedback, and HITL approvals) first on fixed eval benchmarks.
+
+👉 [**Explore the full AI Agent Harness blueprint, taxonomy &amp; Foundry/AKS matrix in AI Agents and MCP →**](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks)
 
 </details>
 
@@ -4491,4 +4528,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 69 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 70 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

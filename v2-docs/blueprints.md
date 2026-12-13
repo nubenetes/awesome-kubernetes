@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 69 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 70 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "69 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **69 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "70 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **70 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -26,7 +26,7 @@ description: "Interactive visual catalog of all 69 original Nubenetes Cloud Nati
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
-<option value="3">3. AI Engineering, Agentic Architectures and RAG (10)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (11)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
 <option value="5">5. Observability and AIOps (7)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (10)</option>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 69 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">69</strong> of <strong>69</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">70</strong> of <strong>70</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -471,6 +471,20 @@ description: "Interactive visual catalog of all 69 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_agentic_request_path_and_autonomy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Azure|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS Agent = Model + Harness · Loop · Compaction · Tool Approvals · MS Agent Framework · Foundry GA · Ignite 2026 AKS The foundation model is only half of a production agent: the surrounding agent harness handles 1. The Loop (tool call → result → repeat), 2. Memory (retention &amp; context compaction), 3. Guardrails (tool approvals &amp; iteration caps), and 4. Observability... AI Engineering, Agentic Architectures and RAG Azure Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS"><img class="nb-bp-card__img" src="/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg" alt="AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Agent = Model + Harness · Loop · Compaction · Tool Approvals · MS Agent Framework · Foundry GA · Ignite 2026 AKS</span>
+</div>
+<h3 class="nb-bp-card__title">AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS</h3>
+<p class="nb-bp-card__summary">The foundation model is only half of a production agent: the surrounding agent harness handles 1. The Loop (tool call → result → repeat), 2. Memory (retention &amp; context compaction), 3. Guardrails (tool approvals &amp; iteration caps), and 4. Observability...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

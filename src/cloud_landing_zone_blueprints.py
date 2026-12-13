@@ -791,6 +791,70 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 
 </center>
 
+## Architectural Blueprint: AI Agent Harness Architecture (Model Plus Harness on Microsoft Agent Framework, Foundry and AKS)
+
+!!! info "Agent = Model + Harness — The Model Reasons, The Harness Acts (`Same LLM + Different Harness = Radically Different Results`)"
+    The foundation model is only half of your AI agent; the software layer wrapping the LLM is the **agent harness**. While **the model reasons**, **the harness acts**—orchestrating the execution loop, deciding which memory persists or compacts, enforcing tool approval boundaries and iteration limits, and tracing every step. Because the term went mainstream across `2026`, vendors still draw boundaries differently across *framework*, *harness*, and *runtime*, yet in production **the harness shapes reliability, safety, and benchmark outcomes just as much as the LLM itself**.
+
+### The 4 Core Responsibilities of an Agent Harness
+
+1. **The Loop (`Call Tool → Read Result → Repeat`)**:
+    - Drives iterative execution (`plan` vs. `execute` modes), parses structured tool invocations, injects tool outputs/errors back into context, and governs termination conditions cleanly.
+2. **Memory and Context Compaction (`What to Keep vs. Summarize`)**:
+    - Balances short-term working window fidelity with automated summarization/compaction of verbose logs and old tool traces so long-horizon tasks stay coherent without blowing token budgets.
+3. **Guardrails and Tool Approvals (`Human-in-the-Loop & Bounds`)**:
+    - Enforces iteration limits, spend ceilings, argument schemas, and explicit human approval callbacks before mutating or destructive tools execute.
+4. **Observability (`Every Step Traced`)**:
+    - Emits structured **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** traces capturing reasoning turns, tool payloads, compaction events, latency, and token metrics for continuous evaluation.
+
+### Clearing Up 2026 Terminology: Framework vs. Harness vs. Runtime
+
+| Layer | Core Role Around the Model | Typical Responsibilities | Reference Implementations (2026) |
+| :--- | :--- | :--- | :--- |
+| **Agent Framework** | Code/SDK graph &amp; tool primitives | State graphs, prompt wiring, typed tool definitions | **[LangGraph](https://langchain-ai.github.io/langgraph/)**, **[Google ADK 2.0](https://google.github.io/adk-docs/)**, **[MS Agent Framework](https://github.com/microsoft/agent-framework)** |
+| **Agent Harness** | Execution loop &amp; control harness | Iterative tool loop, `plan`/`execute` modes, context compaction, tool approvals | **[Microsoft Agent Framework Harness](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** (`.NET`, `Python`, `Go`), **GitHub Copilot SDK** |
+| **Agent Runtime** | Managed hosting &amp; infrastructure plane | Runs *any* chosen harness at scale with isolation, identity, sessions &amp; K8s/cloud ops | **[Foundry Hosted Agents (GA July 2026)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)**, **[Customer AKS (Ignite 2026)](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/)**, **Bedrock AgentCore**, **Vertex Agent Runtime** |
+
+### What Is Moving on Azure (and Vendor-Neutral Equivalents)
+
+| Azure 2026 Milestone | Key Capabilities &amp; Supported Choices | Self-Hosted Kubernetes / Multi-Cloud Peers |
+| :--- | :--- | :--- |
+| **[Microsoft Agent Framework Harness](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** ([GitHub](https://github.com/microsoft/agent-framework)) | Ships a ready-to-use harness across **`.NET`, `Python`, and `Go`** with built-in **`plan`/`execute` modes**, **context compaction**, and **explicit tool approvals** | **[LangGraph](https://langchain-ai.github.io/langgraph/)** + custom middleware, **[Google ADK 2.0](https://google.github.io/adk-docs/)**, **[Strands Agents](https://strandsagents.com/latest/)** |
+| **[Foundry Hosted Agents (GA July 2026)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** | Generally Available managed runtime running the **harness of your choice** (`Agent Framework`, `LangGraph`, `GitHub Copilot SDK`, etc.) | **Vertex AI Agent Runtime (`GCP`)**, **AWS Bedrock AgentCore Runtime**, custom **[Temporal](https://docs.temporal.io/)** workers |
+| **[Foundry Hosted Agents on Customer AKS (`Ignite 2026`)](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/)** | Run Foundry-managed agent lifecycle inside your **own AKS clusters** with private VNet, **Entra Workload ID**, NetworkPolicies, and K8s compliance | Managed Kubernetes (`GKE`, `EKS`, `OpenShift`) hosting containerized **ADK / LangGraph** harness pods |
+
+```yaml
+# Example Agent Harness Guardrail & Compaction Policy (Placeholders Only)
+harness:
+  mode: plan_then_execute
+  limits:
+    max_loop_iterations: 15
+    max_wall_clock_seconds: 180
+  memory:
+    context_compaction_threshold_tokens: 48000
+    preserve_system_and_latest_turns: true
+  guardrails:
+    require_human_approval_tools:
+      - terraform_apply_plan
+      - kubectl_delete_or_patch
+  observability:
+    opentelemetry_genai_tracing: true
+```
+
+*What to Notice:* **Do not swap LLMs blindly when agent behavior disappoints**—benchmark the harness (loop strategy, tool error feedback, and compaction policy) first using deterministic evals, always cap `max_loop_iterations` to prevent runaway retry loops, and require explicit tool-approval gates for mutating actions.
+
+### Agent Harness Official Documentation
+
+- **[Microsoft Agent Framework Harness Concepts](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** &amp; **[`microsoft/agent-framework` Repo](https://github.com/microsoft/agent-framework)** — Built-in `.NET`, `Python`, and `Go` harness covering plan/execute modes, context compaction, and tool approvals.
+- **[Foundry Agent Service Hosted Agents (GA)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** — Running custom harnesses (`Agent Framework`, `LangGraph`, `GitHub Copilot SDK`) on managed Foundry runtime.
+- **[Ignite 2026 — Foundry Hosted Agents &amp; AKS Updates](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/)** — Deploying Foundry Hosted Agents onto customer-managed Azure Kubernetes Service (AKS) clusters.
+
+<center markdown="1">
+
+[![AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS by Nubenetes](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)
+
+</center>
+
 ## Architectural Blueprint: Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
 
 !!! info "From Laptop Prototype to Production Endpoint (6-Lab Reference Architecture)"

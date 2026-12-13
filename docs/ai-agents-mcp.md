@@ -273,6 +273,14 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
 
 <center markdown="1">
 
+[![AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS by Nubenetes](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)
+
+</center>
+
+> **Architectural Blueprint — AI Agent Harness Architecture ([V2 Agent Harness Hub](/ai-agents-mcp/#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks))**: **`Agent = Model + Harness`** (*the model reasons, the harness acts*; *same LLM + different harness = radically different results*). A production harness implements **1. The Loop** (`call tool → read result → repeat`), **2. Memory** (`context retention &amp; compaction`), **3. Guardrails** (`tool approvals &amp; iteration limits`), and **4. Observability** (`every step traced`). On Azure: **[Microsoft Agent Framework Harness](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** (`.NET`, `Python`, `Go`: plan/execute, context compaction, tool approvals), **[Foundry Hosted Agents (GA July 2026)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** running the harness of your choice (`Agent Framework`, `LangGraph`, `GitHub Copilot SDK`), and **[Ignite 2026 AKS Deployment](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/)**.
+
+<center markdown="1">
+
 [![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg)](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
 
 </center>
