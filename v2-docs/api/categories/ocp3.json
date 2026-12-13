@@ -1,0 +1,427 @@
+{
+  "okf_version": "0.3",
+  "slug": "ocp3",
+  "title": "OCP 3",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/ocp3/",
+  "resource_count": 30,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[CASE STUDY]",
+    "[LEGACY]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "Gradle Cheat Sheets",
+      "url": "https://nubenetes.com/cheatsheets",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-density command syntax cheatsheet for Gradle, highlighting Kotlin/Groovy DSL setups, caching options, task graphs management, and daemon management to significantly improve build execution times."
+    },
+    {
+      "title": "openshift.com: OpenShift Authentication Integration with ArgoCD",
+      "url": "https://www.redhat.com/en/blog/openshift-authentication-integration-with-argocd",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes the integration of OpenShift's native OAuth server with ArgoCD. Explains how to map OpenShift user groups to ArgoCD RBAC roles, establishing a secure, unified single sign-on (SSO) experience for enterprise platforms."
+    },
+    {
+      "title": "blog.openshift.com/: Introduction to GitOps with OpenShift",
+      "url": "https://www.redhat.com/en/blog/introduction-to-gitops-with-openshift",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight defines the OpenShift declarative application delivery model. Live Grounding details the Red Hat OpenShift GitOps operator powered by Argo CD. This is the official blueprint for establishing structured continuous integration on Red Hat environments."
+    },
+    {
+      "title": "blog.openshift.com/how-full-is-my-cluster-part-4-right-sizing-pods-with-vertical-pod-autoscaler",
+      "url": "https://www.redhat.com/en/blog/how-full-is-my-cluster-part-4-right-sizing-pods-with-vertical-pod-autoscaler",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight focuses on the role of Vertical Pod Autoscalers (VPA). Live Grounding evaluates recommendation engines, safety limits, and automatic resource reallocations on OpenShift. Important reference for auto-scaling and efficiency."
+    },
+    {
+      "title": "blog.openshift.com/: is it too late to integrate GitOps?",
+      "url": "https://www.redhat.com/en/blog/is-it-too-late-to-integrate-gitops",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight maps the path for legacy environments migrating to continuous sync models. Live Grounding reviews incremental conversion blueprints to safe declarative setups under OpenShift. It acts as an advisory piece for migration architects."
+    },
+    {
+      "title": "blog.openshift.com/full-cluster-capacity-management-monitoring-openshift",
+      "url": "https://www.redhat.com/en/blog/full-cluster-capacity-management-monitoring-openshift",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight initiates a series on OpenShift capacity planning. Live Grounding details Prometheus and Grafana alerts, memory saturation metrics, and CPU scheduling limits. Essential for cluster administrators managing highly dense node resources."
+    },
+    {
+      "title": "blog.openshift.com/full-cluster-part-2-protecting-nodes",
+      "url": "https://www.redhat.com/en/blog/full-cluster-part-2-protecting-nodes",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight focuses on securing host resources from rogue applications. Live Grounding details eviction thresholds, pod limits, and system-reserved configuration paths inside OpenShift clusters. Vital for maintaining node reliability."
+    },
+    {
+      "title": "full-cluster-part-3-capacity-management",
+      "url": "https://www.redhat.com/en/blog/full-cluster-part-3-capacity-management",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight reviews multi-tenant resource optimization. Live Grounding analyzes quotas, LimitRanges, and tenant isolation layers in enterprise workloads. Highly effective for designing multi-team cluster footprints."
+    },
+    {
+      "title": "GitHub redhat-cop: Ansible Role 🌟",
+      "url": "https://github.com/redhat-cop/infra-ansible",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 219,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A structured repository of Ansible automation roles customized for provisioning, maintaining, and configuring OpenShift resources. Simplifies operations such as authentication, user management, and day-2 configurations."
+    },
+    {
+      "title": "Multi-cluster Federation in OpenShift 4 is called **KubeFed**",
+      "url": "https://www.redhat.com/en/blog/federation-v2-is-now-kubefed",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight introduces the KubeFed system in OpenShift 4. Live Grounding highlights its mechanism for template distribution and configuration sync across multiple clusters. Valuable for understanding historical cross-cluster patterns before modern gateway patterns."
+    },
+    {
+      "title": "OpenShift 3.11 Multi-cluster Federation",
+      "url": "https://www.redhat.com/en/blog/kubernetes-federation-v2-on-openshift-3-11",
+      "year": "2018",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight looks at multi-cluster federation on older OpenShift 3.11 setups. Live Grounding illustrates early architectural attempts to distribute workloads across cloud regions. Crucial historical context before modern GitOps and Cluster API paradigms took over."
+    },
+    {
+      "title": "Red Hat Communities of Practice",
+      "url": "https://github.com/redhat-cop",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The master platform profile of Red Hat's Communities of Practice. Contains scripts, custom operator codes, and automated scaffolding for cluster setups, management, and resource governing processes."
+    },
+    {
+      "title": "**KubeFed Operator**",
+      "url": "https://operatorhub.io/operator/kubefed-operator",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "The Kubernetes Federation (KubeFed) Operator designed to coordinate configurations across multiple distinct clusters. In 2026, KubeFed has been largely archived, superseded by Red Hat Advanced Cluster Management (RHACM) and Open Cluster Management (OCM)."
+    },
+    {
+      "title": "claydesk.com: Google Cloud App Engine Vs Red Hat OpenShift",
+      "url": "https://www.claydesk.com/ecampus/google-cloud-app-engine-vs-red-hat",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes key platform differences between Google Cloud App Engine and OpenShift. Compares scaling, cluster management boundaries, provider dependencies, and operational flexibility when deploying enterprise workloads."
+    },
+    {
+      "title": "developers.redhat.com: Customizing OpenShift project creation 🌟",
+      "url": "https://developers.redhat.com/blog/2020/02/05/customizing-openshift-project-creation",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Details dynamic project onboarding techniques for OpenShift administrators. Teaches how to configure customized templates that automatically enforce security contexts, default quotas, and custom networking parameters upon namespace creation."
+    },
+    {
+      "title": "developers.redhat.com: Testing memory-based horizontal pod autoscaling on OpenShift 🌟",
+      "url": "https://developers.redhat.com/blog/2020/03/19/testing-memory-based-horizontal-pod-autoscaling-on-openshift",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A diagnostic tutorial explaining how to design, execute, and inspect Horizontal Pod Autoscaler scaling metrics based on container RAM thresholds. Includes guidelines for generating stable test scenarios."
+    },
+    {
+      "title": "OpenShift 4 Resource Management",
+      "url": "https://www.youtube.com/watch?v=JC_PB1yZcIc",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An informative session demonstrating effective scheduling, configuration, and governing mechanics of OpenShift 4 resources. Highlights the use of LimitRanges, ResourceQuotas, and Node selectors."
+    },
+    {
+      "title": "openshift.com: From Code to Production with GitOps, Tekton and ArgoCD 🌟",
+      "url": "https://www.redhat.com/en/blog/from-code-to-production-with-gitops",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces robust continuous delivery architectures utilizing Tekton for image construction and Argo CD for GitOps-based state syncs. Serves as the primary operational blueprint for enterprise microservice platforms in 2026."
+    },
+    {
+      "title": "blog.openshift.com/: From Templates to Openshift Helm Charts",
+      "url": "https://www.redhat.com/en/blog/from-templates-to-openshift-helm-charts",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides step-by-step guidance on porting proprietary OpenShift templates into standard Helm Charts, improving cross-platform compatibility and simplifying application rollout processes."
+    },
+    {
+      "title": "blog.openshift.com/: How to survive an outage and live to tell about it!",
+      "url": "https://www.redhat.com/en/blog/metro-area-openshift-stretch-cluster-how-to-survive-an-outage-and-live-to-tell-about-it",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the design of Metro-Area stretch clusters on OpenShift, ensuring high availability in case of datacenter outages. Discusses network transit criteria, ETCD consensus configurations, and storage replications."
+    },
+    {
+      "title": "blog.openshift.com/: Stateful Workloads and the Two Data Center Conundrum",
+      "url": "https://www.redhat.com/en/blog/stateful-workloads-and-the-two-data-center-conundrum",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes the persistence challenges associated with stateful microservices running across multi-site cluster architectures. Evaluates split-brain hazards and suggests synchronous storage configurations to guarantee data integrity."
+    },
+    {
+      "title": "certdepot.net: OpenShift Free available resources 🌟",
+      "url": "https://www.certdepot.net/openshift-free-available-resources",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An educational index detailing free courses, interactive sandbox playgrounds, and study materials for professionals pursuing official Red Hat OpenShift certifications."
+    },
+    {
+      "title": "developers.redhat.com: Handling Angular environments in continuous delivery with Red Hat OpenShift",
+      "url": "https://developers.redhat.com/blog/2019/11/27/handling-angular-environments-in-continuous-delivery-with-red-hat-openshift",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Details clean patterns for deploying Angular-based web applications on OpenShift. Demonstrates injecting environment variables at container start time instead of packaging distinct, static bundles for each target environment."
+    },
+    {
+      "title": "techbeatly.com: How to create, increase or decrease project quota",
+      "url": "https://techbeatly.com/how-to-create-increase-or-decrease-project-quota-in-openshift",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides step-by-step guidance on managing project resource limits inside OpenShift namespaces. Explores configuring quotas via the oc CLI to enforce hard boundaries on CPU, RAM, and storage allocations."
+    },
+    {
+      "title": "Templating on OpenShift: should I use Helm templates or OpenShift templates? 🌟",
+      "url": "https://www.theodo.com/en-fr/blog/openshift-what-templates-should-you-use-helm-or-openshift",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GUIDE]"
+      ],
+      "summary": "A comparative analysis contrasting OpenShift native templates with Helm charts. Outlines how Helm's global community, revision tracking, and subchart structures provide a superior template solution for complex microservice environments."
+    },
+    {
+      "title": "blog.openshift.com/ - Kubernetes: A Pod’s Life 🌟",
+      "url": "https://www.redhat.com/en/blog/kubernetes-pods-life",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A fundamental exploration of the life cycle of a Kubernetes Pod. Outlines start sequences, init container routines, readiness/liveness checks, and termination processes, establishing a baseline for container orchestration troubleshooting."
+    },
+    {
+      "title": "developers.redhat.com: Securing .NET Core on OpenShift using HTTPS",
+      "url": "https://developers.redhat.com/blog/2018/10/12/securing-net-core-on-openshift-using-https",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Guides engineers through configuring ASP.NET Core microservices with end-to-end TLS encryption on OpenShift. Discusses dynamic integration of local server certificates using OpenShift's service serving certificates feature."
+    },
+    {
+      "title": "developers.redhat.com: Troubleshooting java applications on openshift (Jolokia)",
+      "url": "https://developers.redhat.com/blog/2017/08/16/troubleshooting-java-applications-on-openshift",
+      "year": "2017",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Guides developers on using Jolokia, an HTTP/JSON bridge for JMX, to securely query and troubleshoot Java microservices deployed inside Red Hat OpenShift pods."
+    },
+    {
+      "title": "blog.openshift.com/how-full-is-my-cluster-part-5-a-capacity-management-dashboard",
+      "url": "https://www.redhat.com/en/blog/how-full-is-my-cluster-part-5-a-capacity-management-dashboard",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.openshift.com/how-full-is-my-cluster-part-5-a-capacity-management-dashboard covering Capacity Management in OCP 3 (redhat.com)."
+    },
+    {
+      "title": "dzone: 8 Options for Capturing Thread Dumps",
+      "url": "https://dzone.com/articles/how-to-take-thread-dumps-7-options",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: 8 Options for Capturing Thread Dumps covering Thread Dumps. Debugging Java Applications in Monitoring (dzone.com)."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai-eng-core-stack",
+  "title": "AI Engineering: Core AI & Models",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai-eng-core-stack/",
+  "resource_count": 15,
+  "fresh_2025_2026_count": 15,
+  "top_tags": [
+    "[EMERGING]",
+    "[LLM]",
+    "[GPU]",
+    "[DE FACTO STANDARD]",
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 107277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization, self-attention calculations, optimization loops, and model loading mechanics without library abstractions."
+    },
+    {
+      "title": "github.com/openai/openai-cookbook: OpenAI Cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 74150,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the definitive reference for engineering structured JSON model outputs, semantic embedding databases, low-latency streaming endpoints, and high-throughput bulk operations."
+    },
+    {
+      "title": "Hugging Face LLM Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
+    },
+    {
+      "title": "Anthropic Prompt Engineering Overview",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
+    },
+    {
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel."
+    },
+    {
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Pure-RL post-training of Qwen3.8-27B on 1,200 long-horizon agent tasks using RadixArk's Miles framework, hitting 37% MFU and doubling Terminal-Bench 4.1 pass@1 (5.6% to 12.0%)."
+    },
+    {
+      "title": "Decision Models in Hugging Face",
+      "url": "https://huggingface.co/blog/decision",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Hugging Face introduces the Decision Model interface (`DecisionPipeline`, `AutoModelForDecision`, `/v1/systemone`) to replace slow generative JSON routing with single-pass calibrated probabilities."
+    },
+    {
+      "title": "FastAPI 0.165.2",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
+    },
+    {
+      "title": "Palette: Teaching a Small Model to Build Decks in Your Design Language",
+      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "IBM Research fine-tunes a 20B open-weight model with a dual-role LoRA adapter and render-repair loop to generate brand-compliant slide decks."
+    },
+    {
+      "title": "Pydantic Documentation and Validation Guide",
+      "url": "https://docs.pydantic.dev",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs."
+    },
+    {
+      "title": "PyTorch Official Tutorials",
+      "url": "https://pytorch.org/tutorials",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Foundational tensor, autograd, distributed training, and model optimization tutorials."
+    },
+    {
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "First-principles engineering guide to TLX.ops, a reusable PyTorch/Triton GPU kernel catalog for GEMM, Flash Attention, MoE, and normalization achieving up to 1.4x speedups over cuBLAS and hipBLASLt."
+    },
+    {
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "GA release of PyTorch's unified video, audio, and image decoding/encoding library featuring hardware-accelerated NVDEC GPU support and stable, GIL-releasing low-level pipeline APIs."
+    },
+    {
+      "title": "TorchTLX: Architecture-Specific TLX Kernels and Fusion in TorchInductor",
+      "url": "https://pytorch.org/blog/torchtlx",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Joint Meta and AMD compiler integration exposing low-level Triton extension (TLX) kernels and advanced fusion templates inside PyTorch 2 TorchInductor for Hopper, Blackwell, and Instinct GPUs."
+    },
+    {
+      "title": "FastAPI 🌟",
+      "url": "https://fastapi.tiangolo.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and high-performance routing layouts."
+    }
+  ]
+}

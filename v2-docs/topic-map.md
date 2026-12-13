@@ -1,5 +1,7 @@
 ---
 description: "The complete Nubenetes V2 directory: every curated Kubernetes, Cloud Native and DevOps category by strategic dimension, with resource counts."
+search:
+  exclude: true
 ---
 # Topic Map
 

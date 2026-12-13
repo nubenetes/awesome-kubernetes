@@ -1,0 +1,220 @@
+{
+  "okf_version": "0.3",
+  "slug": "ibm_cloud",
+  "title": "IBM Cloud",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/ibm_cloud/",
+  "resource_count": 15,
+  "fresh_2025_2026_count": 4,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DRP-RESILIENCE]",
+    "[HYPERVISOR]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "DockerHub: websphere-liberty",
+      "url": "https://hub.docker.com/_/websphere-liberty",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official WebSphere Liberty image on Docker Hub, providing a highly optimized cloud-native runtime designed for Java EE and MicroProfile. Live Grounding emphasizes its value for enterprise application modernization, delivering low-footprint containers with IBM technical backing."
+    },
+    {
+      "title": "github.com/openliberty",
+      "url": "https://github.com/openliberty",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The primary GitHub hub containing repositories for Open Liberty, hosting its core runtime, tooling, and integrations. Live Grounding shows a highly collaborative community pushing frequent optimizations for Jakarta EE and MicroProfile."
+    },
+    {
+      "title": "IBM Cloud",
+      "url": "https://www.ibm.com/solutions/cloud",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The business and technical portal for IBM Cloud. Live Grounding highlights its specialization in enterprise hybrid-cloud, secure financial cloud environments, and deep integration with Red Hat OpenShift architectures."
+    },
+    {
+      "title": "openliberty.io",
+      "url": "https://openliberty.io",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The project portal for Open Liberty, IBM's open-source, highly modular Java runtime designed for microservices and cloud-native applications. Live Grounding highlights its performance, dynamic reloading capabilities, and seamless integration with container platforms."
+    },
+    {
+      "title": "xataka.com: IBM se multiplica: la IBM de siempre mantiene el foco en la nube, pero crea una nueva empresa para los servicios de red gestionados 🌟",
+      "url": "https://www.xataka.com/pro/ibm-se-parte-dos-109-anos-despues-nube-da-dinero-que-se-creara-empresa-centrada-ella",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A Spanish-language news analysis explaining IBM's historical split that spun off Kyndryl to focus IBM squarely on Hybrid Cloud and AI. Live Grounding verifies this corporate reorganization succeeded in clarifying IBM's strategic technology focus around OpenShift and hybrid cloud workloads."
+    },
+    {
+      "title": "IBM Leverages Containers to Advance DevOps on Mainframes",
+      "url": "https://cloudnativenow.com/topics/cloudnativedevelopment/ibm-leverages-containers-to-advance-devops-on-mainframes",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details how IBM brought containerization architectures (like z/OS Container Extensions) to its zSystems mainframes. Live Grounding confirms this as a key modernization vector, enabling developers to build and test mainframe workloads using Git-driven Docker/Kubernetes workflows."
+    },
+    {
+      "title": "Download WAS Liberty",
+      "url": "https://openliberty.io/downloads",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Download WAS Liberty covering WebSphere Liberty with support of Java Microservices and Cloud Native Apps in Ibm_Cloud (openliberty.io)."
+    },
+    {
+      "title": "IBM Cloud Pak for Multicloud Management",
+      "url": "https://www.ibm.com/solutions/cloud/cloud-pak-for-management",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for IBM Cloud Pak for Multicloud Management covering IBM Cloud Pak for Multicloud Management CP4MCM in Ibm_Cloud (ibm.com)."
+    },
+    {
+      "title": "github.com/IBM/CP4MCM-SDK : Business Partner App Integration with IBM MCM",
+      "url": "https://github.com/IBM/CP4MCM-SDK",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 2,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An integration SDK for registering and packaging third-party application services within the IBM Cloud Pak for Multicloud Management (CP4MCM) ecosystem. Live Grounding Note: CP4MCM and this SDK are largely archived or superseded by newer Red Hat Advanced Cluster Management (RHACM) methodologies, making this mostly historical for legacy integrations."
+    },
+    {
+      "title": "IBM Spectrum",
+      "url": "https://www.ibm.com/solutions",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "IBM Spectrum (now rebranded under IBM Storage) delivers enterprise-grade software-defined storage architectures tailored for highly demanding Kubernetes deployments. The portfolio provides integrated high-performance block, file, and object interfaces designed for secure backup, recovery, and dynamic persistent volume management in complex hybrid-cloud ecosystems."
+    },
+    {
+      "title": "Installing OCP in a Mainframe z-series",
+      "url": "https://www.redhat.com/en/blog/installing-ocp-in-a-mainframe-z-series",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "A highly technical installation playbook detailing step-by-step procedures to bootstrap OpenShift Container Platform on physical IBM z-series hardware. The document covers hypervisor setup, configuration of IBM z/VM or KVM on s390x, ignition file delivery, and DNS resolution strategies specific to high-availability mainframe deployments."
+    },
+    {
+      "title": "developers.redhat.com: Support for GraphQL with Open Liberty 20.0.0.6",
+      "url": "https://developers.redhat.com/blog/2020/06/17/support-for-graphql-with-open-liberty-20-0-0-6",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Open Liberty 20.0.0.6 introduces first-class support for Eclipse MicroProfile GraphQL, enabling enterprise Java developers to build type-safe, efficient, and schema-first microservice APIs. By mitigating over-fetching and under-fetching, this integration optimizes network overhead in cloud-native deployments while aligning with OpenShift ecosystem norms."
+    },
+    {
+      "title": "IBM and Red Hat bring OpenShift to IBM Z and LinuxONE",
+      "url": "https://www.redhat.com/en/blog/ibm-and-red-hat-bring-openshift-to-ibm-z-and-linuxone",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This collaboration expands the Red Hat OpenShift Container Platform to IBM Z and LinuxONE s390x architectures. It bridges heritage mainframe reliability with modern container orchestration, enabling low-latency integration with transactional data and secure execution via IBM's Secure Service Container technology."
+    },
+    {
+      "title": "Red Hat OpenShift Installation Process Experiences on IBM Z/LinuxONE",
+      "url": "https://www.redhat.com/en/blog/red-hat-openshift-installation-process-experiences-on-ibm-z-linuxone",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive practical review of provisioning OpenShift on IBM Z and LinuxONE infrastructures, discussing user-provisioned infrastructure (UPI) workflows. It details network configuration challenges, storage integration (FCP/FC), and operating system (RHCOS) deployment mechanics typical of s390x systems."
+    },
+    {
+      "title": "redbooks.ibm.com: IBM Storage for Red Hat OpenShift. IBM block storage & IBM Spectrum Scale",
+      "url": "https://www.redbooks.ibm.com/abstracts/redp5565.html",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This comprehensive Redbook outlines deployment architecture guidelines for IBM Block Storage and IBM Spectrum Scale CSI drivers within OpenShift environments. It details technical patterns for high-performance file sharing, security isolation, multi-zone availability, and persistent volume provisioning needed for enterprise-grade workloads."
+    }
+  ]
+}

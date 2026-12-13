@@ -1,0 +1,712 @@
+{
+  "okf_version": "0.3",
+  "slug": "azure",
+  "title": "Azure",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/azure/",
+  "resource_count": 414,
+  "fresh_2025_2026_count": 134,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[CLOUD-AI]"
+  ],
+  "resources": [
+    {
+      "title": "Microsoft Agent Framework",
+      "url": "https://github.com/microsoft/agent-framework",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14547,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
+    },
+    {
+      "title": "Windows Package Manager CLI (aka winget)",
+      "url": "https://github.com/microsoft/winget-cli",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 26564,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official open-source repository for winget-cli, Microsoft's Windows Package Manager. Standardizes command-line app deployment, installation, dependency discovery, and workspace updates."
+    },
+    {
+      "title": "Azure AI Foundry Agent Service",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context Protocol (MCP) tool invocation, isolated code interpreter sandboxes, OpenTelemetry distributed tracing, and Microsoft Entra Agent ID security without requiring custom Kubernetes state orchestration."
+    },
+    {
+      "title": "Azure AI Foundry Architecture and Documentation",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Official architectural documentation for Microsoft Azure AI Foundry. Live Grounding: Details hub-and-project enterprise governance, Microsoft Entra Agent ID, Foundry IQ enterprise RAG via Azure AI Search, MCP tool orchestration, and hybrid container deployment to AKS."
+    },
+    {
+      "title": "Azure Verified Modules (AVM) Official Portal and Specification",
+      "url": "https://azure.github.io/Azure-Verified-Modules",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized module interfaces for RBAC, Private Endpoints, Diagnostic Settings, Customer-Managed Keys, and Managed Identities across enterprise Azure deployments."
+    },
+    {
+      "title": "azurearcjumpstart.io",
+      "url": "https://jumpstart.azure.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The comprehensive Azure Arc Jumpstart portal, providing automated, hands-on sandbox scenarios for Arc-enabled infrastructure. It facilitates instant provisioning of hybrid Kubernetes, servers, and data services across multi-cloud environments like AWS and GCP. This portal remains the primary industry reference for testing real-world deployment patterns and complex integration topologies."
+    },
+    {
+      "title": "dbatools.io",
+      "url": "https://dbatools.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source, community-driven PowerShell module consisting of hundreds of command abstractions for automated SQL Server administration and migration. It allows administrators to securely perform complex backups, migration tasks, security audits, and configuration deployments in seconds. A vital tool for database engineering teams migrating infrastructure to the cloud."
+    },
+    {
+      "title": "FinOps for Agentic-AI Architectures on Azure",
+      "url": "https://github.com/nubenetes/finops-agentic-ai-architectures",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[AZURE]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[FINOPS]",
+        "[GUIDE]",
+        "[KUBERNETES]"
+      ],
+      "summary": "Curator Insight: End-to-end FinOps benchmark and stdlib-only Python TCO calculator comparing Azure Functions Flex Consumption (A), Microsoft Foundry Agent Service (B), AKS Automatic (C), Container Apps + Service Bus Premium + APIM (D), and Per-Seat SaaS (S) across P1-P3 profiles and 16 EU/US regions. Live Grounding: Covers the 4-zone, 9-step deterministic guardrail pattern (pseudonym vault usr_7K2, deterministic verifier, single-use permit hash, Merkle WORM audit sealing), multi-agent and 191k/2.0M/275k AKS tipping points, DEV/PRE/PRO Private Link parity with AVM, and a 12-video @nubenetes curriculum (playlist PLLvKIaVqVF78)."
+    },
+    {
+      "title": "learn.microsoft.com: Configure a custom container for Azure App Service",
+      "url": "https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical reference for deploying custom Docker and OCI-compliant containers to Azure App Service (Web App for Containers). It covers crucial configurations, such as persistent storage mounts, multi-container deployments via Compose, and custom startup commands. Utilizing custom containers allows engineering teams to standardized packaging across local environments, AKS, and App Service."
+    },
+    {
+      "title": "learn.microsoft.com: Environment variables and app settings in Azure App Service",
+      "url": "https://learn.microsoft.com/en-us/azure/app-service/reference-app-settings",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official reference detailing how App Settings and Connection Strings map directly to environment variables at container execution time. It covers critical security aspects, including referencing Key Vault secrets natively to prevent plaintext credential leaks in code. This configuration framework forms the architectural baseline for deploying portable, 12-factor cloud-native applications."
+    },
+    {
+      "title": "Microsoft Azure AI Foundry Portal",
+      "url": "https://ai.azure.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Microsoft's unified enterprise AI application and agent factory portal (Microsoft Foundry). Live Grounding: Combines the Foundry Model Catalog (serverless MaaS and Managed Compute), Azure AI Foundry Agent Service, Prompt Flow, evaluation guardrails, and native hybrid integration with AKS and Azure Container Apps."
+    },
+    {
+      "title": "PowerShell",
+      "url": "https://learn.microsoft.com/en-us/powershell",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official entry portal for PowerShell, Microsoft's cross-platform object-oriented shell and scripting language. Built on .NET Core, modern PowerShell (v7+) functions as a highly scalable system administration tool, allowing developers to manage clouds, databases, and local infrastructure seamlessly. Its object-oriented pipeline design makes it unique compared to typical text-stream UNIX shells."
+    },
+    {
+      "title": "PowerShell Gallery 🌟",
+      "url": "https://www.powershellgallery.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The central repository for discovering, sharing, and downloading PowerShell modules, scripts, and DSC resources. Supported directly by Microsoft, it hosts crucial operational toolkits like Az, Microsoft.Graph, and Pester. It serves as the primary gateway for platform engineers building reusable scripting abstractions and automation pipelines."
+    },
+    {
+      "title": "Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs",
+      "url": "https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A deep-dive technical investigation of Azure's next-generation Application Gateway for Containers (AGC) running atop AKS Overlay Networking. Details the setup, logging mechanics, and network telemetry capture."
+    },
+    {
+      "title": "Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization",
+      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
+    },
+    {
+      "title": "Microsoft REST API Guidelines 🌟🌟🌟",
+      "url": "https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 23342,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The comprehensive standards document establishing design specifications for REST APIs across Microsoft platforms. It defines explicit protocols for HTTP methods, error handling, versioning, pagination, and JSON schemas. This serves as a highly robust benchmark for software engineers designing public-facing and microservices-based API endpoints."
+    },
+    {
+      "title": "codewithme.cloud: Why aren’t you using Managed Identities?!",
+      "url": "https://codewithme.cloud/posts/2024/02/why-arent-you-using-secretless-authentication",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Advocates for the total elimination of secrets from application codebases by implementing Managed Identities. In 2026, secretless authentication using Managed Identities is the standard approach for cloud-native workloads, significantly reducing the risk of security leaks."
+    },
+    {
+      "title": "learn.microsoft.com/en-us: Azure built-in roles 🌟🌟",
+      "url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The master catalog of pre-configured Azure RBAC roles (such as Contributor, Reader, and Key Vault Secrets Officer). It is a vital everyday reference catalog in 2026 for designing tight access rules, preventing excess privilege allocation before custom role creation."
+    },
+    {
+      "title": "learn.microsoft.com: Azure DevOps Templates - Template types & usage 🌟🌟",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates?view=azure-devops",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Microsoft documentation outlining the structural types and configuration paradigms of Azure DevOps templates. Utilizing YAML templates with runtime parameters and compile-time expressions is the de facto standard in 2026. This approach allows enterprise organizations to centralize pipeline logic and enforce compliance across hundreds of microservices."
+    },
+    {
+      "title": "learn.microsoft.com: Delegate Azure role assignment management to others with conditions",
+      "url": "https://learn.microsoft.com/nb-no/azure/role-based-access-control/delegate-role-assignments-portal",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Demonstrates how to delegate role assignment administration using conditional boundaries (e.g., delegating group-scoped VM administration). In 2026, using conditional delegation is standard practice to prevent privilege escalation without requiring complex privilege management software."
+    },
+    {
+      "title": "learn.microsoft.com: Managed DevOps Pools documentation",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/?view=azure-devops",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Microsoft guide for Managed DevOps Pools, allowing platform engineering teams to deploy Microsoft-managed pipeline agents within virtual networks. In 2026, this capability is the enterprise-stable standard. It reduces cold-start latency, implements strict network isolation, and minimizes the maintenance overhead of self-hosted scale sets."
+    },
+    {
+      "title": "learn.microsoft.com: What are Azure Active Directory recommendations? 🌟🌟",
+      "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-recommendations",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Highlights the native optimization and security engine inside Microsoft Entra ID that generates security insights (e.g., rotating expiring credentials, removing unused apps). In 2026, keeping these metrics clean is standard practice for maintaining a strong tenant security posture."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Introducing Azure Monitor managed service for Prometheus 🌟",
+      "url": "https://techcommunity.microsoft.com/blog/azureobservabilityblog/introducing-azure-monitor-managed-service-for-prometheus/3600185",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Announcement of the native, fully managed Prometheus monitoring service integrated into Azure Monitor. This managed engine allows teams to leverage standard PromQL queries, alerting rules, and Grafana dashboarding without the maintenance complexity of scaling self-hosted Prometheus instances. This service has become the primary standard for collecting metrics from AKS and cloud-native workloads."
+    },
+    {
+      "title": "azure.microsoft.com: Azure Virtual Network Manager topology view now generally available",
+      "url": "https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topology-view-now-generally-available",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for azure.microsoft.com: Azure Virtual Network Manager topology view now generally available covering New Features in Azure (azure.microsoft.com)."
+    },
+    {
+      "title": "azure.microsoft.com: General availability: Azure Bastion native client support",
+      "url": "https://azure.microsoft.com/en-us/updates?id=general-availability-azure-bastion-native-client-support",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for azure.microsoft.com: General availability: Azure Bastion native client support covering New Features in Azure (azure.microsoft.com)."
+    },
+    {
+      "title": "azure.microsoft.com: How Microsoft Azure Cross-region Load Balancer helps create region redundancy and low latency 🌟",
+      "url": "https://azure.microsoft.com/en-us/blog/how-microsoft-azure-crossregion-load-balancer-helps-create-region-redundancy-and-low-latency",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for azure.microsoft.com: How Microsoft Azure Cross-region Load Balancer helps create region redundancy and low latency 🌟 covering Azure Cross region Load Balancer in Azure (azure.microsoft.com)."
+    },
+    {
+      "title": "techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API",
+      "url": "https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API covering Microsoft Graph PowerShell SDK in Azure (techtarget.com)."
+    },
+    {
+      "title": "towardsdev.com: Azure DevOps Project Creation and Setup via Terraform",
+      "url": "https://towardsdev.com/azure-devops-project-creation-and-setup-via-terraform-3444ff985bae?gi=28346a9a682c",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for towardsdev.com: Azure DevOps Project Creation and Setup via Terraform covering Azure DevOps in Azure (towardsdev.com)."
+    },
+    {
+      "title": "Azure Search OpenAI Demo (Enterprise RAG on Azure AI Foundry)",
+      "url": "https://github.com/Azure-Samples/azure-search-openai-demo",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7803,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Flagship production reference architecture for building grounded enterprise RAG and agentic search applications on Azure AI Foundry. Live Grounding: Combines Azure AI Search hybrid vector/semantic ranking, Microsoft Entra ID RBAC document-level security, and containerized deployment templates for Azure Kubernetes Service (AKS) and Azure Container Apps."
+    },
+    {
+      "title": "github.com/microsoft/CBL-Mariner",
+      "url": "https://github.com/microsoft/azurelinux",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5360,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official repository for Azure Linux (formerly CBL-Mariner), a lightweight, container-optimized OS designed for minimal footprint and maximum security inside AKS. Strips away non-essential packages to shrink attack surfaces and secure running microservices."
+    },
+    {
+      "title": "Azure DevOps MCP Server",
+      "url": "https://github.com/microsoft/azure-devops-mcp",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 2081,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MCP]"
+      ],
+      "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate pipeline runs."
+    },
+    {
+      "title": "Bicep",
+      "url": "https://github.com/Azure/bicep",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3661,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier declarative DSL for provisioning Azure resources. Bicep simplifies the authoring experience over raw JSON ARM templates, featuring modular design structures and native validation checks."
+    },
+    {
+      "title": "Microsoft/azure-pipelines-tasks",
+      "url": "https://github.com/Microsoft/azure-pipelines-tasks",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3660,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official open-source repository containing the task libraries that run on Azure Pipelines. Monitoring this codebase is essential in 2026 for platform engineers who need to debug execution behaviors, trace custom step outputs, or build optimized, private extension packages."
+    },
+    {
+      "title": "github.com/Azure/Enterprise-Scale: ALZ AMA Update",
+      "url": "https://github.com/Azure/Enterprise-Scale/wiki/ALZ-AMA-Update",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1966,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Crucial update tracker for the Azure Landing Zones (ALZ) Enterprise-Scale repository. Outlines migration frameworks and monitoring recommendations as the platform deprecates legacy Log Analytics agents in favor of Azure Monitor Agent (AMA). A vital reference for maintaining compliant enterprise monitoring architecture."
+    },
+    {
+      "title": "github.com/JPCERTCC/LogonTracer",
+      "url": "https://github.com/JPCERTCC/LogonTracer",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3299,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Incident response tool mapping Active Directory authentication logs onto Neo4j graph databases. Visually identifies anomalous domain login correlations, pass-the-hash movements, and identity exploitation attacks."
+    },
+    {
+      "title": "github.com/microsoft/ARI: Azure Resource Inventory 🌟🌟🌟",
+      "url": "https://github.com/microsoft/ARI",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1749,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749 stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups, Subscriptions, and Resource Groups. Generates multi-tab interactive Excel workbooks (ImportExcel) with Azure Security Center, Policy, Advisor, Tags, VM quotas, and Cost Management data, plus interactive Draw.io architecture diagrams (Network Topology with peering/hover metadata, Organization, and Resources views). Ideal for brownfield onboarding, M&A tenant handovers, FinOps/security audits, and scheduled Azure Automation governance."
+    },
+    {
+      "title": "KAITO (Kubernetes AI Toolchain Operator)",
+      "url": "https://github.com/kaito-project/kaito",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1037,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: CNCF Sandbox operator originally created by Microsoft Azure that automates open-weight LLM/SLM inference and fine-tuning on Kubernetes. Live Grounding: Provisions right-sized GPU nodes automatically via Karpenter, serves models with vLLM using pre-built container images, and serves as the native bridge between Azure AI Foundry model catalogs and self-hosted AKS clusters."
+    },
+    {
+      "title": "dahlbyk/posh-git",
+      "url": "https://github.com/dahlbyk/posh-git",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 8275,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly popular PowerShell module integrating comprehensive Git status details and robust tab-completion directly inside the shell prompt. It offers visual indicators for uncommitted changes, branch states, and merge status, significantly increasing CLI productivity. It is a fundamental environment enhancement for any command-line developer working extensively with Git repositories."
+    },
+    {
+      "title": "github.com/microsoft/finops-toolkit",
+      "url": "https://github.com/microsoft/finops-toolkit",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 623,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Microsoft FinOps toolkit. Orchestrates Azure cost management reports, optimizes compute reservations models, standardizes amortization datasets, and formats Power BI pricing governance metrics."
+    },
+    {
+      "title": "thomast1906/DevOps-The-Hard-Way-Azure 🌟",
+      "url": "https://github.com/thomast1906/DevOps-The-Hard-Way-Azure",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 586,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A hands-on, end-to-end sandbox guide mapping out 'The Hard Way' of deploying infrastructure and applications on Azure. This project details virtual network design, VM provisioning, AKS deployments, and pipeline-driven application releases. 2026 live grounding validates this repository as a premier community benchmark for building custom, highly-secure lab environments."
+    },
+    {
+      "title": "microsoft/azure-pipelines-yaml: Azure Pipelines YAML 🌟",
+      "url": "https://github.com/microsoft/azure-pipelines-yaml",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 1292,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The authoritative schema repository and reference collection for declarative Azure Pipelines. Enables structural version-controlled pipeline configuration, complex dependencies routing, and native agent integration."
+    },
+    {
+      "title": "github.com/Azure/apiops 🌟",
+      "url": "https://github.com/Azure/apiops",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 449,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Azure APIOps repository implementing GitOps principles for Azure API Management (APIM). Enables organizations to automate the extraction, publishing, configuration control, and deployment of complex API configurations across development, staging, and production networks."
+    },
+    {
+      "title": "AZVerify: Bridging Azure Resources, Bicep Templates, and Diagrams with GitHub' Copilot",
+      "url": "https://github.com/Azure/AZVerify",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 101,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative open-source tool bridging declarative Bicep files, live Azure deployments, and system diagrams using GitHub Copilot. Standardizes validation processes during complex infrastructure-as-code planning."
+    },
+    {
+      "title": "github.com/PacktPublishing/The-Azure-Cloud-Native-Architecture-Mapbook",
+      "url": "https://github.com/PacktPublishing/The-Azure-Cloud-Native-Architecture-Mapbook",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 344,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Architectural repository covering modern cloud design topologies, zero-trust cloud network security, infrastructure redundancy, microservice distribution, and cost models mapping."
+    },
+    {
+      "title": "github.com/JulianHayward/AzADServicePrincipalInsights",
+      "url": "https://github.com/JulianHayward/AzADServicePrincipalInsights",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 258,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automated reporting utility designed to audit Entra ID (Azure AD) Service Principals, highlighting over-permissioned applications, API vulnerabilities, and expiring credential/certificate payloads."
+    },
+    {
+      "title": "github.com/Azure/migration: The Migration Execution Guide.",
+      "url": "https://github.com/Azure/migration",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 194,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Official Azure Migration Execution Guide repository. Houses comprehensive scripts, framework matrices, and programmatic guidance blueprints to safely move enterprise database, compute, and networking footprints from on-premises hosts into Microsoft Azure."
+    },
+    {
+      "title": "github.com/nicolgit/azure-firewall-mon: az-firewall-mon",
+      "url": "https://github.com/nicolgit/azure-firewall-mon",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 91,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Real-time log viewer utility for Azure Firewall. Parses JSON diagnostic streams directly from Log Analytics, providing colorized output detailing connection actions (allow/deny) on live terminals."
+    },
+    {
+      "title": "github.com/nnellans/ado-pipelines-guide: Azure DevOps YAML Pipelines Guide' 🌟",
+      "url": "https://github.com/nnellans/ado-pipelines-guide",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 74,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A structured, community-created repository gathering YAML pipeline configurations and boilerplate templates. Focuses on standardized modular task integration and multi-stage configurations."
+    },
+    {
+      "title": "github.com/ElanShudnow/AzureCode",
+      "url": "https://github.com/ElanShudnow/AzureCode",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 81,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Consolidated script library for administrative management of Azure infrastructures. Includes configuration patterns for hybrid Active Directory networks, cloud storage profiles, and identity lifecycle events."
+    },
+    {
+      "title": "mattfeltonma/azure-networking-patterns",
+      "url": "https://github.com/mattfeltonma/azure-networking-patterns",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 166,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A curated library containing declarative architectural examples of Azure networking infrastructure. Simplifies deployment patterns such as hub-and-spoke virtual networks and private endpoints."
+    }
+  ]
+}

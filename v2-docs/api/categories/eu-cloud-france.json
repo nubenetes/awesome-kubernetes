@@ -1,0 +1,299 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-france",
+  "title": "France Sovereign Cloud & Private DCs",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-france/",
+  "resource_count": 20,
+  "fresh_2025_2026_count": 20,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[GPU]",
+    "[DRP-RESILIENCE]",
+    "[HYPERVISOR]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "3DS OUTSCALE (Dassault Systemes)",
+      "url": "https://en.outscale.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "First French IaaS provider with full-scope ANSSI SecNumCloud 3.2 qualification across three French regions, offering AWS-like Cockpit/API semantics for ultra-regulated defense, healthcare, and public-sector workloads."
+    },
+    {
+      "title": "ANS HDS (Hebergement de Donnees de Sante) Certification",
+      "url": "https://esante.gouv.fr/produits-services/cybersecurite/hds",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Mandatory French Digital Health Agency accreditation governing sovereign cloud hosting and security controls for personal healthcare data in France."
+    },
+    {
+      "title": "ANSSI SecNumCloud Qualification Referential",
+      "url": "https://cyber.gouv.fr/en/secnumcloud-for-cloud-service-providers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official French National Cybersecurity Agency (ANSSI) sovereign cloud standard (v3.2) imposing strict technical security, European operational staff residency, and non-EU equity/control caps against extraterritorial laws."
+    },
+    {
+      "title": "Bleu Trusted Cloud (Capgemini and Orange)",
+      "url": "https://www.bleucloud.fr/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
+    },
+    {
+      "title": "Clever Cloud Sovereign PaaS",
+      "url": "https://www.clever.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "French European-owned Platform-as-a-Service (Nantes) automating zero-ops application runtimes, managed PostgreSQL/Redis add-ons, SecNumCloud-aligned deployments, and multi-cloud/on-prem Materia clusters."
+    },
+    {
+      "title": "Cloud Temple Sovereign IaaS",
+      "url": "https://www.cloud-temple.com/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "French SecNumCloud-certified trusted IaaS specializing in critical enterprise workloads, sovereign OpenShift/Kubernetes hosting, and ultra-regulated healthcare/banking environments."
+    },
+    {
+      "title": "DATA4 European Sovereign Data Center Campuses (Paris-Saclay)",
+      "url": "https://www.data4group.com/en/european-data-centers-data4-campus",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "French-headquartered hyperscale and sovereign colocation operator anchored by its flagship multi-campus hub in Marcoussis (Paris-Saclay) supplying renewable power and liquid-ready AI capacity."
+    },
+    {
+      "title": "Digital Realty Marseille Subsea Hub (MRS1–MRS4)",
+      "url": "https://www.digitalrealty.com/data-centers/emea/marseille",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Europe's premier Mediterranean subsea-cable landing gateway in Marseille interconnecting 15+ submarine fiber systems across Europe, Africa, the Middle East, and Asia."
+    },
+    {
+      "title": "Equinix Paris IBX Data Centers (PA1–PA10)",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/france-colocation/paris-data-centers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "High-density carrier-neutral colocation ecosystem in Greater Paris (Saint-Denis, Pantin, Aubervilliers) offering direct peering and hybrid connectivity to French sovereign clouds."
+    },
+    {
+      "title": "France-IX Neutral Internet Exchange",
+      "url": "https://www.franceix.net/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "France's primary neutral peering exchange spanning Paris and Marseille, delivering low-latency domestic traffic routing across French ISPs, CDNs, and sovereign cloud providers."
+    },
+    {
+      "title": "GENCI and Jean Zay AI Supercomputer",
+      "url": "https://www.genci.fr/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "French national high-performance computing agency operating the Jean Zay supercomputer and France's AI Factory clusters powering open European foundation models and sovereign research."
+    },
+    {
+      "title": "Hexatrust: French and European Cybersecurity and Trusted Cloud Alliance",
+      "url": "https://www.hexatrust.com/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Industrial alliance unifying vetted French and European sovereign cloud, Zero-Trust IAM, encryption, and cybersecurity software vendors for sovereign architectures."
+    },
+    {
+      "title": "Ikoula French Cloud and Dedicated Servers",
+      "url": "https://www.ikoula.com/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Independent French cloud and bare-metal provider operating owned green data centers in Reims and Eppes with ISO 27001 compliance and custom sovereign private cloud infrastructure."
+    },
+    {
+      "title": "Mistral AI Sovereign Frontier Models",
+      "url": "https://mistral.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints."
+    },
+    {
+      "title": "OVHcloud Help and Technical Documentation",
+      "url": "https://help.ovhcloud.com/csm/en-home",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Technical knowledge base covering vRack L2 private networking, OVH KMS/IAM, MKS lifecycle, and S3 Object Lock IMMUTABLE backups."
+    },
+    {
+      "title": "OVHcloud Managed Kubernetes Service (MKS)",
+      "url": "https://www.ovhcloud.com/en-ie/public-cloud/kubernetes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "CNCF-certified Managed Kubernetes with free multi-master control plane, Cinder/Octavia OpenStack integration, NVIDIA H100/L40S worker pools, and multi-AZ support in Paris."
+    },
+    {
+      "title": "OVHcloud Public Cloud and Bare Metal",
+      "url": "https://www.ovhcloud.com/en-ie",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Europe's largest homegrown cloud provider (Roubaix, France) offering 3-AZ Paris region, SecNumCloud-qualified Bare Metal/Hosted Private Cloud, zero egress fees on Public Cloud/Metal, and sovereign S3/KMS."
+    },
+    {
+      "title": "S3NS Trusted Cloud (Thales and Google)",
+      "url": "https://www.s3ns.io/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "French trusted-cloud joint venture coupling Thales sovereign operational control and encryption custody with Google Cloud infrastructure."
+    },
+    {
+      "title": "Scaleway Cloud Platform (Iliad Group)",
+      "url": "https://github.com/scaleway",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "French developer-first sovereign cloud offering 3-AZ Paris/Amsterdam/Warsaw regions, Kubernetes Kapsule and multi-cloud Kosmos, Managed Databases, and one of Europe's largest public catalogs of NVIDIA H100/B200/L4 GPUs and Serverless AI Endpoints."
+    },
+    {
+      "title": "Scaleway Engineering Blog",
+      "url": "https://www.scaleway.com/en/blog",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official engineering blog covering Scaleway's sovereign cloud architecture, European AI Factories, Kubernetes Kapsule upgrades, and EU Data Act compliance."
+    }
+  ]
+}

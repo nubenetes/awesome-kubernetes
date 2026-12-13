@@ -1,0 +1,400 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-iac-maturity",
+  "title": "IaC Automation & Maturity vs Hyperscalers",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-iac-maturity/",
+  "resource_count": 27,
+  "fresh_2025_2026_count": 27,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[HYPERVISOR]",
+    "[GPU]",
+    "[NEOCLOUD]"
+  ],
+  "resources": [
+    {
+      "title": "Proxmox VE Terraform Provider (bpg/proxmox)",
+      "url": "https://github.com/bpg/terraform-provider-proxmox",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2333,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Actively maintained declarative provider enabling hyperscaler-grade VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data centers."
+    },
+    {
+      "title": "Cluster API Provider Hetzner (CAPH by Syself)",
+      "url": "https://github.com/syself/cluster-api-provider-hetzner",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 1141,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "CNCF Cluster API provider managing full self-healing Kubernetes lifecycle across Hetzner Cloud VMs and Dedicated bare-metal Robot servers."
+    },
+    {
+      "title": "Hetzner Cloud Official Terraform Provider",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 751,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Fast, ultra-reliable OpenTofu/Terraform provider for Hetzner Cloud servers, private networks, firewalls, volumes, load balancers, and autoscaling node pools."
+    },
+    {
+      "title": "Cluster API Provider Proxmox (CAPMOX by IONOS)",
+      "url": "https://github.com/ionos-cloud/cluster-api-provider-proxmox",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 500,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Enterprise Cluster API provider built by IONOS Cloud for declarative multi-cluster Kubernetes orchestration directly on Proxmox VE clusters."
+    },
+    {
+      "title": "OpenStack Standard Terraform Provider",
+      "url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 479,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Universal open-source IaC provider enabling write-once infrastructure modules across European OpenStack sovereign clouds (Cleura, Elastx, Stackscale, City Cloud, OVH/STACKIT OpenStack layers)."
+    },
+    {
+      "title": "Cluster API Provider OpenStack (CAPO)",
+      "url": "https://github.com/kubernetes-sigs/cluster-api-provider-openstack",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 374,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Kubernetes SIGs CAPI provider delivering standardized multi-cluster lifecycle across European OpenStack sovereign clouds."
+    },
+    {
+      "title": "OVHcloud Official Terraform Provider",
+      "url": "https://github.com/ovh/terraform-provider-ovh",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 329,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official OpenTofu/Terraform provider automating OVHcloud Public Cloud, Managed Kubernetes (MKS), vRack networking, KMS, IAM, Object Storage, and dedicated servers."
+    },
+    {
+      "title": "Cluster API Provider VMware Cloud Director (CAPVCD)",
+      "url": "https://github.com/vmware/cluster-api-provider-cloud-director",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Declarative Cluster API lifecycle driver for Spanish and European sovereign MSPs running VMware Cloud Director."
+    },
+    {
+      "title": "Kube-Hetzner: Production Talos/K3s Terraform Module",
+      "url": "https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Battle-tested OpenTofu/Terraform module deploying HA auto-upgrading Kubernetes clusters with MicroOS/k3s on Hetzner Cloud at a fraction of hyperscaler EKS/AKS cost."
+    },
+    {
+      "title": "Scaleway Official Terraform Provider",
+      "url": "https://github.com/scaleway/terraform-provider-scaleway",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 264,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "High-coverage IaC provider automating Scaleway Instances, Kapsule/Kosmos Kubernetes, Managed PostgreSQL/Redis, IAM/RBAC, Serverless Containers/Functions, and AI Endpoints."
+    },
+    {
+      "title": "STACKIT Official Terraform Provider",
+      "url": "https://github.com/stackitcloud/terraform-provider-stackit",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 201,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Schwarz Digits IaC provider managing STACKIT Kubernetes Engine (SKE), OpenStack VMs, Load Balancers, Observability, and DBaaS resources."
+    },
+    {
+      "title": "VMware Cloud Director (VCD) Terraform Provider",
+      "url": "https://github.com/vmware/terraform-provider-vcd",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 159,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Standardized IaC provider widely compatible with Spanish and European VCSP clouds (Arsys, Gigas, Alhambra IT, Telefonica Tech VDC, Acens) running vCD NSX-T Edge Gateways and OrgVDCs."
+    },
+    {
+      "title": "Open Telekom Cloud Terraform Provider",
+      "url": "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 112,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Mature enterprise IaC provider covering Open Telekom Cloud VPCs, CCE Kubernetes, RDS, KMS, and German sovereign compliance policies."
+    },
+    {
+      "title": "UpCloud Official Terraform Provider",
+      "url": "https://github.com/UpCloudLtd/terraform-provider-upcloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 89,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official provider supporting UpCloud Managed Kubernetes, MaxIOPS storage, Managed Databases, SDN private networks, and Madrid (`es-mad1`) deployments."
+    },
+    {
+      "title": "Civo Official Terraform Provider",
+      "url": "https://github.com/civo/terraform-provider-civo",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 74,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Lightweight IaC provider for Civo K3s/Talos Managed Kubernetes clusters, firewalls, networks, and UK Sovereign workloads."
+    },
+    {
+      "title": "IONOS Cloud Official Terraform Provider",
+      "url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 45,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Comprehensive provider for IONOS Virtual Data Centers (VDC), Managed Kubernetes, MariaDB/Postgres DBaaS, Network Load Balancers, and S3 Object Storage."
+    },
+    {
+      "title": "3DS OUTSCALE Official Terraform Provider",
+      "url": "https://github.com/outscale/terraform-provider-outscale",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 42,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official IaC provider for SecNumCloud-qualified 3DS OUTSCALE infrastructure covering OKS Kubernetes, Nets/VPCs, security groups, and volumes."
+    },
+    {
+      "title": "Exoscale Official Terraform Provider",
+      "url": "https://github.com/exoscale/terraform-provider-exoscale",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 39,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official provider for Swiss/EU Exoscale Compute, SKS Managed Kubernetes, DBAAS, SOS Object Storage, and IAM API keys."
+    },
+    {
+      "title": "Scaleway Official Crossplane Provider",
+      "url": "https://github.com/scaleway/crossplane-provider-scaleway",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 30,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Upjet-based Crossplane provider exposing Scaleway compute, Kubernetes, and database primitives as Kubernetes CRDs."
+    },
+    {
+      "title": "Gcore Official Terraform Provider",
+      "url": "https://github.com/G-Core/terraform-provider-gcore",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 23,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Official Luxembourg-HQ cloud and Edge AI provider managing bare metal, VMs, Managed Kubernetes, CDN, and European GPU instances."
+    },
+    {
+      "title": "IONOS Cloud Official Crossplane Provider",
+      "url": "https://github.com/ionos-cloud/crossplane-provider-ionoscloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 22,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Native Kubernetes control plane allowing GitOps teams to reconcile IONOS Virtual Data Centers and Managed K8s continuously via Argo CD and Crossplane XRDs."
+    },
+    {
+      "title": "Clever Cloud Official Terraform Provider",
+      "url": "https://github.com/CleverCloud/terraform-provider-clevercloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 19,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official French PaaS Terraform provider managing zero-ops runtimes, PostgreSQL/Redis/Materia databases, and Keycloak add-ons."
+    },
+    {
+      "title": "Leaseweb Official Terraform Provider",
+      "url": "https://github.com/leaseweb/terraform-provider-leaseweb",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 18,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Dutch bare-metal and public-cloud Terraform provider managing dedicated server provisioning, private networking, and IPs."
+    },
+    {
+      "title": "cloudscale.ch Official Terraform Provider",
+      "url": "https://github.com/cloudscale-ch/terraform-provider-cloudscale",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 14,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Swiss OpenStack/REST IaC provider automating Zurich and Lupfig servers, block volumes, private networks, load balancers, and S3 object users."
+    },
+    {
+      "title": "Anexia Engine (ANXCloud) Official Terraform Provider",
+      "url": "https://github.com/anexia-it/terraform-provider-anxcloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 10,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Austrian/DACH IaC provider automating Anexia VMs, Managed Kubernetes clusters, VLANs, DNS, and Load Balancers."
+    },
+    {
+      "title": "Nebius Official Terraform Provider",
+      "url": "https://github.com/nebius/terraform-provider-nebius",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 5,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official OpenTofu/Terraform provider for Nebius AI GPU clusters, MK8s Kubernetes, Filesystem/S3 storage, and InfiniBand GPU fabrics."
+    },
+    {
+      "title": "Brightbox Official Terraform Provider",
+      "url": "https://github.com/brightbox/terraform-provider-brightbox",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 7,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official British IaaS provider automating UK cloud servers, cloud IPs, load balancers, firewall policies, and Orbit storage."
+    }
+  ]
+}

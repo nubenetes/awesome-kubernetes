@@ -1,0 +1,137 @@
+{
+  "okf_version": "0.3",
+  "slug": "lowcode-nocode",
+  "title": "Low-Code & No-Code",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/lowcode-nocode/",
+  "resource_count": 9,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[CASE STUDY]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 211775,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "An extensible, fair-code workflow automation platform combining visual node-based composition with advanced custom coding and native AI agent capabilities."
+    },
+    {
+      "title": "Build mini-apps with Gemini in Google Sheets",
+      "url": "https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Sheets canvas turns data into interactive dashboards, custom study trackers, seating charts, and more, all with a simple prompt."
+    },
+    {
+      "title": "sdtimes.com: Low code cuts down on dev time, increases testing headaches",
+      "url": "https://sdtimes.com/lowcode/low-code-cuts-down-on-dev-time-increases-testing-headaches",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical overview of the hidden trade-offs involved in adopting low-code platforms. While it drastically speeds up structural frontend development, it introduces severe challenges in automated integration testing, regression analysis, and pipeline verification."
+    },
+    {
+      "title": "thenewstack.io: Low Code for Pro Coders",
+      "url": "https://thenewstack.io/low-code-for-pro-coders",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A review of hybrid development models where professional developers utilize low-code frameworks for boilerplate UI creation while injecting traditional code for complex logic, API integrations, and low-latency workloads."
+    },
+    {
+      "title": "thenewstack.io: Use Low Code to Reduce Friction for Cloud Operations Teams",
+      "url": "https://thenewstack.io/use-low-code-to-reduce-friction-for-cloud-operations-teams",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how operations teams can build internal operational dashboards and trigger-action automation scripts using low-code tools. It emphasizes using visual drag-and-drop orchestration to decrease the engineering backlog for infrastructure maintenance."
+    },
+    {
+      "title": "thenewstack.io: Why Businesses Want to Enable ‘No-Code’ and ‘Low-Code’ Automation",
+      "url": "https://thenewstack.io/why-businesses-want-to-enable-no-code-and-low-code-automation",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates the enterprise drive behind adopting citizen development frameworks. It outlines how no-code integration patterns help businesses automate routine business logic quickly, despite raising governance and shadow-IT concerns."
+    },
+    {
+      "title": "acloudguru.com: AWS adds to the no-code pile: Is it the end of the engineer?",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/aws-adds-to-the-no-code-pile-is-it-the-end-of-the-engineer",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An evaluation of Amazon Honeycode and AWS's cloud-adjacent no-code offerings. It reviews whether these tools substitute cloud architects, concluding that complex backend management and custom distributed architectures remain critical engineering tasks."
+    },
+    {
+      "title": "techradar.com: Low-code could replace \"traditional\" coding within months",
+      "url": "https://www.techradar.com/news/low-code-could-replace-traditional-coding-within-months",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A provocative analysis reflecting on speculative industry trends regarding low-code automation. It highlights how aggressive market expansion projections suggest rapid enterprise adoption, while detailing the ongoing debate about scalability limits."
+    },
+    {
+      "title": "dzone: Top 10 Low-Code Articles",
+      "url": "https://dzone.com/articles/top-10-low-code-articles",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for dzone: Top 10 Low-Code Articles in the Lowcode Nocode ecosystem (dzone.com)."
+    }
+  ]
+}

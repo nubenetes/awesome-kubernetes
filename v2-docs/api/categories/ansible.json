@@ -1,0 +1,677 @@
+{
+  "okf_version": "0.3",
+  "slug": "ansible",
+  "title": "Ansible",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/ansible/",
+  "resource_count": 191,
+  "fresh_2025_2026_count": 22,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[DRP-RESILIENCE]",
+    "[CLOUD-AI]"
+  ],
+  "resources": [
+    {
+      "title": "AWX",
+      "url": "https://github.com/ansible/awx",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15453,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "AWX serves as the open-source upstream project for Ansible Automation Platform/Tower. Written in Django and React, it provides a web-based user interface, REST API, and task engine to centrally manage Ansible inventories, credentials, playbooks, and scheduling in containerized environments."
+    },
+    {
+      "title": "Gradle Cheat Sheets",
+      "url": "https://nubenetes.com/cheatsheets",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-density command syntax cheatsheet for Gradle, highlighting Kotlin/Groovy DSL setups, caching options, task graphs management, and daemon management to significantly improve build execution times."
+    },
+    {
+      "title": "chef.io",
+      "url": "https://www.chef.io",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Chef is an enterprise-grade infrastructure configuration management platform. While traditionally targeting virtual machines, it provides robust cloud-native toolkits to manage bare-metal nodes, OS compliance, and security policies."
+    },
+    {
+      "title": "jinja 🌟",
+      "url": "https://github.com/pallets/jinja",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 11664,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official repository for Jinja, the ubiquitous Python-based templating engine. Jinja underpins all dynamic evaluation structures inside Ansible, enabling programmatic infrastructure assembly."
+    },
+    {
+      "title": "Ansible for DevOps Examples",
+      "url": "https://github.com/geerlingguy/ansible-for-devops",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9939,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier community-standard GitHub repository containing configuration blueprints for Jeff Geerling's 'Ansible for DevOps'. Serves as a primary reference for deploying Kubernetes clusters and microservices."
+    },
+    {
+      "title": "ansible-community/awesome-ansible: Awesome Ansible 🌟🌟🌟",
+      "url": "https://github.com/ansible-community/awesome-ansible",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1892,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The authoritative, community-managed repository of recommended Ansible tools, tutorials, extensions, and integration ecosystems. This acts as the premier catalog for discovery in modern automation workflows."
+    },
+    {
+      "title": "AWX Operator",
+      "url": "https://github.com/ansible/awx-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1487,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The AWX Operator is a cloud-native Kubernetes Operator designed to automate the deployment, lifecycle management, scaling, and upgrades of AWX. By leveraging Custom Resource Definitions (CRDs), it simplifies complex Postgres and web-app state management inside K8s."
+    },
+    {
+      "title": "docs.ansible.com: kubernetes.core.k8s – Manage Kubernetes objects",
+      "url": "https://docs.ansible.com/projects/ansible/latest/collections/kubernetes/core/k8s_module.html",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official documentation for the cornerstone `kubernetes.core.k8s` module. It allows direct, declarative definition of Kubernetes objects inside Ansible playbooks using native YAML manifest definitions, enabling a blended hybrid orchestration pattern."
+    },
+    {
+      "title": "github.com/k3s-io/k3s-ansible 🌟",
+      "url": "https://github.com/k3s-io/k3s-ansible",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 2888,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The production-standard repository for automating K3s lightweight Kubernetes cluster deployments using Ansible. Fully covers control plane initialization, high availability setups, and agent cluster joins."
+    },
+    {
+      "title": "Capistrano",
+      "url": "https://capistranorb.com",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A remote server automation and deployment framework written in Ruby. It is a classic standard for multi-stage deployments, file synchronization, and atomic rollbacks. It remains highly popular for standard VM infrastructures, though cloud-native projects have largely migrated to Kubernetes-based systems."
+    },
+    {
+      "title": "oci-ansible-collection.readthedocs.io",
+      "url": "https://oci-ansible-collection.readthedocs.io/en/latest",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official Sphinx documentation detailing Oracle Cloud Infrastructure (OCI) Ansible Collection. It gives DevOps engineers a standardized declarative approach to provisioning and managing OCI virtual networks, compute instances, database nodes, and object storage systems."
+    },
+    {
+      "title": "galaxy.ansible.com/nginxinc/nginx_core",
+      "url": "https://galaxy.ansible.com/nginxinc/nginx_core",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official Ansible NGINX Core Collection. It automates the installation, configuration, and execution of NGINX Open Source and NGINX Plus instances. It provides modular, enterprise-ready playbooks to streamline load-balancing, reverse proxies, and web operations across heterogeneous environments."
+    },
+    {
+      "title": "Ansible Role: Docker 🌟",
+      "url": "https://github.com/geerlingguy/ansible-role-docker",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 2298,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An exceptionally popular and robust Ansible role designed by Jeff Geerling to handle complete installation and configuration of Docker on diverse Linux distros. It sets up the Docker daemon, manages system services, and handles dependencies."
+    },
+    {
+      "title": "github.com/oravirt/ansible-oracle",
+      "url": "https://github.com/oravirt/ansible-oracle",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 367,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "A highly robust, community-driven Ansible repository designed to automate Oracle Database and Grid Infrastructure installations. This collection manages kernel parameters, prerequisites, ASM storage volumes, and database engine upgrades. It serves as an essential framework for migrating legacy Oracle setups to hybrid structures."
+    },
+    {
+      "title": "https://github.com/jdauphant/awesome-ansible",
+      "url": "https://github.com/jdauphant/awesome-ansible",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 1001,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "A curated repository listing valuable Ansible tools, libraries, playbooks, roles, and learning materials. Ideal for discovering community extensions, monitoring integrations, and operational best-practices."
+    },
+    {
+      "title": "ansible.com: What's new in Ansible Automation Platform 2: automation content navigator",
+      "url": "https://www.redhat.com/en/blog/whats-new-in-ansible-automation-platform-2-automation-content-navigator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "ansible.com: What's new in Ansible Automation Platform 2: automation content navigator: Curated technical resource in Ansible."
+    },
+    {
+      "title": "github.com/PyratLabs/ansible-role-k3s 🌟",
+      "url": "https://github.com/PyratLabs/ansible-role-k3s",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": 713,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highly structured, modular Ansible role tailored for deploying K3s. Implements fine-grained host configuration and robust systemd lifecycle management over target K3s nodes."
+    },
+    {
+      "title": "learn.chef.io",
+      "url": "https://www.chef.io/training/tutorials",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "The official learning platform for Chef. Features deep-dive, code-driven tutorials explaining how to programmatically manage enterprise nodes and infrastructure configurations across hybrid cloud environments."
+    },
+    {
+      "title": "pypi.org: ansible-navigator 🌟",
+      "url": "https://pypi.org/project/ansible-navigator",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A core CLI/TUI interactive developer environment tool for managing, reviewing, and linting playbooks within containerized Execution Environments. Replaces legacy direct CLI runs."
+    },
+    {
+      "title": "Ansistrano",
+      "url": "https://github.com/ansistrano",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An Ansible-based application deployment solution heavily inspired by Ruby's Capistrano. It targets zero-downtime scripting setups using multi-release symlink rotations. While highly valuable for legacy monorepo VMs, it is mostly archived in modern cloud-native, containerized architectures."
+    },
+    {
+      "title": "opensource.com: How I use Ansible and anacron for automation",
+      "url": "https://opensource.com/article/21/9/ansible-anacron-automation",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An integration tutorial demonstrating how to pair Ansible task execution with anacron's scheduling engine. It resolves typical automation gaps on intermittently connected devices or workstations where rigid system cron configurations fail. It is a smart design pattern for local edge maintenance automation."
+    },
+    {
+      "title": "opensource.com: Use anacron for a better crontab",
+      "url": "https://opensource.com/article/21/2/linux-automation",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exploration of Linux job execution using anacron instead of traditional crontabs. This tutorial highlights anacron's ability to trigger deferred system-level maintenance tasks and backups even after systemic power shutdowns. It provides system engineers with a highly reliable automation fallback plan."
+    },
+    {
+      "title": "redhat.com: Using Ansible to deploy Microsoft SQL Server 2019 on Red Hat Enterprise Linux 8",
+      "url": "https://www.redhat.com/en/blog/mssql-linux-easy",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive Red Hat tutorial demonstrating how to use Ansible system roles to install and optimize Microsoft SQL Server 2019 on RHEL 8. It covers disk allocation, OS kernel parameters adjustment, and high-availability configuration. This is a foundational guide for platform teams automating traditional databases."
+    },
+    {
+      "title": "github.com/automateyournetwork/automate_your_network: Automate Your Network' - John Capobianco - July 1st 2023",
+      "url": "https://github.com/automateyournetwork/automate_your_network",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 647,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive network automation repository by John Capobianco supporting his publication. It presents concrete playbooks and collections to programmatically manage, audit, and document enterprise network appliances and switches."
+    },
+    {
+      "title": "Amazon AWS Collection 🌟",
+      "url": "https://github.com/ansible-collections/amazon.aws",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 388,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Amazon Web Services Content Collection for Ansible. Provides production-ready modules for provisioning, updating, and de-provisioning EC2, VPC, S3, and RDS infrastructure assets."
+    },
+    {
+      "title": "Ansible Collections 🌟",
+      "url": "https://github.com/ansible-collections",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Upstream GitHub organization containing certified and community Ansible Content Collections. Reflects the modern decentralized packaging model of the modern Ansible ecosystem."
+    },
+    {
+      "title": "konstruktoid/ansible-hvault-inventory: Dynamic Ansible inventory using HashiCorp' Vault SSH OTP and local password rotation",
+      "url": "https://github.com/konstruktoid/ansible-hvault-inventory",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 24,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced dynamic Ansible inventory script integrating directly with HashiCorp Vault. It automates credential rotation, securely requests temporary SSH One-Time Passwords (OTP), and pulls inventory variables dynamically from secure vaults."
+    },
+    {
+      "title": "oravirt.wordpress.com: Changes in ansible-oracle v1.2",
+      "url": "https://oravirt.wordpress.com/2014/11/05/changes-in-ansible-oracle-v1-2",
+      "year": "2014",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Release analysis highlighting the enhancements introduced in ansible-oracle v1.2. The article outlines performance-tuning improvements, bug fixes for Oracle Restart configurations, and more flexible network settings. This is a reference point for tracking configuration history."
+    },
+    {
+      "title": "oravirt.wordpress.com: Getting started with ansible-oracle",
+      "url": "https://oravirt.wordpress.com/2014/10/01/getting-started-with-ansible-oracle",
+      "year": "2014",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An early community guide to bootstrapping Oracle automated configurations using ansible-oracle. It introduces infrastructure engineers to basic node topologies, directory layouts, and execution variables. It serves as a historical baseline for modern database-as-code deployments."
+    },
+    {
+      "title": "Tronde/ansible-role-rhel-patchmanagement",
+      "url": "https://github.com/Tronde/ansible-role-rhel-patchmanagement",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 75,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A community-contributed Ansible role designed to streamline patch management workflows across Red Hat Enterprise Linux (RHEL) architectures. Enables system updates, security errata auditing, and automated reboot coordination."
+    },
+    {
+      "title": "github.com/abessifi/ansible-sqlplus",
+      "url": "https://github.com/abessifi/ansible-sqlplus",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 1,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A lightweight community-focused Ansible module enabling seamless SQL*Plus shell operations within automated tasks. It allows DBAs to execute SQL and PL/SQL scripts without writing complex shell wrappers. It serves as an ad-hoc query execution tool for classic on-premises database systems."
+    },
+    {
+      "title": "analyticsindiamag.com: Ansible vs Docker: A Detailed Comparison Of DevOps Tools",
+      "url": "https://analyticsindiamag.com/ai-trends/ansible-vs-docker-a-detailed-comparison-of-devops-tools",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for analyticsindiamag.com: Ansible vs Docker: A Detailed Comparison Of DevOps Tools covering Configuration Management with Ansible DevOps Tool in Ansible (analyticsindiamag.com)."
+    },
+    {
+      "title": "itnext.io: Ansible and Jenkins — automate your scritps 🌟",
+      "url": "https://itnext.io/ansible-and-jenkins-automate-your-scritps-8dff99ef653?gi=98da6965f4e9",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Ansible and Jenkins — automate your scritps 🌟 covering Running Ansible Playbooks From Jenkins in Ansible (itnext.io)."
+    },
+    {
+      "title": "redhat.com: The Automated Enterprise",
+      "url": "https://www.redhat.com/en/engage/automated-enterprise-e-book",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for redhat.com: The Automated Enterprise covering Books in Ansible (redhat.com)."
+    },
+    {
+      "title": "github.com/tom-256/ansible-awx-packer",
+      "url": "https://github.com/tom-256/ansible-awx-packer",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An inactive HashiCorp Packer template configured to compile machine images with Ansible AWX pre-installed. Represents vintage configuration patterns before the containerized, operator-managed microservices architecture became the default delivery method."
+    },
+    {
+      "title": "Radware/radware-ansible: Radware Ansible Collection",
+      "url": "https://github.com/Radware/radware-ansible",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": 10,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Specialized Ansible Content Collection optimized for provisioning and managing Radware networking nodes, load balancers, and cloud security suites programmatically."
+    },
+    {
+      "title": "github.com/jsmartin/ansible-tower-packer",
+      "url": "https://github.com/jsmartin/ansible-tower-packer",
+      "year": "2019",
+      "stars": 1,
+      "gh_stars": 3,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Vintage HashiCorp Packer scripts utilized to generate machine images initialized with Red Hat Ansible Tower software. Serves as historical code archeology for engineers maintaining legacy, VM-based environments."
+    },
+    {
+      "title": "github.com/scorputty/packer-centos-awx",
+      "url": "https://github.com/scorputty/packer-centos-awx",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 1,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A legacy Packer configuration designed to output CentOS-based virtual machine images with pre-baked AWX deployments. Reflects older DevOps paradigms focused on VM-based immutable infrastructure instead of Kubernetes runtimes."
+    },
+    {
+      "title": "Ansible Molecule",
+      "url": "https://docs.ansible.com/projects/molecule",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Molecule is the definitive testing framework for Ansible roles and collections. It orchestrates test infrastructure using containers or VMs, runs linters, executes target playbooks, and runs validation scripts to guarantee code reliability across systems."
+    },
+    {
+      "title": "Foreman",
+      "url": "https://www.theforeman.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Foreman is an enterprise lifecycle and provisioning management tool for physical and virtual servers. Integrating with Ansible via Foreman Ansible Modules (FAM), it matches bare-metal provisioning with configuration management and dynamic inventory mapping."
+    },
+    {
+      "title": "galaxy.ansible.com",
+      "url": "https://galaxy.ansible.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Ansible Galaxy serves as the central hub and public registry for finding, downloading, and sharing community-driven or certified Ansible collections, roles, and modules, serving as the core package ecosystem for modern IaC."
+    },
+    {
+      "title": "galaxy.ansible.com/geerlingguy",
+      "url": "https://galaxy.ansible.com/geerlingguy",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Ansible Galaxy repository page for Jeff Geerling (geerlingguy), the most prominent community contributor in the Ansible landscape. Host to dozens of highly maintained roles covering PHP, Docker, Jenkins, and Kubernetes."
+    },
+    {
+      "title": "Jenkins",
+      "url": "https://www.jenkins.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Jenkins remains the foundational open-source automation server supporting highly extensible CI/CD pipelines. Its exhaustive plugin ecosystem allows seamless orchestration of Ansible runs, Git operations, and target-system provisioning as part of delivery loops."
+    },
+    {
+      "title": "ansiblefordevops.com",
+      "url": "https://www.ansiblefordevops.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Companion portal for \"Ansible for DevOps\" by Jeff Geerling, widely recognized as the definitive handbook on automation. It provides architectural examples, source repositories, and deployment guides covering bare-metal, VM, and cloud environments."
+    },
+    {
+      "title": "ansibleforkubernetes.com 🌟",
+      "url": "https://www.ansibleforkubernetes.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reference site for Jeff Geerling's \"Ansible for Kubernetes\" book. It showcases advanced architectural patterns using Ansible to orchestrate cloud-native Kubernetes systems, write custom operators, and manage application lifecycles inside pods."
+    },
+    {
+      "title": "docs.ansible.com",
+      "url": "https://docs.ansible.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The definitive technical documentation portal for Ansible. It includes playbooks, modules, inventories, and advanced execution patterns. Engineers refer to this manual for building scalable configuration management and infrastructure-as-code deployments."
+    },
+    {
+      "title": "artifacthub.io: Helm Charts - AWX",
+      "url": "https://artifacthub.io/packages/search?ts_query_web=awx&sort=relevance&page=1",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Helm Charts indexing service for AWX deployments on Kubernetes. While the AWX Operator is the official, Red Hat-endorsed packaging system, third-party and legacy Helm Charts exist to satisfy custom, manifest-driven deployment architectures."
+    },
+    {
+      "title": "AWS Marketplace (AMIs): AWX/Tower",
+      "url": "https://aws.amazon.com/marketplace/search/results?searchTerms=tower",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated catalog of Amazon Machine Images (AMIs) featuring pre-configured deployments of Ansible Tower and AWX. This enables fast, turn-key deployment of configuration management control centers within VPC structures on AWS."
+    },
+    {
+      "title": "AWX Ansible Collection: galaxy.ansible.com/awx/awx",
+      "url": "https://galaxy.ansible.com/awx/awx",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official `awx.awx` Ansible Collection, which provides dedicated modules to interact programmatically with AWX/Tower API endpoints. This enables GitOps-style management of AWX configurations, job templates, credentials, and organizational schemas."
+    },
+    {
+      "title": "docs.ansible.com: Developing Ansible modules",
+      "url": "https://docs.ansible.com/projects/ansible/latest/dev_guide/developing_modules_general.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official engineering documentation guiding development of custom Ansible modules. Details internal Python dependencies, standard exit codes, state validation, and interface expectations."
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "okf_version": "0.3",
+  "slug": "javascript",
+  "title": "JavaScript",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/javascript/",
+  "resource_count": 30,
+  "fresh_2025_2026_count": 9,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[BROWSER-STORAGE]",
+    "[COMPILER]",
+    "[RUST]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "year": "2009",
+      "stars": 5,
+      "gh_stars": 117761,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Core development branch of the Node.js runtime. Details foundational V8 updates, event loop mechanics (libuv integration), core module performance tweaks, and security updates essential for server-side architectures."
+    },
+    {
+      "title": "react js: mithi/react-philosophies",
+      "url": "https://github.com/mithi/react-philosophies",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 3734,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly structured philosophy repository outlining architectural principles for designing maintainable React codebases. Emphasizes declarative code patterns, state encapsulation, hook extraction, and unit testing strategies."
+    },
+    {
+      "title": "Experimenting with the proposed Cross-Origin Storage API in Transformers.js",
+      "url": "https://huggingface.co/blog/cross-origin-storage",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[BROWSER-STORAGE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[WEB-ML]"
+      ],
+      "summary": "The proposed Cross-Origin Storage (COS) API fundamentally optimizes WebML execution by allowing libraries like Transformers.js to cache massive AI model weights across domain boundaries using cryptographic hashes. This architectural shift prevents redundant downloads of identical multi-gigabyte models across different web applications, significantly improving load times and preserving bandwidth. By enforcing strict visibility controls and integrity checks, the API ensures privacy while enabling a robust, shared infrastructure for client-side machine learning."
+    },
+    {
+      "title": "Introducing tsrs: a Port of TypeScript to Rust",
+      "url": "https://blog.cloudflare.com/typescript-rust-port",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPILER]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[RUST]",
+        "[TYPESCRIPT]",
+        "[WASM]"
+      ],
+      "summary": "Cloudflare, in collaboration with VoidZero and Owner.com, introduced 'tsrs', a high-performance Rust port of the TypeScript compiler incubated within the Oxc JavaScript toolchain. Early benchmarks demonstrate that tsrs is up to 8x faster and consumes 70% less memory than TypeScript 7.0 by leveraging Rust's memory management model, which is particularly advantageous for WebAssembly compilation. Unlike a fork, this initiative meticulously preserves the original language design and type-checking logic governed by the TypeScript team. This port significantly advances the feasibility of running complete, performant development environments directly in the browser."
+    },
+    {
+      "title": "Next.js applications, powered by Vite: introducing Vinext 1.0",
+      "url": "https://blog.cloudflare.com/vinext-nextjs-on-vite",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Next.js applications, powered by Vite: introducing Vinext 1.0 covering JavaScript Tooling in Javascript (blog.cloudflare.com)."
+    },
+    {
+      "title": "VoidZero is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/voidzero-joins-cloudflare",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for VoidZero is joining Cloudflare covering JavaScript Tooling in Javascript (blog.cloudflare.com)."
+    },
+    {
+      "title": "dev.to: Getting Started with JavaScript Modules",
+      "url": "https://dev.to/heyitsalok/getting-started-with-javascript-modules-2mkg",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dev.to: Getting Started with JavaScript Modules covering Introduction in Javascript (dev.to)."
+    },
+    {
+      "title": "Getting Started with the DOM",
+      "url": "https://edidiongasikpo.com/getting-started-with-the-dom",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com)."
+    },
+    {
+      "title": "digitalocean.com: Understanding the DOM — Document Object Model eBook",
+      "url": "https://www.digitalocean.com/community/books/understanding-the-dom-document-object-model-ebook",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive pedagogical resource exploring the Document Object Model (DOM) as a programming interface. It introduces how modern browsers parse HTML into tree-like object models and details programmatic mutation approaches using native JavaScript APIs."
+    },
+    {
+      "title": "freecodecamp.org: How the Document Object Model Works in JavaScript – DOM' Tutorial for Beginners",
+      "url": "https://www.freecodecamp.org/news/javascript-dom",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical guide breaking down DOM traversal and event propagation mechanics (bubbling and capturing). Essential for intermediate UI engineering, it covers the structural boundaries of web browsers and highlights optimization patterns for interface updates."
+    },
+    {
+      "title": "freecodecamp.org: JavaScript DOM Tutorial – How to Build a Calculator App' in JS",
+      "url": "https://www.freecodecamp.org/news/javascript-dom-build-a-calculator-app",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical, task-oriented tutorial on DOM manipulation designed for front-end engineers. It walks through building an interactive UI component from scratch, emphasizing dynamic node creation, event handling, and performant state updates in native JavaScript."
+    },
+    {
+      "title": "freecodecamp.org: How to Get Started With React – A Beginner's Guide",
+      "url": "https://www.freecodecamp.org/news/get-started-with-react-for-beginners",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory foundational guide to React.js. Covers essential SPA concepts including state management, props, components, and virtual DOM, serving as an onboarding tool for full-stack developers."
+    },
+    {
+      "title": "dev.to: How to add In-App notifications to any web app!",
+      "url": "https://dev.to/novu/how-to-add-in-app-notifications-to-any-web-app-1b4n",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural guide on integrating live in-app notifications using Novu, exploring WebSockets, SSE (Server-Sent Events), and decoupled state synchronization across client nodes."
+    },
+    {
+      "title": "freecodecamp.org: HTTP Networking in JavaScript –Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/http-full-course",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Deep-dive handbook covering HTTP protocols, status codes, fetch APIs, CORS configurations, and asynchronous stream handling. Essential reading for constructing robust and latency-aware client-server network requests."
+    },
+    {
+      "title": "IntelliJ vs. VSCode for Rust Development",
+      "url": "https://users.rust-lang.org/t/anyone-here-go-intellij-vscode/84499",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comparative review evaluating IntelliJ Rust versus VSCode + rust-analyzer. Analyzes memory footprint, compilation speed feedback loops, macro expansion accuracy, and integrated debugger performance."
+    },
+    {
+      "title": "web.dev/explore/react",
+      "url": "https://web.dev/explore/react",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's comprehensive developer resource hub focused on optimizing React application performance. Emphasizes web vitals, code-splitting, bundle reduction, and server-side rendering strategies crucial for designing low-latency web interfaces."
+    },
+    {
+      "title": "dev.to: How to build 7,000+ REST APIs within 2 mins (Node.js + MySQL) !!",
+      "url": "https://dev.to/o1lab/how-to-build-7-000-rest-apis-within-2-mins-node-js-mysql-470b",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstration of automated REST API generation from relational schemas using code generator frameworks. Examines dynamic routing models, DB pool initialization, and the trade-offs of using automated ORMs versus custom SQL design."
+    },
+    {
+      "title": "dev.to: JavaScript Arrays and its Methods",
+      "url": "https://dev.to/insha/javascript-array-and-its-methods-432k",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Exploration of ECMAScript array methods (such as map, filter, and reduce), analyzing memory implications, time complexity, and mutations in highly responsive user interface pipelines."
+    },
+    {
+      "title": "dev.to: JavaScript Objects",
+      "url": "https://dev.to/shreyazz/javascript-objects-57ob",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Synthesized guide detailing JavaScript object fundamentals, highlighting prototype inheritance, property descriptors, and performance implications of dynamically typed structures."
+    },
+    {
+      "title": "dev.to: Username Validator",
+      "url": "https://dev.to/lizardkinglk/username-validator-1n8g",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Regular expression guide and implementation for validating user credentials on the client-side. Emphasizes security considerations like ReDoS (Regular Expression Denial of Service) and input sanitization before processing database commits."
+    },
+    {
+      "title": "developers.redhat.com: Introduction to the Node.js reference architecture, Part 5: Building good containers",
+      "url": "https://developers.redhat.com/articles/2021/08/26/introduction-nodejs-reference-architecture-part-5-building-good-containers",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Part of Red Hat's Node.js reference architecture focusing on secure container images. Outlines distroless base choices, multi-stage Docker builds, user permissions management, and resource allocation policies for production runtimes."
+    },
+    {
+      "title": "freecodecamp.org: Web Storage API – How to Store Data on the Browser",
+      "url": "https://www.freecodecamp.org/news/web-storage-api-how-to-store-data-on-the-browser",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores client-side data persistence layers including LocalStorage, SessionStorage, and modern alternatives like IndexedDB. Compares design tradeoffs between execution thread safety, payload capacity limits, and synchronous blocking."
+    },
+    {
+      "title": "bgjar.com",
+      "url": "https://bgjar.com",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Dynamic SVG background generator that lets designers and engineers instantiate light-weight, scalable graphic backgrounds. Crucial for reducing DOM paint overhead compared to rasterized assets."
+    },
+    {
+      "title": "npkill.js.org",
+      "url": "https://npkill.js.org",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Light and fast CLI utility to find and eliminate heavy `node_modules` folders, optimizing local disk space and build pipeline footprints during modern development."
+    },
+    {
+      "title": "npm has joined GitHub",
+      "url": "https://github.blog/news-insights/company-news/npm-has-joined-github",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official announcement details the strategic acquisition of npm by GitHub, paving the way for integrated supply chain security, advanced registry caching, and unified CI/CD workflow security features."
+    },
+    {
+      "title": "useHooks - React Hooks Library",
+      "url": "https://usehooks.com",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Production-ready React hook recipes facilitating decoupled side effects, event listener bindings, dynamic state persistence, and responsive UI behaviors without custom boilerplate code."
+    },
+    {
+      "title": "mockuper.net",
+      "url": "https://mockuper.net",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Interactive web-based mockup generator built to produce high-fidelity device prototypes, assisting frontend architects in matching production UI implementations to designer specifications."
+    },
+    {
+      "title": "cssnectar.com",
+      "url": "https://cssnectar.com",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curation registry for exceptional web designs and styling practices. Evaluated by industry specialists, providing reference patterns for visual design, complex layouts, and innovative UI paradigms."
+    },
+    {
+      "title": "nodejs.org",
+      "url": "https://nodejs.org/en",
+      "year": "2009",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Home of the Node.js project, an asynchronous event-driven JavaScript runtime built on Chrome's V8 engine. Leverages a non-blocking I/O model to run high-throughput networking services at scale."
+    },
+    {
+      "title": "v8.dev:",
+      "url": "https://v8.dev",
+      "year": "2008",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official site of Google's high-performance, open-source WebAssembly and JavaScript engine written in C++. Powering Node.js and Chromium, it compiles JavaScript directly to native machine code using advanced JIT compilation techniques."
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "okf_version": "0.3",
+  "slug": "monitoring",
+  "title": "Monitoring",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/monitoring/",
+  "resource_count": 185,
+  "fresh_2025_2026_count": 33,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[EBPF]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 93286,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly popular self-hosted synthetic monitoring tool written in Node.js. It features multi-protocol ping, HTTP/TCP checks, certificate monitoring, integration with multi-channel alert providers, and highly intuitive dashboards, serving as a lightweight alternative to commercial APM and uptime tools."
+    },
+    {
+      "title": "Netdata",
+      "url": "https://github.com/netdata/netdata",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 79146,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An ultra-high-performance, zero-configuration system monitoring agent boasting over 79k stars on GitHub. Netdata provides real-time, per-second metrics directly from physical hosts, virtual machines, and container endpoints, making it a stellar edge diagnostics tool in 2026."
+    },
+    {
+      "title": "Huginn",
+      "url": "https://github.com/huginn/huginn",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 50249,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly versatile open-source system designed for orchestrating automated web-scraping, webhook handling, and event-driven tasks. In 2026, Huginn serves as a vital tool for engineers seeking a self-hosted, deterministic agent network to automate security and integration pipelines."
+    },
+    {
+      "title": "PM2",
+      "url": "https://github.com/Unitech/pm2",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 43210,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and IoT microservices running at the edge in 2026."
+    },
+    {
+      "title": "Awesome Sysadmin",
+      "url": "https://github.com/awesome-foss/awesome-sysadmin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 34277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
+    },
+    {
+      "title": "Glances",
+      "url": "https://github.com/nicolargo/glances",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32824,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Python-based CLI and web tool providing real-time system resource visualization. Glances remains a beloved utility for terminal-driven infrastructure debugging and fast diagnostics on container platforms in 2026, without needing heavy visualization suites."
+    },
+    {
+      "title": "SigNoz: Open source Application Performance Monitoring (APM) & Observability' tool 🌟",
+      "url": "https://github.com/SigNoz/signoz",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 27334,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive open-source APM and observability platform natively integrated with OpenTelemetry. Tracks telemetry, trace spans, metrics, and application logs in a unified, high-performance UI backed by ClickHouse. Widely recognized as a major open-source competitor to Datadog."
+    },
+    {
+      "title": "OS Query",
+      "url": "https://github.com/osquery/osquery",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 23311,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Exposes an operating system as a relational database, enabling SQL-based queries to audit process runtime, file integrity, and network connections. osquery is universally recognized as a core utility for security telemetry and host-level compliance in 2026."
+    },
+    {
+      "title": "TDengine",
+      "url": "https://github.com/taosdata/TDengine",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 25177,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source time-series database optimized specifically for IoT and telemetry data storage. Utilizing a unique 'one table per data source' structure, TDengine offers extremely fast writing speeds and high-efficiency query execution, challenging traditional solutions in 2026."
+    },
+    {
+      "title": "OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7132,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
+    },
+    {
+      "title": "github.com/prometheus-operator",
+      "url": "https://github.com/prometheus-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational open-source Prometheus Operator repository, automating the deployment, scaling, configuration, and maintenance of Prometheus instances inside Kubernetes clusters. Curator Insight: Kubernetes-native operator configurations. Live Grounding: The industry standard framework for implementing declarative, declarative-driven metrics infrastructure on Kubernetes."
+    },
+    {
+      "title": "Grafana Tempo",
+      "url": "https://github.com/grafana/tempo",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5551,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-scale, cost-effective distributed tracing backend designed to work exclusively with object storage like S3 or GCS. In 2026, Tempo has consolidated its position as the premier choice for large-scale enterprise tracing, deeply integrated with Grafana Loki and Mimir to correlate logs, metrics, and traces."
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems",
+      "year": "2016",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational text establishing distributed systems monitoring fundamentals. Introduces the 'four golden signals' (latency, traffic, errors, and saturation) and addresses the core engineering trade-offs between white-box and black-box monitoring. Curator Insight: Seminal SRE literature defining core telemetry metrics. Live Grounding: Remains the architectural blueprint for modern production-grade telemetry frameworks globally."
+    },
+    {
+      "title": "github.com/open-telemetry/opentelemetry-operator",
+      "url": "https://github.com/open-telemetry/opentelemetry-operator",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 1717,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kubernetes operator for automating the deployment and management of the OpenTelemetry Collector. Simplifies application instrumentation via automated inject mechanisms for Java, NodeJS, Python, and Dotnet, facilitating declarative telemetry pipeline management across clusters."
+    },
+    {
+      "title": "My Dynatrace proof of concept 🌟",
+      "url": "https://github.com/nubenetes/awesome-kubernetes/blob/master/pdf/dynatrace_demo.pdf",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 663,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive architectural evaluation report and proof of concept depicting Dynatrace deployment inside complex Kubernetes topologies. Discusses performance impact, instrumentation automation, and alerting configurations."
+    },
+    {
+      "title": "Jenkins pipeline shared library for the project Elastic APM 🌟",
+      "url": "https://github.com/elastic/apm-pipeline-library",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 10,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A Jenkins Pipeline Shared Library designed to standardize Elastic APM component deployments. While modern GitOps (e.g., ArgoCD) has largely replaced Jenkins for cloud-native delivery, this Groovy library remains highly valuable for organizations maintaining complex, legacy Jenkins-centric pipelines."
+    },
+    {
+      "title": "Nightingale: Self-hosted alerting engine for existing metrics, logs, and databases",
+      "url": "https://github.com/ccfos/nightingale",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 13488,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ALERTING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[PROMETHEUS]"
+      ],
+      "summary": "Apache-2.0 distributed self-hosted alerting engine engineered to evaluate PromQL, log, and SQL rules directly against existing telemetry backends including Prometheus, VictoriaMetrics, Elasticsearch, Loki, and ClickHouse. - **Unified Alert Routing**: Supports muting, team subscriptions, label rewriting, and conditional notification pipelines to Slack, PagerDuty, Discord, Telegram, email, and webhooks. - **Production Trade-offs**: Replaces fragmented per-datasource Alertmanager deployments with a centralized multi-tenant alerting plane while keeping long-term metric storage untouched."
+    },
+    {
+      "title": "Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues",
+      "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-app-service-auto-heal-capturing-relevant-data-during-performance-issues/4390351",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages."
+    },
+    {
+      "title": "jertel/elastalert2",
+      "url": "https://github.com/jertel/elastalert2",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1138,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An active, community-maintained fork of ElastAlert designed to query Elasticsearch and trigger real-time alerts based on specific log patterns, spike anomalies, or flatlines. Integrates directly with Slack, Email, PagerDuty, and custom webhooks."
+    },
+    {
+      "title": "savecost/datav 🌟",
+      "url": "https://github.com/origin-brain/deepops",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 3961,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A modern APM for metrics,traces and logs, also datav is a lightweight alternative to Grafana. It has fully native support for open-telemetry, is an open-source alternative to DataDog, NewRelic."
+    },
+    {
+      "title": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)",
+      "url": "https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series): Curated technical resource in Monitoring."
+    },
+    {
+      "title": "LogBrew",
+      "url": "https://logbrew.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs."
+    },
+    {
+      "title": "replex.io: An Introduction to Kubernetes FinOps",
+      "url": "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures."
+    },
+    {
+      "title": "fclairamb/solidping",
+      "url": "https://github.com/fclairamb/solidping",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 35,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[KUBERNETES]"
+      ],
+      "summary": "Open-source synthetic monitoring and uptime engine written in Go featuring 40+ native check types including Kubernetes workload probes, gRPC, HTTP, DNS, TLS, and TCP endpoints. - **Hybrid Deployment Model**: Supports distributed private monitoring agents alongside public status pages and an official Helm chart for turnkey in-cluster operation. - **Operational Positioning**: Unified lightweight self-hosted alternative to pairing Blackbox Exporter with separate status page services."
+    },
+    {
+      "title": "Monitor Etcd with Prometheus and Grafana using Rancher",
+      "url": "https://www.suse.com/c/rancher_blog/monitor-etcd-with-prometheus-and-grafana-using-rancher",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An operational runbook explaining how to configure Prometheus and Grafana within SUSE Rancher to audit and visualize etcd status. Evaluates critical etcd parameters including database size, disk synchronization latency, and peer communication health."
+    },
+    {
+      "title": "cloudbees.com: Automated Build and Deploy Feedback Using Jenkins and Instana 🌟",
+      "url": "https://www.cloudbees.com/blog/jenkins-tutorial-get-started-quickly-and-easily-with-ci",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for cloudbees.com: Automated Build and Deploy Feedback Using Jenkins and Instana 🌟 covering Instana APM in Monitoring (cloudbees.com)."
+    },
+    {
+      "title": "faun.pub: DevOps Meets Observability 🌟",
+      "url": "https://faun.pub/devops-meets-observability-78775c021b0e?gi=6a51a4ccf392",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: DevOps Meets Observability 🌟 covering Monitoring and Observability in Monitoring (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Getting started with Observability",
+      "url": "https://faun.pub/getting-started-with-observability-657d57aab1c7?gi=c65fd54d4e35",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Getting started with Observability covering Monitoring and Observability in Monitoring (faun.pub)."
+    },
+    {
+      "title": "harness.io: Metrics to Improve Continuous Integration Performance",
+      "url": "https://www.harness.io/blog/what-are-engineering-metrics",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for harness.io: Metrics to Improve Continuous Integration Performance covering Monitoring and Observability in Monitoring (harness.io)."
+    },
+    {
+      "title": "Krossboard: A centralized usage analytics approach for multiple Kubernetes",
+      "url": "https://rodrigue-chakode.medium.com/in-search-of-converged-usage-analytics-for-multiple-managed-kubernetes-c5108cb7f0e1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Krossboard: A centralized usage analytics approach for multiple Kubernetes covering Krossboard Converged Kubernetes usage analytics in Monitoring (rodrigue-chakode.medium.com)."
+    },
+    {
+      "title": "search-guard.com/sgctl-elasticsearch: SGCTL - TAKE BACK CONTROL",
+      "url": "https://search-guard.com/blog/sgctl-elasticsearch",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for search-guard.com/sgctl-elasticsearch: SGCTL - TAKE BACK CONTROL covering ElasticSearch in Monitoring (search-guard.com)."
+    },
+    {
+      "title": "storiesfromtheherd.com: Unpacking Observability",
+      "url": "https://storiesfromtheherd.com/unpacking-observability-a-beginners-guide-833258a0591f?gi=36fda68991fa",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for storiesfromtheherd.com: Unpacking Observability covering Monitoring and Observability in Monitoring (storiesfromtheherd.com)."
+    },
+    {
+      "title": "tiagodiasgeneroso.medium.com: Observability Concepts you should know",
+      "url": "https://blog.devgenius.io/observability-concepts-you-should-know-943fc057b208?gi=4356fbd705e3",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for tiagodiasgeneroso.medium.com: Observability Concepts you should know covering Monitoring and Observability in Monitoring (blog.devgenius.io)."
+    },
+    {
+      "title": "Promster: Use Prometheus in huge deployments with dynamic clustering and scrape sharding capabilities based on ETCD service registration",
+      "url": "https://github.com/flaviostutz/promster",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 31,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Leverages ETCD service registration to provide dynamic clustering and automated scrape sharding for distributed Prometheus deployments. While offering a lightweight alternative for scale-out setups, modern production environments in 2026 predominantly utilize Thanos, Cortex, or VictoriaMetrics for highly available global metrics engines."
+    },
+    {
+      "title": "Apache Beam",
+      "url": "https://beam.apache.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced unified programming model for batch and stream processing pipelines. Running natively on Kubernetes via Apache Flink or Spark runners, Beam remains a fundamental framework in 2026 for high-concurrency event-driven architectures and real-time telemetry stream ingestion."
+    },
+    {
+      "title": "Checkly",
+      "url": "https://www.checklyhq.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced synthetic monitoring platform built on top of Playwright and Puppeteer. In 2026, Checkly promotes 'Monitoring as Code' (MaC), allowing engineering teams to define synthetic browser tests in their source code alongside their microservices."
+    },
+    {
+      "title": "datadoghq.com",
+      "url": "https://www.datadoghq.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "A dominant, enterprise-grade SaaS observability and security monitoring platform. In 2026, Datadog integrates deeply with the OpenTelemetry standard, combining LLM-driven anomaly detection (via Bits AI) and deep container runtime visibility for highly complex distributed microservice environments."
+    },
+    {
+      "title": "FastThread.io",
+      "url": "https://fastthread.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An automated engine designed to diagnose JVM thread dumps. Resolves thread lock contention, transaction delays, and thread starvation bottlenecks in Kubernetes-hosted enterprise Java services."
+    },
+    {
+      "title": "gceasy.io 🌟",
+      "url": "https://gceasy.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced JVM garbage collection log analyzer. Uses machine learning algorithms to evaluate GC pauses, throughput, and memory trends, delivering actionable tuning recommendations for JVM sizing and GC algorithms (G1GC, ZGC)."
+    },
+    {
+      "title": "heaphero.io",
+      "url": "https://heaphero.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An instant heap dump analyzer that processes HPROF and system files to isolate leaking data structures. Generates visual memory maps to point out waste and duplicate objects in JVM workloads."
+    },
+    {
+      "title": "Jaeger",
+      "url": "https://www.jaegertracing.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The flagship Jaeger engine for distributed tracing, featuring comprehensive backend storage backends (Elasticsearch, Cassandra) and advanced UI query panels for deep dive transaction forensics."
+    },
+    {
+      "title": "Kibana",
+      "url": "https://www.elastic.co/kibana",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The industry-standard data visualization and exploration dashboard designed specifically for Elastic Stack and OpenSearch engines. Enables deep analytical queries, log visualization, machine learning anomalies detection, and application performance monitoring (APM) reporting."
+    },
+    {
+      "title": "OpenTelemetry.io",
+      "url": "https://opentelemetry.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The standard specification and framework providing a unified set of APIs, SDKs, and tooling to collect observability metrics, logs, and traces globally from modern software."
+    },
+    {
+      "title": "tier1app.com",
+      "url": "https://tier1app.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Platform behind core JVM diagnostic tools such as GCEasy, FastThread, and HeapHero. Provides automated analysis of GC logs, thread dumps, and heap dumps to resolve memory leaks and performance bottlenecks."
+    },
+    {
+      "title": "Zipkin",
+      "url": "https://zipkin.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A dedicated distribution of the Zipkin tracing framework, focused on light-overhead propagation of Span IDs and trace context across REST and gRPC microservice boundaries."
+    },
+    {
+      "title": "OOMKilled in Kubernetes: Understanding and Preventing Hidden Memory Leaks",
+      "url": "https://unixarena.com/2025/04/oomkilled-in-kubernetes-the-hidden-memory-leaks-youre-missing.html",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Diagnoses Kubernetes `OOMKilled` (Exit Code 137) events caused by memory leaks, misconfigured resource limits, and JVM heap management issues. Explains how to set appropriate limits/requests while implementing profiling tools to prevent container churn."
+    },
+    {
+      "title": "Rancher Logging Operator 🌟",
+      "url": "https://rancher.com/docs/rancher/v2.x/en/logging/v2.5",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced Kubernetes controller that automates the deployment and management of Fluentd and Fluent Bit pipelines. It offers custom resource definitions (CRDs) to route, filter, and output log streams to multi-tenant backends dynamically."
+    },
+    {
+      "title": "dynatrace.com: openshift monitoring",
+      "url": "https://www.dynatrace.com/hub/detail/red-hat-openshift",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines native integration capabilities of the Dynatrace Operator inside Red Hat OpenShift, securing auto-discovery and telemetry indexing for containerized control planes, nodes, and applications."
+    },
+    {
+      "title": "Elastic APM",
+      "url": "https://www.elastic.co/observability/application-performance-monitoring",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An extensible APM engine integrated natively into the Elastic ecosystem. Provides distributed tracing, application-level error capturing, system metrics logging, and auto-instrumentation capabilities for modern software stacks."
+    },
+    {
+      "title": "Elastic APM Server",
+      "url": "https://www.elastic.co/docs/solutions/observability/apm",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The architectural pipeline middleware component that receives telemetry from Elastic APM agents, validates schemas, processes events, and indexes performance metrics into Elasticsearch."
+    }
+  ]
+}

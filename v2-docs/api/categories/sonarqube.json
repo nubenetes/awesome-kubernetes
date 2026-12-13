@@ -1,0 +1,199 @@
+{
+  "okf_version": "0.3",
+  "slug": "sonarqube",
+  "title": "SonarQube",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/sonarqube/",
+  "resource_count": 14,
+  "fresh_2025_2026_count": 4,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "SonarQube Scanner Overview",
+      "url": "https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/overview",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official architectural overview of SonarQube scanning tooling. Details execution mechanics with Gradle, MSBuild, Maven, Jenkins, Azure DevOps, and generic bash runner scripts."
+    },
+    {
+      "title": "Sonarqube.org",
+      "url": "https://www.sonarsource.com/products/sonarqube",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Industry-standard platform for automated static code analysis, structural design checks, and bug detection. Integrates directly into modern CI pipelines to enforce automated quality gates and track technical debt."
+    },
+    {
+      "title": "hub.helm.sh/charts/oteemo/sonarqube",
+      "url": "https://artifacthub.io/packages/helm/oteemo/sonarqube",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides community Helm templates to install SonarQube onto Kubernetes nodes. Supports production deployments utilizing stateful postgres instances and customizable security boundaries."
+    },
+    {
+      "title": "thenewstack.io: How to Analyze Code and Find Vulnerabilities with SonarQube",
+      "url": "https://thenewstack.io/how-to-analyze-code-and-find-vulnerabilities-with-sonarqube",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Teaches developers how to interpret SonarQube dashboards to discover common security vulnerabilities and code smells. Demonstrates optimization rules and quality profiles adjustment methods."
+    },
+    {
+      "title": "click-to-deploy/sonarqube",
+      "url": "https://github.com/GoogleCloudPlatform/click-to-deploy/tree/master/k8s/sonarqube",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 774,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google Cloud Platform blueprint repository designed to ease the deployment of SonarQube on Google Kubernetes Engine (GKE) via highly standardized manifest suites."
+    },
+    {
+      "title": "Ant - SonarScanner for Ant",
+      "url": "https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/scanner-environment/general-requirements",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Ant - SonarScanner for Ant: Curated technical resource in Sonarqube."
+    },
+    {
+      "title": "thenewstack.io: How to Install the SonarQube Security Analysis Platform",
+      "url": "https://thenewstack.io/how-to-install-the-sonarqube-security-analysis-platform",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Practical installation guide covering SonarQube deployments in cloud environments. Details system prerequisite profiles, host tuning metrics, and database integration configurations."
+    },
+    {
+      "title": "youtube: Installation of Sonarqube on Kubernetes/Minikube",
+      "url": "https://www.youtube.com/watch?v=_cT-kkvw3NQ",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Walkthrough showing how to stand up SonarQube in a localized Minikube setting. Explains storage class mappings, persistent volume bindings, and port-forwarding constraints."
+    },
+    {
+      "title": "Dzone.com: Code Analysis Part 1 - Analyzing Code with SonarQube",
+      "url": "https://dzone.com/articles/code-analysis-with-sonarqube-part-1-setup",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone.com: Code Analysis Part 1 - Analyzing Code with SonarQube covering Analyzing Code with SonarQube in Sonarqube (dzone.com)."
+    },
+    {
+      "title": "Dzone: How to quickly get started with Sonar",
+      "url": "https://dzone.com/articles/how-quickly-get-started-sonar",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: How to quickly get started with Sonar covering Analyzing Code with SonarQube in Sonarqube (dzone.com)."
+    },
+    {
+      "title": "Dzone: Quick start with sonarqube for static code analysis",
+      "url": "https://dzone.com/articles/quick-start-witj-sonarqube-for-static-code-analysi",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: Quick start with sonarqube for static code analysis covering Analyzing Code with SonarQube in Sonarqube (dzone.com)."
+    },
+    {
+      "title": "Dzone: SonarCloud integration with SpringBoot Maven",
+      "url": "https://dzone.com/articles/sonarcloud-integration-with-springboot-maven",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: SonarCloud integration with SpringBoot Maven covering Integrations in Sonarqube (dzone.com)."
+    },
+    {
+      "title": "Dzone: Sonarqube scanning in 15 minutes",
+      "url": "https://dzone.com/articles/sonarqube-scanning-in-15-minutes-2",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: Sonarqube scanning in 15 minutes covering Analyzing Code with SonarQube in Sonarqube (dzone.com)."
+    },
+    {
+      "title": "Dzone: Why SonarQube",
+      "url": "https://dzone.com/articles/why-sonarqube-1",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: Why SonarQube covering Introduction in Sonarqube (dzone.com)."
+    }
+  ]
+}

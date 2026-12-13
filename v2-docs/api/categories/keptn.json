@@ -1,0 +1,134 @@
+{
+  "okf_version": "0.3",
+  "slug": "keptn",
+  "title": "Keptn",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/keptn/",
+  "resource_count": 9,
+  "fresh_2025_2026_count": 1,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "Keptn Jenkins Shared Library",
+      "url": "https://github.com/keptn-sandbox/keptn-jenkins-library",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": 8,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A pipeline-as-code integration allowing Jenkins jobs to dispatch Keptn-driven operations such as performance testing, quality gate validation, and continuous remediation, combining classic CI with modern orchestrators."
+    },
+    {
+      "title": "Keptn",
+      "url": "https://keptn.sh/stable",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A CNCF incubating project providing event-driven orchestration for continuous delivery and automated operations. Uses CloudEvents standards and a GitOps approach to automate deployment, testing, and multi-stage promotion of services."
+    },
+    {
+      "title": "Quick Start",
+      "url": "https://v1.keptn.sh/docs/quickstart",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Official step-by-step documentation for installing Keptn in a Kubernetes cluster, defining uniform delivery pipelines, configuring service-level objectives (SLOs), and executing an initial automated deployment."
+    },
+    {
+      "title": "dynatrace-perfclinics.github.io: Why Devs Love Dynatrace 🌟",
+      "url": "https://dynatrace-perfclinics.github.io/codelabs/why-devs-love-dynatrace-2/index.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Technical codelab demonstrating how developers leverage Dynatrace APM to identify code-level bottlenecks, analyze database performance, and utilize auto-remediation loops within automated delivery pipelines."
+    },
+    {
+      "title": "dynatrace.com: What is keptn, how it works and how to get started!",
+      "url": "https://www.dynatrace.com/news/blog/what-is-keptn-how-it-works-and-how-to-get-started",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how Keptn abstracts CD and automated operations away from brittle scripts. Highlights how combining Dynatrace's enterprise APM observability with Keptn's automated quality gates ensures high-assurance software promotion."
+    },
+    {
+      "title": "thenewstack.io: How Keptn Automatically Configures Prometheus Ecosystems",
+      "url": "https://thenewstack.io/how-keptn-automatically-configures-prometheus-ecosystems",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how Keptn acts as a declarative orchestrator for Prometheus alerting rules and target configurations. Eliminates manual dashboarding by automatically auto-generating Prometheus metrics rules based on SLO profiles."
+    },
+    {
+      "title": "youtube: Tutorial - Keptn in a box",
+      "url": "https://www.youtube.com/watch?v=OQAXQrKhIt0&ab_channel=keptn",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Step-by-step video configuration demonstrating the execution of Keptn within local virtualized micro-clusters, streamlining testing of SRE control-planes on local machines."
+    },
+    {
+      "title": "Jenkins Online Meetup",
+      "url": "https://www.meetup.com/jenkins-online-meetup/events/270861119",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Community recording detailing real-world workflows for integrating Jenkins-centric deployment systems with Keptn's automated SRE-driven quality evaluation gates."
+    },
+    {
+      "title": "youtube: Level-Up your Jenkins-based Delivery with Keptn",
+      "url": "https://www.youtube.com/watch?v=VYRdirdjOAg",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Visual walk-through demonstrating how Keptn decouples delivery orchestrations from Jenkinsfiles. Shows how to configure service quality gates using declarative SLIs/SLOs to automatically rollback failing pipelines."
+    }
+  ]
+}

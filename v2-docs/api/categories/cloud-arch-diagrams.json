@@ -1,0 +1,623 @@
+{
+  "okf_version": "0.3",
+  "slug": "cloud-arch-diagrams",
+  "title": "Cloud Architecture Diagrams",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/cloud-arch-diagrams/",
+  "resource_count": 46,
+  "fresh_2025_2026_count": 22,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[MCP]",
+    "[DRP-RESILIENCE]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "mingrammer/diagrams",
+      "url": "https://github.com/mingrammer/diagrams",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 42784,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly popular open-source Python framework that allows engineers to write cloud infrastructure diagrams directly as Python code. It supports hundreds of built-in components covering AWS, GCP, Azure, and Kubernetes services."
+    },
+    {
+      "title": "diagrams.net",
+      "url": "https://www.drawio.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The industry-leading, highly extensible free open-source diagramming engine. Widely used for system design, it provides deep integration with modern design elements, custom XML importing, and offline execution capabilities."
+    },
+    {
+      "title": "excalidraw.com",
+      "url": "https://excalidraw.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A widely adopted collaborative whiteboard tool designed for rapid design sketches and wireframes. Features custom user libraries containing native cloud-native and Kubernetes icons for quick whiteboard design sessions."
+    },
+    {
+      "title": "PlantUML",
+      "url": "https://plantuml.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source, industry-standard tool allowing engineers to generate architecture, sequence, and component diagrams from simple, human-readable markdown-like text. Extremely useful for maintaining documentation alongside code."
+    },
+    {
+      "title": "draw.io",
+      "url": "https://app.diagrams.net",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier open-source interactive canvas for drafting clean UML schemas, Kubernetes layers, and custom network structures. Features broad integration capabilities and local execution variants."
+    },
+    {
+      "title": "kubernetes.io: Diagram Guide - Mermaid JavaScript library 🌟",
+      "url": "https://kubernetes.io/docs/contribute/style/diagram-guide",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Kubernetes contributor documentation on diagram style guidelines, demonstrating how to programmatically draft flowcharts and sequence maps using Mermaid JS code syntax embedded directly in markdown files."
+    },
+    {
+      "title": "Lucidchart",
+      "url": "https://lucid.co/lucidchart",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "[==Lucidscale: Import your architecture==](https://lucid.co/enterprise/cloud-accelerator) Lucidscale is the cloud visualization solution that helps organizations see and understand their cloud environment."
+    },
+    {
+      "title": "github.com/kubernetes: Kubernetes Icons Set",
+      "url": "https://github.com/kubernetes/community/tree/main/icons",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 13056,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official CNCF-maintained Kubernetes graphic catalog containing SVGs and PNGs representing key system objects like Pods, Services, Deployments, ingress, and Custom Resources. Vital for creating highly precise architectural designs of cloud-native infrastructure."
+    },
+    {
+      "title": "diagrams.mingrammer.com: Diagram as Code",
+      "url": "https://diagrams.mingrammer.com",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard open-source library that empowers architects to represent system architectures using pure Python code. By aligning with GitOps paradigms, diagrams are treated as software dependencies, allowing automated code-driven rendering and versioning across AWS, GCP, Azure, and Kubernetes ecosystems without manual editing tools."
+    },
+    {
+      "title": "AZVerify: Bridging Azure Resources, Bicep Templates, and Diagrams with GitHub' Copilot",
+      "url": "https://github.com/Azure/AZVerify",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 101,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative open-source tool bridging declarative Bicep files, live Azure deployments, and system diagrams using GitHub Copilot. Standardizes validation processes during complex infrastructure-as-code planning."
+    },
+    {
+      "title": "Hyperglance",
+      "url": "https://www.hyperglance.com",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An enterprise-grade IT visualization and automated inventory mapper. Discovers, maps, and generates complete topology diagrams of cloud environments, tracking Kubernetes resources and network policies automatically."
+    },
+    {
+      "title": "draw.io",
+      "url": "https://drawio-app.com",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Comprehensive documentation and application guide detailing how to generate Azure cloud architecture diagrams programmatically and design flexible mind maps using draw.io's code-import features."
+    },
+    {
+      "title": "github.com/awslabs/diagram-as-code 🌟",
+      "url": "https://github.com/awslabs/diagram-as-code",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 1519,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An AWS Labs community experiment designed to showcase the power of programmatically rendering complex systems architecture. Helps engineers integrate documentation updates directly inside release workflows."
+    },
+    {
+      "title": "drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams",
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams."
+    },
+    {
+      "title": "Lucidscale: Import your architecture",
+      "url": "https://lucid.co/enterprise/cloud-accelerator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Lucidscale is the cloud visualization solution that helps organizations see and understand their cloud environment."
+    },
+    {
+      "title": "Isoflow",
+      "url": "https://isoflow.io",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An emerging design canvas specialized in creating beautiful 3D isometric network and system architecture layouts. Ideal for producing high-fidelity structural graphics for engineering specifications."
+    },
+    {
+      "title": "CloudSkew",
+      "url": "https://www.cloudskew.com",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An online vector editor tailored specifically for system designs. Features easy drag-and-drop mechanics to map cloud-native services without needing specialized design training."
+    },
+    {
+      "title": "acloudguru.com: The top cloud diagramming tools, ranked",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/the-top-cloud-diagramming-tools-ranked",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed technical review comparing and ranking leading cloud architectural design tools. Focuses on speed, automatic layout generation capabilities, API extensibility, and modern iconography support."
+    },
+    {
+      "title": "navveenbalani.dev: Code To Custom Cloud Architecture Diagrams",
+      "url": "https://navveenbalani.dev/index.php/articles/code-to-custom-cloud-architecture-diagrams",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical tutorial detailing how to build custom, programmatically generated cloud architecture diagrams using open-source, code-driven graphic drawing libraries and custom Python configurations."
+    },
+    {
+      "title": "redhat.com: 6 architectural diagramming tools for cloud infrastructure",
+      "url": "https://www.redhat.com/en/blog/diagramming-tools-cloud-infrastructure",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly curated Red Hat technical review evaluating six open-source and professional cloud drawing tools designed to simplify complex Kubernetes, VM, and serverless network architecture mapping."
+    },
+    {
+      "title": "redhat.com: Try these 5 diagramming tools for network architecture",
+      "url": "https://www.redhat.com/en/blog/diagramming-tools-network-architecture",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical technical overview analyzing five outstanding diagramming utilities optimized to map network topology, complex VLAN structures, and overlay networks within distributed microservices environments."
+    },
+    {
+      "title": "alibabacloud.com: How to Create an Effective Technical Architectural Diagram?",
+      "url": "https://www.alibabacloud.com/blog/how-to-create-an-effective-technical-architectural-diagram_596100",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive conceptual guide detailing principles and structural methods for authoring highly readable, accurate, and standardized technical architecture diagrams for complex, multi-tiered cloud systems."
+    },
+    {
+      "title": "redhat.com: Design professional enterprise architecture diagrams with this open source tool (diagrams.net)",
+      "url": "https://www.redhat.com/en/blog/design-enterprise-architecture-diagrams",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineering guide showing how to design professional enterprise infrastructure diagrams using diagrams.net, explaining how to utilize layers and libraries to depict container dependencies."
+    },
+    {
+      "title": "feluelle/airflow-diagrams",
+      "url": "https://github.com/feluelle/airflow-diagrams",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 361,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source CLI utility designed to automatically generate high-quality diagrams representing Apache Airflow workflow dependencies. Accelerates data lineage documentation across pipeline iterations."
+    },
+    {
+      "title": "cloudogu/k8s-diagrams",
+      "url": "https://github.com/cloudogu/k8s-diagrams",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": 339,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized CLI utility built to parse Kubernetes live states and manifest specifications directly into clean, structured architectural diagrams. Resolves the operational pain point of manual cluster mapping, providing engineers with an accurate visual layout of active workloads, routes, and cluster components."
+    },
+    {
+      "title": "cfn-diagram 🌟",
+      "url": "https://github.com/mhlabs/cfn-diagram",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 84,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-focused CLI tool designed to parse AWS CloudFormation nested templates and instantly generate clean, interactive resource dependency maps, simplifying infrastructure inspection."
+    },
+    {
+      "title": "Draw.io MCP for Diagram Generation: Why It’s Worth Using",
+      "url": "https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[MCP]"
+      ],
+      "summary": "Implements the Model Context Protocol (MCP) to dynamically generate and modify Draw.io structures directly via conversational AI interfaces. Seamlessly links large language models with visual blueprint execution, allowing real-time canvas updates and automated layout formatting based on conversational technical specs."
+    },
+    {
+      "title": "autodraw.com",
+      "url": "https://www.autodraw.com",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An experimental, AI-powered drawing web client developed by Google. Uses machine learning algorithms to map rough sketches into polished, professional icons and system vectors in real time."
+    },
+    {
+      "title": "github.com/dcasati/kubernetes-PlantUML",
+      "url": "https://github.com/dcasati/kubernetes-PlantUML",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 280,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An essential open-source library containing specialized sprites, components, and macro templates to model highly detailed, complex Kubernetes configurations using PlantUML syntax."
+    },
+    {
+      "title": "Enterprise Web App Patterns - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/baseline-zone-redundant",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Enterprise Web App Patterns - Azure Architecture Center covering Azure Patterns in Azure (learn.microsoft.com)."
+    },
+    {
+      "title": "learningdaily.dev: Software architecture diagramming and patterns",
+      "url": "https://learningdaily.dev/software-architecture-diagramming-and-patterns-7d38999e7a12?gi=bf216eb2967e",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for learningdaily.dev: Software architecture diagramming and patterns covering Introduction in Cloud Arch Diagrams (learningdaily.dev)."
+    },
+    {
+      "title": "aquasecurity/cloudsec-icons",
+      "url": "https://github.com/aquasecurity/cloudsec-icons",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source library of dedicated cybersecurity and DevSecOps icons created by Aqua Security. Empowers application security professionals to visually document threat boundaries, firewall parameters, and container compliance elements in systems architecture graphs."
+    },
+    {
+      "title": "Architecture Best Practices for Azure Kubernetes Service (AKS)",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-kubernetes-service",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official technical guide mapping Azure Well-Architected Framework (WAF) principles to Azure Kubernetes Service (AKS). It details architectural guidance on cluster networking, high availability, node pools, security integration, and cost management. This serves as the definitive reference for engineering enterprise-grade, highly resilient Kubernetes control and data planes on Azure."
+    },
+    {
+      "title": "Azure Landing Zone - Microsoft Cloud Adoption Framework",
+      "url": "https://learn.microsoft.com/nb-no/azure/cloud-adoption-framework/ready/landing-zone",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains the architectural principles of Azure Landing Zones under the Microsoft CAF. It emphasizes separation of concerns across management, connectivity, and identity planes, while using custom policy assignments for automated control. This guidance helps platform teams establish a robust foundation for onboarding application workloads."
+    },
+    {
+      "title": "Azure Landing Zone Technical Documentation",
+      "url": "https://azure.github.io/Azure-Landing-Zones",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Central knowledge base for Azure Landing Zones (ALZ) design principles and implementations. This portal provides guidance on identity management, network topology, subscription organization, and proactive governance policies. It acts as the key blueprint for deploying scalable multi-subscription cloud platform architectures."
+    },
+    {
+      "title": "Azure Products by Region Table",
+      "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The definitive, live-updated reference catalog mapping the global availability of Azure services and network products across all Azure regions. This matrices-driven tool is vital for cloud architects designing multi-region redundancy, data residency compliance, and edge microservice topologies."
+    },
+    {
+      "title": "cloudcraft.co",
+      "url": "https://www.cloudcraft.co",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-fidelity 3D/2D inventory visualizer specialized in AWS environments. Automates structural documentation generation while parsing underlying instance types to calculate real-time baseline infrastructure costs."
+    },
+    {
+      "title": "hava.io",
+      "url": "https://www.hava.io",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "SaaS infrastructure visualization engine that connects securely to cloud backends (AWS, GCP, Azure) to draw up-to-date layout sheets. Facilitates continuous compliance tracking by logging history changes over time."
+    },
+    {
+      "title": "Hub-Spoke Network Topology in Azure - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The foundational blueprint for Azure Hub-and-Spoke network design patterns. This guide details how to centralize shared infrastructure services—such as firewalls, DNS, and ExpressRoute gateways—within a hub VNet, while separating distinct microservice workloads into isolated spoke VNets."
+    },
+    {
+      "title": "AWS Architecture Icons",
+      "url": "https://aws.amazon.com/architecture/icons",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Official AWS collection containing current vector and raster design components. Indispensable for creating detailed corporate visual documents and modeling secure serverless or container networks."
+    },
+    {
+      "title": "AWS Perspective 🌟",
+      "url": "https://docs.aws.amazon.com/solutions/workload-discovery-on-aws",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Technical blueprint for Workload Discovery on AWS (formerly AWS Perspective). This serverless solution dynamically visualizes cloud layouts, maintains historical dependency logs, and facilitates compliance audits."
+    },
+    {
+      "title": "Azure Architecture Icons",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/icons",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Microsoft's official repository of Azure resource icons curated to help technical architects build compliant and standard system architectures. Perfect for structuring visual documentation in accordance with the Microsoft Cloud Adoption Framework."
+    },
+    {
+      "title": "CloudCanvas - Diagramming for Cloud Infrastructure",
+      "url": "https://cloudcanvas.co",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "CloudCanvas is an emerging interactive workspace tool tailored for designing cloud topologies and auto-generating infrastructure-as-code manifests. By linking architectural nodes directly to API-driven configurations, it helps bridge the gap between architectural diagramming and operational execution."
+    },
+    {
+      "title": "Google Cloud Architecture Icons",
+      "url": "https://cloud.google.com/icons",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The standardized Google Cloud Platform graphical asset library and system diagram rules. Designed to assist cloud architects in drafting Google-recommended structures with consistent representations for compute, storage, data, and analytical pipelines."
+    },
+    {
+      "title": "infviz.io",
+      "url": "https://infviz.io",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An innovative diagram platform tailored for parsing cloud systems and outputting highly stylized, lightweight layout maps. Focused on real-time dependency analysis and operational state monitoring."
+    },
+    {
+      "title": "AWS Account Cloud9 Visualizer",
+      "url": "https://github.com/wongcyrus/aws-account-cloud9-visualizer",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": 14,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized developer tool tailored for deployment inside AWS Cloud9 instances. Allows engineers to quickly visualize localized cloud development patterns and inspect running sandboxes directly from the IDE."
+    }
+  ]
+}

@@ -50,6 +50,10 @@ from src.k8s_stop_signals_generator import (
     build_k8s_stop_signals_section,
     generate_k8s_stop_signals_svg,
 )
+from src.blueprints_gallery import (
+    extract_blueprints_catalog,
+    render_blueprints_gallery_md,
+)
 
 
 def nuclear_strip(text: str) -> str:
@@ -724,7 +728,7 @@ class V2VisionEngine:
         
         # --- SURGICAL GARBAGE COLLECTION ---
         # Track every file we generate
-        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md"}
+        generated_files = {"index.md", "audit-log.md", "videos.md", "tags.md", "tech-digest.md", "industry-digest.md", "topic-map.md", "methodology.md", "blueprints.md"}
         for f_name in v2_data.keys():
             generated_files.add(f_name)
 
@@ -2145,7 +2149,7 @@ class V2VisionEngine:
             f"    - **Deep AI Architectural Summaries**: {deep_ai:,} / {total_v2:,} ({deep_pct}%) *(+{baseline_mapped:,} baseline-mapped entries queued for progressive refresh)*\n"
             f"    - **GitHub Metadata & SPDX Licenses**: {gh_meta:,} / {total_gh:,} ({gh_coverage}%) repositories tracked ({gh_licensed:,} with verified open-source licenses)\n"
             f"    - **CNCF Landscape Projects Tracked**: {cncf_tracked} projects (Graduated, Incubating, Sandbox)\n"
-            "    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)\n"
+            "    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)\n"
         )
 
         # Label Heatmap for the index: identical tag aggregation to the Tags page
@@ -2175,7 +2179,11 @@ class V2VisionEngine:
             "<center markdown=\"1\">\n"
             "<div class=\"hero-showcase-wrapper\">\n"
             "  <a href=\"https://www.cncf.io/certification/software-conformance\" class=\"hero-showcase-link\">\n"
-            "    <img src=\"/images/container_with_cars_v2.png\" alt=\"container_with_cars\" class=\"hero-showcase-image\" />\n"
+            "    <picture>\n"
+            "      <source srcset=\"/images/container_with_cars_v2.avif\" type=\"image/avif\" />\n"
+            "      <source srcset=\"/images/container_with_cars_v2.webp\" type=\"image/webp\" />\n"
+            "      <img src=\"/images/container_with_cars_v2.png\" alt=\"CNCF Conformance and Portable Cloud Native Workloads\" class=\"hero-showcase-image\" width=\"2200\" height=\"728\" fetchpriority=\"high\" />\n"
+            "    </picture>\n"
             "    <div class=\"hero-showcase-footer\">\n"
             "      <span class=\"hero-showcase-badge\">CNCF Conformance</span>\n"
             "      <span class=\"hero-showcase-caption\">Standardized conformance guarantees seamless workload portability across the Cloud Native landscape.</span>\n"
@@ -2249,6 +2257,13 @@ class V2VisionEngine:
             "      <div class=\"hero-badge-subtitle\">Architect Video Library</div>\n"
             "    </div>\n"
             "  </a>\n"
+            "  <a href=\"/blueprints/\" style=\"text-decoration: none; color: inherit; display: block;\">\n"
+            "    <div class=\"hero-badge-card hero-badge-card--cyan\">\n"
+            "      <div class=\"hero-badge-icon\">📐</div>\n"
+            "      <div class=\"hero-badge-title\">57 Blueprints</div>\n"
+            "      <div class=\"hero-badge-subtitle\">Vector SVG Gallery</div>\n"
+            "    </div>\n"
+            "  </a>\n"
             "  <a href=\"/topic-map/\" style=\"text-decoration: none; color: inherit; display: block;\">\n"
             "    <div class=\"hero-badge-card hero-badge-card--indigo\">\n"
             "      <div class=\"hero-badge-icon\">🗺️</div>\n"
@@ -2283,7 +2298,8 @@ class V2VisionEngine:
             "## Visual Architecture Blueprints: Start Here and Track Guide\n\n"
             "Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** "
             "(**4 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). "
-            "Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.\n\n"
+            "Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. "
+            "Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `57` vector diagrams by Cloud, Role, or Track.\n\n"
             "1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.\n"
             "2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.\n"
             "3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.\n"
@@ -3777,11 +3793,41 @@ class V2VisionEngine:
             # to the matching section on the Technical Tags page (cross-page).
             f"{index_heatmap}"
             "---\n\n"
-            "**Reference:** [🗺️ Full Topic Map](topic-map.md) · "
+            "**Reference:** [📐 57 Architecture Blueprints](blueprints.md) · "
+            "[🗺️ Full Topic Map](topic-map.md) · "
             "[📐 Methodology &amp; Maturity Taxonomy](methodology.md) · "
             "[🎥 Agentic Video Hub](videos/index.md) · "
             "[🤖 llms-full.txt](/llms-full.txt) · "
             "[📦 JSON Catalog](/api/index.json)\n"
+        )
+
+        # Extract structured 57-blueprint catalog for /blueprints/, /api/blueprints.json & llms.txt,
+        # render v2-docs/blueprints.md, and add loading="lazy" decoding="async" to SVG images nested
+        # inside folded <details class="devops-stack-details"> blocks (leaving open flagships eager).
+        self._blueprints_catalog = extract_blueprints_catalog(index_md)
+        blueprints_md = render_blueprints_gallery_md(self._blueprints_catalog)
+        bp_path = os.path.join(V2_DIR, "blueprints.md")
+        existing_bp = ""
+        if os.path.exists(bp_path):
+            with open(bp_path, "r", encoding="utf-8") as f:
+                existing_bp = f.read()
+        if blueprints_md != existing_bp:
+            with open(bp_path, "w", encoding="utf-8") as f:
+                f.write(blueprints_md)
+
+        def _inject_lazy_in_folded(match):
+            block = match.group(0)
+            return re.sub(
+                r'\{:\s*([^}]*?\.devops-stack-image[^}]*?)\s*\}',
+                lambda am: am.group(0) if "loading=" in am.group(1) else f'{{: {am.group(1)} loading="lazy" decoding="async" }}',
+                block,
+            )
+
+        index_md = re.sub(
+            r'<details class="devops-stack-details" markdown="1">.*?</details>',
+            _inject_lazy_in_folded,
+            index_md,
+            flags=re.DOTALL,
         )
 
         # Group by dimension (shared by the Topic Map directory page below).
@@ -3857,6 +3903,8 @@ class V2VisionEngine:
             "---\n"
             "description: \"The complete Nubenetes V2 directory: every curated Kubernetes, "
             "Cloud Native and DevOps category by strategic dimension, with resource counts.\"\n"
+            "search:\n"
+            "  exclude: true\n"
             "---\n"
             "# Topic Map\n\n"
             "!!! tip \"The complete Nubenetes V2 directory\"\n"
@@ -4670,10 +4718,45 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
         for f_name, info in v2_structure.items():
             collect_links(info["content"])
 
+        # Normalize fragmented tag synonyms & prune single/double-hit noise while preserving
+        # all maturity badges and primary language buckets.
+        canonical_tag_map = {
+            "[AGENT]": "[AI-AGENTS]",
+            "[AGENTS]": "[AI-AGENTS]",
+            "[AGENTIC]": "[AI-AGENTS]",
+            "[AGENTIC-AI]": "[AI-AGENTS]",
+            "[AGENTIC-CODING]": "[AI-AGENTS]",
+            "[AGENTIC-READINESS]": "[AI-AGENTS]",
+            "[AGENTIC-SYSTEMS]": "[AI-AGENTS]",
+            "[AGENTIC-WORKFLOW]": "[AI-AGENTS]",
+            "[AGENTIC-WORKFLOWS]": "[AI-AGENTS]",
+            "[MULTI-AGENT]": "[AI-AGENTS]",
+            "[AI-ADOPTION]": "[AI]",
+            "[AI-ASSISTED]": "[AI]",
+            "[GENAI]": "[AI]",
+            "[GENERATIVE-AI]": "[AI]",
+            "[AI-INFERENCE]": "[LLM]",
+            "[INFERENCE]": "[LLM]",
+            "[LLMS]": "[LLM]",
+            "[GRAPHRAG]": "[RAG]",
+            "[VECTOR-SEARCH]": "[RAG]",
+            "[COLBERT]": "[RAG]",
+            "[K8S]": "[KUBERNETES]",
+            "[CONTAINERS]": "[KUBERNETES]",
+            "[NEOCLOUDS]": "[NEOCLOUD]",
+            "[API-DESIGN]": "[API]",
+            "[APIS]": "[API]",
+            "[REST-API]": "[API]",
+            "[DEV-OPS]": "[DEVOPS]",
+            "[TERRAFORM-IAC]": "[TERRAFORM]",
+            "[CYBERSECURITY]": "[SECURITY]",
+            "[INFOSEC]": "[SECURITY]",
+        }
+
         # Group by tags
         by_tag = {}
         for l in active_links.values():
-            tags_to_process = list(l.get("tags", []))
+            tags_to_process = [canonical_tag_map.get(t, t) for t in l.get("tags", [])]
             # Include language indexing for non-English resources (Mandate 10)
             lang = l.get("language") or "English"
             # Skip non-language values the AI sometimes emits, so the tag index
@@ -4687,7 +4770,11 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             elif lang.lower() not in _lang_junk:
                 tags_to_process.append(f"[{lang.upper()} CONTENT]")
 
+            seen_tags = set()
             for t in tags_to_process:
+                if t in seen_tags:
+                    continue
+                seen_tags.add(t)
                 by_tag.setdefault(t, []).append(l)
 
         # Sort tags
@@ -4702,6 +4789,16 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "[SPANISH CONTENT]"
         ]
 
+        # Retain all standard maturity tags, language tags with >= 2 resources, and
+        # technical domain tags with >= 3 resources (cuts 476+ singletons from tags.md & search index).
+        standard_set = set(standard_order)
+        by_tag = {
+            t: lst for t, lst in by_tag.items()
+            if (t in standard_set)
+            or (t.endswith("CONTENT]") and len(lst) >= 2)
+            or (len(lst) >= 3)
+        }
+
         sorted_tags = [st for st in standard_order if st in by_tag]
         sorted_tags.extend(sorted(t for t in by_tag.keys() if t not in standard_order))
 
@@ -4713,7 +4810,9 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             if d.upper() in [
                 "EBPF", "WASM", "GITOPS", "IAC", "SRE", "AI", "MCP", "DB",
                 "MLOPS", "GPU", "LLM", "K8S", "CLOUD-AI", "SOVEREIGN-EU",
-                "HYPERVISOR", "DRP-RESILIENCE",
+                "HYPERVISOR", "DRP-RESILIENCE", "RAG", "OKF", "YAML", "HCL",
+                "SQL", "HTML", "JSON", "API", "CSI", "CNI", "CNCF", "OIDC",
+                "RBAC", "DNS", "TLS", "AWS", "GCP", "CLI", "SDK",
             ]:
                 d = d.upper()
             return d
@@ -4792,11 +4891,16 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
         sorted_tags, tag_meta, by_tag = self._aggregate_tags(v2_structure)
 
         md = (
+            "---\n"
+            "description: \"Technical Tags Index across Nubenetes V2 resources grouped by maturity, language, and domain.\"\n"
+            "search:\n"
+            "  exclude: true\n"
+            "---\n\n"
             "# Technical Tags Index\n\n"
             "!!! tip \"Nubenetes V2 Elite Portal\"\n"
             "    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).\n\n"
-            "!!! info \"Universal Tag Index\"\n"
-            "    Browse all V2 resources grouped by maturity levels and technical domains.\n\n"
+            "!!! info \"Normalized Tag Index (>= 3 resources per technical domain)\"\n"
+            "    Fragmented aliases are normalized into canonical domains and singleton tags are archived in the [**V1 Historical Archive**](/v1/) to keep this index fast and crisp.\n\n"
         )
 
         def _count_label(n):
@@ -4848,8 +4952,8 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             md += f"<div class=\"v2-tag-section\" markdown=\"1\">\n\n"
             md += f"## {tag_display} {{#{m['slug']}}}\n\n"
             total_count = len(by_tag[tag])
-            if total_count > 100:
-                summary_text = f"Click to view top 100 of {total_count} resources under {tag_display}"
+            if total_count > 60:
+                summary_text = f"Click to view top 60 of {total_count} resources under {tag_display}"
             else:
                 summary_text = f"Click to view {total_count} resources under {tag_display}"
             
@@ -4866,12 +4970,12 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 ),
             )
             
-            rendered_links = sorted_links[:100]
+            rendered_links = sorted_links[:60]
             for l in rendered_links:
                 md += self._render_compact_tag_link(l)
             
-            if total_count > 100:
-                md += f"\n*... and {total_count - 100} more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*\n"
+            if total_count > 60:
+                md += f"\n*... and {total_count - 60} more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*\n"
             else:
                 md += "\n"
             md += f"</details>\n\n"
@@ -4896,8 +5000,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "## Core Portal Hubs & Machine-Readable Endpoints",
             "",
             "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
-            "- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the top 300 flagship Cloud Native & AI resources with GitHub stars, licenses, CNCF maturity, and summaries.",
-            "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, verified trust metrics, freshness counts, and top resources.",
+            "- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of all 57 original Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
+            "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC.",
+            "- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the 57 architecture blueprints plus top 300 flagship resources.",
+            "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",
             "- [Technical Tags Index](https://nubenetes.com/tags/): Resources indexed by maturity ([DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING]) and technical stack ([MCP], [RAG], [OKF], [GPU], [LLM], [EBPF], [GITOPS]).",
             "- [Tech & Cloud Intelligence Digest](https://nubenetes.com/tech-digest/): Rolling 3/6/12-month top picks across 22 technical domains.",
@@ -4976,6 +5082,17 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 lines.append(f"- [{title}]({url}): {summary}")
             lines.append("")
 
+        blueprints_catalog = getattr(self, "_blueprints_catalog", [])
+        if blueprints_catalog:
+            lines.append(f"## Visual Architecture Blueprints ({len(blueprints_catalog)} Original Vector SVG Diagrams)")
+            lines.append("")
+            for bp in blueprints_catalog:
+                lines.append(
+                    f"- [{bp['title']}](https://nubenetes.com{bp['deep_dive_url']}) "
+                    f"(Track {bp['track_number']}: {bp['track_title']} | SVG: https://nubenetes.com{bp['primary_svg']}): {bp['summary']}"
+                )
+            lines.append("")
+
         def _smart_write(path: str, payload: str, label: str):
             existing = ""
             if os.path.exists(path):
@@ -5036,6 +5153,21 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     summary = summary[:317].rsplit(" ", 1)[0] + "..."
                 meta_str = " | ".join(meta_parts)
                 full_lines.append(f"- [{title}]({url}) ({meta_str}) — {summary}")
+            full_lines.append("")
+
+        if blueprints_catalog:
+            full_lines.append(f"## Visual Architecture Blueprints ({len(blueprints_catalog)} Original Diagrams)")
+            full_lines.append("")
+            full_lines.append("> Structured JSON endpoint: https://nubenetes.com/api/blueprints.json | Visual Gallery: https://nubenetes.com/blueprints/")
+            full_lines.append("")
+            for bp in blueprints_catalog:
+                clouds_str = ", ".join(bp.get("clouds", []))
+                roles_str = ", ".join(bp.get("roles", []))
+                repos_str = f" | Repos: {', '.join(bp['repo_urls'])}" if bp.get("repo_urls") else ""
+                full_lines.append(
+                    f"- **{bp['title']}** (Track {bp['track_number']}: {bp['track_title']} | Clouds: {clouds_str} | Roles: {roles_str}) — "
+                    f"{bp['summary']} | Deep Dive: https://nubenetes.com{bp['deep_dive_url']} | SVG: https://nubenetes.com{bp['primary_svg']}{repos_str}"
+                )
             full_lines.append("")
 
         _smart_write(
@@ -5100,6 +5232,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     "dimension": dim,
                     "url": f"https://nubenetes.com/{slug}/",
                     "v1_url": f"https://nubenetes.com/v1/{slug}/",
+                    "api_url": f"https://nubenetes.com/api/categories/{slug}.json",
                     "provenance": f"https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/{f_name}",
                     "resource_count": len(cat_links),
                     "fresh_2025_2026_count": cat_fresh,
@@ -5107,6 +5240,55 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     "top_tags": top_tags,
                     "top_resources": top_resources,
                 })
+
+                # Write lightweight partitioned category JSON (top 50 ranked resources) for MCP/AI agents.
+                full_cat_resources = []
+                for l in cat_links[:50]:
+                    lic = str(l.get("gh_license") or "").strip()
+                    if lic.upper() in ("", "N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN"):
+                        lic = None
+                    summary = str(l.get("ai_summary") or l.get("description") or "").replace("\n", " ").strip()
+                    full_cat_resources.append({
+                        "title": nuclear_strip(str(l.get("title") or "Resource")),
+                        "url": str(l.get("url") or "").strip(),
+                        "year": str(l.get("year") or "") or None,
+                        "stars": int(l.get("stars") or 0),
+                        "gh_stars": int(l["gh_stars"]) if str(l.get("gh_stars", "")).isdigit() else None,
+                        "gh_license": lic,
+                        "cncf_status": str(l.get("cncf_status") or "").lower() or None,
+                        "tags": list(l.get("tags") or []),
+                        "summary": summary,
+                    })
+                cat_payload = {
+                    "okf_version": "0.3",
+                    "slug": slug,
+                    "title": info["title"],
+                    "dimension": dim,
+                    "url": f"https://nubenetes.com/{slug}/",
+                    "resource_count": len(cat_links),
+                    "fresh_2025_2026_count": cat_fresh,
+                    "top_tags": top_tags,
+                    "resources": full_cat_resources,
+                }
+                _smart_write(
+                    os.path.join(V2_DIR, "api", "categories", f"{slug}.json"),
+                    json.dumps(cat_payload, indent=2, ensure_ascii=False) + "\n",
+                    f"[API Category] Updated api/categories/{slug}.json",
+                )
+
+        if blueprints_catalog:
+            bp_payload = {
+                "okf_version": "0.3",
+                "portal": "Nubenetes V2 Visual Architecture Blueprints",
+                "gallery_url": "https://nubenetes.com/blueprints/",
+                "count": len(blueprints_catalog),
+                "blueprints": blueprints_catalog,
+            }
+            _smart_write(
+                os.path.join(V2_DIR, "api", "blueprints.json"),
+                json.dumps(bp_payload, indent=2, ensure_ascii=False) + "\n",
+                f"[API Blueprints] Generated v2-docs/api/blueprints.json ({len(blueprints_catalog)} blueprints)",
+            )
 
         api_payload = {
             "okf_version": "0.3",
@@ -5117,6 +5299,8 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "llms_txt": "https://nubenetes.com/llms.txt",
                 "llms_full_txt": "https://nubenetes.com/llms-full.txt",
                 "api_index": "https://nubenetes.com/api/index.json",
+                "api_blueprints": "https://nubenetes.com/api/blueprints.json",
+                "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
                 "v1_archive": "https://nubenetes.com/v1/",
             },
             "stats": {
@@ -5127,6 +5311,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "v2_deep_ai_summaries": deep_ai_total,
                 "v2_cncf_projects": cncf_total,
                 "v2_categories": len(categories_json),
+                "v2_architecture_blueprints": len(blueprints_catalog),
             },
             "dimensions": list(self.dimensions.keys()),
             "categories": categories_json,
@@ -5148,11 +5333,13 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 # Flagship: the curated Awesome Lists directory, promoted to a
                 # prominent top-level entry (also surfaced in Portal Guide below).
                 "  - \"⭐ Awesome Lists\": other-awesome-lists.md",
+                "  - \"📐 Architecture Blueprints\": blueprints.md",
                 # Portal Guide: collapsible hub for the site-orientation / meta
-                # pages — the topic directory, how the portal is curated, the tag
+                # pages — the blueprint gallery, topic directory, how the portal is curated, the tag
                 # index and the project About. about.md and other-awesome-lists.md
                 # are pulled out of their dimension here (see _FIXED_PAGES below).
                 "  - \"Portal Guide\":",
+                "    - \"Architecture Blueprints\": blueprints.md",
                 "    - \"Topic Map\": topic-map.md",
                 "    - \"Awesome Lists\": other-awesome-lists.md",
                 "    - \"Methodology\": methodology.md",

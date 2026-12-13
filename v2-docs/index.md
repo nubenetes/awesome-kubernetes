@@ -14,7 +14,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <center markdown="1">
 <div class="hero-showcase-wrapper">
   <a href="https://www.cncf.io/certification/software-conformance" class="hero-showcase-link">
-    <img src="/images/container_with_cars_v2.png" alt="container_with_cars" class="hero-showcase-image" />
+    <picture>
+      <source srcset="/images/container_with_cars_v2.avif" type="image/avif" />
+      <source srcset="/images/container_with_cars_v2.webp" type="image/webp" />
+      <img src="/images/container_with_cars_v2.png" alt="CNCF Conformance and Portable Cloud Native Workloads" class="hero-showcase-image" width="2200" height="728" fetchpriority="high" />
+    </picture>
     <div class="hero-showcase-footer">
       <span class="hero-showcase-badge">CNCF Conformance</span>
       <span class="hero-showcase-caption">Standardized conformance guarantees seamless workload portability across the Cloud Native landscape.</span>
@@ -91,6 +95,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
       <div class="hero-badge-subtitle">Architect Video Library</div>
     </div>
   </a>
+  <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
+    <div class="hero-badge-card hero-badge-card--cyan">
+      <div class="hero-badge-icon">📐</div>
+      <div class="hero-badge-title">57 Blueprints</div>
+      <div class="hero-badge-subtitle">Vector SVG Gallery</div>
+    </div>
+  </a>
   <a href="/topic-map/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--indigo">
       <div class="hero-badge-icon">🗺️</div>
@@ -131,7 +142,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **Deep AI Architectural Summaries**: 12,452 / 17,665 (70.5%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 1,943 / 2,255 (86.2%) repositories tracked (1,485 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
-    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json)
+    - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
 
 ## Trending Now
@@ -1280,7 +1291,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.
+Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `57` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
@@ -1381,7 +1392,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_docker_plus_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -1419,7 +1430,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![The Lifecycle of a Kubernetes Pod by Nubenetes](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Kubernetes Pod Lifecycle diagram" }
+[![The Lifecycle of a Kubernetes Pod by Nubenetes](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubernetes_pod_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Kubernetes Pod Lifecycle diagram" }
 
 </div>
 
@@ -1460,7 +1471,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals loading="lazy" decoding="async" }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -1509,7 +1520,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
+[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
 
 </div>
 
@@ -1547,7 +1558,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: HPA vs. VPA vs. Cluster Autoscaler" }
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: HPA vs. VPA vs. Cluster Autoscaler" }
 
 </div>
 
@@ -1585,7 +1596,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: How Karpenter Scales Kubernetes Nodes" }
+[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: How Karpenter Scales Kubernetes Nodes" }
 
 </div>
 
@@ -1626,13 +1637,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_vm_docker_to_kubernetes_migration.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
 
-[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
 
 <p class="devops-stack-caption" markdown="1">
 
@@ -1676,7 +1687,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_shared_aks_platform.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -1714,7 +1725,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page 9-layer Kubernetes Security diagram" }
+[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page 9-layer Kubernetes Security diagram" }
 
 </div>
 
@@ -1757,19 +1768,19 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![3-Tier Architecture: AWS Security Checklist by Nubenetes](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AWS 3-Tier Security Checklist diagram" }
+[![3-Tier Architecture: AWS Security Checklist by Nubenetes](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aws_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AWS 3-Tier Security Checklist diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![3-Tier Architecture: Azure Security Checklist by Nubenetes](images/nubenetes_azure_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure 3-Tier Security Checklist diagram" }
+[![3-Tier Architecture: Azure Security Checklist by Nubenetes](images/nubenetes_azure_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure 3-Tier Security Checklist diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![3-Tier Architecture: GCP Security Checklist by Nubenetes](images/nubenetes_gcp_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_gcp_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page GCP 3-Tier Security Checklist diagram" }
+[![3-Tier Architecture: GCP Security Checklist by Nubenetes](images/nubenetes_gcp_3tier_security_checklist.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gcp_3tier_security_checklist.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page GCP 3-Tier Security Checklist diagram" }
 
 </div>
 
@@ -1811,19 +1822,19 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 1: Red Hat OpenShift 4.20 Data Plane Evolution" }
+[![Red Hat OpenShift 4.20 Data Plane Evolution by Nubenetes](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_openshift_420_data_plane_evolution.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 1: Red Hat OpenShift 4.20 Data Plane Evolution" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 2: Unified FQDN and 6-Engine Showdown" }
+[![Unified FQDN: The Great Ingress and Service Mesh Showdown by Nubenetes](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_unified_fqdn_ingress_service_mesh_showdown.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 2: Unified FQDN and 6-Engine Showdown" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 3: Traefik Proxy v3 vs. Kubernetes Gateway API" }
+[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Diagram 3: Traefik Proxy v3 vs. Kubernetes Gateway API" }
 
 </div>
 
@@ -1866,13 +1877,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeVirt Architecture" }
+[![KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeVirt Architecture" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![KubeSwift Architecture — Cloud Hypervisor MicroVMs, Zero-Trust AI Agent Sandboxes and Lean VMs by Nubenetes](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeSwift Architecture" }
+[![KubeSwift Architecture — Cloud Hypervisor MicroVMs, Zero-Trust AI Agent Sandboxes and Lean VMs by Nubenetes](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeSwift Architecture" }
 
 </div>
 
@@ -1910,7 +1921,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: KubeVirt vs. KubeSwift" }
+[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: KubeVirt vs. KubeSwift" }
 
 </div>
 
@@ -1948,7 +1959,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
 
 </div>
 
@@ -1987,13 +1998,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Cluster API Dedicated Cloud and Bare-Metal Providers Architecture by Nubenetes](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cluster API Dedicated Providers" }
+[![Cluster API Dedicated Cloud and Bare-Metal Providers Architecture by Nubenetes](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cluster API Dedicated Providers" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Cluster API Hosted Control Planes and Virtualized KaaS Architecture (Kamaji, CAPK and KubeSwift) by Nubenetes](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Hosted Control Planes and Virtualized KaaS" }
+[![Cluster API Hosted Control Planes and Virtualized KaaS Architecture (Kamaji, CAPK and KubeSwift) by Nubenetes](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Hosted Control Planes and Virtualized KaaS" }
 
 </div>
 
@@ -2029,7 +2040,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Cluster API Providers Comparison — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes by Nubenetes](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Cluster API Providers" }
+[![Cluster API Providers Comparison — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes by Nubenetes](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Cluster API Providers" }
 
 </div>
 
@@ -2067,13 +2078,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
+[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
+[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
 
 </div>
 
@@ -2109,7 +2120,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
+[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
 
 </div>
 
@@ -2144,7 +2155,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes](images/nubenetes_k8s_backup_dr_multi_region.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_k8s_backup_dr_multi_region.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Backup & DR" }
+[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes](images/nubenetes_k8s_backup_dr_multi_region.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_backup_dr_multi_region.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Backup & DR" }
 
 </div>
 
@@ -2252,13 +2263,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page SVG poster" }
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_concept_atlas_48_hexagons.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page SVG poster" }
 
 </div>
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
 
-[![Hardening Enterprise AI Beyond the Demo — 26-Minute NotebookLM Deep Dive Podcast covering The 48-Concept AI Atlas by Nubenetes](images/nubenetes_ai_atlas_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+[![Hardening Enterprise AI Beyond the Demo — 26-Minute NotebookLM Deep Dive Podcast covering The 48-Concept AI Atlas by Nubenetes](images/nubenetes_ai_atlas_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
 
 <p class="devops-stack-caption" markdown="1">
 
@@ -2302,7 +2313,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2350,7 +2361,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_agentic_request_path_and_autonomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2391,13 +2402,13 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_foundry_langgraph_agent_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure DevOps and AKS HITL diagram" }
+[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure DevOps and AKS HITL diagram" }
 
 </div>
 
@@ -2437,7 +2448,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Enterprise AI Agent Architecture on Google Cloud by Nubenetes](images/nubenetes_gcp_production_ai_agent_architecture_stack.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_gcp_production_ai_agent_architecture_stack.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Google Cloud 8-Layer AI Agent Architecture diagram" }
+[![Enterprise AI Agent Architecture on Google Cloud by Nubenetes](images/nubenetes_gcp_production_ai_agent_architecture_stack.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gcp_production_ai_agent_architecture_stack.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Google Cloud 8-Layer AI Agent Architecture diagram" }
 
 </div>
 
@@ -2477,7 +2488,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_permission_aware_rag_foundry_iq.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2515,7 +2526,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubeflow_mcp_v02.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2553,7 +2564,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AI Inference Serving & GPU Scheduling" }
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AI Inference Serving & GPU Scheduling" }
 
 </div>
 
@@ -2589,7 +2600,7 @@ Nubenetes curates **57 original, vendor-neutral visual architecture blueprints**
 
 <div class="devops-stack-visual" markdown="1">
 
-[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways loading="lazy" decoding="async" }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2651,7 +2662,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS" }
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS" }
 
 </div>
 
@@ -2694,25 +2705,25 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_avm_terraform_github_actions.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AI-Generated IaC Governance diagram" }
+[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page AI-Generated IaC Governance diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Managed DevOps Pools Private Terraform diagram" }
+[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Managed DevOps Pools Private Terraform diagram" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Imperative vs Declarative IaC diagram" }
+[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_imperative_vs_declarative_iac_automation.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Imperative vs Declarative IaC diagram" }
 
 </div>
 
@@ -2795,7 +2806,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![IaC Control Planes Compared by Nubenetes](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: IaC Control Planes Compared" }
+[![IaC Control Planes Compared by Nubenetes](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: IaC Control Planes Compared" }
 
 </div>
 
@@ -2830,7 +2841,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Ansible Playbook vs. Role vs. Collection" }
+[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ansible_playbook_role_collection.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Ansible Playbook vs. Role vs. Collection" }
 
 </div>
 
@@ -2868,7 +2879,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_argocd_36_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2906,7 +2917,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
+[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
 
 </div>
 
@@ -2944,7 +2955,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Backstage + Jenkins Job DSL + GitOps diagram" }
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Backstage + Jenkins Job DSL + GitOps diagram" }
 
 </div>
 
@@ -2984,7 +2995,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Pipelines YAML CI Anatomy" }
+[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Pipelines YAML CI Anatomy" }
 
 </div>
 
@@ -3022,7 +3033,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![GitOps Secrets Management on Kubernetes Compared by Nubenetes](images/nubenetes_gitops_secrets_management_compared.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_gitops_secrets_management_compared.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GitOps Secrets Management Compared" }
+[![GitOps Secrets Management on Kubernetes Compared by Nubenetes](images/nubenetes_gitops_secrets_management_compared.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gitops_secrets_management_compared.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GitOps Secrets Management Compared" }
 
 </div>
 
@@ -3057,7 +3068,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Progressive Delivery Argo Rollouts vs Flagger" }
+[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Progressive Delivery Argo Rollouts vs Flagger" }
 
 </div>
 
@@ -3094,7 +3105,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -3132,7 +3143,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_observability_7_pillars_datadog.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -3173,7 +3184,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure Observability Skills Plugin diagram" }
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Azure Observability Skills Plugin diagram" }
 
 </div>
 
@@ -3213,7 +3224,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: OpenTelemetry Collector & Telemetry FinOps" }
+[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: OpenTelemetry Collector & Telemetry FinOps" }
 
 </div>
 
@@ -3250,7 +3261,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: 8 Architecture Patterns, One Customer Order" }
+[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: 8 Architecture Patterns, One Customer Order" }
 
 </div>
 
@@ -3291,7 +3302,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST APIs vs. Event-Driven Architecture" }
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_rest_vs_event_driven_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST APIs vs. Event-Driven Architecture" }
 
 </div>
 
@@ -3329,7 +3340,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST vs. RESTful (Richardson Maturity Model)" }
+[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST vs. RESTful (Richardson Maturity Model)" }
 
 </div>
 
@@ -3367,7 +3378,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kafka_4x_kubernetes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -3408,13 +3419,13 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Event Streams vs. Message Delivery)" }
+[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Kafka vs. RabbitMQ (Event Streams vs. Message Delivery)" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: 6-Archetype Streaming Alternatives Matrix" }
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kafka_vs_alternatives_matrix.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: 6-Archetype Streaming Alternatives Matrix" }
 
 </div>
 
@@ -3455,13 +3466,13 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Modern TIBCO BWCE vs. Apache Kafka 4.x" }
+[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x by Nubenetes](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Modern TIBCO BWCE vs. Apache Kafka 4.x" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: TIBCO BWCE Two-Axis Alternatives Matrix" }
+[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers by Nubenetes](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: TIBCO BWCE Two-Axis Alternatives Matrix" }
 
 </div>
 
@@ -3501,7 +3512,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Notification System at Scale" }
+[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_notification_system_at_scale.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Notification System at Scale" }
 
 </div>
 
@@ -3539,7 +3550,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
+[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
 
 </div>
 
@@ -3577,7 +3588,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Change Data Capture (CDC) Architecture" }
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_change_data_capture_cdc_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Change Data Capture (CDC) Architecture" }
 
 </div>
 
@@ -3615,7 +3626,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: CloudNativePG vs Managed Cloud DBaaS" }
+[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: CloudNativePG vs Managed Cloud DBaaS" }
 
 </div>
 
@@ -3655,31 +3666,31 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Post-Scrum & Roles" }
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Post-Scrum & Roles" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: Kanban vs. Scrum vs. Post-Scrum across Software, DevOps, SRE & IaC" }
+[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: Kanban vs. Scrum vs. Post-Scrum across Software, DevOps, SRE & IaC" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![The 2027 AI Product Manager: 9 Core Capabilities and 3 Converging Roles by Nubenetes](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 3: The 2027 AI Product Manager — 9 Capabilities & 3 Converging Roles" }
+[![The 2027 AI Product Manager: 9 Core Capabilities and 3 Converging Roles by Nubenetes](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 3: The 2027 AI Product Manager — 9 Capabilities & 3 Converging Roles" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 4: AI Software Factories — 8-Step Loop & Human Verification Bottleneck" }
+[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 4: AI Software Factories — 8-Step Loop & Human Verification Bottleneck" }
 
 </div>
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
 
-[![AI Software Factories: Practical Guide to Architecture, Stacks, Security & FinOps — 23-Minute NotebookLM Deep Dive Podcast (EN) by Nubenetes](images/nubenetes_ai_software_factories_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=q1KWCwww8DI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 23-Min Deep Dive Podcast (EN) on YouTube (@nubenetes)" }
+[![AI Software Factories: Practical Guide to Architecture, Stacks, Security & FinOps — 23-Minute NotebookLM Deep Dive Podcast (EN) by Nubenetes](images/nubenetes_ai_software_factories_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=q1KWCwww8DI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 23-Min Deep Dive Podcast (EN) on YouTube (@nubenetes)" }
 
 <p class="devops-stack-caption" markdown="1">
 
@@ -3691,7 +3702,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
 
-[![Fábricas de Software con IA: Guía Práctica de Arquitectura, Stacks, Seguridad y FinOps — Podcast NotebookLM (14 min, ES) por Nubenetes](images/nubenetes_ai_software_factories_podcast_cover_es.webp){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Escuchar el Podcast en Español (14 min) en YouTube (@nubenetes)" }
+[![Fábricas de Software con IA: Guía Práctica de Arquitectura, Stacks, Seguridad y FinOps — Podcast NotebookLM (14 min, ES) por Nubenetes](images/nubenetes_ai_software_factories_podcast_cover_es.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Escuchar el Podcast en Español (14 min) en YouTube (@nubenetes)" }
 
 <p class="devops-stack-caption" markdown="1">
 
@@ -3741,7 +3752,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_engineer_vs_ml_engineer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -3824,769 +3835,206 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 Every technical label across Nubenetes, sized by how many resources carry it. Click any label to open it on the [Technical Tags](/tags/) page.
 
 <div class="v2-tag-heatmap">
-<a class="v2-heat-tag v2-heat-1" href="/tags/#3d-generation" title="1 resources">3D-Generation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#4-bit" title="1 resources">4-Bit<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#access-control" title="1 resources">Access-Control<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ad-tech" title="2 resources">Ad-Tech<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#agent" title="3 resources">Agent<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agent-intrusion" title="1 resources">Agent-Intrusion<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#agentic-ai" title="11 resources">Agentic-Ai<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-coding" title="1 resources">Agentic-Coding<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-commerce" title="1 resources">Agentic-Commerce<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-qa" title="1 resources">Agentic-Qa<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-readiness" title="2 resources">Agentic-Readiness<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-rl" title="1 resources">Agentic-Rl<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-systems" title="1 resources">Agentic-Systems<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#agentic-workflow" title="1 resources">Agentic-Workflow<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#agents" title="5 resources">Agents<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#agnostic-content" title="58 resources">Agnostic<span class="v2-heat-n">58</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="46 resources">AI<span class="v2-heat-n">46</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-adoption" title="2 resources">Ai-Adoption<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-agent" title="1 resources">Ai-Agent<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="58 resources">Ai-Agents<span class="v2-heat-n">58</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-alignment" title="1 resources">Ai-Alignment<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-architecture" title="1 resources">Ai-Architecture<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-assistance" title="1 resources">Ai-Assistance<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-assisted" title="2 resources">Ai-Assisted<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-defense" title="1 resources">Ai-Defense<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-devtools" title="1 resources">Ai-Devtools<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-ecosystem" title="1 resources">Ai-Ecosystem<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factories" title="1 resources">Ai-Factories<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="58 resources">AI<span class="v2-heat-n">58</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="83 resources">Ai-Agents<span class="v2-heat-n">83</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-governance" title="1 resources">Ai-Governance<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-inference" title="2 resources">Ai-Inference<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-models" title="1 resources">Ai-Models<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-native" title="1 resources">Ai-Native<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-platforms" title="1 resources">Ai-Platforms<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-policy" title="1 resources">Ai-Policy<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-scientist" title="1 resources">Ai-Scientist<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-sre" title="1 resources">Ai-Sre<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#aiperf" title="1 resources">Aiperf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#aks" title="1 resources">Aks<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#alerting" title="1 resources">Alerting<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#amazon-bedrock" title="2 resources">Amazon-Bedrock<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#amazon-polly" title="1 resources">Amazon-Polly<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ansible-content" title="3 resources">Ansible<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#any-content" title="1 resources">Any<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#apache-flink" title="1 resources">Apache-Flink<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#apache-spark" title="1 resources">Apache-Spark<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#apacheconf-content" title="1 resources">Apacheconf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#api" title="2 resources">Api<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#api-composability" title="1 resources">Api-Composability<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#api-design" title="2 resources">Api-Design<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#api-first" title="1 resources">Api-First<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#api-integration" title="1 resources">Api-Integration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#apple-silicon" title="2 resources">Apple-Silicon<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ansible-content" title="3 resources">Ansible<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#api" title="4 resources">API<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#architecture" title="8 resources">Architecture<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#architecture-guide" title="1 resources">Architecture-Guide<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ard" title="1 resources">Ard<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#arm" title="2 resources">Arm<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#asciidoc-content" title="1 resources">Asciidoc<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#atlassian" title="1 resources">Atlassian<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#auto-coding" title="1 resources">Auto-Coding<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#auto-tuning" title="1 resources">Auto-Tuning<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#automated-testing" title="1 resources">Automated-Testing<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#autonomous-recovery" title="1 resources">Autonomous-Recovery<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#autonomous-vehicle" title="1 resources">Autonomous-Vehicle<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#awk-content" title="3 resources">Awk<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="5 resources">Aws<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#aws-ec2" title="1 resources">Aws-Ec2<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#awk-content" title="3 resources">Awk<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="5 resources">AWS<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="26 resources">Azure<span class="v2-heat-n">26</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#backup" title="1 resources">Backup<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ballerina-content" title="1 resources">Ballerina<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#bash-content" title="110 resources">Bash<span class="v2-heat-n">110</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bash-python-content" title="1 resources">Bash/Python<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bash-yaml-content" title="1 resources">Bash/Yaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#batch" title="1 resources">Batch<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#batch-processing" title="1 resources">Batch-Processing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#batch-scheduler" title="1 resources">Batch-Scheduler<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#bash-content" title="110 resources">Bash<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#benchmark-optimization" title="1 resources">Benchmark-Optimization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bgp" title="1 resources">Bgp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#bicep-content" title="17 resources">Bicep<span class="v2-heat-n">17</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bioinformatics" title="1 resources">Bioinformatics<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bionemo" title="2 resources">Bionemo<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#biotech" title="1 resources">Biotech<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#blackwell" title="2 resources">Blackwell<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bluefield" title="1 resources">Bluefield<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bluefield-4" title="1 resources">Bluefield-4<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#bot-management" title="1 resources">Bot-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#breach" title="1 resources">Breach<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#browser-agents" title="1 resources">Browser-Agents<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#browser-storage" title="1 resources">Browser-Storage<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#bicep-content" title="17 resources">Bicep<span class="v2-heat-n">17</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#c-content" title="29 resources">C<span class="v2-heat-n">29</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#c-sharp-content" title="27 resources">C#<span class="v2-heat-n">27</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#c-plus-plus-go-python-content" title="1 resources">C++ / Go / Python<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#c-plus-plus-go-content" title="1 resources">C++ / Go<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#c-plus-plus-content" title="22 resources">C++<span class="v2-heat-n">22</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#c-bash-content" title="1 resources">C/Bash<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#c-c-plus-plus-content" title="1 resources">C/C++<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#caching" title="2 resources">Caching<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#capi" title="1 resources">Capi<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#c-plus-plus-content" title="22 resources">C++<span class="v2-heat-n">22</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="179 resources">Case Study<span class="v2-heat-n">179</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cassandra" title="1 resources">Cassandra<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#causal-inference" title="1 resources">Causal-Inference<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cdn" title="1 resources">Cdn<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cgroups" title="1 resources">Cgroups<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cgroupv2" title="1 resources">Cgroupv2<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chain-of-thought" title="1 resources">Chain-Of-Thought<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chatbot" title="1 resources">Chatbot<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chatgpt-enterprise" title="1 resources">Chatgpt-Enterprise<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chatgpt-work" title="1 resources">Chatgpt-Work<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chinese-content" title="1 resources">Chinese<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#chip-design" title="1 resources">Chip-Design<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#claude" title="1 resources">Claude<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cli" title="1 resources">Cli<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#clojure-content" title="1 resources">Clojure<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="91 resources">CLOUD-AI<span class="v2-heat-n">91</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-native" title="1 resources">Cloud-Native<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-platform" title="1 resources">Cloud-Platform<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cloud-posture" title="1 resources">Cloud-Posture<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cloudflare" title="2 resources">Cloudflare<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cluster-management" title="1 resources">Cluster-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#code-security" title="1 resources">Code-Security<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#codex" title="2 resources">Codex<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#coding-assistant" title="1 resources">Coding-Assistant<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#coding-assistants" title="1 resources">Coding-Assistants<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#colbert" title="2 resources">Colbert<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#community-reference" title="1 resources">Community-Reference<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8391 resources">Community-Tool<span class="v2-heat-n">8391</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compiler" title="1 resources">Compiler<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compiler-optimization" title="1 resources">Compiler-Optimization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compiler-theory" title="1 resources">Compiler-Theory<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compilers" title="1 resources">Compilers<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#computational-biology" title="1 resources">Computational-Biology<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#conceptual-content" title="13 resources">Conceptual<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#confidential-computing" title="1 resources">Confidential-Computing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#conformance" title="2 resources">Conformance<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#container-orchestration" title="1 resources">Container-Orchestration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#containers" title="2 resources">Containers<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#conversational-ai" title="1 resources">Conversational-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cooling" title="1 resources">Cooling<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#core-ml" title="1 resources">Core-Ml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#cost-optimization" title="4 resources">Cost-Optimization<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cost-reduction" title="1 resources">Cost-Reduction<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cpu" title="1 resources">Cpu<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cryptography" title="2 resources">Cryptography<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#csi" title="2 resources">Csi<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#cost-optimization" title="4 resources">Cost-Optimization<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#cuphoton" title="1 resources">Cuphoton<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#customer-support" title="1 resources">Customer-Support<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#cybersecurity" title="9 resources">Cybersecurity<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dart-content" title="1 resources">Dart<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dashboard" title="1 resources">Dashboard<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-analytics" title="1 resources">Data-Analytics<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-collection" title="1 resources">Data-Collection<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-governance" title="1 resources">Data-Governance<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-leakage" title="1 resources">Data-Leakage<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-pipeline" title="2 resources">Data-Pipeline<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-privacy" title="1 resources">Data-Privacy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-sovereignty" title="1 resources">Data-Sovereignty<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-store" title="1 resources">Data-Store<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-strategy" title="1 resources">Data-Strategy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#database" title="1 resources">Database<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#databases" title="1 resources">Databases<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#datacenter" title="1 resources">Datacenter<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#day-2-ops" title="1 resources">Day-2-Ops<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#daybreak" title="1 resources">Daybreak<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1386 resources">De Facto Standard<span class="v2-heat-n">1386</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#decisions-api" title="1 resources">Decisions-Api<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#defense" title="2 resources">Defense<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#deployment" title="1 resources">Deployment<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#deprecations" title="1 resources">Deprecations<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#deterministic-execution" title="1 resources">Deterministic-Execution<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dev-dx" title="1 resources">Dev-Dx<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#developer-experience" title="1 resources">Developer-Experience<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#developer-productivity" title="1 resources">Developer-Productivity<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#developer-tools" title="1 resources">Developer-Tools<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#devops" title="2 resources">Devops<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dgx-spark" title="2 resources">Dgx-Spark<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#diagnostics" title="1 resources">Diagnostics<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#diffusers" title="1 resources">Diffusers<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#diffusion" title="2 resources">Diffusion<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#diffusion-models" title="2 resources">Diffusion-Models<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#digital-biology" title="2 resources">Digital-Biology<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#disaggregation" title="1 resources">Disaggregation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#disaster-recovery" title="1 resources">Disaster-Recovery<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#distillation" title="1 resources">Distillation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-computing" title="1 resources">Distributed-Computing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-inference" title="1 resources">Distributed-Inference<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-systems" title="1 resources">Distributed-Systems<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dlp" title="1 resources">Dlp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dlss" title="1 resources">Dlss<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dlss5" title="1 resources">Dlss5<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#doca" title="1 resources">Doca<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#docker" title="2 resources">Docker<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#docker-content" title="1 resources">Docker<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#docker-shell-content" title="1 resources">Docker/Shell<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#dockerfile-content" title="20 resources">Dockerfile<span class="v2-heat-n">20</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dockerfile-shell-content" title="1 resources">Dockerfile/Shell<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#document-ai" title="2 resources">Document-Ai<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#documentation" title="2 resources">Documentation<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#domain-specific-ai" title="1 resources">Domain-Specific-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dpu" title="2 resources">Dpu<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#dockerfile-content" title="20 resources">Dockerfile<span class="v2-heat-n">20</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="268 resources">DRP-RESILIENCE<span class="v2-heat-n">268</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dsx-maxlps" title="1 resources">Dsx-Maxlps<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#dynamodb" title="1 resources">Dynamodb<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#e-commerce" title="1 resources">E-Commerce<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="82 resources">EBPF<span class="v2-heat-n">82</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ecommerce" title="1 resources">Ecommerce<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ecosystem" title="1 resources">Ecosystem<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ecs" title="1 resources">Ecs<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#edge" title="2 resources">Edge<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#edge-compute" title="1 resources">Edge-Compute<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#elixir-content" title="1 resources">Elixir<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#embodied-ai" title="1 resources">Embodied-Ai<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1692 resources">Emerging<span class="v2-heat-n">1692</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#emerging-architecture" title="1 resources">Emerging-Architecture<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#encoder" title="1 resources">Encoder<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#energy-efficiency" title="2 resources">Energy-Efficiency<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#engineering-blog" title="1 resources">Engineering-Blog<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#engineering-practices" title="1 resources">Engineering-Practices<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-adoption" title="1 resources">Enterprise-Adoption<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-architecture" title="1 resources">Enterprise-Architecture<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-context" title="1 resources">Enterprise-Context<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-integration" title="1 resources">Enterprise-Integration<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1544 resources">Enterprise-Stable<span class="v2-heat-n">1544</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#environments" title="1 resources">Environments<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#erlang-content" title="1 resources">Erlang<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ethernet" title="1 resources">Ethernet<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#eu-ai-act" title="1 resources">Eu-Ai-Act<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#evals" title="2 resources">Evals<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#evaluations" title="1 resources">Evaluations<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#event-driven" title="1 resources">Event-Driven<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#experimentation" title="1 resources">Experimentation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#fair-use" title="1 resources">Fair-Use<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#federation" title="1 resources">Federation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#finance" title="2 resources">Finance<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#finetuning" title="1 resources">Finetuning<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="11 resources">Finops<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#fintech" title="2 resources">Fintech<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#fleet-management" title="1 resources">Fleet-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#flink" title="1 resources">Flink<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#flux" title="1 resources">Flux<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#flux-content" title="1 resources">Flux<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#foundry" title="1 resources">Foundry<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#frameworks" title="1 resources">Frameworks<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#frontend" title="1 resources">Frontend<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#frontier-model" title="1 resources">Frontier-Model<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#future-of-work" title="1 resources">Future-Of-Work<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gateway-api" title="1 resources">Gateway-Api<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gcp" title="1 resources">Gcp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gen-ai" title="1 resources">Gen-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#genai" title="5 resources">Genai<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#generative-ai" title="3 resources">Generative-Ai<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#generative-ui" title="1 resources">Generative-Ui<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#geospatial" title="1 resources">Geospatial<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#german-content" title="1 resources">German<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#go-javascript-content" title="2 resources">Go / Javascript<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content" title="2 resources">Go / Yaml<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#go-content" title="1036 resources">Go<span class="v2-heat-n">1036</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-bash-content" title="1 resources">Go/Bash<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-markdown-content" title="1 resources">Go/Markdown<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-rego-content" title="1 resources">Go/Rego<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-typescript-content" title="1 resources">Go/Typescript<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#go-yaml-content-2" title="3 resources">Go/Yaml<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#golang" title="1 resources">Golang<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content-2" title="3 resources">Go/Yaml<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpt-live" title="1 resources">Gpt-Live<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpt-rosalind" title="1 resources">Gpt-Rosalind<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#gpu" title="411 resources">GPU<span class="v2-heat-n">411</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-io" title="1 resources">Gpu-Io<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-management" title="1 resources">Gpu-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-operator" title="1 resources">Gpu-Operator<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-programming" title="1 resources">Gpu-Programming<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-provisioning" title="1 resources">Gpu-Provisioning<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-scheduling" title="2 resources">Gpu-Scheduling<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-sharing" title="1 resources">Gpu-Sharing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gpudirect-storage" title="1 resources">Gpudirect-Storage<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#gradio" title="2 resources">Gradio<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#graphrag" title="16 resources">Graphrag<span class="v2-heat-n">16</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#groovy-content" title="59 resources">Groovy<span class="v2-heat-n">59</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#groovy-hcl-content" title="1 resources">Groovy/Hcl<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#groovy-yaml-content" title="1 resources">Groovy/Yaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#grpo" title="1 resources">Grpo<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1178 resources">Guide<span class="v2-heat-n">1178</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hardening" title="1 resources">Hardening<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#haskell-content" title="4 resources">Haskell<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#haskell-content" title="4 resources">Haskell<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#hcl-content" title="221 resources">Hcl<span class="v2-heat-n">221</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hcl-packer-content" title="1 resources">Hcl/Packer<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#hcl-yaml-content" title="4 resources">Hcl/Yaml<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#helm-content" title="1 resources">Helm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#hcl-yaml-content" title="4 resources">Hcl/Yaml<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#huggingface" title="1 resources">Huggingface<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hybrid-models" title="1 resources">Hybrid-Models<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hybrid-search" title="1 resources">Hybrid-Search<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hyper-scale" title="1 resources">Hyper-Scale<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="43 resources">IAC<span class="v2-heat-n">43</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#iam" title="1 resources">Iam<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#identity-management" title="1 resources">Identity-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#image-generation" title="1 resources">Image-Generation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#image-pdf-content" title="1 resources">Image/Pdf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#in-browser-inference" title="1 resources">In-Browser-Inference<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#incident" title="1 resources">Incident<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#incident-management" title="1 resources">Incident-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#incident-response" title="2 resources">Incident-Response<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#inference" title="20 resources">Inference<span class="v2-heat-n">20</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure-as-code" title="1 resources">Infrastructure-As-Code<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ingress" title="2 resources">Ingress<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ini-content" title="1 resources">Ini<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ini-yaml-content" title="1 resources">Ini/Yaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#integration" title="1 resources">Integration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#intelligence-age" title="1 resources">Intelligence-Age<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#irt" title="1 resources">Irt<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#isaac-sim" title="1 resources">Isaac-Sim<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#isolation" title="1 resources">Isolation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#itsm" title="1 resources">Itsm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#java" title="1 resources">Java<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#java-english-content" title="1 resources">Java / English<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#java-go-node-js-content" title="1 resources">Java / Go / Node.Js<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#java-yaml-content" title="2 resources">Java / Yaml<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#java-content" title="446 resources">Java<span class="v2-heat-n">446</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#java-c-plus-plus-content" title="1 resources">Java/C++<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#javascript" title="1 resources">Javascript<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#javascript-content" title="133 resources">Javascript<span class="v2-heat-n">133</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#javascript-shell-content" title="1 resources">Javascript/Shell<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#javascript-typescript-content" title="2 resources">Javascript/Typescript<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#jax" title="1 resources">Jax<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#jetson" title="1 resources">Jetson<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#json" title="1 resources">Json<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#json-content" title="22 resources">Json<span class="v2-heat-n">22</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#json-content" title="22 resources">Json<span class="v2-heat-n">22</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#jsonnet-content" title="5 resources">Jsonnet<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kafka" title="1 resources">Kafka<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kdd-cup" title="1 resources">Kdd-Cup<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kernel-optimization" title="1 resources">Kernel-Optimization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kernel-tuning" title="1 resources">Kernel-Tuning<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kernels" title="1 resources">Kernels<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#key-management" title="1 resources">Key-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#knative" title="1 resources">Knative<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-base" title="1 resources">Knowledge-Base<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#kotlin-content" title="4 resources">Kotlin<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#kotlin-content" title="4 resources">Kotlin<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#kql-content" title="5 resources">Kql<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kubeflow" title="1 resources">Kubeflow<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="33 resources">Kubernetes<span class="v2-heat-n">33</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kubernetes-dashboard" title="1 resources">Kubernetes-Dashboard<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kubernetes-security" title="1 resources">Kubernetes-Security<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kueue" title="1 resources">Kueue<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kustomize" title="1 resources">Kustomize<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lambda" title="1 resources">Lambda<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#late-interaction" title="1 resources">Late-Interaction<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#latency" title="1 resources">Latency<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lateral-movement" title="1 resources">Lateral-Movement<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#leaderboard" title="1 resources">Leaderboard<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lean" title="1 resources">Lean<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#legacy" title="660 resources">Legacy<span class="v2-heat-n">660</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#legal" title="2 resources">Legal<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#legal-tech" title="2 resources">Legal-Tech<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lfm" title="1 resources">Lfm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lifecycle-management" title="1 resources">Lifecycle-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#linear-programming" title="1 resources">Linear-Programming<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#linux" title="2 resources">Linux<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#live-streaming" title="1 resources">Live-Streaming<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llama-cpp" title="1 resources">Llama-Cpp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="280 resources">LLM<span class="v2-heat-n">280</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-agents" title="2 resources">Llm-Agents<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-benchmarks" title="1 resources">Llm-Benchmarks<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-compression" title="1 resources">Llm-Compression<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-inference" title="2 resources">Llm-Inference<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-integration" title="1 resources">Llm-Integration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-optimization" title="2 resources">Llm-Optimization<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-orchestration" title="1 resources">Llm-Orchestration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-routing" title="2 resources">Llm-Routing<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-serving" title="1 resources">Llm-Serving<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-training" title="1 resources">Llm-Training<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="35 resources">Kubernetes<span class="v2-heat-n">35</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="660 resources">Legacy<span class="v2-heat-n">660</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="291 resources">LLM<span class="v2-heat-n">291</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#local-ai" title="2 resources">Local-Ai<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#local-llm" title="1 resources">Local-Llm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#long-context" title="1 resources">Long-Context<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lua-content" title="2 resources">Lua<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#maintainership" title="1 resources">Maintainership<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#makefile-content" title="1 resources">Makefile<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#malware-analysis" title="1 resources">Malware-Analysis<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mamba" title="1 resources">Mamba<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#manufacturing" title="1 resources">Manufacturing<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#markdown-content" title="334 resources">Markdown<span class="v2-heat-n">334</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#markdown-images-content" title="1 resources">Markdown/Images<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#markdown-shell-content" title="1 resources">Markdown/Shell<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mathematical-reasoning" title="1 resources">Mathematical-Reasoning<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="314 resources">MCP<span class="v2-heat-n">314</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mcp-ready" title="1 resources">Mcp-Ready<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mdr" title="1 resources">Mdr<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#medical-imaging" title="1 resources">Medical-Imaging<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#megatron" title="1 resources">Megatron<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#memory-architecture" title="1 resources">Memory-Architecture<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#memory-safety" title="1 resources">Memory-Safety<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#merge-queue" title="1 resources">Merge-Queue<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#microservices" title="4 resources">Microservices<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#migration" title="1 resources">Migration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mitre" title="1 resources">Mitre<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mlperf" title="1 resources">Mlperf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mlx" title="1 resources">Mlx<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mobility" title="1 resources">Mobility<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-garden" title="1 resources">Model-Garden<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-optimization" title="1 resources">Model-Optimization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-orchestration" title="1 resources">Model-Orchestration<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-routing" title="1 resources">Model-Routing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-spec" title="1 resources">Model-Spec<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#model-training" title="1 resources">Model-Training<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#modular-ai" title="1 resources">Modular-Ai<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="4 resources">Microservices<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#monitoring" title="2 resources">Monitoring<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#mps" title="1 resources">Mps<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#multi-content" title="2 resources">Multi<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-agent" title="1 resources">Multi-Agent<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-agent-systems" title="1 resources">Multi-Agent-Systems<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-gpu" title="1 resources">Multi-Gpu<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-tenancy" title="2 resources">Multi-Tenancy<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-tenant" title="1 resources">Multi-Tenant<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#multimodal" title="10 resources">Multimodal<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#natural-language-processing" title="1 resources">Natural-Language-Processing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nemo" title="1 resources">Nemo<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nemoclaw" title="1 resources">Nemoclaw<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#netscaler" title="1 resources">Netscaler<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#network-security" title="1 resources">Network-Security<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#networking" title="14 resources">Networking<span class="v2-heat-n">14</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#neural-rendering" title="2 resources">Neural-Rendering<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nginx-conf-content" title="1 resources">Nginx Conf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nim" title="1 resources">Nim<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#nix-content" title="2 resources">Nix<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nlp" title="2 resources">Nlp<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#node-management" title="1 resources">Node-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#node-js-content" title="3 resources">Node.Js<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nodewright" title="1 resources">Nodewright<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#norwegian-content" title="1 resources">Norwegian<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#numa" title="1 resources">Numa<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nunchaku" title="1 resources">Nunchaku<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvcre" title="1 resources">Nvcre<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvidia" title="2 resources">Nvidia<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvidia-ace" title="2 resources">Nvidia-Ace<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvidia-cosmos" title="1 resources">Nvidia-Cosmos<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvidia-minerva" title="1 resources">Nvidia-Minerva<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvidia-nemo" title="2 resources">Nvidia-Nemo<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nvlink" title="2 resources">Nvlink<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#object-storage" title="2 resources">Object-Storage<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#objective-c-content" title="1 resources">Objective-C<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#node-js-content" title="3 resources">Node.Js<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#observability" title="9 resources">Observability<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ocaml-content" title="1 resources">Ocaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ocp" title="1 resources">Ocp<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="7 resources">Okf<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ollama" title="1 resources">Ollama<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#omnimodal" title="1 resources">Omnimodal<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#omniverse" title="1 resources">Omniverse<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#on-device" title="1 resources">On-Device<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#on-device-ai" title="1 resources">On-Device-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#on-premise" title="2 resources">On-Premise<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="7 resources">OKF<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#openai" title="1 resources">Openai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#openenv" title="1 resources">Openenv<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#openshell" title="1 resources">Openshell<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#operational-excellence" title="1 resources">Operational-Excellence<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#operator" title="1 resources">Operator<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#oracle" title="1 resources">Oracle<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#organizational-design" title="1 resources">Organizational-Design<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#os-lifecycle" title="1 resources">Os-Lifecycle<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#palantir" title="1 resources">Palantir<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#partnership" title="1 resources">Partnership<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pdf-content" title="10 resources">Pdf<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#peft" title="1 resources">Peft<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#performance-profiling" title="1 resources">Performance-Profiling<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#performance-tuning" title="1 resources">Performance-Tuning<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#perl-content" title="2 resources">Perl<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#pgvector" title="1 resources">Pgvector<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#php" title="1 resources">Php<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#php-content" title="4 resources">Php<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#pingora" title="1 resources">Pingora<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#pki" title="2 resources">Pki<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#platform-updates" title="1 resources">Platform-Updates<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#plugins" title="1 resources">Plugins<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#policy" title="1 resources">Policy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#post-quantum" title="1 resources">Post-Quantum<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#post-training" title="1 resources">Post-Training<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#postgresql" title="1 resources">Postgresql<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#power-efficiency" title="1 resources">Power-Efficiency<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#power-management" title="1 resources">Power-Management<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#powershell-sql-content" title="1 resources">Powershell / Sql<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#php-content" title="4 resources">Php<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#powershell-content" title="65 resources">Powershell<span class="v2-heat-n">65</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#powershell-bash-content" title="1 resources">Powershell/Bash<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#powershell-cli-content" title="3 resources">Powershell/Cli<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#privacy" title="1 resources">Privacy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#prometheus" title="1 resources">Prometheus<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#prompt-engineering" title="1 resources">Prompt-Engineering<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#promql-content" title="3 resources">Promql<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#proprietary-content" title="1 resources">Proprietary<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#proprietary-saas" title="1 resources">Proprietary-Saas<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#protobuf-content" title="1 resources">Protobuf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#proxy" title="1 resources">Proxy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#pvc" title="1 resources">Pvc<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#powershell-cli-content" title="3 resources">Powershell/Cli<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#promql-content" title="3 resources">Promql<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-c-plus-plus-content" title="1 resources">Python / C++<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-go-content" title="1 resources">Python / Go<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#python-content" title="379 resources">Python<span class="v2-heat-n">379</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-ansible-content" title="1 resources">Python/Ansible<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-go-content-2" title="1 resources">Python/Go<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#python-shell-content" title="2 resources">Python/Shell<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-terraform-content" title="1 resources">Python/Terraform<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#python-yaml-content" title="3 resources">Python/Yaml<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#python-yaml-content" title="3 resources">Python/Yaml<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#qos" title="1 resources">Qos<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#quantitative-finance" title="1 resources">Quantitative-Finance<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#quantitative-research" title="1 resources">Quantitative-Research<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#quorum" title="1 resources">Quorum<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#r-content" title="1 resources">R<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="35 resources">Rag<span class="v2-heat-n">35</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ray" title="1 resources">Ray<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rbac" title="1 resources">Rbac<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rdma" title="1 resources">Rdma<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#real-time" title="1 resources">Real-Time<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#reasoning" title="1 resources">Reasoning<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#recommendation" title="1 resources">Recommendation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#recommender-systems" title="1 resources">Recommender-Systems<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#red-teaming" title="2 resources">Red-Teaming<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#regex-content" title="1 resources">Regex<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="49 resources">RAG<span class="v2-heat-n">49</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#rego-content" title="8 resources">Rego<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#release-engineering" title="1 resources">Release-Engineering<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#remote-sensing" title="1 resources">Remote-Sensing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#reproducibility" title="2 resources">Reproducibility<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#research" title="3 resources">Research<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#resilience" title="2 resources">Resilience<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#resiliency" title="1 resources">Resiliency<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#research" title="3 resources">Research<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#retrieval" title="1 resources">Retrieval<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rl" title="2 resources">Rl<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rlhf" title="1 resources">Rlhf<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#robot-content" title="1 resources">Robot<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#roi" title="1 resources">Roi<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#root-cause-analysis" title="1 resources">Root-Cause-Analysis<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rootless" title="1 resources">Rootless<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ros2" title="1 resources">Ros2<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rpa" title="1 resources">Rpa<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rtx" title="2 resources">Rtx<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ruby-content" title="20 resources">Ruby<span class="v2-heat-n">20</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#runtime" title="1 resources">Runtime<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#runtime-protection" title="1 resources">Runtime-Protection<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#ruby-content" title="20 resources">Ruby<span class="v2-heat-n">20</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#rust" title="5 resources">Rust<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#rust-content" title="38 resources">Rust<span class="v2-heat-n">38</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#s3" title="1 resources">S3<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#safety" title="1 resources">Safety<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sagemaker" title="1 resources">Sagemaker<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sandbox" title="1 resources">Sandbox<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sandboxing" title="1 resources">Sandboxing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sbom" title="1 resources">Sbom<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scaffolding" title="1 resources">Scaffolding<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#scala-content" title="4 resources">Scala<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scaling" title="1 resources">Scaling<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#scala-content" title="4 resources">Scala<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scientific-ai" title="1 resources">Scientific-Ai<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scientific-computing" title="1 resources">Scientific-Computing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#search" title="2 resources">Search<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="27 resources">Security<span class="v2-heat-n">27</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#security-incident" title="1 resources">Security-Incident<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#security-scanning" title="1 resources">Security-Scanning<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sed-content" title="1 resources">Sed<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#semantic-layer" title="1 resources">Semantic-Layer<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sentence-transformers" title="1 resources">Sentence-Transformers<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sentinel-content" title="1 resources">Sentinel<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="35 resources">Security<span class="v2-heat-n">35</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="8 resources">Serverless<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sglang" title="1 resources">Sglang<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#shell-content" title="182 resources">Shell<span class="v2-heat-n">182</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#shell-ansible-content" title="1 resources">Shell/Ansible<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#shell-dockerfile-content" title="2 resources">Shell/Dockerfile<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#shell-yaml-content" title="1 resources">Shell/Yaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sig-storage" title="1 resources">Sig-Storage<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#slurm" title="2 resources">Slurm<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#smarty-content" title="2 resources">Smarty<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#software-engineering" title="1 resources">Software-Engineering<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#software-lifecycle" title="1 resources">Software-Lifecycle<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sovereign-ai" title="2 resources">Sovereign-Ai<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="213 resources">Spanish<span class="v2-heat-n">213</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#specialization" title="1 resources">Specialization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#speculative-decoding" title="2 resources">Speculative-Decoding<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#speech-recognition" title="1 resources">Speech-Recognition<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#speech-synthesis" title="1 resources">Speech-Synthesis<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#sql-content" title="42 resources">Sql<span class="v2-heat-n">42</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sql-typescript-content" title="1 resources">Sql/Typescript<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sql-yaml-content" title="1 resources">Sql/Yaml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#sqlite" title="1 resources">Sqlite<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ssm" title="1 resources">Ssm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#stable-diffusion" title="1 resources">Stable-Diffusion<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#stateful" title="1 resources">Stateful<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#statefulsets" title="1 resources">Statefulsets<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#static-analysis" title="1 resources">Static-Analysis<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#static-typing" title="1 resources">Static-Typing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#statistical-modeling" title="1 resources">Statistical-Modeling<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#statistics" title="1 resources">Statistics<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#strategy" title="1 resources">Strategy<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#streaming" title="2 resources">Streaming<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#structured-outputs" title="1 resources">Structured-Outputs<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#swe-serve" title="1 resources">Swe-Serve<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#swg" title="1 resources">Swg<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#swift" title="1 resources">Swift<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#synthetic-data" title="2 resources">Synthetic-Data<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#system-one" title="1 resources">System-One<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tco-optimization" title="1 resources">Tco-Optimization<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#telemetry" title="1 resources">Telemetry<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#terraform" title="40 resources">Terraform<span class="v2-heat-n">40</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#terraform-content" title="8 resources">Terraform<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#testing" title="1 resources">Testing<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#threat-hunting" title="2 resources">Threat-Hunting<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#time-series" title="2 resources">Time-Series<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tls" title="2 resources">Tls<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tokenization" title="2 resources">Tokenization<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#torchneuron" title="1 resources">Torchneuron<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tpu" title="1 resources">Tpu<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#transformer-engine" title="1 resources">Transformer-Engine<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tree-sitter" title="1 resources">Tree-Sitter<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#triton" title="2 resources">Triton<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#trl" title="1 resources">Trl<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#troubleshooting" title="1 resources">Troubleshooting<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#typescript" title="1 resources">Typescript<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#typescript-go-content" title="1 resources">Typescript / Go<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#typescript-rust-content" title="1 resources">Typescript / Rust<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#typescript-content" title="190 resources">Typescript<span class="v2-heat-n">190</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#typescript-elixir-content" title="1 resources">Typescript/Elixir<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#typescript-rego-content" title="1 resources">Typescript/Rego<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ui-automation" title="1 resources">Ui-Automation<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#upgrade" title="1 resources">Upgrade<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vercel" title="1 resources">Vercel<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#verification" title="1 resources">Verification<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#video-analytics" title="1 resources">Video-Analytics<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vim-script-content" title="1 resources">Vim Script<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#viml-content" title="1 resources">Viml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vision" title="1 resources">Vision<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vit" title="1 resources">Vit<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vite" title="1 resources">Vite<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vla" title="1 resources">Vla<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vllm" title="2 resources">Vllm<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#vlm" title="3 resources">Vlm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#voice-agents" title="1 resources">Voice-Agents<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#voice-ai" title="4 resources">Voice-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#volcano" title="1 resources">Volcano<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vulnerability" title="2 resources">Vulnerability<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#vulnerability-management" title="3 resources">Vulnerability-Management<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#vulnerability-research" title="1 resources">Vulnerability-Research<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#waf" title="4 resources">Waf<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#wasm" title="1 resources">WASM<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#watermarking" title="1 resources">Watermarking<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#web-functions" title="1 resources">Web-Functions<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#web-ml" title="1 resources">Web-Ml<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#webassembly-content" title="1 resources">Webassembly<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#webgpu" title="1 resources">Webgpu<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#well-architected" title="1 resources">Well-Architected<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#windows-on-arm" title="1 resources">Windows-On-Arm<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#workflow-automation" title="4 resources">Workflow-Automation<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#workflow-orchestration" title="2 resources">Workflow-Orchestration<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#workloads" title="2 resources">Workloads<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#world-models" title="1 resources">World-Models<span class="v2-heat-n">1</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#vlm" title="3 resources">Vlm<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#voice-ai" title="4 resources">Voice-Ai<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#vulnerability-management" title="3 resources">Vulnerability-Management<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#waf" title="4 resources">Waf<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#workflow-automation" title="4 resources">Workflow-Automation<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#xml-content" title="5 resources">Xml<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml" title="2 resources">Yaml<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-c-sharp-content" title="1 resources">Yaml / C#<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-go-content" title="1 resources">Yaml / Go<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-rego-content" title="1 resources">Yaml / Rego<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-shell-content" title="1 resources">Yaml / Shell<span class="v2-heat-n">1</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#yaml-content" title="409 resources">Yaml<span class="v2-heat-n">409</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-bash-content" title="2 resources">Yaml/Bash<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-go-content-2" title="2 resources">Yaml/Go<span class="v2-heat-n">2</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-go-content" title="2 resources">Yaml/Go<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-hcl-content" title="2 resources">Yaml/Hcl<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-helm-content" title="2 resources">Yaml/Helm<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-jinja2-content" title="1 resources">Yaml/Jinja2<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-markdown-content" title="1 resources">Yaml/Markdown<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-python-content" title="1 resources">Yaml/Python<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-shell-content-2" title="1 resources">Yaml/Shell<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-terraform-content" title="1 resources">Yaml/Terraform<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-vagrantfile-content" title="1 resources">Yaml/Vagrantfile<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#yml-content" title="4 resources">Yml<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#zero-day" title="1 resources">Zero-Day<span class="v2-heat-n">1</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#zero-trust" title="3 resources">Zero-Trust<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#yml-content" title="4 resources">Yml<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#zero-trust" title="3 resources">Zero-Trust<span class="v2-heat-n">3</span></a>
 </div>
 
 ---
 
-**Reference:** [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 57 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

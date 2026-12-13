@@ -1,0 +1,722 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-releases",
+  "title": "Kubernetes Releases",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-releases/",
+  "resource_count": 71,
+  "fresh_2025_2026_count": 14,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[KUBERNETES]",
+    "[GPU]",
+    "[ARCHITECTURE]"
+  ],
+  "resources": [
+    {
+      "title": "blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application?",
+      "url": "https://blog.runx.dev/will-that-kubernetes-v1-22-upgrade-break-my-application-cc339dc2e2c7?gi=b309b20fd1f7",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application? covering Kubernetes Operators and Controllers in Kubernetes Releases (blog.runx.dev)."
+    },
+    {
+      "title": "Announcing etcd v3.7.0",
+      "url": "https://kubernetes.io/blog/2026/07/08/announcing-etcd-3.7",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-STORE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[ETCD]",
+        "[RELEASE]"
+      ],
+      "summary": "The release of etcd v3.7.0 marks a significant milestone for the foundational key-value store underpinning Kubernetes cluster state. Grounded analysis of the release details indicates advancements in performance and operational stability for high-scale environments. From a curator's perspective, staying current with etcd versions is critical to maintain consensus reliability and leverage upstream security enhancements within modern platform engineering architectures."
+    },
+    {
+      "title": "Kubernetes v1.36: Mixed Version Proxy Graduates to Beta",
+      "url": "https://kubernetes.io/blog/2026/05/15/kubernetes-1-36-feature-mixed-version-proxy-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Architectural breakdown of the Mixed Version Proxy (KEP-4020) graduating to Beta and becoming enabled by default in Kubernetes 1.36. The mechanism prevents false 404 errors during mixed-version control plane rolling upgrades by proxying unrecognized resource requests to a newer peer API server. Enforces peer-aggregated discovery data flows, allowing operators to build and upgrade highly available control planes with zero client disruption."
+    },
+    {
+      "title": "Kubernetes v1.36: New Metric for Route Sync in the Cloud Controller Manager",
+      "url": "https://kubernetes.io/blog/2026/05/15/ccm-new-metric-route-sync-total",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analysis of the new alpha metric 'route_controller_route_sync_total' introduced in the Kubernetes v1.36 Cloud Controller Manager (CCM). Designed to facilitate A/B validation of the 'CloudControllerManagerWatchBasedRoutesReconciliation' feature gate, transitioning cloud routing loops from fixed polling intervals to reactive, watch-based reconciliation. Drastically reduces redundant control plane queries to underlying hyperscaler APIs, preventing rate-limiting blocks in large-scale cluster architectures."
+    },
+    {
+      "title": "Kubernetes v1.37 Sneak Peek",
+      "url": "https://kubernetes.io/blog/2026/07/31/kubernetes-v1-37-sneak-peek",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ARCHITECTURE]",
+        "[DE FACTO STANDARD]",
+        "[DEPRECATIONS]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[RELEASE]"
+      ],
+      "summary": "The Kubernetes v1.37 release sneak peek outlines critical API transitions, deprecations, and core architectural shifts necessary for maintaining Day-2 cluster health. From a Curator Insight perspective, early visibility into removed features allows SREs to proactively refactor Helm charts and Operators before control plane upgrades. Live grounding confirms that this release cycle heavily matures Dynamic Resource Allocation (DRA) for GPU-intensive AI workloads and solidifies Gateway API implementations, acting as a mandatory preparation guide for platform engineering teams."
+    },
+    {
+      "title": "Kubernetes v1.37: Advancing Workload-Aware Scheduling",
+      "url": "https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[DRA]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[LEGACY]",
+        "[LLM]",
+        "[MLOPS]",
+        "[SCHEDULING]"
+      ],
+      "summary": "The release of Kubernetes v1.37 marks a definitive architectural shift from pod-centric placement to holistic workload-aware scheduling, specifically targeting the complexities of distributed AI/ML training and batch processing. Live web grounding confirms that foundational primitives—such as Dynamic Resource Allocation (DRA) Extended Resources, `PodGroup`, and the new `CompositePodGroup` API—have matured, enabling hierarchical gang scheduling and native GPU topology constraints directly within the upstream scheduler. While this native integration reduces the need for external batch schedulers like Volcano, it introduces a transition cost, requiring platform teams to adopt new workload APIs and update legacy deployment patterns. Ultimately, by natively combining HPA scale-to-zero capabilities with advanced DRA device taints, v1.37 establishes a highly efficient, enterprise-stable control plane for modern agentic and LLM inference workloads."
+    },
+    {
+      "title": "Kubernetes v1.37: DRA Updates",
+      "url": "https://kubernetes.io/blog/2026/09/03/kubernetes-v1-37-dra-updates",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRA]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[LEGACY]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Kubernetes v1.37 fundamentally modernizes heterogeneous resource management, elevating Dynamic Resource Allocation (DRA) to a production-grade standard for enterprise AI platforms. Live Grounding: Official release telemetry confirms that DRA's extended resource support allows operators to transition GPU workloads incrementally without modifying existing Pod manifests. * **Architectural Role:** Replaces brittle legacy device plugins with a declarative, API-driven scheduling model engineered specifically for allocating scarce TPUs and accelerators across agentic LLM workloads. * **Production Trade-offs:** While DRA drastically improves hardware utilization, platform SREs must rigorously enforce `ResourceQuota` boundaries, as cross-namespace hardware contention resolves on a strict first-come, first-served basis without native capacity borrowing."
+    },
+    {
+      "title": "Kubernetes v1.37: etcd RangeStream Cuts Memory Use on Large List Reads",
+      "url": "https://kubernetes.io/blog/2026/09/01/kubernetes-v1-37-etcd-range-stream",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[ETCD]",
+        "[KUBERNETES]",
+        "[PERFORMANCE]",
+        "[SRE]"
+      ],
+      "summary": "The RangeStream feature in etcd transitions to beta in Kubernetes v1.37, addressing the historical architectural bottleneck of memory exhaustion during massive, unpaginated `LIST` operations. By implementing native server-side streaming for range requests, it drastically reduces the peak memory footprint across both the API server and underlying etcd storage nodes. While requiring updated client-side configurations to maximize throughput, this optimization is foundational for scaling volatile 2026 AI scheduling workloads and establishes a highly resilient baseline for control plane Day-2 High Availability."
+    },
+    {
+      "title": "Kubernetes v1.37: Garhwal",
+      "url": "https://kubernetes.io/blog/2026/08/26/kubernetes-v1-37-release",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ARCHITECTURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[RELEASE]",
+        "[UPGRADE]"
+      ],
+      "summary": "Official announcement for Kubernetes v1.37, codenamed Garhwal. This release introduces significant API stabilizations and security primitives, emphasizing control plane resilience and enhanced operator capabilities. Serves as the definitive reference for cluster administrators planning enterprise upgrade cycles."
+    },
+    {
+      "title": "Kubernetes v1.37: Introducing Node Lifecycle Conditions",
+      "url": "https://kubernetes.io/blog/2026/09/09/kubernetes-v1-37-node-lifecycle-conditions",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ARCHITECTURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[LEGACY]",
+        "[NODE-MANAGEMENT]",
+        "[SRE]"
+      ],
+      "summary": "Kubernetes v1.37 introduces Node Lifecycle Conditions, providing a standardized, highly granular state machine for node health that consolidates legacy Readiness, Taint, and Pod state mechanisms. From an architectural curation perspective, this shift empowers SRE teams to construct more deterministic auto-remediation and workload eviction pipelines during Day-2 operations. Grounding this feature in the current cloud-native ecosystem, it natively enhances Dynamic Resource Allocation (DRA) awareness, serving as a critical infrastructure primitive for maintaining high availability in GPU-heavy and agentic AI clusters."
+    },
+    {
+      "title": "Kubernetes v1.37: Memory QoS Graduates to Beta",
+      "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CGROUPV2]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[KUBERNETES]",
+        "[LEGACY]",
+        "[LLM]",
+        "[QOS]",
+        "[SRE]"
+      ],
+      "summary": "Memory QoS has reached Beta in Kubernetes v1.37, fundamentally shifting node-level resource management by natively leveraging Linux cgroup v2 to enforce sophisticated memory throttling instead of relying on abrupt OOM kills. This architectural evolution allows Site Reliability Engineers to maximize node utilization for spiky workloads, such as LLM inference and data processing pipelines, without jeopardizing the stability of co-located agents or system daemons. While enabled by default, production clusters must ensure underlying node OS compatibility with cgroup v2, transitioning legacy memory limit strategies toward dynamic, intent-based Quality of Service parameters."
+    },
+    {
+      "title": "Kubernetes v1.38 Sneak Peek",
+      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Kubernetes v1.38 Release Team preview detailing breaking removals, CRI cgroup driver discovery, mandatory WebSockets, and key KEP graduations."
+    },
+    {
+      "title": "KubeVirt v1.10.0 Release Changelog",
+      "url": "https://kubevirt.io//2026/changelog-v1.10.0.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Official release notes for KubeVirt v1.10.0 featuring Beta promotion of IncrementalBackup, UtilityVolumes, and NetworkDevicesWithDRA, external VM snapshots, and rolling-upgrade fixes."
+    },
+    {
+      "title": "oreonit.com: Kubernetes Version Support Calendar for EKS, GKE and AKS",
+      "url": "https://www.oreonit.com/kubernetes-version-support-calendar-eks-gke-aks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "End-of-standard-support and end-of-extended-support dates for each Kubernetes version on the three managed services."
+    },
+    {
+      "title": "Kubernetes v1.16 API deprecation testing",
+      "url": "https://gist.github.com/jimangel/0014770713cdca8b363816930ef2520f",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight features a test script for identifying deprecated Kubernetes v1.16 APIs. Live engineering truth in 2026 finds this script outdated, though historically valuable for understanding the mechanics of migrating extensions/v1beta1 API resources."
+    },
+    {
+      "title": "analyticsindiamag.com: Kubernetes v1.21 Released: Major Updates & Latest Features",
+      "url": "https://analyticsindiamag.com/ai-trends/kubernetes-v1-21-released-major-updates-latest-features",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for analyticsindiamag.com: Kubernetes v1.21 Released: Major Updates & Latest Features covering Kubernetes Operators and Controllers in Kubernetes Releases (analyticsindiamag.com)."
+    },
+    {
+      "title": "inder-devops.medium.com: It’s Time to Migrate your Container Runtime, Kubernetes 1.24 is coming",
+      "url": "https://inders-ai.medium.com/its-time-to-migrate-your-container-runtime-kubernetes-1-24-is-coming-f0c0b6b9bb90",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for inder-devops.medium.com: It’s Time to Migrate your Container Runtime, Kubernetes 1.24 is coming covering Kubernetes Operators and Controllers in Kubernetes Releases (inders-ai.medium.com)."
+    },
+    {
+      "title": "itnext.io: Unleashing the Power of Kubernetes 1.26: Exploring the New ValidatingAdmissionPolicy Feature with CEL",
+      "url": "https://itnext.io/unleashing-the-power-of-kubernetes-1-26-56979ee667fd?gi=c614fbfd16ca",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Unleashing the Power of Kubernetes 1.26: Exploring the New ValidatingAdmissionPolicy Feature with CEL covering Kubernetes Operators and Controllers in Kubernetes Releases (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Kubernetes Planternetes v1.28: Non-Graceful Node Shutdown Feature",
+      "url": "https://levelup.gitconnected.com/kubernetes-planternetes-v1-28-non-graceful-node-shutdown-feature-8608d5073519?gi=86add002e04e",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Kubernetes Planternetes v1.28: Non-Graceful Node Shutdown Feature covering Kubernetes Operators and Controllers in Kubernetes Releases (levelup.gitconnected.com)."
+    },
+    {
+      "title": "relnotes.k8s.io: Kubernetes Release Notes",
+      "url": "https://relnotes.k8s.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight highlights the official Kubernetes Release Notes portal. Live grounding in 2026 demonstrates this tool's constant utility for DevOps engineers running automated deprecation pipelines and tracking version-to-version API mutations."
+    },
+    {
+      "title": "armosec.io: Kubernetes 1.27 Release: Enhancements and Security Updates",
+      "url": "https://www.armosec.io/blog/kubernetes-1-27-release",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth security analysis detailing the security updates and modifications introduced in Kubernetes 1.27. It discusses shifts in default container security profiles, RBAC configurations, and validation tools, providing actionable guidelines for compliance and cluster hardening."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.27: In-place Resource Resize for Kubernetes Pods (alpha)",
+      "url": "https://kubernetes.io/blog/2023/05/12/in-place-pod-resize-alpha",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Reviews the highly anticipated alpha feature in Kubernetes 1.27: In-place Resource Resize for Pods. This allows engineers to dynamically scale CPU and memory resources allocated to running containers without requiring a pod restart. This capability drastically improves availability and operational costs for scaling-heavy stateful applications and microservices."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes v1.27: Chill Vibes",
+      "url": "https://kubernetes.io/blog/2023/04/11/kubernetes-v1-27-release",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official documentation for the Kubernetes 1.27 release ('Chill Vibes'). Featuring 40 enhancement proposals, this release emphasizes security posture hardening, scheduling optimizations, and resource isolation. Prominent updates include the graduation of SeccompDefault to GA and the introduction of in-place container resource resizing."
+    },
+    {
+      "title": "Private Access to the AWS Management Console is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2023/05/aws-management-console-private-access",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the general availability of Private Access to the AWS Management Console. This feature allows enterprise customers to limit console access to connections originating from specific network endpoints or VPCs, drastically reducing potential attack surfaces and ensuring secure administration paths."
+    },
+    {
+      "title": "sysdig.com: Kubernetes 1.27 – What’s new?",
+      "url": "https://www.sysdig.com/blog/kubernetes-1-27-whats-new",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical overview of Kubernetes 1.27's flagship updates. Features evaluated include the stabilization of SeccompDefault, container image signature verification workflows, and advancements in dynamic resource allocation. This serves as a vital blueprint for enterprise platform teams coordinating upcoming cluster upgrades."
+    },
+    {
+      "title": "thenewstack.io: Kubernetes 1.27 Arrives",
+      "url": "https://thenewstack.io/kubernetes-1-27-arrives",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Industry reporting on the release of Kubernetes 1.27, detailing the major developer and operator benefits. It focuses on how security stabilization, API cleanup, and enhanced cluster control interfaces enable enterprise systems to scale more safely and cost-effectively."
+    },
+    {
+      "title": "thenewstack.io: Kubernetes 1.28 Accommodates the Service Mesh, Sudden Outages",
+      "url": "https://thenewstack.io/kubernetes-1-28-accommodates-the-service-mesh-sudden-outages",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An industry report covering Kubernetes 1.28's key updates, notably native support for sidecar container lifecycles to aid service mesh deployments, and automated recovery controls for sudden node failures. These updates greatly reduce the coordination code needed for robust, multi-tenant microservices clusters."
+    },
+    {
+      "title": "armosec.io: Kubernetes Version 1.26: Everything You Should Know",
+      "url": "https://www.armosec.io/blog/kubernetes-1-26-everything-you-should-know",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A security-focused architectural assessment of Kubernetes 1.26. The paper highlights the deprecation of non-CSI storage plugins, the expansion of dynamic security standards, and the introduction of CEL validations in admission controllers. This analysis provides key insights for security engineers seeking to implement finer control policies directly within API servers."
+    },
+    {
+      "title": "aws.amazon.com: Amazon EKS now supports Kubernetes 1.22",
+      "url": "https://aws.amazon.com/blogs/containers/amazon-eks-now-supports-kubernetes-1-22",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight covers EKS supporting Kubernetes 1.22. Live grounding in 2026 treats this as historical information; modern EKS runs vastly newer versions, but this article highlights EKS migration paths and deprecation management."
+    },
+    {
+      "title": "datree.io: EKS 1.22 Upgrade Tutorial",
+      "url": "https://www.datree.io/resources/eks-1-22-upgrade-tutorial",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "An operations-oriented technical walkthrough focusing on upgrading Amazon EKS clusters to version 1.22. It documents the impact of deprecated v1beta1 API removals, specifically detailing transitions for Ingress and CustomResourceDefinition objects. SREs can leverage this guide to configure validation scripts and preventative gatekeeping within CI/CD pipelines prior to AWS control-plane updates."
+    },
+    {
+      "title": "infoq.com: Kubernetes Proceeding with Deprecation of Dockershim in Upcoming 1.24 Release",
+      "url": "https://www.infoq.com/news/2022/01/kubernetes-dockershim-removal",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight outlines InfoQ's coverage of Dockershim's imminent demise in 1.24. Live grounding in 2026 records this as the definitive end of direct Docker Engine support within the kubelet codebase."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.26: Job Tracking, to Support Massively Parallel Batch Workloads, Is Generally Available",
+      "url": "https://kubernetes.io/blog/2022/12/29/scalable-job-tracking-ga",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the GA milestone of Scalable Job Tracking in Kubernetes 1.26. By offloading job tracking from querying all remaining pods to an optimized finalizer architecture, the API server can efficiently orchestrate massively parallel processing workloads. This enhancement dramatically lowers memory consumption and API server load in large-scale machine learning and batch-processing frameworks."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.26: Non-Graceful Node Shutdown Moves to Beta",
+      "url": "https://kubernetes.io/blog/2022/12/16/kubernetes-1-26-non-graceful-node-shutdown-beta",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces the promotion of Non-Graceful Node Shutdown capabilities to Beta in Kubernetes 1.26. This feature enables stateful workloads (such as databases on StatefulSets) to recover gracefully on active nodes when a cluster host crashes abruptly without a proper shutdown path. This addresses a common issue where volume attachments remained locked to failed instances indefinitely."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.26: Pod Scheduling Readiness",
+      "url": "https://kubernetes.io/blog/2022/12/26/pod-scheduling-readiness-alpha",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the newly introduced Pod Scheduling Readiness feature in Kubernetes 1.26. This allows external controllers to declare scheduling gates on a pod, signaling the scheduler to ignore the resource until specific dependencies are resolved (e.g., custom network setups or resource pre-allocation). This significantly reduces scheduler queue overhead in dynamic, automated environments."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.26: Support for Passing Pod fsGroup to CSI Drivers At Mount Time",
+      "url": "https://kubernetes.io/blog/2022/12/23/kubernetes-12-06-fsgroup-on-mount",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the Kubernetes 1.26 enhancement enabling Pod fsGroup parameters to be passed directly to CSI drivers during volume mounting operations. By delegating directory permissions and ownership shifts to the underlying storage provider rather than executing local chown recursions, this update dramatically speeds up pod boot times on massive datasets. This optimization represents a major advancement in storage management efficiency."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes Removals and Major Changes In 1.25",
+      "url": "https://kubernetes.io/blog/2022/08/04/upcoming-changes-in-kubernetes-1-25",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight highlights the upcoming removals in 1.25. Live grounding in 2026 registers 1.25 as the ultimate removal point for PodSecurityPolicy (PSP), finalizing the modern security validation ecosystem."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes v1.25: Combiner",
+      "url": "https://kubernetes.io/blog/2022/08/23/kubernetes-v1-25-release",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Kubernetes v1.25, dubbed 'Combiner', represents a major milestone in core stability and API maturation. The release is architecturally significant for the formal removal of PodSecurityPolicy (PSP) in favor of Pod Security Admission (PSA) and the promotion of several storage features to General Availability. Operators must adapt to these security and storage modifications to ensure workload compatibility."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes v1.26: Advancements in Kubernetes Traffic Engineering",
+      "url": "https://kubernetes.io/blog/2022/12/30/advancements-in-kubernetes-traffic-engineering",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights advancements in Kubernetes Traffic Engineering during the 1.26 release lifecycle, focusing on Service Internal Traffic Policy and Topology Aware Routing. These adjustments allow clusters to minimize latency and cross-AZ data transfer fees by dynamically routing traffic closer to the requesting endpoint. Excellent resource for networking engineers designing large-scale cloud topologies."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes v1.26: CPUManager goes GA",
+      "url": "https://kubernetes.io/blog/2022/12/27/cpumanager-ga",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Celebrates the General Availability (GA) of the CPUManager in Kubernetes 1.26. This sub-system allows high-performance workloads to pin CPU cores, offering deterministic scheduling profiles by enforcing NUMA node alignment. Architects can exploit these improvements to drastically reduce latency in database pipelines, streaming engines, and high-frequency trading workloads."
+    },
+    {
+      "title": "kubernetes.io: PodSecurityPolicy: The Historical Context 🌟",
+      "url": "https://kubernetes.io/blog/2022/08/23/podsecuritypolicy-the-historical-context",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed post-mortem on PodSecurityPolicy (PSP) providing the architectural context behind its deprecation and eventual removal in v1.25. The publication details structural flaws in PSP's design, including complex API authorization models and the lack of a dry-run capability. This serves as critical foundational reading for security architects migrating clusters to modern Pod Security Standards (PSS) or third-party engines."
+    },
+    {
+      "title": "kubernetes.io: registry.k8s.io: faster, cheaper and Generally Available (GA)",
+      "url": "https://kubernetes.io/blog/2022/11/28/registry-k8s-io-faster-cheaper-ga",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Announces the transition of the primary Kubernetes container registry from 'k8s.gcr.io' to the community-owned, CDN-backed 'registry.k8s.io'. This infrastructural pivot reduces data egress costs and latency by intelligently routing traffic to regional cloud storage providers near the client nodes. Engineers must audit existing configuration files and pipelines to refer to the new endpoint to avoid build failures."
+    },
+    {
+      "title": "kubernetes.io: Updated: Dockershim Removal FAQ",
+      "url": "https://kubernetes.io/blog/2022/02/17/dockershim-faq",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight provides the updated Dockershim FAQ. In 2026, it serves as an excellent reference troubleshooting tool for understanding CRI-dockerd shims and standard CRI integrations."
+    },
+    {
+      "title": "macchaffee.com: The Fumbled Deprecation of PodSecurityPolicies",
+      "url": "https://www.macchaffee.com/blog/2022/psp-deprecation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "This architectural critique analyzes the friction caused by the rapid deprecation of PodSecurityPolicies (PSP). The author highlights gaps in transition paths and the operational challenges encountered by platform engineering teams moving legacy workloads to alternative admission controllers like Gatekeeper or Kyverno. It serves as an informative case study on upstream platform stewardship and API migration management."
+    },
+    {
+      "title": "sysdig.com: Kubernetes 1.24 – What’s new?",
+      "url": "https://www.sysdig.com/blog/kubernetes-1-24-whats-new",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight presents Sysdig's review of 1.24. Live analysis in 2026 reminds us that 1.24 removed Dockershim, introduced Beta volume expansion, and made gRPC probes standard."
+    },
+    {
+      "title": "sysdig.com: Kubernetes 1.25 – What’s new?",
+      "url": "https://www.sysdig.com/blog/kubernetes-1-25-whats-new",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Curator Insight reviews what is new in 1.25. In 2026, this is remembered for bringing Pod Security Admission to GA, KMS v2 alpha, and cgroups v2 enhancements."
+    },
+    {
+      "title": "sysdig.com: Kubernetes 1.26 – What’s new?",
+      "url": "https://www.sysdig.com/blog/kubernetes-1-26-whats-new",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed technical review of the architectural enhancements shipped in Kubernetes 1.26. Key features highlighted include Common Expression Language (CEL) validation in CustomResourceDefinitions (CRDs), improvements to Pod Scheduling Readiness, and container registry migrations. This summary acts as an essential checklist for systems engineering teams coordinating scheduled cluster upgrades."
+    },
+    {
+      "title": "acloudguru.com: What’s new with Kubernetes 1.22?",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/whats-new-with-kubernetes-1-22",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight points to Pluralsight's educational summary of 1.22. In 2026, it serves as a baseline tutorial explaining the transition to cgroups v2, which has since become standard in all production distros."
+    },
+    {
+      "title": "blog.aquasec.com: Kubernetes Version 1.23: What's New for Security?",
+      "url": "https://blog.aquasec.com/kubernetes-version-1.23-security-features",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight duplicates security focuses in 1.23. In 2026, it remains useful for security compliance audits when checking clusters against legacy security postures."
+    },
+    {
+      "title": "devclass.com: Kubernetes 1.21 unloads pod security, adds dual IPv4/IPv6 networking, and shuts down gracefully",
+      "url": "https://www.devclass.com/containers/2021/04/09/kubernetes-121-unloads-pod-security-adds-dual-ipv4/ipv6-networking-and-shuts-down-gracefully/1623619",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight discusses Kubernetes 1.21 dropping PodSecurityPolicy, adding dual IPv4/IPv6 networking, and implementing graceful shutdowns. In 2026, dual-stack networking is highly standard, having originated from these architectural changes."
+    },
+    {
+      "title": "devopscube.com: Kubernetes v1.21 Released: Here is What you should know",
+      "url": "https://devopscube.com/kubernetes-v1-21-released",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight offers an overview of Kubernetes 1.21. In 2026, we track this release as a major evolution that brought CronJobs to GA and introduced PodDisruptionBudget stability."
+    }
+  ]
+}

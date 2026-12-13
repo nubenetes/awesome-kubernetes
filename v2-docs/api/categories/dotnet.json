@@ -1,0 +1,362 @@
+{
+  "okf_version": "0.3",
+  "slug": "dotnet",
+  "title": ".NET",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/dotnet/",
+  "resource_count": 26,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "wikipedia.org: .NET",
+      "url": "https://en.wikipedia.org/wiki/.NET",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-level reference outlining the modern cross-platform, open-source .NET framework. Explores how its high-performance runtime (CLR), optimized garbage collection, and fast JIT compiler make it suitable for modern container deployments."
+    },
+    {
+      "title": "docs.microsoft.com: .NET Microservices: Architecture for Containerized .NET Applications",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The definitive architectural design guide for planning and building containerized .NET microservices. Focuses on Domain-Driven Design (DDD) principles, CQRS patterns, Outbox event delivery, and deployment best practices inside Docker environments."
+    },
+    {
+      "title": "devblogs.microsoft.com: Announcing Rate Limiting for .NET",
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-rate-limiting-for-dotnet",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces native, built-in rate-limiting middleware for ASP.NET Core. Explores implementing Token Bucket, Fixed Window, and Concurrency algorithms directly within modern APIs to safeguard microservices from traffic overloads."
+    },
+    {
+      "title": "App-vNext/Polly",
+      "url": "https://github.com/App-vNext/Polly",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14256,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier resilient fault-handling library for the .NET ecosystem. Enables developers to configure sophisticated reliability policies including Retry, Circuit Breaker, Timeout, Bulkhead Isolation, and Fallback, acting as the bedrock for stable microservices."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Full-stack .NET 6 Apps with Blazor WebAssembly and Azure Static Web Apps",
+      "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/full-stack-net-6-apps-with-blazor-webassembly-and-azure-static-web-apps/2933428",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Outlines deploying full-stack Blazor WebAssembly client applications with Azure Static Web Apps. Details integrated serverless API hosting using Azure Functions, explaining how this architecture reduces hosting costs compared to traditional VM models."
+    },
+    {
+      "title": "blog.jetbrains.com: Getting Started with ASP.NET Core and gRPC",
+      "url": "https://blog.jetbrains.com/dotnet/2021/07/19/getting-started-with-asp-net-core-and-grpc",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Presents a technical guide on configuring high-performance gRPC services using ASP.NET Core. Details protobuf schema creation, client generation, and HTTP/2 connection pooling to achieve ultra-low latency between microservices."
+    },
+    {
+      "title": "developers.redhat.com: .NET 6 now available for RHEL and OpenShift",
+      "url": "https://developers.redhat.com/articles/2021/11/15/net-60-now-available-rhel-and-openshift",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Announces native Red Hat Enterprise Linux (RHEL) and OpenShift support for .NET 6. Focuses on pre-configured, secure container base images and integration setups that simplify enterprise deployments."
+    },
+    {
+      "title": "developers.redhat.com: Three ways to containerize .NET applications on Red Hat OpenShift",
+      "url": "https://developers.redhat.com/blog/2021/03/16/three-ways-to-containerize-net-applications-on-red-hat-openshift",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details three distinct strategies to containerize and run .NET applications on Red Hat OpenShift. Evaluates the benefits of Dockerfile builds, Source-to-Image (S2I) pipelines, and deployment templates for enterprise scalability."
+    },
+    {
+      "title": "telerik.com: Your First Microservice in .NET 6",
+      "url": "https://www.telerik.com/blogs/your-first-microservice-dotnet-6",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A hands-on guide to building a microservice using ASP.NET Core 6 Minimal APIs. Demonstrates how to write lightweight, highly optimized web APIs with minimal boilerplate code, perfect for deployment within containerized clusters."
+    },
+    {
+      "title": "Your .NET parallel loop can become serial in a one-CPU container",
+      "url": "https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural analysis and benchmark demonstrating how Environment.ProcessorCount caps Parallel.ForEachAsync concurrency to 1 in single-CPU containers, plus concurrency budgeting strategies using Little's law."
+    },
+    {
+      "title": "stackify.com: Who will Dominate in the future: .Net or Java?",
+      "url": "https://stackify.com/who-will-dominate-in-the-future-net-or-java",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Compares performance metrics, runtime speeds, and support costs of .NET against Oracle Java. Analyzes how container optimizations, start-up times, and ecosystem tooling affect cloud resource efficiency."
+    },
+    {
+      "title": "NuGet/docs.microsoft.com-nuget: nuspec",
+      "url": "https://github.com/NuGet/docs.microsoft.com-nuget/blob/main/docs/reference/nuspec.md",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 160,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This reference specification details the .nuspec XML manifest schema governing NuGet packages. It provides structured guidance on targeting framework frameworks, orchestrating assembly dependencies, defining metadata, and managing compilation assemblies, acting as the foundational automation configuration schema for .NET artifact pipelines."
+    },
+    {
+      "title": "khalidabuhakmeh.com: A .NET 5.0 Guide: From Idea To NuGet Package",
+      "url": "https://khalidabuhakmeh.com/posts/a-dotnet-five-guide-from-idea-to-nuget-package",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for khalidabuhakmeh.com: A .NET 5.0 Guide: From Idea To NuGet Package covering NuGet Packages and nuspec file in Dotnet (khalidabuhakmeh.com)."
+    },
+    {
+      "title": "Lamar",
+      "url": "https://jasperfx.github.io/lamar",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced, high-performance IoC container and assembly scanning engine compatible with Microsoft's DI standards. Leverages Roslyn-powered dynamic code compilation to optimize dependency resolution pathways in microservices."
+    },
+    {
+      "title": "Oakton",
+      "url": "https://jasperfx.github.io/oakton",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An robust CLI command parser and diagnostic middleware for .NET console applications. Enables advanced command-line tool structuring, service health assessments, and native execution hook extensions within standard ASP.NET Core hosts."
+    },
+    {
+      "title": "dotnet.microsoft.com: What is Xamarin?",
+      "url": "https://dotnet.microsoft.com/en-us/apps/xamarin",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory resource detailing Xamarin's architecture, demonstrating how C# code gets compiled to native binaries using Mono or .NET execution runtimes. It highlights the historically unified codebase approach for mobile UI design. This documentation is primarily of historical interest as the ecosystem transitions entirely to modern .NET MAUI runtimes."
+    },
+    {
+      "title": "Extend your coding agent with .NET Skills",
+      "url": "https://devblogs.microsoft.com/dotnet/extend-your-coding-agent-with-dotnet-skills",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "Examines methods for extending autonomous AI coding agents with direct .NET skill injection. Uses Semantic Kernel to build tools enabling LLMs to execute C# compilations, format files, and interact natively with code bases."
+    },
+    {
+      "title": "Paradigm framework",
+      "url": "https://www.paradigm.net.co",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source development platform designed to facilitate rapid, highly structured .NET microservice engineering. Standardizes dependency configurations, modular architectures, data mapping protocols, and enterprise repository patterns."
+    },
+    {
+      "title": "devblogs.microsoft.com: Introducing Compatible Packages on NuGet.org",
+      "url": "https://devblogs.microsoft.com/dotnet/introducing-compatible-frameworks-on-nuget-org",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Details framework compatibility structures implemented by NuGet.org, facilitating cross-platform library discovery. Explains target framework resolution paradigms mapping dependencies across .NET Standard, .NET Core, and legacy frameworks."
+    },
+    {
+      "title": "gist.github.com: Creating and Publishing NuGet Packages",
+      "url": "https://gist.github.com/andykuszyk/a5ee80ae263e77f651bed878c1deb03b",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A concise, developer-centric guide mapping the CLI workflows required to construct and publish NuGet packages. Explores packing commands, validation, local server configuration, target registry configuration, and security practices for handling API keys."
+    },
+    {
+      "title": "andrewlock.net: Series: Deploying ASP.NET Core applications to Kubernetes with Helm 🌟",
+      "url": "https://andrewlock.net/series/deploying-asp-net-core-applications-to-kubernetes",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive deep-dive tutorial series on orchestrating .NET applications inside Kubernetes using Helm. Analyzes templating, YAML manifests, dependency injections, dynamic secret handling, and values customization patterns."
+    },
+    {
+      "title": "devblogs.microsoft.com: Getting Started with DevOps and .NET MAUI",
+      "url": "https://devblogs.microsoft.com/dotnet/devops-for-dotnet-maui",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines continuous integration and continuous delivery patterns configured specifically for .NET MAUI multi-platform client applications. Walks through pipeline configuration across iOS, Android, and desktop build targets using GitHub Actions and Azure Pipelines."
+    },
+    {
+      "title": "syncfusion.com: 10 Best C# NuGet Packages to Improve Your Productivity in 2022",
+      "url": "https://www.syncfusion.com/blogs/post/10-best-c-nuget-packages-to-improve-your-productivity-in-2022",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated evaluation of top-tier NuGet packages designed to elevate developer productivity inside modern .NET enterprise ecosystems. Features utility frameworks covering high-speed serialization, deep-object mapping, unit testing extensions, logging, and database interfacing."
+    },
+    {
+      "title": "dotnetcurry.com: Kubernetes for ASP.NET Core Developers – Introduction, Architecture, Hands-On",
+      "url": "https://www.dotnetcurry.com/aspnet-core/kubernetes-for-developers",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "An educational guide targeted at .NET architects migrating legacy backends to Kubernetes. Details fundamental infrastructure layers including Pods, ReplicaSets, Deployments, Services, and containerization pipelines using Docker."
+    },
+    {
+      "title": "jeremydmiller.com: Self Diagnosing Deployments with Oakton and Lamar",
+      "url": "https://jeremydmiller.com/2021/10/12/self-diagnosing-deployments-with-oakton-and-lamar",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents a design paradigm combining Lamar's compilation-safe IoC container with Oakton's self-diagnostics capability. Outlines systems validation strategies that trigger build failures if container registrations or service setups fail."
+    },
+    {
+      "title": "dzone: Building a RESTful Service Using ASP.NET Core and dotConnect for' PostgreSQL",
+      "url": "https://dzone.com/articles/building-a-restful-service-using-aspnet-core-and-d",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Building a RESTful Service Using ASP.NET Core and dotConnect for' PostgreSQL covering ASP.NET Core in Dotnet (dzone.com)."
+    }
+  ]
+}

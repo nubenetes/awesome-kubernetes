@@ -1,0 +1,365 @@
+{
+  "okf_version": "0.3",
+  "slug": "mkdocs",
+  "title": "MkDocs",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/mkdocs/",
+  "resource_count": 26,
+  "fresh_2025_2026_count": 12,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Markdown Cheat Sheet 4",
+      "url": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 60214,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across modern source code platforms."
+    },
+    {
+      "title": "github.com/Ileriayo/markdown-badges: Markdown Badges",
+      "url": "https://github.com/Ileriayo/markdown-badges",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17167,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive curated catalog of dynamic, consistent, and beautiful SVG shields and badges for GitHub repositories. It supports a wide array of languages, frameworks, cloud providers, and developer tools. Live grounding confirms it is standard practice for enriching project READMEs."
+    },
+    {
+      "title": "docs.traefik.io",
+      "url": "https://doc.traefik.io/traefik",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The production documentation portal of Traefik Proxy, itself a prime real-world showcase of dynamic MkDocs engineering. Details configuration of ingress routing, TLS terminations, and middleware inside Kubernetes. In 2026, it represents a standard design pattern for deploying zero-trust edge proxies."
+    },
+    {
+      "title": "FastAPI 🌟",
+      "url": "https://fastapi.tiangolo.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and high-performance routing layouts."
+    },
+    {
+      "title": "gitbook.com",
+      "url": "https://www.gitbook.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The main portal for GitBook, a cloud SaaS platform designed for high-performance team knowledge bases and collaborative API hubs. Bridges the gap between git-based developers and non-technical document writers with live bi-directional sync tools."
+    },
+    {
+      "title": "Markdown Tables Generator",
+      "url": "https://www.tablesgenerator.com/markdown_tables",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An essential web utility for programmatically building, editing, and converting complex data tables into clean Markdown code block matrices. Dramatically reduces manual formatting pain points for technical writers and catalog builders globally."
+    },
+    {
+      "title": "markdownguide.org",
+      "url": "https://www.markdownguide.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The definitive platform-neutral guide to standard and extended Markdown syntax. Curator Insight praises its simplicity. Live Grounding proves its continued necessity as the absolute standard for project readme documentation."
+    },
+    {
+      "title": "Material for MkDocs",
+      "url": "https://squidfunk.github.io/mkdocs-material",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The documentation portal for Material for MkDocs, the industry-standard UI layout for engineering document sites. Highlights integrated site search, dark-mode styling, responsive navigation layouts, and rich plugin customization features. In 2026, it is the standard base for global developer portals."
+    },
+    {
+      "title": "MkDocs",
+      "url": "https://www.mkdocs.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The home of the MkDocs static site generator, a highly extensible Python-based system built specifically for developer documentation compiled from Markdown. It supports continuous integration workflows perfectly, rendering light, lightning-fast static assets optimized for standard search engine indexing."
+    },
+    {
+      "title": "pages.github.com",
+      "url": "https://pages.github.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A static site hosting service offered directly by GitHub that takes HTML, CSS, and JavaScript files straight from a repository. The primary deployment target for documentation sites, live grounding confirms GitHub Pages remains the most integrated, reliable, and cost-effective hosting layer."
+    },
+    {
+      "title": "readme.so",
+      "url": "https://readme.so",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An interactive, web-based visual generator allowing developers to compose clean, formatted repository README files using drag-and-drop structural elements. Streamlines onboarding and standardizes presentation layouts across open-source initiatives."
+    },
+    {
+      "title": "websites that use MkDocs",
+      "url": "https://www.wappalyzer.com/technologies/documentation-tools/mkdocs",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Wappalyzer's web-telemetry tracking the enterprise-scale adoption of the MkDocs engine. It demonstrates that the 'Docs-as-Code' model has captured a massive share of internal and external API reference portals, proving that engineering teams prefer version-controlled Markdown over traditional SaaS wikis."
+    },
+    {
+      "title": "build5nines.com: GitHub Actions: Run Pandoc to convert Markdown to Word Document",
+      "url": "https://build5nines.com/github-actions-run-pandoc-to-convert-markdown-to-word-document",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical CI/CD automation guide explaining how to integrate Pandoc within GitHub Actions workflows to programmatically convert Markdown documentation into Microsoft Word format. Solves friction points in corporate pipelines where business stakeholders require standard office documents built directly from Git repositories."
+    },
+    {
+      "title": "dev.to: An amazing note-taking system with Markdown and Git Series' Articles",
+      "url": "https://dev.to/scottshipp/series/15100",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An innovative developer series exploring the construction of a personalized knowledge-base built using Git repository version control and plain-text Markdown. Establishes the organizational structures needed to run rapid note-taking workflows with low operational overhead."
+    },
+    {
+      "title": "github.blog: Include diagrams in your Markdown files with Mermaid",
+      "url": "https://github.blog/developer-skills/github/include-diagrams-markdown-files-mermaid",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Announcement of the native integration of Mermaid.js rendering directly inside GitHub repository Markdown parsers. Enables platform teams to compile architectures, flowcharts, and sequence diagrams programmatically using simple text syntax inside Git documentation files."
+    },
+    {
+      "title": "popsci.com: Google’s expanded Markdown feature could change how you work",
+      "url": "https://www.popsci.com/diy/use-markdown-google",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical exploration of Google's Markdown shortcut updates. Details productivity benefits for technical writers who need to seamlessly transition text-based formats between IDE files and collaborative company workspaces."
+    },
+    {
+      "title": "r-bloggers.com: How to use R Markdown (part one)",
+      "url": "https://www.r-bloggers.com/2022/02/how-to-use-r-markdown-part-one",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive practical guide on R Markdown implementation strategies. Illustrates how to merge active mathematical scripts (R, Python, SQL) with clean prose to compile beautiful reproducible reports. Essential knowledge for building data pipeline documentation platforms."
+    },
+    {
+      "title": "theverge.com: Google Docs is getting more Markdown support",
+      "url": "https://www.theverge.com/2022/3/29/23002138/google-docs-markdown-support-formatting-update",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An industry report covering the expansion of native Markdown auto-formatting support in Google Docs. Signals the increasing migration of engineering documentation workflows into mainstream, corporate office applications, bridging the gap between developers and business analysts."
+    },
+    {
+      "title": "thomasthornton.cloud: Deploying MkDocs to GitHub Pages with GitHub Actions",
+      "url": "https://thomasthornton.cloud/deploying-mkdocs-to-github-pages-with-github-actions",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A pipeline tutorial detailing GitHub Actions workflows configured to auto-compile MkDocs sources and deploy the generated static pages to GitHub Pages. It highlights secure token usage, automated branch creation, and caching mechanisms to optimize documentation build speeds."
+    },
+    {
+      "title": "Access control for GitHub Pages",
+      "url": "https://github.blog/changelog/2021-01-21-access-control-for-github-pages",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Release details for managing fine-grained access authentication layers on top of hosted GitHub Pages sites. Solves critical compliance requirements for enterprise teams wanting to utilize cost-effective static hosting pipelines for sensitive internal technical guides."
+    },
+    {
+      "title": "dev.to: How to View Build Logs for GitHub Pages",
+      "url": "https://dev.to/github/visualize-github-pages-build-logs-1mc1",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An operations guide detailing how to inspect, analyze, and troubleshoot build logs for site deployments within GitHub Pages pipelines. Highly valuable for debugging custom Jekyll configurations, missing node dependencies, or YAML syntax errors."
+    },
+    {
+      "title": "freecodecamp.org: Documentation Libraries to Help You Write Good Docs",
+      "url": "https://www.freecodecamp.org/news/documentation-libraries-to-help-you-write-good-docs",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical directory detailing various open-source platforms and styling systems built specifically for drafting great software documentation. Evaluates and compares structures like Docusaurus, MkDocs, and VuePress to guide project teams."
+    },
+    {
+      "title": "opensource.com: Build your website with Jekyll",
+      "url": "https://opensource.com/article/21/9/build-website-jekyll",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical guide outlining how to design, customize, and publish responsive websites using Jekyll, the Ruby-based static site compiler. Details Liquid template structures, metadata variables, and seamless integrations with default GitHub Pages pipelines."
+    },
+    {
+      "title": "dev.to: How we made the __markdown toolbar__",
+      "url": "https://dev.to/devteam/how-we-made-the-markdown-toolbar-4f09",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep developer retrospective explaining how the Forem engineering team built their optimized web markdown toolbar. Explores UI/UX constraints, raw JS selection insertion techniques, and accessibility-compliant inputs. Highly valuable for front-end platform architects building internal developer tools."
+    },
+    {
+      "title": "opensource.com: How to create a documentation site with Docsify and GitHub Pages",
+      "url": "https://opensource.com/article/20/7/docsify-github-pages",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A tutorial explaining how to build light, dynamic document systems using Docsify on GitHub Pages. Contrasts static compilers with Docsify's model, which parses Markdown files dynamically in the browser without build compile loops, offering zero-setup developer portals."
+    },
+    {
+      "title": "Using Third Party Network Operators with OpenShift",
+      "url": "https://app.gitbook.com/o/-LbOdudvkdYwKCQYAHS8/s/RrlyoCHlF8LNFTvw74mT",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical guide reviewing the integration of third-party network operators inside the OpenShift ecosystem. It details the interaction boundaries between the cluster-network-operator and custom CNI plugins. Architectural considerations focus on ensuring compatibility with OpenShift's default SDN parameters, identity controls, and DNS routing setups to prevent operational regression during cluster upgrades."
+    }
+  ]
+}

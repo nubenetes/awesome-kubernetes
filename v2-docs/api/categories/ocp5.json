@@ -1,0 +1,367 @@
+{
+  "okf_version": "0.3",
+  "slug": "ocp5",
+  "title": "OCP 5",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/ocp5/",
+  "resource_count": 26,
+  "fresh_2025_2026_count": 26,
+  "top_tags": [
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[CLOUD-AI]",
+    "[ENTERPRISE-STABLE]",
+    "[HYPERVISOR]",
+    "[MCP]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/openshift/hypershift: HyperShift",
+      "url": "https://github.com/openshift/hypershift",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 526,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "HyperShift decouples the OpenShift control plane from the infrastructure, hosting it as standard containerized workloads within a central management cluster. This architecture enables lightning-fast provisioning, significantly lower operational overhead, and highly cost-effective multi-tenant fleet management."
+    },
+    {
+      "title": "kubevirt",
+      "url": "https://github.com/kubevirt/kubevirt",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 7166,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[LEGACY]"
+      ],
+      "summary": "KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition legacy virtual machine applications to modern cloud-native platforms. It has become the de facto standard for hyperconverged infrastructure setups, allowing unified management of containers and VMs."
+    },
+    {
+      "title": "Announcing Red Hat OpenShift 5",
+      "url": "https://www.redhat.com/en/blog/announcing-red-hat-openshift-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Red Hat engineering launch blog detailing the core architectural pillars of OCP 5.0, including Kubernetes 1.36, agentic Lightspeed workflows, OLM v1, RHCOS 10, and streamlined upgrades from OCP 4.22."
+    },
+    {
+      "title": "Guide to Observability in Red Hat OpenShift 5",
+      "url": "https://www.redhat.com/en/blog/guide-observability-red-hat-openshift-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official technical guide to OpenShift 5 observability covering OpenTelemetry pipelines, Cluster Observability Operator, Perses native dashboards, and Lightspeed-assisted alert correlation."
+    },
+    {
+      "title": "How Red Hat OpenShift 5 Transforms ROSA Operations on AWS",
+      "url": "https://www.redhat.com/en/blog/how-red-hat-openshift-5-transforms-red-hat-openshift-service-aws-operations",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural breakdown of Red Hat OpenShift Service on AWS (ROSA) on OCP 5 with Hosted Control Planes (HCP) as the default cloud topology for faster provisioning and reduced control-plane cost."
+    },
+    {
+      "title": "OKD Official Blog",
+      "url": "https://okd.io/blog",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official OKD working group announcements covering OKD 5 milestones, Stream CoreOS transitions, community operator updates, and architectural deep dives."
+    },
+    {
+      "title": "OpenShift Container Platform 5.0 Official Documentation",
+      "url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Complete official Red Hat documentation library for OCP 5.0 spanning installation, in-place upgrades from 4.22, OVN-Kubernetes networking, storage, security, virtualization, and AI workloads."
+    },
+    {
+      "title": "OpenShift Container Platform 5.0 Release Notes",
+      "url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/ocp-5-0-release-notes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Authoritative OCP 5.0 release notes documenting Kubernetes 1.36 and CRI-O 1.36 updates, RHCOS 10 (RHEL 10.2) baseline, OLM v1 changes, `oc-mirror` v2 transition, deprecations, and known issues."
+    },
+    {
+      "title": "Post-Quantum Cryptography in Red Hat Enterprise Linux 10",
+      "url": "https://www.redhat.com/en/blog/post-quantum-cryptography-red-hat-enterprise-linux-10",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Deep dive into the RHEL 10 / RHCOS 10 cryptographic foundation underpinning OpenShift 5's control-plane post-quantum cryptography (PQC) support and NIST ML-KEM/ML-DSA readiness."
+    },
+    {
+      "title": "Red Hat OpenShift 5 for Developers",
+      "url": "https://developers.redhat.com/articles/2026/11/09/red-hat-openshift-5-for-developers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Technical developer overview examining what is new in OCP 5.0 for application engineers, including MCP tool integration, local sandboxes, secure software supply chains, and Red Hat Developer Hub workflows."
+    },
+    {
+      "title": "Red Hat OpenShift 5 Now Available on Azure Red Hat OpenShift (ARO)",
+      "url": "https://www.redhat.com/en/blog/red-hat-openshift-5-now-available-azure-red-hat-openshift",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Announcement and architectural overview of OpenShift 5 on Microsoft Azure Red Hat OpenShift (ARO), integrating Hosted Control Planes, enterprise Azure networking, and unified managed lifecycle operations."
+    },
+    {
+      "title": "Red Hat OpenShift 5 Predictable Lifecycles and Extended Support",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift-5/predictable",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Overview of OpenShift 5's 24-month standard support lifecycle, up to 5-year Extended Lifecycle Support (ELC) cadence (starting with OCP 5.2), and pre-flight upgrade planning."
+    },
+    {
+      "title": "Red Hat OpenShift 5 Product Overview",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Red Hat product portal for OpenShift 5 covering agentic operations, zero-trust post-quantum security, unified container/VM/AI workloads, and predictable multi-year lifecycles."
+    },
+    {
+      "title": "Red Hat OpenShift Container Platform Life Cycle Policy",
+      "url": "https://access.redhat.com/support/policy/updates/openshift",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Red Hat support matrix detailing Full Support, Maintenance Support, Extended Update Support (EUS), and Extended Lifecycle Support (ELC) windows across OCP 4.x and OCP 5.x releases."
+    },
+    {
+      "title": "Red Hat OpenShift Lightspeed Developer Hub",
+      "url": "https://developers.redhat.com/products/openshift/lightspeed",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official hub for OpenShift Lightspeed, which evolves in OCP 5 into an active agentic operations platform with supervised alert triage, root-cause diagnostics, natural-language VM management, and Bring Your Own Knowledge (BYOK)."
+    },
+    {
+      "title": "Red Hat Post-Quantum Cryptography Architecture",
+      "url": "https://www.redhat.com/en/topics/security/post-quantum-cryptography",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural primer on defending long-lived hybrid cloud platforms against harvest-now-decrypt-later threats with quantum-resistant TLS, crypto-agility, and sovereign key policies."
+    },
+    {
+      "title": "Red Hat Press Release: OpenShift 5 Transforms Hybrid Cloud Operations with Real-Time Intelligence and Zero Trust Security",
+      "url": "https://www.redhat.com/en/about/press-releases/red-hat-openshift-5-transforms-hybrid-cloud-operations-real-time-intelligence-and-zero-trust-security",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official launch announcement from KubeCon + CloudNativeCon highlighting post-quantum cryptography readiness, sovereign cloud multi-tenancy, and AI-assisted operational resilience."
+    },
+    {
+      "title": "What is New in Red Hat OpenShift Virtualization 5",
+      "url": "https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Red Hat deep dive into OpenShift Virtualization 5, introducing Virtualization Autopilot Day-1 baselines, native VM templates, natural-language VM provisioning via Lightspeed, and direct migration from Microsoft Hyper-V."
+    },
+    {
+      "title": "GitHub: operator-framework/operator-controller (OLM v1)",
+      "url": "https://github.com/operator-framework/operator-controller",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 218,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Core controller of Operator Lifecycle Manager v1 (OLM v1) adopted in OpenShift 5, introducing declarative `ClusterExtension` APIs, simplified dependency resolution, and standard Kubernetes RBAC scoping."
+    },
+    {
+      "title": "GitHub: openshift/oc-mirror",
+      "url": "https://github.com/openshift/oc-mirror",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 124,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official OpenShift CLI plugin (`oc-mirror` v2) for mirroring OCP 5 release payloads, OLM operator catalogs, Helm charts, and container images into air-gapped and disconnected enterprise registries."
+    },
+    {
+      "title": "GitHub: openshift/rosa",
+      "url": "https://github.com/openshift/rosa",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 105,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official CLI for provisioning, upgrading, and managing Red Hat OpenShift Service on AWS (ROSA) clusters with Hosted Control Planes."
+    },
+    {
+      "title": "GitHub: openshift/lightspeed-service",
+      "url": "https://github.com/openshift/lightspeed-service",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 73,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Core open-source backend service powering OpenShift Lightspeed (OLS), integrating cluster context and RAG documentation with OpenAI, Azure OpenAI, IBM watsonx, RHEL AI, and Red Hat OpenShift AI."
+    },
+    {
+      "title": "GitHub: ComplianceAsCode/compliance-operator",
+      "url": "https://github.com/ComplianceAsCode/compliance-operator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 61,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official OpenShift Compliance Operator allowing platform teams to define security and regulatory profiles once (CIS, PCI-DSS, NIST, FedRAMP) and enforce them uniformly across hybrid OCP 5 fleets."
+    },
+    {
+      "title": "GitHub: openshift/lightspeed-agentic-operator",
+      "url": "https://github.com/openshift/lightspeed-agentic-operator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 17,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source operator enabling supervised agentic workflows, automated incident investigations, and human-in-the-loop remediation proposals in OpenShift 5."
+    },
+    {
+      "title": "GitHub: openshift/cert-manager-operator",
+      "url": "https://github.com/openshift/cert-manager-operator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 38,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "OpenShift cert-manager Operator for automated zero-trust X.509 certificate issuance, rotation, and lifecycle management across ingress, workloads, and control-plane endpoints."
+    },
+    {
+      "title": "GitHub: okd-project/okd-scos (OKD 5 on CentOS Stream CoreOS)",
+      "url": "https://github.com/okd-project/okd-scos",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 27,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "Upstream CentOS Stream CoreOS (SCOS) build and release repository powering OKD 5, aligning community OpenShift releases with Kubernetes 1.36, RHEL 10 lineage, and OLM v1."
+    }
+  ]
+}

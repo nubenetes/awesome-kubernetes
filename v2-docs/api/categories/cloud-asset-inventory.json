@@ -1,0 +1,164 @@
+{
+  "okf_version": "0.3",
+  "slug": "cloud-asset-inventory",
+  "title": "Cloud Asset Inventory",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/cloud-asset-inventory/",
+  "resource_count": 11,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[EMERGING]",
+    "[GUIDE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Ceph: A Distributed Object, Block, and File Storage Platform",
+      "url": "https://github.com/ceph/ceph",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 16707,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise-grade, highly scalable distributed storage ecosystem providing object, block, and file system storage on a single unified cluster. Widely adopted as the primary storage layer backing cloud platforms and Kubernetes orchestration (Rook-Ceph)."
+    },
+    {
+      "title": "github.com/microsoft/ARI: Azure Resource Inventory 🌟🌟🌟",
+      "url": "https://github.com/microsoft/ARI",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1749,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749 stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups, Subscriptions, and Resource Groups. Generates multi-tab interactive Excel workbooks (ImportExcel) with Azure Security Center, Policy, Advisor, Tags, VM quotas, and Cost Management data, plus interactive Draw.io architecture diagrams (Network Topology with peering/hover metadata, Organization, and Resources views). Ideal for brownfield onboarding, M&A tenant handovers, FinOps/security audits, and scheduled Azure Automation governance."
+    },
+    {
+      "title": "cloudquery.io: Cloud Query: The open-source cloud asset inventory powered by SQL",
+      "url": "https://www.cloudquery.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source high-performance security and asset discovery tool that parses cloud configuration APIs into standard SQL databases. Enables infrastructure teams to perform complex auditing, compliance mapping, and security reporting."
+    },
+    {
+      "title": "steampipe",
+      "url": "https://steampipe.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An extensible open-source command-line framework that translates APIs and cloud inventories into virtual SQL tables. Enables DevOps engineers to construct real-time dashboards and audit configuration profiles on multi-cloud hosts."
+    },
+    {
+      "title": "Subscription Vending Implementation Guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/landing-zones/subscription-vending",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Automated governance framework detailing Azure Subscription Vending models. Outlines how to programmatically create subscription structures incorporating secure routing, virtual network configurations, policies, and role-based access management."
+    },
+    {
+      "title": "Transitioning an Existing Azure Environment to the Azure Landing Zone Reference Architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/enterprise-scale/transition",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Architectural migration playbook addressing transitioning legacy cloud setups to formal Microsoft Azure Landing Zones. Covers organizational tier hierarchies, network architectures, and systemic governance patterns."
+    },
+    {
+      "title": "CloudCanvas - Diagramming for Cloud Infrastructure",
+      "url": "https://cloudcanvas.co",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "CloudCanvas is an emerging interactive workspace tool tailored for designing cloud topologies and auto-generating infrastructure-as-code manifests. By linking architectural nodes directly to API-driven configurations, it helps bridge the gap between architectural diagramming and operational execution."
+    },
+    {
+      "title": "AWS Cloud Practitioner - Curso Completo 2023",
+      "url": "https://www.youtube.com/watch?v=zQyrhjEAqLs",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive Spanish instructional syllabus targeting the AWS Certified Cloud Practitioner domain. Details key global infrastructure components, core services (EC2, S3, RDS, VPC), billing architectures, and foundational security frameworks."
+    },
+    {
+      "title": "cloudquery.io: Building an Open-Source Cloud Asset Inventory with CloudQuery and Grafana",
+      "url": "https://www.cloudquery.io/learning-center/cloud-asset-management",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step implementation guide detailing how to ingest cloud infrastructure state via CloudQuery and visualize data patterns within Grafana. Outlines pipeline construction, scheduling, and database optimization."
+    },
+    {
+      "title": "Querying AWS at scale across APIs, Regions, and accounts",
+      "url": "https://aws.amazon.com/blogs/opensource/querying-aws-at-scale-across-apis-regions-and-accounts",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Enterprise guide mapping performance configurations designed to query massive multi-account, multi-region AWS environments. Analyzes API latency limitations, concurrency protocols, and security audits utilizing SQL query abstractions."
+    },
+    {
+      "title": "ServerlessHorrors: A Web Compiling Nightmares in the Serverless World",
+      "url": "https://revistacloud.com/serverlesshorrors-la-web-que-recoge-las-peores-pesadillas-del-mundo-serverless",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A catalog documenting real-world runtime failures, billing anomalies, database connection exhaustion, cold start latency bottlenecks, and unexpected vendor configurations within modern serverless cloud setups."
+    }
+  ]
+}

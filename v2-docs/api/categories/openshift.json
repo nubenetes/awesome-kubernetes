@@ -1,0 +1,720 @@
+{
+  "okf_version": "0.3",
+  "slug": "openshift",
+  "title": "OpenShift",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/openshift/",
+  "resource_count": 75,
+  "fresh_2025_2026_count": 33,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[CLOUD-AI]",
+    "[LLM]",
+    "[MLOPS]"
+  ],
+  "resources": [
+    {
+      "title": "Amazon Red Hat OpenShift",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/aws",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Production landing page for ROSA (Red Hat OpenShift on AWS), a fully-managed, jointly-supported Kubernetes service. Offloads platform installation, control plane management, and upgrade logic to AWS and Red Hat. In 2026, it is a dominant architecture model for enterprises scaling workloads across hybrid AWS environments."
+    },
+    {
+      "title": "ARO",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/azure",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Direct landing point for Azure Red Hat OpenShift (ARO). It details co-engineered support networks, integrated billing mechanics, and seamless networking topologies with Azure virtual networks. Highly optimized for fast migration of enterprise Java and .NET workloads in 2026."
+    },
+    {
+      "title": "Developer Sandbox",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides immediate, zero-cost developer access to an active, shared OpenShift cluster environment pre-populated with cloud-native tooling. Eliminates complex infrastructure bootstrapping for developers, letting them deploy containers instantly. In 2026, it is the standard starting sandbox for assessing OpenShift APIs."
+    },
+    {
+      "title": "developers.redhat.com 🌟",
+      "url": "https://developers.redhat.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Red Hat's dedicated developer portal providing comprehensive access to tools, sandboxes, and cloud-native frameworks like Quarkus and Spring on Kubernetes. It bridges the gap between raw cluster endpoints and developer workflows. In 2026, it serves as a cornerstone educational hub for enterprise software engineers."
+    },
+    {
+      "title": "IBM watsonx",
+      "url": "https://www.ibm.com/products/watsonx",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Enterprise AI and data platform (watsonx.ai, watsonx.data, watsonx.governance) architected on Red Hat OpenShift. Live Grounding: Delivers hybrid-cloud portability, open-source Granite foundation models, agentic workflows, and automated EU AI Act and regulatory model risk compliance."
+    },
+    {
+      "title": "Red Hat OpenShift AI (RHOAI)",
+      "url": "https://www.redhat.com/en/products/ai/openshift-ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Curator Insight: Enterprise Kubernetes-native AI and MLOps platform built on Red Hat OpenShift. Live Grounding: Unifies vLLM, llm-d, KServe, Kubeflow Pipelines, KubeRay, Kueue, and InstructLab into an operator-managed turnkey stack for hybrid cloud, sovereign cloud, and air-gapped on-premises GPU deployments."
+    },
+    {
+      "title": "Red Hat OpenShift AI Official Documentation",
+      "url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official engineering and operations documentation for Red Hat OpenShift AI (RHOAI) self-managed deployments. Covers architectural topology, NVIDIA/AMD GPU operator prerequisites, OpenDataHub pipeline configurations, KServe model mesh serving, distributed Ray/Kueue training, and air-gapped sovereign cloud installation."
+    },
+    {
+      "title": "Red Hat's approach to Kubernetes 🌟",
+      "url": "https://www.redhat.com/en/solutions/kubernetes-approach",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Strategic whitepaper framing Red Hat's platform-centric philosophy towards Kubernetes, prioritizing automated host systems (RHCOS) and lifecycle operations via custom operators. Offers deep architectural reasoning for selecting unified platforms over highly fragmented DIY setups. Essential reading for system architects."
+    },
+    {
+      "title": "Portfolio Architecture WorkShops 🌟",
+      "url": "https://redhatdemocentral.gitlab.io/portfolio-architecture-workshops",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Comprehensive architectural workshops presenting verified blueprints for complex hybrid cloud systems, retail edge strategies, and AI/ML model deployment operations. It serves as a highly detailed blueprint catalog for modern enterprise architects."
+    },
+    {
+      "title": "llm-d (Kubernetes-Native Distributed LLM Inference)",
+      "url": "https://github.com/llm-d/llm-d",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5151,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Co-engineered by Red Hat, Google, IBM, and NVIDIA, llm-d is a Kubernetes-native distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension. Live Grounding: Delivers disaggregated prefill/decode serving, KV-cache-aware intelligent routing, and elastic multi-host GPU scaling on OpenShift AI and standard Kubernetes clusters."
+    },
+    {
+      "title": "O’Reilly: Free ebook: **Kubernetes Operators: Automating the Container Orchestration Platform**",
+      "url": "https://www.redhat.com/en/resources/oreilly-kubernetes-operators-automation-ebook",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Definitive O'Reilly ebook on building custom Kubernetes Operators using Go, Ansible, and Helm SDKs. Walks through reconciling controllers, writing CRDs, and managing custom states. Live 2026 analysis indicates this text remains the absolute standard for engineering platform automation layers."
+    },
+    {
+      "title": "OpenShift blog 🌟",
+      "url": "https://www.redhat.com/en/blog/channel/hybrid-cloud-infrastructure",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official blog sharing product updates, strategies, and engineering insights on hybrid cloud infrastructures. It details native integrations, security baselines, and virtualization upgrades. Essential reading for platform architects designing multi-cluster, multi-cloud enterprise footprints in 2026."
+    },
+    {
+      "title": "OpenShift Commons",
+      "url": "https://commons.openshift.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "OpenShift Commons acts as a central ecosystem accelerator, connecting partners, upstream developers, and enterprise end-users. It hosts targeted working groups on virtualization, AI integrations, and infrastructure automation, ensuring real-world operational feedback loops directly influence product engineering."
+    },
+    {
+      "title": "OpenShift on Google Cloud",
+      "url": "https://docs.cloud.google.com/compute/docs/containers",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integration blueprints and managed architecture patterns for deploying Red Hat OpenShift on Google Cloud Platform. Merges Google Cloud's analytics, compute, and AI services with OpenShift's structured runtime platform. Highly relevant for enterprises operating unified hybrid GCP workloads."
+    },
+    {
+      "title": "OpenShift.tv",
+      "url": "https://www.redhat.com/en/livestreaming",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curated video stream ecosystem featuring deep-dives, live installations, and architectural Q&As hosted by Red Hat engineers. It acts as a visual guide for engineers tackling complex network topologies, operator lifecycles, and cluster management with ACM (Advanced Cluster Management)."
+    },
+    {
+      "title": "Red Hat OpenShift on IBM Cloud",
+      "url": "https://www.ibm.com/products/openshift",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Architectural landing page for running Red Hat OpenShift as a managed service on IBM Cloud. Delivers bare-metal cluster deployments and extreme security compliance protocols. Frequently deployed in 2026 for mainframe migrations, WebSphere modernizations, and high-security financial applications."
+    },
+    {
+      "title": "redhatgov.io",
+      "url": "https://redhatgov.io",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Specialized platform engineering portal with focused guides on locking down OpenShift infrastructure to meet strict military, intelligence, and federal government security benchmarks (DISA STIG, FIPS, NIST). A mandatory reference for architects building air-gapped, zero-trust container setups."
+    },
+    {
+      "title": "try.openshift.com 🌟",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/try-it",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Unified gateway for trialing OpenShift deployments across public clouds, virtualization platforms, and local developer workstations (via OpenShift Local). Enables architects to evaluate operational complexity and developer tooling. Continually updated in 2026 to reflect the latest stable 4.x features."
+    },
+    {
+      "title": "docs.microsoft.com: JBoss deployment with Red Hat on Azure 🌟",
+      "url": "https://learn.microsoft.com/en-us/azure/developer/java/ee/jboss-eap-on-aro",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Vetted deployment patterns for running clustered JBoss Enterprise Application Platform (EAP) workloads directly on Azure Red Hat OpenShift (ARO). Explains state replication, database persistence, and network topology translation. It represents a vital migration playbook for enterprise Java EE workloads moving to cloud-native platforms."
+    },
+    {
+      "title": "gitlab.com: Portfolio Architecture Examples",
+      "url": "https://gitlab.com/redhatdemocentral/portfolio-architecture-examples",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Code repository hosting deployment configurations, GitOps profiles, and infrastructure-as-code scripts matching Red Hat's standardized portfolio architectures. Ideal for platform administrators looking to stand up robust multi-cloud environments rapidly."
+    },
+    {
+      "title": "How Kruize Optimizes OpenShift Workloads",
+      "url": "https://developers.redhat.com/articles/2025/06/25/how-kruize-optimizes-openshift-workloads",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Technical review explaining how the Kruize Autotune project leverages prometheus metrics to autonomously profile and adjust microservices allocations on enterprise OpenShift clusters."
+    },
+    {
+      "title": "Kubernetes e-Books",
+      "url": "https://awesome-kubernetes.readthedocs.io/kubernetes",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Vast repository of free high-quality Kubernetes ebooks, configuration sheets, and security manuals curated by the open-source community. Covers container security hardening, network topology routing, and scale limits. Highly recommended for continuous self-guided study."
+    },
+    {
+      "title": "Portfolio Architecture Tooling",
+      "url": "https://redhatdemocentral.gitlab.io/portfolio-architecture-tooling",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical toolset and mapping library designed to programmatically generate clean, unified, and compliant architectural diagrams for hybrid cloud deployments. Enables platform teams to model complex networking, storage, and cluster connections cleanly."
+    },
+    {
+      "title": "Accessing External Services Using Egress Router",
+      "url": "https://www.redhat.com/en/blog/accessing-external-services-using-egress-router",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Deep-dive into configuring Red Hat OpenShift Egress Router pods to map outbound traffic to dedicated public IPs. This facilitates firewalled external resources (like legacy DBs) to authorize connections from fluid Kubernetes pods securely."
+    },
+    {
+      "title": "Red Hat Build of Kueue",
+      "url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/ai_workloads/red-hat-build-of-kueue",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MLOPS]"
+      ],
+      "summary": "Focuses on Red Hat's enterprise integration of Kueue, a Kubernetes-native job queueing system designed to manage resource quotas, tenant isolation, and fair-share scheduling for high-performance AI/ML and batch workloads. Live Grounding confirms Kueue is crucial in 2026 for orchestrating GPU and CPU cluster resource allocation dynamically across large-scale enterprise clusters."
+    },
+    {
+      "title": "InstructLab",
+      "url": "https://github.com/instructlab/instructlab",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1420,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Open-source model alignment and synthetic data generation framework co-created by Red Hat and IBM Research and integrated natively into Red Hat OpenShift AI. Live Grounding: Enables enterprise teams to incrementally add domain knowledge and skills to open-source Granite and Llama foundation models using taxonomy-driven synthetic data generation."
+    },
+    {
+      "title": "OpenDataHub Operator",
+      "url": "https://github.com/opendatahub-io/opendatahub-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 110,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Upstream open-source Kubernetes operator that powers Red Hat OpenShift AI (RHOAI). Live Grounding: Orchestrates the full lifecycle of enterprise AI/ML components on OpenShift and Kubernetes, including KServe model serving, vLLM inference runtimes, Data Science Pipelines, KubeRay distributed computing, Kueue quota scheduling, and TrustyAI observability."
+    },
+    {
+      "title": "twitch.tv/redhatopenshift",
+      "url": "https://www.twitch.tv/redhatopenshift",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Interactive Twitch channel showing weekly live engineering sessions, cluster debugging, and community architecture discussions. Allows platform engineers to interact directly with Red Hat designers, offering a unique venue for informal, high-fidelity technical Q&A."
+    },
+    {
+      "title": "schabell.org: Cloud-native development - A blueprint 🌟",
+      "url": "https://www.schabell.org/2020/05/cloud-native-development-a-blueprint.html",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural blueprints and patterns focusing on constructing container-native applications using modern microservices and API gateways. Written by a Red Hat technology evangelist. Extremely useful for understanding how early microservices evolved to cloud-native setups in 2026."
+    },
+    {
+      "title": "youtube: Deploy OpenShift 4 to vSphere using OpenShift's UPI",
+      "url": "https://www.youtube.com/watch?v=DLB9m17aGus",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Video guide focusing on User-Provisioned Infrastructure (UPI) installations of OpenShift on VMware vSphere. UPI remains a viable option for heavily restricted networks requiring custom storage/network bindings, although modern Installer-Provisioned Infrastructure (IPI) has become the de-facto standard."
+    },
+    {
+      "title": "Manning: **Openshift in action**",
+      "url": "https://www.manning.com/books/openshift-in-action",
+      "year": "2018",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Step-by-step Manning publication covering the legacy OpenShift 3 infrastructure model, focusing on Ansible deployments and local Docker engines. Since OpenShift 4 shifted entirely to an Operator-driven CoreOS model, the book is considered deprecated for modern cluster administration, but excellent for conceptual history."
+    },
+    {
+      "title": "GitHub: redhat-cop OpenShift Toolkit Network Policy 🌟",
+      "url": "https://github.com/redhat-cop/openshift-toolkit/tree/master/networkpolicy",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": 236,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Developed by the Red Hat Community of Practice, this repository provides highly standardized, reusable NetworkPolicy templates. While early implementations relied on basic IP blocks, live engineering practices in 2026 demand these profiles for enforcing zero-trust namespaces."
+    },
+    {
+      "title": "github.com/redhatdemocentral: OpenShift Container Platform Install Demo' 🌟",
+      "url": "https://github.com/redhatdemocentral/ocp-install-demo",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": 81,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "A repository of scripts for quick deployment demonstrations of the OpenShift Container Platform. Useful for sandboxing and architecture demos. However, 2026 production automation pipelines strictly favor the official OpenShift Installer (IPI) commands directly."
+    },
+    {
+      "title": "twitter.com/openshift",
+      "url": "https://x.com/openshift",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official social feed for Red Hat OpenShift announcements, real-time event updates, and community alerts. While lacking deep structural code, it provides immediate telemetry on the ecosystem's public releases, events, and security bulletins."
+    },
+    {
+      "title": "Red Hat Marketplace",
+      "url": "https://marketplace.redhat.com/sunset",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Originally a portal dedicated to discovering, buying, and provisioning certified operators and third-party software on OpenShift. While the standalone portal has transitioned, the actual operational flow has been assimilated directly into the internal OpenShift OperatorHub interface."
+    },
+    {
+      "title": "OpenShift Online",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Historically the first multi-tenant public cloud developer platform provided by Red Hat. In modern architectures, this service is fully deprecated and replaced by the modern Developer Sandbox and managed public cloud instances. Retained strictly for historical context."
+    },
+    {
+      "title": "blog.openshift.com: OpenShift 4.2 vSphere Install Quickstart",
+      "url": "https://www.redhat.com/en/blog/openshift-4-2-vsphere-install-quickstart",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An early quickstart guide detailing the deployment of OpenShift 4.2 on VMware vSphere environments. Although the VMware integration remains a highly active enterprise deployment pattern, the technical versions and procedures listed here have been superseded by advanced, automated CPI/CSI integrations in 2026."
+    },
+    {
+      "title": "blog.openshift.com: OpenShift 4.2 vsphere install with static IPs 🌟",
+      "url": "https://www.redhat.com/en/blog/openshift-4-2-vsphere-install-with-static-ips",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Detailed technical guide for implementing VMware vSphere installations of OpenShift 4.2 utilizing static IP configurations. Because modern OpenShift 4 installers support robust automated network allocation, these legacy manual configuration workflows are obsolete."
+    },
+    {
+      "title": "blog.openshift.com: Installing OKD 3.10 on a Single Host 🌟",
+      "url": "https://www.redhat.com/en/blog/installing-okd-3-10-on-a-single-host",
+      "year": "2018",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Archival tutorial explaining the setup of OKD version 3.10 on a single server. Because modern OKD 4 uses Fedora CoreOS (FCOS) and Operator-based installers, the manual playbooks and Docker engine guidelines described in this post are deprecated and of historical interest only."
+    },
+    {
+      "title": "youtube.com: OpenShift Origin is now OKD. Installation of OKD 3.10 from start to finish",
+      "url": "https://www.youtube.com/watch?v=ZkFIozGY0IA",
+      "year": "2018",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Archival video guide covering OKD 3.10 deployment and initial cluster operations. Demonstrates legacy host preparation and manual setup steps. Obsolete in 2026, where OKD relies entirely on automated cluster-api bootstrapping via CoreOS."
+    },
+    {
+      "title": "github.com/sclorg/mariadb-container",
+      "url": "https://github.com/sclorg/mariadb-container",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 34,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official SCLOrg MariaDB container image optimized specifically for Kubernetes platforms. Includes integrated security scripts, support for arbitrary non-root UID execution, and custom database initialization configurations."
+    },
+    {
+      "title": "katacoda.com 🌟",
+      "url": "https://www.katacoda.com",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Katacoda was a widely used interactive browser platform for practicing Kubernetes and container administration. The platform was officially terminated by O'Reilly in 2022. Platform engineers in 2026 utilize alternatives like Killercoda for sandbox exercises."
+    },
+    {
+      "title": "itnext.io: Adding security layers to your App on OpenShift — Part 1: Deployment and TLS Ingress 🌟",
+      "url": "https://itnext.io/adding-security-layers-to-your-app-on-openshift-part-1-deployment-and-tls-ingress-9ef752835599?gi=140333d6ee28",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "### How is OpenShift Container Platform Secured?"
+    },
+    {
+      "title": "NetworkPolicies and Microsegmentation",
+      "url": "https://www.redhat.com/en/blog/networkpolicies-and-microsegmentation",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for NetworkPolicies and Microsegmentation covering OpenShift Network Model and Network Policy in Openshift (redhat.com)."
+    },
+    {
+      "title": "Install RedHat OKD 3.10 on your development box:",
+      "url": "https://github.com/gshipley/installcentos",
+      "year": "2018",
+      "stars": 1,
+      "gh_stars": 418,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Community script repository designed to install CentOS-based OKD 3.10 on local workstations. These routines are entirely non-functional for modern platform operations in 2026, where local development is managed via OpenShift Local (CRC) or single-node (SNO) profiles."
+    },
+    {
+      "title": "Awesome Openshift 2",
+      "url": "https://github.com/oscp/awesome-openshift3",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 27,
+      "gh_license": "CC-BY-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated directory cataloging administration guides, tools, operators, and integration scripts specialized for Red Hat OpenShift 3.x cluster topologies."
+    },
+    {
+      "title": "DockerHub OpenShift",
+      "url": "https://hub.docker.com/u/openshift",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Public Docker Hub repository hosting community-built images for OpenShift. While still containing useful base reference tools, current 2026 best practices dictate migrating critical dependencies to secure, enterprise-scanned registries."
+    },
+    {
+      "title": "github.com/sclorg/",
+      "url": "https://github.com/sclorg",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Alternative entry point for the SCLOrg software development group, driving standardization of the Source-to-Image (S2I) build methodology inside Red Hat container engines, abstracting Dockerfile creation for frontend and backend developers."
+    },
+    {
+      "title": "hub.docker.com/r/sonatype/nexus3/",
+      "url": "https://hub.docker.com/r/sonatype/nexus3",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official Docker repository containing Sonatype Nexus Repository Manager 3. Essential for hosting private software artifacts, dependency proxy caches (npm, NuGet, Maven), and localized container registries in enterprise platforms."
+    },
+    {
+      "title": "OKD",
+      "url": "https://okd.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "The community-backed, open-source upstream counterpart to Red Hat OpenShift. OKD integrates Kubernetes with core Linux container tools (like Fedora CoreOS) to offer a complete self-managing, multi-tenant container platform designed for declarative applications, CI/CD, and simplified enterprise operations."
+    }
+  ]
+}

@@ -1309,8 +1309,12 @@
         }
     }
 
+    window.__nbAiAtlasLoaded = true;
     if (typeof document$ !== "undefined" && document$.subscribe) {
         document$.subscribe(initAllAtlases);
+        if (document.readyState !== "loading") {
+            initAllAtlases();
+        }
     } else if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initAllAtlases);
     } else {

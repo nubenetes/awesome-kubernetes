@@ -1,0 +1,689 @@
+{
+  "okf_version": "0.3",
+  "slug": "devops",
+  "title": "DevOps",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/devops/",
+  "resource_count": 231,
+  "fresh_2025_2026_count": 42,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "Skills for Real Engineers",
+      "url": "https://github.com/mattpocock/skills",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 314857,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptionally popular repository detailing the foundational principles, design philosophies, and architectural protocols required for master-level software delivery. While the curator focuses on career advancement, live engineering practice indicates that mastering these fundamentals is vital to surviving rapid AI development shifts. It represents an elite reference for engineering standardizations."
+    },
+    {
+      "title": "github.com/backstage/backstage",
+      "url": "https://github.com/backstage/backstage",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 33600,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Backstage is an open-source framework created by Spotify for building customizable internal developer portals. It consolidates service catalogs, software templates, technical documentation, and observability plug-ins into a unified microservices-based control plane, radically reducing cognitive load."
+    },
+    {
+      "title": "IaC Infrastructure as Code",
+      "url": "https://nubenetes.com/iac",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Nubenetes architectural reference portal on Infrastructure as Code (IaC). Outlines fundamental philosophies, lifecycle management, and paradigm shifts of treating bare-metal, cloud, or cluster state as declarative, version-controlled code."
+    },
+    {
+      "title": "How-To Secure A Linux Server",
+      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32006,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines."
+    },
+    {
+      "title": "itnext.io: DevOps Big Picture (On-Premises)",
+      "url": "https://itnext.io/devops-big-picture-on-premises-d07f61d6c34c?gi=b38a6d7ee028",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: DevOps Big Picture (On-Premises) covering DevOps Docs in DevOps (itnext.io)."
+    },
+    {
+      "title": "softwareengineeringdaily.com: The Rise of Platform Engineering 🌟",
+      "url": "https://softwareengineeringdaily.com/2020/02/13/setting-the-stage-for-platform-engineering",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Historically significant piece tracking the evolution from traditional DevOps silos to Platform Engineering. Discusses building Internal Developer Platforms (IDPs) to lower cognitive load for application developers, establishing self-service infrastructure portals, and applying product management principles to internal tooling."
+    },
+    {
+      "title": "Ansible for DevOps Examples",
+      "url": "https://github.com/geerlingguy/ansible-for-devops",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9939,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier community-standard GitHub repository containing configuration blueprints for Jeff Geerling's 'Ansible for DevOps'. Serves as a primary reference for deploying Kubernetes clusters and microservices."
+    },
+    {
+      "title": "Awesome Chaos Engineering",
+      "url": "https://github.com/dastergon/awesome-chaos-engineering",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 6686,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier curated directory of resources, tools, and papers dedicated to the practice of Chaos Engineering. It indexes tools for simulating network latency, injecting resource stress, and terminating instances across various platforms, with a strong focus on cloud-native environments. This is a must-have reference for engineering teams building self-healing, fault-tolerant distributed systems."
+    },
+    {
+      "title": "github.com/GoogleCloudPlatform/cloud-code-samples 🌟",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-code-samples",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 439,
+      "gh_license": "0BSD",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curated templates and setup workflows targeting GCP's Cloud Code extension. Helps developers structure containerized services locally before auto-deploying to Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "DevOps Roadmap for 2026",
+      "url": "https://github.com/milanm/DevOps-Roadmap",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 20926,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An extensive, highly-vetted community map outlining modern DevOps and platform engineering educational pathways. Synthesizes knowledge milestones across systems internals, network protocols, continuous integration/continuous delivery protocols, and hybrid observability."
+    },
+    {
+      "title": "DevOps Tools",
+      "url": "https://nubenetes.com/devops-tools",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Catalog of modern DevOps tooling encompassing continuous integration, artifact storage, automated testing, container scheduling, and real-time telemetry pipelines to build stable, production-ready release processes."
+    },
+    {
+      "title": "NoOps",
+      "url": "https://nubenetes.com/noops",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Comprehensive conceptual guide on NoOps (No Operations). Describes the strategic path to fully outsourcing infrastructure layers to automated platforms, serverless paradigms, and self-healing systems so engineering can focus 100% on application logic."
+    },
+    {
+      "title": "Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues",
+      "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-app-service-auto-heal-capturing-relevant-data-during-performance-issues/4390351",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages."
+    },
+    {
+      "title": "blog.postman.com: What Is PlatformOps?",
+      "url": "https://blog.postman.com/what-is-platformops",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analysis of the rise of PlatformOps as the execution branch of Platform Engineering. Explains the transition of managing dev tooling, infrastructure catalogs, and APIs as internal products to drastically reduce cognitive load for developers."
+    },
+    {
+      "title": "thenewstack.io: Platform Engineering in 2023: Dev First, Collaboration and' APIs",
+      "url": "https://thenewstack.io/platform-engineering-in-2023-dev-first-collaboration-and-apis",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[API-FIRST]",
+        "[ARCHITECTURE]",
+        "[DEVELOPER-EXPERIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[PLATFORM-ENGINEERING]",
+        "[SRE]"
+      ],
+      "summary": "This piece delineates the evolution of platform engineering toward a developer-first paradigm, focusing on API-driven Internal Developer Platforms (IDPs). By treating the internal platform as a discrete product, organizations can abstract underlying infrastructure complexities and lower the cognitive load for feature teams. The methodology successfully bridges SRE reliability constraints with rapid continuous integration, establishing a robust, self-service operational model that heavily optimizes the developer experience."
+    },
+    {
+      "title": "Cloudburn: An Open-Source Policy Engine for AWS Spending",
+      "url": "https://github.com/towardsthecloud/cloudburn",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1800,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces Cloudburn, an open-source command-line tool designed to audit AWS resource groups. By using declarative policies, it alerts teams to idle resources, non-standard instance types, and unassigned Elastic IPs to keep real-world deployments within budget limits."
+    },
+    {
+      "title": "EntraExporter",
+      "url": "https://github.com/microsoft/entraexporter",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 889,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits."
+    },
+    {
+      "title": "github.com/DevOps-Projects-Ideas/DevOps-Books 🌟🌟",
+      "url": "https://github.com/DevOps-Projects-Ideas/DevOps-Books",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 734,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A highly curated reference repository cataloging essential DevOps literature spanning container orchestration, continuous delivery pipelines, and cloud systems engineering. Serves as a reliable technical roadmap for systems architects seeking deep-dive foundational concepts."
+    },
+    {
+      "title": "github.com/KusionStack/kusion",
+      "url": "https://github.com/KusionStack/kusion",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": 1325,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Kusion is an open-source intent-driven declarative configuration engine. Uses structured schema architectures (KCL) to compile application delivery models into multi-cloud platform resources, helping developers manage infrastructure and application lifecycles natively."
+    },
+    {
+      "title": "informationweek.com: What's Holding DevOps Back?",
+      "url": "https://www.informationweek.com/software-services/what-s-holding-devops-back-",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Diagnostic deep dive into the common bottlenecks holding legacy organizations back from true DevOps adoption. Identifies organizational silos, tool fatigue, lack of training, and legacy governance frameworks as persistent pain points."
+    },
+    {
+      "title": "about.gitlab.com: Soft skills are the key to your DevOps career advancement",
+      "url": "https://about.gitlab.com/blog/soft-skills-are-the-key-to-your-devops-career-advancement",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analysis highlighting soft skills—communication, empathy, and active listening—as primary drivers for senior engineering growth. Emphasizes how DevOps success is rooted deeper in cultural empathy and collaboration than in mere tool proficiency."
+    },
+    {
+      "title": "scaledagileframework.com: DevOps 🌟🌟",
+      "url": "https://www.scaledagileframework.com/devops",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines the CALMR execution framework nested inside enterprise-scale agile models. Identifies methods to link strategic planning layers with automated continuous integration loops."
+    },
+    {
+      "title": "thenewstack.io: The Future of Ops Careers 🌟🌟",
+      "url": "https://thenewstack.io/the-future-of-ops-careers",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes the evolution of systems careers, mapping the rise of specialized SRE and platform engineering positions to handle complex multi-cloud deployments."
+    },
+    {
+      "title": "cloudtweaks.com: DevOps - Secure and Scalable CI/CD Pipeline with AWS",
+      "url": "https://cloudtweaks.com/2019/05/devops-secure-and-scalable-ci-cd-pipeline-with-aws",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural guide detailing how to build highly secure, scalable CI/CD pipelines natively on AWS using CodePipeline, CodeBuild, and IAM roles. Discusses security integrations such as static analysis and automated vulnerability scanning at the ingest phase."
+    },
+    {
+      "title": "fairwinds.com: Configuration Drift in Kubernetes - What Is It and Why it Matters 🌟",
+      "url": "https://www.fairwinds.com/blog/configuration-drift-kubernetes",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep dive into the runtime-level discrepancies that emerge in active Kubernetes clusters. Evaluates the strategic use of GitOps systems to continuously reconcile running container configurations against Git-based registries."
+    },
+    {
+      "title": "cloud.google.com: State of DevOps 2021 🌟",
+      "url": "https://cloud.google.com/blog/products/devops-sre/announcing-dora-2021-accelerate-state-of-devops-report",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "The landmark 2021 Google DORA report highlighting critical system performance benchmarks. Establishes the clear architectural correlation between highly automated delivery pathways, strict security hygiene, and business-level outcomes."
+    },
+    {
+      "title": "deloitte.com: Culture change, not tech, is the secret to DevOps success (podcast) 🌟",
+      "url": "https://www.deloitte.com/us/en/what-we-do/capabilities/cloud-transformation/collections/cloud-podcast.html",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This discussion shifts the industry focus away from simple tooling loops to prioritize organizational psychology as the true engine of DevOps performance. Highlights the minimization of structural silos as a core technical enabler."
+    },
+    {
+      "title": "acloudguru.com: 5 Reasons to NOT Move to DevOps 🌟",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/5-reasons-to-not-move-to-devops",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents a critical look at modern DevOps transformations. Outlines operational and structural bottlenecks where attempts fail due to misaligned software patterns or lacking automated testing frameworks."
+    },
+    {
+      "title": "Corporate culture complicates Kubernetes and container collaboration 🌟",
+      "url": "https://www.zdnet.com/article/corporate-culture-complicates-kubernetes-and-container-collaboration",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "Explains how legacy organizational divisions obstruct Kubernetes deployments. Points out the importance of breaking down departmental silos to exploit container multi-tenancy correctly."
+    },
+    {
+      "title": "github.blog: What is DevOps? A guide to common methods and misconceptions 🌟",
+      "url": "https://github.blog/enterprise-software/devops/devops-definition",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A baseline GitHub handbook defining core system release terminology. Discusses the transition to GitOps, continuous build validations, and post-deployment observability loops."
+    },
+    {
+      "title": "infoq.com: Puppet Releases Its 2020 State of DevOps Report 🌟",
+      "url": "https://www.infoq.com/news/2020/11/2020-devops-report",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deconstructs the 2020 State of DevOps report. Highlights operational plateaus in mid-stage organizational structures, arguing for self-service automation and infrastructure abstraction models."
+    },
+    {
+      "title": "learnsteps.com: DevOps Interview Question: How will you set up a CI/CD pipeline? 🌟",
+      "url": "https://www.learnsteps.com/devops-interview-question-how-will-you-set-up-a-ci-cd-pipeline",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical architectural blueprint of modern pipeline assembly: testing validations, container building, canary promotions, and rollbacks. Essential resource for production architecture preparation."
+    },
+    {
+      "title": "mindtheproduct.com: The Product Managers’ Guide to Continuous Delivery and DevOps 🌟🌟",
+      "url": "https://www.mindtheproduct.com/what-the-hell-are-ci-cd-and-devops-a-cheatsheet-for-the-rest-of-us",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Bridges the gap between technical release pipelines and business product management. Explains DevOps principles, release gating, and CD strategies to align cross-functional teams with deployment automation architectures."
+    },
+    {
+      "title": "opensource.com: A beginner's guide to everything DevOps 🌟",
+      "url": "https://opensource.com/article/20/2/devops-beginners",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A baseline conceptual handbook for beginners. Breaks down how CI/CD loops, metrics gathering, and post-incident learning reviews act as a collective architecture."
+    },
+    {
+      "title": "stackoverflow.blog: The rise of the DevOps mindset 🌟",
+      "url": "https://stackoverflow.blog/2020/06/10/the-rise-of-the-devops-mindset",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Draws on Stack Overflow developers' telemetry data to illustrate how software architects have universally embraced CI/CD automation and infrastructure control tasks as core aspects of their jobs."
+    },
+    {
+      "title": "thenewstack.io: From DevOps to DevApps. Event-Driven Architecture 🌟",
+      "url": "https://thenewstack.io/from-devops-to-devapps",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the adoption of asynchronous architectures. Demonstrates how event-driven loops alter traditional deployments, replacing synchronous HTTP endpoints with resilient event streaming pipelines."
+    },
+    {
+      "title": "Purposeful Commits",
+      "url": "https://chrisarcand.com/purposeful-commits",
+      "year": "2018",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A technical essay discussing optimal commit message hygiene and atomic commits. Argues that purposeful, structured histories are critical for tracking down regression roots and ensuring easy codebase traversability."
+    },
+    {
+      "title": "github.com/Qovery/Torii",
+      "url": "https://github.com/Qovery/Torii",
+      "year": "2024",
+      "stars": 1,
+      "gh_stars": 178,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Torii is an open-source developer portal construction kit designed by Qovery. It provides customizable building blocks to easily curate, expose, and manage developer-facing interfaces, bridging complex infrastructure with human-readable operational catalogs."
+    },
+    {
+      "title": "bikeshed.fm: The Bike Shed",
+      "url": "https://bikeshed.thoughtbot.com",
+      "year": "2024",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-focused podcast analyzing code health, automated testing frameworks, and dependency updates. Offers practical strategies on handling deployment scaling issues and code design patterns."
+    },
+    {
+      "title": "Techworld with Nana: Learn DevOps topics easily",
+      "url": "https://www.techworld-with-nana.com",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A premier technical curriculum focused on infrastructure automation, container mechanics, and deployment pipelines. Successfully bridges the gap between raw system administration and cloud native deployment methodologies."
+    },
+    {
+      "title": "thenewstack.io: How Drift Detection and IaC Help Maintain a Secure Infrastructure",
+      "url": "https://thenewstack.io/how-drift-detection-and-iac-help-maintain-a-secure-infrastructure",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details how continuous drift monitoring acts as a primary security perimeter control. Validating resource declarations against cloud runtimes prevents bad actors from executing persistence actions via untracked configuration edits."
+    },
+    {
+      "title": "thenewstack.io: Cloud Drift Detection: How to Resolve Out-of-State Changes",
+      "url": "https://thenewstack.io/cloud-drift-detection-how-to-resolve-out-of-state-changes",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical guide on auditing actual cloud environment states against declarative IaC templates. Details the recovery mechanics necessary to align divergent environments programmatically."
+    },
+    {
+      "title": "What is Configuration Drift?",
+      "url": "https://www.continuitysoftware.com/blog/it-resilience/what-is-configuration-drift",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structural examination of configuration drift in production ecosystems. Addresses how out-of-band manual alterations violate security baselines and introduce operational uncertainty into enterprise deployments."
+    },
+    {
+      "title": "Applying Netflix DevOps Patterns to Windows",
+      "url": "https://netflixtechblog.com/applying-netflix-devops-patterns-to-windows-2a57f2dbbf79?gi=2d33f6ea25bc",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Applying Netflix DevOps Patterns to Windows covering Netflix and DevOps in DevOps (netflixtechblog.com)."
+    },
+    {
+      "title": "blog.devops.dev: Devops Best Practices for Continuous Delivery 🌟",
+      "url": "https://blog.devops.dev/devops-best-practices-for-continuous-delivery-2f0ebbae65c6?gi=b78aeb5c758b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Devops Best Practices for Continuous Delivery 🌟 covering DevOps Docs in DevOps (blog.devops.dev)."
+    },
+    {
+      "title": "cloudbees.com: How to Nail DevOps Governance and Compliance in a Highly Regulated Industry 🌟",
+      "url": "https://www.cloudbees.com/blog/devops-methodology-understanding-the-approach-and-philosophy",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for cloudbees.com: How to Nail DevOps Governance and Compliance in a Highly Regulated Industry 🌟 covering DevOps Docs in DevOps (cloudbees.com)."
+    },
+    {
+      "title": "Debuild",
+      "url": "https://sharif.io",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Debuild covering GPT 3 Tools in DevOps (sharif.io)."
+    },
+    {
+      "title": "Digestible DevOps: The 7 DevOps Practices",
+      "url": "https://levelup.gitconnected.com/digestible-devops-the-7-devops-practices-8bd8b34e1418?gi=2b2636efcded",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Digestible DevOps: The 7 DevOps Practices covering DevOps Docs in DevOps (levelup.gitconnected.com)."
+    },
+    {
+      "title": "Full Cycle Developers at Netflix — Operate What You Build",
+      "url": "https://netflixtechblog.com/full-cycle-developers-at-netflix-a08c31f83249?gi=b0b46c74fee6",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Full Cycle Developers at Netflix — Operate What You Build covering Netflix and DevOps in DevOps (netflixtechblog.com)."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
+    }
+  ]
+}

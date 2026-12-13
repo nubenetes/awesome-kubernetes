@@ -1,0 +1,870 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai-agents-mcp",
+  "title": "AI Agents & MCP",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai-agents-mcp/",
+  "resource_count": 556,
+  "fresh_2025_2026_count": 554,
+  "top_tags": [
+    "[EMERGING]",
+    "[MCP]",
+    "[ENTERPRISE-STABLE]",
+    "[COMMUNITY-TOOL]",
+    "[LLM]",
+    "[GPU]",
+    "[CASE STUDY]",
+    "[AI-AGENTS]"
+  ],
+  "resources": [
+    {
+      "title": "Awesome MCP Servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 96865,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: A community-curated collection of servers implementing the Model Context Protocol. Live Grounding: Aggregates verified integrations linking AI models to tools like relational databases, enterprise APIs, version control providers, and local execution runtimes."
+    },
+    {
+      "title": "vLLM on Kubernetes",
+      "url": "https://github.com/vllm-project/vllm",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 96155,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Integration guides and deployment schemas for hosting vLLM on Kubernetes clusters. Live Grounding: Standardizes memory-efficient LLM serving using PagedAttention. Features rapid integration with Kubernetes HPA (Horizontal Pod Autoscaler) and native Prometheus performance scraping."
+    },
+    {
+      "title": "GitHub MCP Server",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 87194,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Primary collection of production-grade Model Context Protocol (MCP) servers. Live Grounding: Establishes development standards for JSON-RPC 2.0 based message exchange between host agents and enterprise backend systems."
+    },
+    {
+      "title": "AI Agents for Beginners (Microsoft)",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 78998,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Comprehensive multi-lesson engineering curriculum by Microsoft covering the design and deployment of production AI agents. Live Grounding: Covers agentic design patterns, tool use, Model Context Protocol (MCP), multi-agent collaboration, and cloud deployment using Azure AI Foundry and Microsoft Agent Framework."
+    },
+    {
+      "title": "Claude Code Best Practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 68250,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Curated collection of best practices, system prompts, and architecture layouts for Claude Code. Live Grounding: Explores advanced CLI-driven agent workflows, highlighting configuration optimizations, shell integration strategies, and secure execution configurations in local and remote environments."
+    },
+    {
+      "title": "Google Agent Development Kit (ADK)",
+      "url": "https://github.com/google/adk-python",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 22116,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding: Features native support for the Model Context Protocol (MCP), the Agent2Agent (A2A) open interoperability standard, bidirectional audio/video streaming, and one-command deployment to either Google Cloud Vertex AI Agent Engine or containerized GKE/Cloud Run clusters."
+    },
+    {
+      "title": "Skyvern",
+      "url": "https://github.com/Skyvern-ai/Skyvern",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 21899,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: An AI-powered web browser automation agent designed to extract data and execute workflows on complex interfaces. Live Grounding: Translates plain-text instructions into resilient selenium-style interactions, dynamically adapting to DOM mutations and bypassing rigid selector patterns."
+    },
+    {
+      "title": "Microsoft Agent Framework",
+      "url": "https://github.com/microsoft/agent-framework",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14547,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
+    },
+    {
+      "title": "antigravity.google: Google Antigravity Agentic Platform",
+      "url": "https://antigravity.google",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Google's unified development platform and SDK (google-antigravity) for building, evaluating, and deploying stateful AI agents. Enables developers to transition from local prototype builds to secure GKE production environments and leverage the Gemini Enterprise Agent Platform."
+    },
+    {
+      "title": "Claude Academy (Anthropic)",
+      "url": "https://academy.claude.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Free ($0 / €0.00) with free Skilljar certificates. Official Anthropic developer education portal hosting tracks on Claude Code, Model Context Protocol (MCP), and agentic tool use."
+    },
+    {
+      "title": "Hugging Face AI Agents Course",
+      "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[RAG]"
+      ],
+      "summary": "Free ($0 / €0.00) with free verified certificate. Complete vendor-neutral hands-on curriculum spanning smolagents, LangGraph, LlamaIndex, tool calling, and agent evaluation benchmarks."
+    },
+    {
+      "title": "Introduction to Model Context Protocol (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Free ($0 / €0.00) with free certificate. Official hands-on Anthropic course covering MCP server/client architecture, tools, resources, prompts, and protocol transports."
+    },
+    {
+      "title": "Securing Agents with NemoClaw and OpenShell (NVIDIA DLI S-FX-43)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-43+V1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00), 4h browser-based (no local GPU required) hands-on lab with Competency Certificate in EN/ES/PT-BR taking engineers from single LLM API calls to coordinated multi-agent execution inside OpenShell sandboxes with NVIDIA NemoClaw."
+    },
+    {
+      "title": "docs.anthropic.com: Claude Code CLI",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Anthropic's official command-line interface (CLI) tool designed for autonomous agentic software engineering. Claude Code can read codebases, execute commands, run tests, and manage git workflows directly in terminal environments."
+    },
+    {
+      "title": "Strands Agents SDK",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9055,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
+    },
+    {
+      "title": "NVDLI: Securing Agents with NemoClaw and OpenShell (GitHub Lab)",
+      "url": "https://github.com/NVDLI/NemoClawDLI",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Apache-2.0 open-source repository for NVIDIA DLI S-FX-43 enabling developers to build, coordinate, and sandbox autonomous AI agents using OpenClaw/Hermes harnesses and Brev launchables."
+    },
+    {
+      "title": "Codebase Memory MCP",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 48684,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GRAPHRAG]",
+        "[KNOWLEDGE-GRAPH]",
+        "[MCP]",
+        "[SQLITE]",
+        "[TREE-SITTER]"
+      ],
+      "summary": "Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases."
+    },
+    {
+      "title": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 46845,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: A self-hosted, community-first OpenAI-compatible API gateway running on local hardware. Live Grounding: Allows developers to host LLMs, audio-to-text, and image generation services inside Kubernetes without external data dependencies, optimized for consumer-grade and enterprise hardware."
+    },
+    {
+      "title": "Langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 37452,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[EVALUATIONS]",
+        "[LLMOPS]",
+        "[LLM]",
+        "[OBSERVABILITY]"
+      ],
+      "summary": "Langfuse is an end-to-end observability and evaluation platform engineered specifically for Large Language Model applications and AI agents. Curator Insight: It offers deep telemetry, prompt management, and rigorous quality assessment frameworks to transition LLM prototypes into resilient production systems. Live Grounding demonstrates strong enterprise adoption, featuring a comprehensive ecosystem of multi-language SDKs and robust Kubernetes deployment options."
+    },
+    {
+      "title": "Anthropic Cybersecurity Skills",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 36196,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CYBERSECURITY]",
+        "[DE FACTO STANDARD]",
+        "[DEVSECOPS]",
+        "[EMERGING]",
+        "[MCP]",
+        "[MITRE]"
+      ],
+      "summary": "Anthropic Cybersecurity Skills acts as a foundational, AI-native knowledge base that equips autonomous agents with over 817 structured security playbooks mapped to frameworks like MITRE ATT&CK, NIST CSF 2.0, and D3FEND. Utilizing the emerging `agentskills.io` standard and Model Context Protocol (MCP) servers, it enables progressive disclosure and sub-second discovery for agentic platforms including Claude Code, GitHub Copilot, and Cursor. While exceptionally powerful for automating multi-cloud breach scoping and DevSecOps threat hunting, architects must implement strict RBAC boundaries and sandboxed execution when deploying these red-team capabilities within Kubernetes clusters to prevent unintended privilege escalation."
+    },
+    {
+      "title": "FastMCP",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 28527,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[FRAMEWORKS]",
+        "[MCP]",
+        "[PYTHON]"
+      ],
+      "summary": "FastMCP is a foundational Python framework that accelerates the development of Model Context Protocol (MCP) servers by abstracting complex JSON-RPC handling, schema generation, and transport negotiation. Curator Insight: Maintained by PrefectHQ, it allows developers to expose native Python functions as MCP tools via simple decorators, seamlessly integrating with OAuth 2.1 and OpenTelemetry. Live Grounding confirms it as a dominant ecosystem standard, powering a significant majority of current MCP deployments worldwide."
+    },
+    {
+      "title": "OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 17328,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[DOCKER]",
+        "[ENTERPRISE-STABLE]",
+        "[KUBERNETES]",
+        "[LLM]",
+        "[MCP]",
+        "[SANDBOX]"
+      ],
+      "summary": "OpenSandbox provides a highly optimized execution environment tailored for AI agents, offering multi-language SDKs, unified APIs, and Model Context Protocol (MCP) integrations. Curator Insight: Designed to safely execute code and workflows generated by LLMs, it supports Docker and Kubernetes backends with sophisticated container lifecycle management. Live Grounding verifies its maturity, evidenced by integration with leading agentic platforms and robust supply-chain security attestations."
+    },
+    {
+      "title": "100 things we announced at Google I/O 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "* **Curator Insight**: This central compendium catalogs Google's strategic shift from isolated text models to unified, action-oriented agent frameworks like Gemini Spark and Antigravity 2.0. * **Live Grounding**: Enterprise engineering evaluations confirm that the unified API footprint simplifies the deployment of context-aware background agents across complex corporate ecosystems."
+    },
+    {
+      "title": "3 Ways to Boost MoE Inference on NVIDIA DGX Spark",
+      "url": "https://developer.nvidia.com/blog/3-ways-to-boost-moe-inference-on-nvidia-dgx-spark",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DGX-SPARK]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[INFERENCE]",
+        "[MOE]",
+        "[PERFORMANCE-TUNING]"
+      ],
+      "summary": "This engineering deep-dive explores performance optimization techniques for Mixture of Experts (MoE) models running on the NVIDIA DGX Spark platform. By analyzing inference bottlenecks during a batch-size-1 evaluation of the Ling-3.0-flash model, the guide outlines three critical strategies to accelerate token generation and optimize active parameter utilization. These architectural insights are crucial for platform engineers seeking to maximize throughput and minimize latency when deploying frontier-class MoE architectures on distributed hardware."
+    },
+    {
+      "title": "5 Steps to Create SimReady Assets for Robotics with Frontier AI Models",
+      "url": "https://developer.nvidia.com/blog/5-steps-to-create-simready-assets-for-robotics-with-frontier-ai-models",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DIGITAL-TWIN]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]",
+        "[OPENUSD]",
+        "[ROBOTICS]",
+        "[SIMULATION]"
+      ],
+      "summary": "This NVIDIA engineering guide standardizes the creation of SimReady assets for robotics training pipelines, leveraging OpenUSD and frontier AI models to accelerate digital twin construction. Architecturally, it establishes a deterministic workflow for converting raw CAD geometry into physically accurate simulation objects validated by LLMs and vision models. For cloud-native ML platforms, supporting these pipelines necessitates robust GPU scheduling (via K8s DRA) and distributed storage interfaces capable of handling the high-throughput demands of Omniverse simulations."
+    },
+    {
+      "title": "A model guide for the GPT-6 family",
+      "url": "https://openai.com/index/practical-guide-building-gpt-6",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPT-6]",
+        "[GUIDE]",
+        "[LLM]",
+        "[REASONING]"
+      ],
+      "summary": "Curator Insight: With the release of the GPT-6 family (Astra, Sol, Luna), architectural planning for LLM workflows requires rigorous model-to-workload matching rather than blanket deployments. Live Grounding: The October 2026 guide provides explicit implementation patterns for scaling GPT-6 architectures in production environments. It details strategies for optimizing long-running reasoning tasks, tuning prompt complexity, and leveraging Codex for 'computer use' integrations. This serves as a foundational blueprint for AI engineers tasked with moving from prototype orchestration to resilient, multi-step agentic workflows."
+    },
+    {
+      "title": "A new experiment brings better group meetings to Google Beam",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-beam-group-meetings",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "* **Curator Insight**: Leveraging true-to-life volumetric AI rendering, HP Dimension displays, and hardware-accelerated spatial audio, the platform establishes natural eye contact and spatial proximity. * **Live Grounding**: Early pilots demonstrate that Beam mitigates hybrid communication fatigue by accurately mapping spatial sound and non-verbal cues directly to local physical seating arrangements."
+    },
+    {
+      "title": "A new personal finance experience in ChatGPT",
+      "url": "https://openai.com/index/personal-finance-chatgpt",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Integrating banking APIs with conversational LLMs introduces a novel paradigm of context-aware financial planning, shifting attention away from traditional search directories.  Live Grounding: The implementation leverages Plaid to secure read-only access across over 12,000 financial institutions, enabling real-time categorization of expenses and portfolios, though users must carefully manage the inherent third-party connection vectors."
+    },
+    {
+      "title": "A shared playbook for trustworthy third party evaluations",
+      "url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "This document introduces OpenAI's blueprint for conducting reliable and independent evaluations of frontier AI models. *   **Architectural Value**: Shifts the evaluation paradigm from simple prompt-response benchmarks to complex, multi-step environment harnesses. *   **Key Features**: Focuses on eliciting real capabilities, evaluating safeguard robustness, managing reward hacking, and detecting data contamination. *   **Technical Significance**: Establishes standardized auditing practices essential for compliance with global regulations such as the EU AI Act and California's TFAIA."
+    },
+    {
+      "title": "Accelerating a ROS 2 Node with an AI Agent and NVIDIA Isaac ROS",
+      "url": "https://developer.nvidia.com/blog/accelerating-a-ros-2-node-with-an-ai-agent-and-nvidia-isaac-ros",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CUDA]",
+        "[EDGE-AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[ROBOTICS]",
+        "[ROS2]"
+      ],
+      "summary": "Accelerating robotic compute requires moving beyond standalone fast CUDA kernels to optimizing the entire ROS 2 communication graph via zero-copy GPU-resident data transport. Utilizing the rosidl::Buffer and a newly introduced CUDA buffer backend in NVIDIA Isaac ROS 5.0, developers can dramatically reduce latency by eliminating unnecessary CPU memory copies. The provided workflow leverages an AI agent skill to seamlessly migrate existing nodes, providing a resilient blueprint for high-performance edge robotics."
+    },
+    {
+      "title": "Accelerating Dropless MoE Training in JAX with NVIDIA Transformer Engine",
+      "url": "https://developer.nvidia.com/blog/accelerating-dropless-moe-training-in-jax-with-nvidia-transformer-engine",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[JAX]",
+        "[MOE]",
+        "[PERFORMANCE]",
+        "[TRANSFORMER-ENGINE]"
+      ],
+      "summary": "This engineering blog details a breakthrough in Mixture-of-Experts (MoE) training performance, achieving a 10.4x throughput increase (up to 1,068 TFLOPS/GPU) for models like DeepSeek-V3 on GB200 architectures. It focuses on how the NVIDIA Transformer Engine resolves severe inter-GPU communication bottlenecks by introducing specialized kernels designed to process ragged tensors and uneven token distributions. Critical architectural optimizations include JAX host offloading, XLA multistreaming, and grouped GEMM via cuBLASLt. These enhancements effectively eliminate GPU idle times, making dropless MoE training highly efficient at production scale."
+    },
+    {
+      "title": "Accelerating Mamba-2 with High-Performance Forward Pass Kernels in NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/accelerating-mamba-2-with-high-performance-forward-pass-kernels-in-nvidia-cuda-tile",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CUDA]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU-PROGRAMMING]",
+        "[GPU]",
+        "[MAMBA]",
+        "[OPTIMIZATION]"
+      ],
+      "summary": "Engineers from Jane Street and NVIDIA have rewritten the forward pass of the Mamba-2 state-space model using NVIDIA CUDA Tile (cuTile), a Python-based DSL for tile-level GPU programming. By splitting sequences into chunks and utilizing matrix multiplications that leverage Tensor Cores, the custom kernels eliminate memory-bound bottlenecks typical in recurrent architectures. This chunkwise algorithmic optimization drastically accelerates training and prefill phases by abstracting thread- and warp-level scheduling behind high-level primitives."
+    },
+    {
+      "title": "Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel",
+      "url": "https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU-OPTIMIZATION]",
+        "[GPU]",
+        "[LLM-TRAINING]",
+        "[MOE]"
+      ],
+      "summary": "The integration of NVIDIA NeMo AutoModel with Hugging Face Transformers v5 dramatically accelerates the fine-tuning of Mixture-of-Experts (MoE) architectures by introducing dedicated Expert Parallelism (EP). By leveraging DeepEP fused dispatch kernels and orthogonal parallelism meshes, this solution achieves up to 3.7x higher training throughput while significantly reducing per-GPU memory footprint. This provides a zero-friction upgrade path for engineering teams scaling frontier models without modifying their existing PyTorch APIs."
+    },
+    {
+      "title": "Add Runtime Controls to AI Agents with NVIDIA OpenShell",
+      "url": "https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MCP]",
+        "[OPENSHELL]",
+        "[RUNTIME]",
+        "[SECURITY]"
+      ],
+      "summary": "OpenShell 0.1.0 serves as the software-defined execution environment within the broader Open Agent Safety Platform, providing strict API and credential governance. Curator insight indicates it leverages kernel-level sandboxing and formal policy analysis to monitor HTTP, GraphQL, and Model Context Protocol (MCP) traffic. Live grounding demonstrates its compatibility with frameworks like Codex and Claude Code, allowing security teams to implement centralized egress policies and data quarantine protocols without modifying the underlying agent code."
+    },
+    {
+      "title": "Adding MCP Tools to Reachy Mini",
+      "url": "https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[AUTOMATION]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]",
+        "[ROBOTICS]"
+      ],
+      "summary": "Integrating the Model Context Protocol (MCP) into the Reachy Mini platform bridges the gap between digital AI agents and physical robotic manipulation. By leveraging MCP's standardized tool-calling interfaces, Reachy Mini can seamlessly interact with external data sources and complex reasoning engines in real-time. This integration serves as a foundational architecture for deploying context-aware, autonomous robotic systems capable of dynamic problem-solving."
+    },
+    {
+      "title": "Advancing Computer Use with Ironclad",
+      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTIC-AI]",
+        "[COMPUTER-USE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[EVALUATION]",
+        "[WORKFLOW-AUTOMATION]"
+      ],
+      "summary": "Details a research collaboration between OpenAI and Ironclad to train and evaluate AI agents on complex enterprise software configuration workflows. Using rigorous rubric-graded tasks, the study demonstrates GPT-6 Astra achieving a 55% success rate on multi-step legal and procurement setups. *Curator Insight*: This establishes a new evaluation paradigm for computer-use agents, moving beyond basic point-and-click accuracy to grading the architectural validity of the completed workflow across diverse business conditions."
+    },
+    {
+      "title": "Advancing Content Provenance for a Safer, More Transparent AI Ecosystem",
+      "url": "https://openai.com/index/advancing-content-provenance",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Establishing authenticity in generative outputs is a crucial security barrier as synthetic media becomes ubiquitous in corporate workflows.  Live Grounding: Released in May 2026, this post covers OpenAI's adoption of Content Credentials (C2PA standard) and Google's SynthID watermarking.  Architectural Context: - Embeds secure, tamper-evident cryptographic metadata directly into generative model outputs. - Employs deep-learning-based imperceptible watermarking to detect modified synthetic materials. - Provisions public inspection tools to audit media origins and maintain digital trust."
+    },
+    {
+      "title": "AdventHealth advances whole-person care with OpenAI",
+      "url": "https://openai.com/index/adventhealth",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "This case study details AdventHealth's adoption of 'ChatGPT for Healthcare', utilizing a secure, HIPAA-compliant workspace to optimize clinical workflows. The integration automates the drafting of post-discharge summaries and parses disconnected medical records, drastically reducing administrative burden without sacrificing clinical accuracy.  Technical focus areas: - Zero-data-retention APIs and secure BAA execution. - Synthesizing unstructured EHR records into high-density clinical summaries. - Mitigating medical administrative burnout through agent-assisted documentation pipelines."
+    },
+    {
+      "title": "Agentic Resource Discovery: Let agents search",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery-launch",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[ARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]",
+        "[TOOL-CALLING]"
+      ],
+      "summary": "**Curator Insight:** This article unveils the Agentic Resource Discovery (ARD) specification, a foundational layer designed to let autonomous systems search for tools, skills, and peers at runtime. **Live Grounding:** Developed alongside Microsoft and Google, ARD solves the 'hardcoded capability' bottleneck by federating registries for Model Context Protocol (MCP) tools and agentic skills. It represents a critical maturity leap towards fully decentralized, interoperable AI agent networks."
+    },
+    {
+      "title": "AI Native by Design: Lessons Learned from Building NVIDIA TensorRT Model Connect",
+      "url": "https://developer.nvidia.com/blog/ai-native-by-design-lessons-learned-from-building-nvidia-tensorrt-model-connect",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]",
+        "[SOFTWARE-ENGINEERING]",
+        "[TENSORRT]"
+      ],
+      "summary": "The development of NVIDIA TensorRT Model Connect showcases how an open-source project can be architected specifically to support coding agents and automated workflows. The engineering team employed model-family isolation, reversible changes, and GPU-backed validation to establish an 'AI-Native' design pattern. These principles facilitate parallel development and seamless integration, enabling LLM orchestration frameworks to automatically generate, optimize, and deploy AI models with high confidence."
+    },
+    {
+      "title": "Amp goes beyond coding with OpenAI models and agents",
+      "url": "https://openai.com/index/amp-beyond-coding",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPT-6]",
+        "[MCP-READY]",
+        "[MCP]",
+        "[PROPRIETARY-SAAS]",
+        "[SOFTWARE-LIFECYCLE]"
+      ],
+      "summary": "OpenAI's Amp framework redefines automated software lifecycle management by embedding GPT-6 Astra and GPT-Live-1 directly into massive engineering workflows as an agentic control plane. Architecturally, it provides high-velocity code transformation and infrastructure orchestration, though its proprietary SaaS model necessitates strict data residency trade-offs and vendor lock-in compared to permissive OSS alternatives. For cloud-native deployments, Amp utilizes live grounding via the Model Context Protocol (MCP) to securely interface with Kubernetes APIs and CI/CD pipelines, accelerating Day-2 SRE remediation while requiring heavily scrutinized IAM perimeters."
+    },
+    {
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "url": "https://openai.com/index/updated-model-spec",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-ALIGNMENT]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MODEL-SPEC]"
+      ],
+      "summary": "Curator Insight emphasizes the move from rigid stylistic prompts to deep behavioral principles. Live Grounding reveals the updated Model Spec prioritizes objectivity, sound judgment, and faithfulness to human intent, moving away from detailed style guidance to embrace intellectual freedom. This specification acts as a foundational blueprint for architects implementing advanced AI applications that require robust, user-steerable guardrails."
+    },
+    {
+      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+      "url": "https://openai.com/index/anima",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPT-6]",
+        "[GPT-LIVE]",
+        "[HEALTHCARE]"
+      ],
+      "summary": "Curator Insight: The integration of frontier models into highly regulated healthcare environments demonstrates mature AI adoption. Live Grounding evidence confirms Anima processes over 800,000 clinical cases monthly in the UK by deploying GPT-6 and GPT-Live, resulting in a 75% reduction in call wait times. This architecture exemplifies how conversational agents and live APIs can safely expand operational capacity without compromising care standards."
+    },
+    {
+      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+      "url": "https://huggingface.co/blog/announcing-project-protostar",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PIPELINE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]",
+        "[MLOPS]",
+        "[OPEN-SCIENCE]"
+      ],
+      "summary": "Curator Insight: Project ProtoStar tackles the fundamental data ingestion bottleneck for LLM pre-training by systematically standardizing publicly funded scientific research into machine-readable formats. Live Grounding (MCP): Spearheaded by Hugging Face, the initiative enforces strict metadata hygiene, stable semantic identifiers, and transparent dataset lineage, ensuring that foundational AI training loops do not suffer degradation when processing complex, unstructured scientific repositories."
+    },
+    {
+      "title": "Apertus 1.5 Release Notes",
+      "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[OPEN-SCIENCE]",
+        "[SOVEREIGN-AI]"
+      ],
+      "summary": "* **Curator Insight:** The release of Apertus 1.5 by the Swiss AI Initiative marks a pivotal maturity milestone for European sovereign AI, establishing a fully open-science foundation for enterprise deployments. * **Live Grounding:** October 2026 documentation confirms that the Apache 2.0 licensed 8B and 70B models have integrated early-fusion multimodal capabilities, improved tool-use, and an expansive 262,144-token context window alongside a dedicated 'thinking mode' for complex reasoning. * **Architectural Implications:** For Cloud-Native operators, Apertus 1.5 is optimized for Kubernetes-based inference orchestration via frameworks like vLLM, prioritizing complete data transparency and supply chain security over the opaque architectures of commercial frontier models."
+    },
+    {
+      "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+      "url": "https://openai.com/index/asana-browser-agent",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTOMATION]",
+        "[BROWSER-AGENTS]",
+        "[CASE STUDY]",
+        "[COST-OPTIMIZATION]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Asana leveraged GPT-6 Astra running in Codex to autonomously analyze and optimize its StackAI browser automation agent, ultimately transitioning the workflow to GPT-6.1 Sol. This AI-directed experimentation resulted in an architecture that runs 5x faster and is 76x cheaper, empowering developers to navigate websites and extract data without writing manual scripts. *Curator Insight:* The use of frontier AI to benchmark and refactor agentic workflows demonstrates a self-optimizing development lifecycle, where human constraints are bypassed through massive parallel testing of agent topologies."
+    },
+    {
+      "title": "Atlassian and OpenAI Expand Strategic Partnership",
+      "url": "https://openai.com/index/atlassian-partnership",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTIC-AI]",
+        "[ATLASSIAN]",
+        "[EMERGING]",
+        "[ENTERPRISE-CONTEXT]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Explores the expanded strategic partnership between Atlassian and OpenAI to integrate frontier models into the Rovo AI agent and the broader Atlassian Teamwork Graph. This integration allows AI to reason securely across Jira, Confluence, and Bitbucket data, synthesizing cross-team dependencies and executing autonomous actions. *Curator Insight*: By binding state-of-the-art LLMs to deep enterprise context through protocols like MCP, this deployment bridges the gap between generic chat interfaces and actionable, permission-aware engineering workflows."
+    },
+    {
+      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTS]",
+        "[AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[SYNTHETIC-DATA]"
+      ],
+      "summary": "ServiceNow-AI unveils AutoSynthData, an advanced pipeline designed to programmatically generate domain-specific training data for enterprise agents. The solution mitigates the notorious cold-start problem in enterprise AI by synthesizing high-fidelity, workflow-aligned datasets without requiring exhaustive manual annotation. By leveraging this framework, engineering teams can rapidly iterate on specialized agent capabilities, bridging the gap between foundational models and enterprise-grade reliability."
+    },
+    {
+      "title": "Baseten on Hugging Face Inference Providers",
+      "url": "https://huggingface.co/blog/baseten",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[INFERENCE]",
+        "[MLOPS]",
+        "[SERVERLESS]"
+      ],
+      "summary": "Baseten has officially integrated with the Hugging Face Hub as an Inference Provider, allowing developers to deploy serverless endpoints natively from model repository pages. This integration spans frontier architectures, bridging model discovery directly with auto-scaling deployment. *Curator Insight*: By eliminating the platform engineering friction between model registries and backend serving, this seamless pipeline accelerates the commoditization of AI deployment in enterprise architectures."
+    },
+    {
+      "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+      "url": "https://huggingface.co/blog/allenai/benchmirt",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[EVALUATION]",
+        "[IRT]",
+        "[LLM-BENCHMARKS]",
+        "[LLM]"
+      ],
+      "summary": "The Allen Institute for AI (Ai2) has developed BenchMIRT, an advanced auditing methodology that applies Item Response Theory (IRT) to evaluate LLM benchmarks at the granular prompt level. The analysis reveals that many safety and bias tests inadvertently measure fundamental reasoning capabilities, leading to confounded scoring. This provides AI researchers with a crucial empirical framework for refining benchmark purity and interpreting model evaluation data correctly."
+    }
+  ]
+}

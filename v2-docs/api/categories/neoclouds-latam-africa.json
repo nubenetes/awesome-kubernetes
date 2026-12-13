@@ -1,0 +1,251 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-latam-africa",
+  "title": "Latin America & Africa AI Cloud Hubs",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-latam-africa/",
+  "resource_count": 17,
+  "fresh_2025_2026_count": 17,
+  "top_tags": [
+    "[EMERGING]",
+    "[NEOCLOUD]",
+    "[GPU]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "Africa Data Centres (Pan-African Carrier-Neutral DCs)",
+      "url": "https://www.africadatacentres.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Cassava Technologies data center arm operating interconnected high-density campuses in Johannesburg, Nairobi, Lagos, Cape Town, and Accra ready for GPU Neocloud cages."
+    },
+    {
+      "title": "Ascenty Carrier-Neutral Data Centers (Brazil, Chile, Mexico, Colombia)",
+      "url": "https://ascenty.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Latin America's largest colocation footprint (30+ Tier III+ data centers interconnected by proprietary fiber) hosting cloud on-ramps and private enterprise AI racks."
+    },
+    {
+      "title": "Cassava AI: Africa Sovereign NVIDIA AI Factory",
+      "url": "https://www.cassava.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Africa's first continental NVIDIA Cloud Partner initiative deploying thousands of liquid-cooled GPUs locally to keep African healthcare, fintech, and agricultural AI data inside African jurisdictions."
+    },
+    {
+      "title": "Cassava Technologies: Continental African Infrastructure",
+      "url": "https://www.cassavatechnologies.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Pan-African technology group rolling out sovereign fiber, cybersecurity, and clean-energy AI infrastructure across South Africa, Kenya, Nigeria, Egypt, and Morocco."
+    },
+    {
+      "title": "Cirion Technologies LatAm Fiber and Cloud DCs",
+      "url": "https://www.ciriontechnologies.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Pan-regional Latin American fiber and 18-data-center network providing direct subsea backhaul (Brazil/Chile/Argentina/Peru) for sovereign enterprise GPU pods and regional inference POPs."
+    },
+    {
+      "title": "Digital Realty Sao Paulo Hyperscale AI Campuses",
+      "url": "https://www.digitalrealty.com/data-centers/americas/sao-paulo",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "High-density carrier-neutral Sao Paulo campuses connecting Latin American AI workloads into IX.br (PTT Metro) and transatlantic/regional financial networks."
+    },
+    {
+      "title": "Elea Data Centers: Sustainable Edge and AI Hubs (Brazil)",
+      "url": "https://eleadatacenters.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Brazilian carrier-neutral data center network launching Rio AI City and Sao Paulo high-density facilities running 100% hydro renewable energy under LGPD compliance."
+    },
+    {
+      "title": "IX.br (Brazil Internet Exchange / PTT Metro)",
+      "url": "https://ix.br",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "One of the world's highest-traffic national Internet Exchange systems interconnecting 35+ Brazilian metropolitan peering points for sub-10ms sovereign cloud and AI inference routing."
+    },
+    {
+      "title": "KIO Data Centers (Mexico, LatAm and Spain Bridge)",
+      "url": "https://www.kio.tech/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Major Mexican and pan-regional enterprise cloud and colocation operator connecting US/Texas low-cost power markets with Queretaro, Mexico City, Colombia, and Spain via EllaLink/Atlantic links."
+    },
+    {
+      "title": "Liquid Intelligent Technologies Pan-African Fiber",
+      "url": "https://liquid.tech",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Over 110,000 km continental fiber backbone interconnecting East-West-South African cloud regions and powering distributed AI Factory edge-to-core transit."
+    },
+    {
+      "title": "Magalu Cloud: Brazilian Sovereign Public Cloud and GPUs",
+      "url": "https://magalu.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "100% Brazilian-owned public cloud offering BRL-billed Kubernetes, object storage, and GPU instances across Sao Paulo and Northeast Brazil without US CLOUD Act exposure."
+    },
+    {
+      "title": "MTN Group Cloud and Enterprise Infrastructure",
+      "url": "https://www.mtn.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Africa's largest mobile network and enterprise infrastructure operator partnering on sovereign fintech, localized AI inference, and national telecom cloud platforms."
+    },
+    {
+      "title": "ODATA (Aligned Data Centers LatAm)",
+      "url": "https://odatadc.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Pan-Latin American hyperscale operator delivering Delta Cube liquid-cooled AI campuses across Sao Paulo, Queretaro (Mexico), Santiago (Chile), and Bogota."
+    },
+    {
+      "title": "Raxio Group Tier III African Data Centers",
+      "url": "https://raxiogroup.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Carrier-neutral Tier III colocation builder delivering sovereign low-latency infrastructure across emerging East, West, and Central African markets (Uganda, Ethiopia, Cote d'Ivoire, DRC, Angola)."
+    },
+    {
+      "title": "Scala Data Centers: Hyperscale Sustainable AI Campuses (LatAm)",
+      "url": "https://scaladatacenters.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Latin American hyperscale data center platform anchored by Tambore (Sao Paulo) AI City campuses engineered for high-density liquid-cooled GPU clusters across Brazil, Chile, Mexico, and Colombia."
+    },
+    {
+      "title": "SONDA Sovereign Cloud and Enterprise AI (Chile and LatAm)",
+      "url": "https://www.sonda.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Leading Chilean and pan-Latin American IT integrator operating Tier III+/IV regional cloud data centers and sovereign enterprise AI deployments across 10+ countries."
+    },
+    {
+      "title": "Teraco Data Environments and NAPAfrica (South Africa)",
+      "url": "https://www.teraco.co.za",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Africa's largest vendor-neutral data center and interconnection platform (Johannesburg, Cape Town, Durban) backed by utility-scale solar wheeling for regional cloud and AI pods."
+    }
+  ]
+}

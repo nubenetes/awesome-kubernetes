@@ -1,0 +1,756 @@
+{
+  "okf_version": "0.3",
+  "slug": "devsecops",
+  "title": "DevSecOps",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/devsecops/",
+  "resource_count": 365,
+  "fresh_2025_2026_count": 113,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[EBPF]",
+    "[CASE STUDY]"
+  ],
+  "resources": [
+    {
+      "title": "aquasecurity/trivy: Unified Security and Misconfiguration Scanner for Terraform",
+      "url": "https://github.com/aquasecurity/trivy",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 38914,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]",
+        "[SECURITY]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Industry-standard open-source scanner (superseding tfsec) that detects security misconfigurations, policy violations, and exposed secrets across Terraform HCL, plan files, and modules."
+    },
+    {
+      "title": "hashicorp/vault",
+      "url": "https://github.com/hashicorp/vault",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 36454,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier multi-cloud secret manager, data protection engine, and dynamic credential broker. Despite HashiCorp's BSL license shifts, it remains the backbone of enterprise Zero Trust architectures, enabling ephemeral database credentials and granular IAM management across thousands of microservices."
+    },
+    {
+      "title": "github.com/goauthentik/authentik",
+      "url": "https://github.com/goauthentik/authentik",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 26187,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "authentik is an open-source identity infrastructure built to provide modern Single Sign-On (SSO), Multi-Factor Authentication (MFA), and fine-grained user access rules. It integrates with Kubernetes deployments using a highly scalable microservice design. This platform allows teams to build complex access policies for internal services and external applications alike."
+    },
+    {
+      "title": "argon2-cffi",
+      "url": "https://argon2-cffi.readthedocs.io/en/stable",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]"
+      ],
+      "summary": "The recommended CFFI Python interface for Argon2, the winner of the Password Hashing Competition. Provides extreme resistance against CPU-intensive and GPU-based parallel hardware attack mechanisms. Excellent for hashing secrets and credentials inside authentication backend APIs."
+    },
+    {
+      "title": "cryptography.io: scrypt (cryptography)",
+      "url": "https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Implements the scrypt algorithm within Python's premier cryptography package, enabling customization of CPU, memory, and parallelization parameters. Ideal for highly customized cryptographic backends requiring precise control over memory-hard functions."
+    },
+    {
+      "title": "docs.python.org: scrypt (standard library)",
+      "url": "https://docs.python.org/3/library/hashlib.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides built-in, low-level access to the scrypt key derivation function inside Python's native standard library (hashlib). This ensures robust password protection out-of-the-box without requiring compilation of external binary packages."
+    },
+    {
+      "title": "keycloak.org",
+      "url": "https://www.keycloak.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The industry-standard open-source Identity and Access Management platform. Native support for OpenID Connect, OAuth 2.0, and SAML enables centralized authentication and fine-grained authorization policies. Its modern Quarkus-based runtime ensures low memory overhead and rapid scaling in cloud-native deployments."
+    },
+    {
+      "title": "vaultproject.io",
+      "url": "https://developer.hashicorp.com/vault",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "The master developer resource and documentation portal for the HashiCorp Vault ecosystem. Offers structured learning paths, architectural guides, and configuration references for implementing secure secret storage, PKI engines, and dynamic credential brokers."
+    },
+    {
+      "title": "sops: Simple and flexible tool for managing secrets 🌟",
+      "url": "https://github.com/getsops/sops",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 23580,
+      "gh_license": "MPL-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "An essential open-source tool for file-level encryption inside configuration management pipelines. SOPS supports partial file encryption for formats like YAML, JSON, and ENV, integrating natively with AWS KMS, GCP KMS, Azure Key Vault, HashiCorp Vault, age, and PGP. It is highly valued in GitOps workflows for its ability to securely commit encrypted configurations."
+    },
+    {
+      "title": "github.blog: Safeguard your containers with new container signing capability in GitHub Actions (cosign)",
+      "url": "https://github.blog/security/supply-chain-security/safeguard-container-signing-capability-actions",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Establishes secure container build pipelines by integrating Sigstore Cosign directly with GitHub Actions. It leverages GitHub's OIDC provider to eliminate static private keys, signing container images with ephemeral, keyless certificates. This infrastructure drastically reduces credential leakage vectors in automated build environments."
+    },
+    {
+      "title": "infosecwriteups.com: How I Discovered Thousands of Open Databases on AWS",
+      "url": "https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32?gi=e33fed68a2fb",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for infosecwriteups.com: How I Discovered Thousands of Open Databases on AWS covering Introduction in Devsecops (infosecwriteups.com)."
+    },
+    {
+      "title": "itnext.io: Manage Auto-generated Secrets In Your Helm Charts 🌟",
+      "url": "https://itnext.io/manage-auto-generated-secrets-in-your-helm-charts-5aee48ba6918?gi=7fbfeb99508d",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Manage Auto-generated Secrets In Your Helm Charts 🌟 covering Helm Charts Security. Helm Secrets in Devsecops (itnext.io)."
+    },
+    {
+      "title": "github.com/prowler-cloud/prowler 🌟🌟",
+      "url": "https://github.com/prowler-cloud/prowler",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15093,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard tool for Cloud Security Posture Management (CSPM). It systematically audits multi-cloud infrastructures against CIS benchmarks, GDPR, and PCI-DSS rules, outputting detailed security posture reviews and compliance logs."
+    },
+    {
+      "title": "Git Credential Manager Core",
+      "url": "https://github.com/git-ecosystem/git-credential-manager",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9420,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Git Credential Manager is a secure, cross-platform helper that simplifies multi-factor authentication for hosts like GitHub, GitLab, and Azure DevOps. It securely stores credentials in platform-native keychains, abstracting token lifecycle management away from developers."
+    },
+    {
+      "title": "Clair",
+      "url": "https://github.com/quay/clair",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 11082,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly scalable, API-driven container vulnerability static analysis engine. Clair analyzes image layers against indexed vulnerability databases and is integrated as a core scanning backend in enterprise-grade container registries like Quay and Harbor."
+    },
+    {
+      "title": "Pomerium",
+      "url": "https://github.com/pomerium/pomerium",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5067,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Pomerium acts as an identity-aware, security-oriented context reverse proxy designed to establish robust Zero Trust access policies without relying on client-side VPN installations. It integrates with enterprise SSO providers to secure endpoints. Architecturally, it enforces contextual verification at the application layer, dramatically minimizing external attack vectors."
+    },
+    {
+      "title": "deepfence/ThreatMapper 🌟",
+      "url": "https://github.com/deepfence/ThreatMapper",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5327,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "ThreatMapper is an open-source Cloud Native Application Protection Platform (CNAPP) designed by Deepfence. It maps runtime behaviors to trace attack paths across networks and registries, highlighting vulnerable exposed services. This tool helps security teams prioritize remediation efforts based on actual threat exposure."
+    },
+    {
+      "title": "KubeLinter",
+      "url": "https://github.com/stackrox/kube-linter",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3527,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise-grade static analyzer for raw Kubernetes manifest files and Helm charts. Translates security benchmarks, privileged container checks, and missing resource limits into actionable DevOps signals."
+    },
+    {
+      "title": "GoogleContainerTools/container-structure-test",
+      "url": "https://github.com/GoogleContainerTools/container-structure-test",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 2501,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "The official repository for Google's `container-structure-test`. Details a powerful unit testing framework that validates container image structures (checking file layouts, metadata keys, variable exports, and executable output states) without actually running the target container environment."
+    },
+    {
+      "title": "pyca/bcrypt",
+      "url": "https://github.com/pyca/bcrypt",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1508,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides high-performance, secure-by-default C bindings for the bcrypt password hashing algorithm in Python applications. Widely trusted for protecting stored passwords against offline dictionary attacks through adjustable work factors."
+    },
+    {
+      "title": "cybersecsi/HOUDINI: Hundreds of Offensive and Useful Docker Images for' Network Intrusion",
+      "url": "https://github.com/cybersecsi/HOUDINI",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 1262,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "HOUDINI gathers hundreds of preconfigured container images loaded with security tools, intrusion modules, and network diagnostic utilities. While its maintenance frequency has decreased, the structure provides a historical repository for testing setups. It is used primarily by forensic professionals looking for standardized local testing setups."
+    },
+    {
+      "title": "Azure Key Vault to Kubernetes",
+      "url": "https://github.com/SparebankenVest/azure-key-vault-to-kubernetes",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 452,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The underlying GitHub repository for the `akv2k8s` project. Features Kubernetes Custom Resource Definitions (CRDs) like `AzureKeyVaultSecret` that run-loop to synchronize Azure credentials into physical Kubernetes secrets. Useful for architectures requiring strict backward compatibility with native Kubernetes secret bindings."
+    },
+    {
+      "title": "yahoo/check-log4j",
+      "url": "https://github.com/yahoo/check-log4j",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 168,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Yahoo's archived, command-line tool designed to detect vulnerable Log4j JAR instances within mounted folder structures and container layers. It uses local binary scanning patterns to identify vulnerabilities, making it a reliable reference for building custom forensic scanning tools."
+    },
+    {
+      "title": "proferosec/log4jScanner",
+      "url": "https://github.com/proferosec/log4jScanner",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 489,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A community-focused scanning utility designed to recursively inspect complex directory structures and nested archives for vulnerable Log4j libraries. It is a highly useful offline scanner for validating legacy artifacts and directory paths without needing dynamic agents or runtimes."
+    },
+    {
+      "title": "google/log4jscanner",
+      "url": "https://github.com/google/log4jscanner",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 1560,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Google's high-speed scanning utility developed to locate vulnerable Log4j dependencies within local file structures and directory trees. Written in Go, it parses unpackaged Java archives to identify compromised signatures. It is an excellent tool for performing fast, offline validation on build artifacts."
+    },
+    {
+      "title": "Maelstromage/Log4jSherlock",
+      "url": "https://github.com/Maelstromage/Log4jSherlock",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 108,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A Python utility designed to scan compiled archives (JAR, WAR, EAR) for compromised Log4j classes. While its active maintenance has slowed, the script remains a useful reference for performing offline filesystem audits on legacy systems. It provides clear patterns for searching deep directory structures."
+    },
+    {
+      "title": "oauth2-proxy/oauth2-proxy: OAuth2 Proxy 🌟",
+      "url": "https://github.com/oauth2-proxy/oauth2-proxy",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 14517,
+      "gh_license": "MIT",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A highly resilient reverse-proxy written in Go that validates user identities using OAuth2, OpenID Connect, or third-party providers. Implements stateful session storage, upstream header propagation, and custom claims verification. *Curator Insight vs. Live Grounding*: Confirmed as a stable, ubiquitous standard in modern cloud-native topologies for securing raw backend endpoints without code modifications."
+    },
+    {
+      "title": "Building an Adaptive Agentic Cybersecurity System with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/building-an-adaptive-agentic-cybersecurity-system-with-nvidia-nemotron",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTIC-AI]",
+        "[CYBERSECURITY]",
+        "[DE FACTO STANDARD]",
+        "[EBPF]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NEMOTRON]",
+        "[THREAT-HUNTING]"
+      ],
+      "summary": "**Curator Insight**: The integration of agentic AI into cybersecurity operations enables systems to pursue complex defensive objectives over extended temporal horizons. **Live Grounding**: NVIDIA and CrowdStrike have co-developed an adaptive cybersecurity system leveraging open Nemotron models and Falcon telemetry. This architecture implements a validation-first approach via specialized agent harnesses, empowering security teams to automate threat hunting, incident response, and continuous posture management against sophisticated adversarial attacks."
+    },
+    {
+      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "url": "https://openai.com/index/cloudflare-cyber",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-SECURITY]",
+        "[CASE STUDY]",
+        "[DAYBREAK]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[VULNERABILITY-MANAGEMENT]",
+        "[WAF]"
+      ],
+      "summary": "Cloudflare has integrated OpenAI's Daybreak models into its Vulnerability Discovery and Remediation pipeline to enhance edge network security. The service combines real-time threat telemetry with AI-driven code analysis, allowing models to investigate vulnerabilities, validate evidence, and propose structural fixes. Beyond suggesting patches, the system generates custom Web Application Firewall (WAF) rules to instantly reduce exposure while human developers review the proposed code changes. This creates an automated, end-to-end security workflow from discovery to edge mitigation."
+    },
+    {
+      "title": "CodeRabbit leverages GPT-6.1 Sol to scale deep code security analysis",
+      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[CI-CD]",
+        "[CODE-SECURITY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "CodeRabbit has integrated the newly released GPT-6.1 Sol model to power its automated code review and security analysis platform. By leveraging Sol's superior reasoning and highly optimized cached input pricing, CodeRabbit can ingest massive, cross-repository contexts to detect subtle vulnerabilities without incurring prohibitive API costs. This implementation showcases the architectural viability of deploying frontier AI models in high-frequency CI/CD pipelines."
+    },
+    {
+      "title": "commjoen/wrongsecrets: OWASP WrongSecrets",
+      "url": "https://github.com/commjoen/wrongsecrets",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "OWASP WrongSecrets is an interactive training app containing purposely exposed secrets across various cloud-native scenarios (e.g., inside Docker layers, K8s configs, cloud stores). Excellent for developer training, team labs, and security awareness auditing."
+    },
+    {
+      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+      "url": "https://openai.com/index/empowering-cyber-defenders",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-GOVERNANCE]",
+        "[CYBERSECURITY]",
+        "[DE FACTO STANDARD]",
+        "[DEFENSE]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[POLICY]"
+      ],
+      "summary": "Addressing the dual-use nature of frontier AI in cybersecurity, OpenAI published a strategic blueprint focused on empowering cyber defenders. The framework outlines actionable pillars, including democratizing access to defensive AI tools, coordinating resilience across government and industry, and strengthening security around powerful frontier models. Recognizing that adversaries leverage AI to scale attacks, the initiative advocates for proactive public-private partnerships to distribute agentic defense capabilities globally."
+    },
+    {
+      "title": "Enabling Private High-Performance Production AI Inference with NVIDIA Confidential Computing",
+      "url": "https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CONFIDENTIAL-COMPUTING]",
+        "[DATA-PRIVACY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[TENSORRT]"
+      ],
+      "summary": "NVIDIA Confidential Computing secures sensitive LLM inference workloads by applying memory encryption at the silicon level without severe performance degradation. Curator insight explains that TensorRT LLM integrates CC-aware memory selection and asynchronous host-to-device transfers to bypass encrypted payload bottlenecks during the decoding phase. Live grounding confirms that when deployed on Blackwell hardware, this architecture maintains high throughput with latency overheads strictly contained between 1.2% and 4.3%, ensuring enterprise data privacy under strict regulatory compliance."
+    },
+    {
+      "title": "How Block is building AI-powered security with OpenAI technology",
+      "url": "https://openai.com/index/block-ai-powered-security",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-DRIVEN-DEFENSE]",
+        "[AUTOMATION]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[VULNERABILITY-MANAGEMENT]"
+      ],
+      "summary": "Block utilizes the OpenAI Daybreak platform as the foundation of its Defense Factory, enabling AI-driven vulnerability discovery, detection, and autonomous hunting. The architecture routes tasks to specialized models, drastically reducing the time required to patch vulnerabilities from human intent to action. *Curator Insight:* By integrating AI directly into their security harness, Block effectively counters the traditional attacker advantage, demonstrating a highly optimized workflow that performs thousands of autonomous analyst-hours per quarter."
+    },
+    {
+      "title": "How Check Point accelerates vulnerability research with Daybreak",
+      "url": "https://openai.com/index/check-point-daybreak",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-DEFENSE]",
+        "[CASE STUDY]",
+        "[CYBERSECURITY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[THREAT-INTELLIGENCE]"
+      ],
+      "summary": "Check Point has integrated the OpenAI Daybreak Defense Network to dramatically accelerate its vulnerability research and threat mitigation processes. By leveraging frontier cybersecurity models, security teams can rapidly analyze complex attack paths, identify code misconfigurations, and deploy autonomous network defenses in minutes. This integration underscores the transformative impact of LLM-driven threat intelligence on enterprise security operations."
+    },
+    {
+      "title": "Microsoft Security Copilot",
+      "url": "https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An enterprise AI-powered security analysis assistant integrating massive telemetry data with advanced language models. It accelerates incident response, simplifies threat hunting, and automates multi-cloud security posture analysis across IT environments."
+    },
+    {
+      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+      "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-SECURITY]",
+        "[CASE STUDY]",
+        "[DEFENSE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[VULNERABILITY-RESEARCH]"
+      ],
+      "summary": "The 'Patch the Planet' initiative demonstrates the defensive capabilities of frontier AI models like GPT-5.6 Sol in large-scale cybersecurity. By discovering critical zero-day vulnerabilities in ubiquitous software such as PHP, OpenAI facilitated a coordinated global response alongside maintainers and partners like Cloudflare and Wiz. This proactive approach established a 'Defender's Window,' enabling organizations to develop and deploy patches and protections ahead of public disclosure. To further scale this effort, OpenAI pledged $1 billion in subsidized Daybreak access for frontline defenders."
+    },
+    {
+      "title": "Securing our frontier model training environment",
+      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-SECURITY]",
+        "[CYBERSECURITY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[RED-TEAMING]"
+      ],
+      "summary": "Curator Insight: Securing the training environments of frontier AI models requires defense-in-depth strategies. Live Grounding evidence details OpenAI's approach to strengthening containment for internal evaluations, employing their most advanced models to actively red-team infrastructure boundaries. This represents a critical shift toward AI-assisted cybersecurity and high-compute containment engineering."
+    },
+    {
+      "title": "SentinelOne cuts malware analysis from weeks to hours with OpenAI Daybreak",
+      "url": "https://openai.com/index/sentinelone",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-DRIVEN-DEFENSE]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MALWARE-ANALYSIS]",
+        "[SECURITY]"
+      ],
+      "summary": "SentinelOne leverages the OpenAI Daybreak cybersecurity platform to accelerate the reverse engineering of sophisticated malware, reducing analysis time from weeks to hours. By orchestrating models like GPT-6.1 Sol and GPT-5.6 Cyber, the architecture allows defenders to map the broader malware landscape and correlate threat telemetry at scale. *Curator Insight:* This deployment highlights the strategic value of specialized AI reasoning in cybersecurity, effectively turning threat signals into actionable intelligence while keeping human accountability at the center of architectural decisions."
+    },
+    {
+      "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+      "url": "https://openai.com/index/sophos",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-DRIVEN-DEFENSE]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MDR]",
+        "[THREAT-HUNTING]"
+      ],
+      "summary": "Operating the world's largest agentic Security Operations Center (SOC), Sophos integrates the OpenAI Daybreak cybersecurity platform across its Managed Detection and Response (MDR) services to slash threat investigation times by 96%. This architecture embeds frontier AI capabilities directly into defensive workflows, enabling machine-speed vulnerability discovery and remediation at scale. *Curator Insight:* By bridging the gap between frontier intelligence and practical incident response, Sophos exemplifies how MSSPs can provide advanced, automated threat intelligence to organizations that lack the resources for in-house model deployment."
+    },
+    {
+      "title": "Staying Evergreen: How we automated secure access and repo hygiene in a shared org",
+      "url": "https://github.blog/engineering/platform-security/staying-evergreen-how-we-automated-secure-access-and-repo-hygiene-in-a-shared-org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTOMATION]",
+        "[CASE STUDY]",
+        "[DEVSECOPS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GITHUB-ACTIONS]"
+      ],
+      "summary": "Evergreen demonstrates an enterprise-grade pattern for scalable organization hygiene, automating outside collaborator access reviews and stale-repository archival. Built entirely on native GitHub primitives—including scheduled Actions, webhooks, and issue-ops—the system implements a fail-secure protocol where unanswered access requests automatically default to revocation. This architecture effectively eliminates the manual overhead of security maintenance in shared tenant environments."
+    },
+    {
+      "title": "git-secret.io",
+      "url": "https://git-secret.io",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A bash-based tool for encrypting sensitive files inside Git repositories using GPG keys. It ensures configuration files containing private keys or credentials can be stored in public repos while remaining inaccessible to unauthorized eyes."
+    },
+    {
+      "title": "cloud.google.com: Analyze secrets with Cloud Asset Inventory",
+      "url": "https://docs.cloud.google.com/secret-manager/docs/analyze-resources",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces GCP-native tools and asset inventories designed to analyze and scan resource metadata for exposed secrets. Helps security teams audit access control policies, verify Secret Manager integration parameters, and enforce organizational IAM constraints dynamically."
+    },
+    {
+      "title": "dev.to: KeyCloak with Nginx Ingress",
+      "url": "https://dev.to/aws-builders/keycloak-with-nginx-ingress-6fo",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides configuration patterns for exposing Keycloak behind an Nginx Ingress Controller in Kubernetes. Walks through configuring SSL termination, proxy headers, path rewrites, and secure cookie forwarding, avoiding common proxy-looping and domain-mismatch pitfalls."
+    },
+    {
+      "title": "blog.chainguard.dev: How To Verify Cosigned Container Images In Amazon ECS",
+      "url": "https://www.chainguard.dev/unchained",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details architectural patterns for validating Cosigned container images within Amazon ECS workloads. It addresses the runtime gap in AWS by introducing automated signature verification prior to task execution. Highly relevant for enterprises extending Zero Trust paradigms to managed container runtimes."
+    },
+    {
+      "title": "confluent.io: How to Manage Secrets for Confluent with Kubernetes and HashiCorp Vault",
+      "url": "https://www.confluent.io/blog/manage-secrets-with-kubernetes-and-hashicorp-vault",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "An enterprise guide mapping out integrations between HashiCorp Vault, Kubernetes, and Confluent Platform instances. Demonstrates automating certificate rotation, encrypting Kafka payloads, and dynamically fetching client authentication credentials directly from Vault engines."
+    },
+    {
+      "title": "developers.redhat.com: Protect secrets in Git with the clean/smudge filter",
+      "url": "https://developers.redhat.com/articles/2022/02/02/protect-secrets-git-cleansmudge-filter",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explains the deployment of Git clean/smudge filters as a local workstation guardrail. This configuration transparently encrypts and decrypts sensitive file values during Git staging and checkout processes, preventing accidental upstream exposure of raw development secrets."
+    },
+    {
+      "title": "Kapitan",
+      "url": "https://kapitan.dev",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source configuration management engine built to generate clean declarative configurations (Kubernetes manifests, Terraform, Ansible) using Python and Jsonnet. Kapitan simplifies managing configurations for multiple environments by using a single source of truth."
+    },
+    {
+      "title": "smallstep.com: How to Handle Secrets on the Command Line 🌟",
+      "url": "https://smallstep.com/blog/command-line-secrets",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Outlines mechanisms for handling secrets securely on local developer terminals, preventing credentials from entering process tables or shell command histories. Covers configuration variables, pipeline redirections, and utilizing memory-backed file filesystems."
+    },
+    {
+      "title": "sysdig.com: How to secure Kubernetes deployment with signature verification",
+      "url": "https://www.sysdig.com/blog/secure-kubernetes-deployment-signature-verification",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Guides engineers through implementing admission controllers in Kubernetes to enforce container signature verification. Using tools like Kyverno or Connaisseur with Cosign, it ensures only cryptographically verified images can be scheduled. This mitigates unauthorized registry tampering and malicious image injections."
+    }
+  ]
+}

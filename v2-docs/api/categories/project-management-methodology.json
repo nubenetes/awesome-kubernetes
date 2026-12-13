@@ -1,0 +1,684 @@
+{
+  "okf_version": "0.3",
+  "slug": "project-management-methodology",
+  "title": "Project Management Methodology",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/project-management-methodology/",
+  "resource_count": 91,
+  "fresh_2025_2026_count": 0,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[SOVEREIGN-EU]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "mariocortes.net: La crisis de seniority",
+      "url": "https://www.mariocortes.net/la-crisis-de-seniority",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An analytical essay investigating the modern 'seniority crisis' within software engineering, characterized by developers securing Senior titles prematurely during hyper-growth hiring cycles. Outlines the technical, architectural, and systemic gaps that result when teams lack developers with deep lifecycle experience, proposing structured engineering mentoring and rigorous promotion criteria."
+    },
+    {
+      "title": "estrategiadeproducto.com: La espiral de mierda",
+      "url": "https://www.estrategiadeproducto.com/p/evitar-caer-espiral-de-mierda",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Synthesizes a critical systemic anti-pattern in software development where short-term delivery pressures result in technical debt compromises, creating architectural degradation and a complete collapse of engineering velocity. Highlights tactical pathways for engineering managers to defend refactoring cycles and architectural stability."
+    },
+    {
+      "title": "newsletter.pragmaticengineer.com: Engineering Leadership Skill Set Overlaps",
+      "url": "https://newsletter.pragmaticengineer.com/p/engineering-leadership-skillset-overlaps",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Synthesizes the overlapping skill sets required among senior technical roles, such as Engineering Managers, Tech Leads, and Product Managers. Clearly demarcates boundaries of accountability regarding system execution, architecture, and strategy, offering a model to coordinate these highly interdependent engineering pillars."
+    },
+    {
+      "title": "blog.pragmaticengineer.com: How Big Tech Runs Tech Projects and the Curious Absence of Scrum",
+      "url": "https://blog.pragmaticengineer.com/project-management-at-big-tech",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A seminal critique of Scrum frameworks within modern hyper-scale technology companies. Contrasts classical prescriptive Scrum ceremonies with the pragmatism found in Big Tech, which prioritizes engineer-led planning, asynchronous progress tracking, and outcome-based roadmapping. Highlights how microservices-oriented teams achieve high agility through direct system ownership and continuous delivery without overhead-heavy ceremonies."
+    },
+    {
+      "title": "infoq.com: Driving DevOps with Value Stream Management",
+      "url": "https://www.infoq.com/articles/DevOps-value-stream",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A deep dive into Value Stream Management (VSM) as a framework for aligning microservice delivery pipelines with business outcomes. Details how to identify bottlenecks in the software development lifecycle (SDLC) by mapping flow metrics (lead time, cycle time, throughput). Illustrates how VSM coordinates engineering efforts to maximize systemic efficiency and avoid localized optimization traps."
+    },
+    {
+      "title": "martinfowler.com: Retrospectives Antipatterns 🌟",
+      "url": "https://martinfowler.com/articles/retrospective-antipatterns.html",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An authoritative breakdown of typical anti-patterns observed during agile retrospective sessions, such as the 'Blame Game' or 'Loudest Voice.' Explains how to reconstruct retrospectives into productive, post-mortem style continuous feedback loops that actively resolve systemic design flaws, optimize integration paths, and elevate overall team software delivery quality."
+    },
+    {
+      "title": "noidea.dog/glue: Being Glue",
+      "url": "https://www.noidea.dog/glue",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard analysis of 'glue work'—the essential non-coding technical tasks like mentoring, architecture alignment, communication, and process optimization that hold engineering teams together. Examines the systemic risks where technical contributors perform high-impact glue activities at the expense of their promotion metrics, calling for formal valuation of organizational architecture and technical leadership roles."
+    },
+    {
+      "title": "businessinsider.com: I'm an ex-Amazon senior leader. Here's why layoffs keep happening and why ambitious managers are fueling them",
+      "url": "https://www.businessinsider.com/amazon-reason-for-layoffs-former-senior-tech-leader-2023-5",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A critical insider look at how aggressive scaling incentives in hyper-growth tech companies can lead to systemic over-hiring, architectural empire-building, and subsequent massive restructuring and downsizings. Analyzes the management performance frameworks that drive these structural fluctuations, warning against localized hyper-hiring over clean organizational architecture."
+    },
+    {
+      "title": "businessinsider.es: Avanzar en la carrera profesional y conseguir ascensos dentro de la empresa será mucho más difícil para las personas que teletrabajan, según el CEO de IBM",
+      "url": "https://www.businessinsider.es/desarrollo-profesional/teletrabajar-perjudica-carrera-profesional-posibles-ascensos-1240782",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines the controversial statements of IBM's CEO regarding remote work and career advancement. Contrasts 'proximity bias' issues within classic enterprise hierarchies against modern, asynchronous, result-oriented performance evaluation frameworks that promote talent purely based on systematic contributions."
+    },
+    {
+      "title": "genbeta.com: Un ex-CEO, sobre el origen de tener gente que ni hace falta en las empresas: “Contratas a alguien, y lo primero que hace es contratar\"",
+      "url": "https://www.genbeta.com/actualidad/ex-ceo-origen-tener-gente-que-hace-falta-empresas-contratas-a-alguien-primero-que-hace-contratar-1",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Investigates the organizational phenomena of manager empire-building, where expanding headcounts is falsely correlated with corporate power and strategic progress. Explains how this dynamic leads to over-engineered organizational structures and excessive communication overhead, contrasting it with lean, autonomous platform engineering practices."
+    },
+    {
+      "title": "infoworld.com: What to do when your devops team is downsized",
+      "url": "https://www.infoworld.com/article/2337651/what-to-do-when-your-devops-team-is-downsized.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Provides strategic architectural guidance on managing platform and DevOps infrastructure operations following organization-wide downsizings. Discusses reducing cognitive load by deprecating legacy microservices, doubling down on managed platform solutions (SaaS/IaaS), automating routine deployment pipelines, and prioritizing high-ROI continuous delivery tasks."
+    },
+    {
+      "title": "blogs.elconfidencial.com: Los españoles somos más improductivos que nunca y el problema no es de los empleados",
+      "url": "https://www.elconfidencial.com/tecnologia/tribuna/2022-02-12/productividad-tecnologia-startups-apps_3373786",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Investigates structural productivity declines in technology and startup business environments, placing the blame not on individual developers but on chronic management flaws. Highlights issues like meeting-heavy workflows, fragmented communication platforms, technical debt, and a systemic lack of automated platform tooling that dampens developer output."
+    },
+    {
+      "title": "businessinsider.es: La brillante explicación de Steve Jobs sobre por qué los buenos empleados renuncian al trabajo",
+      "url": "https://www.businessinsider.es/desarrollo-profesional/explicacion-steve-jobs-buenos-empleados-renuncian-trabajo-1137601",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores Steve Jobs' legendary perspective on talent retention, emphasizing that high-performing engineers leave when forced to work under incompetent management or within broken architectural processes. Advocates for flat, technical-focused governance structures where system quality and customer outcomes dominate over organizational politics."
+    },
+    {
+      "title": "dev.to: What’s Wrong With Measuring Developer Performance (+ 10 Best Metrics)",
+      "url": "https://dev.to/actitime/whats-wrong-with-measuring-developer-performance-10-best-metrics-5620",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Critiques traditional individual developer performance metrics (such as lines of code, pull request count, or hours worked) as highly gamable and toxic to collaboration. Proposes ten alternative high-value holistic metrics centered on cycle times, collaboration, defect density, and deployment safety, facilitating sustainable delivery pipelines and high developer experience."
+    },
+    {
+      "title": "elconfidencial.com: Esta psicóloga ha estudiado a los capullos de tu empresa y sabe por qué se comportan así",
+      "url": "https://www.elconfidencial.com/espana/2022-03-18/tessa-west-psicologa-capullos-trabajo_3392185",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes toxic behavior patterns in the workplace based on research by organizational psychologist Tessa West. Identifies archetypes like the 'kiss-up kick-downer' and 'credit stealer,' offering technical leads actionable psychological strategies to structure team communications, restrict manipulative dynamics, and protect engineering output."
+    },
+    {
+      "title": "estrategiadeproducto.com: La segunda mayor mentira sobre Product Management",
+      "url": "https://www.estrategiadeproducto.com/p/segunda-mayor-mentira-product-management",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Critiques the widespread misconception of the Product Manager as the absolute 'CEO of the Product.' Explains that without direct positional authority over engineers or architects, a PM's true impact relies on data-driven influence, transparent customer insight dissemination, and cross-functional alignment."
+    },
+    {
+      "title": "genbeta.com: Las reuniones laborales por videollamada nos agotan: esto es lo que pasa si se eliminan y cambian por chats",
+      "url": "https://www.genbeta.com/actualidad/reuniones-trabajo-nos-agotan-videollamada-se-sabe-que-pasa-se-eliminan-usamos-chats",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the psychological and operational impact of video-conferencing fatigue in software engineering teams. Documents the benefits of replacing real-time sync calls with asynchronous chat platforms, collaborative document pipelines, and clear ticket comments, highlighting the improvement in deep focus and deployment rates."
+    },
+    {
+      "title": "lavanguardia.com: La delgada línea roja del liderazgo: de la cercanía al compadreo",
+      "url": "https://www.lavanguardia.com/economia/20220223/8075492/liderazgo-empresa-jefes-empleados-cercania-decisiones.html",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the boundaries of leadership behavior, illustrating the risk of transitioning from an empathetic, approachable manager to a compromised peer. Recommends strategies to balance psychological safety and team trust with professional objectivity to make fair engineering, promotional, and systemic architectural decisions."
+    },
+    {
+      "title": "magnet.xataka.com: Esclavos de la improductividad: el 70% de las reuniones impiden que los empleados hagan su trabajo",
+      "url": "https://www.xataka.com/magnet/esclavos-improductividad-70-reuniones-impiden-que-empleados-hagan-su-trabajo",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores empirical research showing that 70% of workplace meetings actively prevent employees from completing their actual tasks. Advocates for 'No Meeting Days' and asynchronous communication strategies to enable high-focus developer work, reduce cognitive load, and boost execution speed in modern cloud-native software development pipelines."
+    },
+    {
+      "title": "techcrunch.com: Protestware on the rise: Why developers are sabotaging their own code",
+      "url": "https://techcrunch.com/2022/07/27/protestware-code-sabotage",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Investigates the complex security phenomenon of 'protestware,' where open-source maintainers intentionally introduce destructive changes or regional exploits into widely used packages for political or social reasons. Details the architectural impact on enterprise software supply chains and highlights the urgent necessity for robust dependency pinning, software bills of materials, and strict package mirroring."
+    },
+    {
+      "title": "cloudbees.com: More Isn’t Always Better: Using Predictive Analytics to Show Adding More People Doesn’t Always Help",
+      "url": "https://www.cloudbees.com/blog/using-predictive-analytics-to-show-adding-more-people",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details the utilization of predictive analytics in software delivery management to validate Brooks' Law empirically. Explains how engineering leaders can leverage data-driven models to optimize team sizing instead of naively scaling headcounts. Analyzes productivity bottlenecks, communication overhead, and the optimal inflection point where team expansion yields diminishing returns on deployment frequency."
+    },
+    {
+      "title": "devops.com: Breaking Down Silos: Applying Open Source Practices in the Workplace",
+      "url": "https://devops.com/breaking-down-silos-applying-open-source-practices-in-the-workplace",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores the concepts of 'InnerSource'—using open-source development practices (like asynchronous code reviews, public pull request discussions, and clear system API documentation) inside enterprise software boundaries. Demonstrates how to break down engineering silos, improve cross-team contributions, and accelerate microservice development velocity."
+    },
+    {
+      "title": "devops.com: How Good Developers Become Good Engineering Managers",
+      "url": "https://devops.com/how-good-developers-become-good-engineering-managers",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores the complex transition from individual software contributor to engineering manager. Outlines how to pivot from tactical coding efforts to strategic engineering leadership, detailing how to manage high-level software system design, support team career growth, and avoid micro-management traps that block development productivity."
+    },
+    {
+      "title": "hbr.org: The Real Value of Middle Managers",
+      "url": "https://hbr.org/2021/06/the-real-value-of-middle-managers",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Defends the critical functional value of middle management in large enterprise hierarchies. Demonstrates that instead of acting as bureaucratic roadblocks, competent middle managers serve as dynamic translators between high-level executive strategy and boots-on-the-ground engineering execution, facilitating organizational alignment, psychological safety, and rapid change management."
+    },
+    {
+      "title": "redhat.com: 11 considerations for effectively managing a Linux sysadmin team 🌟",
+      "url": "https://www.redhat.com/en/blog/11-manager-considerations",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive architectural guide to managing infrastructure operations and sysadmin teams. Emphasizes modernizing Linux environments, balancing operational tasks with strategic automation, and establishing clear performance indicators. Contrasts classical hands-on sysadmin workflows with contemporary automated infrastructure-as-code paradigms to scale team efficiency."
+    },
+    {
+      "title": "scrum.org: Kanban Guide for Scrum Teams",
+      "url": "https://www.scrum.org/resources/kanban-guide-scrum-teams",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "The official guide detailing the integration of Kanban practices within established Scrum teams. Explains how to leverage WIP limits, cycle-time tracking, and workflow visualization to optimize team performance without sacrificing Scrum principles."
+    },
+    {
+      "title": "scrum.org: Posturas del Product Owner",
+      "url": "https://www.scrum.org/resources/blog/posturas-del-product-owner",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores both constructive and destructive behaviors (or 'postures') of a Scrum Product Owner. Contrasts positive archetypes (collaborator, visionary, value maximizer) with negative ones (the scribe, the micro-manager, the bottleneck), explaining how the PO's operational style directly affects system requirements refinement and engineering team velocity."
+    },
+    {
+      "title": "infoq.com: Better Metrics for Building High Performance Teams",
+      "url": "https://www.infoq.com/articles/better-metrics-team-performance",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Focuses on establishing effective performance indicators for software development organizations, warning against anti-patterns like counting commits or lines of code. Advocates for system-level engineering metrics, including the DORA metrics (deployment frequency, lead time for changes, MTTR, change failure rate) to cultivate continuous improvement cultures and drive systemic stability."
+    },
+    {
+      "title": "scrum.org: Scrum no es una metodología, es un marco de trabajo",
+      "url": "https://www.scrum.org/resources/blog/scrum-no-es-una-metodologia-es-un-marco-de-trabajo",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Clarifies the fundamental nature of Scrum, arguing that it is not a rigid software development methodology but rather a lightweight empirical framework designed to manage complex product lifecycles. Discusses the core values of transparency, inspection, and adaptation to align cross-functional engineering processes and deliver software iteratively."
+    },
+    {
+      "title": "hbr.org: As Your Team Gets Bigger, Your Leadership Style Has to Adapt",
+      "url": "https://hbr.org/2019/03/as-your-team-gets-bigger-your-leadership-style-has-to-adapt",
+      "year": "2019",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the critical inflection points of organizational growth, focusing on how leadership paradigms must shift as team sizes expand. Discusses the transition from direct, tactical hands-on management to strategic, decentralized delegative leadership. Provides a conceptual blueprint for scaling engineering organizations without sacrificing operational agility or engineering cohesion."
+    },
+    {
+      "title": "cronista.com: Cómo identificar a un mal jefe y qué errores no pueden cometer hoy los líderes",
+      "url": "https://www.cronista.com/apertura/empresas/como-identificar-a-un-mal-jefe-y-que-errores-no-pueden-cometer-hoy-los-lideres",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Identifies key red flags of toxic engineering leadership, including micro-management, blame shifting, and chronic overwork structures. Outlines core modern leadership competencies like transparent team metrics, career path definition, and high psychological safety that retain top engineering talent and stabilize system operations."
+    },
+    {
+      "title": "elconfidencial.com: La mejor forma de decirle a tu jefe que estás hasta arriba y no puedes más con tanto trabajo",
+      "url": "https://www.elconfidencial.com/alma-corazon-vida/2022-02-14/jefe-trabajo-empleo-quemado-no-puedes_3372444",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides actionable advice on how to raise the alarm regarding work overload and impending burnout to management. Recommends presenting structured data on ongoing tasks, mapping them to clear priorities, and proposing concrete technical delegation or scope-reduction options to protect developer mental health."
+    },
+    {
+      "title": "hbr.org: How to Deal with High Pressure Situations at Work",
+      "url": "https://hbr.org/2022/05/how-to-deal-with-high-pressure-situations-at-work",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines psychological and operational strategies for managing high-stress scenarios, such as production outages, critical system failures, or tight product delivery deadlines. Emphasizes maintaining situational awareness, structuring emergency response communication (like Incident Commander roles), and preventing cognitive overload to facilitate rational, data-driven system remediation."
+    },
+    {
+      "title": "okdiario.com: Telefónica y Santander despiden a 467 empleados en 2021 por denuncias de compañeros",
+      "url": "https://okdiario.com/economia/telefonica-santander-despiden-467-empleados-2021-denuncias-companeros-8655690",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Highlights corporate governance, whistleblowing protocols, and internal compliance mechanisms within large enterprises, as demonstrated by internal investigations leading to dismissals at Telefónica and Santander. Discusses the ethical standards, documentation compliance, and psychological safety guidelines required to sustain a healthy corporate and software operations environment."
+    },
+    {
+      "title": "rockcontent.com: Conoce los principales tipos de consultoría en las que tu negocio puede invertir para explotar su potencial",
+      "url": "https://analoghq.ai/blog/es/tipos-de-consultoria",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Details the landscape of professional advisory services, classifying key consulting types like strategic, digital transformation, and technical systems consulting. Outlines how enterprise architectures can leverage external expertise to fast-track digital adoption, modern cloud-native architectures, and software organizational structural alignment."
+    },
+    {
+      "title": "blog.trello.com: Consejos para manejar distintos conflictos en un equipo de trabajo",
+      "url": "https://blog.trello.com/es/conflictos-en-el-trabajo",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides an operational framework for identifying and resolving interpersonal conflicts within technical delivery teams. Highlights visual tracking systems, regular retrospectives, and structured architectural alignment reviews to defuse typical friction points, such as diverging coding standards or disputed system design decisions."
+    },
+    {
+      "title": "creately.com: How to Better Manage Your Projects with Kanban Boards",
+      "url": "https://creately.com/blog/project-management/what-is-a-kanban-board",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Introduces visual project management methodologies using Kanban boards. Highlights essential visual metrics such as Work-in-Progress (WIP) limits, cycle times, and bottleneck identification. Explains how to map agile delivery cycles onto dynamic cards to improve flow, increase transparency, and accelerate software shipping iterations."
+    },
+    {
+      "title": "elfinanciero.com.mx: Tu jefe no siempre tiene la razón: ¿de qué manera puedes contradecirlo?",
+      "url": "https://www.elfinanciero.com.mx/empresas/2021/07/06/tu-jefe-no-siempre-tiene-la-razon-de-que-manera-puedes-contradecirlo",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Discusses strategic frameworks for engineers to constructively challenge management decision-making. Emphasizes grounding alternative proposals in empirical system metrics, security considerations, or architectural risk analysis to foster bidirectional feedback and prevent high-impact development blunders."
+    },
+    {
+      "title": "openwebinars.net: 13 Errores que cometes como Manager",
+      "url": "https://openwebinars.net/blog/13-errores-que-cometes-como-manager",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Outlines thirteen critical errors made by newly appointed engineering managers, such as ignoring team input, micromanaging technical solutions, and ignoring developer burnout signals. Provides tactical strategies for establishing balanced technical governance and facilitating a healthy developmental experience."
+    },
+    {
+      "title": "pymesyautonomos.com: ¿Está trabajando el empleado realmente desde su casa?",
+      "url": "https://www.pymesyautonomos.com/management/esta-trabajando-empleado-realmente-su-casa",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Addresses common managerial anxieties about remote work accountability. Contrasts surveillance-heavy keystroke logging techniques with output-oriented, technical project milestones (e.g., code deployment frequency, story completion rates, and system architectural goals) to sustainably measure team velocity."
+    },
+    {
+      "title": "rebelscrum.site: Characteristics of a Great Product Owner",
+      "url": "https://www.rebelscrum.site/post/characteristics-of-a-great-product-owner",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines the critical competencies required for high-performing Product Owners in modern software delivery teams. Highlights domain knowledge, structured communication, decisiveness, and the capacity to align development roadmaps with customer feedback cycles to minimize architectural rework and maximize deployment velocity."
+    },
+    {
+      "title": "scrum.org: Scrum 2021: Getting You Started as Scrum Master or Product Owner",
+      "url": "https://www.scrum.org/resources/blog/scrum-2021-getting-you-started-scrum-master-or-product-owner",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official Scrum.org walkthrough outlining the changes and accountability updates introduced in the 2020-2021 Scrum Guide, including the addition of Product Goals and simplified commit models."
+    },
+    {
+      "title": "scrum.org: What Happens To The Sprint Backlog Items That Are Not Done?",
+      "url": "https://www.scrum.org/resources/blog/vlog-what-happens-sprint-backlog-items-are-not-done",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official Scrum.org advisory detailing the correct lifecycle of uncompleted Sprint Backlog items. Establishes the architectural pattern of moving unfinished work back to the Product Backlog to preserve sprint scope integrity."
+    },
+    {
+      "title": "hbr.org: What It Takes to Give a Great Presentation",
+      "url": "https://hbr.org/2020/01/what-it-takes-to-give-a-great-presentation",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains communication structures for presenting complex ideas to diverse stakeholders. Analyzes how technical architects can translate highly advanced system engineering concepts, deployment topologies, and microservice architectures into clear, business-driven narratives that secure stakeholder alignment and funding."
+    },
+    {
+      "title": "scrum.org: Make Sure You Don’t Build High Performing Teams Just to Deliver Wrong Things Faster",
+      "url": "https://www.scrum.org/resources/blog/make-sure-you-dont-build-high-performing-teams-just-deliver-wrong-things-faster",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Scrum.org editorial highlighting the architectural dangers of optimizing engineering velocity without validating product value. Emphasizes establishing early customer feedback loops to prevent shipping incorrect software configurations faster."
+    },
+    {
+      "title": "scrum.org: Minimum Viable Product Considered Harmful 🌟",
+      "url": "https://www.scrum.org/resources/blog/minimum-viable-product-considered-harmful",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A critical assessment of the traditional Minimum Viable Product (MVP) approach. Suggests that releasing poor quality MVPs can damage brand reputation, advocating instead for the delivery of highly-polished Minimum Awesome Products."
+    },
+    {
+      "title": "hbr.org: How to Debate Ideas Productively at Work",
+      "url": "https://hbr.org/2019/01/how-to-debate-ideas-productively-at-work",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Offers a structural methodology for conducting objective, high-stakes intellectual debates within technical environments. Focuses on separating personal identity from architectural assertions, grounding discussions in objective system data, and using RFC-style collaborative documents to establish healthy constructive criticism mechanisms in highly technical teams."
+    },
+    {
+      "title": "hbr.org: The Surprising Power of Simply Asking Coworkers How They’re Doing",
+      "url": "https://hbr.org/2019/02/the-surprising-power-of-simply-asking-coworkers-how-theyre-doing",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the foundational role of empathy and regular check-ins in fostering high-performance engineering cultures. Demonstrates how proactive personal interactions establish psychological safety, which is directly correlated with reduced system deployment risk, higher incident response efficiency, and lower developer burnout rates."
+    },
+    {
+      "title": "bbc.com: Por qué en Japón los jefes NO felicitan a sus empleados cuando hacen bien su trabajo",
+      "url": "https://www.bbc.com/mundo/vert-cap-37270163",
+      "year": "2016",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Analyzes the unique cultural management dynamics in Japanese corporate environments, focusing on why overt recognition of individual effort is structurally avoided in favor of collective team success and continuous organic improvement (Kaizen). Offers contrasting insights for globalized, distributed engineering teams with diverse cultural backgrounds."
+    },
+    {
+      "title": "hbr.org: How to Give Tough Feedback That Helps People Grow",
+      "url": "https://hbr.org/2015/08/how-to-give-tough-feedback-that-helps-people-grow",
+      "year": "2015",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Synthesizes core management communication techniques to deliver critical feedback that encourages technical growth and continuous improvement. Focuses on actionable, objective examples rather than subjective assessments, helping technical leads build a resilient, high-feedback engineering culture."
+    }
+  ]
+}

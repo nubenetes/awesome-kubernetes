@@ -1,0 +1,782 @@
+{
+  "okf_version": "0.3",
+  "slug": "elearning",
+  "title": "E-Learning",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/elearning/",
+  "resource_count": 72,
+  "fresh_2025_2026_count": 59,
+  "top_tags": [
+    "[GUIDE]",
+    "[EMERGING]",
+    "[GPU]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[COMMUNITY-TOOL]",
+    "[LLM]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "AI Factory Reference Architectures (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16237010",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Free ($0 / €0.00), 22-minute NVIDIA Academy mini-course detailing Enterprise AI Factory Reference Architectures across rack-scale GB300 NVL72 clusters and modular RTX PRO AI Factory deployments."
+    },
+    {
+      "title": "AI for All: From Basics to GenAI Practice (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00), 3h 19m active NVIDIA Academy course with completion certificate covering AI fundamentals, neural networks, GenAI/LLMs, Agentic AI, Physical AI, and AI factory stacks."
+    },
+    {
+      "title": "AI Infrastructure and Operations Fundamentals (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139841",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "$50 (~€46.00) standalone (or $150 / ~€138.00 bundled with NCA-AIIO Associate Exam), 7h 25m flagship curriculum succeeding Intro to AI in the Data Center across GPU server hardware, InfiniBand/Ethernet fabrics, and enterprise AI cluster ops."
+    },
+    {
+      "title": "Claude Academy (Anthropic)",
+      "url": "https://academy.claude.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Free ($0 / €0.00) with free Skilljar certificates. Official Anthropic developer education portal hosting tracks on Claude Code, Model Context Protocol (MCP), and agentic tool use."
+    },
+    {
+      "title": "codely.tv",
+      "url": "https://codely.com/en",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Spanish-language portal dedicated to Domain-Driven Design (DDD), Clean Code, CQRS patterns, and resilient microservice designs. It details testing strategies for highly decoupled, container-centric production architectures."
+    },
+    {
+      "title": "DeepLearning.AI Courses Portal",
+      "url": "https://www.deeplearning.ai/courses",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Free video audit ($0 / €0.00); Pro membership $30/mo (~€27.60/mo) or $25/mo billed $300/yr (~€276.00/yr) for graded Jupyter labs and certificates across 100+ short AI engineering courses."
+    },
+    {
+      "title": "Fundamentals of Accelerated Computing with CUDA Python (NVIDIA DLI S-AC-10)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-10+V1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$90 (~€82.80), 8h lab with Assessment Certificate teaching Numba JIT compilation, custom CUDA kernels, NumPy ufuncs, and GPU memory optimization in Python."
+    },
+    {
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00), ~15h interactive Google course featuring visual gradient-descent labs, neural network modules, LLMs, AutoML, and Colab exercises."
+    },
+    {
+      "title": "Hugging Face AI Agents Course",
+      "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[RAG]"
+      ],
+      "summary": "Free ($0 / €0.00) with free verified certificate. Complete vendor-neutral hands-on curriculum spanning smolagents, LangGraph, LlamaIndex, tool calling, and agent evaluation benchmarks."
+    },
+    {
+      "title": "Hugging Face LLM Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
+    },
+    {
+      "title": "Introduction to Deploying RAG Pipelines for Production at Scale (NVIDIA DLI S-FX-19)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-19+V1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$90 (~€82.80), 4h intermediate lab covering infrastructure sizing, Helm-based deployment of NVIDIA NIM microservices on Kubernetes, scaling bottlenecks, and enterprise RAG pipeline customization."
+    },
+    {
+      "title": "Introduction to Model Context Protocol (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Free ($0 / €0.00) with free certificate. Official hands-on Anthropic course covering MCP server/client architecture, tools, resources, prompts, and protocol transports."
+    },
+    {
+      "title": "NVIDIA AI Enterprise Deployment on BareMetal Kubernetes",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$100 (~€92.00), 3h 02m scenario-based bare-metal hands-on lab walking IT teams through deploying Kubernetes from scratch, installing NVIDIA AI Enterprise (GPU Operator/drivers), and validating a production RAG deployment."
+    },
+    {
+      "title": "NVIDIA Open Source Courses Hub (DLI GitHub Portal)",
+      "url": "https://www.nvidia.com/en-us/training/open-source",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Official NVIDIA Deep Learning Institute portal hosting free ($0 / €0.00), Apache-2.0 and CC BY 4.0 open-source hands-on courses covering deep learning, diffusion models, prompt engineering, and sandboxed AI agents."
+    },
+    {
+      "title": "Practical Deep Learning for Coders (fast.ai)",
+      "url": "https://course.fast.ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00). Renowned code-first PyTorch curriculum guiding engineers from foundational neural nets through vision, NLP, and stable diffusion deployment without paywalls."
+    },
+    {
+      "title": "Run:ai Platform Deployment (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15853437",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$50 (~€46.00), 3h 08m interactive Kubernetes GPU orchestration lab with completion certificate covering Run:ai installation, cluster post-configuration, and multi-tenant GPU scheduling workflows."
+    },
+    {
+      "title": "Securing Agents with NemoClaw and OpenShell (NVIDIA DLI S-FX-43)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-43+V1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00), 4h browser-based (no local GPU required) hands-on lab with Competency Certificate in EN/ES/PT-BR taking engineers from single LLM API calls to coordinated multi-agent execution inside OpenShell sandboxes with NVIDIA NemoClaw."
+    },
+    {
+      "title": "The Linux Foundation Training",
+      "url": "https://training.linuxfoundation.org/resources",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The definitive training and certification source for open-source engineering. Directs the primary curricula for the CKA, CKAD, and CKS benchmarks, offering authoritative lessons on container network interfaces, control-plane troubleshooting, and Linux security interfaces."
+    },
+    {
+      "title": "techiescamp/devops-projects:Real-World DevOps Projects For Learning",
+      "url": "https://github.com/techiescamp/devops-projects",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2395,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A stellar, end-to-end GitHub archive that compiles structural templates, infrastructure blueprints, and multi-tier CI/CD pipelines. Features real-world deployment playbooks using Terraform, Ansible, and Kubernetes for cloud architectures."
+    },
+    {
+      "title": "NVDLI: Fundamentals of Deep Learning (Open-Source)",
+      "url": "https://github.com/NVDLI/fundamentals-of-deep-learning",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 289,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), Apache-2.0 / CC BY 4.0 open-source NVIDIA DLI Jupyter lab repository with NVIDIA Brev launchables covering CNNs, data augmentation, transfer learning, and Transformers."
+    },
+    {
+      "title": "NVDLI: Securing Agents with NemoClaw and OpenShell (GitHub Lab)",
+      "url": "https://github.com/NVDLI/NemoClawDLI",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Apache-2.0 open-source repository for NVIDIA DLI S-FX-43 enabling developers to build, coordinate, and sandbox autonomous AI agents using OpenClaw/Hermes harnesses and Brev launchables."
+    },
+    {
+      "title": "Agentic AI Explained (NVIDIA DLI S-FX-39)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 1h self-paced NVIDIA DLI conceptual successor to the retired Generative AI Explained module, covering autonomous perception, reasoning, planning, and action loops."
+    },
+    {
+      "title": "AI Infrastructure and Operations Fundamentals Course and NCA-AIIO Exam Bundle",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16071291",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$150 (~€138.00) discounted NVIDIA Academy bundle combining immediate access to AI Infrastructure and Operations Fundamentals (7h 25m) with an NVIDIA-Certified Associate (NCA-AIIO) exam voucher."
+    },
+    {
+      "title": "AI Infrastructure and Operations Fundamentals on Coursera",
+      "url": "https://www.coursera.org/learn/ai-infrastructure-operations-fundamentals",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[MLOPS]"
+      ],
+      "summary": "4-module Coursera mirror of NVIDIA's AI Infrastructure and Operations Fundamentals course (Coursera Plus $59/mo ≈ €54.28/mo or $399/yr ≈ €367.08/yr) covering data-center GPU clusters, fabrics, and MLOps."
+    },
+    {
+      "title": "Build a Deep Research Agent (NVIDIA DLI S-FX-40)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-40+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 4h self-paced workshop (uses a free NVIDIA NGC API key) building multi-step enterprise deep-research agents with the NVIDIA AI-Q Research Assistant Blueprint."
+    },
+    {
+      "title": "Building Agentic AI Applications with LLMs (NVIDIA DLI S-FX-41)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-41+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "$90 (~€82.80), 8h intermediate NVIDIA DLI course on designing, orchestrating, and deploying stateful multi-step agentic AI applications with structured planning and tool execution."
+    },
+    {
+      "title": "Building and Evaluating Retrieval for Agentic Applications with NVIDIA Nemotron (DLI S-FX-45)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-45+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 4h workshop on layout-preserving document parsing, evidence-preserving chunking, and closed-loop retrieval evaluation with NVIDIA Nemotron models."
+    },
+    {
+      "title": "Building RAG Agents with LLMs (NVIDIA DLI S-FX-15)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "$90 (~€82.80 — paid, not free), 8h intermediate lab with Competency Certificate teaching FastAPI, LangServe, LangChain, Gradio, FAISS vector stores, NVIDIA NIM microservices, and LLM-as-a-Judge."
+    },
+    {
+      "title": "ClusterMinder Fundamentals (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16449049",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 3h 03m infrastructure operations course teaching NVIDIA ClusterMinder deployment, Redfish hardware fault detection, cluster health visibility, and automated alerting."
+    },
+    {
+      "title": "codewars.com",
+      "url": "https://www.codewars.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A gamified competitive development portal focused on logical refactoring, testing algorithms, and language mastery. Highly effective for honing programming cleanliness before managing massive microservices codebases."
+    },
+    {
+      "title": "Coursera.org",
+      "url": "https://www.coursera.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A massive educational platform delivering structured cloud-native specializations designed by industry leaders. Focuses on distributed application architectures, microservices testing, and container deployment flows."
+    },
+    {
+      "title": "edx.org",
+      "url": "https://www.edx.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A university-grade training engine hosting the Linux Foundation's official cloud-native course catalog. Provides rigorous theoretical lectures combined with command-line practice, bridging standard OS fundamentals with enterprise container orchestration abstractions."
+    },
+    {
+      "title": "Evaluating RAG and Semantic Search Systems (NVIDIA DLI S-FX-32)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-32+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "$30 (~€27.60), 3h focused lab on building domain-aware RAG benchmarks, synthetic test datasets, retrieval precision/recall checks, and LLM-as-a-Judge evaluation pipelines."
+    },
+    {
+      "title": "Find the Bottleneck: Optimize AI Pipelines With Nsight Systems (NVIDIA DLI S-AC-14)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-14+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 3h advanced systems-performance workshop teaching CPU/GPU profiling with NVIDIA Nsight Systems to eliminate kernel, dataloader, and PCIe bottlenecks."
+    },
+    {
+      "title": "From Perception to Prediction - Developing Physical AI with Cosmos 3 (NVIDIA DLI S-OV-57)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-57+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 2h hands-on lab exercising NVIDIA Cosmos 3 Nano Reasoner, world video synthesis, physics critics, and forward/inverse/policy action modes for Physical AI."
+    },
+    {
+      "title": "Getting Started with NVIDIA DOCA (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:18501412",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 50-minute foundational curriculum introducing NVIDIA DOCA software frameworks for hardware-accelerated networking on BlueField DPUs and ConnectX SuperNICs."
+    },
+    {
+      "title": "Getting Started with NVIDIA DSX Air (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16115386",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 1h 27m SaaS digital-twin course enabling engineers to build and simulate multi-node GPU, BlueField DPU, and switch network topologies risk-free prior to physical rack deployment."
+    },
+    {
+      "title": "kube.academy",
+      "url": "https://kube.academy",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A highly polished training engine sponsored by VMware Tanzu. Walks engineers through complex modular tracks detailing multi-tenancy, cluster scaling, control-plane metrics, and security controls within corporate environments."
+    },
+    {
+      "title": "learnitguide.net 🌟",
+      "url": "https://www.learnitguide.net",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A curated educational platform providing in-depth guides on enterprise Linux administration, DevOps tools, automation, and cloud platforms. Its systematic tutorials are designed to prepare system administrators for managing highly available enterprise environments."
+    },
+    {
+      "title": "NemoClaw and OpenShell Course Web Portal",
+      "url": "https://nvdli.github.io/NemoClawDLI/nemoclaw",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00) 4-module interactive web portal accompanying NVIDIA NVDLI/NemoClawDLI for agent coordination, grounded retrieval, deep planning, and OpenShell sandboxed security."
+    },
+    {
+      "title": "OpenAI Academy Portal",
+      "url": "https://openai.com/academy",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00). Official OpenAI learning hub offering role-specific tracks, applied prompting patterns, and Codex software engineering workflows."
+    },
+    {
+      "title": "redhatgov.io",
+      "url": "https://redhatgov.io",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Specialized platform engineering portal with focused guides on locking down OpenShift infrastructure to meet strict military, intelligence, and federal government security benchmarks (DISA STIG, FIPS, NIST). A mandatory reference for architects building air-gapped, zero-trust container setups."
+    },
+    {
+      "title": "Students prototype learning tools with AI at University of Waterloo",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: This academic collaboration highlights how early-stage engineers can leverage standardized, cloud-hosted API models to tackle accessibility and learning barriers.  Live Grounding: Students at the Waterloo Futures Lab developed physical and software prototypes, including interactive sign language interpreters, illustrating how public LLM accessibility accelerates social impact engineering."
+    },
+    {
+      "title": "techstudyslack.com",
+      "url": "https://techstudyslack.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An active chat-driven support collective focusing on Cloud Architecture, Kubernetes certifications, and system engineering. Provides peer-to-peer technical debugging, study templates, and resume refinement guides."
+    },
+    {
+      "title": "The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified (DLI S-FX-24)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-24+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "$90 (~€82.80), 8h deep technical lab on structured pruning, knowledge distillation, quantization, and accuracy-latency benchmarking to cut GPU inference footprint and TCO."
+    },
+    {
+      "title": "Whizlabs",
+      "url": "https://www.whizlabs.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Professional certification training platform offering detailed exam preparation simulations for CKA, CKAD, and CKS. Combines structured video guides with cloud-based sandboxes to test real-world debugging capabilities, container engineering, and system security practices."
+    },
+    {
+      "title": "NVDLI: Building LLM Applications With Prompt Engineering (Open-Source)",
+      "url": "https://github.com/NVDLI/llm-applications-with-prompt-engineering",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00) open-source NVIDIA DLI workshop teaching LangChain structured-output pipelines, custom tool calling, agent scaffolding, and OpenAI-compatible NVIDIA API workflows."
+    },
+    {
+      "title": "A Beginner's Guide to Autonomous Robots (NVIDIA DLI S-OV-35)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-35+V1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 1h introductory NVIDIA DLI course covering autonomous robotics architectures: sensing, perception, mapping, localization, navigation, and control."
+    },
+    {
+      "title": "Accelerating ROS 2 Workloads With NVIDIA GPU-Powered Libraries and AI Models (DLI S-OV-41)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-41+V1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 3h hands-on robotics lab accelerating ROS 2 real-time perception and inference pipelines with GPU-powered NVIDIA libraries."
+    },
+    {
+      "title": "AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap",
+      "url": "https://nubenetes.com/ai-engineering",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "2026 job-posting skill benchmarks (Python 68.4%, LLMs 52.8%, RAG 34.7%), 4-pillar technical stack, role comparisons (AI Engineer vs ML Engineer vs Platform Engineer), 7-step production learning roadmap, and industry market data."
+    }
+  ]
+}

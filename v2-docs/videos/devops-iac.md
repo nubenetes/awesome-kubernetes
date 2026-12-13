@@ -15,8 +15,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rT4fJNbfe14" data-video-url="https://www.youtube.com/embed/rT4fJNbfe14" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rT4fJNbfe14/hqdefault.jpg" alt="Prometheus: The Documentary" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="rT4fJNbfe14" data-video-url="https://www.youtube-nocookie.com/embed/rT4fJNbfe14" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rT4fJNbfe14/hqdefault.jpg" alt="Prometheus: The Documentary" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -32,7 +32,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLNKD2Ya-t0zM" title="Nubenetes Azure Verified Modules (AVM) Terraform Labs (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLNKD2Ya-t0zM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLNKD2Ya-t0zM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Verified Modules (AVM) Terraform Labs (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -42,7 +51,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLCgDGrDt3kNU" title="Nubenetes Azure Landing Zones 2026: Enterprise CAF and Architecture Blueprint (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLCgDGrDt3kNU" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLCgDGrDt3kNU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Landing Zones 2026: Enterprise CAF and Architecture Blueprint (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -54,8 +72,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="I4s0A1uXEUg" data-video-url="https://www.youtube.com/embed/I4s0A1uXEUg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/I4s0A1uXEUg/hqdefault.jpg" alt="Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="I4s0A1uXEUg" data-video-url="https://www.youtube-nocookie.com/embed/I4s0A1uXEUg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/I4s0A1uXEUg/hqdefault.jpg" alt="Azure Verified Modules Lab: Complete Terraform End-to-End Walkthrough" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -71,8 +89,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BNEGxzQgDB8" data-video-url="https://www.youtube.com/embed/BNEGxzQgDB8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BNEGxzQgDB8/hqdefault.jpg" alt="Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library 2026" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BNEGxzQgDB8" data-video-url="https://www.youtube-nocookie.com/embed/BNEGxzQgDB8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BNEGxzQgDB8/hqdefault.jpg" alt="Retiring the CAF Monolith: Azure Verified Modules (AVM) and ALZ Library 2026" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -88,8 +106,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HjLte2SGCk0" data-video-url="https://www.youtube.com/embed/HjLte2SGCk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HjLte2SGCk0/hqdefault.jpg" alt="ALZ 2026 Masterclass: Modular Architecture and AVM Rebuild" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HjLte2SGCk0" data-video-url="https://www.youtube-nocookie.com/embed/HjLte2SGCk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HjLte2SGCk0/hqdefault.jpg" alt="ALZ 2026 Masterclass: Modular Architecture and AVM Rebuild" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -105,8 +123,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-Bo6tLrseDo" data-video-url="https://www.youtube.com/embed/-Bo6tLrseDo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-Bo6tLrseDo/hqdefault.jpg" alt="How Azure Verified Modules Automate CMK Encryption | Storage and Key Vault" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-Bo6tLrseDo" data-video-url="https://www.youtube-nocookie.com/embed/-Bo6tLrseDo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-Bo6tLrseDo/hqdefault.jpg" alt="How Azure Verified Modules Automate CMK Encryption | Storage and Key Vault" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -122,8 +140,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-JlLcd-4CIs" data-video-url="https://www.youtube.com/embed/-JlLcd-4CIs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-JlLcd-4CIs/hqdefault.jpg" alt="How Azure Key Vault Secures Infrastructure | AVM Secret Management" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-JlLcd-4CIs" data-video-url="https://www.youtube-nocookie.com/embed/-JlLcd-4CIs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-JlLcd-4CIs/hqdefault.jpg" alt="How Azure Key Vault Secures Infrastructure | AVM Secret Management" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -139,8 +157,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BnkctVGCD8A" data-video-url="https://www.youtube.com/embed/BnkctVGCD8A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BnkctVGCD8A/hqdefault.jpg" alt="How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BnkctVGCD8A" data-video-url="https://www.youtube-nocookie.com/embed/BnkctVGCD8A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BnkctVGCD8A/hqdefault.jpg" alt="How Local Code Builds Azure Clouds | AVM Terraform Labs Toolchain" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -158,8 +176,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="IcH7LalL5cc" data-video-url="https://www.youtube.com/embed/IcH7LalL5cc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IcH7LalL5cc/hqdefault.jpg" alt="Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IcH7LalL5cc" data-video-url="https://www.youtube-nocookie.com/embed/IcH7LalL5cc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IcH7LalL5cc/hqdefault.jpg" alt="Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -175,8 +193,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="mZ944GFanYc" data-video-url="https://www.youtube.com/embed/mZ944GFanYc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/mZ944GFanYc/hqdefault.jpg" alt="Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="mZ944GFanYc" data-video-url="https://www.youtube-nocookie.com/embed/mZ944GFanYc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mZ944GFanYc/hqdefault.jpg" alt="Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -194,8 +212,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PxyyY7TsCqs" data-video-url="https://www.youtube.com/embed/PxyyY7TsCqs?si=kzCRojDteESqork1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PxyyY7TsCqs/hqdefault.jpg" alt="Standardizing infrastructure automation with Terraform Enterprise" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PxyyY7TsCqs" data-video-url="https://www.youtube-nocookie.com/embed/PxyyY7TsCqs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PxyyY7TsCqs/hqdefault.jpg" alt="Standardizing infrastructure automation with Terraform Enterprise" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -213,8 +231,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="N6PMQzmBwwE" data-video-url="https://www.youtube.com/embed/N6PMQzmBwwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/N6PMQzmBwwE/hqdefault.jpg" alt="Azure Landing Zones Testing Strategies: Canary, Sandboxes and Non-Prod" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="N6PMQzmBwwE" data-video-url="https://www.youtube-nocookie.com/embed/N6PMQzmBwwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/N6PMQzmBwwE/hqdefault.jpg" alt="Azure Landing Zones Testing Strategies: Canary, Sandboxes and Non-Prod" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -230,7 +248,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaNxiRbEBYJ8" title="Nubenetes Azure Hybrid IaaS FinOps Framework (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLaNxiRbEBYJ8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLaNxiRbEBYJ8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Hybrid IaaS FinOps Framework (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -240,7 +267,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZ-bpd1sEISs" title="Nubenetes Kubernetes Rightsizing and FinOps (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLZ-bpd1sEISs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLZ-bpd1sEISs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Kubernetes Rightsizing and FinOps (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -252,7 +288,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLRTV86SuuRbk" title="Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRTV86SuuRbk" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRTV86SuuRbk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -262,7 +307,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIDgJtbMXQ6s" title="Nubenetes Browser to Kernel: Full-Stack eBPF Observability (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIDgJtbMXQ6s" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIDgJtbMXQ6s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Browser to Kernel: Full-Stack eBPF Observability (OBI) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -272,7 +326,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLYmAuttxFYjA" title="Nubenetes OpenTelemetry eBPF (OBI) Zero-Code Trace-Log Correlation (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLYmAuttxFYjA" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLYmAuttxFYjA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes OpenTelemetry eBPF (OBI) Zero-Code Trace-Log Correlation (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -282,7 +345,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZhOsH66dFmw" title="Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLZhOsH66dFmw" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLZhOsH66dFmw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes eBPF Metrics and Telemetry: Kernel Maps, OBI and Prometheus (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -296,8 +368,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="1Fl25dR01pw" data-video-url="https://www.youtube.com/embed/1Fl25dR01pw?si=bJlQozIfT3J4rhN3" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/1Fl25dR01pw/hqdefault.jpg" alt="Building a developer platform? Ask these questions." class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="1Fl25dR01pw" data-video-url="https://www.youtube-nocookie.com/embed/1Fl25dR01pw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1Fl25dR01pw/hqdefault.jpg" alt="Building a developer platform? Ask these questions." width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -313,7 +385,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLYbmzkhLGOtI" title="Nubenetes ArgoCD and GitOps Automation (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLYbmzkhLGOtI" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLYbmzkhLGOtI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes ArgoCD and GitOps Automation (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -327,8 +408,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="8g4qLzkpjeE" data-video-url="https://www.youtube.com/embed/8g4qLzkpjeE?si=xcfl3ugsMGZ8Kthg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/8g4qLzkpjeE/hqdefault.jpg" alt="Panel: Azure DevOps vs. GitHub Actions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="8g4qLzkpjeE" data-video-url="https://www.youtube-nocookie.com/embed/8g4qLzkpjeE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/8g4qLzkpjeE/hqdefault.jpg" alt="Panel: Azure DevOps vs. GitHub Actions" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -346,8 +427,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="nrhxNNH5lt0" data-video-url="https://www.youtube.com/embed/nrhxNNH5lt0?si=U5h1mbkbF6ZEOvlj" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/nrhxNNH5lt0/hqdefault.jpg" alt="What is DevSecOps? DevSecOps explained in 8 Mins" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="nrhxNNH5lt0" data-video-url="https://www.youtube-nocookie.com/embed/nrhxNNH5lt0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/nrhxNNH5lt0/hqdefault.jpg" alt="What is DevSecOps? DevSecOps explained in 8 Mins" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -365,8 +446,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hAwtrJlBVJY" data-video-url="https://www.youtube.com/embed/hAwtrJlBVJY?si=bnyptzNFx4jzOiEj" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hAwtrJlBVJY/hqdefault.jpg" alt="The Brutal Truth Behind Tech Layoffs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="hAwtrJlBVJY" data-video-url="https://www.youtube-nocookie.com/embed/hAwtrJlBVJY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hAwtrJlBVJY/hqdefault.jpg" alt="The Brutal Truth Behind Tech Layoffs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -382,7 +463,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?si=zdATyq_E2wXN7AC6&amp;list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd" title="GitOps Guide to the Galaxy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=zdATyq_E2wXN7AC6&amp;list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">GitOps Guide to the Galaxy</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -394,7 +484,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?si=GBJtqv36O8bslj9z&amp;list=PLvBBnHmZuNQJeznYL2F-MpZYBUeLIXYEe" title="Jenkins Tutorials" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=GBJtqv36O8bslj9z&amp;list=PLvBBnHmZuNQJeznYL2F-MpZYBUeLIXYEe" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Jenkins Tutorials</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -408,8 +507,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="9zJphzcHFUk" data-video-url="https://www.youtube.com/embed/9zJphzcHFUk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/9zJphzcHFUk/hqdefault.jpg" alt="From docker logs -f to OpenTelemetry, eBPF & OpenCost Chargeback" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="9zJphzcHFUk" data-video-url="https://www.youtube-nocookie.com/embed/9zJphzcHFUk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9zJphzcHFUk/hqdefault.jpg" alt="From docker logs -f to OpenTelemetry, eBPF & OpenCost Chargeback" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -427,8 +526,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="AOa4Os_NSFU" data-video-url="https://www.youtube.com/embed/AOa4Os_NSFU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/AOa4Os_NSFU/hqdefault.jpg" alt="Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="AOa4Os_NSFU" data-video-url="https://www.youtube-nocookie.com/embed/AOa4Os_NSFU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AOa4Os_NSFU/hqdefault.jpg" alt="Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -446,8 +545,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7ysQYvgPIDE" data-video-url="https://www.youtube.com/embed/7ysQYvgPIDE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7ysQYvgPIDE" data-video-url="https://www.youtube-nocookie.com/embed/7ysQYvgPIDE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7ysQYvgPIDE/hqdefault.jpg" alt="How to Safely Deploy Microsoft Entra Policies with Terraform [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -465,8 +564,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="D9r-SuzLuek" data-video-url="https://www.youtube.com/embed/D9r-SuzLuek" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="D9r-SuzLuek" data-video-url="https://www.youtube-nocookie.com/embed/D9r-SuzLuek" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D9r-SuzLuek/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Rogue Admins [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -484,8 +583,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="UI1V9EB7vm4" data-video-url="https://www.youtube.com/embed/UI1V9EB7vm4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/UI1V9EB7vm4/hqdefault.jpg" alt="Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="UI1V9EB7vm4" data-video-url="https://www.youtube-nocookie.com/embed/UI1V9EB7vm4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/UI1V9EB7vm4/hqdefault.jpg" alt="Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -501,8 +600,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yvX1LUrc0yk" data-video-url="https://www.youtube.com/embed/yvX1LUrc0yk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yvX1LUrc0yk" data-video-url="https://www.youtube-nocookie.com/embed/yvX1LUrc0yk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yvX1LUrc0yk/hqdefault.jpg" alt="How Microsoft Entra Resource Policy Stops Misconfigurations [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -520,8 +619,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="qj9KBFSyJRk" data-video-url="https://www.youtube.com/embed/qj9KBFSyJRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qj9KBFSyJRk/hqdefault.jpg" alt="Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="qj9KBFSyJRk" data-video-url="https://www.youtube-nocookie.com/embed/qj9KBFSyJRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qj9KBFSyJRk/hqdefault.jpg" alt="Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -537,7 +636,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIft90MRSSsI" title="⭐ Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIft90MRSSsI" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIft90MRSSsI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -551,8 +659,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EdvpdCUaxqc" data-video-url="https://www.youtube.com/embed/EdvpdCUaxqc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EdvpdCUaxqc/hqdefault.jpg" alt="How WebAuthn Passkeys Kill Passwords [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EdvpdCUaxqc" data-video-url="https://www.youtube-nocookie.com/embed/EdvpdCUaxqc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EdvpdCUaxqc/hqdefault.jpg" alt="How WebAuthn Passkeys Kill Passwords [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -570,8 +678,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YMkrUNCirwM" data-video-url="https://www.youtube.com/embed/YMkrUNCirwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YMkrUNCirwM/hqdefault.jpg" alt="ARO Hosted Control Planes: Security, Governance & Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YMkrUNCirwM" data-video-url="https://www.youtube-nocookie.com/embed/YMkrUNCirwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YMkrUNCirwM/hqdefault.jpg" alt="ARO Hosted Control Planes: Security, Governance & Compliance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -589,8 +697,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="y-AilodlV0U" data-video-url="https://www.youtube.com/embed/y-AilodlV0U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/y-AilodlV0U/hqdefault.jpg" alt="How ARO HCP Isolates and Secures Workloads [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="y-AilodlV0U" data-video-url="https://www.youtube-nocookie.com/embed/y-AilodlV0U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/y-AilodlV0U/hqdefault.jpg" alt="How ARO HCP Isolates and Secures Workloads [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -608,8 +716,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BZq7h1Xnomg" data-video-url="https://www.youtube.com/embed/BZq7h1Xnomg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BZq7h1Xnomg/hqdefault.jpg" alt="How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BZq7h1Xnomg" data-video-url="https://www.youtube-nocookie.com/embed/BZq7h1Xnomg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BZq7h1Xnomg/hqdefault.jpg" alt="How NVKR Builds Verifiable Infrastructure (Definition to Release) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -627,8 +735,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DVzzQofoHLc" data-video-url="https://www.youtube.com/embed/DVzzQofoHLc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DVzzQofoHLc/hqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DVzzQofoHLc" data-video-url="https://www.youtube-nocookie.com/embed/DVzzQofoHLc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DVzzQofoHLc/hqdefault.jpg" alt="Demystifying NVKR: Declarative Builds, SBOMs & Verified NVIDIA Releases" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -646,8 +754,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Lxc_rzsuhm8" data-video-url="https://www.youtube.com/embed/Lxc_rzsuhm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Lxc_rzsuhm8/hqdefault.jpg" alt="How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Lxc_rzsuhm8" data-video-url="https://www.youtube-nocookie.com/embed/Lxc_rzsuhm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Lxc_rzsuhm8/hqdefault.jpg" alt="How NVKR Secures Software Supply Chains (Syft SBOM & Sigstore) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -665,8 +773,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Ob40Zpmhtkc" data-video-url="https://www.youtube.com/embed/Ob40Zpmhtkc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Ob40Zpmhtkc/hqdefault.jpg" alt="How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Ob40Zpmhtkc" data-video-url="https://www.youtube-nocookie.com/embed/Ob40Zpmhtkc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ob40Zpmhtkc/hqdefault.jpg" alt="How NVKR's Build Pipeline Secures Node Images (QCOW2 & KVM) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -682,8 +790,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="49cMZpMAC3E" data-video-url="https://www.youtube.com/embed/49cMZpMAC3E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/49cMZpMAC3E/hqdefault.jpg" alt="Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="49cMZpMAC3E" data-video-url="https://www.youtube-nocookie.com/embed/49cMZpMAC3E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/49cMZpMAC3E/hqdefault.jpg" alt="Podcast: Latencia P99, etcd y Observabilidad en OpenShift 4.20" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -699,8 +807,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cqKceEU8Wv0" data-video-url="https://www.youtube.com/embed/cqKceEU8Wv0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cqKceEU8Wv0/hqdefault.jpg" alt="Podcast: Evita la bancarrota en Datadog por logs en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cqKceEU8Wv0" data-video-url="https://www.youtube-nocookie.com/embed/cqKceEU8Wv0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cqKceEU8Wv0/hqdefault.jpg" alt="Podcast: Evita la bancarrota en Datadog por logs en OpenShift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -718,8 +826,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="fO9NgQ2wwJA" data-video-url="https://www.youtube.com/embed/fO9NgQ2wwJA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/fO9NgQ2wwJA/hqdefault.jpg" alt="How NVKR Verifies Software Releases (Cosign & Policies) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="fO9NgQ2wwJA" data-video-url="https://www.youtube-nocookie.com/embed/fO9NgQ2wwJA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/fO9NgQ2wwJA/hqdefault.jpg" alt="How NVKR Verifies Software Releases (Cosign & Policies) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -735,7 +843,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLKhyB4rhIIjw" title="Nubenetes Grafana & Alloy Observability on OpenShift" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLKhyB4rhIIjw" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLKhyB4rhIIjw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Grafana & Alloy Observability on OpenShift</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -747,7 +864,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVp_aWNumcM" title="Nubenetes GitOps CI/CD (Jenkins & ArgoCD)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLPVp_aWNumcM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLPVp_aWNumcM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes GitOps CI/CD (Jenkins & ArgoCD)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -759,7 +885,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLVaF5eQPP4Uc" title="Nubenetes Terraform & Azure DevOps Automation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLVaF5eQPP4Uc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLVaF5eQPP4Uc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Terraform & Azure DevOps Automation</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -771,7 +906,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc06IRjYpC80" title="Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLc06IRjYpC80" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLc06IRjYpC80" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -785,8 +929,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube.com/embed/uwMZIxgAEZI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uwMZIxgAEZI/hqdefault.jpg" alt="Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uwMZIxgAEZI" data-video-url="https://www.youtube-nocookie.com/embed/uwMZIxgAEZI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uwMZIxgAEZI/hqdefault.jpg" alt="Kafka SRE Ops Manual: JMX P1 Alerts, KIP-1291/714 & Strimzi Mitigation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -804,8 +948,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="23IcESr73UI" data-video-url="https://www.youtube.com/embed/23IcESr73UI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/23IcESr73UI/hqdefault.jpg" alt="How Bicep Deploys the Azure Naming Tool [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="23IcESr73UI" data-video-url="https://www.youtube-nocookie.com/embed/23IcESr73UI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/23IcESr73UI/hqdefault.jpg" alt="How Bicep Deploys the Azure Naming Tool [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -823,8 +967,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="81NwX6YGoJg" data-video-url="https://www.youtube.com/embed/81NwX6YGoJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/81NwX6YGoJg/hqdefault.jpg" alt="How Azure Naming Tool Automates IaC Compliance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="81NwX6YGoJg" data-video-url="https://www.youtube-nocookie.com/embed/81NwX6YGoJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/81NwX6YGoJg/hqdefault.jpg" alt="How Azure Naming Tool Automates IaC Compliance [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -842,8 +986,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Eym7PPULwCQ" data-video-url="https://www.youtube.com/embed/Eym7PPULwCQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Eym7PPULwCQ/hqdefault.jpg" alt="How Terraform Automates Azure Naming [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Eym7PPULwCQ" data-video-url="https://www.youtube-nocookie.com/embed/Eym7PPULwCQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Eym7PPULwCQ/hqdefault.jpg" alt="How Terraform Automates Azure Naming [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -859,8 +1003,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="WqL87cECloU" data-video-url="https://www.youtube.com/embed/WqL87cECloU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/WqL87cECloU/hqdefault.jpg" alt="Validating Terraform with AWS Emulator (Endpoints & Limits) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="WqL87cECloU" data-video-url="https://www.youtube-nocookie.com/embed/WqL87cECloU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/WqL87cECloU/hqdefault.jpg" alt="Validating Terraform with AWS Emulator (Endpoints & Limits) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -878,8 +1022,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YMzMpjE_li4" data-video-url="https://www.youtube.com/embed/YMzMpjE_li4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YMzMpjE_li4/hqdefault.jpg" alt="How to Enforce Azure Naming Compliance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YMzMpjE_li4" data-video-url="https://www.youtube-nocookie.com/embed/YMzMpjE_li4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YMzMpjE_li4/hqdefault.jpg" alt="How to Enforce Azure Naming Compliance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -897,8 +1041,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jkxueb9fcRE" data-video-url="https://www.youtube.com/embed/jkxueb9fcRE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jkxueb9fcRE/hqdefault.jpg" alt="Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jkxueb9fcRE" data-video-url="https://www.youtube-nocookie.com/embed/jkxueb9fcRE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jkxueb9fcRE/hqdefault.jpg" alt="Azure Naming Tool in Production: Tenant Validation, Terraform & Bicep" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -916,8 +1060,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="uBH7GzQplok" data-video-url="https://www.youtube.com/embed/uBH7GzQplok" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uBH7GzQplok/hqdefault.jpg" alt="How the Azure Naming Tool Automates Governance [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uBH7GzQplok" data-video-url="https://www.youtube-nocookie.com/embed/uBH7GzQplok" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uBH7GzQplok/hqdefault.jpg" alt="How the Azure Naming Tool Automates Governance [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -935,8 +1079,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yRBGAES2Jb8" data-video-url="https://www.youtube.com/embed/yRBGAES2Jb8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yRBGAES2Jb8/hqdefault.jpg" alt="Azure Naming Tool v5: Cloud Adoption Framework Naming Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yRBGAES2Jb8" data-video-url="https://www.youtube-nocookie.com/embed/yRBGAES2Jb8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yRBGAES2Jb8/hqdefault.jpg" alt="Azure Naming Tool v5: Cloud Adoption Framework Naming Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -952,7 +1096,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLC-ZWbf-4aBg" title="Nubenetes Azure Naming Tool v5: CAF Governance, Terraform & Bicep" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLC-ZWbf-4aBg" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLC-ZWbf-4aBg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Naming Tool v5: CAF Governance, Terraform & Bicep</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -966,8 +1119,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DG0yCOvNWSQ" data-video-url="https://www.youtube.com/embed/DG0yCOvNWSQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DG0yCOvNWSQ/hqdefault.jpg" alt="Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DG0yCOvNWSQ" data-video-url="https://www.youtube-nocookie.com/embed/DG0yCOvNWSQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DG0yCOvNWSQ/hqdefault.jpg" alt="Why Building AWS Emulator Takes 100GB (Rust Workspace Cost) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -983,8 +1136,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="u9rUEuuzXMI" data-video-url="https://www.youtube.com/embed/u9rUEuuzXMI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u9rUEuuzXMI/hqdefault.jpg" alt="How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="u9rUEuuzXMI" data-video-url="https://www.youtube-nocookie.com/embed/u9rUEuuzXMI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u9rUEuuzXMI/hqdefault.jpg" alt="How to Run AWS Emulator Locally (Linux, Docker & Port 9297) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1002,8 +1155,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="VUzdShlAC1I" data-video-url="https://www.youtube.com/embed/VUzdShlAC1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VUzdShlAC1I/hqdefault.jpg" alt="Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="VUzdShlAC1I" data-video-url="https://www.youtube-nocookie.com/embed/VUzdShlAC1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VUzdShlAC1I/hqdefault.jpg" alt="Taking Control of AWS Emulator Telemetry (4 Ways to Opt Out)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1021,8 +1174,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="g-D2sB1gXS8" data-video-url="https://www.youtube.com/embed/g-D2sB1gXS8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/g-D2sB1gXS8/hqdefault.jpg" alt="How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="g-D2sB1gXS8" data-video-url="https://www.youtube-nocookie.com/embed/g-D2sB1gXS8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/g-D2sB1gXS8/hqdefault.jpg" alt="How to Sandbox AWS Emulator in CI/CD (GitHub Actions & Atmos) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1038,7 +1191,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLZOsodxc3GIM" title="Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLZOsodxc3GIM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLZOsodxc3GIM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes AWS Emulator: Local AWS APIs, Terraform & CI/CD Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1052,8 +1214,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="SO6i_-fUero" data-video-url="https://www.youtube.com/embed/SO6i_-fUero" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SO6i_-fUero/hqdefault.jpg" alt="How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SO6i_-fUero" data-video-url="https://www.youtube-nocookie.com/embed/SO6i_-fUero" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SO6i_-fUero/hqdefault.jpg" alt="How NVKE Secures Bare-Metal GPU Clusters: TPM, SPIFFE/SPIRE & etcd Encryption [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1071,8 +1233,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MX505_pRGD0" data-video-url="https://www.youtube.com/embed/MX505_pRGD0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MX505_pRGD0/hqdefault.jpg" alt="How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MX505_pRGD0" data-video-url="https://www.youtube-nocookie.com/embed/MX505_pRGD0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MX505_pRGD0/hqdefault.jpg" alt="How Confidential Containers Protect AI Models in Red Hat OpenShift 5 [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1090,8 +1252,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="u07rBU5fYTE" data-video-url="https://www.youtube.com/embed/u07rBU5fYTE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u07rBU5fYTE/hqdefault.jpg" alt="How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="u07rBU5fYTE" data-video-url="https://www.youtube-nocookie.com/embed/u07rBU5fYTE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u07rBU5fYTE/hqdefault.jpg" alt="How OpenShift 5 Secures Sovereign Clouds: Air-Gapped & Zero-Trust Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1109,8 +1271,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="i72ZvGizCEE" data-video-url="https://www.youtube.com/embed/i72ZvGizCEE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/i72ZvGizCEE/hqdefault.jpg" alt="Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="i72ZvGizCEE" data-video-url="https://www.youtube-nocookie.com/embed/i72ZvGizCEE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/i72ZvGizCEE/hqdefault.jpg" alt="Microsoft Foundry Enterprise Controls: Security, VNet & Deadlines" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1128,8 +1290,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2YlxRtiYll4" data-video-url="https://www.youtube.com/embed/2YlxRtiYll4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2YlxRtiYll4/hqdefault.jpg" alt="How Managed Identities Kill Passwords | Azure Zero-Secret Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2YlxRtiYll4" data-video-url="https://www.youtube-nocookie.com/embed/2YlxRtiYll4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2YlxRtiYll4/hqdefault.jpg" alt="How Managed Identities Kill Passwords | Azure Zero-Secret Security" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1147,8 +1309,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EsIyH6PSGrE" data-video-url="https://www.youtube.com/embed/EsIyH6PSGrE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EsIyH6PSGrE/hqdefault.jpg" alt="How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EsIyH6PSGrE" data-video-url="https://www.youtube-nocookie.com/embed/EsIyH6PSGrE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EsIyH6PSGrE/hqdefault.jpg" alt="How Terraform Deploys Azure Verified Modules | AVM Lifecycle Short" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1164,8 +1326,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="xIkzOaSfB1c" data-video-url="https://www.youtube.com/embed/xIkzOaSfB1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xIkzOaSfB1c/hqdefault.jpg" alt="Deploying Secure Azure Architecture with Verified Modules | AVM Labs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="xIkzOaSfB1c" data-video-url="https://www.youtube-nocookie.com/embed/xIkzOaSfB1c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xIkzOaSfB1c/hqdefault.jpg" alt="Deploying Secure Azure Architecture with Verified Modules | AVM Labs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1183,8 +1345,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="O_Mfirh5xqM" data-video-url="https://www.youtube.com/embed/O_Mfirh5xqM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/O_Mfirh5xqM/hqdefault.jpg" alt="How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="O_Mfirh5xqM" data-video-url="https://www.youtube-nocookie.com/embed/O_Mfirh5xqM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/O_Mfirh5xqM/hqdefault.jpg" alt="How AzAPI Enables Day Zero Deployments | ALZ 2026 Architecture Takeaway" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1200,8 +1362,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Q2fhHPqJnKk" data-video-url="https://www.youtube.com/embed/Q2fhHPqJnKk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Q2fhHPqJnKk/hqdefault.jpg" alt="How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Q2fhHPqJnKk" data-video-url="https://www.youtube-nocookie.com/embed/Q2fhHPqJnKk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Q2fhHPqJnKk/hqdefault.jpg" alt="How AVM and AzAPI Beat AzureRM Updates | ALZ 2026 Architecture Takeaway" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1217,8 +1379,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YWNUZfYelIM" data-video-url="https://www.youtube.com/embed/YWNUZfYelIM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YWNUZfYelIM/hqdefault.jpg" alt="How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YWNUZfYelIM" data-video-url="https://www.youtube-nocookie.com/embed/YWNUZfYelIM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YWNUZfYelIM/hqdefault.jpg" alt="How AzAPI Unlocks Day Zero Azure Features | ALZ 2026 Architecture Takeaway" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1234,8 +1396,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ptetbW0C0P8" data-video-url="https://www.youtube.com/embed/ptetbW0C0P8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ptetbW0C0P8/hqdefault.jpg" alt="Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ptetbW0C0P8" data-video-url="https://www.youtube-nocookie.com/embed/ptetbW0C0P8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ptetbW0C0P8/hqdefault.jpg" alt="Why Azure Platform Teams Choose AzAPI Complexity | ALZ 2026 Architecture" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1253,8 +1415,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="QeVoCsTMBOQ" data-video-url="https://www.youtube.com/embed/QeVoCsTMBOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/QeVoCsTMBOQ/hqdefault.jpg" alt="How Azure Bastion Secures Virtual Machines | Zero Public IP Access" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="QeVoCsTMBOQ" data-video-url="https://www.youtube-nocookie.com/embed/QeVoCsTMBOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/QeVoCsTMBOQ/hqdefault.jpg" alt="How Azure Bastion Secures Virtual Machines | Zero Public IP Access" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1272,8 +1434,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jwASueLUzhI" data-video-url="https://www.youtube.com/embed/jwASueLUzhI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="How Azure VMs Access Storage Without Passwords | Managed Identity RBAC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jwASueLUzhI" data-video-url="https://www.youtube-nocookie.com/embed/jwASueLUzhI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="How Azure VMs Access Storage Without Passwords | Managed Identity RBAC" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1291,8 +1453,27 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="oBkA9k32ECQ" data-video-url="https://www.youtube.com/embed/oBkA9k32ECQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/oBkA9k32ECQ/hqdefault.jpg" alt="How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="oBkA9k32ECQ" data-video-url="https://www.youtube-nocookie.com/embed/oBkA9k32ECQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oBkA9k32ECQ/hqdefault.jpg" alt="How Azure Centralizes Cloud Monitoring | AVM Log Analytics Workspace" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+## Azure Private Link Terraform
+
+<div id="video-xf5UNTUjYjY" class="v2-video-anchor"></div>
+
+??? note "🎬 How Azure Private Endpoints Lock Down Data | Private PaaS Security"
+    !!! info "Architectural Summary"
+        This video illustrates how Azure Private Endpoints secure cloud PaaS services like Azure Storage and Key Vault by projecting them directly into virtual network subnets using dedicated RFC 1918 private IP addresses. By integrating Private DNS Zones and eliminating public internet egress, this architecture ensures all sensitive data traffic remains locked within the internal cloud backbone. In a 2026 Cloud Native context, automating this zero-trust network isolation via Terraform and Azure Verified Modules (AVM) is critical for enforcing strict data perimeter compliance.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="xf5UNTUjYjY" data-video-url="https://www.youtube-nocookie.com/embed/xf5UNTUjYjY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xf5UNTUjYjY/hqdefault.jpg" alt="How Azure Private Endpoints Lock Down Data | Private PaaS Security" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1308,7 +1489,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLBUzSeBwfM7M" title="Nubenetes SLAs and SLOs Observability (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLBUzSeBwfM7M" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLBUzSeBwfM7M" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes SLAs and SLOs Observability (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1318,7 +1508,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLR6nHneHUvqU" title="Nubenetes Datadog on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLR6nHneHUvqU" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLR6nHneHUvqU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Datadog on OpenShift (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1328,7 +1527,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcUy0RRCT9fg" title="Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLcUy0RRCT9fg" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLcUy0RRCT9fg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Enterprise Observability and Monitoring Platforms (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1340,7 +1548,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMiMCcgzkPpw" title="Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLMiMCcgzkPpw" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLMiMCcgzkPpw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Jenkins Pure GitOps (Without Git Parameter) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1352,7 +1569,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLRz_DgUi73hc" title="Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRz_DgUi73hc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRz_DgUi73hc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes TIBCO BWCE Modernization and GitOps (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1364,7 +1590,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLUt4PJvFTysY" title="Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLUt4PJvFTysY" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLUt4PJvFTysY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Keycloak and RHBK Enterprise IAM on OpenShift (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1376,7 +1611,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLWwVdOapXzDc" title="Nubenetes JevOps and System 1 Decision Models (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLWwVdOapXzDc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLWwVdOapXzDc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes JevOps and System 1 Decision Models (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1388,7 +1632,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaqfcvWjZHso" title="Nubenetes Jenkins Git Parameter Automation (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLaqfcvWjZHso" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLaqfcvWjZHso" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Jenkins Git Parameter Automation (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1400,7 +1653,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLc2WtEw1pojo" title="Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLc2WtEw1pojo" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLc2WtEw1pojo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Storage WORM and ERP Compliance (Spain Central) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1412,23 +1674,13 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcCUAwooFb6s" title="Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
-
-    </center>
-
-## Azure Private Link Terraform
-
-<div id="video-xf5UNTUjYjY" class="v2-video-anchor"></div>
-
-??? note "🎬 How Azure Private Endpoints Lock Down Data | Private PaaS Security"
-    !!! info "Architectural Summary"
-        This video illustrates how Azure Private Endpoints secure cloud PaaS services like Azure Storage and Key Vault by projecting them directly into virtual network subnets using dedicated RFC 1918 private IP addresses. By integrating Private DNS Zones and eliminating public internet egress, this architecture ensures all sensitive data traffic remains locked within the internal cloud backbone. In a 2026 Cloud Native context, automating this zero-trust network isolation via Terraform and Azure Verified Modules (AVM) is critical for enforcing strict data perimeter compliance.
-
-    <center markdown="1">
-
-    <div class="video-lazy-container" data-video-id="xf5UNTUjYjY" data-video-url="https://www.youtube.com/embed/xf5UNTUjYjY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xf5UNTUjYjY/hqdefault.jpg" alt="How Azure Private Endpoints Lock Down Data | Private PaaS Security" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
-      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLcCUAwooFb6s" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLcCUAwooFb6s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes OAuth2, OIDC and Entra ID Identity on Azure (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
     </div>
@@ -1443,7 +1695,16 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?si=fJvBV63-mjQ6S-Ht&amp;list=PL7sEPiUbBLo_iTds-NV-9Tu05Gg2Aj8N7" title="NetBox Zero To Hero" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=fJvBV63-mjQ6S-Ht&amp;list=PL7sEPiUbBLo_iTds-NV-9Tu05Gg2Aj8N7" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">NetBox Zero To Hero</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1457,8 +1718,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2XFYvmGmaS0" data-video-url="https://www.youtube.com/embed/2XFYvmGmaS0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2XFYvmGmaS0/hqdefault.jpg" alt="Por Qué las Medias Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2XFYvmGmaS0" data-video-url="https://www.youtube-nocookie.com/embed/2XFYvmGmaS0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2XFYvmGmaS0/hqdefault.jpg" alt="Por Qué las Medias Mienten en Microservicios: Métricas SLO, Percentil 99 y CPU CFS" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1474,8 +1735,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="3SfLjZ0hHno" data-video-url="https://www.youtube.com/embed/3SfLjZ0hHno" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/3SfLjZ0hHno/hqdefault.jpg" alt="Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="3SfLjZ0hHno" data-video-url="https://www.youtube-nocookie.com/embed/3SfLjZ0hHno" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/3SfLjZ0hHno/hqdefault.jpg" alt="Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1491,8 +1752,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="619vRkOOQBQ" data-video-url="https://www.youtube.com/embed/619vRkOOQBQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/619vRkOOQBQ/hqdefault.jpg" alt="Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="619vRkOOQBQ" data-video-url="https://www.youtube-nocookie.com/embed/619vRkOOQBQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/619vRkOOQBQ/hqdefault.jpg" alt="Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1508,8 +1769,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="D0VUU8TPfYA" data-video-url="https://www.youtube.com/embed/D0VUU8TPfYA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/D0VUU8TPfYA/hqdefault.jpg" alt="Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="D0VUU8TPfYA" data-video-url="https://www.youtube-nocookie.com/embed/D0VUU8TPfYA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D0VUU8TPfYA/hqdefault.jpg" alt="Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1525,8 +1786,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="E7WVRMtjptc" data-video-url="https://www.youtube.com/embed/E7WVRMtjptc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/E7WVRMtjptc/hqdefault.jpg" alt="Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="E7WVRMtjptc" data-video-url="https://www.youtube-nocookie.com/embed/E7WVRMtjptc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/E7WVRMtjptc/hqdefault.jpg" alt="Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1542,8 +1803,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Fm_idyBSdmM" data-video-url="https://www.youtube.com/embed/Fm_idyBSdmM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Fm_idyBSdmM/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Fm_idyBSdmM" data-video-url="https://www.youtube-nocookie.com/embed/Fm_idyBSdmM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Fm_idyBSdmM/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1559,8 +1820,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="L8RF5shI_v4" data-video-url="https://www.youtube.com/embed/L8RF5shI_v4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/L8RF5shI_v4/hqdefault.jpg" alt="Cómo dominar Datadog en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="L8RF5shI_v4" data-video-url="https://www.youtube-nocookie.com/embed/L8RF5shI_v4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/L8RF5shI_v4/hqdefault.jpg" alt="Cómo dominar Datadog en OpenShift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1576,8 +1837,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="NqVcTV7XuuQ" data-video-url="https://www.youtube.com/embed/NqVcTV7XuuQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NqVcTV7XuuQ/hqdefault.jpg" alt="Cómo OBI Inyecta Trazas en los Logs sin Modificar Código" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="NqVcTV7XuuQ" data-video-url="https://www.youtube-nocookie.com/embed/NqVcTV7XuuQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NqVcTV7XuuQ/hqdefault.jpg" alt="Cómo OBI Inyecta Trazas en los Logs sin Modificar Código" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1593,8 +1854,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="QdUdLTSOyZE" data-video-url="https://www.youtube.com/embed/QdUdLTSOyZE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/QdUdLTSOyZE/hqdefault.jpg" alt="Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="QdUdLTSOyZE" data-video-url="https://www.youtube-nocookie.com/embed/QdUdLTSOyZE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/QdUdLTSOyZE/hqdefault.jpg" alt="Cómo Conectar el Frontend con eBPF: Del Navegador al Kernel en Linux" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1610,8 +1871,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="RmZzaj9eT8U" data-video-url="https://www.youtube.com/embed/RmZzaj9eT8U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RmZzaj9eT8U/hqdefault.jpg" alt="Cómo reducir costes en Datadog" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="RmZzaj9eT8U" data-video-url="https://www.youtube-nocookie.com/embed/RmZzaj9eT8U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RmZzaj9eT8U/hqdefault.jpg" alt="Cómo reducir costes en Datadog" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1627,8 +1888,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="aRfPpFjYiFM" data-video-url="https://www.youtube.com/embed/aRfPpFjYiFM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/aRfPpFjYiFM/hqdefault.jpg" alt="Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="aRfPpFjYiFM" data-video-url="https://www.youtube-nocookie.com/embed/aRfPpFjYiFM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/aRfPpFjYiFM/hqdefault.jpg" alt="Telemetría Full Stack con eBPF: De SPAs y SSR al Kernel en Linux" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1644,8 +1905,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="eHCTIUg4GmY" data-video-url="https://www.youtube.com/embed/eHCTIUg4GmY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/eHCTIUg4GmY/hqdefault.jpg" alt="Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="eHCTIUg4GmY" data-video-url="https://www.youtube-nocookie.com/embed/eHCTIUg4GmY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eHCTIUg4GmY/hqdefault.jpg" alt="Conecta la Telemetría Frontend al Backend con OpenTelemetry y eBPF" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1661,8 +1922,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="edros1m5Aoo" data-video-url="https://www.youtube.com/embed/edros1m5Aoo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/edros1m5Aoo/hqdefault.jpg" alt="Cómo Datadog inyecta librerías en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="edros1m5Aoo" data-video-url="https://www.youtube-nocookie.com/embed/edros1m5Aoo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/edros1m5Aoo/hqdefault.jpg" alt="Cómo Datadog inyecta librerías en OpenShift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1678,8 +1939,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="g8YGDj7FrEI" data-video-url="https://www.youtube.com/embed/g8YGDj7FrEI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/g8YGDj7FrEI/hqdefault.jpg" alt="El Fin de los Agentes de Monitorización: Observabilidad con eBPF" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="g8YGDj7FrEI" data-video-url="https://www.youtube-nocookie.com/embed/g8YGDj7FrEI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/g8YGDj7FrEI/hqdefault.jpg" alt="El Fin de los Agentes de Monitorización: Observabilidad con eBPF" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1695,8 +1956,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jXgyXSNmXwM" data-video-url="https://www.youtube.com/embed/jXgyXSNmXwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jXgyXSNmXwM/hqdefault.jpg" alt="FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jXgyXSNmXwM" data-video-url="https://www.youtube-nocookie.com/embed/jXgyXSNmXwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jXgyXSNmXwM/hqdefault.jpg" alt="FinOps en Azure: Control de Costes en Telemetría, Logs y Monitorización" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1712,8 +1973,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="n-Ha2MPAoi0" data-video-url="https://www.youtube.com/embed/n-Ha2MPAoi0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/n-Ha2MPAoi0/hqdefault.jpg" alt="Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="n-Ha2MPAoi0" data-video-url="https://www.youtube-nocookie.com/embed/n-Ha2MPAoi0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n-Ha2MPAoi0/hqdefault.jpg" alt="Análisis de OBI eBPF: Correlación Zero-Code de Logs y Trazas en Producción" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1729,8 +1990,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="pJYsOar1bBE" data-video-url="https://www.youtube.com/embed/pJYsOar1bBE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pJYsOar1bBE/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="pJYsOar1bBE" data-video-url="https://www.youtube-nocookie.com/embed/pJYsOar1bBE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pJYsOar1bBE/hqdefault.jpg" alt="Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1746,8 +2007,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ulOScXmXit8" data-video-url="https://www.youtube.com/embed/ulOScXmXit8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ulOScXmXit8/hqdefault.jpg" alt="Telemetría Full Stack OBI: Conectando el Navegador con el Kernel" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ulOScXmXit8" data-video-url="https://www.youtube-nocookie.com/embed/ulOScXmXit8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ulOScXmXit8/hqdefault.jpg" alt="Telemetría Full Stack OBI: Conectando el Navegador con el Kernel" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1765,8 +2026,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7ZerGBHznr8" data-video-url="https://www.youtube.com/embed/7ZerGBHznr8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7ZerGBHznr8/hqdefault.jpg" alt="Cómo Archivar Facturas Seis Años en Azure sin Arruinarte" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7ZerGBHznr8" data-video-url="https://www.youtube-nocookie.com/embed/7ZerGBHznr8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7ZerGBHznr8/hqdefault.jpg" alt="Cómo Archivar Facturas Seis Años en Azure sin Arruinarte" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1782,8 +2043,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="A28ztMSJuPc" data-video-url="https://www.youtube.com/embed/A28ztMSJuPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/A28ztMSJuPc/hqdefault.jpg" alt="FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="A28ztMSJuPc" data-video-url="https://www.youtube-nocookie.com/embed/A28ztMSJuPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/A28ztMSJuPc/hqdefault.jpg" alt="FinOps y WORM en Azure: Custodia Legal de Facturas sin Sobrecostes Cloud" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1799,8 +2060,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Ck36Qyz0QJs" data-video-url="https://www.youtube.com/embed/Ck36Qyz0QJs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Ck36Qyz0QJs/hqdefault.jpg" alt="Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Ck36Qyz0QJs" data-video-url="https://www.youtube-nocookie.com/embed/Ck36Qyz0QJs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ck36Qyz0QJs/hqdefault.jpg" alt="Azure ERP: Más del 75% de Ahorro FinOps con Ciclo de Vida y Storage WORM" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1816,8 +2077,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="IZBAQg3kP7c" data-video-url="https://www.youtube.com/embed/IZBAQg3kP7c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IZBAQg3kP7c/hqdefault.jpg" alt="Azure Storage WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IZBAQg3kP7c" data-video-url="https://www.youtube-nocookie.com/embed/IZBAQg3kP7c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IZBAQg3kP7c/hqdefault.jpg" alt="Azure Storage WORM Optimizado: Arquitectura y Cumplimiento Legal en Spain Central" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1833,8 +2094,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="RoGpL_4YGkA" data-video-url="https://www.youtube.com/embed/RoGpL_4YGkA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RoGpL_4YGkA/hqdefault.jpg" alt="Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="RoGpL_4YGkA" data-video-url="https://www.youtube-nocookie.com/embed/RoGpL_4YGkA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RoGpL_4YGkA/hqdefault.jpg" alt="Coste y Estrategia de Rehidratación en Azure WORM: De Archive a Auditoría" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1850,8 +2111,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="iooz56xSOXA" data-video-url="https://www.youtube.com/embed/iooz56xSOXA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/iooz56xSOXA/hqdefault.jpg" alt="Identidad en OpenShift con Keycloak" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="iooz56xSOXA" data-video-url="https://www.youtube-nocookie.com/embed/iooz56xSOXA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iooz56xSOXA/hqdefault.jpg" alt="Identidad en OpenShift con Keycloak" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1867,8 +2128,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="n0WsRakBpZQ" data-video-url="https://www.youtube.com/embed/n0WsRakBpZQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/n0WsRakBpZQ/hqdefault.jpg" alt="Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="n0WsRakBpZQ" data-video-url="https://www.youtube-nocookie.com/embed/n0WsRakBpZQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/n0WsRakBpZQ/hqdefault.jpg" alt="Cómo Entra ID y el Flujo OAuth2 On-Behalf-Of Protegen la Identidad en Azure" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1884,8 +2145,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="qHasaUQdnto" data-video-url="https://www.youtube.com/embed/qHasaUQdnto" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qHasaUQdnto/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="qHasaUQdnto" data-video-url="https://www.youtube-nocookie.com/embed/qHasaUQdnto" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qHasaUQdnto/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Infraestructura soberana y seguridad sin contraseñas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1901,8 +2162,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sgjOcxaWlOI" data-video-url="https://www.youtube.com/embed/sgjOcxaWlOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sgjOcxaWlOI/hqdefault.jpg" alt="Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sgjOcxaWlOI" data-video-url="https://www.youtube-nocookie.com/embed/sgjOcxaWlOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sgjOcxaWlOI/hqdefault.jpg" alt="Arquitectura Zero-Trust en Azure: Identidad como Perímetro con OAuth2 y OIDC" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1920,8 +2181,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DgkKpSksmjQ" data-video-url="https://www.youtube.com/embed/DgkKpSksmjQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DgkKpSksmjQ/hqdefault.jpg" alt="Cómo funciona un despliegue Canary automatizado (Tibco BWCE)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DgkKpSksmjQ" data-video-url="https://www.youtube-nocookie.com/embed/DgkKpSksmjQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DgkKpSksmjQ/hqdefault.jpg" alt="Cómo funciona un despliegue Canary automatizado (Tibco BWCE)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1937,8 +2198,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JSudzAtZr9g" data-video-url="https://www.youtube.com/embed/JSudzAtZr9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JSudzAtZr9g/hqdefault.jpg" alt="Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JSudzAtZr9g" data-video-url="https://www.youtube-nocookie.com/embed/JSudzAtZr9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JSudzAtZr9g/hqdefault.jpg" alt="Enmascaramiento de Núcleos en Azure: Ahorra un 75% en Licencias de SQL Server" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1954,8 +2215,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MoXkLow-asc" data-video-url="https://www.youtube.com/embed/MoXkLow-asc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MoXkLow-asc/hqdefault.jpg" alt="Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MoXkLow-asc" data-video-url="https://www.youtube-nocookie.com/embed/MoXkLow-asc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MoXkLow-asc/hqdefault.jpg" alt="Azure Terraform 2026: Eliminación de Secretos en CLI con Key Vault y Zero Trust" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1971,8 +2232,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="RIiM9thkq2U" data-video-url="https://www.youtube.com/embed/RIiM9thkq2U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RIiM9thkq2U/hqdefault.jpg" alt="Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="RIiM9thkq2U" data-video-url="https://www.youtube-nocookie.com/embed/RIiM9thkq2U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RIiM9thkq2U/hqdefault.jpg" alt="Azure FinOps Hub-and-Spoke: Blueprint de Arquitectura y Reducción del 77% en IaaS" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1988,8 +2249,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YghuUEBbD-o" data-video-url="https://www.youtube.com/embed/YghuUEBbD-o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YghuUEBbD-o/hqdefault.jpg" alt="ArgoCD demo con herramientas ALM" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YghuUEBbD-o" data-video-url="https://www.youtube-nocookie.com/embed/YghuUEBbD-o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YghuUEBbD-o/hqdefault.jpg" alt="ArgoCD demo con herramientas ALM" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2005,8 +2266,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="b4QUPOKc_ng" data-video-url="https://www.youtube.com/embed/b4QUPOKc_ng" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/b4QUPOKc_ng/hqdefault.jpg" alt="Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="b4QUPOKc_ng" data-video-url="https://www.youtube-nocookie.com/embed/b4QUPOKc_ng" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/b4QUPOKc_ng/hqdefault.jpg" alt="Rightsizing en Azure: Optimización Empírica P95/P99 y Trampa del Apagado en Cómputo" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2022,8 +2283,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cby_y52Z_1I" data-video-url="https://www.youtube.com/embed/cby_y52Z_1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cby_y52Z_1I/hqdefault.jpg" alt="La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cby_y52Z_1I" data-video-url="https://www.youtube-nocookie.com/embed/cby_y52Z_1I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cby_y52Z_1I/hqdefault.jpg" alt="La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2039,8 +2300,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="lhuAUrig8jI" data-video-url="https://www.youtube.com/embed/lhuAUrig8jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="lhuAUrig8jI" data-video-url="https://www.youtube-nocookie.com/embed/lhuAUrig8jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/lhuAUrig8jI/hqdefault.jpg" alt="Terraform en Azure con Azure DevOps: Azure Terraform sin contraseñas ni ClickOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2056,8 +2317,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="vOAP50bVGRk" data-video-url="https://www.youtube.com/embed/vOAP50bVGRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/vOAP50bVGRk/hqdefault.jpg" alt="Cómo ArgoCD orquesta dependencias complejas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vOAP50bVGRk" data-video-url="https://www.youtube-nocookie.com/embed/vOAP50bVGRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vOAP50bVGRk/hqdefault.jpg" alt="Cómo ArgoCD orquesta dependencias complejas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2073,8 +2334,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="vxBSeN1c3os" data-video-url="https://www.youtube.com/embed/vxBSeN1c3os" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/vxBSeN1c3os/hqdefault.jpg" alt="Almacenamiento FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vxBSeN1c3os" data-video-url="https://www.youtube-nocookie.com/embed/vxBSeN1c3os" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vxBSeN1c3os/hqdefault.jpg" alt="Almacenamiento FinOps en Azure: Premium SSD v2 y Fin del Desperdicio en Discos" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2090,8 +2351,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yAm1-z2ZpfA" data-video-url="https://www.youtube.com/embed/yAm1-z2ZpfA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yAm1-z2ZpfA/hqdefault.jpg" alt="FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yAm1-z2ZpfA" data-video-url="https://www.youtube-nocookie.com/embed/yAm1-z2ZpfA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yAm1-z2ZpfA/hqdefault.jpg" alt="FinOps Azure Híbrido: Gobernanza Coercitiva, Políticas y Automatización" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2109,8 +2370,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2U5_TeFImxs" data-video-url="https://www.youtube.com/embed/2U5_TeFImxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2U5_TeFImxs/hqdefault.jpg" alt="Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2U5_TeFImxs" data-video-url="https://www.youtube-nocookie.com/embed/2U5_TeFImxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2U5_TeFImxs/hqdefault.jpg" alt="Podcast: Recorta un 77% tu factura de Azure: Caso Práctico FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2128,8 +2389,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="NdCANtajHOw" data-video-url="https://www.youtube.com/embed/NdCANtajHOw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NdCANtajHOw/hqdefault.jpg" alt="Podcast: Backstage y la paradoja de la velocidad" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="NdCANtajHOw" data-video-url="https://www.youtube-nocookie.com/embed/NdCANtajHOw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NdCANtajHOw/hqdefault.jpg" alt="Podcast: Backstage y la paradoja de la velocidad" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2147,8 +2408,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-xpgPfUjr-A" data-video-url="https://www.youtube.com/embed/-xpgPfUjr-A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-xpgPfUjr-A/hqdefault.jpg" alt="Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-xpgPfUjr-A" data-video-url="https://www.youtube-nocookie.com/embed/-xpgPfUjr-A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-xpgPfUjr-A/hqdefault.jpg" alt="Podcast: 01 Engineering the Vision 2026 Infrastructure Baseline" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2166,8 +2427,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="6GkFviRsaHY" data-video-url="https://www.youtube.com/embed/6GkFviRsaHY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/6GkFviRsaHY/hqdefault.jpg" alt="Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6GkFviRsaHY" data-video-url="https://www.youtube-nocookie.com/embed/6GkFviRsaHY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6GkFviRsaHY/hqdefault.jpg" alt="Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2183,8 +2444,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7BozVcZS6n8" data-video-url="https://www.youtube.com/embed/7BozVcZS6n8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7BozVcZS6n8/hqdefault.jpg" alt="Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7BozVcZS6n8" data-video-url="https://www.youtube-nocookie.com/embed/7BozVcZS6n8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7BozVcZS6n8/hqdefault.jpg" alt="Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2200,8 +2461,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="VmQCXyA5Mvs" data-video-url="https://www.youtube.com/embed/VmQCXyA5Mvs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VmQCXyA5Mvs/hqdefault.jpg" alt="Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="VmQCXyA5Mvs" data-video-url="https://www.youtube-nocookie.com/embed/VmQCXyA5Mvs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VmQCXyA5Mvs/hqdefault.jpg" alt="Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2219,8 +2480,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7k1tBN4s21s" data-video-url="https://www.youtube.com/embed/7k1tBN4s21s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7k1tBN4s21s/hqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7k1tBN4s21s" data-video-url="https://www.youtube-nocookie.com/embed/7k1tBN4s21s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7k1tBN4s21s/hqdefault.jpg" alt="Podcast Service Mesh vs. Kernel eBPF: Zero-Code Trace-Log Correlation (OBI)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2238,8 +2499,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EqcQCcN5zgA" data-video-url="https://www.youtube.com/embed/EqcQCcN5zgA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EqcQCcN5zgA/hqdefault.jpg" alt="Podcast: Grafana Alloy Telemetry Pipelines on OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EqcQCcN5zgA" data-video-url="https://www.youtube-nocookie.com/embed/EqcQCcN5zgA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EqcQCcN5zgA/hqdefault.jpg" alt="Podcast: Grafana Alloy Telemetry Pipelines on OpenShift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2257,8 +2518,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="NNuMbav6Jgo" data-video-url="https://www.youtube.com/embed/NNuMbav6Jgo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NNuMbav6Jgo/hqdefault.jpg" alt="Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="NNuMbav6Jgo" data-video-url="https://www.youtube-nocookie.com/embed/NNuMbav6Jgo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NNuMbav6Jgo/hqdefault.jpg" alt="Podcast: Air Gapped Observability: 12 Platforms Comparison & TCO" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2276,8 +2537,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="O7h70cHnTOM" data-video-url="https://www.youtube.com/embed/O7h70cHnTOM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/O7h70cHnTOM/hqdefault.jpg" alt="Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="O7h70cHnTOM" data-video-url="https://www.youtube-nocookie.com/embed/O7h70cHnTOM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/O7h70cHnTOM/hqdefault.jpg" alt="Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2295,8 +2556,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YnjO-kRt0jI" data-video-url="https://www.youtube.com/embed/YnjO-kRt0jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YnjO-kRt0jI/hqdefault.jpg" alt="Podcast: Observabilidad en OpenShift con Grafana Alloy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YnjO-kRt0jI" data-video-url="https://www.youtube-nocookie.com/embed/YnjO-kRt0jI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YnjO-kRt0jI/hqdefault.jpg" alt="Podcast: Observabilidad en OpenShift con Grafana Alloy" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2314,8 +2575,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gPme_wes-PY" data-video-url="https://www.youtube.com/embed/gPme_wes-PY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gPme_wes-PY/hqdefault.jpg" alt="Podcast: 02 Vision 2026 Azure Terraform Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gPme_wes-PY" data-video-url="https://www.youtube-nocookie.com/embed/gPme_wes-PY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gPme_wes-PY/hqdefault.jpg" alt="Podcast: 02 Vision 2026 Azure Terraform Blueprint" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2333,8 +2594,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gh4qMfbD5lM" data-video-url="https://www.youtube.com/embed/gh4qMfbD5lM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gh4qMfbD5lM/hqdefault.jpg" alt="Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gh4qMfbD5lM" data-video-url="https://www.youtube-nocookie.com/embed/gh4qMfbD5lM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gh4qMfbD5lM/hqdefault.jpg" alt="Podcast: Observabilidad en Entornos Air Gapped: 12 Plataformas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2352,8 +2613,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="kK_bHjEjlxs" data-video-url="https://www.youtube.com/embed/kK_bHjEjlxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kK_bHjEjlxs/hqdefault.jpg" alt="Podcast: Backstage IDP Curing Software Complexity with Golden Paths" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="kK_bHjEjlxs" data-video-url="https://www.youtube-nocookie.com/embed/kK_bHjEjlxs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kK_bHjEjlxs/hqdefault.jpg" alt="Podcast: Backstage IDP Curing Software Complexity with Golden Paths" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2371,8 +2632,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yhqfo5t4ZKw" data-video-url="https://www.youtube.com/embed/yhqfo5t4ZKw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yhqfo5t4ZKw/hqdefault.jpg" alt="Podcast: Scaling Datadog on OpenShift with Operators" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yhqfo5t4ZKw" data-video-url="https://www.youtube-nocookie.com/embed/yhqfo5t4ZKw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yhqfo5t4ZKw/hqdefault.jpg" alt="Podcast: Scaling Datadog on OpenShift with Operators" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2390,8 +2651,8 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="bqT2MAgs12w" data-video-url="https://www.youtube.com/embed/bqT2MAgs12w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bqT2MAgs12w/hqdefault.jpg" alt="How Zero-Trust RAG Secures Enterprise AI (Foundry IQ & Security Trimming)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="bqT2MAgs12w" data-video-url="https://www.youtube-nocookie.com/embed/bqT2MAgs12w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bqT2MAgs12w/hqdefault.jpg" alt="How Zero-Trust RAG Secures Enterprise AI (Foundry IQ & Security Trimming)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

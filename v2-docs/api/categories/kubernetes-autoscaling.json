@@ -1,0 +1,687 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-autoscaling",
+  "title": "Kubernetes Autoscaling",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-autoscaling/",
+  "resource_count": 67,
+  "fresh_2025_2026_count": 9,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[AUTOSCALING]",
+    "[ENTERPRISE-STABLE]",
+    "[GPU]",
+    "[GUIDE]",
+    "[KUBERNETES]"
+  ],
+  "resources": [
+    {
+      "title": "HPA: Horizontal Pod Autoscaler",
+      "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Kubernetes documentation detailing the Horizontal Pod Autoscaler API. It monitors workloads and dynamically scales replica counts based on CPU, memory, or complex customized metric configurations."
+    },
+    {
+      "title": "chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟",
+      "url": "https://chrisedwardrego.medium.com/kubernetes-autoscaling-series-cluster-autoscaler-5d60c10c3dc1",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟 covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (chrisedwardrego.medium.com)."
+    },
+    {
+      "title": "github.com/kedacore/keda/issues/2214",
+      "url": "https://github.com/kedacore/keda/issues/2214",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 10694,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical GitHub issue discussion within the KEDA repository, offering granular insight into community-driven debugging, performance tuning, and architectural refinement. Reflects the active, battle-tested maintenance of this vital cloud-native project."
+    },
+    {
+      "title": "github.com/kubernetes: **Kubernetes Cluster Autoscaler**",
+      "url": "https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9002,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Kubernetes core component that dynamically alters cloud provider node counts based on scheduling pressures. Despite modern alternatives like Karpenter, it remains the most stable, widely deployed cluster-scaling standard across global cloud architectures."
+    },
+    {
+      "title": "Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler",
+      "url": "https://kubernetes.io/blog/2026/09/02/kubernetes-v1-37-hpa-scale-to-zero-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTOSCALING]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[KUBERNETES]",
+        "[SERVERLESS]"
+      ],
+      "summary": "Unveils Beta API support for scaling workloads to zero replicas directly using the HorizontalPodAutoscaler in Kubernetes v1.37. This native serverless capability reduces idle compute costs and simplifies integration with event-driven architectures (like KEDA). It presents a substantial architectural upgrade for FinOps-focused platform teams."
+    },
+    {
+      "title": "Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha)",
+      "url": "https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTOSCALING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[LEGACY]",
+        "[RESOURCE-MANAGEMENT]",
+        "[SCHEDULING]"
+      ],
+      "summary": "The Kubernetes v1.37 release introduces an Alpha feature enabling scheduler preemption for in-place Pod resizing, fundamentally altering legacy static resource allocation paradigms. By allowing kube-scheduler to preempt lower-priority workloads, the control plane can now satisfy increased CPU or memory requests for critical pods without triggering disruptive container restarts. * **Curator Insight**: This capability is particularly transformative for stateful operators and 2026-era AI/ML inference workloads, where pod termination incurs severe latency penalties due to prolonged model-weight loading into GPU memory. * **Architectural Trade-offs**: While providing seamless vertical autoscaling integration, cluster administrators must rigorously define `PriorityClass` hierarchies and resource quotas to prevent cascading eviction storms when system-wide node utilization peaks."
+    },
+    {
+      "title": "alexandre-vazquez.com: Kubernetes HPA Best Practices: Metrics, CPU & Memory Examples",
+      "url": "https://alexandre-vazquez.com/kubernetes-hpa-best-practices",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "How the HPA scaling algorithm works and the five metric types (Resource, ContainerResource, Pods, Object, External) with YAML examples. Explains why memory-based HPA rarely tracks load (JVM and Go runtime behaviour, request misconfiguration), when CPU-based scaling works, and better signals such as RPS, queue depth and latency. Covers stabilization windows, PodDisruptionBudgets, HPA/VPA conflicts and a decision framework for choosing between HPA, VPA and KEDA."
+    },
+    {
+      "title": "Fast, self-service GKE scaling to 5,000 nodes",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "GKE control-plane and Cluster Autoscaler engineering enhancements enabling self-service burst scaling to 5,000 nodes in under five minutes without support tickets."
+    },
+    {
+      "title": "Karpenter v1.15.2 Release",
+      "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs."
+    },
+    {
+      "title": "github.com/jthomperoo: Predictive Horizontal Pod Autoscaler",
+      "url": "https://github.com/jthomperoo/predictive-horizontal-pod-autoscaler",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": 384,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced horizontal pod autoscaling extension utilizing forecasting models (such as Holt-Winters and LSTM). Anticipates traffic peaks by analyzing historical system metrics, pre-allocating server compute before traffic reaches the platform."
+    },
+    {
+      "title": "A Tale of Two Flink Autoscalers",
+      "url": "https://netflixtechblog.com/a-tale-of-two-flink-autoscalers-e9f6a1b1492b?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for A Tale of Two Flink Autoscalers covering Apache Flink Autoscaling in Kubernetes Autoscaling (netflixtechblog.com)."
+    },
+    {
+      "title": "awstip.com: Kubernetes HPA",
+      "url": "https://awstip.com/kubernetes-hpa-8b7cf54f115?gi=79980ab29db7",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Kubernetes HPA covering HPA and VPA in Kubernetes Autoscaling (awstip.com)."
+    },
+    {
+      "title": "blog.cloudacode.com: How to Autoscale Kubernetes pods based on ingress request — Prometheus, KEDA, and K6",
+      "url": "https://blog.cloudacode.com/how-to-autoscale-kubernetes-pods-based-on-ingress-request-prometheus-keda-and-k6-84ae4250a9f3?gi=1960d7fc31d1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.cloudacode.com: How to Autoscale Kubernetes pods based on ingress request — Prometheus, KEDA, and K6 covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (blog.cloudacode.com)."
+    },
+    {
+      "title": "blog.devops.dev: KEDA: Autoscaling Kubernetes apps using Prometheus",
+      "url": "https://blog.devops.dev/keda-autoscaling-kubernetes-apps-using-prometheus-da037fe572cf?gi=512b9d1ba252",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: KEDA: Autoscaling Kubernetes apps using Prometheus covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (blog.devops.dev)."
+    },
+    {
+      "title": "code.egym.de: Horizontal Pod Autoscaler in Kubernetes (Part 1) — Simple Autoscaling using Metrics Server",
+      "url": "https://code.egym.com/horizontal-pod-autoscaler-in-kubernetes-part-1-simple-autoscaling-using-metrics-server-929e96cc2ab2?gi=5b23d6ea8888",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for code.egym.de: Horizontal Pod Autoscaler in Kubernetes (Part 1) — Simple Autoscaling using Metrics Server covering HPA and VPA in Kubernetes Autoscaling (code.egym.com)."
+    },
+    {
+      "title": "code.egym.de: Vertical Pod Autoscaler in Kubernetes",
+      "url": "https://code.egym.com/vertical-pod-autoscaler-in-kubernetes-b12a5c61393f?gi=239f642fcddb",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for code.egym.de: Vertical Pod Autoscaler in Kubernetes covering HPA and VPA in Kubernetes Autoscaling (code.egym.com)."
+    },
+    {
+      "title": "czakozoltan08.medium.com: Stupid Simple Scalability",
+      "url": "https://itnext.io/stupid-simple-scalability-dc4a7fbe67d6?gi=a0a201811ce0",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for czakozoltan08.medium.com: Stupid Simple Scalability covering HPA and VPA in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "faun.pub: Intelligently estimating your Kubernetes resource needs!",
+      "url": "https://faun.pub/intelligently-estimating-your-kubernetes-resource-needs-c12a75ea3138?gi=7d1a3accca7c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Intelligently estimating your Kubernetes resource needs! covering HPA and VPA in Kubernetes Autoscaling (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Scaling an app in Kubernetes with KEDA (no Prometheus is needed)",
+      "url": "https://faun.pub/keda-ec9fc7c8dd81?gi=18d6f1bdb1e9",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Scaling an app in Kubernetes with KEDA (no Prometheus is needed) covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Scaling Your Application Using Kubernetes - Harness | Pavan Belagatti",
+      "url": "https://faun.pub/scaling-your-application-using-kubernetes-9ad0d6bcf0d6?gi=209d7be5a6f4",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Scaling Your Application Using Kubernetes - Harness | Pavan Belagatti covering HPA and VPA in Kubernetes Autoscaling (faun.pub)."
+    },
+    {
+      "title": "gitconnected.com: Kubernetes Autoscaling 101: Cluster Autoscaler, Horizontal Pod Autoscaler, and Vertical Pod Autoscaler",
+      "url": "https://levelup.gitconnected.com/kubernetes-autoscaling-101-cluster-autoscaler-horizontal-pod-autoscaler-and-vertical-pod-2a441d9ad231?gi=e6374e13404a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for gitconnected.com: Kubernetes Autoscaling 101: Cluster Autoscaler, Horizontal Pod Autoscaler, and Vertical Pod Autoscaler covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (levelup.gitconnected.com)."
+    },
+    {
+      "title": "itnext.io: Event Driven Autoscaling",
+      "url": "https://itnext.io/event-driven-autoscaling-503b5cefaa49?gi=0340cbf4dda5",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Event Driven Autoscaling covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Horizontal Pod Autoscaling with Custom Metric from Different Namespace",
+      "url": "https://itnext.io/horizontal-pod-autoscaling-with-custom-metric-from-different-namespace-f19f8446143b?gi=ca593497a759",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Horizontal Pod Autoscaling with Custom Metric from Different Namespace covering HPA and VPA in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: K8s Vertical Pod Autoscaling 🌟",
+      "url": "https://itnext.io/k8s-vertical-pod-autoscaling-fd9e602cbf81?gi=19e79bcf30ad",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: K8s Vertical Pod Autoscaling 🌟 covering HPA and VPA in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Cluster Autoscaler: More than scaling out",
+      "url": "https://itnext.io/kubernetes-cluster-autoscaler-more-than-scaling-out-7b2d97f10b27?gi=5ee3e901c715",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Cluster Autoscaler: More than scaling out covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Resources and Autoscaling — From Basics to Greatness 🌟",
+      "url": "https://itnext.io/kubernetes-resources-and-autoscaling-from-basics-to-greatness-7cae17fbf27b?gi=e79491c7feaf",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Resources and Autoscaling — From Basics to Greatness 🌟 covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes: load-testing and high-load tuning — problems and solutions",
+      "url": "https://itnext.io/kubernetes-load-testing-and-high-load-tuning-problems-and-solutions-244d869a9791?gi=902871e1fce5",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes: load-testing and high-load tuning — problems and solutions covering Kubernetes Load Testing and High Load Tuning in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes: vertical Pods scaling with Vertical Pod Autoscaler",
+      "url": "https://itnext.io/kubernetes-vertical-pods-scaling-with-vertical-pod-autoscaler-e2e5a3b8e1a9?gi=d2f70a247b32",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes: vertical Pods scaling with Vertical Pod Autoscaler covering HPA and VPA in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Effects of Docker Image Size on AutoScaling w.r.t Single and Multi-Node Kube Cluster",
+      "url": "https://levelup.gitconnected.com/effects-of-docker-image-size-on-autoscaling-w-r-t-single-and-multi-node-kube-cluster-29c4f689cd99?gi=295bc518319a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Effects of Docker Image Size on AutoScaling w.r.t Single and Multi-Node Kube Cluster covering Introduction in Kubernetes Autoscaling (levelup.gitconnected.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Scale your Apps using KEDA in Kubernetes",
+      "url": "https://levelup.gitconnected.com/scale-your-apps-using-keda-in-kubernetes-a1f2142ecc20?gi=48ad6a07fba6",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Scale your Apps using KEDA in Kubernetes covering KEDA Kubernetes Event Driven Autoscaling in Kubernetes Autoscaling (levelup.gitconnected.com)."
+    },
+    {
+      "title": "kubectl-vpa",
+      "url": "https://github.com/ninlil/kubectl-vpa",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 4,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-friendly CLI plugin extension for kubectl that simplifies inspecting, auditing, and troubleshooting Vertical Pod Autoscaler recommendations and status formats directly from terminal environments."
+    },
+    {
+      "title": "Amazon Web Services: EKS Cluster Autoscaler",
+      "url": "https://docs.aws.amazon.com/eks/latest/userguide/autoscaling.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official AWS documentation for implementing Cluster Autoscaler on Amazon Elastic Kubernetes Service (EKS). Integrates with AWS Auto Scaling Groups (ASGs) to scale compute instances dynamically, providing optimal resource scheduling and EC2 cost management."
+    },
+    {
+      "title": "Azure: AKS Cluster Autoscaler",
+      "url": "https://learn.microsoft.com/en-us/azure/aks/cluster-autoscaler",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reference guide for deploying and configuring the managed Cluster Autoscaler within Azure Kubernetes Service (AKS). Leverages Azure Virtual Machine Scale Sets (VMSS) to automatically provision or deprovision node capacity in response to application pod requirements."
+    },
+    {
+      "title": "cloud.ibm.com: Tutorial - Scalable webapp 🌟",
+      "url": "https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-scalable-webapp-kubernetes",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An IBM enterprise tutorial providing deployment patterns for resilient, horizontally autoscaling web architectures in cloud environments. Focuses on routing pipelines, managed databases, and multi-zone cluster scale configurations."
+    },
+    {
+      "title": "Google Cloud Platform: GKE Cluster Autoscaler",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cluster-autoscaler",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "In-depth technical guide to Google Kubernetes Engine's (GKE) built-in Cluster Autoscaler and Node Auto-provisioning capabilities. Optimizes infrastructure spend by dynamically scaling node pools based on CPU, memory, and custom GPU/TPU resource demands."
+    },
+    {
+      "title": "keda.sh: Kubernetes Event-driven Autoscaling. Application autoscaling made simple.",
+      "url": "https://keda.sh",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "KEDA (Kubernetes Event-driven Autoscaling) is a CNCF Graduate project that brings event-driven autoscaling to Kubernetes workloads. Acting as a custom metrics adapter, it integrates seamlessly with external event sources (e.g., Kafka, RabbitMQ, Prometheus) to drive Horizontal Pod Autoscaler behaviors, including scaling down to zero."
+    },
+    {
+      "title": "learnk8s.io: Architecting Kubernetes clusters — choosing the best autoscaling strategy 🌟",
+      "url": "https://learnkube.com/kubernetes-autoscaling-strategies",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An elite architectural advisory resource reviewing the design considerations of Karpenter versus standard Cluster Autoscaler. Evaluates how rapid node provisioning impacts cluster topology, pricing optimization, and overall scheduling reliability."
+    },
+    {
+      "title": "the-gigi.github.io: Advanced Kubernetes Scheduling and Autoscaling",
+      "url": "https://the-gigi.github.io/gigi-zone/posts/2024/05/advanced-k8s-scheduling-and-autoscaling",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced technical overview discussing scheduling policies, affinity rules, and taints. Explains how architectural scheduling restraints can block or optimize cluster-scale operations and node scaling dynamics."
+    },
+    {
+      "title": "bitnami/cluster-autoscaler",
+      "url": "https://hub.docker.com/r/bitnami/cluster-autoscaler",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly secure, enterprise-hardened container image for Kubernetes Cluster Autoscaler maintained by Bitnami. Ideal for teams requiring pre-packaged, scanned, and continuously updated container builds for their self-managed cluster deployments."
+    },
+    {
+      "title": "cast.ai: Guide to Kubernetes autoscaling for cloud cost optimization 🌟",
+      "url": "https://cast.ai/blog/guide-to-kubernetes-autoscaling-for-cloud-cost-optimization",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An investigation of modern AI-driven infrastructure optimization tooling like CAST AI. Explains how automated scaling algorithms run real-time bin-packing configurations and non-disruptively swap out-of-budget spot instances."
+    },
+    {
+      "title": "clickittech.com: Kubernetes Autoscaling: How to use the Kubernetes Autoscaler",
+      "url": "https://www.clickittech.com/devops/kubernetes-autoscaling",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A hands-on implementation handbook describing metrics-server integration and base HPA configurations. Helps operational teams configure early-stage pod autoscaling deployments via standard YAML manifests."
+    },
+    {
+      "title": "DigitalOcean Kubernetes: DOKS Cluster Autoscaler",
+      "url": "https://docs.digitalocean.com/products/kubernetes/how-to/autoscale",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Implementation guide for configuring the managed Cluster Autoscaler on DigitalOcean Kubernetes (DOKS). Simplifies cluster expansion and reduction, automating droplet lifecycle management based on pending workloads."
+    },
+    {
+      "title": "infracloud.io: 3 Autoscaling Projects to Optimise Kubernetes Costs",
+      "url": "https://www.infracloud.io/blogs/3-autoscaling-projects-optimising-kubernetes-costs",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical study investigating Kubernetes Event-driven Autoscaling (KEDA), Karpenter, and standard Cluster Autoscalers. Focuses on orchestrating cost-efficient clusters through optimized spot instance utilization and proactive node provisioning."
+    },
+    {
+      "title": "kedify.io: Prometheus and Kubernetes Horizontal Pod Autoscaler don’t talk, KEDA does",
+      "url": "https://www.kedify.io/resources/blog/prometheus-and-kubernetes-horizontal-pod-autoscaler-dont-talk-keda-does",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes the telemetry gap between Prometheus metrics and the Kubernetes HPA. Evaluates how Kedify and KEDA act as the unifying abstraction layers, avoiding complex native Prometheus Adapter setups and streamlining scale-to-zero configurations."
+    },
+    {
+      "title": "thenewstack.io: K8s Resource Management: An Autoscaling Cheat Sheet 🌟",
+      "url": "https://thenewstack.io/k8s-resource-management-an-autoscaling-cheat-sheet",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A concise, actionable reference sheet summarizing core resources limits, request definitions, and autoscaler configuration arguments. A stellar quick-guide for DevOps engineers designing production-ready workload templates."
+    },
+    {
+      "title": "thenewstack.io: Sidecars are Changing the Kubernetes Load-Testing Landscape",
+      "url": "https://thenewstack.io/sidecars-are-changing-the-kubernetes-load-testing-landscape",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how native sidecar containers (introduced in K8s 1.28) redefine load-testing execution. By decoupling helper utilities from core application workloads, sidecars simplify performance benchmarking and operational telemetry."
+    },
+    {
+      "title": "blog.px.dev: Horizontal Pod Autoscaling with Custom Metrics in Kubernetes 🌟",
+      "url": "https://blog.px.dev/autoscaling-custom-k8s-metric",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EBPF]"
+      ],
+      "summary": "An advanced technical analysis demonstrating how to build an eBPF-driven metric gathering pipeline utilizing Pixie. Illustrates how low-level network signals can serve as precision inputs for the Kubernetes HPA scaling engine."
+    },
+    {
+      "title": "dev.to/vinod827: Scale your apps using KEDA in Kubernetes",
+      "url": "https://dev.to/vinod827/scale-your-apps-using-keda-in-kubernetes-4i3h",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Step-by-step tutorial on scaling microservices in a Kubernetes cluster using KEDA. Includes manifests and structural explanations for deploying ScaledObjects with popular triggers like RabbitMQ and Azure Service Bus."
+    },
+    {
+      "title": "hub.helm.sh: cluster-autoscaler",
+      "url": "https://artifacthub.io/packages/helm/stable/cluster-autoscaler",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Helm chart for deploying Kubernetes Cluster Autoscaler. Dynamically adjusts the size of the Kubernetes cluster by provisioning or terminating nodes based on pending pod requirements and node utilization. Serves as a fundamental operations standard across cloud provider runtimes."
+    },
+    {
+      "title": "opcito.com: A guide to mastering autoscaling in Kubernetes with KEDA",
+      "url": "https://www.opcito.com/blogs/a-guide-to-mastering-autoscaling-in-kubernetes-with-keda",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive guide on mastering KEDA autoscaling. Details architectural components like Scalers, Metrics Adapter, and Controller. Explains how KEDA intercepts traffic and translates complex telemetry into HPA scaling decisions."
+    }
+  ]
+}

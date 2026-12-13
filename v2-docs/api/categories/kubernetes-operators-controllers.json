@@ -1,0 +1,677 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-operators-controllers",
+  "title": "Kubernetes Operators & Controllers",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-operators-controllers/",
+  "resource_count": 138,
+  "fresh_2025_2026_count": 68,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[GPU]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "feat(ui): Add AppSet to Application Resource Tree in Argo CD",
+      "url": "https://github.com/argoproj/argo-cd/pull/26601",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 23128,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators."
+    },
+    {
+      "title": "faun.pub: A Definitive guide to Kubernetes Operator — The crawl!",
+      "url": "https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28b?gi=60f8f23aaf47",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: A Definitive guide to Kubernetes Operator — The crawl! covering Introduction in Kubernetes Operators Controllers (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Kubernetes Controllers, Custom Resources, and Operators Explained",
+      "url": "https://faun.pub/kubernetes-controllers-custom-resources-and-operators-explained-8e92f46829f6?gi=4d59b99b4df5",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This article will dive deep into one of Kubernetes’ core concepts — Controllers, Kubernetes API, CRDs, and Operators. This 4-part series covers: Kubernetes controllers, Custom Resources, and operators Building Kubernetes operators Testing Kubebuilder operators Deploying Kubebuilder operators to Kubernetes"
+    },
+    {
+      "title": "itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟",
+      "url": "https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-know-about-ab46bdc1c7d5?gi=4e7b2da470e4",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟 covering Introduction in Kubernetes Operators Controllers (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities",
+      "url": "https://levelup.gitconnected.com/operators-extending-kubernetes-capabilities-184df001b7e?gi=fa44f0ee9340",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities covering Introduction in Kubernetes Operators Controllers (levelup.gitconnected.com)."
+    },
+    {
+      "title": "NVIDIA/k8s-device-plugin: NVIDIA device plugin for Kubernetes",
+      "url": "https://github.com/NVIDIA/k8s-device-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3788,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]"
+      ],
+      "summary": "This specialized DaemonSet exposes physical GPU properties to the local kubelet node manager. Operating as the essential link for hardware-accelerated workloads, it handles task-scheduling configurations and sets device-isolation runtimes so container systems can safely slice and access host GPU hardware."
+    },
+    {
+      "title": "kubernetes-sigs/kubebuilder",
+      "url": "https://github.com/kubernetes-sigs/kubebuilder",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9361,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kubebuilder is the industry-standard developer framework for generating custom Kubernetes APIs and controllers. Leveraging structured scaffolding, advanced code generators, and controller-runtime wrappers, it streamlines the creation of highly reliable operators."
+    },
+    {
+      "title": "github.com/actions/actions-runner-controller 🌟",
+      "url": "https://github.com/actions/actions-runner-controller",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 6298,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Kubernetes operator designed to manage self-hosted GitHub Actions runner infrastructure dynamically. Integrates natively with Horizontal Pod Autoscaler (HPA) targets to scale runner deployments in response to webhook event metrics."
+    },
+    {
+      "title": "kubernetes/sample-controller",
+      "url": "https://github.com/kubernetes/sample-controller",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3517,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical sample controller repository managed by the Kubernetes API machinery SIG. It serves as the official, direct architectural blueprint for creating custom controllers using client-go libraries. Live grounding verifies it is the foundational reference tool for understanding thread-safe informer caches and queue sync mechanisms."
+    },
+    {
+      "title": "Capsule Operator",
+      "url": "https://github.com/projectcapsule/capsule",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2201,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Capsule aggregates namespaces into virtual 'tenants', providing secure multi-tenancy. It enforces dynamic network isolation, storage limits, and ingress classes, forming a foundation for platform engineering."
+    },
+    {
+      "title": "kuberhealthy 🌟",
+      "url": "https://github.com/kuberhealthy/kuberhealthy",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2278,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Kuberhealthy schedules dynamic, real-world actions as background test suites. It detects underlying API, network, or storage decay that static monitoring tools overlook by continually validating that clusters are functionally operational."
+    },
+    {
+      "title": "Keel 🌟",
+      "url": "https://github.com/keel-hq/keel",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2743,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Keel is a lightweight CD daemon that monitors container registries and automatically updates deployments, statefulsets, and helm releases without needing external pipeline orchestration."
+    },
+    {
+      "title": "github.com/flux-iac/tofu-controller",
+      "url": "https://github.com/flux-iac/tofu-controller",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1720,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The successor to the TF-controller, this project provides a Kubernetes custom controller designed to reconcile OpenTofu and Terraform resources natively using GitOps principles. Live Grounding indicates that in 2026, the Tofu-Controller is highly valued across enterprise systems, allowing teams to seamlessly declare infrastructure dependencies directly in Git alongside their Kubernetes applications."
+    },
+    {
+      "title": "FairwindsOps/rbac-manager: RBAC Manager 🌟",
+      "url": "https://github.com/FairwindsOps/rbac-manager",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1671,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "RBAC Manager mitigates the configuration overhead of managing Kubernetes users and permissions. It provides structured Custom Resources that simplify standard RoleBindings and ClusterRoleBindings under a clean API."
+    },
+    {
+      "title": "github.com/open-telemetry/opentelemetry-operator",
+      "url": "https://github.com/open-telemetry/opentelemetry-operator",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 1717,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kubernetes operator for automating the deployment and management of the OpenTelemetry Collector. Simplifies application instrumentation via automated inject mechanisms for Java, NodeJS, Python, and Dotnet, facilitating declarative telemetry pipeline management across clusters."
+    },
+    {
+      "title": "github.com/gianlucam76/k8s-cleaner 🌟",
+      "url": "https://github.com/gianlucam76/k8s-cleaner",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 832,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A dynamic garbage-collection engine built to maintain clean, clutter-free cluster environments. By looking up orphaned, obsolete, or outdated configmaps, secrets, persistent volumes, and failed pods, it prunes cluster footprints against user-defined scheduling filters."
+    },
+    {
+      "title": "Bare Metal Operator",
+      "url": "https://github.com/metal3-io/baremetal-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 766,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Metal3 driver integration designed to inspect, provision, and maintain bare-metal servers using standard Kubernetes resources. It bridges Kubernetes management layers directly to physical infrastructure provisioning."
+    },
+    {
+      "title": "rancher/system-upgrade-controller: System Upgrade Controller",
+      "url": "https://github.com/rancher/system-upgrade-controller",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 979,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Orchestrates OS-level and Kubernetes runtime updates across node pools. It structures a sequential drain, upgrade, and uncordon pipeline to maintain continuous service availability."
+    },
+    {
+      "title": "KubePlus - Kubernetes Operator to deliver Helm charts as-a-service 🌟",
+      "url": "https://github.com/cloud-ark/kubeplus",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 735,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Delivers Helm charts as managed services by generating dynamic APIs. It secures multi-tenant pipelines, enforces platform utilization policies, and integrates Helm deployments with custom billing engines."
+    },
+    {
+      "title": "reactive-tech/kubegres",
+      "url": "https://github.com/reactive-tech/kubegres",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1350,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kubegres is a lightweight operator for managing PostgreSQL clusters. It coordinates master-replica setups, automated failovers, and physical backups using native StateSets with minimal footprint."
+    },
+    {
+      "title": "github.com/ricoberger/vault-secrets-operator",
+      "url": "https://github.com/ricoberger/vault-secrets-operator",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 686,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This operator provides direct synchronization between HashiCorp Vault secrets and Kubernetes Secrets storage classes. By tracking external Vault paths, it triggers dynamic, secure updates to dependent application pods the moment source secrets are rotated."
+    },
+    {
+      "title": "IngressMonitorController (Deprecated)",
+      "url": "https://github.com/stakater/IngressMonitorController",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 748,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "An older monitoring operator designed to orchestrate uptime checks across multiple external platforms. Live Grounding indicates that this project has been archived and deprecated in favor of active native alternatives."
+    },
+    {
+      "title": "VictoriaMetrics/operator",
+      "url": "https://github.com/VictoriaMetrics/operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 566,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Coordinates components of VictoriaMetrics (including VMCluster and VMAgent). It manages complex metrics scraping rules and automates long-term TSDB storage scaling."
+    },
+    {
+      "title": "github.com/NCCloud/mayfly: Ephemeral Kubernetes Resources 🌟",
+      "url": "https://github.com/NCCloud/mayfly",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 337,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Mayfly introduces time-to-live policies on generic Kubernetes resources and testing namespaces. Once designated duration guidelines are reached, Mayfly executes automated teardowns, ensuring transient tests do not leave lingering etcd records or unused services."
+    },
+    {
+      "title": "gemini",
+      "url": "https://github.com/FairwindsOps/gemini",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 436,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A declarative volume snapshot management controller that automates standard backup schedules. It utilizes the native Kubernetes VolumeSnapshot APIs to orchestrate retention policies and dynamic cross-region backup restorations."
+    },
+    {
+      "title": "github.com/mittwald/kubernetes-secret-generator 🌟",
+      "url": "https://github.com/mittwald/kubernetes-secret-generator",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 391,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This secret generator creates secure random passwords, certificates, and private SSH keys on-demand in-cluster. Generated data is stored directly as encrypted Secrets resources, eliminating the risk of checking cleartext credentials into infrastructure repositories."
+    },
+    {
+      "title": "scylladb/scylla-operator",
+      "url": "https://github.com/scylladb/scylla-operator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 401,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The ScyllaDB Operator streamlines deployment and maintenance tasks of high-performance Scylla clusters in-container. It takes care of complex cluster scaling, multi-zone node repair loops, automated backups, and version migrations to deliver bare-metal database performance inside container orchestrators."
+    },
+    {
+      "title": "github.com/furiko-io/furiko",
+      "url": "https://github.com/furiko-io/furiko",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 503,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Furiko is an advanced execution platform designed to host ad-hoc and cron jobs in complex production clusters. It expands upon native CronJob limitations by offering comprehensive concurrency controls, deep execution history archives, and parameterized triggers suited for high-throughput batch environments."
+    },
+    {
+      "title": "spotify/flink-on-k8s-operator: Kubernetes Operator for Apache Flink",
+      "url": "https://github.com/spotify/flink-on-k8s-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 227,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Developed by Spotify, this operator simplifies Apache Flink execution. It manages stream-processing job lifecycles, dynamically allocates cluster resources, and automates state checkpointing."
+    },
+    {
+      "title": "cloud-bulldozer/benchmark-operator: The Chuck Norris of cloud benchmarks",
+      "url": "https://github.com/cloud-bulldozer/benchmark-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 305,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automates heavy performance testing (e.g., FIO, uperf) within active clusters. It deploys targets, isolates benchmark metrics, and exports execution data to visualization layers."
+    },
+    {
+      "title": "registry-creds",
+      "url": "https://github.com/alexellis/registry-creds",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 350,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automatically syncs image pull credentials across diverse namespaces from registry platforms like ECR, GCR, and Docker Hub. It solves multi-tenant credential sharing securely without requiring manual duplications."
+    },
+    {
+      "title": "K8Spin Operator 🌟",
+      "url": "https://github.com/k8spin/k8spin-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 217,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An early multi-tenant operator created to carve out isolated tenant partitions quickly. While development has slowed in favor of modern virtual-cluster controllers, its early designs show useful approaches for tenant namespace boundaries."
+    },
+    {
+      "title": "openshift/machine-api-operator",
+      "url": "https://github.com/openshift/machine-api-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 186,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A foundational OpenShift subsystem that manages machines as standard resources. It dynamically scales cloud infrastructure nodes up or down according to compute demands."
+    },
+    {
+      "title": "digitalis-io/vals-operator",
+      "url": "https://github.com/digitalis-io/vals-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 168,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Utilizes the vals framework to dynamically parse and inject secrets from Vault, AWS SSM, and GCP Secret Manager. It prevents local credential storage risks and eliminates third-party platform lock-in."
+    },
+    {
+      "title": "isaaguilar/terraform-operator: Terraform Operator",
+      "url": "https://github.com/GalleyBytes/terraform-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 379,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Executes declarative Terraform pipelines natively as custom resources inside clusters. It matches dynamic GitOps deployment models to external cloud infrastructure, allowing teams to unify orchestration under a single control plane."
+    },
+    {
+      "title": "borchero/switchboard: Switchboard",
+      "url": "https://github.com/borchero/switchboard",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 163,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Switchboard functions as a Kubernetes-native dynamic router and DNS management hub. It coordinates with global DNS service APIs to orchestrate routing policies, mapping live cluster ingress nodes automatically to external domain registrations."
+    },
+    {
+      "title": "DB Operator 🌟",
+      "url": "https://github.com/kloeckner-i/db-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 164,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The DB Operator facilitates external and in-cluster database administration. It manages PostgreSQL and MySQL configurations natively by separating deployment credentials from application logic, automating dynamic user and table creation using custom resources."
+    },
+    {
+      "title": "Quentin-M/etcd-cloud-operator",
+      "url": "https://github.com/Quentin-M/etcd-cloud-operator",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 234,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An early framework designed to coordinate etcd state engines in dynamic environments. Modern production setups have moved towards official cloud-provider tooling or alternative operators."
+    },
+    {
+      "title": "coderanger/migrations-operator: Migrations-Operator",
+      "url": "https://github.com/coderanger/migrations-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 136,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This controller coordinates database schema migration jobs relative to active deployment rollouts. By intercepting deployment events, it executes schema changes as blocking preparatory steps, ensuring application microservices only start up once target database structures align."
+    },
+    {
+      "title": "ckotzbauer/vulnerability-operator",
+      "url": "https://github.com/ckotzbauer/vulnerability-operator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 87,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Integrates scanning engines with active cluster runtimes, cross-referencing running container image tags against security databases to alert administrators to new vulnerabilities."
+    },
+    {
+      "title": "krestomatio/keydb-operator",
+      "url": "https://github.com/krestomatio/keydb-operator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 59,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Manages KeyDB setups, providing high-speed, multi-threaded cache nodes with automated replica synchronization, cluster scaling, and rapid failover handling."
+    },
+    {
+      "title": "banzaicloud/thanos-operator 🌟",
+      "url": "https://github.com/banzaicloud/thanos-operator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 283,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Streamlines Thanos-based monitoring architectures by provisioning Query, Store, Compact, and Ruler resources. It manages historical metrics storage across dynamic environments."
+    },
+    {
+      "title": "github.com/sieve-project/sieve",
+      "url": "https://github.com/sieve-project/sieve",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 352,
+      "gh_license": "BSD-2-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Sieve is an advanced chaos testing engine created to validate custom controller stability. By injecting artificial API delays, dynamic component drops, and network splits, it forces edge-case paths to discover concurrency errors and reconciliation bugs."
+    },
+    {
+      "title": "github.com/DevOps-Nirvana: Kubernetes Volume / Disk Autoscaler (via Prometheus)",
+      "url": "https://github.com/DevOps-Nirvana/Kubernetes-Volume-Autoscaler",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 318,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This automation controller watches real-time disk capacities across cluster storage layers via Prometheus queries. When custom consumption thresholds are breached, it triggers dynamic CSI volume expansion, preempting critical disk-exhaustion outages for active database containers."
+    },
+    {
+      "title": "github.com/2-alchemists/krossboard-kubernetes-operator",
+      "url": "https://github.com/2-alchemists/krossboard",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 62,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Krossboard provides multi-cluster aggregation of system footprints and utilization. Aimed at enterprise FinOps implementations, it normalizes resource tracking metrics across cloud distributions to generate structured usage metrics and consolidated billing trends."
+    },
+    {
+      "title": "prosimcorp/reforma",
+      "url": "https://github.com/prosimcorp/reforma",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 57,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "Reforma is an emerging schema validation and dynamic mutation engine for Kubernetes manifests. Operating ahead of deployment pipelines, it allows engineers to declarative-define mutating policies and structural validations on raw YAML. This functions as a lightweight, modular alternative to complex mutating admission webhooks."
+    },
+    {
+      "title": "Cluster Addons 🌟",
+      "url": "https://github.com/kubernetes-sigs/cluster-addons",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 155,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This SIG-Cluster-Lifecycle project establishes standard, declarative approaches for managing core cluster addons. It provides structured templates for bootstrapping, upgrading, and removing cluster utilities like CoreDNS or CSI engines safely."
+    },
+    {
+      "title": "redhat-cop/keepalived-operator: Keepalived operator",
+      "url": "https://github.com/redhat-cop/keepalived-operator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 123,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Manages Keepalived deployments within Kubernetes clusters. It coordinates VIP (Virtual IP) failover protocols across physical or virtual cluster node interfaces."
+    },
+    {
+      "title": "HostPort Operator",
+      "url": "https://github.com/rmb938/hostport-allocator",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 18,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An allocation controller that coordinates and locks dedicated hostPorts for pods. It mitigates physical scheduling conflicts when multiple high-performance workloads require direct edge node exposure."
+    },
+    {
+      "title": "uptimerobot-operator",
+      "url": "https://github.com/brennerm/uptimerobot-operator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 60,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Synchronizes current routing profiles with the UptimeRobot API. It dynamically configures exterior synthetic latency testing targets as new ingresses scale up or out."
+    }
+  ]
+}

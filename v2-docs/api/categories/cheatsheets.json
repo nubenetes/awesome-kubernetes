@@ -1,0 +1,695 @@
+{
+  "okf_version": "0.3",
+  "slug": "cheatsheets",
+  "title": "Cheatsheets",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/cheatsheets/",
+  "resource_count": 190,
+  "fresh_2025_2026_count": 75,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[CASE STUDY]"
+  ],
+  "resources": [
+    {
+      "title": "NodeJS Best Practices (Spanish Translation)",
+      "url": "https://github.com/goldbergyoni/nodebestpractices/blob/spanish-translation/README.spanish.md",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 105699,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Spanish localization of the leading Node.js architecture and security handbook. It offers comprehensive design blueprints covering error handling, clean architecture, security, production readiness, and testing guidelines for scalable enterprise systems."
+    },
+    {
+      "title": "Markdown Cheat Sheet 4",
+      "url": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 60214,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across modern source code platforms."
+    },
+    {
+      "title": "LeCoupa/awesome-cheatsheets",
+      "url": "https://github.com/LeCoupa/awesome-cheatsheets",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 46604,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An extensive collection of high-density cheat sheets targeting mainstream programming environments, databases, and container architectures. It serves as a rapid reference hub for backend engineers looking to quickly lookup API syntaxes and commands."
+    },
+    {
+      "title": "React+TypeScript Cheatsheets",
+      "url": "https://github.com/typescript-cheatsheets/react",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 47080,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier open-source guide for integrating React with TypeScript securely. Resolves complex enterprise type-safety challenges, targeting typed props, generic components, hook lifecycles, and advanced context configurations."
+    },
+    {
+      "title": "cheatsheetseries.owasp.org: OWASP Cheat Sheet Series 🌟🌟",
+      "url": "https://cheatsheetseries.owasp.org/index.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: The definitive security reference series detailing modern web app vulnerability mitigations. Live Grounding: Updated dynamically through 2026, this master reference provides critical strategies for API authorization, OAuth2 implementation, Kubernetes security, and safe HCL practices, establishing itself as a mandatory enterprise engineering standard."
+    },
+    {
+      "title": "git-scm.com: Git reference",
+      "url": "https://git-scm.com/docs",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: The canonical, official Git command-line reference. Live Grounding: Serves as the ultimate authority on version control algorithms, low-level plumbing commands, complex history manipulation (rebase, filter-repo), and internal cryptographic hashing structures (transitioning seamlessly from SHA-1 to SHA-256)."
+    },
+    {
+      "title": "kubernetes.io 🌟",
+      "url": "https://kubernetes.io/docs/reference/kubectl/quick-reference",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical reference documentation for the kubectl command-line utility. Provides up-to-date syntax patterns for resource creation, patch edits, formatting outputs, and real-time container log analysis across active nodes."
+    },
+    {
+      "title": "terraform.io: Terraform Commands",
+      "url": "https://developer.hashicorp.com/terraform/cli/commands",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: The definitive, official CLI reference for HashiCorp Terraform. Live Grounding: Crucial for advanced state management, covering complex commands like terraform import, state mv, state rm, and CLI integrations with modern cloud providers via OpenTofu or standard Terraform releases."
+    },
+    {
+      "title": "curl cheat sheet for Linux and Unix users",
+      "url": "https://daniel.haxx.se/blog/wp-content/uploads/2020/01/sticker-cheat-sheet.png",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: The definitive visual sticker/cheat sheet for curl options, designed by curl's creator Daniel Stenberg. Live Grounding: An absolute authority on debugging HTTP protocols, specifying TLS versions, configuring headers, and parsing response outputs in pipeline scripts."
+    },
+    {
+      "title": "ndpsoftware.com: Interactive git cheat sheet 🌟",
+      "url": "https://ndpsoftware.com/git-cheatsheet.html",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight: Highly visual, interactive visualization tool mapping Git commands directly to their execution target areas (Workspace, Index, Local Repo, Stash, Remote). Live Grounding: Remains one of the most effective interactive tools for training engineers to conceptualize Git states and prevent index corruption."
+    },
+    {
+      "title": "cheat.sh 🌟",
+      "url": "https://cheat.sh",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A terminal-centric query engine that outputs syntax definitions and code templates directly to curl queries. By removing the need to search through browser interfaces, it drastically improves developer productivity for CLI operations."
+    },
+    {
+      "title": "crontab.guru 🌟",
+      "url": "https://crontab.guru",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier interactive visual tool for parsing, writing, and validating cron job schedules. It parses obscure crontab strings into human-readable timelines, which is crucial for managing automated cloud jobs or Kubernetes CronJobs."
+    },
+    {
+      "title": "wizardzines.com 🌟",
+      "url": "https://wizardzines.com",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A series of hand-illustrated, highly educational booklets explaining complex infrastructure, networking, and systems administration concepts. Authored by Julia Evans, they simplify complex debugging processes like DNS routing and system tracing."
+    },
+    {
+      "title": "manifests.io 🌟",
+      "url": "https://www.manifests.io/kubernetes/1.37",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "[manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28/)"
+    },
+    {
+      "title": "github.com: Docker cheat Sheet",
+      "url": "https://github.com/wsargent/docker-cheat-sheet",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 22560,
+      "gh_license": "CC-BY-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "One of the most popular, extensive open-source community references for Docker command lines and runtime configurations. Meticulously compiles network setups, volume bindings, Dockerfile directives, and diagnostic debugging tricks into a highly accessible repository."
+    },
+    {
+      "title": "Bash Pitfalls 🌟",
+      "url": "https://mywiki.wooledge.org/BashPitfalls",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical compendium of syntax traps, variable-expansion failures, and execution hazards in GNU Bash. This reference provides deep architectural insight into bash process substitution, globbing, and pipeline evaluation. Live Grounding verifies this wiki as the definitive industry guide for engineering resilient, non-deterministic system scripts."
+    },
+    {
+      "title": "The Google Cloud Developer's Cheat Sheet 🌟",
+      "url": "https://github.com/priyankavergadia/google-cloud-4-words",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 8222,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptionally popular developer's directory translating Google Cloud's extensive product portfolio into four-word functional summaries accompanied by visual flowcharts. It simplifies GCP's architectural choices across compute, database, and machine learning domains."
+    },
+    {
+      "title": "github.com/enochtangg/quick-SQL-cheatsheet: Quick SQL Cheatsheet 🌟",
+      "url": "https://github.com/enochtangg/quick-SQL-cheatsheet",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 5483,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly-starred quick-reference guide for standard SQL query patterns. Highlights efficient subquery constructions, join variants, data filtering options, and indexing architectures to accelerate database optimization workflows."
+    },
+    {
+      "title": "github.com/ekramasif: Basic Machine Learning - Python Cheatsheet",
+      "url": "https://github.com/ekramasif/Basic-Machine-Learning/blob/main/Extraa/PythonCheatSheet.ipynb",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 81,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An interactive Jupyter Notebook consolidating standard machine learning algorithms in Python. Details array configurations, basic Scikit-Learn validation tests, and pandas pipeline configurations."
+    },
+    {
+      "title": "github.com: openshift cheat sheet 3",
+      "url": "https://github.com/mhausenblas/openshift-cheat-sheet",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 6,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A community-maintained cheat sheet targeting container scaling and routing. Curator Insight notes its applicability to early setups. Live Grounding points to its continued historical use as a reliable baseline bookmark for bare-metal deployments."
+    },
+    {
+      "title": "detailyang/awesome-cheatsheet",
+      "url": "https://github.com/detailyang/awesome-cheatsheet",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 8650,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A massive, consolidated cheat sheet repository that maps systems administration scripts, databases, and low-level tools in structured layouts. It is an exceptional reference point for quickly identifying syntax nuances and patterns."
+    },
+    {
+      "title": "Dash for MacOS",
+      "url": "https://kapeli.com/dash",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A premium, offline-first documentation browser for macOS that integrates with over 200 API documentation sets. Enables instant searching of code blocks, APIs, and frameworks, reducing lookup latency and boosting local engineering velocity."
+    },
+    {
+      "title": "docs.aws.amazon.com: Actions, resources, and condition keys for AWS services 🌟🌟🌟",
+      "url": "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The definitive AWS reference for constructing fine-grained IAM policies. It outlines exact service actions, resource types, and condition context keys required to enforce the principle of least privilege in enterprise architectures. This resource is indispensable for security engineers building cloud access models."
+    },
+    {
+      "title": "googlecloudcheatsheet.withgoogle.com: Google Cloud Developer cheat sheet",
+      "url": "https://cloud.google.com/products",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google's official product portal mapping its enterprise suite of cloud computing, data analytics, and machine learning services. Serves as a primary reference for system architects evaluating Google's managed offerings, providing documentation and pathing for product integration."
+    },
+    {
+      "title": "guides.github.com: Markdown Cheat Sheet 2",
+      "url": "https://docs.github.com/en",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "The authoritative reference guide for GitHub Flavored Markdown (GFM). Essential for managing documentation structures, creating rich README files, formatting issue trackers, and building interactive templates within the developer workflow."
+    },
+    {
+      "title": "Zeal",
+      "url": "https://zealdocs.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source, cross-platform offline documentation browser inspired by Dash, built for Linux and Windows. Designed to store and query native docsets locally, reducing dependency on live internet connections during isolated coding sessions."
+    },
+    {
+      "title": "acloudguru.com: The Ultimate Terraform Cheatsheet",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/the-ultimate-terraform-cheatsheet",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Pluralsight's ultimate visual cheat sheet for Terraform workflows. Live Grounding: Highlights key syntax strategies including local module declarations, remote state locking in AWS S3 or HashiCorp Cloud Platform (HCP), and secret injection patterns."
+    },
+    {
+      "title": "arslanbilal/git-cheat-sheet 🌟🌟🌟",
+      "url": "https://github.com/arslanbilal/git-cheat-sheet",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Highly starred open-source repository containing translated Git references. Live Grounding: Facilitates localized, multilingual engineering onboarding, providing consistent global team standards for branch structures, conflict resolutions, and configuration setups."
+    },
+    {
+      "title": "blog.gitguardian.com: Docker Security Best Practices & Cheat Sheet 🌟",
+      "url": "https://blog.gitguardian.com/how-to-improve-your-docker-containers-security-cheat-sheet",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Focuses on protecting applications by avoiding hardcoded secrets, securing base images, and implementing strict runtime privileges within Docker builds. Provides precise, actionable rules for integrating automated container security checks into CI/CD pipelines."
+    },
+    {
+      "title": "computingforgeeks.com: Kubectl Cheat Sheet for Kubernetes Admins & CKA Exam Prep",
+      "url": "https://computingforgeeks.com/kubectl-cheat-sheet-kubernetes",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive diagnostic cheat sheet oriented around CKA/CKAD exam guidelines. Systematically structures kubectl directives from basic pod generation to advanced logging and multi-context cluster manipulation."
+    },
+    {
+      "title": "freecodecamp.org: Git Cheat Sheet – 50 Git Commands You Should Know",
+      "url": "https://www.freecodecamp.org/news/git-cheat-sheet",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: High-quality, deep-dive freeCodeCamp tutorial outlining 50 essential Git actions. Live Grounding: Explores the core functional theory behind Git commit hash references, detailing branch merge strategies, commit reverts, and interactive squash strategies."
+    },
+    {
+      "title": "gitexplorer.com: Git Command Explorer 🌟🌟",
+      "url": "https://gitexplorer.com",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: A highly dynamic conversational UI helper for constructing complex Git CLI command combinations. Live Grounding: Bridges the knowledge gap for operations teams by translating intuitive search intents (e.g., 'revert last commit') into precise syntax structures with explanatory annotations."
+    },
+    {
+      "title": "komodor.com: The Ultimate Kubectl Cheat Sheet 🌟",
+      "url": "https://komodor.com/learn/the-ultimate-kubectl-cheat-sheet",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An expert-level operational manual curated for modern DevOps and SRE profiles. Distills complex troubleshooting tasks, container execution routing, and multi-namespace context switches into direct action sequences."
+    },
+    {
+      "title": "QuickRef.ME - Quick Reference Cheat Sheets",
+      "url": "https://quickref.me/index.html",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "QuickRef.ME offers highly organized cheat sheets covering major programming languages, CLI utilities, databases, and platform architectures. It serves as a rapid reference dashboard that reduces lookup overhead during continuous programming cycles."
+    },
+    {
+      "title": "Ansible k8s cheat sheet 🌟",
+      "url": "https://opensource.com/downloads/ansible-k8s-cheat-sheet",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Specialist reference sheet targeting Kubernetes resource control via Ansible modules. Live Grounding: Invaluable for platform automation, allowing operations teams to manage K8s object lifecycles using structured declarative YAML playbooks rather than raw kubectl commands."
+    },
+    {
+      "title": "developers.redhat.com: Containers Cheat Sheet",
+      "url": "https://developers.redhat.com/cheat-sheets/containers",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores foundational container runtimes and command abstractions like Podman and Buildah alongside standard Docker commands. Ideal for architects operating under daemonless, rootless container security profiles in Red Hat enterprise infrastructure."
+    },
+    {
+      "title": "developers.redhat.com: Kubernetes Cheat Sheet",
+      "url": "https://developers.redhat.com/cheat-sheets/kubernetes",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Enterprise-focused Red Hat guide summarizing essential kubectl command structures for cluster administrators. Designed to aid engineers managing OpenShift or vanilla Kubernetes distributions, ensuring fast recovery and diagnostic workflows."
+    },
+    {
+      "title": "education.github.com: Git cheat sheet 🌟",
+      "url": "https://education.github.com/git-cheat-sheet-education.pdf",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: GitHub Education's visual command reference designed for students and junior developers. Live Grounding: Tailored for fast scanning during lab sessions, this resource covers simple stage-commit-push cycles alongside basic remote configurations."
+    },
+    {
+      "title": "github.github.com/training-kit: Git cheat sheet",
+      "url": "https://training.github.com/downloads/github-git-cheat-sheet.pdf",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Official GitHub training PDF mapping standard CLI commands for branch lifecycle and local repository synchronization. Live Grounding: Retains great instructional value for building reliable local-to-remote pipelines and securing git commits with GPG signing."
+    },
+    {
+      "title": "justingarrison.com: GitHub URL Hacks 🌟",
+      "url": "https://justingarrison.com/blog/2021-07-11-github-url-hacks",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Deep-dive into URL query parameters and routing hacks to unlock hidden GitHub UI functionality. Live Grounding: Remains a goldmine for platform engineers needing to programmatically link to specific branch comparisons, file edit modes, or issue templates directly from CI/CD dashboards."
+    },
+    {
+      "title": "opensource.com: 10 cheat sheets for Linux sysadmins",
+      "url": "https://opensource.com/article/20/7/sysadmin-cheat-sheets",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Collection of top sysadmin cheat sheets covering network diagnostics, process management, and storage setup. Live Grounding: Highlights crucial administrative commands for systemd, journalctl, and networking (ip, ss) to secure host operations."
+    },
+    {
+      "title": "pixelbeat.org/cmdline",
+      "url": "https://www.pixelbeat.org/cmdline.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Classic command-line compilation covering coreutils, file manipulation, and processing utilities. Live Grounding: A raw, high-density index of GNU coreutils commands, providing standard parameters for sed, awk, find, and tar."
+    },
+    {
+      "title": "rogerdudler.github.io: git - the simple guide 🌟",
+      "url": "https://rogerdudler.github.io/git-guide",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: A famously minimalistic, highly approachable guide for Git absolute beginners. Live Grounding: Excellent onboarding material focusing exclusively on basic operations (init, add, commit, push), stripping away internal storage complexities to prevent beginner cognitive overload."
+    },
+    {
+      "title": "CommandLineFu 🌟",
+      "url": "https://www.commandlinefu.com/commands/browse",
+      "year": "2008",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An interactive, crowd-sourced catalog of advanced Linux command execution scripts, categorized by utility and syntax goals. Live Grounding confirms it is widely used by system administrators to query fast fixes and operational bash templates."
+    },
+    {
+      "title": "github.com/scraly: Terraform Cheat sheet",
+      "url": "https://github.com/scraly/terraform-cheat-sheet/blob/master/terraform-cheat-sheet.pdf",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 245,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: A highly dynamic community-maintained PDF cheat sheet covering the full development lifecycle in Terraform. Live Grounding: Highlights high-value CLI options, syntax patterns for loops, dynamic blocks, and variable validation configurations."
+    },
+    {
+      "title": "github: K8s in 30 mins 🌟",
+      "url": "https://github.com/rosehgal/k8s-In-30Mins",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 212,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An accelerated educational repository mapping core Kubernetes abstractions, including Pods, Services, Deployments, and ReplicaSets. Translates complex container orchestration mechanics into brief visual explanations, facilitating quick developer onboarding for distributed systems development."
+    },
+    {
+      "title": "github: sematext - Docker Swarm Cheatsheet",
+      "url": "https://github.com/sematext/cheatsheets/blob/master/docker-swarm-cheatsheet.md",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 216,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: A concise reference detailing commands for node management, service orchestration, and stack deployment within Docker Swarm. Live Grounding: While Docker Swarm remains popular for minimalist configurations and low-overhead environments, 2026 paradigms heavily prioritize Kubernetes; this cheat sheet serves as a rapid onboarding guide for running simpler container clusters."
+    },
+    {
+      "title": "Dash Cheat Sheets",
+      "url": "https://kapeli.com/cheatsheets",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "A community-contributed aggregation of software-specific cheat sheets designed for Dash. Provides immediate keybinding and structural shortcuts across various developer tools, languages, and container technologies."
+    },
+    {
+      "title": "manifests.io/kubernetes/1.28",
+      "url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "manifests.io/kubernetes/1.28: Curated technical resource in Cheatsheets."
+    },
+    {
+      "title": "intellipaat.com: Ansible Basic Cheat Sheet",
+      "url": "https://intellipaat.com/blog/tutorial/devops-tutorial/ansible-basic-cheat-sheet",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Basic reference compiling syntax patterns for Ansible inventory files and variable declarations. Live Grounding: Simplifies early-stage host configurations, dynamic inventory grouping, and baseline connection parameters (SSH/WinRM) for rapid platform configuration."
+    }
+  ]
+}

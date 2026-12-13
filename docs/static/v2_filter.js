@@ -42,7 +42,8 @@
             h1.textContent.includes("Technical Tags Index") ||
             h1.textContent.includes("Intelligence Digest") ||
             h1.textContent.includes("Topic Map") ||
-            h1.textContent.includes("Methodology")
+            h1.textContent.includes("Methodology") ||
+            h1.textContent.includes("Visual Architecture Blueprints")
         )) {
             return;
         }
@@ -55,6 +56,7 @@
                 <div class="v2-search-wrapper">
                     <label for="v2-search-input" class="visually-hidden">Search resources on this page</label>
                     <input id="v2-search-input" name="q" type="search" class="v2-search-input" placeholder="Search resources on this page..." autocomplete="off" />
+                    <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
                     <button type="button" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
                 </div>
                 <div class="v2-sort-group">
@@ -73,9 +75,11 @@
                 <button type="button" class="v2-pill" data-filter="DE FACTO STANDARD" aria-pressed="false">De Facto Standard</button>
                 <button type="button" class="v2-pill" data-filter="ENTERPRISE-STABLE" aria-pressed="false">Enterprise Stable</button>
                 <button type="button" class="v2-pill" data-filter="EMERGING" aria-pressed="false">Emerging</button>
+                <button type="button" class="v2-pill" data-filter="CNCF" aria-pressed="false">CNCF</button>
                 <button type="button" class="v2-pill" data-filter="AI-MCP" aria-pressed="false">AI &amp; MCP</button>
                 <button type="button" class="v2-pill" data-filter="RAG-OKF" aria-pressed="false">RAG &amp; OKF</button>
                 <button type="button" class="v2-pill" data-filter="SOVEREIGN-EU" aria-pressed="false">Sovereign EU</button>
+                <button type="button" class="v2-pill" data-filter="OFFICIAL-DOCS" aria-pressed="false">Official Docs</button>
                 <button type="button" class="v2-pill" data-filter="GITHUB" aria-pressed="false">GitHub</button>
                 <button type="button" class="v2-pill" data-filter="GUIDE" aria-pressed="false">Guide</button>
                 <button type="button" class="v2-pill" data-filter="CASE STUDY" aria-pressed="false">Case Study</button>
@@ -86,6 +90,7 @@
                     Showing <strong class="v2-visible-count">0</strong> of <strong class="v2-total-count">0</strong> resources
                 </span>
                 <span class="v2-no-results" hidden>No resources match your active filters.</span>
+                <button type="button" class="v2-reset-btn" hidden>Reset filters</button>
             </div>
         `;
 
@@ -104,6 +109,7 @@
         const visibleCountSpan = filterContainer.querySelector(".v2-visible-count");
         const totalCountSpan = filterContainer.querySelector(".v2-total-count");
         const noResultsSpan = filterContainer.querySelector(".v2-no-results");
+        const resetBtn = filterContainer.querySelector(".v2-reset-btn");
 
         // Collect filter targets (resource <li> and details.note blocks) with metadata for sort/filter.
         const targets = [];
@@ -126,6 +132,7 @@
                 element: item,
                 type: "li",
                 text: textLower,
+                href: hrefLower,
                 tags: tagsUpper,
                 isGitHub: hrefLower.includes("github.com/"),
                 year,
@@ -192,6 +199,17 @@
             }
             if (filterKey === "GITHUB") {
                 return item.isGitHub;
+            }
+            if (filterKey === "CNCF") {
+                return item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|graduated|incubating)\b/.test(item.text);
+            }
+            if (filterKey === "OFFICIAL-DOCS") {
+                const href = item.href || "";
+                return [
+                    "learn.microsoft.com", "kubernetes.io", "cloud.google.com", "docs.aws.amazon.com",
+                    "developer.hashicorp.com", "docs.redhat.com", "cncf.io", "opentelemetry.io",
+                    "istio.io", "cilium.io", "argo-cd.readthedocs.io", "fluxcd.io", "docs.docker.com"
+                ].some(host => href.includes(host));
             }
             return item.tags.some(tag => tag.includes(filterKey));
         }
@@ -286,34 +304,57 @@
                 }
             });
 
-            // Hide section headings whose every resource is filtered out.
-            const headings = Array.from(contentArea.querySelectorAll("h2, h3, h4"));
-            headings.forEach(heading => {
-                let next = heading.nextElementSibling;
-                let totalItemsInSection = 0;
-                let hiddenItemsInSection = 0;
+            // Restore any headings/siblings previously auto-hidden.
+            contentArea.querySelectorAll("[data-v2-auto-hidden='1']").forEach(el => {
+                el.classList.remove("v2-filtered-hidden");
+                delete el.dataset.v2AutoHidden;
+            });
 
-                while (next && !["H1", "H2", "H3", "H4"].includes(next.tagName)) {
-                    if (next.tagName === "UL" || (next.tagName === "DETAILS" && next.classList.contains("archive"))) {
-                        Array.from(next.querySelectorAll("li")).forEach(li => {
-                            if (targets.some(t => t.element === li)) {
-                                totalItemsInSection++;
-                                if (li.classList.contains("v2-filtered-hidden")) hiddenItemsInSection++;
+            // Hide section headings bottom-up (H4 -> H3 -> H2) when their entire subtree has 0 visible items.
+            const targetSet = new Set(targets.map(t => t.element));
+            [4, 3, 2].forEach(level => {
+                const stopTags = new Set();
+                for (let lv = 1; lv <= level; lv++) stopTags.add(`H${lv}`);
+                contentArea.querySelectorAll(`h${level}`).forEach(heading => {
+                    let next = heading.nextElementSibling;
+                    const siblings = [];
+                    let totalItemsInSection = 0;
+                    let visibleItemsInSection = 0;
+
+                    while (next && !stopTags.has(next.tagName)) {
+                        siblings.push(next);
+                        if (targetSet.has(next)) {
+                            totalItemsInSection++;
+                            if (!next.classList.contains("v2-filtered-hidden")) visibleItemsInSection++;
+                        } else {
+                            next.querySelectorAll("li, details.note").forEach(el => {
+                                if (targetSet.has(el)) {
+                                    totalItemsInSection++;
+                                    if (!el.classList.contains("v2-filtered-hidden")) visibleItemsInSection++;
+                                }
+                            });
+                        }
+                        next = next.nextElementSibling;
+                    }
+
+                    if (hasActiveQuery && totalItemsInSection > 0 && visibleItemsInSection === 0) {
+                        heading.classList.add("v2-filtered-hidden");
+                        heading.dataset.v2AutoHidden = "1";
+                        siblings.forEach(sib => {
+                            if (!targetSet.has(sib) && !/^H[1-6]$/.test(sib.tagName)) {
+                                sib.classList.add("v2-filtered-hidden");
+                                sib.dataset.v2AutoHidden = "1";
                             }
                         });
-                    } else if (next.tagName === "DETAILS" && next.classList.contains("note")) {
-                        totalItemsInSection++;
-                        if (next.classList.contains("v2-filtered-hidden")) hiddenItemsInSection++;
+                    } else {
+                        heading.classList.remove("v2-filtered-hidden");
                     }
-                    next = next.nextElementSibling;
-                }
-
-                if (totalItemsInSection > 0 && totalItemsInSection === hiddenItemsInSection) {
-                    heading.classList.add("v2-filtered-hidden");
-                } else {
-                    heading.classList.remove("v2-filtered-hidden");
-                }
+                });
             });
+
+            if (resetBtn) {
+                resetBtn.hidden = !(activeFilters.size > 0 || Boolean(searchText) || activeSort !== "default");
+            }
 
             // Debounce live-region count announcements to avoid screen-reader spam while typing.
             clearTimeout(liveDebounceTimer);
@@ -373,8 +414,26 @@
         sortSelect.addEventListener("change", function (e) {
             activeSort = e.target.value;
             applySort();
+            if (resetBtn) {
+                resetBtn.hidden = !(activeFilters.size > 0 || Boolean(searchText) || activeSort !== "default");
+            }
             syncUrlState();
         });
+
+        if (resetBtn) {
+            resetBtn.addEventListener("click", function () {
+                activeFilters.clear();
+                searchInput.value = "";
+                searchText = "";
+                searchClear.hidden = true;
+                activeSort = "default";
+                sortSelect.value = "default";
+                applySort();
+                syncPillStates();
+                updateFilters();
+                searchInput.focus();
+            });
+        }
 
         pills.forEach(pill => {
             pill.addEventListener("click", function () {
@@ -433,16 +492,17 @@
         });
     }
 
-    // Lazy YouTube playback: click a poster to swap in the iframe.
+    // Lazy YouTube playback: click or Enter/Space on a poster to swap in a privacy-enhanced iframe.
     function initLazyVideos() {
         document.querySelectorAll(".video-lazy-container").forEach(container => {
             if (container.dataset.lazyBound) return;
             container.dataset.lazyBound = "1";
-            container.addEventListener("click", function () {
-                const videoUrl = this.getAttribute("data-video-url");
-                const videoId = this.getAttribute("data-video-id");
-                if (!videoUrl || !videoId) return;
+            const activate = () => {
+                const rawUrl = container.getAttribute("data-video-url");
+                const videoId = container.getAttribute("data-video-id");
+                if (!rawUrl || !videoId) return;
 
+                const videoUrl = rawUrl.replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/");
                 const iframe = document.createElement("iframe");
                 iframe.setAttribute("width", "720");
                 iframe.setAttribute("height", "405");
@@ -457,10 +517,139 @@
                 iframe.style.height = "100%";
                 iframe.style.borderRadius = "8px";
 
-                this.replaceChildren(iframe);
-                this.style.cursor = "default";
+                container.replaceChildren(iframe);
+                container.style.cursor = "default";
+            };
+            container.addEventListener("click", activate);
+            container.addEventListener("keydown", function (e) {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    activate();
+                }
             });
         });
+    }
+
+    // Conditionally load ai_atlas.js ONLY on pages mounting .ai-atlas-app.
+    function ensureAiAtlasLoaded() {
+        if (!document.querySelector(".ai-atlas-app")) return;
+        if (window.__nbAiAtlasLoaded || window.__nbAiAtlasLoading) return;
+        window.__nbAiAtlasLoading = true;
+        const filterScript = document.querySelector('script[src*="v2_filter.js"]');
+        const baseSrc = filterScript ? filterScript.getAttribute("src") : "/static/v2_filter.js";
+        const atlasSrc = baseSrc.replace("v2_filter.js", "ai_atlas.js");
+        const script = document.createElement("script");
+        script.src = atlasSrc;
+        script.async = true;
+        document.head.appendChild(script);
+    }
+
+    // Press "/" outside form inputs to jump to the page search box.
+    function bindSlashShortcutOnce() {
+        if (window.__v2SlashShortcutBound) return;
+        window.__v2SlashShortcutBound = true;
+        document.addEventListener("keydown", function (e) {
+            if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+            const active = document.activeElement;
+            if (active && (["INPUT", "TEXTAREA", "SELECT"].includes(active.tagName) || active.isContentEditable)) return;
+            const searchModalToggle = document.getElementById("__search");
+            if (searchModalToggle && searchModalToggle.checked) return;
+            const targetInput = document.getElementById("nb-bp-search") || document.getElementById("v2-search-input");
+            if (!targetInput) return;
+            e.preventDefault();
+            targetInput.focus();
+            targetInput.select();
+        });
+    }
+
+    // Filterable Visual Architecture Blueprints Gallery (/blueprints/).
+    function initBlueprintGallery() {
+        const gallery = document.querySelector(".nb-bp-gallery");
+        if (!gallery || gallery.dataset.bound === "1") return;
+        gallery.dataset.bound = "1";
+
+        const searchInput = gallery.querySelector("#nb-bp-search");
+        const trackSelect = gallery.querySelector("#nb-bp-track");
+        const pills = Array.from(gallery.querySelectorAll(".nb-bp-pill"));
+        const resetBtn = gallery.querySelector("#nb-bp-reset");
+        const visibleEl = gallery.querySelector("#nb-bp-visible");
+        const cards = Array.from(gallery.querySelectorAll(".nb-bp-card"));
+        const trackSections = Array.from(gallery.querySelectorAll(".nb-bp-track-section"));
+
+        let activeTag = "all";
+
+        const applyGalleryFilters = (pushUrl = true) => {
+            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            const track = trackSelect ? trackSelect.value : "all";
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const haystack = (card.dataset.search || "").toLowerCase();
+                const cardTrack = card.dataset.track || "";
+                const cardTags = (card.dataset.tags || "").split("|");
+
+                const okQ = !q || haystack.includes(q);
+                const okTrack = track === "all" || cardTrack === track;
+                const okTag = activeTag === "all" || cardTags.includes(activeTag);
+                const match = okQ && okTrack && okTag;
+
+                card.classList.toggle("nb-bp-hidden", !match);
+                if (match) visibleCount++;
+            });
+
+            trackSections.forEach(sec => {
+                const anyVisible = sec.querySelector(".nb-bp-card:not(.nb-bp-hidden)") !== null;
+                sec.classList.toggle("nb-bp-hidden", !anyVisible);
+            });
+
+            if (visibleEl) visibleEl.textContent = String(visibleCount);
+            if (resetBtn) resetBtn.hidden = !(q || track !== "all" || activeTag !== "all");
+
+            if (pushUrl) {
+                try {
+                    const url = new URL(window.location.href);
+                    q ? url.searchParams.set("q", q) : url.searchParams.delete("q");
+                    track !== "all" ? url.searchParams.set("track", track) : url.searchParams.delete("track");
+                    activeTag !== "all" ? url.searchParams.set("tag", activeTag) : url.searchParams.delete("tag");
+                    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+                } catch (_) {}
+            }
+        };
+
+        const syncPills = () => {
+            pills.forEach(p => {
+                const isAct = p.dataset.bpFilter === activeTag;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
+        };
+
+        if (searchInput) searchInput.addEventListener("input", () => applyGalleryFilters(true));
+        if (trackSelect) trackSelect.addEventListener("change", () => applyGalleryFilters(true));
+        pills.forEach(p => {
+            p.addEventListener("click", () => {
+                const nextTag = p.dataset.bpFilter || "all";
+                activeTag = (activeTag === nextTag && nextTag !== "all") ? "all" : nextTag;
+                syncPills();
+                applyGalleryFilters(true);
+            });
+        });
+        if (resetBtn) {
+            resetBtn.addEventListener("click", () => {
+                if (searchInput) searchInput.value = "";
+                if (trackSelect) trackSelect.value = "all";
+                activeTag = "all";
+                syncPills();
+                applyGalleryFilters(true);
+            });
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("q") && searchInput) searchInput.value = params.get("q");
+        if (params.get("track") && trackSelect) trackSelect.value = params.get("track");
+        if (params.get("tag")) activeTag = params.get("tag");
+        syncPills();
+        if (params.get("q") || params.get("track") || params.get("tag")) applyGalleryFilters(false);
     }
 
     // Deep-link support for #video-<id>: auto-expand the collapsed ??? note card
@@ -492,12 +681,15 @@
 
     function init() {
         initFilterWidget();
+        initBlueprintGallery();
         initLazyVideos();
         openTargetVideoFromHash();
+        ensureAiAtlasLoaded();
     }
 
     bindTagClicksOnce();
     bindVideoHashOnce();
+    bindSlashShortcutOnce();
 
     if (typeof window.document$ !== "undefined" && typeof window.document$.subscribe === "function") {
         window.document$.subscribe(init);

@@ -1,0 +1,310 @@
+{
+  "okf_version": "0.3",
+  "slug": "kustomize",
+  "title": "Kustomize",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/kustomize/",
+  "resource_count": 22,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize",
+      "url": "https://itnext.io/generating-transforming-and-patching-kubernetes-configuration-with-kustomize-fb7b02476a1b?gi=058ff53ee08e",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize covering Introduction in Kustomize (itnext.io)."
+    },
+    {
+      "title": "Kubestack Gitops Framework",
+      "url": "https://github.com/kbst/terraform-kubestack",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 714,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source Terraform-driven GitOps framework configured to simplify public cloud Kubernetes platform deployments and application configurations. It leverages native inheritance behaviors of Terraform modules to manage multi-cluster topologies predictably. It bridges infrastructure provisioning and GitOps continuous delivery workflows."
+    },
+    {
+      "title": "devopscube.com/kustomize-tutorial: Kustomize Tutorial: Comprehensive Guide For Beginners 🌟",
+      "url": "https://devopscube.com/kustomize-tutorial",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A highly detailed, production-focused Kustomize comprehensive guide. Demystifies concepts of bases, overlays, generator options, namespace overrides, and programmatic variable injection, serving as an operational reference for scaling Kubernetes configurations."
+    },
+    {
+      "title": "github.com/kostis-codefresh: How to Model Your Gitops Environments with' kustomize 🌟",
+      "url": "https://github.com/kostis-codefresh/gitops-environment-promotion",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 335,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A seminal GitHub repository modeling scalable GitOps environment promotion. Outlines structural patterns for directory trees (base vs environments) that prevent duplicate configuration drift and simplify environment-specific promotions through Git commits."
+    },
+    {
+      "title": "harness.io: Comparing Helm vs Kustomize 🌟",
+      "url": "https://www.harness.io/blog/helm-vs-kustomize",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Duplicate entry of Harness comparison. Synthesizes key operational criteria including template complexity, dynamic runtime capability, ease of local development, and fit within GitOps Git structures."
+    },
+    {
+      "title": "tech.aabouzaid.com: Set OpenAPI patch strategy for Kubernetes Custom Resources - Kustomize",
+      "url": "https://tech.aabouzaid.com/2022/11/set-openapi-patch-strategy-for-kubernetes-custom-resources-kustomize.html",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Technical deep dive into configuring custom OpenAPI schemas for CRDs within Kustomize. Explores defining strategic merge patch strategies (e.g., replace, merge, or delete) on Custom Resources, bypassing default merge limitations of standard JSON patches."
+    },
+    {
+      "title": "mirantis.com: Kustomize Tutorial: Creating a Kubernetes app out of multiple pieces",
+      "url": "https://www.mirantis.com/blog/introduction-to-kustomize-part-1-creating-a-kubernetes-app-out-of-multiple-pieces",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Deep dive into aggregating disjointed Kubernetes manifests into unified, multi-service microservice applications. Demonstrates how to write custom patches and automatically manage rolling updates via resource generation mechanisms."
+    },
+    {
+      "title": "opensource.com: Modify your Kubernetes manifests with Kustomize",
+      "url": "https://opensource.com/article/21/6/kustomize-kubernetes",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step introduction to customizing Kubernetes manifests natively using Kustomize. Focuses on setting up basic configurations with kustomization.yaml, declaring base manifests, and safely applying targeted environmental patches to resources like Deployments and Services."
+    },
+    {
+      "title": "blog.stack-labs.com: Kustomize - The right way to do templating in Kubernetes",
+      "url": "https://blog.stack-labs.com/code/kustomize-101",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An foundational exploration of declarative application customization in Kubernetes using Kustomize. It contrasts template-driven engines like Helm with Kustomize's overlay-based, template-free patching, focusing on clean resource organization across different environments without altering original YAML files."
+    },
+    {
+      "title": "dev.to: Kubernetes Kustomize Tutorial: A Beginner-Friendly Developer Guide!",
+      "url": "https://dev.to/pavanbelagatti/kubernetes-kustomize-tutorial-a-beginner-friendly-developer-guide-322n",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A simplified, practical walkthrough introducing Kustomize to developers. Details core primitives (resources, generators, transformers) and illustrates setting up clean, template-less pipelines to manage multi-tenant local environments."
+    },
+    {
+      "title": "dev.to: Introduction to Kustomize - How to customize Kubernetes objects kubernetes",
+      "url": "https://dev.to/katiatalhi/introduction-to-kustomize-how-to-customize-kubernetes-objects-3e08",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical tutorial covering Kustomize fundamentals, including base structures, namespaces, and target overlays. Details how to perform key-value injections, customize metadata, and scale replica sizes across environments while maintaining dry manifests."
+    },
+    {
+      "title": "Secretize 🌟",
+      "url": "https://github.com/bbl/secretize",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": 71,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A lightweight command-line utility to convert raw secrets and environment variables directly into encrypted Kubernetes Secret manifests. Helpful for basic automation pipelines, although modern enterprise workflows typically favor external systems like Vault, External Secrets Operator, or sealed-secrets."
+    },
+    {
+      "title": "chrisns/k8s-opa-boilerplate",
+      "url": "https://github.com/chrisns/k8s-opa-boilerplate",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 18,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A minimal, highly instructional boilerplate repository demonstrating Open Policy Agent (OPA) integration inside Kubernetes using Gatekeeper. Helps bootstrap policy-as-code paradigms to secure deployments and enforce structural admission controls."
+    },
+    {
+      "title": "blog.devgenius.io: Kustomize — K8 manifest patching",
+      "url": "https://blog.devgenius.io/kustomize-simple-manifest-manipulation-9330f7f40d5d?gi=4bcc01910b74",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Kustomize — K8 manifest patching covering Introduction in Kustomize (blog.devgenius.io)."
+    },
+    {
+      "title": "faun.pub: How to build a GitOps workflow with ArgoCD, Kustomize and GitHub Actions",
+      "url": "https://faun.pub/how-to-build-a-gitops-workflow-with-argocd-kustomize-and-github-actions-f919e7443295?gi=f4af71b4dff7",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: How to build a GitOps workflow with ArgoCD, Kustomize and GitHub Actions covering Introduction in Kustomize (faun.pub)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Helm vs. Kustomize: Navigating Kubernetes Configuration Complexity",
+      "url": "https://levelup.gitconnected.com/helm-vs-kustomize-navigating-kubernetes-configuration-complexity-ae86596c3cf2?gi=fbcc2e72261d",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Helm vs. Kustomize: Navigating Kubernetes Configuration Complexity covering Introduction in Kustomize (levelup.gitconnected.com)."
+    },
+    {
+      "title": "notmattlucas.com: Kubernetes Configuration with Kustomize",
+      "url": "https://notmattlucas.com/kubernetes-configuration-with-kustomize-f4dbba250f3?gi=e4bbe15847f9",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for notmattlucas.com: Kubernetes Configuration with Kustomize covering Introduction in Kustomize (notmattlucas.com)."
+    },
+    {
+      "title": "Declarative Management of Kubernetes Objects Using Kustomize",
+      "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Up-to-date, official Kubernetes documentation detailing best practices for declaratively managing cluster objects using Kustomize overlays. It walks through configuring generator fields, secret generation, and prefix matching across multiple deployment stages. A vital reference manual for platform architects designing robust GitOps pipelines."
+    },
+    {
+      "title": "kustomize.io 🌟",
+      "url": "https://kustomize.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Kustomize is a template-free configuration management utility that provides declarative customization of Kubernetes manifests without forking original files. It is natively integrated into the `kubectl` binary as the `-k` flag. Kustomize enables platform engineering teams to define reusable base manifests and layer overlay environments cleanly."
+    },
+    {
+      "title": "3 ways to customize off-the-shelf Helm charts with Kustomize - Kubernetes",
+      "url": "https://tech.aabouzaid.com/2020/09/3-ways-to-customize-off-the-shelf-helm-charts-with-kustomize-kubernetes.html",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed instructional article illustrating advanced integration techniques to post-process vendor-provided Helm charts using Kustomize. It covers inline rendering, custom patch structures, and Kustomize's native Helm generator mechanism. It resolves common pain points where a vendor-provided Helm chart lacks specific configurable values."
+    },
+    {
+      "title": "blog.tomarrell.com: Kustomize: Traefik v2.2 as a Kubernetes Ingress Controller",
+      "url": "https://blog.tomarrell.com/post/traefik_v2_on_kubernetes",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical integration blog detailing how to deploy and customize the Traefik v2.2 Ingress Controller using Kustomize configurations. It illustrates how to define overlays for environment-specific network values, secure SSL contexts, and service exposures. Useful reference for managing non-trivial ingress manifests programmatically."
+    },
+    {
+      "title": "kubernetes.io: Introducing kustomize; Template-free Configuration Customization for Kubernetes",
+      "url": "https://kubernetes.io/blog/2018/05/29/introducing-kustomize-template-free-configuration-customization-for-kubernetes",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official launch blog post introducing Kustomize to the Kubernetes community as an alternative to templated resource management. It explains the design philosophy of structured patch overlays and template-free generation, highlighting how this mitigates YAML bloat. This introductory post remains vital for understanding declarative config-as-code origins."
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds",
+  "title": "Neoclouds Overview, Sovereign Overlap & TCO",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds/",
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[NEOCLOUD]",
+    "[SOVEREIGN-EU]",
+    "[LLM]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "A Slurm on Kubernetes Implementation for HPC and Large Scale AI",
+      "url": "https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Architectural overview of SUNK, CoreWeave's implementation uniting Slurm batch scheduling with Kubernetes container orchestration on a single GPU fleet."
+    },
+    {
+      "title": "Baseten: High-Performance Model Inference Infrastructure",
+      "url": "https://www.baseten.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Production ML inference platform pairing TensorRT-LLM model compilation and Truss Python packaging with sub-second autoscaling across dedicated and multi-cloud NVIDIA H100/B200 GPUs."
+    },
+    {
+      "title": "ClusterMAX: GPU Cloud Rating and Cluster Benchmarks",
+      "url": "https://www.clustermax.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Independent engineering scorecard evaluating global Neoclouds and hyperscalers on NCCL multi-node fabric efficiency, Slurm and Kubernetes readiness, lifecycle automation, and effective goodput SLA."
+    },
+    {
+      "title": "CoreWeave Cloud Platform and Documentation",
+      "url": "https://docs.coreweave.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Pioneer US Neocloud engineered around non-blocking InfiniBand fabrics, Kubernetes-native GPU scheduling (CKS), Slurm on Kubernetes (SUNK), and multi-thousand-GPU NVIDIA Blackwell pods."
+    },
+    {
+      "title": "CoreWeave Database: Managed PostgreSQL Where Your AI Runs",
+      "url": "https://wf.coreweave.com/blog/coreweave-database-is-here-managed-postgresql-where-your-ai-runs",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "GA release of CoreWeave Database, a CloudNativePG-based managed PostgreSQL service running on CPU nodes inside CKS clusters alongside GPU workloads."
+    },
+    {
+      "title": "CoreWeave Mission Control: CoreWeave's AI Operating Standard",
+      "url": "https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Fleet-scale AI cluster observability and reliability platform featuring Telemetry Relay, GPU Straggler Detection, and an AI remediation agent."
+    },
+    {
+      "title": "CoreWeave Zero Trust AI Framework",
+      "url": "https://wf.coreweave.com/blog/coreweave-zero-trust-ai-framework-your-model-your-data-your-trust",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Six-layer customer-controlled security architecture for sensitive and agentic AI workloads featuring RKE, SAM, attestation, and Confidential Computing."
+    },
+    {
+      "title": "CoreWeave's Multi-Rack NVIDIA Vera Rubin MLPerf Training v6.1 Results",
+      "url": "https://wf.coreweave.com/blog/coreweave-becomes-the-first-cloud-provider-to-deliver-multi-rack-nvidia-vera-rubin-results-in-mlperf-r-training-v6-1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "First cloud provider Closed-division MLPerf Training v6.1 submission on multi-rack NVIDIA Vera Rubin NVL72 clusters up to 256 GPUs."
+    },
+    {
+      "title": "CoreWeave: Specialized GPU Hyperscaler",
+      "url": "https://coreweave.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Flagship North American NVIDIA Exemplar Cloud Partner operating bare-metal Kubernetes, SUNK (Slurm on Kubernetes), and InfiniBand NDR/X800 GPU fabrics across the US, UK, and Europe."
+    },
+    {
+      "title": "Crusoe Cloud: Clean-Energy AI Infrastructure",
+      "url": "https://crusoe.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland."
+    },
+    {
+      "title": "Epoch AI: Compute Trends and AI Factory Economics",
+      "url": "https://epoch.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Research institute tracking frontier training cluster scaling, power envelopes, accelerator FLOP/watt ratios, and capital efficiency across global AI data centers."
+    },
+    {
+      "title": "Lambda Cloud and 1-Click Clusters",
+      "url": "https://lambda.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure."
+    },
+    {
+      "title": "MLCommons: MLPerf Training and Inference Benchmarks",
+      "url": "https://mlcommons.org",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Open engineering consortium publishing audited distributed training and LLM inference benchmarks across specialized AI clouds and hyperscalers."
+    },
+    {
+      "title": "Modal: Serverless Python GPU Cloud",
+      "url": "https://modal.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Developer-first serverless AI infrastructure spinning up containerized H100, H200, B200, and L40S GPU functions directly from Python code in sub-second cold boots with per-second billing."
+    },
+    {
+      "title": "Nebius AI Cloud Documentation and CLI",
+      "url": "https://docs.nebius.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Reference documentation for Nebius Managed Kubernetes (MK8s), Slurm GPU clusters, InfiniBand fabrics, Shared Filesystem, and Terraform automation."
+    },
+    {
+      "title": "Nebius Sovereign AI Cloud (Amsterdam HQ)",
+      "url": "https://nebius.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
+    },
+    {
+      "title": "Nscale Sovereign AI Cloud (UK and Europe)",
+      "url": "https://nscale.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "UK-headquartered vertically integrated Neocloud operating renewable liquid-cooled NVIDIA H100/B200 AI factories across Europe, the UK, and North America."
+    },
+    {
+      "title": "NVIDIA Cloud Partners (NCP) Ecosystem",
+      "url": "https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/partners",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Official NVIDIA directory and reference program for specialized GPU cloud providers building validated HGX/DGX H100, H200, Blackwell B200, and GB200 NVL72 AI clusters worldwide."
+    },
+    {
+      "title": "Radical AI: 2.7M Atoms for Materials Discovery on CoreWeave",
+      "url": "https://wf.coreweave.com/blog/how-radical-ai-simulated-2-7-million-atoms-on-coreweave",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Technical case study on scaling MLIP atomistic simulations to 2.7 million atoms across bare-metal NVIDIA Blackwell GPUs orchestrated by CoreWeave Kubernetes Service (CKS)."
+    },
+    {
+      "title": "Scaleway GPU Cloud (Paris / Iliad Group)",
+      "url": "https://www.scaleway.com/en/gpu-instances",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Leading French Neocloud offering H100 SXM5, L40S, and Blackwell GPU nodes integrated natively with Kapsule Kubernetes and Terraform (`scaleway/scaleway`)."
+    },
+    {
+      "title": "Siemens, NVIDIA y STULZ presentan un diseño de referencia de 100 MW",
+      "url": "https://www.datacentermarket.es/datacenter-infrastructure/siemens-nvidia-y-stulz-presentan-un-diseno-de-referencia-de-100-mw",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Arquitectura de referencia conjunta de 100 MW para centros de datos de IA a hiperescala en mercados IEC, integrando infraestructura eléctrica prefabricada y automatización de Siemens (EN 50600, EPMS, IDCMS), refrigeración líquida y por aire de STULZ y computación acelerada NVIDIA GB300/GB200 NVL72."
+    },
+    {
+      "title": "SkyPilot: Multi-Cloud and Neocloud AI Job Broker",
+      "url": "https://skypilot.readthedocs.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Open-source UC Berkeley orchestration layer automating cluster provisioning, spot failover, and job queueing transparently across Neoclouds (Nebius, RunPod, Lambda, Fluidstack) and hyperscalers."
+    },
+    {
+      "title": "Verda (formerly DataCrunch) Nordic Sovereign GPU Neocloud",
+      "url": "https://verda.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Helsinki-headquartered European AI Neocloud operating 100% renewable-powered NVIDIA H100, H200, and Blackwell B200 InfiniBand clusters across Finland and Iceland under EU jurisdiction."
+    },
+    {
+      "title": "What are Civo's 40 UK edge data centres?",
+      "url": "https://www.civo.com/blog/civo-40-uk-edge-data-centers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Architectural breakdown of Civo's 1 GW distributed network of 40 liquid-cooled UK edge AI data centers built for NVIDIA Vera Rubin inference workloads."
+    }
+  ]
+}

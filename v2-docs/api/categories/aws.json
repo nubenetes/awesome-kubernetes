@@ -1,0 +1,767 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws",
+  "title": "AWS",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws/",
+  "resource_count": 395,
+  "fresh_2025_2026_count": 171,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[CLOUD-AI]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/localstack/localstack",
+      "url": "https://github.com/localstack/localstack",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 65123,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight identifies the open-source repository for LocalStack, the premier AWS cloud emulator. Live Grounding underscores its unparalleled adoption (>65k stars), showing it as a foundational dependency for developer productivity, enabling local execution of Lambdas, S3, DynamoDB, and CloudFormation stacks."
+    },
+    {
+      "title": "The Open Guide to Amazon Web Services",
+      "url": "https://github.com/open-guides/og-aws",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 36426,
+      "gh_license": "CC-BY-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive, crowd-sourced encyclopedia offering highly critical, unvarnished technical reference material for AWS services. Distinct from official docs, it focuses on real-world engineering constraints, pricing trade-offs, and operational gotchas across storage, compute, and networking layers."
+    },
+    {
+      "title": "Floci - An AWS Local Emulator Alternative",
+      "url": "https://github.com/floci-io/floci",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 27472,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints."
+    },
+    {
+      "title": "Amazon Bedrock",
+      "url": "https://aws.amazon.com/bedrock",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: AWS's flagship fully managed serverless platform for foundation models, enterprise RAG Knowledge Bases, Guardrails, and multi-agent collaboration. Live Grounding: Eliminates idle GPU cluster management while integrating natively with Amazon Bedrock AgentCore and Amazon EKS microservices via AWS IAM Roles for Service Accounts (IRSA) and Pod Identity."
+    },
+    {
+      "title": "Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/bedrock/agentcore",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated serverless runtimes with 8-hour execution windows, managed short- and long-term session memory, an AgentCore Gateway that turns OpenAPI/Lambda endpoints into MCP servers, and fine-grained AWS IAM Identity Center governance."
+    },
+    {
+      "title": "Amazon SageMaker AI (HyperPod and Managed MLOps)",
+      "url": "https://aws.amazon.com/sagemaker/ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: AWS's managed machine learning and foundation model development platform featuring Amazon SageMaker HyperPod with native Amazon EKS orchestration. Live Grounding: Automates fault-tolerant distributed training, automated node health recovery, checkpoint management, and high-throughput model serving across thousands of NVIDIA GPU and AWS Trainium accelerators."
+    },
+    {
+      "title": "Working with an Amazon RDS DB Instance in a VPC",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational AWS RDS VPC networking architecture reference. Analyzes subnet group designations, public versus private access configurations, and network isolation topologies for secure DB hosting."
+    },
+    {
+      "title": "Working with PostgreSQL, MySQL, and MariaDB Read Replicas - Amazon",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Exhaustive official guide detailing the design, limits, and monitoring of read-replicas for open-source engines in AWS RDS. Covers cross-region replication strategies and promoting a replica to master during failovers."
+    },
+    {
+      "title": "AWS Data Pipeline",
+      "url": "https://aws.amazon.com/glue",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official page of AWS Glue, a fully managed serverless data integration service. Identifies structural discovery using AWS Glue Data Catalog, PySpark ETL execution, and schema registry controls."
+    },
+    {
+      "title": "Strands Agents SDK",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9055,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
+    },
+    {
+      "title": "calculator.aws: AWS Total Cost of Ownership (TCO) Calculators",
+      "url": "https://calculator.aws",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official pricing modeling platform for AWS cloud architectures. Empowers engineers to compute operational expenses and model total cost of ownership forecasts before initiating system builds."
+    },
+    {
+      "title": "awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture",
+      "url": "https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a?gi=1f6b410cd2f9",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture covering Introduction in AWS (awstip.com)."
+    },
+    {
+      "title": "cast.ai: Keep your AWS Kubernetes costs in check with intelligent allocation' (EKS)",
+      "url": "https://cast.ai/blog/keep-your-aws-kubernetes-costs-in-check-with-intelligent-allocation",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Explores Kubernetes resource provisioning on EKS using automated container allocations. Offers strategies to prevent container-level over-provisioning and dynamically handle node scaling tasks to curb cluster waste."
+    },
+    {
+      "title": "Visualize and gain insights into your AWS cost and usage with Cloud Intelligence Dashboards and CUDOS using Amazon QuickSight",
+      "url": "https://aws.amazon.com/blogs/mt/visualize-and-gain-insights-into-your-aws-cost-and-usage-with-cloud-intelligence-dashboards-using-amazon-quicksight",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Guide to building operational cost dashboards via AWS CUDOS and Amazon QuickSight. Translates complex billing files into detailed visualizations tracking anomalous expenditure patterns in real time."
+    },
+    {
+      "title": "aws/containers-roadmap: AWS Containers Roadmap",
+      "url": "https://github.com/aws/containers-roadmap",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5350,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The open-source public roadmap for AWS container services (ECS, EKS, ECR). It bridges developer requirements with core AWS engineering teams, offering a transparent ledger of feature designs, active developments, and historical releases."
+    },
+    {
+      "title": "github: Steps I used to install Nagios in the cloud",
+      "url": "https://github.com/andrewpuch/nagios_setup",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A historical walkthrough illustrating legacy installations of the Nagios monitoring framework inside static virtual instances. Outlines core process definitions, alerting rules, and manual configuration management."
+    },
+    {
+      "title": "Awesome AWS 🌟",
+      "url": "https://github.com/donnemartin/awesome-aws",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14193,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier reference catalog for Amazon Web Services (AWS), containing curated libraries, open-source utilities, and official whitepapers. It covers key compute, storage, networking, and serverless components. It is universally recognized as the gold standard resource for AWS-centric platform engineering teams seeking validated architectural patterns."
+    },
+    {
+      "title": "Amazon Bedrock Samples",
+      "url": "https://github.com/aws-samples/amazon-bedrock-samples",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1532,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Official AWS collection of production architectures and blueprints for Amazon Bedrock. Live Grounding: Covers multi-agent orchestration, Knowledge Bases (managed RAG), Guardrails safety policies, model evaluation, and hybrid integration with Amazon EKS microservices."
+    },
+    {
+      "title": "github.com/ministryofjustice: Modernisation Platform - Architecture Decisions",
+      "url": "https://github.com/ministryofjustice/modernisation-platform/tree/main/architecture-decision-record",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 724,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The public collection of Architecture Decision Records (ADRs) from the UK Ministry of Justice Modernisation Platform. This serves as a key reference for cloud governance, public sector IT standards, and clear decision documentation."
+    },
+    {
+      "title": "github: ElectricEye",
+      "url": "https://github.com/jonrau1/ElectricEye/blob/master/README.md",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1049,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An automated cloud security assessment framework designed to continually monitor AWS environments for configuration drift, vulnerabilities, and deviations from industry standards. Outputs findings directly to AWS Security Hub."
+    },
+    {
+      "title": "awslabs/aws-cloudsaga: AWS CloudSaga - Simulate security events in AWS",
+      "url": "https://github.com/awslabs/aws-cloudsaga",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 477,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "AWS CloudSaga is an open-source tool developed by AWS to simulate security events and malicious activity directly inside your AWS environment. It enables security operations teams to validate detection mechanisms, alert pipelines, and incident response procedures. Essential for continuous red-teaming exercises and maintaining robust cloud posture management."
+    },
+    {
+      "title": "AI on EKS (AWS Labs)",
+      "url": "https://github.com/awslabs/ai-on-eks",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 228,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[IAC]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM, Ray (KubeRay), Kueue, NVIDIA GPU/AWS Trainium/Inferentia scheduling, and hybrid integration with Amazon SageMaker HyperPod and Bedrock."
+    },
+    {
+      "title": "github.com/one2nc/cloudlens 🌟",
+      "url": "https://github.com/one2nc/cloudlens",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 590,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Cloudlens is an open-source, interactive terminal UI built to monitor and navigate various cloud infrastructure components. It acts as an easy-to-use 'k9s' equivalent for AWS resources, allowing administrators to inspect S3, EC2, and VPC metrics directly in their shell. A must-have for terminal-first systems engineers seeking immediate cloud diagnostics."
+    },
+    {
+      "title": "github.com/awslabs/assisted-log-enabler-for-aws: Assisted Log Enabler -' Find resources that are not logging, and turn them on",
+      "url": "https://github.com/awslabs/assisted-log-enabler-for-aws",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 274,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An AWS Labs community-focused repository offering automation scripts to identify resource endpoints that lack active logging and programmatically enable auditing (e.g., S3 server access logging, VPC Flow Logs). It addresses serious audit compliance gaps across expansive, multi-account structures. Live Grounding maintains its high utility for enterprises validating governance against SOC2 and CIS benchmarks."
+    },
+    {
+      "title": "github.com/awslabs/amazon-s3-tar-tool: Amazon S3 Tar Tool",
+      "url": "https://github.com/awslabs/amazon-s3-tar-tool",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 233,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An AWS Labs utility designed to parallelize the creation of TAR archives directly from S3 bucket structures. It prevents the network egress bottle-necks associated with downloading S3 objects locally before compression. Extremely valuable for big data analytics architectures and data lifecycle archival procedures."
+    },
+    {
+      "title": "github.com/welldone-cloud/aws-list-resources",
+      "url": "https://github.com/welldone-cloud/aws-list-resources",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 184,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A targeted utility designed to list all active resources inside an AWS account, bypassing the visibility gaps of typical inventory tools. It scans all supported services and regions, returning clean, actionable reports. Extremely useful for platform engineers cleaning up stale testing environments and auditing cloud billing leakages."
+    },
+    {
+      "title": "ermetic/access-undenied-aws 🌟",
+      "url": "https://github.com/tenable/access-undenied-aws",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 271,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Access Undenied on AWS is a highly sophisticated CLI tool that parses AWS 'Access Denied' errors and CloudTrail events, pointing specifically to the policy boundary or SCP causing the block. Live Grounding confirms its acquisition and active hosting under the Tenable GitHub organization. This remains a cornerstone tool for platform engineers troubleshooting complex IAM evaluation logic."
+    },
+    {
+      "title": "github.com/infrahouse/infrahouse-toolkit",
+      "url": "https://github.com/infrahouse/infrahouse-toolkit",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 75,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The Infrahouse Toolkit provides operational automation helpers specifically engineered to simplify AWS infrastructure deployment pipelines. It streamlines actions such as dynamic DNS configurations, instance lifecycle hooks, and local environment bootstrapping. Useful for platform teams standardizing custom deployment policies."
+    },
+    {
+      "title": "Metabadger",
+      "url": "https://github.com/salesforce/metabadger",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 143,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Metabadger is an open-source CLI tool built by Salesforce to automate the hardening of EC2 Instance Metadata Service (IMDS) endpoints by enforcing IMDSv2. It reduces the risk of SSRF (Server-Side Request Forgery) attacks by auditing and updating running instances to reject token-free metadata requests. It is a highly practical compliance tool for security engineering teams."
+    },
+    {
+      "title": "github.com/aws-samples/aws-cdk-stack-builder-tool",
+      "url": "https://github.com/aws-samples/aws-cdk-stack-builder-tool",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 202,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An AWS Samples tool configured to dynamically build and modularize AWS CDK stacks based on high-level configuration templates. It streamlines boilerplate IAC setup, allowing platform engineering teams to maintain clean, scalable multi-environment stacks. Ideal for bootstrapping large cloud applications adhering to AWS Well-Architected frameworks."
+    },
+    {
+      "title": "saml-to/assume-aws-role-action",
+      "url": "https://github.com/saml-to/assume-aws-role-action",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 182,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A dedicated GitHub Action designed to securely assume AWS IAM roles using OpenID Connect (OIDC) federation, eliminating the need to store long-lived static AWS credentials inside GitHub secrets. It dynamically exchanges short-lived JWT tokens to gain secure role access. This standard is strongly recommended in modern dev-sec-ops architectures to enforce the principle of least privilege."
+    },
+    {
+      "title": "ec2-spot-converter",
+      "url": "https://github.com/jcjorel/ec2-spot-converter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 199,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "ec2-spot-converter is an open-source tool built to programmatically convert existing AWS on-demand EC2 instances to spot instances and vice versa without manual reconstruction. It reduces downtime by preserving root volume data and configuration profiles during transitions. Critical for engineers optimizing test workloads and maximizing cost-savings."
+    },
+    {
+      "title": "github.com/cavaliercoder/vpc-free",
+      "url": "https://github.com/cavaliercoder/vpc-free",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 59,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A specialized tool designed to scan AWS VPC configurations and identify unused IP subnets and available address spaces. It simplifies subnet planning and CIDR allocation by visually exposing gaps in current IP management matrices. Essential for large enterprises implementing zero-trust network segmentations or multi-region Transit Gateway routing."
+    },
+    {
+      "title": "willdady/aws-resource-based-policy-collector: AWS resource-based policy' collector",
+      "url": "https://github.com/willdady/aws-resource-based-policy-collector",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 24,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A dedicated security utility that scans and aggregates resource-based policies (e.g., S3 Bucket Policies, KMS Key Policies, SQS Policies) across AWS accounts. It aims to surface overly permissive access matrices that violate least privilege models. The script serves as an important compliance utility for scanning public and cross-account configuration leakage."
+    },
+    {
+      "title": "All the numbers: Amazon Prime Day 2026 powered by AWS",
+      "url": "https://aws.amazon.com/blogs/aws/all-the-numbers-amazon-prime-day-2026-powered-by-aws",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DYNAMODB]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPER-SCALE]",
+        "[PERFORMANCE]",
+        "[RESILIENCE]"
+      ],
+      "summary": "Live Grounding via the October 2026 AWS release reveals staggering infrastructure telemetry, including 2.3 trillion daily Lambda invocations and DynamoDB peaking at 192 million requests per second. **Curator Insight:** This operational data functions as a premier resilience case study for cloud architects, proving the extreme viability of serverless scaling at a global enterprise threshold. Although the architecture relies entirely on AWS-native primitives like ECS on Fargate and Graviton chips rather than open-source Kubernetes, the observed Day-2 hyper-scale patterns provide critical benchmarking models for distributed cloud-native SRE engineering."
+    },
+    {
+      "title": "Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)",
+      "url": "https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CLOUD-POSTURE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[WELL-ARCHITECTED]"
+      ],
+      "summary": "Curator Insight: Automating architectural audits against best practices dramatically reduces cloud debt and security risks. Live Grounding: AWS unveils the Well-Architected Agent in preview, deploying generative AI to autonomously analyze cloud environments and provide actionable, context-aware remediation strategies. This intelligent agent bridges the gap between static framework guidelines and dynamic, automated cloud posture management."
+    },
+    {
+      "title": "Announcing etcd 3.7.0-beta.0 | Kubernetes",
+      "url": "https://kubernetes.io/blog/2026/05/20/etcd-370-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: Synchronized with the primary project announcement, the official Kubernetes blog highlights the integration benefits of etcd v3.7.0-beta.0 for cluster orchestrators. Live Grounding validates that the RangeStream capability directly alleviates serialization bottlenecks inside the Kubernetes API server when listing large resource collections. This post serves as a crucial engineering guide for cluster administrators preparing to test and validate next-generation state storage under heavy workload scenarios."
+    },
+    {
+      "title": "docs.aws.amazon.com: Actions, resources, and condition keys for AWS services 🌟🌟🌟",
+      "url": "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The definitive AWS reference for constructing fine-grained IAM policies. It outlines exact service actions, resource types, and condition context keys required to enforce the principle of least privilege in enterprise architectures. This resource is indispensable for security engineers building cloud access models."
+    },
+    {
+      "title": "Does Your Model Run on AWS Trainium? Look It Up",
+      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-PLATFORM]",
+        "[AWS-TRAINIUM]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[HARDWARE-ACCELERATION]",
+        "[PYTORCH]"
+      ],
+      "summary": "The integration of `torch-neuronx` acts as the native PyTorch backend for compiling and executing Hugging Face Transformers seamlessly on AWS Trainium and Inferentia silicon. **Curator Insight**: This architecture enables AI platform teams to circumvent traditional GPU scarcity by routing large model training and serving workloads to highly cost-optimized AWS custom hardware. **Live Grounding**: While SREs can expose these accelerators to Amazon EKS environments using the AWS Neuron Kubernetes device plugin for standardized pod scheduling, the primary production trade-off involves managing an explicit ahead-of-time (AOT) model compilation phase that sacrifices dynamic execution flexibility for raw hardware throughput."
+    },
+    {
+      "title": "GitHub Universe 2026: Evolving Every Layer of the Stack",
+      "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CI-CD]",
+        "[DEVOPS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[PLATFORM-ENGINEERING]"
+      ],
+      "summary": "The GitHub Universe 2026 announcements outline a comprehensive evolution of the platform into a unified, end-to-end software delivery system infused with agentic AI capabilities. Key architectural shifts include tighter integrations across the entire development stack, spanning from intelligent code authoring to automated deployment and infrastructure scaling. This unified vision underscores GitHub's transition from a source code repository to a holistic, intelligent orchestrator for the modern development lifecycle."
+    },
+    {
+      "title": "How we built Cloudflare's data platform and an AI agent on top of it",
+      "url": "https://blog.cloudflare.com/our-unified-data-platform",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "Cloudflare addresses corporate data sprawl by engineering Town Lake, a centralized data platform that unifies access to disparate ClickHouse clusters, Kafka streams, R2 buckets, and PostgreSQL instances. On top of this single SQL interface, they implemented Skipper, an LLM-powered natural language database agent that allows teams to perform complex, auditable ad-hoc queries. This architecture significantly improves developer productivity, reduces cross-organizational data silos, and avoids the cost of querying raw sampled data logs."
+    },
+    {
+      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
+      "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GRAPHRAG]",
+        "[KNOWLEDGE-GRAPH]",
+        "[OBSERVABILITY]"
+      ],
+      "summary": "The Unified Data Architecture (UDA) establishes a semantic foundation for observability at Netflix scale by translating conceptual domain models into an end-to-end Knowledge Graph. This ontology-driven approach enables specialized AI agents, such as AutoRCA, to seamlessly coordinate incident investigations across distributed systems. By providing a common semantic model, UDA transcends traditional disconnected telemetry, allowing intelligent systems to natively reason about complex operational relationships."
+    },
+    {
+      "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+      "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AWS-TRAINIUM]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[MLOPS]",
+        "[OBSERVABILITY]",
+        "[PERFORMANCE-PROFILING]",
+        "[PYTORCH]",
+        "[TORCHNEURON]"
+      ],
+      "summary": "This architectural guide provides deep-dive system-level profiling methodologies for PyTorch workloads executing on AWS Trainium and Inferentia hardware via the TorchNeuron backend. While highly specialized to the AWS silicon ecosystem, it equips ML platform engineers with essential observability patterns using `neuron-top` and `neuron-monitor` to debug hardware utilization bottlenecks and resolve host-device execution stalls. For Kubernetes environments such as Amazon EKS, these node-level metrics directly complement the AWS Neuron Device Plugin, enabling SREs to refine Dynamic Resource Allocation (DRA) scheduling and maximize inference throughput for large-scale language models."
+    },
+    {
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CACHING]",
+        "[CASE STUDY]",
+        "[DATABASES]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MULTI-TENANCY]"
+      ],
+      "summary": "Curator Insight: OpenAI reveals the architectural decisions behind scaling ChatGPT to over 1 billion users. Live Grounding evidence shows they achieved 12x faster read speeds by integrating a reliable multi-tenancy layer, global caching mechanisms, and Azure Cosmos DB for their Habitat platform. This serves as a definitive case study in extreme-scale stateful storage and globally distributed database management."
+    },
+    {
+      "title": "TimeSeries Tiered Storage Journey: Kafka/Flink streams to Native Cassandra cold reads",
+      "url": "https://netflixtechblog.com/timeseries-tiered-storage-journey-kafka-flink-streams-to-native-cassandra-cold-reads-e59d597c9d60?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASSANDRA]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FLINK]",
+        "[GPU]",
+        "[KAFKA]",
+        "[STREAMING]",
+        "[TIME-SERIES]"
+      ],
+      "summary": "This architectural deep-dive details Netflix's evolution of its TimeSeries Abstraction platform, transitioning toward a tiered storage model to handle massive data scales efficiently. The implementation leverages Apache Kafka and Flink for low-latency, high-throughput stream processing, while intelligently offloading cold data reads to native Apache Cassandra. It serves as a definitive enterprise reference for designing cost-effective, hybrid streaming and batch storage systems."
+    },
+    {
+      "title": "Tutorial: Restoring a DB Instance from a DB Snapshot",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Tutorials.RestoringFromSnapshot.html",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official Amazon RDS guide for restoring database environments from snapshots. Details parameter group mappings, VPC/Subnet target assignments, and DB engine storage allocation shifts during reconstruction."
+    },
+    {
+      "title": "Amazon SQS FAQs",
+      "url": "https://aws.amazon.com/sqs/faqs",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official FAQ suite detailing Amazon SQS's scaling behavior, FIFO queue logic, dead-letter configurations, encryption capabilities, and pricing metrics."
+    },
+    {
+      "title": "TorchNeuron: Running HF Models on AWS Trainium is Easier Than Ever",
+      "url": "https://huggingface.co/blog/hf-torchneuron",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AWS-TRAINIUM]",
+        "[AWS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[HARDWARE-ACCELERATION]"
+      ],
+      "summary": "This technical guide explores the integration of TorchNeuron with Hugging Face, simplifying the deployment of transformer models onto AWS Trainium accelerators. It covers the compilation pipeline, tracing mechanisms, and optimized execution strategies that maximize the utilization of NeuronCores. This architecture offers cloud architects a highly cost-effective and performant alternative to standard GPU-based inference and training clusters in AWS."
+    },
+    {
+      "title": "awslabs/amazon-ecr-credential-helper: Amazon ECR Docker Credential Helper",
+      "url": "https://github.com/awslabs/amazon-ecr-credential-helper",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2703,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A Docker credential helper that handles seamless, transparent IAM-based authentication for Amazon ECR. By removing the need to run periodic 'aws ecr get-login-password' cron jobs, it enhances runtime security by integrating directly with standard IAM Instance Profiles and local AWS config files."
+    },
+    {
+      "title": "AWS Announces Data Transfer Price Reduction for AWS PrivateLink, AWS Transit Gateway, and AWS Client VPN services",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2022/04/aws-data-transfer-price-reduction-privatelink-transit-gateway-client-vpn-services/?nc1=h_ls",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Covers significant network-level price cuts for AWS PrivateLink, Transit Gateway, and Client VPN. Aids enterprise network architects in planning hybrid integrations with fewer concerns over data egress penalties."
+    }
+  ]
+}

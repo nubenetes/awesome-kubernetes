@@ -128,7 +128,6 @@ extra:
     provider: mike # Ready for version switching
 
 extra_css:
-  - https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap
   - static/extra.css
   # ?v= cache-buster is appended automatically from the release tag by
   # scripts/mkdocs_hooks.py — do not hand-maintain it here.
@@ -136,7 +135,6 @@ extra_css:
 
 extra_javascript:
   - static/v2_filter.js
-  - static/ai_atlas.js
 
 markdown_extensions:
   - admonition
@@ -174,7 +172,9 @@ nav:
   - "🔙 Back to V1 (Exhaustive)": https://nubenetes.com/v1/
   - "The 2026 Vision": index.md
   - "⭐ Awesome Lists": other-awesome-lists.md
+  - "📐 Architecture Blueprints": blueprints.md
   - "Portal Guide":
+    - "Architecture Blueprints": blueprints.md
     - "Topic Map": topic-map.md
     - "Awesome Lists": other-awesome-lists.md
     - "Methodology": methodology.md

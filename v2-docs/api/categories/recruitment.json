@@ -1,0 +1,678 @@
+{
+  "okf_version": "0.3",
+  "slug": "recruitment",
+  "title": "Recruitment",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/recruitment/",
+  "resource_count": 65,
+  "fresh_2025_2026_count": 3,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]",
+    "[CASE STUDY]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "International Tech Job Search Handbook",
+      "url": "https://github.com/andrewstetsenko/tech-jobs-with-relocation",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4427,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Curator Insight: An open-source global job search manual providing metadata on visa processes and relocation budgets. Live Grounding: Continues to be a vital community asset for tech professionals traversing global borders, offering real-time data on corporate immigration compliance and tax architectures."
+    },
+    {
+      "title": "computing.es: Retos del outsourcing de servicios IT en España",
+      "url": "https://www.computing.es/mundo-digital/retos-del-outsourcing-de-servicios-it-en-espana",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Review of the organizational and cultural obstacles of IT outsourcing in Spain. Highlights critical problems of scaling DevSecOps capabilities externally, knowledge silos, and contract-driven constraints versus modern product team topologies."
+    },
+    {
+      "title": "about.gitlab.com: How to navigate The Great Resignation",
+      "url": "https://about.gitlab.com/blog/how-to-navigate-the-great-resignation",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Strategic insights from GitLab on navigating post-pandemic talent shifts. Highlights the critical importance of async workflows, transparent documentation, and remote-first practices to attract and retain highly skilled infrastructure engineers."
+    },
+    {
+      "title": "mikzuit/fair-job-offer",
+      "url": "https://github.com/mikzuit/fair-job-offer",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 19,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight: A direct calculator tool created to evaluate contract offers and compensation fairness. Live Grounding: This repository is now archived and categorized as legacy due to complete commit inactivity since 2020, yet still acts as an architectural blueprint for programmatic contract parser apps."
+    },
+    {
+      "title": "github.com/rakyll/fake-it-til-you-make-it",
+      "url": "https://github.com/rakyll/fake-it-til-you-make-it",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": 174,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A shell-based contribution graphic simulation script. Evaluated as a legacy tool under Minimum Viable Quality metrics due to lack of active commits since 2015. Retained only to showcase historical Git metadata manipulation patterns."
+    },
+    {
+      "title": "recruit crm",
+      "url": "https://recruitcrm.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: A specialized SaaS solution engineered for recruitment firms and staffing lifecycle management. Live Grounding: Serves as a vital integration hub for modern staffing firms, leveraging cloud architectures to optimize sourcing pipelines, interview scheduling, and global talent placement."
+    },
+    {
+      "title": "relocate.me",
+      "url": "https://relocate.me",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Serves as a targeted platform for finding tech positions offering visa sponsorship and relocation resources. Live Grounding: A premier destination for international talent acquisition, enabling seamless global hiring workflows and providing localized immigration support resources."
+    },
+    {
+      "title": "vice.com: Thousands of Software Engineers Say the Job Market Is Getting Much Worse",
+      "url": "https://www.vice.com/en/article/thousands-of-software-engineers-say-the-job-market-is-getting-much-worse",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed look at the post-2023 technical labor contraction. It details the macroeconomic forces, high interest rates, and mass layoffs that ended the developer recruiting boom of 2021, shifting leverage back to employers."
+    },
+    {
+      "title": "businessinsider.es: El fin de la lealtad laboral",
+      "url": "https://www.businessinsider.es/desarrollo-profesional/fin-lealtad-laboral-empleados-ya-no-son-fieles-jefes-1358974",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Curator Insight: Details the paradigm shift away from traditional employer-employee loyalty in modern corporate tech. Live Grounding: Highlights how transactional employer-employee dynamics necessitate continuous talent pipeline management and standardized onboarding protocols."
+    },
+    {
+      "title": "businessinsider.es: Mentí en mi currículum para conseguir un trabajo mejor pagado y creo que otros deberían hacer lo mismo",
+      "url": "https://www.businessinsider.es/desarrollo-profesional/menti-mi-cv-conseguir-mejor-trabajo-recomiendo-otros-1226162",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Explains the risks and incentives associated with embellishing resume credentials to acquire high-paying roles. Live Grounding: Analyzes how background verification tools and rigorous automated technical testing are countering false claims in engineering profiles, emphasizing authentic competency."
+    },
+    {
+      "title": "forbes.com: Hiring Managers Often Lie To Candidates, Here’s How To Spot When They Do",
+      "url": "https://www.forbes.com/sites/markmurphy/2023/08/24/hiring-managers-often-lie-to-candidates-heres-how-to-spot-when-they-do",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This piece exposes common misdirections used by hiring managers during technical interviews (such as inflating codebase quality or stack modernization). It provides developers with diagnostic questions to reveal true technical realities."
+    },
+    {
+      "title": "genbeta.com: Ciberseguridad en llamas: la presión actual es tan grande que la mitad de los expertos sufren ansiedad y quieren dimitir",
+      "url": "https://www.genbeta.com/desarrollo/ciberseguridad-llamas-presion-actual-grande-que-mitad-expertos-sufren-ansiedad-quieren-renunciar",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight: Exposes the psychological pressure and anxiety levels prompting cybersecurity experts to consider resigning. Live Grounding: Highlights how the relentless pace of zero-day exploits, legacy technical debt, and continuous delivery pipelines have elevated mental health issues into a critical operational security risk."
+    },
+    {
+      "title": "genbeta.com: Menos de la mitad de los programadores tienen títulos universitarios. Cada vez más desarrolladores aprenden por su cuenta",
+      "url": "https://www.genbeta.com/desarrollo/mitad-programadores-tienen-titulos-universitarios-cada-vez-desarrolladores-aprenden-su-cuenta",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Reports that less than half of contemporary developers hold formal university degrees, reflecting a shift toward self-teaching. Live Grounding: Confirms that non-traditional education pathways dominate the developer ecosystem, demanding that enterprise hiring pipelines adapt to validate practical systems design over theoretical credentials."
+    },
+    {
+      "title": "Kubernetes Security Best Practices: A DevSecOps Perspective",
+      "url": "https://www.linkedin.com/top-content/career",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep dive into Kubernetes security practices through a modern DevSecOps lens. Covers critical strategies including RBAC refinement, network policies, pod security standards, container vulnerability scanning, and managing runtime security alerts."
+    },
+    {
+      "title": "lavanguardia.com: Ingeniero de ‘machine learning’ e ingeniero de datos, las profesiones emergentes más demandadas en España",
+      "url": "https://www.lavanguardia.com/economia/20230414/8895371/ingeniero-machine-learning-e-ingeniero-datos-profesiones-emergentes-mas-demandadas-espana.html",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Designates data and machine learning engineering as the fastest-growing job profiles in Spain. Live Grounding: Illustrates the market transformation where businesses prioritize real-time data streaming pipelines and ML integration over traditional monolithic software engineering."
+    },
+    {
+      "title": "xataka.com: Me hice funcionario siendo ingeniero: qué me da la administración pública que no consigue la empresa privada",
+      "url": "https://www.xataka.com/especiales/me-hice-funcionario-siendo-ingeniero-que-me-da-administracion-publica-que-no-consigue-empresa-privada-1",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Contrasts personal experiences of transitioning from private tech sectors into stable government administration roles. Live Grounding: Evaluates the stability, work-life balance, and architectural limitations of government IT systems versus the high-stress, fast-paced deployments found in modern private enterprises."
+    },
+    {
+      "title": "xataka.com: Si no asciendo ni aprendo, me largo de la empresa: el crecimiento profesional como estrategia para retener talento",
+      "url": "https://www.xataka.com/empresas-y-economia/no-asciendo-aprendo-me-largo-empresa-crecimiento-profesional-como-estrategia-para-retener-talento",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Identifies learning and career advancement as core strategies to prevent engineer turnover. Live Grounding: Validates that continuous upskilling programs and transparent technical leadership tracks prevent talent attrition within highly skilled engineering teams."
+    },
+    {
+      "title": "askamanager.org: the new hire who showed up is not the same person we interviewed",
+      "url": "https://www.askamanager.org/2022/01/the-new-hire-who-showed-up-is-not-the-same-person-we-interviewed.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-impact case study documenting identity swapping and performance fraud in fully remote technical hiring processes. It serves as an advisory for security architects to establish continuous identity validation and interactive coding sessions."
+    },
+    {
+      "title": "bbc.com: Is finding a 'new normal' in the workplace impossible?",
+      "url": "https://www.bbc.com/worklife/article/20220104-future-of-work-2022",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An evaluation of return-to-office frictions versus developer demands for fully remote options. It explores remote-first, hybrid, and sync-async patterns necessary to balance organizational cohesion with team member productivity."
+    },
+    {
+      "title": "bbc.com: Qué son las \"habilidades blandas\" y por qué cada vez más compañías se fijan en ellas al contratar",
+      "url": "https://www.bbc.com/mundo/vert-cap-62340757",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Emphasizes why organizations increasingly prioritize soft skills over raw technical credentials during recruitment. Live Grounding: Demonstrates how communication, collaborative problem-solving, and emotional intelligence serve as primary performance multipliers for software architects working in complex distributed topologies."
+    },
+    {
+      "title": "blog.trello.com: Experiencing Job Dissatisfaction: How To Decide If It's Time To Quit",
+      "url": "https://blog.trello.com/is-it-time-to-leave",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structured workflow designed to analyze personal job dissatisfaction. It separates temporary, project-based frustration from toxic management, helping developers make objective decisions regarding when to seek new opportunities."
+    },
+    {
+      "title": "blogs.elconfidencial.com: Luca de Meo y Lawrence Stroll: por qué el ego es el peor enemigo del gestor en la Fórmula 1",
+      "url": "https://www.elconfidencial.com/deportes/tribuna/2022-08-03/alpine-aston-martin-lawrence-stroll-luca-de-meo_3470693",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative leadership analysis in Spanish examining how top-down executive egos disrupt collaborative work cultures. This study translates effectively into engineering leadership lessons against micromanagement."
+    },
+    {
+      "title": "businessinsider.es: Los 9 factores que más repercuten en la felicidad en el trabajo, según los trabajadores",
+      "url": "https://www.businessinsider.es/desarrollo-profesional/9-factores-repercuten-felicidad-trabajador-352445",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Examines nine primary factors contributing to happiness and stability in modern workplaces. Live Grounding: Pinpoints flexibility, operational autonomy, psychological safety, and meaningful work as key drivers to minimize technical debt and turnover within engineering groups."
+    },
+    {
+      "title": "codigonuevo.com: ¿Debería adaptarse el sueldo del teletrabajo al lugar en el que vivas?",
+      "url": "https://www.codigonuevo.com/yo/deberia-adaptarse-sueldo-teletrabajo-lugar-vivas-AOCN305757",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Explores the debate surrounding salary adjustment based on geographic location for teleworkers. Live Grounding: Discusses the socioeconomic and architectural impact of localized vs. flat salary structures in a remote-first tech ecosystem, emphasizing how cost-of-living adjustments affect developer retention and organizational design."
+    },
+    {
+      "title": "computerworld.com: How to get a job in healthcare IT",
+      "url": "https://www.computerworld.com/article/1627067/how-to-get-a-job-in-healthcare-it-2.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A guide detailing technical entry strategies into the specialized Healthcare IT sector. It emphasizes HIPAA compliance requirements, clinical interoperability standards (FHIR), and data management architectures."
+    },
+    {
+      "title": "devops.com: Great Resignation Spurs Interest in Tech Certifications",
+      "url": "https://devops.com/great-resignation-spurs-interest-in-tech-certifications",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This article examines the surge in cloud-native certifications (such as Kubernetes and AWS) as developers seek to validate cloud skillsets and secure modern infrastructure engineering roles in a changing job market."
+    },
+    {
+      "title": "expansion.com: El 'amiguismo' en las relaciones de trabajo",
+      "url": "https://www.expansion.com/expansion-empleo/desarrollo-de-carrera/2022/01/28/61f40e29e5fdea61738b45aa.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An analysis of the risks of cronyism and nepotism within corporate organizational structures. It highlights how subjective advancement systems damage psychological safety, alienate top-tier engineers, and disrupt delivery."
+    },
+    {
+      "title": "findmyprofession.com: 100+ Questions to Ask in an Interview 🌟",
+      "url": "https://www.findmyprofession.com/career-advice/questions-to-ask",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A database of strategic, reverse-interview questions designed for developers to evaluate technical organizations. It helps candidates probe codebase maturity, release automation, developer autonomy, and management health before signing contracts."
+    },
+    {
+      "title": "forbes.com: As Leaders: What Can We Learn From The Great Resignation?",
+      "url": "https://www.forbes.com/sites/dedehenley/2022/01/30/as-leaders-what-can-we-learn-from-the-great-resignation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An executive briefing analyzing key leadership takeaways from the Great Resignation. It emphasizes that maintaining high-performing engineering teams requires psychological safety, systemic transparency, and direct links between code and business value."
+    },
+    {
+      "title": "forbes.com: To Avoid Regretting A New Job, Ask These Two Questions During The Interview",
+      "url": "https://www.forbes.com/sites/markmurphy/2022/03/18/to-avoid-regretting-a-new-job-ask-these-two-questions-during-the-interview",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A targeted interview guide offering high-signal diagnostic questions. These are designed to expose team dysfunction, architectural misalignment, and micromanagement behaviors before developers commit to joining a new firm."
+    },
+    {
+      "title": "freecodecamp.org: How to Get Ready for a Job in Tech – Tips for Beginners",
+      "url": "https://www.freecodecamp.org/news/how-to-get-ready-for-a-job-in-tech",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive readiness plan for entry-level developers navigating the modern tech landscape. It outlines portfolio creation, open-source contribution patterns, and local environment setups to ease entry-level hiring friction."
+    },
+    {
+      "title": "genbeta.com: Twitter quiere contratar a ingenieros de Microsoft: así es la prueba que les hacen pasar antes de nada, incluso a los senior",
+      "url": "https://www.genbeta.com/actualidad/twitter-quiere-contratar-a-ingenieros-microsoft-asi-prueba-que-les-hacen-pasar-antes-nada-incluso-a-senior",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Curator Insight: Chronicles hiring strategies and rigorous tests applied to senior engineers during corporate restructuring events. Live Grounding: Explores real-world technical screening processes, demonstrating how architectural competency and system design are prioritized during high-profile corporate restructuring events."
+    },
+    {
+      "title": "ideas.ted.com: How to find your sense of purpose at work",
+      "url": "https://ideas.ted.com/want-to-discover-or-re-discover-your-sense-of-purpose-at-work-heres-how",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "This resource maps out psychological methods to find purpose and agency in professional settings. It offers developers actionable advice for aligning day-to-day coding sprints with broader architectural and social goals."
+    },
+    {
+      "title": "lavanguardia.com: Cómo saber si tu jefe es un \"ahuyenta talentos\" que puede frustrar tu carrera",
+      "url": "https://www.lavanguardia.com/vivo/psicologia/20220225/8079133/trabajo-laboral-jefe-talento-trabajadores-nbs.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Analyzes leadership patterns that drive away technical talent and damage team cohesion. Live Grounding: Identifies toxic engineering leadership traits and highlights strategic mitigation tactics for organizations to preserve intellectual capital and maintain highly collaborative development environments."
+    },
+    {
+      "title": "sloanreview.mit.edu: Creating Good Jobs",
+      "url": "https://sloanreview.mit.edu/article/creating-good-jobs",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An MIT-backed study outlining the business and financial value of investing in high-quality job design. It demonstrates how structured technical career paths, continuous upskilling, and autonomy reduce expensive developer turnover."
+    },
+    {
+      "title": "stackoverflow.blog: The Great Resignation is here. What does that mean for developers? 🌟",
+      "url": "https://stackoverflow.blog/2022/12/28/the-great-resignation-is-here-what-does-that-mean-for-developers",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A data-driven Stack Overflow analysis investigating developer career changes. It links high attrition directly to poor developer experience (DX), administrative friction, and legacy tool stacks, providing actionable targets for engineering leaders."
+    },
+    {
+      "title": "thenewstack.io: Challenging the Myth That Programming Careers End at 40",
+      "url": "https://thenewstack.io/challenging-the-myth-that-programming-careers-end-at-40",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This architectural career guide challenges prevailing industry ageism by illustrating how engineering value shifts over time. Senior engineering trajectories rely on architectural system design, mentor network construction, and organizational systems thinking rather than speed of execution. It provides a strategic framework for long-term career planning."
+    },
+    {
+      "title": "thewokesalaryman.com: Why people leave even the most high paying jobs 🌟",
+      "url": "https://thewokesalaryman.com/2022/02/11/why-people-leave-even-the-most-high-paying-jobs",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An illustrated guide detailing why high compensation cannot offset toxic team environments or chronic burnout. It highlights the importance of matching developer autonomy, boundaries, and alignment over raw salary figures."
+    },
+    {
+      "title": "xataka.com: La Gran Renuncia está ganando terreno en España, pero hay dos barreras: salarios bajos e indemnizaciones",
+      "url": "https://www.xataka.com/empresas-y-economia/gran-renuncia-esta-ganando-terreno-espana-hay-dos-barreras-salarios-bajos-ley-laboral",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An evaluation of macro-economic barriers limiting labor mobility in Spain. It explains how lower base salaries combined with statutory severance packages create financial anchors that make local engineers more risk-averse."
+    },
+    {
+      "title": "xataka.com: La guerra de talento en el sector tecnológico amenaza la viabilidad de muchas pymes españolas: cada vez les resulta más difícil retener a los seniors",
+      "url": "https://www.xataka.com/empresas-y-economia/guerra-talento-sector-tecnologico-amenaza-viabilidad-muchas-pymes-espanolas-cada-vez-les-resulta-dificil-retener-a-seniors",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This article examines how global remote hiring has driven up senior software engineer salaries, creating a challenging recruitment environment for Spanish small-to-medium enterprises (SMEs) operating on local budgets."
+    },
+    {
+      "title": "about.gitlab.com: The Remote Work Report 2021",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/remote-work-report",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A definitive, data-backed industry report outlining the patterns of fully remote and asynchronous software engineering organizations. Using GitLab as a model, it explores single sources of truth, continuous documentation practices, and async workflows required to scale high-density, globally distributed technical operations."
+    },
+    {
+      "title": "bbc.com: Is HR ever really your friend?",
+      "url": "https://www.bbc.com/worklife/article/20211022-is-hr-ever-really-your-friend",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "This analytical piece demystifies the structural role of Human Resources in corporate entities, clarifying that HR serves to protect the organization from liability. It helps technical professionals navigate conflicts and employment contracts with structured objectivity."
+    },
+    {
+      "title": "blog.pragmaticengineer.com: The Most Heated Tech Job Market in History: Advice for Software Engineers",
+      "url": "https://blog.pragmaticengineer.com/advice-for-tech-workers-to-navigate-a-heated-job-market",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pragmatic advice for software engineers navigating a highly active employment market. It outlines compensation evaluation frameworks, how to detect organizational toxicity during selection, and negotiations strategies for senior technical positions."
+    },
+    {
+      "title": "blogs.elconfidencial.com: El talento atrofiado: por qué en España escasean los profesionales de alto nivel",
+      "url": "https://www.elconfidencial.com/tecnologia/tribuna/2021-06-02/talento-informatica-startups-silicon-valley-google_3112087",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This critique analyzes systemic talent retention issues and the historic lack of senior technical opportunities in the Spanish tech sector. It contrasts regional startups with Silicon Valley structures to discuss talent flight."
+    },
+    {
+      "title": "codingpotions.com: ¿Cuánto cobra un programador en España en 2021?",
+      "url": "https://codingpotions.com/salarios-programadores-2021",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed market survey of software developer compensation in Spain for 2021. It serves as a historical baseline analyzing local salary ranges across front-end, back-end, and cloud specialties compared to remote international offers."
+    },
+    {
+      "title": "devopsonline.co.uk: Robotics and automation to cause anxiety for workers",
+      "url": "https://www.devopsonline.co.uk/robotics-and-automation-to-cause-anxiety-for-workers",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This research outlines the sociotechnical friction generated by rapid automated pipeline deployments and cognitive labor automation. It instructs operational leaders on how to design supportive training matrices that alleviate engineer anxiety during automation rollouts."
+    },
+    {
+      "title": "elespanol.com: Qué tipos de jefes hay y cómo trabajar con ellos sin desfallecer: los consejos de Maribel Garben",
+      "url": "https://www.elespanol.com/reportajes/20211211/tipos-trabajar-sin-desfallecer-consejos-maribel-garben/633687616_0.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An executive taxonomy of common corporate leadership styles (e.g., authoritarian, absent, collaborative). It provides software engineers with specific upward management techniques to preserve productivity and set boundaries."
+    },
+    {
+      "title": "es.euronews.com: La Gran Renuncia: ¿puede llegar la revolución laboral de EE. UU. a Europa?",
+      "url": "https://es.euronews.com/next/2021/11/25/la-gran-renuncia-puede-llegar-la-revolucion-laboral-de-ee-uu-a-europa",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative analysis exploring how European social safety nets, labor codes, and contract protections mitigated the extreme 'Great Resignation' trends observed in the United States labor market."
+    },
+    {
+      "title": "forbes.com: What Do Employers Want To See In Your CV?",
+      "url": "https://www.forbes.com/sites/andrewfennell/2021/09/08/what-do-employers-want-to-see-in-your-cv",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight: Details executive-level resume structuring for professional tech candidates. Live Grounding: Pinpoints how to highlight business value and architectural accomplishments instead of simple task lists, aiding senior engineers to stand out to hiring authorities."
+    },
+    {
+      "title": "forbes.com: ‘The Great Resignation’: Why Gen Z Is Leaving The Workforce In Droves…And What To Do About It",
+      "url": "https://www.forbes.com/sites/jasonwingard/2021/09/02/the-great-resignation-why-gen-z-is-leaving-the-workforce-in-drovesand-what-to-do-about-it",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analysis of generational workplace transitions, detailing why entry-level cohorts demand greater cultural alignment and transparent organizational pipelines. It guides engineering managers in refining talent onboarding strategies and organizational goal architectures."
+    }
+  ]
+}

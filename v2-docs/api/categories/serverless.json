@@ -1,0 +1,684 @@
+{
+  "okf_version": "0.3",
+  "slug": "serverless",
+  "title": "Serverless",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/serverless/",
+  "resource_count": 64,
+  "fresh_2025_2026_count": 9,
+  "top_tags": [
+    "[ENTERPRISE-STABLE]",
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[CASE STUDY]",
+    "[EMERGING]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Dapr",
+      "url": "https://dapr.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The Distributed Application Runtime. Employs a highly modular sidecar design to deliver developer-focused APIs for pub/sub messaging, state management, and actor models."
+    },
+    {
+      "title": "knative.dev",
+      "url": "https://knative.dev",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier Kubernetes-native platform for serverless workloads. Offers enterprise-grade Serving (scale-to-zero, request-driven autoscaling) and highly decoupled Eventing models."
+    },
+    {
+      "title": "OpenFaaS",
+      "url": "https://www.openfaas.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptionally popular, developer-friendly FaaS engine on Kubernetes. Features built-in auto-scaling, Prometheus metrics integration, and allows running any code in standard containers."
+    },
+    {
+      "title": "OpenShift Serverless",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/serverless",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Red Hat's production-hardened Knative integration. Provides out-of-the-box scale-to-zero capabilities, event routing, and secure cluster integration under the OpenShift console."
+    },
+    {
+      "title": "serverless.com: Serverless Framework",
+      "url": "https://www.serverless.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier multi-provider IaC wrapper for packaging and deploying serverless applications. Standardizes function definitions, network triggers, and permission models."
+    },
+    {
+      "title": "serverlessland.com: EDA VISUALS 🌟🌟🌟",
+      "url": "https://serverlessland.com/event-driven-architecture/visuals",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A curated collection of visual explanations covering event-driven mechanics. Helps developers visually digest routing, choreographies, and filtering topologies."
+    },
+    {
+      "title": "serverlessland.com/event-driven-architecture: Introduction to Event Driven Architecture 🌟",
+      "url": "https://serverlessland.com/event-driven-architecture",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A foundational deep dive into decoupled event-driven systems, detailing key components such as event producers, routers, and consumers. Essential reading for establishing loose-coupling patterns."
+    },
+    {
+      "title": "openwhisk.apache.org",
+      "url": "https://openwhisk.apache.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source distributed event-driven platform capable of executing discrete serverless logic. Utilizes container runtimes to isolate and invoke handlers in millisecond timelines."
+    },
+    {
+      "title": "Azure Functions Cost Considerations and Optimization",
+      "url": "https://build5nines.com/azure-functions-cost-considerations-and-optimization",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines cost structures and billing patterns in serverless environments, focusing on Azure Functions. Compares Consumption, Premium, and Dedicated App Service plans, outlining how to minimize cold starts and optimize execution runtimes."
+    },
+    {
+      "title": "serverlessland.com: BATCH PROCESSING VS EVENT STREAMING",
+      "url": "https://serverlessland.com/event-driven-architecture/visuals/batching-vs-event-streams",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A clear comparative analysis detailing when to leverage high-throughput batching against real-time low-latency event streaming patterns. Crucial for designing data pipeline boundaries."
+    },
+    {
+      "title": "serverlessland.com: Splitter pattern",
+      "url": "https://serverlessland.com/event-driven-architecture/visuals/splitter-pattern",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines the Enterprise Integration Pattern (EIP) of splitting a single composite payload into individual records for decoupled and parallel execution inside event pipelines."
+    },
+    {
+      "title": "acloudguru.com: Containers vs serverless: Which is right for you?",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/containers-vs-serverless-which-is-right-for-you",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A structured comparative guide weighing the execution predictability and regional portability of container-based microservices against the elastic scaling of FaaS models."
+    },
+    {
+      "title": "Building microservices? Give Dapr a try",
+      "url": "https://www.infoworld.com/article/2261795/building-microservices-give-dapr-a-try.html",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep analysis of Dapr's capabilities, detailing how its service abstraction layer accelerates microservice software delivery while avoiding tight coupling to infrastructure providers."
+    },
+    {
+      "title": "readysetcloud.io: Building Serverless Applications That Scale The Perfect Amount 🌟",
+      "url": "https://www.readysetcloud.io/blog/allen.helton/how-to-design-serverless-apps-that-scale-the-perfect-amount",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes practical mechanisms to throttle, buffer, and control scaling thresholds in serverless topologies. Helps architects avoid cascade failures by preventing downstream database and external API bottlenecks."
+    },
+    {
+      "title": "redhat-scholars.github.io: Welcome to OpenShift Serverless Logic Tutorial",
+      "url": "https://redhat-scholars.github.io/serverless-workflow/osl/index.html",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A guided academic and professional lab tutorial teaching developers to orchestrate complex state machines using the CNCF Serverless Workflow specification."
+    },
+    {
+      "title": "serverlessguru.com: Enterprise Serverless Adoption 🌟",
+      "url": "https://www.sls.guru/blog/enterprise-serverless-adoption",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Explores the organizational strategies, cultural shifts, and governance models required to successfully integrate serverless execution engines into legacy enterprise architectures."
+    },
+    {
+      "title": "thenewstack.io: How Daily.Dev Built a Low-Budget Serverless Scraping Pipeline for Online Articles",
+      "url": "https://thenewstack.io/how-daily-dev-built-a-low-budget-serverless-scraping-pipeline-for-online-articles",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details how daily.dev constructed a cost-efficient article parsing ecosystem by combining serverless scraping pipelines, queue storage, and ephemeral container tasks."
+    },
+    {
+      "title": "thenewstack.io: Serverless vs. Kubernetes: The People’s Vote",
+      "url": "https://thenewstack.io/serverless-vs-kubernetes-the-peoples-vote",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Presents developer survey feedback and architectural trade-offs between hosting standard containers in Kubernetes versus deploying logic within serverless frameworks."
+    },
+    {
+      "title": "itnext.io: **arkade** by example — Kubernetes apps, the easy way 🌟",
+      "url": "https://itnext.io/kubernetes-apps-the-easy-way-f06d9e5cad3c?gi=9683e834ed15",
+      "year": "N/A",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: **arkade** by example — Kubernetes apps, the easy way 🌟 covering CICD Tools in Kubernetes Tools (itnext.io)."
+    },
+    {
+      "title": "cloudnowtech.com: Kubernetes vs Serverless – How do you choose? 🌟",
+      "url": "https://www.cloudnowtech.com/blog/kubernetes-vs-serverless-how-do-you-choose",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Helps organizations balance infrastructural control against speed-to-market. Outlines key criteria for deciding when to self-manage Kubernetes or offload to fully managed serverless platforms."
+    },
+    {
+      "title": "dev.to: FaaS on Kubernetes: From AWS Lambda & API Gateway To Knative & Kong API Gateway",
+      "url": "https://dev.to/pmbanugo/faas-on-kubernetes-from-aws-lambda-api-gateway-to-knative-kong-api-gateway-4n84",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Practical technical demonstration outlining how to replicate proprietary cloud FaaS configurations by using open components like Knative and Kong API Gateway inside a Kubernetes cluster."
+    },
+    {
+      "title": "dev.to: Serverless - Beyond the Basics | Kristi Perreault 🌟",
+      "url": "https://dev.to/aws-heroes/serverless-beyond-the-basics-kom",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Delves past initial hello-world templates to address production concerns like advanced testing strategies, strict security configurations, and proper CI/CD pipelines."
+    },
+    {
+      "title": "developers.redhat.com: Build and deploy microservices with Kubernetes and Dapr",
+      "url": "https://developers.redhat.com/articles/2021/08/12/build-and-deploy-microservices-kubernetes-and-dapr",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Detailed technical guide for building and running Dapr-enabled microservices on Red Hat OpenShift and vanilla Kubernetes. Focuses on setting up sidecars and microservices configurations. Current 2026 engineering practices validate this approach for enterprise Java/Node architectures looking to offload ingress, telemetry, and security concerns to the runtime."
+    },
+    {
+      "title": "docs.google.com: Serverless Guide to Success 2021",
+      "url": "https://docs.google.com/document/u/0/d/1VEkUvTbqxfC1XyVGb2Z3DtEk9NA1M6PJpeCqEYRATLM/mobilebasic",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "This document acts as an operational blueprint offering tactical patterns for adoption, cost estimation, and lifecycle management within serverless paradigms. It bridges the gap between basic functions and enterprise execution strategies."
+    },
+    {
+      "title": "epsagon.com: Serverless Open-Source Frameworks: **OpenFaaS**, **Knative**, & More 🌟",
+      "url": "https://epsagon.com/blog/serverless-open-source-frameworks-openfaas-knative-more",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Compares open-source serverless frameworks like OpenFaaS and Knative, focusing on custom deployment controllers, API routing architectures, and native scale-to-zero capabilities."
+    },
+    {
+      "title": "openfaas.com: Learn how to build functions faster using Rancher's kim and K3s",
+      "url": "https://www.openfaas.com/blog/kim",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Shows how to accelerate development loops by leveraging Rancher's kim builder along with K3s to compile, load, and deploy OpenFaaS functions without external registries."
+    },
+    {
+      "title": "openshift.com: Why and When you need to consider OpenShift Serverless",
+      "url": "https://www.redhat.com/en/blog/why-and-when-you-need-to-consider-openshift-serverless",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analytically presents key decision variables for deploying OpenShift Serverless, highlighting resource cost reductions, pod auto-scaling, and cluster efficiency."
+    },
+    {
+      "title": "redhat.com: What is Function-as-a-Service (FaaS)?",
+      "url": "https://www.redhat.com/en/topics/cloud-native-apps/what-is-faas",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Red Hat's baseline conceptual definition of FaaS, documenting event-driven paradigms, scale-to-zero capabilities, and structural differences from standard virtual hosts."
+    },
+    {
+      "title": "redhat.com: What is knative?",
+      "url": "https://www.redhat.com/en/topics/microservices/what-is-knative",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Red Hat's baseline structural review of Knative, mapping its internal serving controllers, ingress routes, and cluster event models for enterprise operators."
+    },
+    {
+      "title": "vshn.ch: A (Very!) Quick Comparison of Kubernetes Serverless Frameworks",
+      "url": "https://www.vshn.ch/en/blog/a-very-quick-comparison-of-kubernetes-serverless-frameworks",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "A condensed comparative post evaluating resource profiles, container dependencies, and lifecycle abstractions for executing serverless frameworks on Kubernetes."
+    },
+    {
+      "title": "winderresearch.com: A Comparison of Serverless Frameworks for Kubernetes: OpenFaas, OpenWhisk, Fission, Kubeless and more",
+      "url": "https://winder.ai/a-comparison-of-serverless-frameworks-for-kubernetes-openfaas-openwhisk-fission-kubeless-and-more",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Technical analysis of OpenFaaS, OpenWhisk, Fission, and Kubeless. Compares execution mechanics, custom resource dependencies, and cold start management profiles."
+    },
+    {
+      "title": "architectelevator.com: Concerned about Serverless Lock-in? Consider Patterns!",
+      "url": "https://architectelevator.com/cloud/serverless-design-patterns",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Proposes core mitigation strategies for cloud vendor lock-in through abstraction layers, hexagonal architecture, and port-and-adapters design patterns."
+    },
+    {
+      "title": "dashbird.io: Serverless Case Study – Coca-Cola",
+      "url": "https://dashbird.io/blog/serverless-case-study-coca-cola",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A key industrial case study tracking how Coca-Cola migrated critical transaction systems to serverless, noting immense scale capacity and severe operational cost savings."
+    },
+    {
+      "title": "datacenterknowledge.com: Explaining Knative, the Project to Liberate Serverless from Cloud Giants",
+      "url": "https://www.datacenterknowledge.com/servers/explaining-knative-the-project-to-liberate-serverless-from-cloud-giants",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines Knative's industry goal of creating an open, pluggable platform layer that frees enterprise organizations from public cloud vendor lock-in."
+    },
+    {
+      "title": "serverlesshorrors.com 🌟",
+      "url": "https://serverlesshorrors.com",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open community catalog detailing critical serverless horror stories, execution loops, cold-start bottlenecks, and configuration mistakes to help engineers avoid similar traps."
+    },
+    {
+      "title": "OpenFunction: Cloud Native Function-as-a-Service Platform (CNCF Sandbox' Project)",
+      "url": "https://github.com/OpenFunction/OpenFunction",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1655,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A CNCF Sandbox project delivering an enterprise-grade cloud-native FaaS runtime. Integrates Knative, Shipwright, Dapr, and KEDA components to simplify polyglot development pipelines."
+    },
+    {
+      "title": "theburningmonk.com: Making Terraform and Serverless framework work together",
+      "url": "https://theburningmonk.com/2019/03/making-terraform-and-serverless-framework-work-together",
+      "year": "2019",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A classic, influential case study analyzing the architecture of combining HashiCorp Terraform (for heavy resources like VPCs, databases, IAM) with Serverless Framework (for ephemeral Lambdas). Explores state output handoffs, parameter store structures, and pipeline coordination protocols. Live grounding confirms that while newer tools have merged these functions, this division of labor remains highly performant and stable."
+    },
+    {
+      "title": "theburningmonk.com: Why you should use ephemeral environments when you do serverless",
+      "url": "https://theburningmonk.com/2019/09/why-you-should-use-temporary-stacks-when-you-do-serverless",
+      "year": "2019",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Recommends utilizing ephemeral stack deployments per developer or pull request. Highlights how to leverage zero-marginal-cost resource provisioning characteristics of cloud serverless."
+    },
+    {
+      "title": "kn: knative client",
+      "url": "https://github.com/knative/client",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 387,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official CLI client ('kn') for interacting with Knative installations, enabling rapid deployment of serving entities and management of decoupled event bindings."
+    },
+    {
+      "title": "github.com/diagrid-labs/dapr-workflow-demos",
+      "url": "https://github.com/diagrid-labs/dapr-workflow-demos",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 64,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Repository showcasing the capabilities of the Dapr Workflow engine, enabling developers to build stateful orchestrations directly in application code. Curator insights point out its lightweight nature compared to heavy workflow engines. Live 2026 validation indicates Dapr Workflow is widely deployed for low-latency orchestrations."
+    },
+    {
+      "title": "economictimes.indiatimes.com: Thoughtworks XConf Tech Talk Series: Serverless vs. Kubernetes when deploying microservices",
+      "url": "https://economictimes.indiatimes.com/tech/technology/thoughtworks-xconf-tech-talk-series-serverless-vs-kubernetes-when-deploying-microservices/articleshow/89085544.cms",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Synthesizes thought leadership from Thoughtworks on microservice execution options. Covers structural overhead, execution latency, and regional portability issues."
+    },
+    {
+      "title": "c-sharpcorner.com: Why and When to use Azure Functions",
+      "url": "https://www.c-sharpcorner.com/article/why-and-when-to-use-azure-functions",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates architectural use-cases, pricing models, and trigger mechanisms for Azure Functions. Focuses on integrating event-driven execution patterns with enterprise dotnet ecosystems."
+    },
+    {
+      "title": "dev.to: Price Comparison of Popular Serverless Architecture Providers",
+      "url": "https://dev.to/d1020/price-comparison-of-popular-serverless-architecture-providers-2jk9",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Performs financial comparisons between public cloud providers (AWS, Azure, GCP), modeling billing triggers, resource provisioning scales, and data egress pricing."
+    },
+    {
+      "title": "dev.to: Running Dapr on Kubernetes",
+      "url": "https://dev.to/cvitaa11/running-dapr-on-kubernetes-89g",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Hands-on walkthrough detailing the installation and runtime operations of Dapr inside a Kubernetes cluster. Highlights initial configuration, Helm chart usages, and basic validation. While ideal for local developers sandbox validation, 2026 infrastructure paradigms prioritize declarative GitOps (e.g., Argo CD) for deploying Dapr components in production."
+    },
+    {
+      "title": "fathomtech.io: Microservices vs. Serverless",
+      "url": "https://fathomtech.io/blog/microservices-vs-serverless",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates operational tradeoffs, deployment mechanics, and cost models between traditional containerized microservices and pure event-driven serverless architectures."
+    },
+    {
+      "title": "stackify.com: What Is Function-as-a-Service? Serverless Architectures Are Here!",
+      "url": "https://stackify.com/function-as-a-service-serverless-architecture",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analysis of Function-as-a-Service, reviewing ephemeral runtimes, stateless code execution requirements, trigger events, and fundamental observability paradigms."
+    },
+    {
+      "title": "versusmind.eu: Dapr - a serverless runtime for distributed applications 🌟",
+      "url": "https://versusmind.eu/dapr-a-serverless-runtime-for-distributed-applications",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive architecture guide detailing how the Distributed Application Runtime (Dapr) decouples microservice applications from infrastructure using the sidecar pattern. Covers state management, service invocation, and pub/sub. Curator insight values its portability, while live 2026 grounding shows Dapr is a mature CNCF graduated project and a key enabler for multi-cloud application portability."
+    },
+    {
+      "title": "xenonstack.com: Serverless Architecture with OpenFaaS and Java",
+      "url": "https://www.xenonstack.com/blog/serverless-open-faas-java",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Evaluates using JVM workloads within OpenFaaS, detailing compilation strategies, framework footprint reduction, and optimizing startup latency for container pods."
+    },
+    {
+      "title": "developers.redhat.com: Build and deploy a serverless app with Camel K and Red Hat OpenShift Serverless 1.5.0 Tech Preview",
+      "url": "https://developers.redhat.com/blog/2020/04/24/build-and-deploy-a-serverless-app-with-camel-k-and-red-hat-openshift-serverless-1-5-0-tech-preview",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Demonstrates building low-overhead integrations by running Apache Camel K integrations natively over the OpenShift Serverless platform engine."
+    },
+    {
+      "title": "thenewstack.io: Build a Serverless API with AWS Gateway and Lambda",
+      "url": "https://thenewstack.io/build-a-serverless-api-with-aws-gateway-and-lambda",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural breakdown of building serverless APIs using AWS API Gateway and Lambda functions. It addresses routing, API security, and AWS integrations. While the foundational principles remain sound in 2026, modern enterprise patterns have heavily adopted container-packaged Lambdas (OCI) over raw zip deployments for complex API backends."
+    }
+  ]
+}

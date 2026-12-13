@@ -1,0 +1,676 @@
+{
+  "okf_version": "0.3",
+  "slug": "jenkins-alternatives",
+  "title": "Jenkins Alternatives",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/jenkins-alternatives/",
+  "resource_count": 86,
+  "fresh_2025_2026_count": 48,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[CASE STUDY]",
+    "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "kubeflow",
+      "url": "https://www.kubeflow.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MLOPS]"
+      ],
+      "summary": "Kubeflow is the leading cloud-native open-source MLOps suite designed to construct, deploy, and run modular machine learning workflows on Kubernetes clusters. Provides a comprehensive platform for managing Jupyter notebooks, workflow pipelines, and highly optimized inference deployments."
+    },
+    {
+      "title": "dagger/dagger: Dagger is a portable devkit for CICD",
+      "url": "https://github.com/dagger/dagger",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 16564,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "The main Git repository for Dagger, the revolutionary CI/CD engine built on BuildKit. Enables writing robust pipelines in general-purpose languages like Go, Python, or TypeScript, completely replacing verbose, fragile YAML pipeline orchestrations."
+    },
+    {
+      "title": "onedev",
+      "url": "https://github.com/theonedev/onedev",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15327,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An all-in-one, highly scalable self-hosted Git service and CI/CD platform. Features visual pipeline construction, interactive code navigation, and issue-tracking, optimized to run as a single-node setup or distributed across Kubernetes environments."
+    },
+    {
+      "title": "Devtron",
+      "url": "https://github.com/devtron-labs/devtron",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5631,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and deep resource validation for multicluster operations."
+    },
+    {
+      "title": "github.com/actions/actions-runner-controller 🌟",
+      "url": "https://github.com/actions/actions-runner-controller",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 6298,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Kubernetes operator designed to manage self-hosted GitHub Actions runner infrastructure dynamically. Integrates natively with Horizontal Pod Autoscaler (HPA) targets to scale runner deployments in response to webhook event metrics."
+    },
+    {
+      "title": "Prow",
+      "url": "https://github.com/kubernetes/test-infra/tree/master/prow",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4026,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Kubernetes-native CI/CD platform built specifically for large-scale cloud-native project governance. Operating via a decentralized microservices architecture (including Deck, Hook, Sinker, and Crier), it enforces declarative GitOps and extensible ChatOps automation. Highly complex but acts as the core engine powering the Kubernetes ecosystem's test infrastructure."
+    },
+    {
+      "title": "Screwdriver API",
+      "url": "https://github.com/screwdriver-cd/screwdriver",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1048,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A pluggable CI/CD engine originally built by Yahoo to execute container-native, dynamic pipelines. Leveraging an API-driven, decoupled microservices architecture, it orchestrates builds cleanly across Kubernetes or Mesos execution grids."
+    },
+    {
+      "title": "yokawasa/action-setup-kube-tools",
+      "url": "https://github.com/yokawasa/action-setup-kube-tools",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 95,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A dedicated GitHub Action designed to dynamically download and configure vital Kubernetes operational binaries (such as kubectl, helm, kustomize, and minikube) across runner agents, ensuring strict parity between tool states."
+    },
+    {
+      "title": "github.com/OctopusDeploy/go-octopusdeploy",
+      "url": "https://github.com/OctopusDeploy/go-octopusdeploy",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Go client library designed to facilitate programmatic interaction with the Octopus Deploy REST API. Widely used for creating custom cloud-native controllers, deployment operators, and scripts."
+    },
+    {
+      "title": "csweichel/werft",
+      "url": "https://github.com/csweichel/werft",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 194,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Werft is a lightweight, Kubernetes-native CI system designed to launch build tasks as custom pods directly from Git actions. Bypassing bulky traditional build systems, it leverages native Kubernetes scheduling to guarantee isolated, deterministic execution environments."
+    },
+    {
+      "title": "Jenkins-X + Tekton on OpenShift",
+      "url": "https://github.com/openshift/tektoncd-pipeline-operator",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 53,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A community-maintained repository detailing the configuration of Jenkins X alongside Tekton on Red Hat OpenShift. Offers resource definitions and custom templates designed to respect OpenShift-specific Security Context Constraints (SCC)."
+    },
+    {
+      "title": "Awesome GitHub Actions",
+      "url": "https://github.com/sdras/awesome-actions",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 28375,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier community-backed library for GitHub Actions workflows, custom actions, and orchestrator tools. Streamlines structural pipelines by detailing matrix patterns, self-hosted runner optimizations, and security hardening configurations."
+    },
+    {
+      "title": "Keptn",
+      "url": "https://nubenetes.com/keptn",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Nubenetes architectural reference on Keptn, a CNCF enterprise-grade control plane for cloud-native application lifecycle orchestration. Integrates SLO-based evaluations, automated canary promotions, and zero-touch application remediation out of the box."
+    },
+    {
+      "title": "Skaffold 🌟",
+      "url": "https://skaffold.dev",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile handling configurations."
+    },
+    {
+      "title": "harness.io: AutoStopping Rules For Kubernetes Clusters",
+      "url": "https://www.harness.io/blog/cloud-autostopping-complements-kubernetes-cluster-autoscaling-cost-savings",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Harness Intelligent Cloud AutoStopping Rules help manage your resources automatically to make sure that they run only when used, never when idle."
+    },
+    {
+      "title": "harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm",
+      "url": "https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm: Curated technical resource in Jenkins Alternatives."
+    },
+    {
+      "title": "github.com/openshift/pipelines-tutorial",
+      "url": "https://github.com/openshift/pipelines-tutorial",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 322,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive learning path and hands-on laboratory environment focused on Tekton. Provides configurations for Tasks, Pipelines, PipelineRuns, and Trigger EventListeners on OpenShift clusters, validating cloud-native automation patterns."
+    },
+    {
+      "title": "https://github.com/jenkins-x/jenkins-x-openshift-image",
+      "url": "https://github.com/jenkins-x/jenkins-x-openshift-image",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": 3,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A legacy helper repository containing customized Dockerfiles designed to package Jenkins X binaries for OpenShift container platforms. This repository facilitates deployment compliance inside restricted cluster ecosystems."
+    },
+    {
+      "title": "github.com: OpenShift GitHub Actions Runner 🌟",
+      "url": "https://github.com/redhat-actions/openshift-actions-runners",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Holds Red Hat's containerized self-hosted GitHub Actions runner configurations optimized for execution on OpenShift clusters. Offers secure scaling patterns that allow pipelines to process resource-intensive compilation and container builds natively within the cluster fabric."
+    },
+    {
+      "title": "ArgoCD",
+      "url": "https://nubenetes.com/argocd",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for ArgoCD covering ArgoCD in Jenkins Alternatives (nubenetes.com)."
+    },
+    {
+      "title": "cloudbees.com: what is jenkins-x",
+      "url": "https://www.cloudbees.com/guides/building-cloud-native-apps-painlessly",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for cloudbees.com: what is jenkins-x covering Jenkins X in Jenkins Alternatives (cloudbees.com)."
+    },
+    {
+      "title": "proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions",
+      "url": "https://proandroiddev.com/improving-ci-cd-pipeline-for-android-via-fastlane-and-github-actions-a635162d2c53",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions covering GitHub Actions in Jenkins Alternatives (proandroiddev.com)."
+    },
+    {
+      "title": "Adding approval jobs to your CI pipeline",
+      "url": "https://circleci.com/blog/adding-approval-jobs-to-your-ci-pipeline",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical technical guide demonstrating the design of manual validation gates in automated pipelines. Outlines strategies to securely pause deployment execution before promoting artifacts into mission-critical target environments."
+    },
+    {
+      "title": "Agola",
+      "url": "https://agola.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A modern, container-first CI/CD platform designed to run natively on top of Kubernetes. Featuring a microservices-based architecture, Agola decouples execution from orchestration to facilitate dynamic pipeline scalability, secure execution via OpenID Connect (OIDC), and simplified distributed caching."
+    },
+    {
+      "title": "Atlassian CI/CD",
+      "url": "https://www.atlassian.com/continuous-delivery",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Atlassian's comprehensive continuous delivery paradigm. Discusses architectural patterns of connecting code repositories, ticket tracking engines, and automated execution agents to provide a unified software lifecycle metrics loop."
+    },
+    {
+      "title": "Bamboo",
+      "url": "https://www.atlassian.com/software/bamboo",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Atlassian's classic on-premises CI/CD server. Featuring tight, direct links to Jira and Bitbucket repositories, Bamboo maps sophisticated deployment workflows and releases, although it carries higher VM-management overhead relative to container-native tools."
+    },
+    {
+      "title": "blog.jetbrains.com: Configuration as Code, Part 1: Getting Started with Kotlin DSL",
+      "url": "https://blog.jetbrains.com/teamcity/2019/03/configuration-as-code-part-1-getting-started-with-kotlin-dsl",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep-dive engineering guide on leveraging JetBrains' Kotlin DSL to define and maintain continuous integration configurations. Focuses on code reusability, modular inheritance, and programmatic pipeline generation."
+    },
+    {
+      "title": "Building a continious deployment pipeline with Kubernetes and Concourse-CI",
+      "url": "https://blog.alterway.fr/en/building-a-continious-deployment-pipeline-with-kubernetes-and-concourse-ci.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep-dive engineering guide on interfacing Concourse CI pipelines directly with target Kubernetes clusters. Focuses on the security boundaries of Kubernetes resources, service accounts, and secret synchronization patterns."
+    },
+    {
+      "title": "Building CI/CD pipelines using dynamic config",
+      "url": "https://circleci.com/blog/building-cicd-pipelines-using-dynamic-config",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced technical guide showing how to build dynamically generated configurations inside CI pipelines. Explains runtime parsing techniques of source code changes to dynamically build matrix execution chains for complex monorepos."
+    },
+    {
+      "title": "Circle CI",
+      "url": "https://circleci.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly scalable, hosted CI/CD platform offering fast parallel compilation via isolated virtual environments and custom runner options. Simplifies pipeline orchestrations through reusable 'Orbs' configurations and maintains native support for containerized cloud deployment paths."
+    },
+    {
+      "title": "circleci.com: Performing database tests on SQL databases",
+      "url": "https://circleci.com/blog/relational-db-testing",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A guide focused on the isolated integration of relational databases inside automated validation pipelines. Discusses execution patterns such as ephemeral test container sidecars to safely run structural migrations during active test stages."
+    },
+    {
+      "title": "Codefresh",
+      "url": "https://octopus.com/codefresh",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An enterprise GitOps and progressive delivery platform built entirely on Argo CD and Argo Rollouts (acquired by Octopus Deploy). Provides centralized, multi-cluster deployment visibility, automated release analytics, and advanced deployment strategies (Canary, Blue/Green) within Kubernetes topologies."
+    },
+    {
+      "title": "Concourse",
+      "url": "https://concourse-ci.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An elegant, stateless CI/CD engine that models all build environments around three fundamental concepts: resources, jobs, and tasks. Highly valued in secure enterprise environments due to its absolute lack of implicit state persistence and strict container isolation."
+    },
+    {
+      "title": "dev.to: CI/CD: Automating our build and deploy process",
+      "url": "https://dev.to/mage_ai/ci-cd-automating-our-build-and-deploy-process-2i91",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A real-world engineering case study walking through the orchestration and automation of container builds and target host deployments. Examines key bottlenecks during early Git-driven pipeline setup and resolution strategies."
+    },
+    {
+      "title": "docs.github.com: Learn GitHub Actions",
+      "url": "https://docs.github.com/en/actions/how-tos/write-workflows",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official documentation hub for constructing GitHub Actions pipelines. It outlines syntax conventions for workflows, custom runner setup, enterprise secrets isolation, matrix compilation strategies, and native target routing configurations."
+    },
+    {
+      "title": "Drone",
+      "url": "https://www.drone.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A container-native CI/CD runner engineered around YAML pipeline-as-code definitions. Drone isolates every build step inside a distinct, ephemeral container containerized workspace, resolving dependency pollution and offering a lightweight, modern alternative to legacy VM-based executors."
+    },
+    {
+      "title": "Getting started with Kubernetes: how to set up your first cluster",
+      "url": "https://circleci.com/blog/getting-started-with-kubernetes-how-to-set-up-your-first-cluster",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational operational guide designed to bridge the transition of developers to cloud-native platforms. Outlines the primary architectural elements of Kubernetes clusters, describing Nodes, Pods, Services, and core control planes."
+    },
+    {
+      "title": "GitHub Actions CI/CD",
+      "url": "https://github.blog/news-insights/product-news/github-actions-now-supports-ci-cd",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The de facto standard enterprise platform for CI/CD, integrated natively directly within the GitHub ecosystem. Offering matrix builds, multi-platform environments, and an extensive repository of marketplace actions, it has redefined modern platform engineering."
+    },
+    {
+      "title": "github.com/OctopusDeploy/Octopus-TeamCity: JetBrains TeamCity plugin to' trigger releases on build completion",
+      "url": "https://github.com/OctopusDeploy/Octopus-TeamCity",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized Integration plugin designed to link JetBrains TeamCity builds to Octopus Deploy pipelines, passing artifact compilation metadata to trigger deployments."
+    },
+    {
+      "title": "GoCD",
+      "url": "https://www.gocd.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An enterprise-grade continuous delivery tool specializing in complex workflow modeling and Value Stream Map (VSM) visibility. Despite its strong capability to map multi-stage pipeline dependencies, it has largely been superseded by modern GitOps-centric, declarative cloud-native platforms."
+    },
+    {
+      "title": "Google Cloud Build",
+      "url": "https://cloud.google.com/build",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google Cloud's serverless continuous integration and continuous delivery platform, enabling high-performance builds across multiple languages. The curator highlights its deep integration with GKE and secure Docker artifact pipelines. Live telemetry confirms that Cloud Build is highly effective for cost-sensitive scaling operations due to its pay-as-you-go billing model."
+    },
+    {
+      "title": "harness.io",
+      "url": "https://www.harness.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An enterprise software delivery platform featuring AI/ML-driven automated canary deployments and rollbacks. Leveraging intelligent cloud-autostopping rules, it dynamically scales down idle Kubernetes-native resources to curb compute overhead, while integrating seamlessly with legacy Jenkins workloads through Helm pipelines."
+    },
+    {
+      "title": "jetbrains.com: Storing Project Settings in Version Control",
+      "url": "https://www.jetbrains.com/help/teamcity/storing-project-settings-in-version-control.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An official documentation guide explaining how to store and track TeamCity project settings in VCS. Explains continuous integration setups designed to synchronize server configuration elements natively with source repositories."
+    },
+    {
+      "title": "jfrog.com: JFrog DevOps Platform",
+      "url": "https://jfrog.com/platform",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A unified DevOps platform focusing on secure package management, continuous vulnerability scanning, and automated compilation. Acts as the single point of truth for container artifacts across distributed multi-cluster deployments."
+    },
+    {
+      "title": "lambdatest.com: How To Build Your First CI/CD Pipeline With Travis CI?",
+      "url": "https://www.testmuai.com/blog/build-first-ci-cd-pipeline-with-travis-ci",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer onboarding tutorial illustrating basic YAML-based build, test, and package setups. Outlines fundamentals of repository connection, automated build environments, and basic pipeline generation for web projects."
+    },
+    {
+      "title": "lambdatest.com: How To Setup CI/CD Pipeline With Bamboo For PHP Projects",
+      "url": "https://www.testmuai.com/blog/how-to-setup-cicd-pipeline-with-bamboo-for-php-projects",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An operational walkthrough illustrating how to structure and deploy build plans within Atlassian Bamboo. Examines agent allocation rules, artifact storage setups, and testing parameter definitions in typical runtime environments."
+    },
+    {
+      "title": "Managing reusable pipeline configuration with object parameters",
+      "url": "https://circleci.com/blog/parameters-in-pipeline-config",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A configuration guide describing optimization of complex, multi-repo YAML setups. Outlines architectural patterns for using pipeline object parameters, permitting platform teams to isolate build steps cleanly across heterogeneous developer clusters."
+    },
+    {
+      "title": "Octopus Deploy - deployment tool",
+      "url": "https://octopus.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A prominent release management and deployment platform engineered to coordinate complex multi-tenant releases, offering visual runbooks, automated target deployments, and progressive delivery (canary/blue-green) across Kubernetes clusters."
+    },
+    {
+      "title": "octopus.com: Deployment process as code",
+      "url": "https://octopus.com/docs/deployments/patterns/deployment-process-as-code",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An operational guide focusing on Octopus Deploy's configuration-as-code pattern. Explains how release steps, parameters, and variable definitions are described natively in Git repositories using Octopus Configuration Language (OCL)."
+    },
+    {
+      "title": "registry.terraform.io: octopusdeploy Provider",
+      "url": "https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploylatest/docs",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Terraform provider for managing Octopus Deploy resources. Enables infrastructure teams to programmatically construct projects, target deployment environments, tenants, and target resources."
+    }
+  ]
+}

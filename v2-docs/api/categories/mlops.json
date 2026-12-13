@@ -1,0 +1,882 @@
+{
+  "okf_version": "0.3",
+  "slug": "mlops",
+  "title": "MLOps",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/mlops/",
+  "resource_count": 147,
+  "fresh_2025_2026_count": 75,
+  "top_tags": [
+    "[ENTERPRISE-STABLE]",
+    "[MLOPS]",
+    "[GPU]",
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[LLM]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/VikParuchuri/surya",
+      "url": "https://github.com/datalab-to/surya",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 21566,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Surya provides multi-lingual document OCR and accurate layout analysis powered by deep learning. It delivers high-fidelity reading and structuring of dense scientific papers, tables, and financial layouts, serving as a lighter, open substitute for legacy systems."
+    },
+    {
+      "title": "AI Infrastructure and Operations Fundamentals (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139841",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "$50 (~€46.00) standalone (or $150 / ~€138.00 bundled with NCA-AIIO Associate Exam), 7h 25m flagship curriculum succeeding Intro to AI in the Data Center across GPU server hardware, InfiniBand/Ethernet fabrics, and enterprise AI cluster ops."
+    },
+    {
+      "title": "Amazon SageMaker AI (HyperPod and Managed MLOps)",
+      "url": "https://aws.amazon.com/sagemaker/ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: AWS's managed machine learning and foundation model development platform featuring Amazon SageMaker HyperPod with native Amazon EKS orchestration. Live Grounding: Automates fault-tolerant distributed training, automated node health recovery, checkpoint management, and high-throughput model serving across thousands of NVIDIA GPU and AWS Trainium accelerators."
+    },
+    {
+      "title": "Databricks Mosaic AI",
+      "url": "https://www.databricks.com/product/artificial-intelligence",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Unified Data Intelligence platform for building, evaluating, and governing enterprise AI agents, RAG vector indexes, and fine-tuned models directly alongside Lakehouse data. Live Grounding: Combines Mosaic AI Agent Framework, Mosaic AI Gateway, Unity Catalog governance, and MLflow 3.0 observability across AWS, Azure, and GCP."
+    },
+    {
+      "title": "DeepLearning.AI Courses Portal",
+      "url": "https://www.deeplearning.ai/courses",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Free video audit ($0 / €0.00); Pro membership $30/mo (~€27.60/mo) or $25/mo billed $300/yr (~€276.00/yr) for graded Jupyter labs and certificates across 100+ short AI engineering courses."
+    },
+    {
+      "title": "Fundamentals of Accelerated Computing with CUDA Python (NVIDIA DLI S-AC-10)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-10+V1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$90 (~€82.80), 8h lab with Assessment Certificate teaching Numba JIT compilation, custom CUDA kernels, NumPy ufuncs, and GPU memory optimization in Python."
+    },
+    {
+      "title": "kubeflow",
+      "url": "https://www.kubeflow.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MLOPS]"
+      ],
+      "summary": "Kubeflow is the leading cloud-native open-source MLOps suite designed to construct, deploy, and run modular machine learning workflows on Kubernetes clusters. Provides a comprehensive platform for managing Jupyter notebooks, workflow pipelines, and highly optimized inference deployments."
+    },
+    {
+      "title": "Microsoft Azure AI Foundry Portal",
+      "url": "https://ai.azure.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Microsoft's unified enterprise AI application and agent factory portal (Microsoft Foundry). Live Grounding: Combines the Foundry Model Catalog (serverless MaaS and Managed Compute), Azure AI Foundry Agent Service, Prompt Flow, evaluation guardrails, and native hybrid integration with AKS and Azure Container Apps."
+    },
+    {
+      "title": "NVIDIA AI Enterprise Deployment on BareMetal Kubernetes",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$100 (~€92.00), 3h 02m scenario-based bare-metal hands-on lab walking IT teams through deploying Kubernetes from scratch, installing NVIDIA AI Enterprise (GPU Operator/drivers), and validating a production RAG deployment."
+    },
+    {
+      "title": "Practical Deep Learning for Coders (fast.ai)",
+      "url": "https://course.fast.ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00). Renowned code-first PyTorch curriculum guiding engineers from foundational neural nets through vision, NLP, and stable diffusion deployment without paywalls."
+    },
+    {
+      "title": "Ray",
+      "url": "https://docs.ray.io/en/latest",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Ray is the premier distributed execution framework for scaling compute-heavy AI and Python workloads. It provides low-overhead, dynamic actor execution models, powering distributed training (Ray Train), hyperparameter tuning (Ray Tune), and model serving (Ray Serve) at enterprise scale."
+    },
+    {
+      "title": "Run:ai Platform Deployment (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15853437",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$50 (~€46.00), 3h 08m interactive Kubernetes GPU orchestration lab with completion certificate covering Run:ai installation, cluster post-configuration, and multi-tenant GPU scheduling workflows."
+    },
+    {
+      "title": "github.com/meta-llama/llama-recipes",
+      "url": "https://github.com/meta-llama/llama-cookbook",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 18583,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Meta's core repository for scaling LLM deployments. It offers highly robust templates for PEFT (Parameter-Efficient Fine-Tuning) such as LoRA, model quantization, and optimization strategies that enable low-latency inference setups inside microservices frameworks."
+    },
+    {
+      "title": "Kaggle Competitions",
+      "url": "https://www.kaggle.com/competitions",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Kaggle stands as the premier community catalog and competition hub for data science. It enables engineers to extract real-world datasets, benchmark their model configurations, and leverage managed GPU runtimes for experimental validation."
+    },
+    {
+      "title": "roadmap.sh: MLOps roadmap",
+      "url": "https://roadmap.sh/r?id=65a112f2b8633950ffcf38b6",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MLOPS]"
+      ],
+      "summary": "An interactive, structured roadmap detailing the precise skills, methodologies, and technologies required to master modern MLOps. Covers foundational software engineering, distributed system design, data pipelines, model orchestration, and telemetry architectures."
+    },
+    {
+      "title": "huyenchip.com: Building LLM applications for production",
+      "url": "https://huyenchip.com/2023/04/11/llm-engineering.html",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "A seminal, highly-cited framework for deploying Large Language Model applications in production environments. Addresses technical hurdles such as context window management, prompting reliability, latency optimization, cost-efficiency trade-offs, and structural output sanitization. Essential reading for modern generative AI architects."
+    },
+    {
+      "title": "catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟",
+      "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[MLOPS]"
+      ],
+      "summary": "Technical documentation and implementation reference for catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟 covering Machine Learning workloads in kubernetes using Nix and NVIDIA. Running NVIDIA GPUs on Kubernetes in MLOps (catalog.ngc.nvidia.com)."
+    },
+    {
+      "title": "github.com/Netflix/metaflow 🌟",
+      "url": "https://github.com/Netflix/metaflow",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 10128,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Metaflow is Netflix's human-centric framework designed for building and managing production-grade data science pipelines. It seamlessly integrates local development with enterprise-scale cloud infrastructures, handling data caching, model versioning, and compute scaling automatically."
+    },
+    {
+      "title": "rubrix",
+      "url": "https://github.com/argilla-io/argilla",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 5002,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Formerly Rubrix, Argilla is a premier open-source data curation platform designed for AI and LLM workflows. Enables continuous human-in-the-loop (HITL) fine-tuning cycles. It seamlessly integrates with Hugging Face, SpaCy, and LangChain, optimizing training data quality through iterative annotation, validation, and curation mechanisms."
+    },
+    {
+      "title": "KAITO (Kubernetes AI Toolchain Operator)",
+      "url": "https://github.com/kaito-project/kaito",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1037,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: CNCF Sandbox operator originally created by Microsoft Azure that automates open-weight LLM/SLM inference and fine-tuning on Kubernetes. Live Grounding: Provisions right-sized GPU nodes automatically via Karpenter, serves models with vLLM using pre-built container images, and serves as the native bridge between Azure AI Foundry model catalogs and self-hosted AKS clusters."
+    },
+    {
+      "title": "AI on EKS (AWS Labs)",
+      "url": "https://github.com/awslabs/ai-on-eks",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 228,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[IAC]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM, Ray (KubeRay), Kueue, NVIDIA GPU/AWS Trainium/Inferentia scheduling, and hybrid integration with Amazon SageMaker HyperPod and Bedrock."
+    },
+    {
+      "title": "github.com/XuehaiPan/nvitop 🌟",
+      "url": "https://github.com/XuehaiPan/nvitop",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 6957,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]"
+      ],
+      "summary": "An interactive, terminal-based GPU monitoring tool that acts as a modern replacement for nvidia-smi. It provides real-time tracking of GPU resource consumption, memory configurations, process owners, and historical usage diagrams directly in the shell."
+    },
+    {
+      "title": "github.com/aimhubio/aim",
+      "url": "https://github.com/aimhubio/aim",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 6154,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Aim is an open-source, highly responsive experiment tracking and visualization dashboard for machine learning. It provides a robust query language and a user-friendly UI to compare thousands of metrics, hyperparameters, and logs across deep learning runs."
+    },
+    {
+      "title": "AI Infrastructure and Operations Fundamentals Course and NCA-AIIO Exam Bundle",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16071291",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$150 (~€138.00) discounted NVIDIA Academy bundle combining immediate access to AI Infrastructure and Operations Fundamentals (7h 25m) with an NVIDIA-Certified Associate (NCA-AIIO) exam voucher."
+    },
+    {
+      "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+      "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DISTRIBUTED-TRAINING]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LORA]",
+        "[RLHF]"
+      ],
+      "summary": "This architectural deep-dive introduces a highly distributed, asynchronous Group Relative Policy Optimization (GRPO) training pipeline using Hugging Face Jobs. By leveraging lightweight rank-1 LoRA adapters and synchronizing them via standard storage buckets, the architecture successfully bypasses the operational complexities of NCCL over network fabrics. It provides a pragmatic and scalable blueprint for decoupled reinforcement learning training across massive, fragmented compute pools."
+    },
+    {
+      "title": "Benchmarking LLM Inference at Scale with AIPerf",
+      "url": "https://developer.nvidia.com/blog/benchmarking-llm-inference-at-scale-with-aiperf",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AIPERF]",
+        "[BENCHMARKING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLMOPS]",
+        "[LLM]"
+      ],
+      "summary": "AIPerf, the architectural successor to GenAI-Perf, is specifically designed to benchmark Large Language Model inference at immense scale by decoupling load generation across distributed worker processes. The toolkit enables hyper-realistic synthetic testing through Poisson arrival patterns and standard deviation injections on input/output tokens, precisely simulating bursty, real-world traffic queues. This detailed telemetry captures rigorous metrics, such as time-to-first-token (TTFT) and inter-token latency (ITL), providing the necessary analytical depth to validate production-ready AI infrastructure."
+    },
+    {
+      "title": "Deploying an HSTU Generative Recommender with NVIDIA Dynamo-Triton",
+      "url": "https://developer.nvidia.com/blog/deploying-an-hstu-generative-recommender-with-nvidia-dynamo-triton",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING-ARCHITECTURE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[INFERENCE]",
+        "[LLM]",
+        "[MLOPS]",
+        "[RECOMMENDER-SYSTEMS]",
+        "[TRITON]"
+      ],
+      "summary": "Generative Recommender (GR) systems are transitioning from isolated retrieval-ranking stages to unified sequence-modeling architectures that evaluate user behavior over high-cardinality event streams. According to live NVIDIA benchmarks, deploying Hierarchical Sequential Transduction Unit (HSTU) models via Dynamo-Triton and PyTorch Ahead-of-Time Inductor (AOTI) yields up to a 5.93x inference speedup by leveraging FlexKV-backed GPU KV caching for preserved user histories. From a production standpoint, this orchestration pattern allows MLOps teams to serve massive sequence-heavy personalizations with low latency, natively bridging PyTorch development artifacts with Kubernetes-native Triton deployments."
+    },
+    {
+      "title": "Efficient MoE Training for Biological Foundation Models",
+      "url": "https://developer.nvidia.com/blog/efficient-moe-training-for-biological-foundation-models",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DIGITAL-BIOLOGY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FOUNDATION-MODELS]",
+        "[GPU]",
+        "[MOE]"
+      ],
+      "summary": "Scaling biological foundation models requires moving beyond dense transformers to mitigate exponential training costs, a challenge addressed by Mixture of Experts (MoE) architectures. Curator insight notes that MoE selectively activates subsets of parameters per token, drastically reducing compute requirements while maintaining genomic reasoning capabilities. Live grounding reveals these techniques are being actively integrated into platforms like NVIDIA BioNeMo, enabling researchers to scale protein and molecular design models efficiently through intelligent load balancing across expert networks."
+    },
+    {
+      "title": "Find the Bottleneck: Optimize AI Pipelines With Nsight Systems (NVIDIA DLI S-AC-14)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-14+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "$30 (~€27.60), 3h advanced systems-performance workshop teaching CPU/GPU profiling with NVIDIA Nsight Systems to eliminate kernel, dataloader, and PCIe bottlenecks."
+    },
+    {
+      "title": "From Hugging Face to Amazon SageMaker Studio in one click",
+      "url": "https://huggingface.co/blog/amazon/one-click-to-sagemaker-studio",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AWS]",
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MLOPS]",
+        "[SAGEMAKER]"
+      ],
+      "summary": "Curator Insight: Acts as a deployment bridge for AWS users seeking quick model validation. Live Grounding: Enables one-click model deployment from the Hugging Face Hub straight into Amazon SageMaker Studio, solidifying enterprise model ops pipelines on managed AWS infrastructure."
+    },
+    {
+      "title": "GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary",
+      "url": "https://engineering.fb.com/2026/10/19/ml-applications/genrecs-tokenization-transforming-ads-recommendation-at-meta-with-stable-model-vocabulary",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[RECOMMENDATION-SYSTEMS]",
+        "[TOKENIZATION]"
+      ],
+      "summary": "GenRecs Tokenization marks a paradigm shift in Meta's ads recommendation systems by establishing a stable model vocabulary across diverse feature sets. This architectural approach minimizes embedding drift and improves the generalization capabilities of generative recommendation models. By standardizing the tokenization layer, Meta significantly enhances the efficiency of model updates and the overall accuracy of personalized content delivery."
+    },
+    {
+      "title": "GPU-Accelerated Clustering for Financial Instruments at Scale",
+      "url": "https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[CUDA]",
+        "[DATA-ENGINEERING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINANCE]",
+        "[GPU]",
+        "[MACHINE-LEARNING]"
+      ],
+      "summary": "**Curator Insight:** This NVIDIA case study explores the enterprise deployment of AdaptGrow, a GPU-accelerated matrix factorization algorithm engineered to process rolling correlation and tail-dependence matrices across massive financial datasets. **Live Grounding:** Industry validation confirms that the solution, backed by the open-source `NVIDIA/SymNMF-factors` repository, successfully scales to cluster hundreds of thousands of complex financial instruments in near real-time. **Architectural Impact:** For modern Cloud Architects, this serves as a critical reference pattern for orchestrating high-density ML workloads; it dictates strict requirements for Kubernetes GPU Operator provisioning, NCCL network topology awareness, and dynamic memory scheduling to sustain structural break detection without latency bottlenecks."
+    },
+    {
+      "title": "How NVIDIA DSX MaxLPS Maximizes AI Factory Throughput and Efficiency",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-dsx-maxlps-maximizes-ai-factory-throughput-and-efficiency",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-FACTORY]",
+        "[CASE STUDY]",
+        "[DSX-MAXLPS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[POWER-MANAGEMENT]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "NVIDIA DSX MaxLPS challenges static power provisioning in AI factories by utilizing a dynamic control loop that reallocates stranded energy across GPU clusters. Curator insight emphasizes that this software-defined power management continuously shifts wattage to active instances, preventing worst-case provisioning bottlenecks. Live grounding from the Nscale GB200 NVL72 evaluation confirms that operators can achieve a 49% increase in aggregate token throughput and support 40% more GPUs under strict fixed electrical limits."
+    },
+    {
+      "title": "How NVIDIA Minerva Turns Telemetry Chaos Into Peak GPU Yield",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-minerva-turns-telemetry-chaos-into-peak-gpu-yield",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AIOPS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MLOPS]",
+        "[NEOCLOUD]",
+        "[NVIDIA-MINERVA]",
+        "[OBSERVABILITY]",
+        "[TELEMETRY]"
+      ],
+      "summary": "NVIDIA Minerva introduces an AI-native AIOps platform designed to manage the immense telemetry complexity inherent in modern AI factories. By processing high-volume metrics from hundreds of thousands of GPUs and Spectrum-X Ethernet switches, Minerva identifies hardware anomalies and optimizes workload distribution to maximize GPU yield. This capability enables infrastructure teams to transition from reactive troubleshooting to autonomous, predictive maintenance in massive-scale accelerated computing environments."
+    },
+    {
+      "title": "Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster",
+      "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFRASTRUCTURE]",
+        "[DATA-CENTER]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[HPC]"
+      ],
+      "summary": "Meta shares the engineering journey behind Prometheus, an unprecedented gigawatt-scale supercluster designed to train massive foundational models. The article delves into the extreme challenges of power delivery, advanced cooling systems, and massive networking topologies required to sustain such infrastructure. This provides a rare, industrial-grade look into the physical and architectural realities of hyperscale AI data center engineering."
+    },
+    {
+      "title": "Integrating Netflix's Foundation Model into Personalization applications",
+      "url": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMBEDDINGS]",
+        "[ENTERPRISE-STABLE]",
+        "[FINE-TUNING]",
+        "[FOUNDATION-MODELS]",
+        "[LLM]",
+        "[RECOMMENDATION]"
+      ],
+      "summary": "Netflix details their architectural approach to integrating large-scale foundation models into personalization workflows under strict latency and scale constraints. The engineering strategy highlights three distinct integration patterns—embeddings, subgraphs, and fine-tuning—tailored to specific application requirements and tech stack limitations. This provides a robust enterprise blueprint for transitioning from traditional recommendation models to generative AI systems without compromising production reliability."
+    },
+    {
+      "title": "Making Failure Diagnosis Reliable with Pensive AI",
+      "url": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MLOPS]",
+        "[ROOT-CAUSE-ANALYSIS]",
+        "[SRE]"
+      ],
+      "summary": "Pensive AI represents a paradigm shift in automated operational diagnosis, moving Netflix beyond brittle rule-based designs for tracking failed data and machine learning workloads. By utilizing AI to categorize previously 'unknown' failure modes, the system autonomously recommends specific retries or actionable fixes for over 100,000 workloads on peak days. This architectural innovation drastically reduces manual intervention and accelerates root cause resolution for MLOps practitioners."
+    },
+    {
+      "title": "Making Knowledge Distillation Cheap Enough to Run at Scale",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COST-OPTIMIZATION]",
+        "[DE FACTO STANDARD]",
+        "[DISTILLATION]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[MLOPS]"
+      ],
+      "summary": "A recent paper by Multiverse Computing demonstrates how to scale knowledge distillation efficiently by utilizing offline top-K logits and a fused chunked KL loss. This approach successfully distills massive frontier intelligence into a highly compressed format (like a 59B footprint) on commodity single-node GPU clusters. *Curator Insight*: This methodology provides platform engineers with a deterministic blueprint to internalize frontier-level AI, radically reducing inference economics and decoupling systems from centralized API providers."
+    },
+    {
+      "title": "Measuring the Impact of Personalized Recommendations",
+      "url": "https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE-STUDY]",
+        "[CAUSAL-INFERENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[MLOPS]",
+        "[RECOMMENDATION-SYSTEMS]"
+      ],
+      "summary": "Netflix engineers outline a hybrid evaluation architecture that bridges the gap between offline causal inference models and live, small-scale A/B testing for recommendation engines. **Curator Insight:** By combining behavioral causal models with incremental A/B verification, this case study provides a blueprint for ML platform teams seeking to measure the true business impact of personalized algorithms without executing risky, large-scale experiments. **Live Grounding:** For modern cloud-native AI platforms, integrating these measurement methodologies requires robust event streaming and distributed evaluation workloads, offering critical architectural lessons for MLOps telemetry and Day-2 AI model governance."
+    },
+    {
+      "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+      "url": "https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MLOPS]",
+        "[RECOMMENDATION-SYSTEMS]"
+      ],
+      "summary": "Meta Andromeda represents a significant leap in ads retrieval architecture by leveraging deep model-system co-design optimized for GPU execution. By fundamentally rethinking the hardware-software boundaries, this next-generation system minimizes data movement bottlenecks and accelerates large-scale machine learning inference. This architectural shift provides crucial insights into how hyperscalers are transitioning from CPU-bound recommendation engines to highly concurrent, accelerator-native retrieval systems."
+    },
+    {
+      "title": "MPS in PyTorch 2.15",
+      "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[APPLE-SILICON]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MPS]",
+        "[PYTORCH]"
+      ],
+      "summary": "The release of PyTorch 2.15 introduces profound enhancements to the Metal Performance Shaders (MPS) backend, unlocking unprecedented hardware acceleration on Apple Silicon. This post breaks down the technical implementations, including broader operator coverage, graph optimization techniques, and native mixed-precision training. For AI developers on Mac infrastructure, these updates bridge the performance gap between local prototyping and traditional GPU workstations."
+    },
+    {
+      "title": "Operating AI/ML Workloads on Kubernetes: A Headlamp Plugin for Kubeflow",
+      "url": "https://kubernetes.io/blog/2026/07/13/introducing-headlamp-plugin-for-kubeflow",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DASHBOARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[KUBEFLOW]",
+        "[MLOPS]",
+        "[PLATFORM-ENGINEERING]"
+      ],
+      "summary": "This official architectural guide details a new Headlamp plugin designed to unify the management of Kubeflow-driven AI/ML workloads directly within standard Kubernetes cluster dashboards. By abstracting the operational complexity of Kubeflow CRDs into a cohesive UI, the integration significantly accelerates Day-2 observability and developer velocity for platform engineering teams. While centralizing machine learning pipeline visibility reduces context switching, production deployments must carefully map Kubernetes RBAC policies to maintain strict isolation between cluster administrators and AI researchers."
+    },
+    {
+      "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+      "url": "https://huggingface.co/blog/gradio-workflow-1111",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-PLATFORM]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GRADIO]",
+        "[GUIDE]",
+        "[LEGACY]",
+        "[LLM]",
+        "[MCP]",
+        "[STABLE-DIFFUSION]",
+        "[WORKFLOW-ORCHESTRATION]"
+      ],
+      "summary": "This architectural migration guide demonstrates the critical transition from legacy monolithic AI applications to composable, cloud-native generative workflows.  * **Live Grounding:** The implementation ('Workflow1111') reconstructs the complex AUTOMATIC1111 feature set using a directed graph of 11 media pipelines and 73 nodes within the highly modular `gr.Workflow` canvas.  * **Curator Insight:** By ensuring every visual node and output inherently functions as a programmable API endpoint, this architecture seamlessly integrates into modern Model Context Protocol (MCP) environments and LLM orchestrators. While the solution operates without custom Kubernetes CRDs, packaging Stable Diffusion tasks into stateless DAGs drastically simplifies containerized Day-2 scaling and distributed GPU scheduling."
+    },
+    {
+      "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
+      "url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-ENGINEERING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[MLOPS]",
+        "[ROBOTICS]",
+        "[STORAGE]"
+      ],
+      "summary": "Live analysis shows that Amazon's integration of Strands Agents, LeRobot, and Xet-backed Hugging Face Storage Buckets creates a continuous data loop that deduplicates robot telemetry at the byte level. The system streams datasets directly from the hub for training, eliminating intermediary downloads. *Curator Insight*: By leveraging cloud-native storage patterns for embodied AI, this architecture drastically reduces the time-to-deployment for new robotic policies, establishing a modern standard for edge-to-cloud data loops."
+    },
+    {
+      "title": "Restore LLM Inference Capacity in Seconds with Shadow Engine Recovery in NVIDIA Dynamo",
+      "url": "https://developer.nvidia.com/blog/restore-llm-inference-capacity-in-seconds-with-shadow-engine-recovery-in-nvidia-dynamo",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[INFERENCE]",
+        "[KUBERNETES]",
+        "[LLM]",
+        "[MLOPS]",
+        "[RESILIENCE]"
+      ],
+      "summary": "NVIDIA Dynamo introduces Shadow Engine Recovery to drastically reduce LLM inference downtime by bypassing traditional cold restarts. When an engine process fails, this architecture avoids the high latency of reloading weights into HBM and recompiling kernels by maintaining synchronized shadow states. This capability ensures that large-scale distributed inference clusters can elastically recover capacity in seconds, delivering high availability for critical generative AI workloads."
+    },
+    {
+      "title": "Run AI workloads on any cloud, store on Hugging Face: zero-egress storage with SkyPilot",
+      "url": "https://huggingface.co/blog/skypilot-hf-storage",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MLOPS]",
+        "[MULTI-CLOUD]",
+        "[NEOCLOUD]",
+        "[STORAGE]"
+      ],
+      "summary": "Curator Insight: Presents a pragmatic multi-cloud data management solution to circumvent vendor lock-in. Live Grounding: By turning Hugging Face Storage into a first-class SkyPilot backend, teams avoid egress taxes entirely, seamlessly mounting datasets and models natively via FUSE onto ephemeral GPU instances anywhere."
+    },
+    {
+      "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[HARDWARE]",
+        "[MLOPS]",
+        "[RESOURCE-MANAGEMENT]",
+        "[SCHEDULING]"
+      ],
+      "summary": "Live grounding reveals that Dharma-AI achieved a 33-point increase in GPU cluster utilization by replacing standard FIFO queues with a constraint-aware allocator. The strategy drastically mitigates idle accelerator times during contention. *Curator Insight*: This exposes a crucial architectural pivot where generic cloud-native scheduling is no longer sufficient; AI workloads demand specialized, state-aware resource orchestrators to optimize capital-intensive hardware."
+    },
+    {
+      "title": "Scaling Federated Learning Across Docker, Kubernetes, and Slurm with NVIDIA FLARE",
+      "url": "https://developer.nvidia.com/blog/scaling-federated-learning-across-docker-kubernetes-and-slurm-with-nvidia-flare",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DOCKER]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[MLOPS]",
+        "[SLURM]"
+      ],
+      "summary": "This technical guide explains how NVIDIA FLARE (version 2.9) abstracts federation coordination to deploy distributed machine learning workloads across heterogeneous environments. It highlights the framework's ability to translate portable resource specifications natively into Docker, Kubernetes, or Slurm backend requirements depending on site-specific infrastructure. By enforcing strict study-based isolation and keeping sensitive data localized, the architecture ensures enterprise-grade security and compliance. This capability provides a standardized operational model for scaling federated learning initiatives across diverse institutional and hybrid-cloud boundaries."
+    },
+    {
+      "title": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 1",
+      "url": "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPILER-THEORY]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[INFERENCE]",
+        "[OPTIMIZATION]",
+        "[TENSORRT]"
+      ],
+      "summary": "This foundational guide details the mathematical theory and architectural challenges behind deep learning compiler performance optimization. It introduces the NVIDIA TensorRT Global Performance Tuner as a solution for navigating the vast compilation search space when translating network operators into optimized GPU kernels. By formalizing the compilation problem, the article establishes the theoretical basis for achieving accuracy-aware, globally optimized inference routes that outperform traditional heuristic-based single-build strategies."
+    },
+    {
+      "title": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 2",
+      "url": "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-2",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTO-TUNING]",
+        "[COMPILER-OPTIMIZATION]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[INFERENCE]",
+        "[KERNEL-TUNING]",
+        "[TENSORRT]"
+      ],
+      "summary": "In the second part of the series, NVIDIA explores the advanced modeling and scheduling mechanisms of the Global Performance Tuner introduced in TensorRT 11.1. This automated tuning framework moves beyond static, single-route compilation, dynamically exploring the complex search space of GPU kernel translations to discover optimal execution paths. The tool balances accuracy and inference speed, providing engineers with an automated pipeline to extract maximum kernel performance for complex neural network deployments across varied edge and datacenter hardware."
+    }
+  ]
+}

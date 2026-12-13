@@ -1,0 +1,684 @@
+{
+  "okf_version": "0.3",
+  "slug": "databases",
+  "title": "Databases",
+  "dimension": "Data & Advanced Analytics",
+  "url": "https://nubenetes.com/databases/",
+  "resource_count": 146,
+  "fresh_2025_2026_count": 17,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[CASE STUDY]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "Patroni",
+      "url": "https://github.com/patroni/patroni",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 8523,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Industry-standard Python-driven template for high-availability PostgreSQL. Integrates with Distributed Consensus Stores (DCS) like etcd, Consul, or ZooKeeper to manage dynamic leader election, dynamic failover, and streaming replicas."
+    },
+    {
+      "title": "github.com/dolthub/dolt",
+      "url": "https://github.com/dolthub/dolt",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 24795,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative SQL database implementing Git-style version control concepts (clone, push, pull, branch, merge) over table structures and data cells. Perfect for decentralized collaborative data management pipelines."
+    },
+    {
+      "title": "Cockroach",
+      "url": "https://docs.cockroachlabs.com/docs/stable/kubernetes-overview",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for Cockroach covering Cockroach Cloud Native Database in Databases (docs.cockroachlabs.com)."
+    },
+    {
+      "title": "SQL Studio: A Unified SQL Database Explorer",
+      "url": "https://github.com/frectonz/sql-studio",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3690,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A single-binary SQL database administrator interface written in Rust. It streamlines querying, schema inspection, and data visualization across multiple RDBMS engines (including SQLite, PostgreSQL, and MySQL) in resource-constrained containerized runtimes."
+    },
+    {
+      "title": "Zalando Postgres Operator",
+      "url": "https://github.com/zalando/postgres-operator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5270,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Zalando's PostgreSQL Operator, which orchestrates highly available Spilo clusters on Kubernetes. Automates provisioning, scaling, master-failovers, offsite backups, and minor engine upgrades via declarative CRDs."
+    },
+    {
+      "title": "DATA-DOG/go-sqlmock",
+      "url": "https://github.com/DATA-DOG/go-sqlmock",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6573,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly adopted SQL mock library for Golang designed to mock standard database/sql/driver behaviors. Facilitates robust database interaction testing without spinning up active infrastructure engines."
+    },
+    {
+      "title": "Altinity/clickhouse-operator",
+      "url": "https://github.com/Altinity/clickhouse-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2578,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The enterprise standard ClickHouse Operator developed by Altinity. Automates the deployment, provisioning, scaling, configuration, and monitoring of high-throughput columnar databases inside Kubernetes environments."
+    },
+    {
+      "title": "Spilo: HA PostgreSQL Clusters with Docker",
+      "url": "https://github.com/zalando/spilo",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 1876,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Spilo is Zalando's container image bundling PostgreSQL, Patroni, pgBackRest, and WAL-E/WAL-G. Built for mission-critical production reliability, it serves as the stable, standard database core for the Zalando Postgres Operator."
+    },
+    {
+      "title": "datafold/data-diff",
+      "url": "https://github.com/datafold/data-diff",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2990,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "An essential database comparison CLI tool and Python library designed to calculate cryptographic data drift and structural differences between massive, disparate relational database environments."
+    },
+    {
+      "title": "percona/pg_stat_monitor",
+      "url": "https://github.com/percona/pg_stat_monitor",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 581,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Percona's advanced query performance monitoring extension for PostgreSQL. Extends the capabilities of pg_stat_statements with bucket-based statistics, client IP address tracking, visual execution plan analysis, and granular resource utilization metrics."
+    },
+    {
+      "title": "orgrim/pg_back: Simple backup tool for PostgreSQL",
+      "url": "https://github.com/orgrim/pg_back",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 563,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A simple CLI automation utility for backing up PostgreSQL databases. Features structured schema and data exports, customizable compression, automated backup retention sweeps, and cron-friendly integration configurations."
+    },
+    {
+      "title": "SHMIG",
+      "url": "https://github.com/mbucc/shmig",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 474,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]"
+      ],
+      "summary": "A minimalist Shell-based database migration utility. Designed to remain programming-language agnostic, it manages schema evolutionary steps and structured rollbacks executing plain raw SQL scripts."
+    },
+    {
+      "title": "radondb/radondb-clickhouse-kubernetes",
+      "url": "https://github.com/radondb/radondb-clickhouse-kubernetes",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 86,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "RadonDB's legacy operator and integration configurations for orchestrating ClickHouse OLAP environments. Highly useful as a historic reference for custom columnar database operators."
+    },
+    {
+      "title": "SQErzo: Tiny ORM for Graph databases",
+      "url": "https://github.com/BBVA/sqerzo",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 35,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "An experimental, lightweight ORM library for Graph databases developed by BBVA. While highly interesting for research, it exhibits low active maintenance and is kept primarily as an architectural design reference."
+    },
+    {
+      "title": "xataka.com: El Excel se ha usado en la Fórmula 1 hasta que se han dado cuenta que no es la mejor forma de controlar las 20.000 piezas del coche",
+      "url": "https://www.xataka.com/automovil/excel-se-ha-usado-formula-1-que-se-han-dado-cuenta-que-no-mejor-forma-controlar-20-000-piezas-coche",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Investigates Williams Racing's historic reliance on Microsoft Excel for managing over 20,000 individual Formula 1 car components, and their subsequent modernization. The lack of relational integrity, collaborative concurrency, and historical audit trails in spreadsheets led to massive operational overhead and design desynchronization. This serves as a stark warning on the limits of \"shadow IT\" and the urgent necessity of database-backed configuration management databases (CMDBs)."
+    },
+    {
+      "title": "Automate SQL Server Backups with PowerShell",
+      "url": "https://datacrazyworld.com/index.php/2025/03/16/automatiza-backups-de-sql-server-con-powershell",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Demonstrates native PowerShell script templates to automate Microsoft SQL Server backups. Offers a valuable guide for planning traditional database state transitions into hybrid Kubernetes clusters."
+    },
+    {
+      "title": "libredb/libredb-studio",
+      "url": "https://github.com/libredb/libredb-studio",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 1312,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for libredb/libredb-studio covering Tools in Databases (github.com)."
+    },
+    {
+      "title": "blog.devgenius.io: How to use Redis Pub/Sub in your Python Application 🌟",
+      "url": "https://blog.devgenius.io/how-to-use-redis-pub-sub-in-your-python-application-b6d5e11fc8de?gi=575b7c1d8a43",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: How to use Redis Pub/Sub in your Python Application 🌟 covering Redis in Databases (blog.devgenius.io)."
+    },
+    {
+      "title": "itnext.io: How to Run Databases in Kubernetes",
+      "url": "https://itnext.io/stateful-workloads-in-kubernetes-e49b56a5959?gi=89e2eb270320",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: How to Run Databases in Kubernetes covering Introduction in Databases (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Operator Lifecycle Manager",
+      "url": "https://itnext.io/wth-is-a-operator-lifecycle-manager-873cf1661b04?gi=dc9bd69b27a7",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Operator Lifecycle Manager covering Operator Lifecycle Manager OLM in Databases (itnext.io)."
+    },
+    {
+      "title": "khalidabuhakmeh.com: Running SQL Server Queries In Docker",
+      "url": "https://khalidabuhakmeh.com/posts/running-sql-server-queries-in-docker",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for khalidabuhakmeh.com: Running SQL Server Queries In Docker covering SQL Server in Databases (khalidabuhakmeh.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: How to design a system to scale to your first 100 million users",
+      "url": "https://levelup.gitconnected.com/how-to-design-a-system-to-scale-to-your-first-100-million-users-4450a2f9703d?gi=2d80313c98c7",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: How to design a system to scale to your first 100 million users covering Introduction in Databases (levelup.gitconnected.com)."
+    },
+    {
+      "title": "Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster",
+      "url": "https://docs.percona.com/percona-operator-for-mysql/pxc/kubernetes.html",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Percona.com: Percona Kubernetes Operator for Percona XtraDB Cluster covering Percona MySQL in Databases (docs.percona.com)."
+    },
+    {
+      "title": "pub.towardsai.net: Step-by-Step Design of Enhanced Entity-Relationship (EER) in MySQL",
+      "url": "https://pub.towardsai.net/step-by-step-design-of-enhanced-entity-relationship-eer-in-mysql-1e0f8b9fe5d4?gi=3e2c6420db3c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for pub.towardsai.net: Step-by-Step Design of Enhanced Entity-Relationship (EER) in MySQL covering MySQL in Databases (pub.towardsai.net)."
+    },
+    {
+      "title": "sixfold.medium.com: Reducing database queries to a minimum with DataLoaders",
+      "url": "https://transporeon-visibility-hub.medium.com/reducing-database-queries-to-a-minimum-with-dataloaders-cc98c25e54ce",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for sixfold.medium.com: Reducing database queries to a minimum with DataLoaders covering Stateful and Stateless Applications in Databases (transporeon-visibility-hub.medium.com)."
+    },
+    {
+      "title": "RedisLabs/redis-enterprise-k8s-docs: Deploying Redis Enterprise on Kubernetes",
+      "url": "https://github.com/RedisLabs/redis-enterprise-k8s-docs",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": 170,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical deployment documentation for organizing enterprise-grade Redis caches and document databases inside Kubernetes. Explains cluster layouts, memory configurations, security profiles, and automatic scaling capabilities."
+    },
+    {
+      "title": "blog.jooq.org",
+      "url": "https://blog.jooq.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The premier engineering blog for the jOOQ framework. Explores advanced SQL query generation, type-safe persistence, optimizer bypasses, and JVM database integration paradigms."
+    },
+    {
+      "title": "clickhouse.com",
+      "url": "https://clickhouse.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Main documentation site for ClickHouse, the high-performance columnar relational database engine optimized for massive real-time analytical queries (OLAP). Highlights vectorized execution paths and extreme compression."
+    },
+    {
+      "title": "Apache Druid",
+      "url": "https://druid.apache.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Main documentation repository for Apache Druid, a real-time analytical database optimized for sub-second ad-hoc queries over massive streaming event data volumes. Standard core utility for streaming platforms."
+    },
+    {
+      "title": "Apache Ignite",
+      "url": "https://ignite.apache.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official home of Apache Ignite, a high-performance, horizontally-scalable, memory-centric distributed database and computation platform. Accelerates transactional microservices and analytical databases with key-value and SQL support."
+    },
+    {
+      "title": "Postgres.app",
+      "url": "https://postgresapp.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Postgres.app is a self-contained PostgreSQL package for macOS. Ideal for developer environments, it simplifies local setups without requiring container overhead or complex Homebrew dependency configurations."
+    },
+    {
+      "title": "infoworld.com: Beyond SQL: 8 new languages for data querying",
+      "url": "https://www.infoworld.com/article/2334689/beyond-sql-8-new-languages-for-data-querying.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Analyzes the evolution of data query architectures beyond standard SQL. Evaluates emerging declarative languages (such as PRQL, Malloy, and EdgeQL) designed to solve SQL's design constraints, enhancing pipeline maintainability and query expressiveness."
+    },
+    {
+      "title": "kubedb.com",
+      "url": "https://kubedb.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical review of KubeDB, an operator platform for automating databases on Kubernetes. Highlights declarative management of clustering, scheduling backups, and schema updates across multiple database engines (PostgreSQL, MySQL, MongoDB)."
+    },
+    {
+      "title": "Moco",
+      "url": "https://cybozu-go.github.io/moco",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduction to Cybozu's Moco, a highly resilient, modern Go-written MySQL operator for Kubernetes. Focuses on cluster setups, fast failover mechanics, and maintaining an extremely small operational footprint."
+    },
+    {
+      "title": "VictoriaMetrics",
+      "url": "https://victoriametrics.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official site of VictoriaMetrics, an extremely fast and cost-effective TSDB solution. Widely used as a drop-in replacement for Prometheus storage owing to high compression ratios and out-of-the-box cluster scalability."
+    },
+    {
+      "title": "victoriametrics.com: Q2 2024 Round Up: VictoriaMetrics & VictoriaLogs Updates",
+      "url": "https://victoriametrics.com/blog/q2-2024-round-up-victoriametrics-and-victorialogs-updates/index.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical feature overview covering VictoriaMetrics and VictoriaLogs updates, focusing on dynamic retention strategies, ingestion enhancements, storage footprint reduction, and custom query language performance."
+    },
+    {
+      "title": "blog.eduguru.in: mysql create index on table",
+      "url": "https://blog.eduguru.in/mysql-2/mysql-create-index-on-table",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Detailed guide on index creation mechanics inside MySQL. Focuses on planning, key-length constraints, B-tree index structures, and avoiding table lock scenarios during schema operations."
+    },
+    {
+      "title": "blog.flant.com: Comparing Kubernetes operators for PostgreSQL",
+      "url": "https://palark.com/blog/comparing-kubernetes-operators-for-postgresql",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A comprehensive comparison of major Postgres operators for Kubernetes, including Crunchy Data, Zalando, and CloudNativePG. Evaluates failover metrics, backup reliability, upgrade safety, and overall complexity."
+    },
+    {
+      "title": "Crunchy Data PostgreSQL Operator",
+      "url": "https://nubenetes.com/crunchydata",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Evaluates the Crunchy PostgreSQL Operator (PGO) which automates production-grade PostgreSQL deployments on Kubernetes. Features include automated high availability, pgBackRest-driven backup orchestration, connection pooling via pgBouncer, and deep monitoring metrics. A de facto standard solution for enterprises migrating critical relational engines into Kubernetes platforms."
+    },
+    {
+      "title": "devopscube.com: How to Deploy PostgreSQL Statefulset in Kubernetes With High Availability",
+      "url": "https://devopscube.com/deploy-postgresql-statefulset",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Comprehensive architectural guide to deploying a highly available PostgreSQL cluster on Kubernetes using standard StatefulSets. Covers headless services, persistent volume claims, replica configurations, and health probes."
+    },
+    {
+      "title": "geeksforgeeks.org: Best Practices for SQL Query Optimization",
+      "url": "https://www.geeksforgeeks.org/sql/best-practices-for-sql-query-optimizations",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural guide outlining core strategies for relational query optimization. Highlights planning optimization via EXPLAIN plans, index selection logic, partition tuning, and the avoidance of common performance-draining database queries."
+    },
+    {
+      "title": "thenewstack.io: How to Ensure Your Serverless Database Stays Serverless",
+      "url": "https://thenewstack.io/how-to-ensure-your-serverless-database-stays-serverless",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Focuses on preserving serverless paradigms at the database tier. Explores connection pooling, cold-start latency mitigation, dynamic compute scaling, and the integration of proxy layers to maintain seamless serverless workload support."
+    },
+    {
+      "title": "treblle.com: How does Treblle scale on AWS without breaking the bank?",
+      "url": "https://treblle.com/blog/how-does-treblle-scale-on-aws-without-breaking-the-bank",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight highlights Treblle’s architectural strategy for processing billions of API requests on AWS affordably. Live Grounding details how modern SaaS platforms leverage spot instances, API gateway caching, serverless scale-to-zero databases, and intensive performance profiling to decouple traffic volume from infrastructure costs."
+    },
+    {
+      "title": "xenonstack.com: Stateful and Stateless Applications Best Practices and Advantages",
+      "url": "https://www.xenonstack.com/insights/stateful-and-stateless-applications",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational comparison of stateful vs. stateless application lifecycles. Discusses container orchestration challenges, dynamic volume provisioning, storage performance targets, and state management trends for scalable distributed networks."
+    },
+    {
+      "title": "architecturenotes.co: Things You Should Know About Databases",
+      "url": "https://architecturenotes.co/p/things-you-should-know-about-databases",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-density masterclass on database internals. Provides clear, deeply visual breakdowns of write-ahead logs (WAL), transaction isolation levels, indexing data structures (B-Trees vs LSM Trees), and database buffer pools."
+    },
+    {
+      "title": "blog.crunchydata.com: Devious SQL: Message Queuing Using Native PostgreSQL",
+      "url": "https://www.crunchydata.com/blog/message-queuing-using-native-postgresql",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deconstructs patterns for building a robust message queue inside PostgreSQL. Leverages native SKIP LOCKED and SELECT FOR UPDATE syntax to process high-throughput transactional queues without external brokers."
+    },
+    {
+      "title": "blog.crunchydata.com: Using Kubernetes? Chances Are You Need a Database 🌟",
+      "url": "https://www.crunchydata.com/blog/using-kubernetes-chances-are-you-need-a-database",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Examines why PostgreSQL is standardizing on Kubernetes. Explains how the Crunchy Data PostgreSQL Operator implements high availability, automated back-ups, pgBackRest integration, and localized failovers for microservice application stacks."
+    },
+    {
+      "title": "blog.yugabyte.com: Are Stored Procedures and Triggers Anti-Patterns in the Cloud Native World?",
+      "url": "https://blog.yugabyte.com/are-stored-procedures-and-triggers-anti-patterns-in-the-cloud-native-world",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines stored procedures and database triggers in cloud-native microservice topologies. Warns against architectural coupling and operational performance bottlenecks, advocating for stateless application logic to preserve horizontal scalability."
+    },
+    {
+      "title": "cloud.google.com: To run or not to run a database on Kubernetes - What to consider",
+      "url": "https://cloud.google.com/blog/products/databases/to-run-or-not-to-run-a-database-on-kubernetes-what-to-consider",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Google Cloud's decision matrix for running database structures on Kubernetes. Compares managed SaaS vs. native GKE container deployments, outlining networking, storage IOPS, recovery, and failover topologies."
+    },
+    {
+      "title": "cloudbees.com: Key Components of a CI/CD Pipeline",
+      "url": "https://www.cloudbees.com/blog/ci-cd-pipeline",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Breaks down core structural parts of pipeline delivery workflows. Details standard roles for source version managers, build runtimes, package registries, and staging environments."
+    }
+  ]
+}

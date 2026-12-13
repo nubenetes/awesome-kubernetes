@@ -1,0 +1,295 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-north-america",
+  "title": "North America Neoclouds (US & Canada)",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-north-america/",
+  "resource_count": 19,
+  "fresh_2025_2026_count": 19,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[NEOCLOUD]",
+    "[LLM]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "Applied Digital: North Dakota AI Factory Campuses",
+      "url": "https://www.applieddigital.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Purpose-built high-density liquid-cooled AI data centers across North Dakota providing hundreds of megawatts of low-cost cold-climate US GPU hosting."
+    },
+    {
+      "title": "Baseten: High-Performance Model Inference Infrastructure",
+      "url": "https://www.baseten.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Production ML inference platform pairing TensorRT-LLM model compilation and Truss Python packaging with sub-second autoscaling across dedicated and multi-cloud NVIDIA H100/B200 GPUs."
+    },
+    {
+      "title": "Cirrascale Cloud Services: Dedicated Bare-Metal AI Clusters",
+      "url": "https://www.cirrascale.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Specialized North American bare-metal AI cloud hosting multi-rack NVIDIA H100/H200/Blackwell and custom AI accelerator pods with flat predictable monthly billing."
+    },
+    {
+      "title": "Cohere: Canadian Enterprise Sovereign LLMs and Private Deployment",
+      "url": "https://cohere.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Toronto-headquartered enterprise AI lab providing Command/Embed/Rerank models engineered for private Kubernetes VPC, air-gapped sovereign Neoclouds, and Canadian data residency."
+    },
+    {
+      "title": "CoreWeave Cloud Platform and Documentation",
+      "url": "https://docs.coreweave.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Pioneer US Neocloud engineered around non-blocking InfiniBand fabrics, Kubernetes-native GPU scheduling (CKS), Slurm on Kubernetes (SUNK), and multi-thousand-GPU NVIDIA Blackwell pods."
+    },
+    {
+      "title": "Crusoe Cloud Documentation and AI Clusters",
+      "url": "https://docs.crusoe.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Climate-aligned North American Neocloud converting stranded and renewable energy into high-density NVIDIA H100/H200/GB200 and AMD MI300X capacity backed by official Terraform automation."
+    },
+    {
+      "title": "DigitalOcean GPU Droplets and Bare Metal",
+      "url": "https://www.digitalocean.com/products/gpu-droplets",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Simple developer cloud delivering predictable per-hour NVIDIA H100/RTX GPU Droplets and Managed Kubernetes worker pools (integrating Paperspace heritage)."
+    },
+    {
+      "title": "Fireworks AI: Production Compound Inference Platform",
+      "url": "https://fireworks.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Low-latency serverless and dedicated GPU inference cloud running quantized open-weight models, function calling, and structured JSON pipelines at fraction-of-hyperscaler cost."
+    },
+    {
+      "title": "Hyperstack (NexGen Cloud US and EU)",
+      "url": "https://www.hyperstack.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "On-demand NVIDIA H100/L40S/A100 Neocloud offering fast VM hibernation, high-speed NVMe ephemeral storage, and clean Terraform/API orchestration across Canada, US, and Europe."
+    },
+    {
+      "title": "IREN: Renewable-Powered AI Cloud Services",
+      "url": "https://iren.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Vertically integrated US and Canadian data center operator transforming 100% renewable grid-connected substations in Texas and British Columbia into H100/H200 and Blackwell clusters."
+    },
+    {
+      "title": "Lambda Cloud and 1-Click Clusters",
+      "url": "https://lambda.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure."
+    },
+    {
+      "title": "Modal: Serverless Python GPU Cloud",
+      "url": "https://modal.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Developer-first serverless AI infrastructure spinning up containerized H100, H200, B200, and L40S GPU functions directly from Python code in sub-second cold boots with per-second billing."
+    },
+    {
+      "title": "Prime Intellect: Distributed AI Compute and RL Training Cloud",
+      "url": "https://www.primeintellect.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Decentralized and multi-Neocloud GPU aggregation platform orchestrating on-demand H100/H200/B200 clusters and distributed reinforcement-learning training across verified global providers."
+    },
+    {
+      "title": "QScale High-Density Computing Campuses (Quebec, Canada)",
+      "url": "https://qscale.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Clean Canadian hydro-powered supercomputing and AI campus operator in Levis (Quebec) pairing zero-water cooling with circular greenhouse heat recovery under PIPEDA/Quebec Law 25 governance."
+    },
+    {
+      "title": "RunPod: Global Pod and Serverless GPU Cloud",
+      "url": "https://www.runpod.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Developer-friendly elastic GPU cloud providing instant containers, Secure Cloud data centers, Network Volumes, and autoscale vLLM Serverless endpoints."
+    },
+    {
+      "title": "TensorWave: AMD Instinct MI300X and MI325X Neocloud",
+      "url": "https://tensorwave.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Pure-play US Neocloud specializing in high-HBM-memory AMD Instinct MI300X/MI325X bare-metal clusters tuned for 70B–405B+ long-context LLM training and inference on ROCm."
+    },
+    {
+      "title": "Together AI: Optimized Inference and Fine-Tuning Cloud",
+      "url": "https://www.together.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "US research-backed AI cloud pairing speculative decoding and FlashAttention kernels with dedicated H100/H200 clusters and sub-millisecond open-weight inference APIs."
+    },
+    {
+      "title": "Voltage Park: Flat-Rate Non-Profit-Backed GPU Cloud",
+      "url": "https://voltagepark.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "US wholesale GPU Neocloud deploying tens of thousands of NVIDIA H100 accelerators on low-cost bare-metal Kubernetes and InfiniBand at predictable flat rates."
+    },
+    {
+      "title": "Vultr Cloud GPU Documentation (NVIDIA Certified)",
+      "url": "https://docs.vultr.com/products/compute/instances/cloud-gpu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Official Vultr technical reference for global Cloud GPU VMs and bare-metal accelerators paired with official Terraform provisioning and predictable global bandwidth pools."
+    }
+  ]
+}

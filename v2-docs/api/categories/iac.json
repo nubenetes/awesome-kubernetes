@@ -1,0 +1,717 @@
+{
+  "okf_version": "0.3",
+  "slug": "iac",
+  "title": "IaC",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/iac/",
+  "resource_count": 79,
+  "fresh_2025_2026_count": 38,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[IAC]",
+    "[TERRAFORM]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
+    "[AZURE]"
+  ],
+  "resources": [
+    {
+      "title": "Awesome Sysadmin",
+      "url": "https://github.com/awesome-foss/awesome-sysadmin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 34277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
+    },
+    {
+      "title": "OpenTofu Official GitHub Repository",
+      "url": "https://github.com/opentofu/opentofu",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 30703,
+      "gh_license": "MPL-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "The Linux Foundation / CNCF-governed open-source Infrastructure as Code tool forked from Terraform, featuring native client-side state/plan encryption, early variable/locals evaluation in backend and module source blocks, and for_each provider iteration."
+    },
+    {
+      "title": "Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD",
+      "url": "https://www.youtube.com/watch?v=mZ944GFanYc",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CICD]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Examines the automated bootstrap framework for Azure Landing Zones 2026, combining Terraform AVM starter modules with federated OIDC authentication and gated deployment environments."
+    },
+    {
+      "title": "Azure Landing Zones Testing Strategies: Canary, Sandboxes and Non-Prod",
+      "url": "https://www.youtube.com/watch?v=N6PMQzmBwwE",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Details multi-stage testing strategies for enterprise Infrastructure as Code, including sandbox management groups, canary policy rollouts, and automated Terraform validation gates."
+    },
+    {
+      "title": "Azure Verified Modules (AVM) Official Portal and Specification",
+      "url": "https://azure.github.io/Azure-Verified-Modules",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized module interfaces for RBAC, Private Endpoints, Diagnostic Settings, Customer-Managed Keys, and Managed Identities across enterprise Azure deployments."
+    },
+    {
+      "title": "Nubenetes Azure Landing Zones 2026: Enterprise CAF and Architecture Blueprint (Playlist)",
+      "url": "https://www.youtube.com/playlist?list=PLCgDGrDt3kNU",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[IAC]",
+        "[LEGACY]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Comprehensive masterclass and enterprise reference architecture for Microsoft Cloud Adoption Framework (CAF) Azure Landing Zones (2026). Covers the retirement of the legacy monolithic CAF module in favor of Azure Verified Modules (AVM) and ALZ Library (2026.10.0), Management Groups hierarchy (Corp vs Online), Customer-Managed Hub-and-Spoke vs Microsoft-Managed Virtual WAN (vWAN), Private Endpoints vs Service Endpoints security perimeters, and Workload Identity Federation (OIDC) zero-secret CI/CD."
+    },
+    {
+      "title": "Nubenetes Azure Verified Modules (AVM) Terraform Labs (Playlist)",
+      "url": "https://www.youtube.com/playlist?list=PLNKD2Ya-t0zM",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Hands-on implementation labs and end-to-end Terraform walkthrough for Microsoft Azure Verified Modules (AVM). Covers toolchain setup (VS Code, Azure CLI, Terraform), Log Analytics centralized telemetry sinks, Azure Key Vault secret management, Storage Account Customer-Managed Key (CMK) encryption, Private Endpoints network isolation, zero public IP VM access via Azure Bastion, System-Assigned Managed Identity RBAC, and deterministic infrastructure lifecycle automation."
+    },
+    {
+      "title": "Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization",
+      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
+    },
+    {
+      "title": "Pulumi: Infrastructure as Code in Any Programming Language",
+      "url": "https://github.com/pulumi/pulumi",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 25815,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An open-source, multi-cloud infrastructure platform that enables architects to build, deploy, and manage resources using general-purpose programming languages. Supports TypeScript, Go, Python, C#, and Java, using real language constructs like loops, functions, and standard testing libraries."
+    },
+    {
+      "title": "diggerhq/digger: Open-Source IaC CI/CD Orchestrator for GitHub Actions",
+      "url": "https://github.com/diggerhq/digger",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5061,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[GITOPS]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Open-source Terraform and OpenTofu CI/CD orchestration tool that executes plan and apply natively inside existing GitHub Actions or GitLab CI compute runners, featuring PR-level state locking, OIDC cloud authentication, drift detection, and OPA policy checks."
+    },
+    {
+      "title": "AZVerify: Bridging Azure Resources, Bicep Templates, and Diagrams with GitHub' Copilot",
+      "url": "https://github.com/Azure/AZVerify",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 101,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative open-source tool bridging declarative Bicep files, live Azure deployments, and system diagrams using GitHub Copilot. Standardizes validation processes during complex infrastructure-as-code planning."
+    },
+    {
+      "title": "Azure/alz-terraform-accelerator: Azure Landing Zones (ALZ) Terraform Accelerator",
+      "url": "https://github.com/Azure/alz-terraform-accelerator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 206,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GITOPS]",
+        "[IAC]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Official CLI and starter framework that bootstraps production-grade Azure Landing Zones using Terraform Azure Verified Modules (AVM) alongside automated CI/CD pipelines for GitHub Actions (with OIDC Workload Identity Federation) and Azure DevOps Pipelines."
+    },
+    {
+      "title": "Terraform Provider for Azure IPAM",
+      "url": "https://github.com/XtratusCloud/terraform-provider-azureipam",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 10,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Custom open-source Terraform provider built to automate cloud IP address allocation directly from centralized Azure IPAM solutions. Ensures smooth networking configuration inside containerized setups."
+    },
+    {
+      "title": "DevOps Roadmap for 2026",
+      "url": "https://github.com/milanm/DevOps-Roadmap",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 20926,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An extensive, highly-vetted community map outlining modern DevOps and platform engineering educational pathways. Synthesizes knowledge milestones across systems internals, network protocols, continuous integration/continuous delivery protocols, and hybrid observability."
+    },
+    {
+      "title": "Terraform & OpenTofu Skill for AI Agents",
+      "url": "https://github.com/antonbabenko/terraform-skill",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 2012,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "An open-source Model Context Protocol (MCP) skill set built for AI agents. Simplifies parsing, validating, and managing Terraform and OpenTofu infrastructure configurations through intelligent, context-aware LLM tool calls."
+    },
+    {
+      "title": "Terraform Best Practices",
+      "url": "https://github.com/antonbabenko/terraform-best-practices",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2473,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[GUIDE]"
+      ],
+      "summary": "A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds."
+    },
+    {
+      "title": "gofireflyio/aiac 🌟",
+      "url": "https://github.com/gofireflyio/aiac",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 3784,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Duplicate entry of the AI-powered infrastructure command-line application (aiac). Generates clean IaC templates, Dockerfiles, and CI pipelines through natural language translation engines."
+    },
+    {
+      "title": "Checkmarx/kics",
+      "url": "https://github.com/Checkmarx/kics",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2728,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An open-source static code analysis engine designed to uncover vulnerabilities and structural issues in IaC manifests. Parses Terraform, Kubernetes manifests, Helm charts, Dockerfiles, and Ansible files for compliance discrepancies."
+    },
+    {
+      "title": "AWS Well-Architected IaC Analyzer",
+      "url": "https://github.com/aws-samples/well-architected-iac-analyzer",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 483,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An AWS-backed auditing analyzer designed to inspect CloudFormation and Terraform designs against the AWS Well-Architected standard. Evaluates infrastructure-as-code deployments for security vulnerabilities and reliability issues before runtime provisioning."
+    },
+    {
+      "title": "Terraform Module Releaser GitHub Action",
+      "url": "https://github.com/techpivot/terraform-module-releaser",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 234,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An automated GitHub Action that manages release tagging, semantic version tracking, and registration publication processes for Terraform modules. Mitigates distribution overhead by auto-generating changelogs and managing tags."
+    },
+    {
+      "title": "TerraSchema: Generate JSON Schema from Terraform Configurations",
+      "url": "https://github.com/HewlettPackard/terraschema",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 75,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized CLI tool that parses declared Terraform configurations to generate structural JSON Schemas. Useful for running runtime validation scripts on dynamic inputs or verifying API schemas during configuration processing."
+    },
+    {
+      "title": "env0.com: Ansible vs Terraform: Choose One or Use Both?",
+      "url": "https://www.envzero.com/blog/ansible-vs-terraform-when-to-choose-one-or-use-them-together",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for env0.com: Ansible vs Terraform: Choose One or Use Both? covering Comparing the Tools in IaC (envzero.com)."
+    },
+    {
+      "title": "faun.pub: The best Infrastructure as Code tools for 2021",
+      "url": "https://faun.pub/the-best-infrastructure-as-code-tools-for-2021-b37c323e89f0?gi=985fe816090c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: The best Infrastructure as Code tools for 2021 covering Introduction in IaC (faun.pub)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Short: Using IaC over Clickops",
+      "url": "https://levelup.gitconnected.com/short-using-iac-over-clickops-229e919b5373?gi=e5a2a73c289e",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Short: Using IaC over Clickops covering Introduction in IaC (levelup.gitconnected.com)."
+    },
+    {
+      "title": "The Maester - Terraform Module",
+      "url": "https://cloudtips.nl/the-maester-terraform-module-8c68b2b68c51?gi=4475c993bd52",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for The Maester - Terraform Module covering Tools in IaC (cloudtips.nl)."
+    },
+    {
+      "title": "Azure Landing Zone - Microsoft Cloud Adoption Framework",
+      "url": "https://learn.microsoft.com/nb-no/azure/cloud-adoption-framework/ready/landing-zone",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains the architectural principles of Azure Landing Zones under the Microsoft CAF. It emphasizes separation of concerns across management, connectivity, and identity planes, while using custom policy assignments for automated control. This guidance helps platform teams establish a robust foundation for onboarding application workloads."
+    },
+    {
+      "title": "Azure Landing Zone IaC Accelerator Release Notes",
+      "url": "https://azure.github.io/Azure-Landing-Zones/accelerator/accelerator-release-notes",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official release ledger tracking enhancements, bug fixes, and feature updates for the Azure Landing Zones IaC Accelerator. Essential for platform engineering teams to maintain up-to-date, compliant architectures using official Terraform or Bicep modules. It keeps organizations informed on modern security baseline integrations and multi-tenant tooling enhancements."
+    },
+    {
+      "title": "Azure Landing Zone Technical Documentation",
+      "url": "https://azure.github.io/Azure-Landing-Zones",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Central knowledge base for Azure Landing Zones (ALZ) design principles and implementations. This portal provides guidance on identity management, network topology, subscription organization, and proactive governance policies. It acts as the key blueprint for deploying scalable multi-subscription cloud platform architectures."
+    },
+    {
+      "title": "cloud.google.com/config-connector",
+      "url": "https://docs.cloud.google.com/config-connector/docs/overview",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains GCP Config Connector implementation patterns. Lets engineers configure Google Cloud infrastructure through Kubernetes Custom Resource Definitions, utilizing Kubernetes controllers to construct databases, IAM permissions, and storage endpoints."
+    },
+    {
+      "title": "Enhanced Local IDE Experience for AWS Step Functions",
+      "url": "https://aws.amazon.com/blogs/compute/introducing-an-enhanced-local-ide-experience-for-aws-step-functions",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details local IDE integration utilities for designing and tracing AWS Step Functions. Enhances developer inner-loops by rendering local visual workflow representations and offering live Amazon States Language schema validation directly in-editor."
+    },
+    {
+      "title": "Enterprise-Scale Azure Subscription Vending Using Azure Verified Modules (AVM)",
+      "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/enterprise%e2%80%91scale-azure-subscription-vending-using-azure-verified-modules-avm/4507751",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates enterprise subscription vending architectures powered by Azure Verified Modules (AVM). This automated design leverages Terraform and Bicep to standardize resource organization, virtual network integration, and governance controls. Architects use subscription vending to scale and provision environments reliably in multi-tenant frameworks."
+    },
+    {
+      "title": "How Kubernetes Operators Fit into Platform Building and When Traditional IaC Isn't Enough",
+      "url": "https://www.thestack.technology/how-kubernetes-operators-fit-into-to-platform-building-and-when-traditional-iac-isnt-enough",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Compares traditional static IaC runtimes against active reconciliation patterns in Kubernetes Operators. Highlights instances where platform engineering teams require continuously running controller loops to prevent configuration drifts."
+    },
+    {
+      "title": "The Definitive Guide to Importing Your Cloud Resources into IaC",
+      "url": "https://blog.cloudgeni.ai/the-definitive-guide-to-importing-your-cloud-resources-into-iac",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed technical review addressing drift reconciliation when converting untracked click-ops clouds into declarative state files. Reviews native state import commands and toolkits that automate resource generation."
+    },
+    {
+      "title": "The DevOps Bottleneck: Why IaC Orchestration is the Missing Piece",
+      "url": "https://devops.com/the-devops-bottleneck-why-iac-orchestration-is-the-missing-piece",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Addresses operational scale limits when managing state files and workflow dependencies manually. Argues for unified infrastructure orchestration planes that handle secrets distribution and pipeline synchronization systematically."
+    },
+    {
+      "title": "youtube: Mitchell Hashimoto: The Inside Story of HashiCorp's IaC Journey | The IaC Podcast",
+      "url": "https://www.youtube.com/watch?v=--RRpw_6onA",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth video interview exploring the early development, design constraints, and technological milestones of HashiCorp's suite. Offers high-level insights into state management and the evolution of cloud orchestration."
+    },
+    {
+      "title": "Announcing General Availability of Terraform Azure Verified Modules for Platform Landing Zone (ALZ)",
+      "url": "https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-general-availability-of-terraform-azure-verified-modules-for-platform/4366027",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the general availability of Terraform-based Azure Verified Modules (AVM) for constructing platform landing zones. These modules offer verified, highly robust IaC templates that align with Microsoft's official structural guidelines. This release significantly reduces the development overhead required to build enterprise platform hubs."
+    },
+    {
+      "title": "Announcing Public Preview of Terraform Export from the Azure Portal",
+      "url": "https://techcommunity.microsoft.com/blog/AzureToolsBlog/announcing-public-preview-of-terraform-export-from-the-azure-portal/4409889",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official announcement detailing native preview features to export existing Azure assets into declarative Terraform code blocks directly inside the portal interface. Eliminates reliance on custom parsing tools."
+    },
+    {
+      "title": "Deploying Virtual Networks Across Tenants Using Azure Virtual Network Manager",
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/deploying-virtual-networks-across-tenants-using-azure-virtual-network-manager-ip/4410161",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An official exploration of Azure Virtual Network Manager (AVNM) capabilities for coordinating network topologies across distinct enterprise Entra ID tenants. Architects learn how to leverage AVNM to scale governance, enforce global security rules, and simplify cross-tenant hub-and-spoke peerings programmatically."
+    },
+    {
+      "title": "Enhancing Infrastructure as Code Generation with GitHub Copilot for Azure",
+      "url": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/enhancing-infrastructure-as-code-generation-with-github-copilot-for-azure/4388514",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical optimization guide exploring the use of GitHub Copilot for drafting Bicep, ARM, and Terraform configurations. Shows how to engineer precise prompt schemas to maintain syntax standards."
+    },
+    {
+      "title": "Ephemeral Values in Terraform",
+      "url": "https://nedinthecloud.com/2025/07/01/ephemeral-values-in-terraform",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains the design and execution mechanics of Ephemeral Values introduced in modern Terraform releases. Discusses preventing credential leakages by keeping sensitive short-lived resources completely out of persistent state logs."
+    },
+    {
+      "title": "Subscription Vending Implementation Guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/landing-zones/subscription-vending",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Automated governance framework detailing Azure Subscription Vending models. Outlines how to programmatically create subscription structures incorporating secure routing, virtual network configurations, policies, and role-based access management."
+    },
+    {
+      "title": "Terraform Azure Resource IPAM Module",
+      "url": "https://registry.terraform.io/modules/hlokensgard/res-ipam/azure/latest",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Specialized Terraform registry module designed to automate IP Address Management (IPAM) inside multi-VNet architectures. Standardizes subnetworking allocations dynamically to prevent prefix overlapping."
+    },
+    {
+      "title": "Transitioning an Existing Azure Environment to the Azure Landing Zone Reference Architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/enterprise-scale/transition",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Architectural migration playbook addressing transitioning legacy cloud setups to formal Microsoft Azure Landing Zones. Covers organizational tier hierarchies, network architectures, and systemic governance patterns."
+    },
+    {
+      "title": "AWS Organizations: The Key to Managing Your Cloud Infrastructure Effectively",
+      "url": "https://awsfundamentals.com/blog/aws-organizations-the-key-to-managing-your-cloud-infrastructure-effectively",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores core configuration benefits of AWS Organizations for multi-account governance. Highlights service control policies (SCPs), unified billing, and secure programmatic account instantiation using IaC."
+    },
+    {
+      "title": "CloudCanvas - Diagramming for Cloud Infrastructure",
+      "url": "https://cloudcanvas.co",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "CloudCanvas is an emerging interactive workspace tool tailored for designing cloud topologies and auto-generating infrastructure-as-code manifests. By linking architectural nodes directly to API-driven configurations, it helps bridge the gap between architectural diagramming and operational execution."
+    },
+    {
+      "title": "ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API",
+      "url": "https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure."
+    },
+    {
+      "title": "infoworld.com: 5 priorities that cut cloud costs and improve IT ops",
+      "url": "https://www.infoworld.com/article/2338245/5-priorities-that-cut-cloud-costs-and-improve-it-ops.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines five critical priorities for cutting cloud computing costs and enhancing operations. Covers automated resource destruction, VM rightsizing, and leveraging IaC templates to eliminate abandoned cloud environments."
+    },
+    {
+      "title": "Platform Engineering Guide - 5 Key Use Cases of Internal Developer Platforms",
+      "url": "https://www.techworld-with-nana.com/post/platform-engineering-guide",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes five primary use cases of Internal Developer Platforms (IDPs). Highlights automated environment provisioning, self-service continuous delivery pipelines, unified application configuration, access management, and infrastructure observability to optimize the developer experience."
+    },
+    {
+      "title": "Terraform 2.0 in Practice: Using AI to Generate Infrastructure as Code",
+      "url": "https://markaicode.com/terraform-ai-infrastructure-as-code",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "Examines workflow improvements, automated code validation, and prompt-to-infrastructure engineering using modern LLM integrations in Terraform development lifecycles."
+    },
+    {
+      "title": "awstrainingwithjagan.com: Comprehensive Comparison of Top Infrastructure as Code (IaC) Tools",
+      "url": "https://awstrainingwithjagan.com/infrastructure-as-code-tool-comparison",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Provides a comprehensive matrix of top IaC frameworks. Evaluates learning curves, multi-cloud capabilities, configuration language types (YAML, JSON, DSL, or general-purpose languages), and drift remediation mechanisms."
+    }
+  ]
+}

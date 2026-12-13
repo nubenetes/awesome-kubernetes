@@ -67,3 +67,38 @@ jobs:
 
           echo "Linting ${#CHANGED_MD[@]} changed Markdown file(s)..."
           markdownlint-cli2 "${CHANGED_MD[@]}"
+
+      - name: Probe Newly Added Official Documentation URLs for HTTP 404
+        run: |
+          if ! git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            echo "No parent commit found; skipping diff URL check."
+            exit 0
+          fi
+
+          # Inspect only newly added markdown lines (+) across changed docs for official vendor/repo links.
+          mapfile -t NEW_URLS < <(
+            git diff -U0 HEAD^1 HEAD -- 'docs/**/*.md' 'v2-docs/**/*.md' 'README.md' \
+              | grep -E '^\+[^+]' \
+              | grep -oE 'https://[A-Za-z0-9._~:/?#@!$&()*+,;=%-]+' \
+              | sed 's/[),.;:]*$//' \
+              | grep -E '^https://(learn\.microsoft\.com|kubernetes\.io|github\.com/nubenetes/|developer\.hashicorp\.com|azure\.github\.io|docs\.aws\.amazon\.com|cloud\.google\.com|opentelemetry\.io|istio\.io|cilium\.io|argo-cd\.readthedocs\.io|fluxcd\.io)/' \
+              | grep -vE '(example\.com|\$\{|\{slug\})' \
+              | sort -u \
+              | head -n 25
+          )
+
+          if [ "${#NEW_URLS[@]}" -eq 0 ]; then
+            echo "No new authoritative documentation URLs in PR diff."
+            exit 0
+          fi
+
+          FAIL=0
+          for u in "${NEW_URLS[@]}"; do
+            code=$(curl -sIL --max-time 8 -o /dev/null -w "%{http_code}" "$u" || echo "000")
+            echo "HTTP $code -> $u"
+            if [[ "$code" == "404" || "$code" == "410" ]]; then
+              echo "::error::Dead link ($code) introduced in PR diff: $u"
+              FAIL=1
+            fi
+          done
+          exit "$FAIL"

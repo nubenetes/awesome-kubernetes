@@ -1,0 +1,702 @@
+{
+  "okf_version": "0.3",
+  "slug": "visual-studio",
+  "title": "Visual Studio",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/visual-studio/",
+  "resource_count": 195,
+  "fresh_2025_2026_count": 61,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "Docker",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Duplicate entry of the official Microsoft Docker extension, which allows engineers to scaffold, test, and run containers directly in their development environment."
+    },
+    {
+      "title": "Dracula Official",
+      "url": "https://marketplace.visualstudio.com/items?itemName=dracula-theme.theme-dracula",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "One of the most popular and cross-platform dark color palettes in software development, providing clear syntax highlighting and contrast."
+    },
+    {
+      "title": "Draw.io Integration",
+      "url": "https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Embeds a Draw.io editor directly inside VS Code, allowing users to store diagrams as XML, SVG, or PNG inside project repositories. It supports a 'Diagrams as Code' methodology, aligning software design documents directly with git commit histories."
+    },
+    {
+      "title": "GitHub Copilot 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier AI pairing assistant, providing context-aware suggestions, testing scaffolds, and architectural refactoring directly within the IDE. In 2026, it is integrated into standard enterprise workflows, accelerating software delivery."
+    },
+    {
+      "title": "GitHub Pull Requests and Issues 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Enables developers to review pull requests, address comments, and track issues directly within the editor. This minimizes context-switching, streamlining code reviews and collaboration within distributed DevOps teams."
+    },
+    {
+      "title": "GitHub Theme 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official GitHub visual styling for VS Code, including both light and dark modes modeled directly after the GitHub interface."
+    },
+    {
+      "title": "Kubernetes (by Microsoft)",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The absolute standard extension for interacting with remote and local Kubernetes clusters, displaying live resources, forwarding ports, and streaming microservice logs."
+    },
+    {
+      "title": "marketplace.visualstudio.com: GitHub Repositories 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Allows developers to browse, search, and edit GitHub repositories directly inside VS Code without local cloning. Crucial for navigating monorepos, performing rapid hotfixes, and reviewing multi-repository structures."
+    },
+    {
+      "title": "marketplace.visualstudio.com: Ruff extension for Visual Studio Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Integrates the ultra-fast Rust-based Ruff linter and formatter directly into VS Code. In 2026, it is the standard for microservice backends, replacing flake8 and black with massive speed enhancements."
+    },
+    {
+      "title": "prisma.io: Improving the Prisma Visual Studio Code Extension with WebAssembly' 🌟",
+      "url": "https://www.prisma.io/blog/vscode-extension-prisma-rust-webassembly",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A deep dive explaining the compilation of Prisma's core engine to WebAssembly to optimize VS Code schema analysis and validation. It demonstrates how WASM can be used to improve tool startup performance and runtime efficiency."
+    },
+    {
+      "title": "Remote Repositories 🌟",
+      "url": "https://code.visualstudio.com/blogs/2021/06/10/remote-repositories",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official VS Code documentation introducing virtual file systems and remote repository integrations. It explains how developers can navigate, edit, and search remote codebases instantly without clone overhead."
+    },
+    {
+      "title": "Working with Kubernetes in VS Code",
+      "url": "https://code.visualstudio.com/docs/azure/kubernetes",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The definitive architectural guide by Microsoft detailing Kubernetes cluster integration inside the IDE. It covers manifest management, log streaming, and remote debugging techniques essential for orchestrating distributed microservices."
+    },
+    {
+      "title": "Awesome Visual Studio Code",
+      "url": "https://github.com/viatsko/awesome-vscode",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 29187,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive directory of extensions, themes, and configuration recipes designed to turn VS Code into a productivity powerhouse. Highly relevant for cloud-native developers seeking extensions for Kubernetes, Terraform, Docker, and remote workspace development. Serves as a daily driver resource for developer enablement teams."
+    },
+    {
+      "title": "GitLens interactive rebase",
+      "url": "https://github.com/gitkraken/vscode-gitlens",
+      "year": "2016",
+      "stars": 5,
+      "gh_stars": 9960,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Detailed documentation on GitLens' visual interactive rebase tool, which translates raw CLI rebase structures into a drag-and-drop workspace UI within VS Code, significantly reducing risks when rewriting commit histories."
+    },
+    {
+      "title": "metalbear-co/mirrord",
+      "url": "https://github.com/metalbear-co/mirrord",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5401,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise-grade tool that plugs local processes directly into remote Kubernetes namespaces. It avoids image building or cluster redeployments by mirroring incoming network traffic, DNS resolutions, and environment variables dynamically to the local environment. Highly effective for rapid microservices testing."
+    },
+    {
+      "title": "github.com/golang/vscode-go 🌟",
+      "url": "https://github.com/golang/vscode-go/blob/master/README.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4268,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Visual Studio Code Go extension, providing rich language support via the Go Language Server (gopls). Integrates Delve for robust debugging, automated importing, structural profiling, and diagnostic testing."
+    },
+    {
+      "title": "Python Visual Studio Code",
+      "url": "https://github.com/microsoft/vscode-python",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 4648,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official VS Code Python extension repository. Serves as a primary integration layer for code-formatting, Jupyter Notebook systems, pytest architectures, and type checker implementations."
+    },
+    {
+      "title": "Azure/vscode-kubernetes-tools 🌟",
+      "url": "https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools",
+      "year": "2017",
+      "stars": 5,
+      "gh_stars": 773,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Developed by Microsoft/Azure, this foundational extension integrates cluster management, manifest linting, Helm support, and debug workflows directly into the editor for effortless Kubernetes operations."
+    },
+    {
+      "title": "Bridge to Kubernetes 🌟",
+      "url": "https://github.com/microsoft/mindaro",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 304,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Formerly a popular Microsoft tool for redirection of Kubernetes cluster traffic to local workstations. Live Grounding indicates this project has been retired and archived by Microsoft. Teams seeking similar workflows should look to solutions like mirrord or Telepresence."
+    },
+    {
+      "title": "Azure DevOps 🌟",
+      "url": "https://marketplace.visualstudio.com/azuredevops",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Extends the VS Code platform with deep Azure DevOps integration, providing real-time pipeline status checks, work item tracking, and Git repository links."
+    },
+    {
+      "title": "Azure Resource Manager (ARM) Tools 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides language server support, validation, and autocomplete for Azure Resource Manager (ARM) JSON templates. Although Microsoft Bicep and Terraform are often preferred for new projects, ARM tools remain critical for maintaining enterprise deployment patterns."
+    },
+    {
+      "title": "dev.to: Thunder Client - Http Client Extension for VS Code",
+      "url": "https://dev.to/ranga_vadhineni/thunder-client-http-client-extension-for-vs-code-30i9",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores Thunder Client, a lightweight, rapid rest API client integrated natively into VS Code. Offers a fast local alternative to bulky testing platforms like Postman."
+    },
+    {
+      "title": "developers.redhat.com: Devfiles and Kubernetes cluster support in OpenShift' Connector 0.2.0 extension for VS Code 🌟",
+      "url": "https://developers.redhat.com/blog/2020/11/16/devfiles-and-kubernetes-cluster-support-in-openshift-connector-0-2-0-extension-for-vs-code",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A detailed Red Hat technical blog showcasing the integration of Devfiles and Kubernetes cluster targeting within OpenShift Connector. It highlights how developers can maintain container-native configurations directly from their IDE."
+    },
+    {
+      "title": "DotENV",
+      "url": "https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides syntax highlighting, syntax validation, and basic formatting for `.env` files. This lightweight extension prevents parsing and configuration errors before environment variables are deployed. Although basic, it remains highly useful for local environment orchestration and credential preparation."
+    },
+    {
+      "title": "Dracula Pro Theme 🌟",
+      "url": "https://draculatheme.com/pro",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Premium implementation of the Dracula design system, featuring custom variants, optimized fonts, and cohesive configurations for high-efficiency programming environments."
+    },
+    {
+      "title": "freecodecamp.org: VS Code Extensions That'll Boost Your Development Productivity' 🌟",
+      "url": "https://www.freecodecamp.org/news/vs-code-extensions-to-boost-your-development-productivity",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A compiled developer resource listing standard VS Code extensions that optimize local productivity and minimize development friction. The guide serves as a solid starting point for configure environments suitable for modern software engineering."
+    },
+    {
+      "title": "IAM Legend",
+      "url": "https://marketplace.visualstudio.com/items?itemName=SebastianBille.iam-legend",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides autocomplete and inline documentation for AWS IAM policy documents inside VS Code. It helps platform and security engineers configure precise, least-privilege cloud permissions, reducing misconfiguration risks."
+    },
+    {
+      "title": "Jest",
+      "url": "https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integrates Jest unit testing workflows directly into the editor. It offers real-time inline test failures, active watch mode triggers, and visual coverage reports. This setup simplifies local feedback loops for enterprise microservices developed in TypeScript or JavaScript."
+    },
+    {
+      "title": "Jira and Bitbucket (Official)",
+      "url": "https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integrates Atlassian Jira issue boards and Bitbucket pipelines directly into the developer's workspace to reduce tab-switching during agile workflows."
+    },
+    {
+      "title": "Kubernetes Kind (by Microsoft)",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integrates KinD (Kubernetes in Docker) cluster management directly within VS Code, easing local microservice prototyping and controller debugging workflows."
+    },
+    {
+      "title": "Live Server:",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Launches a local development server with live reload capability for static and dynamic frontend web pages. Ideal for rapid prototyping and mock integrations. However, in enterprise microservices, developers typically rely on reverse proxies or HMR-integrated bundlers for local testing."
+    },
+    {
+      "title": "Local History",
+      "url": "https://marketplace.visualstudio.com/items?itemName=xyz.local-history",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Maintains an independent local timeline of file changes, acting as a fallback when code modifications have not yet been committed to Git. This local safety net helps prevent accidental data loss during local refactoring."
+    },
+    {
+      "title": "marketplace.visualstudio.com: autoDocstring - Python Docstring Generator",
+      "url": "https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Generates structured docstrings for Python methods and classes dynamically based on various standard formats. Simplifies documenting APIs and data models within Python microservices."
+    },
+    {
+      "title": "marketplace.visualstudio.com: Azure App Service for Visual Studio Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Simplifies deployment, configuration, and monitoring of applications hosted on Azure App Service. Useful for deploying monolithic apps and APIs, though complex architectures have shifted toward Kubernetes and Serverless."
+    },
+    {
+      "title": "marketplace.visualstudio.com: GitOps Tools for Flux 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=Weaveworks.vscode-gitops-tools",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Simplifies managing and visualizing GitOps resources powered by Flux directly inside the editor. Despite Weaveworks restructuring, the Flux ecosystem remains a dominant engine for production-grade Kubernetes deployments."
+    },
+    {
+      "title": "marketplace.visualstudio.com: Kubernetes Reference Highlighter 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=dag-andersen.kubernetes-reference-highlighter",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highlights cross-references inside Kubernetes manifest files, such as linking ConfigMaps and Secrets to Deployment specifications. Reduces misconfigurations and deployments crashes in complex environments."
+    },
+    {
+      "title": "marketplace.visualstudio.com: Kubernetes YAML Formatter 🌟",
+      "url": "https://marketplace.visualstudio.com/items?itemName=kennylong.kubernetes-yaml-formatter",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Formats Kubernetes YAML manifests specifically, enforcing standardization across deployments. Crucial for platform engineers managing large declarative infrastructures in multi-tenant environments."
+    },
+    {
+      "title": "Material Icon Theme",
+      "url": "https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Enhances the IDE visual interface with recognizable file icons corresponding to languages, configurations, and cloud-native templates."
+    },
+    {
+      "title": "MongoDB for VS Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores, queries, and modifies MongoDB data collections natively without leaving the editor. Essential tool for developers writing and verifying backend microservices backed by document stores."
+    },
+    {
+      "title": "Monokai Pro Theme",
+      "url": "https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A highly structured color palette designed to reduce eye strain and optimize visual parsing of nested structures and syntaxes."
+    },
+    {
+      "title": "Path Intellisense",
+      "url": "https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides dynamic path autocompletion during import statements and file references. This capability reduces import failures across large directories. Although modern language servers have improved built-in path resolution, this extension remains popular for deep directory layouts."
+    },
+    {
+      "title": "snyk.io: Securing your open source dependencies with the Snyk Visual Studio' Code extension",
+      "url": "https://snyk.io/blog/securing-open-source-dependencies-snyk-visual-studio-code-extension",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical article demonstrating how to find and remediate open-source vulnerability risks directly from the editor using Snyk. This guide helps engineers implement continuous dependency scanning early in the development lifecycle."
+    },
+    {
+      "title": "Getting Started with Data Wrangler in VS Code",
+      "url": "https://code.visualstudio.com/docs/datascience/data-wrangler",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments."
+    },
+    {
+      "title": "1984 Theme",
+      "url": "https://marketplace.visualstudio.com/items?itemName=juanmnl.vscode-theme-1984",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "A retro-neon vaporwave theme that provides a distinct high-contrast palette for custom development aesthetics."
+    },
+    {
+      "title": "blog.logrocket.com: Top 10 VS Code extensions for 2021",
+      "url": "https://blog.logrocket.com/top-10-vs-code-extensions-2021",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Retrospective review of key VS Code extensions from 2021. Offers context on how tooling has transitioned from simple local execution helpers to advanced cloud-integrated platforms."
+    },
+    {
+      "title": "c-sharpcorner.com: The Best VS Code Extensions To Supercharge Git",
+      "url": "https://www.c-sharpcorner.com/article/the-best-vs-code-extensions-to-supercharge-git",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Evaluates major Git extensions that optimize repository navigation, branch visualisations, and commit tracking within large enterprise repositories."
+    },
+    {
+      "title": "Codey Midnight Theme",
+      "url": "https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "A dark Salesforce-developed theme intended to optimize developer focus and provide accessible contrast levels during deep development sessions."
+    },
+    {
+      "title": "dev.to/gitlive: GitLive now works with any Git repository in VS Code!",
+      "url": "https://dev.to/gitlive/gitlive-now-works-with-any-git-repository-in-vs-code-304o",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An explanatory article detailing GitLive's capability to integrate with arbitrary self-hosted or cloud-based Git providers. It highlights practical ways to maintain collaborative development loops across complex deployment layouts."
+    },
+    {
+      "title": "dev.to: Top 5 Best Git Extensions For VS Code (You must have)",
+      "url": "https://dev.to/thenomadevel/top-5-best-git-extensions-for-vs-code-you-must-have-40b6",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Evaluates the top 5 essential Git extensions for VS Code, helping developers transition from command line to rich visual git workflows."
+    },
+    {
+      "title": "dev.to: VS Code extensions to increase your Productivity",
+      "url": "https://dev.to/harishash/vs-code-extensions-to-increase-your-productivity-eeb",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Community-curated resource listing standard extensions designed to minimize cognitive overhead and speed up microservice coding loops."
+    }
+  ]
+}

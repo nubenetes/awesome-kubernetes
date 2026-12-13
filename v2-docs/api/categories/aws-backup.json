@@ -1,0 +1,245 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws-backup",
+  "title": "AWS Backup",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws-backup/",
+  "resource_count": 17,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[HYPERVISOR]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "AWS Backup Service",
+      "url": "https://aws.amazon.com/backup",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The main technical portal for AWS Backup, a fully managed backup hub that centralizes and automates data protection across various AWS services. Live Grounding affirms AWS Backup as the primary enterprise solution for compliance auditing, cross-account security, and centralized backup policies."
+    },
+    {
+      "title": "Chaos Monkey",
+      "url": "https://github.com/Netflix/SimianArmy/wiki/Chaos-Monkey",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7984,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Netflix's classic Chaos Monkey implementation, designed to randomly disable instances in production to prove resiliency. Live Grounding identifies Chaos Monkey as the conceptual grandfather of contemporary Chaos Engineering, asserting that regular, controlled failure injection is a critical architectural requirement for distributed systems."
+    },
+    {
+      "title": "Automate and centrally manage data protection for Amazon S3 with AWS Backup",
+      "url": "https://aws.amazon.com/blogs/storage/automate-and-centrally-manage-data-protection-for-amazon-s3-with-aws-backup",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details on leveraging AWS Backup to configure and schedule continuous backups and point-in-time restores directly for Amazon S3 buckets. Live Grounding identifies this integration as a critical requirement for securing high-scale object store applications against ransomware or logical deletion bugs."
+    },
+    {
+      "title": "AWS Backup Adds Support for Amazon S3",
+      "url": "https://aws.amazon.com/blogs/aws/preview-aws-backup-adds-support-for-amazon-s3",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces preview support for centralizing data protection across S3 buckets using AWS Backup policies. It allows security and operations teams to automate backups, lifecycles, and restores of S3 objects alongside other AWS resources. This replaces customized AWS Lambda or S3 replication-based snapshot workarounds with a managed compliance framework."
+    },
+    {
+      "title": "Creating Disaster Recovery Mechanisms Using Amazon Route 53 🌟",
+      "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/creating-disaster-recovery-mechanisms-using-amazon-route-53",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An official AWS networking guide outlining DNS-level disaster recovery configurations using Amazon Route 53 health checks and active-passive routing policies. Live Grounding shows Route 53 failover remains a foundational architectural component for maintaining global availability during severe regional cluster outages."
+    },
+    {
+      "title": "Migrate Resources Between AWS Accounts",
+      "url": "https://aws.amazon.com/blogs/architecture/migrate-resources-between-aws-accounts",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An architectural guide analyzing methodologies for transferring AWS resources and database volumes across separate AWS accounts during spin-offs or restructuring. Live Grounding confirms that secure inter-account migration relies on complex IAM resource policies, KMS key sharing, and automated cross-account pipeline tooling."
+    },
+    {
+      "title": "Multi-Region Migration using AWS Application Migration Service",
+      "url": "https://aws.amazon.com/blogs/architecture/multi-region-migration-using-aws-application-migration-service",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "This architectural guide details scale-out multi-region migrations utilizing the AWS Application Migration Service (MGN). Live Grounding confirms MGN as the de facto tool for enterprise host-level migrations, replacing CloudEndure to provide low-downtime, continuous block-level physical disk replication."
+    },
+    {
+      "title": "Disaster Recovery with AWS Managed Services, Part I: Single Region",
+      "url": "https://aws.amazon.com/blogs/architecture/disaster-recovery-with-aws-managed-services-part-i-single-region",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "The first installment of an AWS technical series discussing single-region disaster recovery designs using server backups and managed services. Live Grounding points to this as a standard primer for establishing concrete RPO and RTO profiles before attempting multi-region failover configurations."
+    },
+    {
+      "title": "AWS Backup supports cross-Region backups in four new Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2023/05/aws-backup-cross-region-backups-four-regions",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AWS announcement highlighting the addition of cross-region backup capabilities in four additional regions. Live Grounding emphasizes that cross-region vault copying is crucial for meeting geographic compliance and defending enterprise databases against whole-region infrastructure outages."
+    },
+    {
+      "title": "Quick Restoration through Replacing the Root Volumes of Amazon EC2 instances",
+      "url": "https://aws.amazon.com/blogs/compute/quick-restoration-through-replacing-the-root-volumes-of-amazon-ec2",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This AWS blog post introduces root volume replacement features for running EC2 instances, eliminating reboot downtime during failure remediation. Live Grounding shows this capability is vital for debugging critical virtual machines, allowing live hot-swapping from a golden image or secure snapshot."
+    },
+    {
+      "title": "youtube: Migrating On Premise VM to AWS | VM Import/Export | Create EC2 instance based on on-premises server",
+      "url": "https://www.youtube.com/watch?v=buzusNljpy4&feature=youtu.be",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[HYPERVISOR]",
+        "[LEGACY]"
+      ],
+      "summary": "A video demonstrating VM Import/Export steps to convert on-premises hypervisor disk images directly into active AWS EC2 instances. Live Grounding points out that while modern migration favors automated agents like AWS MGN, raw VM imports are still critical for offline image importing, licensing checks, and legacy OS setups."
+    },
+    {
+      "title": "Backup and archive to AWS Storage Gateway VTL with Veeam Backup & Replication v9",
+      "url": "https://aws.amazon.com/es/about-aws/whats-new/2016/08/backup-and-archive-to-aws-storage-gateway-vtl-with-veeam-backup-and-replication-v9",
+      "year": "2016",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "An AWS announcement detailing integration between Veeam Backup & Replication and the virtual tape library (VTL) functionality of AWS Storage Gateway. Live Grounding highlights how this hybrid solution continues to serve traditional enterprises transitioning to the cloud while maintaining legacy archiving requirements."
+    },
+    {
+      "title": "Design for failure lessons learnt from the Sydney AWS outage",
+      "url": "https://www.hava.io/blog/design-for-failure-lessons-learnt-from-the-sydney-aws-outage",
+      "year": "2016",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural retrospective analyzing service failures during a historic AWS Sydney region outage. Live Grounding highlights how this post underscores the vital design-for-failure paradigm, proving that high availability requires cross-region failovers, active-active topologies, and robust client retry configurations."
+    },
+    {
+      "title": "New AWS Competency – AWS Migration",
+      "url": "https://aws.amazon.com/blogs/aws/new-aws-competency-aws-migration",
+      "year": "2016",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "The announcement introducing the AWS Migration Competency, establishing a formalized framework to validate partner organizations' migration expertise. Live Grounding shows this standard continues to qualify system integrators executing mass migrations from legacy datacenters to cloud-native platforms."
+    },
+    {
+      "title": "dev.to: Best way to Automate AWS EBS Snapshots (without scripts)",
+      "url": "https://dev.to/aws-builders/how-to-automate-aws-ebs-snapshots-54og",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how to configure Amazon Data Lifecycle Manager (DLM) to schedule and automate AWS EBS snapshot generation without script maintenance. Live Grounding indicates DLM as a standard cloud operations practice, eliminating cron-based scripts and reducing compliance failure risk."
+    },
+    {
+      "title": "How to Restore Your Instance Data from a Backup using Snapshots on AWS EC2/EBS",
+      "url": "https://www.cloudinsidr.com/content/how-to-restore-your-instance-data-from-a-backup-using-snapshots-on-aws-ec2ebs",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A tactical guide demonstrating how to execute data restoration and replacement tasks on AWS EC2 instances from existing EBS volume snapshots. Live Grounding indicates that while manual recovery commands remain core knowledge, enterprise architectures automate these tasks via Infrastructure-as-Code and policy engines."
+    },
+    {
+      "title": "Quantum Taps AWS for Cloud-Powered Disaster Recovery",
+      "url": "https://www.infostor.com/backup-and_recovery/quantum-taps-aws-for-cloud-powered-disaster-recovery.html",
+      "year": "2013",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An archival news piece on how Quantum leveraged AWS to enable hybrid cloud disaster recovery and tape archive features. Live Grounding views this as a foundational hybrid-cloud implementation that helped formulate modern storage tiering and backup lifecycle workflows."
+    }
+  ]
+}

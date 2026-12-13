@@ -1,0 +1,703 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-monitoring",
+  "title": "Kubernetes Monitoring",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-monitoring/",
+  "resource_count": 78,
+  "fresh_2025_2026_count": 14,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[EBPF]",
+    "[GPU]",
+    "[METRICS]"
+  ],
+  "resources": [
+    {
+      "title": "grafana.com: How to manage high cardinality metrics in Prometheus and Kubernetes",
+      "url": "https://grafana.com/blog/how-to-manage-high-cardinality-metrics-in-prometheus-and-kubernetes",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Crucial blueprint for managing high cardinality metrics within Prometheus. Outlines techniques like metric dropping, relabeling rules, and dashboard optimization to mitigate memory pressure and reduce monitoring costs in dynamic container environments."
+    },
+    {
+      "title": "grafana.com: How to monitor Kubernetes clusters with the Prometheus Operator",
+      "url": "https://grafana.com/blog/how-to-monitor-kubernetes-clusters-with-the-prometheus-operator",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Comprehensive configuration guide for deploying and managing the Prometheus Operator on Kubernetes. Demonstrates configuring ServiceMonitor and PodMonitor custom resources to automate collection of dynamic microservice targets."
+    },
+    {
+      "title": "aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes",
+      "url": "https://aws.plainenglish.io/mastering-monitoring-the-complete-guide-to-using-prometheus-and-grafana-with-kubernetes-e53d8306123d?gi=779256015eab",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes covering Introduction in Kubernetes Monitoring (aws.plainenglish.io)."
+    },
+    {
+      "title": "blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig",
+      "url": "https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig covering Introduction in Kubernetes Monitoring (blog.devops.dev)."
+    },
+    {
+      "title": "kubeshark.co",
+      "url": "https://erp.immo-pop.com",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for kubeshark.co covering kubeshark in Kubernetes Monitoring (erp.immo-pop.com)."
+    },
+    {
+      "title": "signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟",
+      "url": "https://signoz.io/blog/opentelemetry-kubernetes",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟 covering Introduction in Kubernetes Monitoring (signoz.io)."
+    },
+    {
+      "title": "kube-prometheus",
+      "url": "https://github.com/prometheus-operator/kube-prometheus",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7755,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The reference monitoring deployment for Kubernetes. Orchestrates the Prometheus Operator, Grafana, Alertmanager, and a collection of native exporters designed to monitor master control plane components."
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems",
+      "year": "2016",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational text establishing distributed systems monitoring fundamentals. Introduces the 'four golden signals' (latency, traffic, errors, and saturation) and addresses the core engineering trade-offs between white-box and black-box monitoring. Curator Insight: Seminal SRE literature defining core telemetry metrics. Live Grounding: Remains the architectural blueprint for modern production-grade telemetry frameworks globally."
+    },
+    {
+      "title": "kubeshark/kubeshark",
+      "url": "https://github.com/kubeshark/kubeshark",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 12131,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EBPF]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source, eBPF-driven network monitoring and L7 protocol debugging engine offering Wireshark-like inspection for Kubernetes. Captures, decodes, and records TCP/UDP traffic at the kernel level across dynamic microservices."
+    },
+    {
+      "title": "Building a Custom Metrics Exporter for Kubernetes",
+      "url": "https://kubernetes.io/blog/2026/07/14/custom-metrics-exporter-kubernetes",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AUTOSCALING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[METRICS]",
+        "[SRE]"
+      ],
+      "summary": "A comprehensive guide on designing and deploying a custom metrics exporter for Kubernetes. By bridging the gap between application-specific signals (e.g., queue length) and the Horizontal Pod Autoscaler (HPA), it enables business-aware elasticity. Highly recommended for SREs designing dynamic scaling topologies."
+    },
+    {
+      "title": "Kubernetes v1.37: Metrics API graduates to stable",
+      "url": "https://kubernetes.io/blog/2026/08/27/kubernetes-v1-37-metrics-api-ga",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[API]",
+        "[AUTOSCALING]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[METRICS]"
+      ],
+      "summary": "Details the graduation of the `metrics.k8s.io` API to stable (v1) in Kubernetes v1.37. This solidifies the foundational API for HPA and resource consumption tracking, ensuring enterprise-grade backward compatibility. A critical milestone for operators relying on standardized telemetry for automated scaling logic."
+    },
+    {
+      "title": "Kubernetes v1.37: Native Histograms Graduates to Beta",
+      "url": "https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[KUBERNETES]",
+        "[MCP]",
+        "[METRICS]",
+        "[MONITORING]",
+        "[OBSERVABILITY]",
+        "[PERFORMANCE]",
+        "[SRE]"
+      ],
+      "summary": "The graduation of Native Histograms (KEP-5808) to Beta in Kubernetes v1.37 marks a structural shift in cloud-native observability, natively addressing the cardinality crisis of classic Prometheus metrics. While initial curator insights highlight the default enablement of this feature, live MCP grounding confirms it introduces dynamic exponential bucketing that drives a ~10x reduction in time-series storage footprint. Architecturally, this dual-exposition mechanism allows 2026 platform teams to dramatically increase the resolution of critical control plane latencies—essential for high-frequency AI and GPU scheduler profiling—without breaking backward compatibility with existing PromQL alerts."
+    },
+    {
+      "title": "kube-state-metrics 🌟",
+      "url": "https://github.com/kubernetes/kube-state-metrics",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 6236,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A vital system service that translates raw Kubernetes API server state data (e.g., deployments, pod counts, resource limits, cronjobs) into high-fidelity Prometheus metrics. Unlike cAdvisor, which captures resource usage, kube-state-metrics models cluster resource orchestration configurations."
+    },
+    {
+      "title": "grafana.com: A beginner's guide to Kubernetes application monitoring",
+      "url": "https://grafana.com/blog/a-beginners-guide-to-kubernetes-application-monitoring",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highly accessible guide to setting up application-level observability within Kubernetes. Covers instrumenting code with client libraries, configuring target discovery, and mapping RED (Rate, Errors, Duration) metrics."
+    },
+    {
+      "title": "grafana.com: How to optimize resource utilization with Kubernetes Monitoring for Grafana Cloud 🌟",
+      "url": "https://grafana.com/blog/how-to-optimize-resource-utilization-with-kubernetes-monitoring-for-grafana-cloud",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores automated resource optimization strategies through Grafana Cloud monitoring. Uses cluster CPU and Memory utilization analytics to identify over-provisioned namespaces, enabling significant cost reduction in microservice architectures."
+    },
+    {
+      "title": "grafana.com: Introducing Kubernetes Monitoring in Grafana Cloud",
+      "url": "https://grafana.com/blog/introducing-kubernetes-monitoring-in-grafana-cloud",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces Grafana Cloud's integrated Kubernetes monitoring platform. Showcases automated cluster discovery, pre-configured dashboards, and seamless Prometheus/Grafana integration for instant visibility into infrastructure and workload health."
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Kubernetes Blog guide demonstrating how Linux Pressure Stall Information (PSI) metrics expose hidden CPU contention and CFS throttling in latency-sensitive workloads."
+    },
+    {
+      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+      "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EBPF]",
+        "[EMERGING]"
+      ],
+      "summary": "STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT."
+    },
+    {
+      "title": "NVIDIA DCGM Exporter 4.10.0",
+      "url": "https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands."
+    },
+    {
+      "title": "OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo",
+      "url": "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural deep dive on how OpenChoreo's hexagonal Observer plane uses OpenTelemetry Collector for distributed tracing and persistent, enriched Kubernetes events."
+    },
+    {
+      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
+      "url": "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Integrates NVIDIA AI Cluster Runtime (AICR) with Google's open-source k8s-aibom to generate CycloneDX 1.6 runtime AI inventories for GPU-accelerated Kubernetes clusters."
+    },
+    {
+      "title": "github.com/microsoft/retina",
+      "url": "https://github.com/microsoft/retina",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 3185,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EBPF]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Microsoft's eBPF-powered cloud-native network observability platform. Delivers deep distributed packet captures, connection tracking, and granular network telemetry for debugging multi-cluster Kubernetes deployments."
+    },
+    {
+      "title": "kube-logging/logging-operator",
+      "url": "https://github.com/kube-logging/logging-operator",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 1716,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An enterprise-grade Kubernetes operator engineered to automate the lifecycle of Fluentd and Fluent Bit collectors. Simplifies logging pipelines through declarative CRDs, featuring dynamic multi-tenant log isolation, secure buffer management, and reliable downstream routing rules."
+    },
+    {
+      "title": "awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm",
+      "url": "https://awstip.com/monitoring-your-eks-cluster-with-the-power-of-prometheus-and-grafana-through-helm-%EF%B8%8F-1e8dc1ad5620?gi=d247862505d1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm covering Introduction in Kubernetes Monitoring (awstip.com)."
+    },
+    {
+      "title": "blog.amhaish.com: Observing the K8 cluster using ELK stack",
+      "url": "https://blog.amhaish.com/observing-the-k8-cluster-using-elk-stack-7d4264fdb0e3?gi=0fd1b11ef814",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.amhaish.com: Observing the K8 cluster using ELK stack covering Kubernetes Logging in Kubernetes Monitoring (blog.amhaish.com)."
+    },
+    {
+      "title": "blog.devops.dev: Importance of Logging In Kubernetes, Intro to Grafana Loki & deploying with helm-charts",
+      "url": "https://blog.devops.dev/importance-of-logging-in-kubernetes-and-intro-to-grafana-loki-f8dc6f736e6?gi=0cf53d6aa231",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Importance of Logging In Kubernetes, Intro to Grafana Loki & deploying with helm-charts covering Kubernetes Logging in Kubernetes Monitoring (blog.devops.dev)."
+    },
+    {
+      "title": "faun.pub: Becoming DevOps — Observability",
+      "url": "https://faun.pub/becoming-devops-observability-152b292c05b9?gi=20fd2ff1af79",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Becoming DevOps — Observability covering Introduction in Kubernetes Monitoring (faun.pub)."
+    },
+    {
+      "title": "itnext.io: How to tackle Kubernetes observability challenges with Pixie",
+      "url": "https://itnext.io/how-to-tackle-kubernetes-observability-challenges-with-pixie-4c6414ca913?gi=4274967ca73d",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: How to tackle Kubernetes observability challenges with Pixie covering Introduction in Kubernetes Monitoring (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Logging in Production",
+      "url": "https://itnext.io/kubernetes-logging-in-production-545ea88d9a4a?gi=33ba823c959c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Logging in Production covering Kubernetes Logging in Kubernetes Monitoring (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes: monitoring with Prometheus — exporters, a Service Discovery, and its roles",
+      "url": "https://itnext.io/kubernetes-monitoring-with-prometheus-exporters-a-service-discovery-and-its-roles-ce63752e5a1?gi=878d85f8dc31",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes: monitoring with Prometheus — exporters, a Service Discovery, and its roles covering Introduction in Kubernetes Monitoring (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Monitoring Certificates Expiration in Kubernetes with X.509 Exporter",
+      "url": "https://itnext.io/monitoring-certificates-expiration-in-kubernetes-with-x-509-exporter-8030b69f611d?gi=8428eba9173b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Monitoring Certificates Expiration in Kubernetes with X.509 Exporter covering Monitoring Certificates Expiration in Kubernetes Monitoring (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Monitoring Kubernetes Jobs",
+      "url": "https://itnext.io/monitoring-kubernetes-jobs-8adc241a7b60?gi=681cdfef2d74",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Monitoring Kubernetes Jobs covering Introduction in Kubernetes Monitoring (itnext.io)."
+    },
+    {
+      "title": "Kubernetes Monitoring 101 — Core pipeline & Services Pipeline",
+      "url": "https://levelup.gitconnected.com/kubernetes-monitoring-101-core-pipeline-services-pipeline-a34cd4cc9627?gi=a38c0806f95f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Kubernetes Monitoring 101 — Core pipeline & Services Pipeline covering Introduction in Kubernetes Monitoring (levelup.gitconnected.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Installing & Exploring the Kube-Prometheus Project",
+      "url": "https://levelup.gitconnected.com/installing-exploring-the-kube-prometheus-project-eef375d49f6b?gi=45379be08ced",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Installing & Exploring the Kube-Prometheus Project covering Introduction in Kubernetes Monitoring (levelup.gitconnected.com)."
+    },
+    {
+      "title": "signoz.io: Kubernetes Audit Logs - Best Practices And Configuration",
+      "url": "https://signoz.io/blog/kubectl-logs-tail",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for signoz.io: Kubernetes Audit Logs - Best Practices And Configuration covering Kubernetes Logging in Kubernetes Monitoring (signoz.io)."
+    },
+    {
+      "title": "bul: Interactive TUI for Exploring Kubernetes Container Logs",
+      "url": "https://github.com/ynqa/bul",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 17,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An interactive Terminal User Interface (TUI) written in Go designed to query and stream local Kubernetes container logs. Live Grounding Note: Because development has remained inactive for years, it is considered legacy; modern engineers typically use tools like K9s or Stern in active production."
+    },
+    {
+      "title": "prometheus-community/kube-prometheus-stack 🌟🌟",
+      "url": "https://artifacthub.io/packages/helm/prometheus-community/kube-prometheus-stack",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The standard Helm chart package representing the Kubernetes Prometheus Operator stack. Streamlines deployment of custom resources like ServiceMonitors and PrometheusRules."
+    },
+    {
+      "title": "CPU Limits in Kubernetes: Deep Dive into Pod Throttling and Kernel Interactions",
+      "url": "https://www.linkedin.com/pulse/cpu-limits-kubernetes-why-your-pod-idle-still-deep-dive-lazarev-k3m7f",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exceptionally detailed deep dive into kernel interactions, Linux control groups (cgroups), and the Completely Fair Scheduler (CFS) quota mechanism inside Kubernetes. It demystifies why pods experience severe throttling even when aggregate CPU metrics appear healthy, analyzing the impact of short-duration burst workloads. It provides essential mathematical formulas and kernel parameters to fine-tune pod limits safely."
+    },
+    {
+      "title": "8 Best Kubernetes monitoring tools; Paid & open-source",
+      "url": "https://middleware.io/blog/kubernetes-monitoring/tools",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Compiles a curated comparison of eight high-performance paid and open-source monitoring platforms. Focuses on the trade-offs of using managed SaaS models versus self-hosted, cloud-native monitoring stacks with respect to total cost of ownership, alerting, and data retention."
+    },
+    {
+      "title": "dev.to/mikeyglitz: Proactive Kubernetes Monitoring with Alerting",
+      "url": "https://dev.to/mikeyglitz/proactive-kubernetes-monitoring-with-alerting-58en",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Offers actionable guidance on moving from reactive firefighting to proactive alerts in production. Instructs readers on designing Alertmanager routing keys, building non-flapping alert thresholds, and writing actionable runbooks attached to notifications."
+    },
+    {
+      "title": "devopscube.com: Kubernetes Logging Tutorial For Beginners 🌟",
+      "url": "https://devopscube.com/kubernetes-logging-tutorial",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An introductory blueprint covering fundamental logging behaviors in containerized orchestration environments. Demystifies container log storage paths, standard troubleshooting CLI workflows with `kubectl logs`, and simple forwarding architectures."
+    },
+    {
+      "title": "isovalent.com: What are the 4 Golden Signals for Monitoring Kubernetes?",
+      "url": "https://isovalent.com/blog/post/what-are-the-4-golden-signals-for-monitoring-kubernetes",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EBPF]"
+      ],
+      "summary": "Analyzes the implementation of Google's 'Four Golden Signals' within Kubernetes, highlighting how eBPF-powered tools like Cilium provide transparent application level metrics (latency, traffic, errors, saturation) without relying on traditional sidecar architectures."
+    },
+    {
+      "title": "loft.sh: Kubernetes Cost Monitoring with Prometheus & Grafana",
+      "url": "https://www.vcluster.com/blog/kubernetes-cost-monitoring-with-prometheus-and-grafana",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how to harness native Prometheus resource allocation metrics combined with community tools like Kubecost to model cluster spending. Provides strategies for isolating workloads, dividing costs by namespace or tenant, and building real-time cost transparency dashboards in multi-tenant environments."
+    },
+    {
+      "title": "opentelemetry.io: Creating a Kubernetes Cluster with Runtime Observability",
+      "url": "https://opentelemetry.io/blog/2023/k8s-runtime-observability",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed technical blueprint for configuring modern OpenTelemetry collectors and instrumentation operators directly within a cluster. Demonstrates standard practices for unifying tracing, logs, and metrics pipelines into a scalable, open-source standard observability ecosystem."
+    },
+    {
+      "title": "rcarrata.com: Network Observability Deep Dive in Kubernetes with NetObserv Operator",
+      "url": "https://rcarrata.github.io/observability/netobserv-1",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EBPF]"
+      ],
+      "summary": "Provides an architectural deep dive into NetObserv Operator, a network observability solution leveraging eBPF to capture flow telemetry directly inside the Linux kernel. Solves container network performance tracking, bandwidth hotspots, and multi-tenant isolation issues without sidecars."
+    },
+    {
+      "title": "Setup Prometheus Using Helm Chart on Kubernetes",
+      "url": "https://devopscube.com/setup-prometheus-helm-chart",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical guide on installing a production-ready Prometheus instance into Kubernetes using Helm. Explains configuring persistent storage claims, setting retention policies, and overriding default ingress objects."
+    },
+    {
+      "title": "sysdig.com: Seven Kubernetes monitoring best practices every monitoring solution should enable",
+      "url": "https://www.sysdig.com/blog/kubernetes-monitoring-best-practices",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines seven core principles for establishing a reliable Kubernetes monitoring framework, highlighting metric aggregation, container life-cycle awareness, and Prometheus auto-discovery. Curator Insight: Essential practices for K8s monitoring. Live Grounding: Practical guidelines for scaling Prometheus and agent-based scrapers without experiencing massive ingestion bottlenecks."
+    },
+    {
+      "title": "adamtheautomator.com: Utilizing Grafana & Prometheus Kubernetes Cluster Monitoring 🌟",
+      "url": "https://adamtheautomator.com/prometheus-kubernetes",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive technical walkthrough on manual and Helm-based deployments of Prometheus and Grafana. Details how to import community dashboards, configure custom scraping target paths, and orchestrate baseline alerts to streamline daily cluster operations."
+    },
+    {
+      "title": "anaisurl.com: Full Tutorial: Monitoring and Troubleshooting stack with Prometheus, Grafana, Loki and Komodor 🌟",
+      "url": "https://anaisurl.com/full-tutorial-monitoring",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Guides readers through deploying a cohesive, modern cloud-native observability stack. Integrates Prometheus metric collections with Grafana dashboarding, Loki-based log aggregation, and Komodor's specialized Kubernetes troubleshooting platform to build rapid root-cause workflows."
+    },
+    {
+      "title": "betterstack.com: 10 Best Kubernetes Monitoring Tools in 2022 🌟",
+      "url": "https://betterstack.com/community/comparisons/kubernetes-monitoring-tools",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative market review of ten leading commercial and open-source Kubernetes monitoring suites. Evaluates architecture models, scaling properties, out-of-the-box features, and implementation overheads across modern toolchains like Prometheus, Datadog, Dynatrace, and Better Stack."
+    }
+  ]
+}

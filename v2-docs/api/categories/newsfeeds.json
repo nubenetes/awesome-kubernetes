@@ -1,0 +1,435 @@
+{
+  "okf_version": "0.3",
+  "slug": "newsfeeds",
+  "title": "Newsfeeds",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/newsfeeds/",
+  "resource_count": 31,
+  "fresh_2025_2026_count": 4,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[AGENTIC-READINESS]",
+    "[AI-ASSISTANCE]",
+    "[AI-ECOSYSTEM]",
+    "[CYBERSECURITY]",
+    "[DEVELOPER-PRODUCTIVITY]"
+  ],
+  "resources": [
+    {
+      "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-ASSISTANCE]",
+        "[DEVELOPER-PRODUCTIVITY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[STATISTICS]",
+        "[STRATEGY]"
+      ],
+      "summary": "The 2026 GitHub Octoverse report delivers essential macro-level telemetry on the systemic integration of AI coding agents across global software engineering workflows. Curator Insight: While not a deployable Kubernetes asset, this data serves as a foundational strategic resource for platform architects evaluating the ROI and structural impact of agentic workflows on enterprise CI/CD pipelines. Live Grounding indicates a verifiable industry-wide shift where record-breaking commit volumes are directly correlated with native AI-assistance, fundamentally altering baseline expectations for developer velocity and infrastructure-as-code scale."
+    },
+    {
+      "title": "September 2026 AI Updates",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTIC-READINESS]",
+        "[AI-ECOSYSTEM]",
+        "[CYBERSECURITY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[PLATFORM-UPDATES]"
+      ],
+      "summary": "This platform update details the rollout of Google's Gemini 4 Argon model, introducing advanced reasoning capabilities and a 1-million-token context window tailored for complex cybersecurity defense. While operating as a proprietary managed service outside traditional Kubernetes bounds, it significantly accelerates agentic readiness by enabling massive-scale context processing for automated threat analysis. Furthermore, the introduction of specialized variants like Gemini 3.8 Flash Cyber solidifies the ecosystem's shift towards AI-driven security engineering, empowering architects to integrate high-density reasoning directly into their operational pipelines."
+    },
+    {
+      "title": "Developer policy update: Transparency, state policy, and what’s ahead",
+      "url": "https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source."
+    },
+    {
+      "title": "Your guide to GitHub Universe 2026 is here: The schedule just launched!",
+      "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "The official session catalog and schedule release for GitHub Universe 2026."
+    },
+    {
+      "title": "AWS Forums",
+      "url": "https://repost.aws",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A legacy discussion forum resource for AWS developers troubleshooting infrastructure configurations and billing queries. Note: The platform has largely migrated to AWS Re:Post for community support."
+    },
+    {
+      "title": "feedly.com",
+      "url": "https://feedly.com",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A widely-used content aggregator tool used by FinOps engineers to curate technology updates, track major cloud provider releases, and aggregate performance engineering best practices in a single feed."
+    },
+    {
+      "title": "Kube Events",
+      "url": "https://kube.events",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A community event calendar mapping meetups and conferences across the CNCF and Kubernetes ecosystem, focusing on platform engineering, container tuning, and cloud-native cost management sessions."
+    },
+    {
+      "title": "GitLab Collective",
+      "url": "https://stackoverflow.com/collectives/gitlab",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for GitLab Collective covering GitLab Collective in Git (stackoverflow.com)."
+    },
+    {
+      "title": "Go Collective",
+      "url": "https://stackoverflow.com/collectives/go",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "[GitLab Collective](https://stackoverflow.com/collectives/gitlab) [Google Cloud Collective](https://stackoverflow.com/collectives/google-cloud) etc **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟 - Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source."
+    },
+    {
+      "title": "reddit.com/r/ansible",
+      "url": "https://www.reddit.com/r/ansible",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/ansible covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/aws",
+      "url": "https://www.reddit.com/r/aws",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/aws covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/AZURE",
+      "url": "https://www.reddit.com/r/AZURE",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/AZURE covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/bashonubuntuonwindows",
+      "url": "https://www.reddit.com/r/bashonubuntuonwindows",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/bashonubuntuonwindows covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/cloudcomputing",
+      "url": "https://www.reddit.com/r/cloudcomputing",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/cloudcomputing covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/digital_ocean",
+      "url": "https://www.reddit.com/r/digital_ocean",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/digital_ocean covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/git",
+      "url": "https://www.reddit.com/r/git",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/git covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/googlecloud",
+      "url": "https://www.reddit.com/r/googlecloud",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/googlecloud covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/gradle",
+      "url": "https://www.reddit.com/r/gradle",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/gradle covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/haproxy",
+      "url": "https://www.reddit.com/r/haproxy",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/haproxy covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/java",
+      "url": "https://www.reddit.com/r/java",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/java covering Introduction in Java_Frameworks (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/jenkinsci",
+      "url": "https://www.reddit.com/r/jenkinsci",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for reddit.com/r/jenkinsci in the Jenkins ecosystem (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/jmeter",
+      "url": "https://www.reddit.com/r/jmeter",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/jmeter covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/kubernetes",
+      "url": "https://www.reddit.com/r/kubernetes",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/kubernetes covering Kubernetes Knowledge Hubs in Kubernetes (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/openshift",
+      "url": "https://www.reddit.com/r/openshift",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/openshift covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/postgres",
+      "url": "https://www.reddit.com/r/postgres",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/postgres covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/python",
+      "url": "https://www.reddit.com/r/Python",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/python covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/QualityAssurance",
+      "url": "https://www.reddit.com/r/QualityAssurance",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/QualityAssurance covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/redhat",
+      "url": "https://www.reddit.com/r/redhat",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/redhat covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/Terraform",
+      "url": "https://www.reddit.com/r/Terraform",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/Terraform covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "reddit.com/r/Traefik",
+      "url": "https://www.reddit.com/r/Traefik",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit.com/r/Traefik covering Subreddits in Newsfeeds (reddit.com)."
+    },
+    {
+      "title": "Stack Overflow Collectives 🌟",
+      "url": "https://stackoverflow.com/collectives",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Stack Overflow Collectives 🌟 covering Stack Overflow Collectives in Newsfeeds (stackoverflow.com)."
+    }
+  ]
+}

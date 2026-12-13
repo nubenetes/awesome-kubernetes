@@ -1,0 +1,461 @@
+{
+  "okf_version": "0.3",
+  "slug": "chaos-engineering",
+  "title": "Chaos Engineering",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/chaos-engineering/",
+  "resource_count": 34,
+  "fresh_2025_2026_count": 4,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "Chaos Mesh",
+      "url": "https://github.com/chaos-mesh/chaos-mesh",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 7747,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A robust, CNCF-incubating chaos engineering platform designed for cloud-native ecosystems. Orchestrates extensive failure injections—spanning network partitions, node failures, system call manipulations, and JVM faults—allowing developers to systematically evaluate Kubernetes stability under load."
+    },
+    {
+      "title": "chaosblade",
+      "url": "https://github.com/chaosblade-io/chaosblade",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 6352,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Alibaba's multi-platform chaos engineering tool designed to inject faults across various levels of a system. Specifically targets OS resource exhaustion, network degradation, disk I/O bottlenecks, and deep application-layer faults for languages like Java, Go, and C++."
+    },
+    {
+      "title": "Litmus Chaos is a toolset to do chaos engineering in a kubernetes native way. Litmus provides chaos CRDs for Cloud-Native developers and SREs to inject, orchestrate and monitor chaos to find weaknesses in Kubernetes deployments",
+      "url": "https://github.com/litmuschaos/litmus",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5739,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A CNCF-incubating Kubernetes-native chaos orchestrator. Litmus utilizes Custom Resource Definitions (CRDs) to define chaos experiments as pipeline constructs, connecting directly with SRE logging and alerting structures to validate microservices resilience and performance baselines."
+    },
+    {
+      "title": "Awesome Chaos Engineering",
+      "url": "https://github.com/dastergon/awesome-chaos-engineering",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 6686,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier curated directory of resources, tools, and papers dedicated to the practice of Chaos Engineering. It indexes tools for simulating network latency, injecting resource stress, and terminating instances across various platforms, with a strong focus on cloud-native environments. This is a must-have reference for engineering teams building self-healing, fault-tolerant distributed systems."
+    },
+    {
+      "title": "GitHub: kube-monkey",
+      "url": "https://github.com/asobti/kube-monkey",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 3064,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Go-based Kubernetes implementation of Netflix's Chaos Monkey. kube-monkey runs inside k8s clusters to systematically schedule and delete random Pod instances within designated namespaces, forcing development teams to architect highly redundant and self-healing services."
+    },
+    {
+      "title": "PowerfulSeal",
+      "url": "https://github.com/powerfulseal/powerfulseal",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1987,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Python-based chaos engine designed for Kubernetes. PowerfulSeal operates interactively or via declarative policy configurations to systematically delete pods, shut down infrastructure nodes, and disrupt networking to reveal platform design flaws."
+    },
+    {
+      "title": "Lights Out, Systems On: Validating Instant Power Loss Readiness",
+      "url": "https://engineering.fb.com/2026/06/03/data-center-engineering/lights-out-systems-on-validating-instant-power-loss-readiness",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Lights Out, Systems On: Validating Instant Power Loss Readiness covering Infrastructure Chaos Engineering in Chaos Engineering (engineering.fb.com)."
+    },
+    {
+      "title": "awstip.com: Kubernetes Chaos Monkey: A Scheduled Random Pod Deletion Python Script for Testing Cluster Resilience",
+      "url": "https://awstip.com/kubernetes-chaos-monkey-a-scheduled-random-pod-deletion-python-script-for-testing-cluster-6eac429554b2?gi=f7561053e26f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Kubernetes Chaos Monkey: A Scheduled Random Pod Deletion Python Script for Testing Cluster Resilience covering Chaos Engineering for kubernetesOpenshift in Chaos Engineering (awstip.com)."
+    },
+    {
+      "title": "faun.pub: What is Chaos Engineering?",
+      "url": "https://faun.pub/what-is-chaos-engineering-a89b64db9af0?gi=0eb5d0d5495c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: What is Chaos Engineering? covering Introduction in Chaos Engineering (faun.pub)."
+    },
+    {
+      "title": "pingcap.com: chaos-mesh-action: Integrate Chaos Engineering into Your CI",
+      "url": "https://chaos-mesh.org/blog/chaos-mesh-action-integrate-chaos-engineering-into-your-ci",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for pingcap.com: chaos-mesh-action: Integrate Chaos Engineering into Your CI covering Chaos Engineering for kubernetesOpenshift in Chaos Engineering (chaos-mesh.org)."
+    },
+    {
+      "title": "Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform",
+      "url": "https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements."
+    },
+    {
+      "title": "thenewstack.io: Operationalizing Chaos Engineering with GitOps",
+      "url": "https://thenewstack.io/operationalizing-chaos-engineering-with-gitops",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Proposes the paradigm of GitOps-driven chaos engineering. By declaring chaos configurations alongside standard application manifests in Git, engineering teams achieve strict auditability, versioning, automated cleanups, and predictable pipeline integration."
+    },
+    {
+      "title": "aws.amazon.com: Automating and Scaling Chaos Engineering using AWS Fault Injection Simulator",
+      "url": "https://aws.amazon.com/blogs/industries/automating-and-scaling-chaos-engineering-using-aws-fault-injection-simulator",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details structural blueprints for scaling and automating chaos engineering across multiple accounts using AWS FIS. Illustrates how to integrate fault tests with CI/CD systems and automated event alarms to prevent unintended outages."
+    },
+    {
+      "title": "aws.amazon.com: Chaos Engineering with LitmusChaos on Amazon EKS",
+      "url": "https://aws.amazon.com/blogs/containers/chaos-engineering-with-litmuschaos-on-amazon-eks",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides an architectural blueprint for integrating LitmusChaos with Amazon EKS. Walks through installing custom resources, setting up experiment workflows for container and node disruptions, and verifying application resilience with AWS native CloudWatch metrics."
+    },
+    {
+      "title": "aws.amazon.com: Verify the resilience of your workloads using Chaos Engineering",
+      "url": "https://aws.amazon.com/blogs/architecture/verify-the-resilience-of-your-workloads-using-chaos-engineering",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An enterprise guide from AWS demonstrating resilience validation of distributed workloads using chaos principles. Maps failure injection patterns to the AWS Well-Architected Framework, emphasizing targeted, automated disruption sequences that verify high-availability topologies and recovery mechanisms."
+    },
+    {
+      "title": "Azure Chaos Studio",
+      "url": "https://azure.microsoft.com/en-us/products/chaos-studio",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides an overview of Azure Chaos Studio, Microsoft's managed chaos orchestration platform. Explains how to configure fault injection pipelines against virtual machines, AKS clusters, and key-value stores directly inside the Azure portal."
+    },
+    {
+      "title": "blog.container-solutions.com: Comparing Chaos Engineering Tools for Kubernetes Workloads",
+      "url": "https://blog.container-solutions.com/comparing-chaos-engineering-tools",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparison evaluating Litmus, Chaos Mesh, and Gremlin for Kubernetes workloads. Analyzes installation paths, custom resource capabilities, visual dashboards, access safety mechanisms, and cost factors to help enterprise teams select the right toolkit."
+    },
+    {
+      "title": "blog.flant.com: Open Source solutions for chaos engineering in Kubernetes",
+      "url": "https://palark.com/blog/chaos-engineering-in-kubernetes-open-source-tools",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical comparison of prominent open-source chaos engineering frameworks in Kubernetes, evaluating kube-monkey, chaoskube, Chaos Mesh, Litmus Chaos, Chaos Toolkit, and KubeInvaders. Provides a selection matrix mapped to deployment complexity and targeted layers."
+    },
+    {
+      "title": "blog.palark.com: Attaining harmony of chaos in Kubernetes with Chaos Mesh",
+      "url": "https://palark.com/blog/chaos-mesh-in-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An implementation guide for designing complex chaos schedules with Chaos Mesh. Explains how to chain multiple fault injections—such as serial, parallel, and cyclical experiments—to rigorously test system self-healing behaviors."
+    },
+    {
+      "title": "BuggyApp: Simulate performance problems",
+      "url": "https://buggyapp.ycrash.io",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An application suite designed to simulate real-world system errors within test environments. Enables deliberate injection of CPU spikes, memory leaks, thread locks, and database blockages, providing a safe practice space for telemetry alerts and diagnostic playbooks."
+    },
+    {
+      "title": "Chaos engineering on Amazon EKS using AWS Fault Injection Simulator",
+      "url": "https://aws.amazon.com/blogs/devops/chaos-engineering-on-amazon-eks-using-aws-fault-injection-simulator",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical walkthrough demonstrating how to orchestrate chaos experiments on Amazon EKS using AWS Fault Injection Simulator (FIS). Highlights configuring managed cluster actions to trigger node terminations, API failures, and container termination within isolated namespaces."
+    },
+    {
+      "title": "opensource.com: 5 lessons I learned about chaos engineering for Kubernetes",
+      "url": "https://opensource.com/article/21/10/chaos-engineering-kubernetes-ebook",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Distills key lessons from executing chaos experiments on live Kubernetes clusters. Discusses critical parameters such as understanding container restart policies, the impact of DNS connection caching, resource limit thresholds, and balancing false alert metrics."
+    },
+    {
+      "title": "thenewstack.io: Breaking Serverless on Purpose with Chaos Engineering",
+      "url": "https://thenewstack.io/breaking-serverless-on-purpose-with-chaos-engineering",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Explores the challenges and methods of injecting faults into ephemeral, serverless environments (e.g., AWS Lambda). Discusses techniques like wrapper-based latency injection, API response mocking, and runtime variable tampering to validate failure paths."
+    },
+    {
+      "title": "thenewstack.io: Chaos Engineering Is Not Just for Ops",
+      "url": "https://thenewstack.io/chaos-engineering-is-not-just-for-ops",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Advocates for moving failure simulation from an operational security phase directly into the developer workflow. Demonstrates how validating application response limits and fallback boundaries earlier in the software development lifecycle reduces mean-time-to-resolution (MTTR) and builds robust container services."
+    },
+    {
+      "title": "thenewstack.io: Chaos Engineering Made Simple",
+      "url": "https://thenewstack.io/chaos-engineering-made-simple",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Simplifies chaos engineering for development teams, presenting an incremental approach to failure testing. Details how minimal disruption sequences in staging help debug configuration fallbacks before attempting large-scale production game days."
+    },
+    {
+      "title": "thenewstack.io: Chaos Engineering Progressively Moves to Production",
+      "url": "https://thenewstack.io/chaos-engineering-progressively-moves-to-production",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Discusses the progression of chaos testing directly into production clusters. Focuses on minimizing the blast radius using progressive deployment gates, automated circuit breakers, canary releases, and deep observability to safely capture real-world dependency issues."
+    },
+    {
+      "title": "thenewstack.io: Develop a Daily Reporting System for Chaos Mesh to Improve System Resilience",
+      "url": "https://thenewstack.io/develop-a-daily-reporting-system-for-chaos-mesh-to-improve-system-resilience",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the development of a daily scheduled reporting workflow for Chaos Mesh. Explains how to parse and visualize test experiment outcomes, providing automated resilience scores and history charts for technical stakeholders."
+    },
+    {
+      "title": "thenewstack.io: Use Chaos Engineering to Strengthen Your Incident Response",
+      "url": "https://thenewstack.io/use-chaos-engineering-to-strengthen-your-incident-response",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how structured chaos experiments improve an organization's incident response systems. By executing planned simulations, teams refine alert routing, on-call page distributions, incident runbooks, and cross-functional post-mortems."
+    },
+    {
+      "title": "thenewstack.io: Using Chaos Engineering to Improve the Resilience of Stateful Applications on Kubernetes",
+      "url": "https://thenewstack.io/using-chaos-engineering-to-improve-the-resilience-of-stateful-applications-on-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes specific failure paradigms and risk mitigation patterns when practicing chaos engineering on stateful Kubernetes applications. Evaluates how databases, storage queues, and shared volumes respond to network latency, node crashes, and storage attachment failures."
+    },
+    {
+      "title": "thenewstack.io: Why Chaos Engineering Isn’t Just for Operations",
+      "url": "https://thenewstack.io/why-chaos-engineering-isnt-just-for-operations",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores why resilience engineering is a collaborative software development responsibility rather than an operational afterthought. Discusses using simulated outages to expose application logic flaws, API dependency assumptions, and downstream cascading failures in production."
+    },
+    {
+      "title": "chaos-mesh.org: Chaos Mesh 1.0: Chaos Engineering on Kubernetes Made Easier",
+      "url": "https://chaos-mesh.org/blog/chaos-mesh-1.0-chaos-engineering-on-kubernetes-made-easier",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official product release post detailing the stability features of Chaos Mesh 1.0. Focuses on declarative API patterns, simplified helm-based cluster installations, dashboard observability metrics, and execution templates designed for enterprise adoption."
+    },
+    {
+      "title": "infoq.com: Chaos Engineering on Kubernetes : Chaos Mesh Generally Available with v1.0",
+      "url": "https://www.infoq.com/news/2020/10/kubernetes-chaos-mesh-ga",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Announces the general availability (1.0) of Chaos Mesh. Details the architectural milestone, highlighting the integration of Kubernetes Custom Resource Definitions, the Chaos Dashboard UI, security policy enforcement, and multi-tenant access controls."
+    },
+    {
+      "title": "openshift.com: Introduction to Kraken, a Chaos Tool for OpenShift/Kubernetes",
+      "url": "https://www.redhat.com/en/blog/introduction-to-kraken-a-chaos-tool-for-openshift/kubernetes",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introduction to Kraken, Red Hat's open-source chaos engineering engine tailored for OpenShift and Kubernetes. Kraken enables automated node disruptions, namespace-level resource starvation, and API-level faults to locate architecture bottlenecks."
+    },
+    {
+      "title": "reddit: Help with Kube Monkey setup",
+      "url": "https://www.reddit.com/r/openshift/comments/e1j5qzrbac_for_container_access_to_destroy_other",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for reddit: Help with Kube Monkey setup covering Chaos Engineering for kubernetesOpenshift in Chaos Engineering (reddit.com)."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-bigdata",
+  "title": "Kubernetes Big Data",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-bigdata/",
+  "resource_count": 11,
+  "fresh_2025_2026_count": 1,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[LEGACY]",
+    "[MLOPS]"
+  ],
+  "resources": [
+    {
+      "title": "coderstan.com: Apache Spark on Kubernetes—Lessons Learned from Launching Millions of Spark Executors (Databricks Data+AI Summit 2022)",
+      "url": "https://coderstan.com/2022/07/15/spark-on-kubernetes-launching-millions-of-spark-executors",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Shares high-scale operational insights and hard-earned engineering lessons from managing millions of Spark executors on Kubernetes clusters. Details scheduling bottlenecks, DNS limits, local SSD configurations, and executor startup latency optimizations. Live Grounding highlights these exact tuning principles as standard operating procedures for operating hyperscale, cost-efficient data platforms today."
+    },
+    {
+      "title": "Red Hat Build of Kueue",
+      "url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/ai_workloads/red-hat-build-of-kueue",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[MLOPS]"
+      ],
+      "summary": "Focuses on Red Hat's enterprise integration of Kueue, a Kubernetes-native job queueing system designed to manage resource quotas, tenant isolation, and fair-share scheduling for high-performance AI/ML and batch workloads. Live Grounding confirms Kueue is crucial in 2026 for orchestrating GPU and CPU cluster resource allocation dynamically across large-scale enterprise clusters."
+    },
+    {
+      "title": "docs.databricks.com: Use scheduler pools for multiple streaming workloads",
+      "url": "https://docs.databricks.com/aws/en/structured-streaming/production",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Deep dives into configuring Spark scheduler pools to enforce Fair Scheduling (FAIR) when running multiple concurrent Structured Streaming queries in a shared production workspace. Prevents heavy resource queries from starving lightweight streaming jobs. Live Grounding verifies that proper allocation of pool weights remains a mandatory configuration practice for robust multi-tenant streaming pipelines."
+    },
+    {
+      "title": "github.com/databrickslabs/ucx: Databricks Labs UCX",
+      "url": "https://github.com/databrickslabs/ucx",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 315,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "The Databricks Labs UCX project provides a specialized framework designed to upgrade legacy Databricks workspaces to Unity Catalog governance standards. Simplifies catalog and privilege migrations automatically. Live Grounding confirms UCX is standard for enterprise organizations establishing secure, centralized data governance, metadata isolation, and unified access controls."
+    },
+    {
+      "title": "spot.io: Setting up, Managing & Monitoring Spark on Kubernetes",
+      "url": "https://www.flexera.com/products/flexera-one/container-optimization",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Discusses the financial and operational mechanics of running Spark executor pods on heterogeneous Kubernetes clusters. Emphasizes automated cost optimization, spot instance utilization, and intelligent scaling practices. Live Grounding shows that dynamically shifting Spark executor tasks to spot instances under strict fallback rules is essential for scaling modern, cost-sensitive big data pipelines."
+    },
+    {
+      "title": "aprenderbigdata.com: Databricks: Introducción a Spark en la nube",
+      "url": "https://aprenderbigdata.com/databricks",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Offers a clear Spanish-language introduction to Databricks, highlighting its managed Apache Spark ecosystem across AWS and Azure. Demystifies collaborative notebooks, workspace management, and optimized runtimes. Live Grounding shows that Databricks continues to expand its lakehouse dominance, abstracting underlying infrastructure away from data engineers while offering native cloud integrations."
+    },
+    {
+      "title": "cloud.redhat.com: Getting Started running Spark workloads on OpenShift",
+      "url": "https://www.redhat.com/en/blog/getting-started-running-spark-workloads-on-openshift",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides an enterprise guide to running containerized Apache Spark workloads within Red Hat OpenShift, highlighting security-first practices and security context constraints (SCCs). Illustrates leveraging OpenShift's cluster monitoring and dynamic storage classes for big data analytics. Live Grounding confirms OpenShift remains a preferred, secure platform for regulated enterprises executing large-scale analytical tasks."
+    },
+    {
+      "title": "opensourceforu.com: Kubernetes Adoption Widespread for Big Data: Survey",
+      "url": "https://www.opensourceforu.com/2021/12/kubernetes-adoption-widespread-for-big-data-survey/?amp",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details industry survey results illustrating the widespread migration of Big Data and stateful analytics workloads onto Kubernetes. Shows the transition from static, dedicated bare-metal clusters to dynamic, container-orchestrated platforms. Live Grounding confirms this historical trajectory has culminated in 2026, where cloud-native orchestration is the unquestioned standard for running Spark, Flink, and ML training pipelines."
+    },
+    {
+      "title": "levelup.gitconnected.com: Master SparkML: Practical Guide for Machine Learning",
+      "url": "https://levelup.gitconnected.com/master-sparkml-practical-guide-for-machine-learning-1efe1bd9cdce?gi=452820ac9102",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Master SparkML: Practical Guide for Machine Learning covering Apache Spark in Kubernetes Bigdata (levelup.gitconnected.com)."
+    },
+    {
+      "title": "dzone: Run and Scale an Apache Spark Application on Kubernetes",
+      "url": "https://dzone.com/articles/run-and-scale-an-apache-spark-application-on-kuber",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Run and Scale an Apache Spark Application on Kubernetes covering Apache Spark in Kubernetes Bigdata (dzone.com)."
+    },
+    {
+      "title": "dzone: Running Apache Spark on Kubernetes",
+      "url": "https://dzone.com/articles/running-apache-spark-on-kubernetes",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Running Apache Spark on Kubernetes covering Apache Spark in Kubernetes Bigdata (dzone.com)."
+    }
+  ]
+}

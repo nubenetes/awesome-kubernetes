@@ -1,0 +1,672 @@
+{
+  "okf_version": "0.3",
+  "slug": "java-and-java-performance-optimization",
+  "title": "Java Performance & JVM Tuning",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/java-and-java-performance-optimization/",
+  "resource_count": 55,
+  "fresh_2025_2026_count": 7,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "OpenHFT/Java-Thread-Affinity",
+      "url": "https://github.com/OpenHFT/Java-Thread-Affinity",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 1897,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highly optimized library that binds Java execution threads to specific CPU cores. Mitigates task context-switching overhead in low-latency financial systems, guaranteeing deterministic scheduling on modern multi-core hardware."
+    },
+    {
+      "title": "github.com/andronaft/jvm-fit",
+      "url": "https://github.com/andronaft/jvm-fit",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "CLI that reads a pod spec and its JVM flags together and reports, before deploy, whether heap plus non-heap memory fits the container limit, how the CPU limit changes the GC the JVM picks, and missing startup probes."
+    },
+    {
+      "title": "Leave the Class Path in the Rearview Mirror",
+      "url": "https://netflixtechblog.com/leave-the-class-path-in-the-rearview-mirror-67a85b15b6be?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Leave the Class Path in the Rearview Mirror covering Modern Java Tooling in Java And Java Performance Optimization (netflixtechblog.com)."
+    },
+    {
+      "title": "blog.flipkart.tech: The Art of System Debugging — Decoding CPU Utilization 🌟",
+      "url": "https://blog.flipkart.tech/the-art-of-system-debugging-decoding-cpu-utilization-da75f09ef1ff?gi=07ee3c600473",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Learn how to debug CPU utilization issues in a Java app using asynchronous programming techniques like CompletableFuture Discover how to identify and resolve CPU bottlenecks using JVM arguments and container resource allocation Another workaround for this issue was to set the “-XX: ActiveProcessorCount” JVM argument to the number of cores that are allocated to the java container. We found this recommendation in a comment on the openjdk issue tracker. The application team validated this and the central Load Tests were run with this workaround. Post the load tests, the application team upgraded the java version to 17 where these issues were already resolved."
+    },
+    {
+      "title": "danoncoding.com: Tricky Kubernetes memory management for Java applications 🌟",
+      "url": "https://danoncoding.com/tricky-kubernetes-memory-management-for-java-applications-d2f88dd4e9f6?gi=4c2824304439",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for danoncoding.com: Tricky Kubernetes memory management for Java applications 🌟 covering Java on Kubernetes. Java Memory Arguments for Containers in Java And Java Performance Optimization (danoncoding.com)."
+    },
+    {
+      "title": "How Garbage Collection differs in the three big JVMs",
+      "url": "https://www.dynatrace.com/resources/ebooks/javabook/how-garbage-collection-works",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for How Garbage Collection differs in the three big JVMs covering Garbage Collection and Heap Offloading in Java And Java Performance Optimization (dynatrace.com)."
+    },
+    {
+      "title": "itnext.io: How to cold start fast a java service on k8s (EKS)",
+      "url": "https://itnext.io/how-to-cold-start-fast-a-java-service-on-k8s-eks-3a7b4450845d?gi=56dfdcca2ad5",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: How to cold start fast a java service on k8s (EKS) covering Tuning Java Containers in Java And Java Performance Optimization (itnext.io)."
+    },
+    {
+      "title": "tech.olx.com: Improving JVM Warm-up on Kubernetes 🌟",
+      "url": "https://tech.olx.com/improving-jvm-warm-up-on-kubernetes-1b27dd8ecd58?gi=c77909b80243",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for tech.olx.com: Improving JVM Warm-up on Kubernetes 🌟 covering Java on Kubernetes. Java Memory Arguments for Containers in Java And Java Performance Optimization (tech.olx.com)."
+    },
+    {
+      "title": "Tecnologías de Heap-Offloading son EHcache, Memcached, Jillegal library, etc.",
+      "url": "https://www.ehcache.org",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Tecnologías de Heap-Offloading son EHcache, Memcached, Jillegal library, etc. covering Garbage Collection and Heap Offloading in Java And Java Performance Optimization (ehcache.org)."
+    },
+    {
+      "title": "Free eGuide: JVM Troubleshooting Guide",
+      "url": "https://freepromagazine.blogspot.com/2014/07/free-eguide-jvm-troubleshooting-guide.html",
+      "year": "2014",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Free eGuide: JVM Troubleshooting Guide covering Garbage Collection and Heap Offloading in Java And Java Performance Optimization (freepromagazine.blogspot.com)."
+    },
+    {
+      "title": "FastThread.io",
+      "url": "https://fastthread.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An automated engine designed to diagnose JVM thread dumps. Resolves thread lock contention, transaction delays, and thread starvation bottlenecks in Kubernetes-hosted enterprise Java services."
+    },
+    {
+      "title": "gceasy.io 🌟",
+      "url": "https://gceasy.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced JVM garbage collection log analyzer. Uses machine learning algorithms to evaluate GC pauses, throughput, and memory trends, delivering actionable tuning recommendations for JVM sizing and GC algorithms (G1GC, ZGC)."
+    },
+    {
+      "title": "heaphero.io",
+      "url": "https://heaphero.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An instant heap dump analyzer that processes HPROF and system files to isolate leaking data structures. Generates visual memory maps to point out waste and duplicate objects in JVM workloads."
+    },
+    {
+      "title": "tier1app.com",
+      "url": "https://tier1app.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Platform behind core JVM diagnostic tools such as GCEasy, FastThread, and HeapHero. Provides automated analysis of GC logs, thread dumps, and heap dumps to resolve memory leaks and performance bottlenecks."
+    },
+    {
+      "title": "Byteman",
+      "url": "https://byteman.jboss.org",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly robust runtime bytecode injection tool utilizing JBoss rule engines to trace, test, and inject faults into live Java applications. By using Event-Condition-Action (ECA) rules without requiring source code modifications, it remains a vital instrument for simulating extreme edge cases, chaos engineering, and tracing complex cloud microservices."
+    },
+    {
+      "title": "piotrminkowski.com: Java Flight Recorder on Kubernetes",
+      "url": "https://piotrminkowski.com/2024/02/13/java-flight-recorder-on-kubernetes",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A real-world implementation guide demonstrating how to manage JDK Flight Recorder (JFR) captures inside containerized Kubernetes clusters. By leveraging modern diagnostic operators like Cryostat, the guide details automated collection pipelines that prevent performance overhead in production microservices."
+    },
+    {
+      "title": "Jillegal OffHeap Module",
+      "url": "https://github.com/serkan-ozal/jillegal",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": 114,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "An experimental and now archived Java library designed to bypass standard JVM memory management by allocating objects directly off-heap. While historically notable for developers seeking ultra-low latency and manual pointer manipulation, modern JDK developments—specifically the Foreign Function and Memory API (Project Panama)—have rendered this library obsolete. It remains useful primarily as a reference for educational and historical exploration of raw memory control within the Java ecosystem."
+    },
+    {
+      "title": "speakerdeck.com: Profiling a Java Application @DevDays 2023 | Victor Rentea",
+      "url": "https://speakerdeck.com/victorrentea/profiling-a-java-application-at-devdays-2023",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep presentation deck outlining hands-on strategies for profiling complex enterprise Java deployments. Explores diagnosing thread contention, locking bottlenecks, heap leaks, and high JIT compilation latency."
+    },
+    {
+      "title": "javarevisited.blogspot.com: 10 Things Java Programmers Should Learn in 2022",
+      "url": "https://javarevisited.blogspot.com/2017/12/10-things-java-programmers-should-learn.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Overview of essential modern skills for Java developers, highlighting GraalVM, Spring Boot 3, reactive microservices, Docker, Kubernetes integration, and concurrency APIs."
+    },
+    {
+      "title": "vladmihalcea.com: 14 High-Performance Java Persistence Tips",
+      "url": "https://vladmihalcea.com/14-high-performance-java-persistence-tips",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive optimization handbook detailing JPA and Hibernate performance tuning. Focuses on resolving N+1 query patterns, configuring connection pools, leveraging batch updates, and using database-specific capabilities."
+    },
+    {
+      "title": "vladmihalcea.com: Caching best practices",
+      "url": "https://vladmihalcea.com/caching-best-practices",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep dive into professional application-level cache patterns (Read-Through, Write-Behind, Cache-Aside). Outlines pitfalls including cache-stampede risks, stale data races, and invalidation strategies for highly scalable database applications."
+    },
+    {
+      "title": "blog.gceasy.io: Best practices: Java memory arguments for Containers 🌟",
+      "url": "https://blog.gceasy.io/best-practices-java-memory-arguments-for-containers",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Direct blueprint for configuring JVM heap metrics under Docker environments. Details the risks of omitting explicit container-aware memory allocation rules, preventing silent OOMKilled evictions by the host kernel."
+    },
+    {
+      "title": "blog.heaphero.io: HeapHero - Java & Android Heap Dump Analyzer",
+      "url": "https://blog.heaphero.io",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical analysis and troubleshooting advice targeting Java OutOfMemoryErrors. Discusses using automated heap analysis to pinpoint classloader leaks, redundant data allocations, and memory bloat."
+    },
+    {
+      "title": "blog.heaphero.io: What is GC Log, thread dump and Heapdump? 🌟",
+      "url": "https://blog.heaphero.io/what-is-gc-log-thread-dump-and-heapdump",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A diagnostic reference explaining the roles of garbage collection (GC) logs, thread dumps, and heap dumps in Java Virtual Machine (JVM) analysis. GC logs map memory reclamation patterns, thread dumps identify concurrency deadlocks, and heap dumps pinpoint memory leaks. This guide bridges the gap between raw JVM telemetry and pragmatic troubleshooting workflows."
+    },
+    {
+      "title": "blog.openshift.com: Performance Metrics (APM) for Spring Boot Microservices on OpenShift",
+      "url": "https://www.redhat.com/en/blog/performance-metrics-apm-spring-boot-microservices-openshift",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical deep-dive on collecting JVM metrics, distributed traces, and custom telemetry from Spring Boot workloads on OpenShift/Kubernetes, utilizing tools like Micrometer, Prometheus, and Jaeger."
+    },
+    {
+      "title": "developers.redhat.com: A faster way to access JDK Flight Recorder data",
+      "url": "https://developers.redhat.com/articles/2021/11/23/faster-way-access-jdk-flight-recorder-data",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical review of modern JVM Flight Recorder streaming capabilities. It reviews strategies for consuming real-time telemetry events via Java in-memory APIs, offering low-latency, zero-overhead diagnostic monitoring without relying on bulky local file dumps."
+    },
+    {
+      "title": "developers.redhat.com: How to choose the best Java garbage collector",
+      "url": "https://developers.redhat.com/articles/2021/11/02/how-choose-best-java-garbage-collector",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical selection matrix mapping GC choices (G1GC, ZGC, Shenandoah, Serial) to enterprise architectural requirements such as maximum throughput, heap density, or strict SLA-bound tail latency limits."
+    },
+    {
+      "title": "developers.redhat.com: JDK Flight Recorder support for GraalVM Native Image: The journey so far 🌟",
+      "url": "https://developers.redhat.com/articles/2021/07/23/jdk-flight-recorder-support-graalvm-native-image-journey-so-far",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights runtime monitoring capabilities for Ahead-of-Time (AOT) compiled Java applications. Explains how native binaries built with GraalVM leverage JFR events to expose custom runtime execution metrics."
+    },
+    {
+      "title": "developers.redhat.com: Shenandoah garbage collection in OpenJDK 16: Concurrent reference processing",
+      "url": "https://developers.redhat.com/articles/2021/05/20/shenandoah-garbage-collection-openjdk-16-concurrent-reference-processing",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "In-depth technical breakdown of Shenandoah GC's concurrent reference processing capabilities in OpenJDK 16. Details how reducing concurrent STW (Stop-The-World) phases minimizes millisecond-level tail latencies for highly parallel microservices."
+    },
+    {
+      "title": "freecodecamp.org: Advanced Object-Oriented Programming in Java – Full Book",
+      "url": "https://www.freecodecamp.org/news/object-oriented-programming-in-java",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Advanced curriculum covering deep encapsulation, inheritance hierarchies, abstract factories, polymorphical design patterns, interfaces, and SOLID architectural design principles in Java."
+    },
+    {
+      "title": "freecodecamp.org: How to Write Unit Tests in Java",
+      "url": "https://www.freecodecamp.org/news/java-unit-testing",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step introduction to writing predictable unit tests using JUnit 5 and Mockito. Emphasizes isolating dependency mock-injection frameworks and measuring robust branch coverage."
+    },
+    {
+      "title": "freecodecamp.org: Learn the Basics of Java Programming",
+      "url": "https://www.freecodecamp.org/news/learn-the-basics-of-java-programming",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Introductory guide to Java development kit setup, language syntax, primitive types, control flows, object-oriented concepts, and basic error handling patterns."
+    },
+    {
+      "title": "kstefanj.github.io: GC progress from JDK 8 to JDK 17",
+      "url": "https://kstefanj.github.io/2021/11/24/gc-progress-8-17.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive technical evaluation tracking the performance evolution and design changes of garbage collectors from JDK 8 to JDK 17. The analysis highlights significant throughput gains, memory footprint reductions, and sub-millisecond pause-time optimizations achieved in modern G1 and ZGC algorithms, making Java 17 highly optimized for containerized microservice execution environments."
+    },
+    {
+      "title": "linkedin.com/pulse: Difference between Executor, ExecutorService, and Executors class in Java!",
+      "url": "https://www.linkedin.com/pulse/difference-between-executor-executorservice-executors-omar-ismail",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational analysis detailing Java's concurrent executing frameworks. Clarifies the design differences between low-level task processing (Executor), managed futures lifecycle APIs (ExecutorService), and utility factories (Executors)."
+    },
+    {
+      "title": "vladmihalcea.com: How to tunnel localhost to the public Internet",
+      "url": "https://vladmihalcea.com/tunnel-localhost-public-internet",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical guide explaining how to tunnel local developer server environments to the public internet using tools like ngrok and SSH reverse forwarding. It details routing steps necessary to test webhook integrations, third-party platform callbacks, and mobile application APIs."
+    },
+    {
+      "title": "blog.openshift.com: Scaling Java Containers 🌟",
+      "url": "https://www.redhat.com/en/blog/scaling-java-containers",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive guide explaining how Linux cgroups interact with the JVM's ergonomics. Highlights historical heap-limit misalignment bugs and offers solutions using container-aware flags like UseContainerSupport and MaxRAMPercentage."
+    },
+    {
+      "title": "Debugging Java Applications On OpenShift and Kubernetes",
+      "url": "https://www.redhat.com/en/blog/debugging-java-applications-on-openshift-kubernetes",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates techniques for profiling and debugging remote Java applications running on Kubernetes pods. Walks through port-forwarding JDWP connections and using CLI profiling utilities."
+    },
+    {
+      "title": "developers.redhat.com: Checkpointing Java from outside of Java",
+      "url": "https://developers.redhat.com/blog/2020/10/15/checkpointing-java-from-outside-of-java",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exploration of JVM checkpoint/restore methodologies focusing on Coordinated Restore at Checkpoint (CRaC) and external CRIU mechanisms. This approach enables instantaneous microservice startup by taking cold snapshots of memory, dramatically lowering latency penalties in serverless deployments."
+    },
+    {
+      "title": "developers.redhat.com: Collect JDK Flight Recorder events at runtime with JMC Agent 🌟",
+      "url": "https://developers.redhat.com/blog/2020/10/29/collect-jdk-flight-recorder-events-at-runtime-with-jmc-agent",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed Red Hat guide walking through real-time runtime JVM tracing using the JMC Agent. It explains how to dynamically inject custom JDK Flight Recorder (JFR) event declarations into third-party libraries and production codebases on-the-fly, bypassing the need for restarts or manual instrumentation."
+    },
+    {
+      "title": "developers.redhat.com: Get started with JDK Flight Recorder in OpenJDK 8u 🌟",
+      "url": "https://developers.redhat.com/blog/2020/08/25/get-started-with-jdk-flight-recorder-in-openjdk-8u",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Explores backporting JDK Flight Recorder to OpenJDK 8u, enabling low-overhead hardware and software event monitoring in production environments. Demonstrates negligible performance drag (<1%) compared to legacy profilers."
+    },
+    {
+      "title": "Running Jenkins on Java 11 🌟",
+      "url": "https://www.jenkins.io/doc/administration/requirements/jenkins-on-java-11",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Comprehensive administration runbook describing JVM upgrade pathways from Java 8 to Java 11. Addresses class-loading modifications, modularization parameters, and deprecated agent arguments."
+    },
+    {
+      "title": "jenkins.io - Tuning Jenkins GC For Responsiveness and Stability with Large Instances 🌟",
+      "url": "https://www.jenkins.io/blog/2016/11/21/gc-tuning",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Critical infrastructure advisory detailing memory allocation and G1GC GC argument tuning for massive Jenkins instances. Provides ready-to-use flag structures to eliminate long-duration Stop-The-World JVM freezes."
+    },
+    {
+      "title": "Cambios importantes en la gestión de memoria de Java 8 de Oracle",
+      "url": "https://karunsubramanian.com/websphere/one-important-change-in-memory-management-in-java-8",
+      "year": "2014",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical article exploring the systemic shifts in Oracle Java 8's memory management model, highlighting the deletion of Permanent Generation (PermGen) and the introduction of Metaspace. It details how class metadata is offloaded to native memory, significantly reducing the occurrence of OutOfMemoryError exceptions in enterprise application servers like IBM WebSphere and JBoss."
+    },
+    {
+      "title": "On heap vs off heap memory usage",
+      "url": "https://www.javacodegeeks.com/2014/12/on-heap-vs-off-heap-memory-usage.html",
+      "year": "2014",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for On heap vs off heap memory usage covering Garbage Collection and Heap Offloading in Java And Java Performance Optimization (javacodegeeks.com)."
+    },
+    {
+      "title": "PermGen eliminado",
+      "url": "https://www.infoq.com/articles/Java-PERMGEN-Removed",
+      "year": "2014",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep-dive technical brief on InfoQ describing the dynamic architecture shift resulting from the removal of PermGen in JDK 8. The article reviews Metaspace configuration parameters, auto-tuning behavior, garbage collection triggers for classloader metadata, and the operational adjustments required for zero-downtime Java migrations."
+    },
+    {
+      "title": "javarevisited.blogspot.com: How Garbage Collection works in Java? Explained (2011)",
+      "url": "https://javarevisited.blogspot.com/2011/04/garbage-collection-in-java.html",
+      "year": "2011",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A fundamental learning resource explaining basic JVM Garbage Collection loops, young-and-old generational divisions, and classic algorithms (such as Serial and Parallel collectors). While standard for conceptual onboarding, developers should supplement this material with modern G1GC and low-latency concurrent garbage collectors."
+    },
+    {
+      "title": "dzone.com: Flight Recorder: Examining Java and Kotlin Apps",
+      "url": "https://dzone.com/articles/flight-recorder-examining-java-and-kotlin-apps",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: Flight Recorder: Examining Java and Kotlin Apps covering Java Performance Optimization in Java And Java Performance Optimization (dzone.com)."
+    },
+    {
+      "title": "dzone.com: Java Inside Docker: What You Must Know to Not FAIL",
+      "url": "https://dzone.com/articles/java-inside-docker-what-you-must-know-to-not-fail",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: Java Inside Docker: What You Must Know to Not FAIL covering Tuning Java Containers in Java And Java Performance Optimization (dzone.com)."
+    },
+    {
+      "title": "Dzone: 7 JVM Arguments of Highly Effective Applications 🌟🌟🌟",
+      "url": "https://dzone.com/articles/7-jvm-arguments-of-highly-effective-applications-1",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: 7 JVM Arguments of Highly Effective Applications 🌟🌟🌟 covering Java Performance Optimization in Java And Java Performance Optimization (dzone.com)."
+    },
+    {
+      "title": "dzone: Best Practices: Java Memory Arguments for Containers 🌟",
+      "url": "https://dzone.com/articles/best-practices-java-memory-arguments-for-container",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Best Practices: Java Memory Arguments for Containers 🌟 covering Java on Kubernetes. Java Memory Arguments for Containers in Java And Java Performance Optimization (dzone.com)."
+    }
+  ]
+}

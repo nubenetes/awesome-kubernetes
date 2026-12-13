@@ -1,0 +1,681 @@
+{
+  "okf_version": "0.3",
+  "slug": "istio",
+  "title": "Istio",
+  "dimension": "Networking & Service Mesh",
+  "url": "https://nubenetes.com/istio/",
+  "resource_count": 64,
+  "fresh_2025_2026_count": 11,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[EBPF]",
+    "[LEGACY]",
+    "[CASE STUDY]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "github.com: Istio",
+      "url": "https://github.com/istio/istio",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 38478,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Main repository containing Istio's unified control plane (Istiod) and orchestration engines. Configures secure high-performance Envoy proxies as sidecars (or in ambient mode) to manage ingress, egress, and mutual TLS."
+    },
+    {
+      "title": "inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟",
+      "url": "https://faun.pub/on-premise-to-cloud-migration-mock-drills-using-istio-ea89aee5ea38?gi=bd3b64972e30",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟 covering Docs in Istio (faun.pub)."
+    },
+    {
+      "title": "itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic",
+      "url": "https://itnext.io/traffic-shaping-with-kubernetes-and-istio-7e44fbfca200?gi=f9d53776f5ac",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic covering Docs in Istio (itnext.io)."
+    },
+    {
+      "title": "monzo.com: Controlling outbound traffic from Kubernetes",
+      "url": "https://monzo.com/blog/controlling-outbound-traffic-from-kubernetes",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details the technical execution of isolating and managing external network endpoints from within a production Kubernetes banking cluster. Features strategies on proxy security, dynamic firewall rule sets, and compliance monitoring."
+    },
+    {
+      "title": "Envoy Gateway",
+      "url": "https://github.com/envoyproxy/gateway",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 3123,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Envoy Gateway project aimed at unifying ingress controller configurations using the Kubernetes Gateway API. Simplifies managing edge proxy deployments, routing rules, TLS terminations, and access logging under a standard, community-supported model."
+    },
+    {
+      "title": "github.com: kiali",
+      "url": "https://github.com/kiali/kiali",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 3648,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The source repository for Kiali, an indispensable observability dashboard. Provides real-time interactive topologies, configuration validation, and native wizard-based creations of complex traffic routing mechanisms directly within Istio."
+    },
+    {
+      "title": "Istio Performance/Stability Testing",
+      "url": "https://github.com/istio/tools/blob/master/perf/README.md",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 374,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official benchmark suite for evaluating Istio control plane and data plane performance. Platform engineers use this suite to run stress tests, measure sidecar latency injection, and detect potential resource leaks in upstream Envoy proxy layers."
+    },
+    {
+      "title": "istio-ecosystem/admiral",
+      "url": "https://github.com/istio-ecosystem/admiral",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 637,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An active Istio-ecosystem tool that automates multi-cluster configuration management. Eliminates the need to manually configure ServiceEntries and DNS across clusters, programmatically stitching distinct meshes together for transparent scale."
+    },
+    {
+      "title": "github.com: Maistra Istio",
+      "url": "https://github.com/maistra/istio",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 94,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official GitHub repository for Maistra's modified Istio control plane code. Optimized for multi-tenancy support, advanced security policies, and tight integration within OpenShift environments."
+    },
+    {
+      "title": "Application Gateway for Containers: Istio Integration",
+      "url": "https://blog.cloudtrooper.net/2025/11/21/application-gateway-for-containers-istio-integration",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An advanced architectural post demonstrating how Azure Application Gateway for Containers (AGC) integrates with Istio Service Mesh via Kubernetes Gateway API. It details how edge traffic routing seamlessly hands off to internal mesh proxy sidecars while preserving end-to-end mTLS and header-based routing. This integration is critical for high-security microservices topologies demanding zero-trust communication."
+    },
+    {
+      "title": "redhat-scholars: istio-tutorial 🌟",
+      "url": "https://github.com/redhat-scholars/istio-tutorial",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 1206,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive scenario-driven learning path designed by Red Hat. Covers service deployment, routing, traffic splitting, canary deployments, circuit breakers, and advanced security models using Envoy."
+    },
+    {
+      "title": "github.com/askmeegs/learn-istio 🌟",
+      "url": "https://github.com/meganokeefe/learn-istio",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 1334,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for github.com/askmeegs/learn-istio 🌟 covering Docs in Istio (github.com)."
+    },
+    {
+      "title": "faun.pub: A beginner’s guide to Jaeger",
+      "url": "https://faun.pub/a-beginners-guide-to-jaeger-ed75ce5ed8f4?gi=e8fa68de342f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: A beginner’s guide to Jaeger covering Jaeger tracing. Open source end-to-end distributed tracing in Istio (faun.pub)."
+    },
+    {
+      "title": "itnext.io: Find issues in your Istio mesh with Kiali",
+      "url": "https://itnext.io/find-issues-in-your-istio-mesh-with-kiali-89d37d5e1fb1?gi=f5d2b71bffab",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Find issues in your Istio mesh with Kiali covering Kiali project observability for the Istio service mesh in Istio (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Observing gRPC-based Microservices on Amazon EKS running Istio",
+      "url": "https://itnext.io/observing-grpc-based-microservices-on-amazon-eks-running-istio-77ba90dd8cc0?gi=50a44e5039f6",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Observing gRPC-based Microservices on Amazon EKS running Istio covering Istio and AWS EKS in Istio (itnext.io)."
+    },
+    {
+      "title": "AKS Labs - Introduction",
+      "url": "https://azure-samples.github.io/aks-labs/docs/intro",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EBPF]"
+      ],
+      "summary": "Hands-on, engineer-designed technical playground for AKS configurations. Deep dives into Advanced CNI options, Cilium-driven security schemas, network boundaries, and workload identity bindings."
+    },
+    {
+      "title": "Istio.io",
+      "url": "https://istio.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Home of the de facto standard open-source service mesh. Implements a uniform plane for managing, securing, and routing microservices traffic across hybrid cloud container clusters."
+    },
+    {
+      "title": "Jaeger",
+      "url": "https://www.jaegertracing.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The flagship Jaeger engine for distributed tracing, featuring comprehensive backend storage backends (Elasticsearch, Cassandra) and advanced UI query panels for deep dive transaction forensics."
+    },
+    {
+      "title": "Kibana",
+      "url": "https://www.elastic.co/kibana",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The industry-standard data visualization and exploration dashboard designed specifically for Elastic Stack and OpenSearch engines. Enables deep analytical queries, log visualization, machine learning anomalies detection, and application performance monitoring (APM) reporting."
+    },
+    {
+      "title": "istiobyexample.dev 🌟",
+      "url": "https://istiobyexample.dev",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An exemplary repository of practical, real-world Istio deployment configurations. Provides direct templates for traffic routing, rate limiting, and mTLS security configurations, serving as an indispensable resource for platform teams building service mesh architectures."
+    },
+    {
+      "title": "Red Hat Developer: Istio Service Mesh",
+      "url": "https://developers.redhat.com/topics/service-mesh",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Red Hat's developer hub offering deep integration architectures for managing Red Hat OpenShift Service Mesh. Synthesizes Istio, Kiali, and Jaeger into an enterprise-ready networking stack."
+    },
+    {
+      "title": "istio.io: Learn Microservices using Kubernetes and Istio 🌟",
+      "url": "https://istio.io/latest/docs/examples/microservices-istio",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Official tutorial illustrating how to orchestrate multi-language microservices inside Kubernetes using Istio to handle service discovery, fault injection, and dynamic traffic routing."
+    },
+    {
+      "title": "aws.amazon.com/app-mesh",
+      "url": "https://aws.amazon.com/app-mesh",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Live Grounding Synthesis: Built on Envoy as AWS's managed service mesh, AWS App Mesh was deprecated in late 2024 and fully sunsetted. Platform teams are urged to transition to Amazon ECS Service Connect or Amazon VPC Lattice."
+    },
+    {
+      "title": "envoyproxy.io",
+      "url": "https://www.envoyproxy.io",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Homepage for Envoy Proxy, the C++ cloud-native L7 edge and service proxy. Serving as the primary data plane for Istio and modern gateway tools, it offers unmatched extensibility, advanced load balancing, and dynamic runtime configuration."
+    },
+    {
+      "title": "freecodecamp.org: Learn Istio – How to Manage, Monitor, and Secure Microservices 🌟",
+      "url": "https://www.freecodecamp.org/news/learn-istio-manage-microservices",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structured, end-to-end tutorial designed to teach engineers how to deploy, monitor, and secure microservices using Istio. Covers key topics including canary releases, distributed tracing integration, and mutual TLS configuration."
+    },
+    {
+      "title": "getenvoy.io",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/start/install",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Distribution platform providing certified binaries, installer packages, and bootstrapping resources for Envoy Proxy, facilitating direct deployments on local machines or hybrid container systems."
+    },
+    {
+      "title": "hackernoon.com: How To Use OpenTelemetry And Jaeger To Implement Distributed Tracing And APM",
+      "url": "https://hackernoon.com/how-to-use-opentelemetry-and-jaeger-to-implement-distributed-tracing-and-apm-jcx34fi",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An integration tutorial illustrating how to link OpenTelemetry APIs with Jaeger collectors. Outlines architectural best practices for standardizing traces, contextual metadata, and spans across polyglot microservice environments."
+    },
+    {
+      "title": "Implementing Istio From Start To Finish",
+      "url": "https://www.cloudnativedeepdive.com/implementing-istio-from-start-to-finish",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive implementation roadmap designed to guide engineering teams through the planning, deployment, and optimization stages of building an enterprise-grade Istio platform from the ground up."
+    },
+    {
+      "title": "infracloud.io: Linking Traces with Continuous Profiling using Pyroscope",
+      "url": "https://www.infracloud.io/blogs/linking-traces-continuous-profiling-pyroscope",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores how to link distributed transaction traces with continuous CPU and memory profiling using Grafana Pyroscope. Explains how correlating spans directly to code-level flamegraphs speeds up root-cause investigation."
+    },
+    {
+      "title": "istio.io: Introducing Ambient Mesh",
+      "url": "https://istio.io/latest/blog/2022/introducing-ambient-mesh",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces Istio Ambient Mesh, an innovative sidecar-less service mesh architecture. Splits proxy responsibilities into a node-level shared zero-trust secure overlay (ztunnel) and optional Layer 7 waypoint proxies to reduce resource utilization."
+    },
+    {
+      "title": "istio.io: Merbridge - Accelerate your mesh with eBPF",
+      "url": "https://istio.io/latest/blog/2022/merbridge",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EBPF]"
+      ],
+      "summary": "Presents Merbridge, an open-source tool that leverages eBPF to bypass the traditional iptables overhead in Istio environments. By routing data directly between sockets, Merbridge significantly reduces network latency and control plane CPU usage."
+    },
+    {
+      "title": "kiali.io",
+      "url": "https://kiali.io",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Homepage for Kiali, the primary management and visualization console for Istio. Delivers dynamic physical and logical topology maps, active health metrics, and direct configurations diagnostic tracking."
+    },
+    {
+      "title": "Maistra.io",
+      "url": "https://maistra.io",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Documentation and portal hub for Maistra, a customized OpenShift-centric distribution of Istio. Enhances core Istio upstream distributions with multi-tenant control, platform-specific operators, and seamless integration with Red Hat identity frameworks."
+    },
+    {
+      "title": "tetrate.io: Using Istio Service Mesh as API Gateway 🌟",
+      "url": "https://tetrate.io/blog/istio-service-mesh-api-gateway",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Illustrates how the Istio Ingress Gateway can function as a high-performance API Gateway at the Kubernetes cluster edge. Details Envoy configurations for managing rate limiting, TLS termination, and request transformation without extra software."
+    },
+    {
+      "title": "dev.to/aurelievache: Understanding Istio: part 1 – Istio Components",
+      "url": "https://dev.to/aurelievache/understanding-istio-part-1-istio-components-4ik5",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Illustrated introductory series that demystifies core Istio components including virtual services, gateway declarations, destination rules, and observability patterns."
+    },
+    {
+      "title": "hackernoon.com: A Guide to Deploying Jaeger on Kubernetes in Production",
+      "url": "https://hackernoon.com/a-guide-to-deploying-jaeger-on-kubernetes-in-production-0p2n3tub",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "An operations guide detailing how to run Jaeger in high-traffic production environments on Kubernetes. Compares Elasticsearch and Cassandra storage backends and reviews the deployment of collectors and agents."
+    },
+    {
+      "title": "istio.io: Configuring failover for external services",
+      "url": "https://istio.io/latest/blog/2021/external-locality-failover",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official technical documentation covering how to configure high-availability failover for services running outside the immediate mesh. Utilizes ServiceEntry, DestinationRule, and VirtualService configurations to coordinate multi-region and external egress redundancy."
+    },
+    {
+      "title": "jimmysong.io: Understanding the Sidecar Injection, Traffic Intercepting & Routing Process in Istio",
+      "url": "https://jimmysong.io/blog/sidecar-injection-iptables-and-traffic-routing",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep dive into the mechanics of sidecar injection, iptables configuration, and traffic redirection in Istio. Indispensable reading for platform architects needing to diagnose internal routing mechanisms or design custom networking overlays."
+    },
+    {
+      "title": "karlstoney.com: Istio 503's with UC's and TCP Fun Times",
+      "url": "https://karlstoney.com/istio-503s-ucs-and-tcp-fun-times",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "High-impact technical case study investigating intermittent HTTP 503 errors and connection closure (UC) challenges under high TCP load inside Istio service meshes. Excellent deep-dive into sidecar race conditions."
+    },
+    {
+      "title": "piotrminkowski.com: Multicluster Traffic Mirroring with Istio and Kind",
+      "url": "https://piotrminkowski.com/2021/07/12/multicluster-traffic-mirroring-with-istio-and-kind",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical technical guide for creating a multi-cluster local playground using Kind and Istio. Detailed configurations walk developers through setting up cross-cluster network routes and safely mirroring production traffic to staging environments."
+    },
+    {
+      "title": "samos-it.com: Securing Redis with Istio TLS origination",
+      "url": "https://samos-it.com/posts/securing-redis-istio-tls-origniation-termination.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep-dive technical tutorial on configuring Istio to handle outbound TLS origination for external Redis database instances. Demonstrates configuring ServiceEntry and DestinationRule resources to transparently encrypt traffic in transit without modifying microservice application code."
+    },
+    {
+      "title": "solo.io: Learn how to rate limit requests in Istio 🌟",
+      "url": "https://www.solo.io/blog/tutorial-rate-limiting-of-service-requests-in-istio-service-mesh",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Specialized guide showing how to implement rate limiting configurations inside Istio. Steps through integration with external Redis-backed Envoy filters to protect upstream dependencies."
+    },
+    {
+      "title": "solo.io: Upgrading Istio without Downtime",
+      "url": "https://www.solo.io/blog/upgrading-istio-without-downtime",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An operational guide focusing on executing risk-free, canary-based control plane upgrades of Istio. Details how to run multiple side-by-side versions of `istiod` and progressively update namespace labels to migrate workloads without downtime."
+    },
+    {
+      "title": "sysdig.com: How to monitor Istio, the Kubernetes service mesh",
+      "url": "https://www.sysdig.com/blog/monitor-istio",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Operational overview focused on gathering metrics from the Istio control plane (Istiod) and sidecar proxies. Synthesizes standard Prometheus configurations to target golden signals."
+    },
+    {
+      "title": "tetrate.io: Multicluster Management with Kubernetes and Istio 🌟",
+      "url": "https://tetrate.io/blog/what-is-istio-and-why-does-kubernetes-need-it",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores Tetrate's approach to cross-cluster service visibility, network isolation boundaries, and identity propagation in heterogeneous environments. Demonstrates patterns for maintaining strong administrative boundaries across hybrid networks."
+    },
+    {
+      "title": "thenewstack.io - Service Mesh: The Gateway to Cloud Migration",
+      "url": "https://thenewstack.io/when-you-need-or-dont-need-service-mesh",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pragmatic decision matrix exploring when to adopt a service mesh versus when standard Kubernetes networking abstractions suffice. Analyzes traffic control, security, and team capability variables."
+    },
+    {
+      "title": "thenewstack.io: Istio 1.10 Improves Scalability and Revision Control",
+      "url": "https://thenewstack.io/istio-1-10-improves-scalability-and-revision-control",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines performance enhancements and lifecycle management tooling introduced in Istio 1.10. Specifically reviews canary control plane upgrades and telemetry collection optimizations to limit memory overhead in intensive environments."
+    },
+    {
+      "title": "thenewstack.io: Kubernetes, Microservices, and Istio  — A Great Fit!",
+      "url": "https://thenewstack.io/kubernetes-microservices-istio%E2%80%8A-%E2%80%8Aa-great-fit",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the collaborative synergy between Docker containerization, Kubernetes scheduling, microservice separation of concerns, and Istio's sidecar-driven routing policies."
+    },
+    {
+      "title": "thenewstack.io: Securing Istio Workloads with Auth0",
+      "url": "https://thenewstack.io/securing-istio-workloads-with-auth0",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Step-by-step tutorial on securing microservice workloads by configuring Istio RequestAuthentication to validate Auth0-issued JSON Web Tokens (JWT). Offloads token validation to the Envoy proxy sidecar, shielding backend services from authorization code boilerplates."
+    },
+    {
+      "title": "thenewstack.io: Solo.io: Istio Is Winning the Service Mesh War",
+      "url": "https://thenewstack.io/solo-io-istio-is-winning-the-service-mesh-war",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive market analysis examining Istio's technical and community dominance over competitor service meshes. Highlights how deep integration with Kubernetes, rich feature sets, and aggressive industry backing cemented Istio as the dominant standard for service-to-service connectivity."
+    }
+  ]
+}

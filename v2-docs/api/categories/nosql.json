@@ -1,0 +1,470 @@
+{
+  "okf_version": "0.3",
+  "slug": "nosql",
+  "title": "NoSQL",
+  "dimension": "Data & Advanced Analytics",
+  "url": "https://nubenetes.com/nosql/",
+  "resource_count": 34,
+  "fresh_2025_2026_count": 10,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[HYPERVISOR]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "couchbase.com",
+      "url": "https://www.couchbase.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Enterprise-class distributed multi-model NoSQL document database combining an in-memory database with SQL-like querying capabilities (N1QL). Architected for low-latency transactional applications and microservices."
+    },
+    {
+      "title": "MongoDB and Kubernetes 🌟",
+      "url": "https://www.mongodb.com/products/integrations/kubernetes",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Kubernetes operator blueprint detailing integration procedures. Allows declarative scaling, self-healing, rolling updates, and TLS rotation of stateful MongoDB replica sets under container orchestrators."
+    },
+    {
+      "title": "MongoDB security tutorial",
+      "url": "https://www.mongodb.com/docs/manual/security",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official security manual outlining secure-by-default production setups for MongoDB. Covers Role-Based Access Control (RBAC), transport encryption (TLS/SSL), network binding, and Client-Side Field Level Encryption (CSFLE)."
+    },
+    {
+      "title": "Apache Drill",
+      "url": "https://drill.apache.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Distributed, schema-free SQL query engine built to query multi-structured data repositories including NoSQL systems, file systems, and cloud object storage pools on-the-fly without metadata pre-definition."
+    },
+    {
+      "title": "Couchdb.apache.org",
+      "url": "https://couchdb.apache.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Apache multi-master replicating document database using HTTP/JSON APIs. Features robust, offline-first sync protocols with ACID qualities, backed by Erlang's battle-tested fault tolerance."
+    },
+    {
+      "title": "HBase.apache.org",
+      "url": "https://hbase.apache.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Open-source, distributed, column-oriented database running atop Hadoop DFS. Delivers real-time, random read/write storage access to billions of rows, modeled directly after Google's original Bigtable design."
+    },
+    {
+      "title": "Hive.apache.org",
+      "url": "https://hive.apache.org",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Data warehousing solution built on Apache Hadoop. Translates SQL-like relational queries into underlying MapReduce, Tez, or Spark execution plans, optimizing analytics operations over petabyte-scale data lakes."
+    },
+    {
+      "title": "rethinkdb.com",
+      "url": "https://rethinkdb.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Open-source NoSQL database built to push live updates and query changes directly to client-facing web applications. Utilizes its proprietary ReQL language to manage real-time event feeds."
+    },
+    {
+      "title": "adamtheautomator.com: How To Perform a MongoDB Kubernetes Installation 🌟",
+      "url": "https://adamtheautomator.com/mongodb-kubernetes",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Step-by-step tutorial for deploying MongoDB to Kubernetes clusters. Addresses StatefulSet configuration, persistent volume claim (PVC) templates, and replica-set discovery mechanisms."
+    },
+    {
+      "title": "thenewstack.io: How to Choose and Model Time Series Databases",
+      "url": "https://thenewstack.io/how-to-choose-and-model-time-series-databases",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Deep dive into Time Series Database (TSDB) selection, comparing compression algorithms and write-heavy workloads. Discusses optimization techniques like rollups, downsampling, and indexing temporal event data."
+    },
+    {
+      "title": "How to Evolve from RDBMS to NoSQL + SQL 🌟",
+      "url": "https://www.linkedin.com/pulse/how-evolve-from-rdbms-nosql-sql-jim-scott",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Detailed blueprint for migrating legacy relational databases to a hybrid SQL/NoSQL polyglot persistence design. Explores data modeling normalization adjustments, write path segregation, and dual-run synchronization mechanisms."
+    },
+    {
+      "title": "MongoDB Cloud Manager",
+      "url": "https://www.youtube.com/watch?v=bB57HKeOvmw&feature=youtu.be",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Video demonstration of MongoDB Cloud Manager's deployment automation capabilities. Explores point-in-time recovery setups, dynamic alerting rules, and multi-node cluster provisioning in public cloud networks."
+    },
+    {
+      "title": "sysadminxpert.com: Demystifying NoSQL Databases 🌟",
+      "url": "https://sysadminxpert.com/demystifying-nosql-databases",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Operational primer breaking down NoSQL storage engine architectures, write-ahead logging (WAL), memtables, and dynamic partitioning strategies. Provides systems engineers with performance diagnostic techniques for high-throughput nodes."
+    },
+    {
+      "title": "thenewstack.io: Deploy MongoDB in a Container, Access It Outside the Cluster",
+      "url": "https://thenewstack.io/deploy-mongodb-in-a-container-access-it-outside-the-cluster",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Addresses networking patterns required to expose in-cluster containerized MongoDB services to external application clients safely, discussing NodePorts, external LoadBalancers, and routing constraints."
+    },
+    {
+      "title": "thenewstack.io: Why Choose a NoSQL Database? There Are Many Great Reasons",
+      "url": "https://thenewstack.io/why-choose-a-nosql-database-there-are-many-great-reasons",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes functional arguments for adopting NoSQL engines within enterprise tech stacks. Explores rapid schema iterations, telemetry data streaming integration, and multi-datacenter active-active high-availability patterns."
+    },
+    {
+      "title": "stackoverflow.blog: Have the tables turned on NoSQL?",
+      "url": "https://stackoverflow.blog/2021/01/14/have-the-tables-turned-on-nosql",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An analysis of post-hype NoSQL database adoption, highlighting the rise of NewSQL and modern distributed relational engines. Evaluates operational trade-offs regarding eventual consistency pain points in heavy transactional pipelines."
+    },
+    {
+      "title": "NoSQL Databases: a Survey and Decision Guidance",
+      "url": "https://medium.baqend.com/nosql-databases-a-survey-and-decision-guidance-ea7823a822d",
+      "year": "2019",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A scientific taxonomy and decision model for selecting non-relational database architectures. Synthesizes transactional consistency models, consistency guarantees (PACELC), and performance characteristics under multi-regional replication topologies."
+    },
+    {
+      "title": "Connecting to your MongoDB at MongoLab",
+      "url": "https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Connecting to your MongoDB at MongoLab: Curated technical resource in Nosql."
+    },
+    {
+      "title": "intellipaat.com: NoSQL vs. SQL - Difference between SQL and NoSQL",
+      "url": "https://intellipaat.com/blog/nosql-vs-sql-what-is-better",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comparative breakdown of relational databases against non-relational storage engines. Outlines key differentiators such as dynamic schema definitions, vertical vs horizontal scalability vectors, and CAP theorem profiles."
+    },
+    {
+      "title": "MongoDB Tools - Admin GUIs, Monitoring and Other Good Stuff",
+      "url": "https://mongodb-tools.com",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curated index of key administrative GUIs, monitoring agents, and helper utilities for the MongoDB engine. Streamlines administration, schema analysis, and query optimization workflows."
+    },
+    {
+      "title": "dev.to: NoSQL Database Design for E-Commerce Apps in 2021",
+      "url": "https://dev.to/danielkolb/nosql-database-design-for-e-commerce-apps-in-2021-390e",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pragmatic application of document-oriented schemas to modern digital commerce platforms. Discusses design patterns for cart state retention, product catalog nesting, and denormalization workflows optimized for low-latency retrieval."
+    },
+    {
+      "title": "hashinteractive.com: MONGODUMP AND MONGORESTORE VS MONGOEXPORT AND MONGOIMPORT",
+      "url": "https://hashinteractive.com/blog/mongodump-and-mongorestore-vs-mongoexport-and-mongoimport",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Differentiates native utility commands: mongodump/mongorestore (BSON binary backup for full disaster recovery) vs mongoexport/mongoimport (JSON/CSV semantic exports ideal for external analytics)."
+    },
+    {
+      "title": "zdnet.com: SQL, NoSQL? What's the difference these days?",
+      "url": "https://www.zdnet.com/article/sql-nosql-whats-the-difference-these-days",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates the modern convergence of SQL and NoSQL engines. Highlights how traditional relational engines added JSON/document support while NoSQL databases implemented ACID transactional mechanics, blurring historical architectural lines."
+    },
+    {
+      "title": "thoughtworks.com: NoSQL Databases, an overview",
+      "url": "https://www.thoughtworks.com/insights/blog/nosql-databases-overview",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Thoughtworks overview detailing horizontal scaling paradigms, schema flexibility, and non-relational query models. Establishes critical architectural criteria for selecting optimal distributed databases inside microservices environments."
+    },
+    {
+      "title": "Avoiding pitfalls running Mongo 3.2 in Docker on OSX",
+      "url": "https://iainhunter.wordpress.com/2016/01/12/avoiding-pitfalls-running-mongo-3-2-in-docker-on-osx",
+      "year": "2016",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Analyzes historical performance bottlenecks and host volume-mounting complications when virtualizing MongoDB 3.2 on macOS Docker setups. Remains as a reference for handling localized hypervisor file lockups."
+    },
+    {
+      "title": "The Evolution of Cassandra Data Movement at Netflix",
+      "url": "https://netflixtechblog.com/the-evolution-of-cassandra-data-movement-at-netflix-6e13329c80a1?gi=b9ccc85333af&source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "Technical documentation and implementation reference for The Evolution of Cassandra Data Movement at Netflix covering Cassandra in NoSQL (netflixtechblog.com)."
+    },
+    {
+      "title": "code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage",
+      "url": "https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad?gi=73bd5bb561ae",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io)."
+    },
+    {
+      "title": "github.com/oslabs-beta: Odin's Eye",
+      "url": "https://github.com/oslabs-beta/OdinsEye",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Open-source developer utility designed to monitor distributed microservices architecture patterns, tracking internal query metrics and communication flows. Primarily active within the community sandbox."
+    },
+    {
+      "title": "Redis",
+      "url": "https://redis.io",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The documentation portal for Redis, an in-memory data store used as a cache, database, and message broker. It highlights key features like replication, clustering, and data structures (such as Streams and Sorted Sets) that power real-time apps."
+    },
+    {
+      "title": "MongoDB Tutorial – A Scalable NoSQL DB",
+      "url": "https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com)."
+    },
+    {
+      "title": "NoSQL vs. SQL: Choosing a Data Management Solution",
+      "url": "https://www.javacodegeeks.com/2015/10/nosql-vs-sql.html",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for NoSQL vs. SQL: Choosing a Data Management Solution in the NoSQL ecosystem (javacodegeeks.com)."
+    },
+    {
+      "title": "Youtube: Introduction to NoSQL by Martin Fowler",
+      "url": "https://www.youtube.com/watch?v=qI_g07C_Q5I",
+      "year": "2012",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Martin Fowler’s classic presentation detailing NoSQL database paradigms. Analyzes key-value, document, column-family, and graph databases, clarifying aggregate-oriented modeling and performance trade-offs against relational databases."
+    },
+    {
+      "title": "Diferencias entre SQL y NoSQL ¿Sabes cuál usar?",
+      "url": "https://www.blog.facilcloud.com/noticias/sql-vs-nosql-which-one-should-i-use/?lang=es_ES",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Diferencias entre SQL y NoSQL ¿Sabes cuál usar? in the NoSQL ecosystem (blog.facilcloud.com)."
+    },
+    {
+      "title": "Query JSON Using SQL With Couchbase Query Workbench",
+      "url": "https://dzone.com/articles/query-json-using-sql-with-couchbase-query-workbenc",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Query JSON Using SQL With Couchbase Query Workbench covering Couchbase in NoSQL (dzone.com)."
+    }
+  ]
+}

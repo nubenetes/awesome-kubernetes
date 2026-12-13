@@ -1,0 +1,485 @@
+{
+  "okf_version": "0.3",
+  "slug": "caching",
+  "title": "Caching",
+  "dimension": "Networking & Service Mesh",
+  "url": "https://nubenetes.com/caching/",
+  "resource_count": 35,
+  "fresh_2025_2026_count": 7,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[CACHING]",
+    "[CDN]",
+    "[EDGE-COMPUTING]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "memcached.org",
+      "url": "https://memcached.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard distributed memory object caching system designed for extreme performance and simplicity. Utilizing multi-threaded slab allocation, Memcached continues to serve as the default high-efficiency tier for raw key-value pair lookups."
+    },
+    {
+      "title": "github.com/taubyte/tau: Tau",
+      "url": "https://github.com/taubyte/tau",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5182,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Tau is an innovative, high-performance decentralized computing platform running WebAssembly (Wasm) workloads on the edge. It integrates autonomous routing, multi-tenant serverless orchestration, and distributed transactional db sync natively without standard cloud overhead."
+    },
+    {
+      "title": "Origin Range Requests: Serving large files without range-request tuning",
+      "url": "https://blog.cloudflare.com/origin-range-requests",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CACHING]",
+        "[CDN]",
+        "[EDGE-COMPUTING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[PINGORA]",
+        "[RUST]"
+      ],
+      "summary": "Cloudflare has completely re-architected its range-request caching layer using Pingora to dynamically coordinate partial fetches and prevent origin bandwidth waste. Live metrics indicate this unified byte-range coordination drops R2 object storage p99 latency by 50% without requiring manual chunk size tuning. This represents a significant architectural shift in CDN design, optimizing multi-gigabyte object delivery and AI model artifact distribution at the edge."
+    },
+    {
+      "title": "Hitch - scalable TLS proxy. Hitch is a libev-based high performance SSL/TLS proxy by Varnish Software",
+      "url": "https://www.hitch-tls.org",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Hitch is a highly scalable, multi-threaded TLS proxy designed to terminate SSL/TLS connections efficiently and route unencrypted traffic back to local services like Varnish. Built on libev, it effortlessly scales to tens of thousands of simultaneous connections on modern multi-core server processors."
+    },
+    {
+      "title": "architecturenotes.co: Redis Explained 🌟🌟",
+      "url": "https://architecturenotes.co/p/redis",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An exceptional, visually illustrated deep-dive analyzing Redis execution cycles, single-threaded multiplexing event loops, and data structural formats. Demystifies complex operational mechanisms such as AOF/RDB persistence and memory eviction strategies."
+    },
+    {
+      "title": "github.com/mittwald/kube-httpcache",
+      "url": "https://github.com/mittwald/kube-httpcache",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": 314,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineered Kubernetes-native HTTP caching platform that bundles Varnish with a specialized controller sidecar. It queries Kubernetes API endpoints directly to dynamically reconstruct and scale Varnish backend configurations without requiring manual server reloads."
+    },
+    {
+      "title": "github.com/IBM/varnish-operator",
+      "url": "https://github.com/IBM/varnish-operator",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 69,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "A specialized Kubernetes Operator developed by IBM to deploy, manage, and scale Varnish Cache setups natively within container orchestrators. Although useful for cloud-native setups, in 2026 it faces stiff competition from service meshes offering in-built caching proxies."
+    },
+    {
+      "title": "faun.pub: Redis High availability with Sentinel on Kubernetes(K8s)",
+      "url": "https://faun.pub/redis-high-availability-with-sentinel-on-kubernetes-k8s-a1d67842e0ce?gi=131c0b8b3a24",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Redis High availability with Sentinel on Kubernetes(K8s) covering Redis in Caching (faun.pub)."
+    },
+    {
+      "title": "Red Hat Enterprise Linux Blog. Tag: Varnish",
+      "url": "https://www.redhat.com/en/blog/channel/red-hat-enterprise-linux",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Red Hat Enterprise Linux Blog. Tag: Varnish covering Varnish in Caching (redhat.com)."
+    },
+    {
+      "title": "HAProxy",
+      "url": "https://www.haproxy.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "HAProxy is an industry-standard, high-performance TCP/HTTP load balancer and proxy. It is widely praised for its raw event-driven architecture, rich session routing mechanisms, security structures, and efficiency."
+    },
+    {
+      "title": "Varnish Cache",
+      "url": "https://www.varnish.org/index.html",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Varnish Cache is an extremely fast, thread-optimized HTTP reverse proxy and cache director. It provides the powerful Varnish Configuration Language (VCL) allowing platform engineers to define custom request routing at the cache edge."
+    },
+    {
+      "title": "varnish-software.com",
+      "url": "https://www.varnish-software.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Commercial portal for Varnish Software. It showcases enterprise extensions, massive cache storage configurations, real-time metrics dashboards, and distributed high-availability features built to scale globally."
+    },
+    {
+      "title": "imperva.com: CDN Caching",
+      "url": "https://www.imperva.com/learn/performance/cdn-caching",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational performance guide exploring edge caching. It provides comprehensive details covering HTTP headers (Cache-Control, ETags), TTL policy mechanics, and real-time purge requests."
+    },
+    {
+      "title": "haproxy.com: The HAProxy Enterprise WAF 🌟",
+      "url": "https://www.haproxy.com/blog/the-haproxy-enterprise-waf",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Product portal for HAProxy's Enterprise Web Application Firewall (WAF). It reviews native layer 7 filtering options, custom protection rule sets, and performance profiles designed to mitigate OWASP risks at high traffic volume."
+    },
+    {
+      "title": "Redis",
+      "url": "https://redis.io",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The documentation portal for Redis, an in-memory data store used as a cache, database, and message broker. It highlights key features like replication, clustering, and data structures (such as Streams and Sorted Sets) that power real-time apps."
+    },
+    {
+      "title": "surfingcomplexity.blog: Cache invalidation really is one of the hardest problems in computer science",
+      "url": "https://surfingcomplexity.blog/2022/11/25/cache-invalidation-really-is-one-of-the-hardest-things-in-computer-science",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical exploration detailing the complex nature of distributed cache invalidation strategies. It breaks down systemic issues with race conditions, expiration parameters, and multi-region database sync mechanisms."
+    },
+    {
+      "title": "fedoramagazine.org: Varnish: Your site faster and more stable",
+      "url": "https://fedoramagazine.org/varnish-site-faster-stable",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "A practical system administration guide demonstrating how to set up, secure, and monitor Varnish Cache on enterprise Linux configurations to handle surge traffic and ensure static file acceleration."
+    },
+    {
+      "title": "varnish-cache.org: Installation on RedHat",
+      "url": "https://vinyl-cache.org/docs/trunk/installation/index.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deployment documentation detailing how to install and configure Varnish Cache on RedHat Enterprise Linux. Focuses on setting up Varnish as an edge reverse-proxy caching layer to handle high-concurrency HTTP/S read operations in web services."
+    },
+    {
+      "title": "developers.redhat.com: Red Hat Data Grid 8.0 brings new server architecture, improved REST API, and more",
+      "url": "https://developers.redhat.com/blog/2020/04/13/red-hat-data-grid-8-0-brings-new-server-architecture-improved-rest-api-and-more",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical release evaluation showcasing Red Hat Data Grid 8.0's updated cloud-native engine. It details the lightweight server container footprint, modern REST API integration pathways, and advanced CLI automation."
+    },
+    {
+      "title": "digitalocean.com: How To Speed Up Static Web Pages with Varnish Cache Server on Ubuntu 20.04",
+      "url": "https://www.digitalocean.com/community/tutorials/how-to-speed-up-static-web-pages-with-varnish-cache-server-on-ubuntu-20-04",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A hands-on installation manual detailing how to integrate Varnish Cache on Ubuntu VM environments to accelerate static content delivery. Serves as an excellent foundational reference for monolithic deployments and non-containerized reverse proxies."
+    },
+    {
+      "title": "The Varnish Book",
+      "url": "https://info.varnish-software.com/the-varnish-book",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The definitive technical documentation book for Varnish configurations. It provides advanced tutorials on VCL architecture, Edge Side Includes (ESI) structures, security rules, and performance analysis."
+    },
+    {
+      "title": "highscalability.com: Building nginx and Tarantool based services 🌟",
+      "url": "https://highscalability.com/blog/2016/2/17/building-nginx-and-tarantool-based-services.html",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural breakdown of low-latency services combining Nginx and the Tarantool in-memory database. Highlights how custom application routing directly bypassing intermediate application runtimes yields astronomical throughput with sub-millisecond delays."
+    },
+    {
+      "title": "Red Hat JBoss Data Grid is Not Just for Caching Java Objects Anymore 🌟",
+      "url": "https://thenewstack.io/red-hat-jboss-data-grid-not-just-storing-java-objects-anymore",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A historical overview detailing JBoss Data Grid's architectural transition. It explains how the grid progressed from a simple JVM object store into a high-capacity, language-agnostic distributed cache."
+    },
+    {
+      "title": "Nginx: a caching, thumbnailing, reverse proxying image server? 🌟",
+      "url": "https://charlesleifer.com/blog/nginx-a-caching-thumbnailing-reverse-proxying-image-server-",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structural configuration showcase demonstrating Nginx's ability to act as a real-time, lightweight image resizing proxy using its native image filter module. Illustrates the power of Nginx as an all-in-one low-footprint media engine."
+    },
+    {
+      "title": "Slideshare: Caching",
+      "url": "https://www.slideshare.net/NasceniaIT/brown-bag-caching-rafi-faisal-48694442",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A fundamental slide presentation mapping out early caching architectures. It provides high-level overviews of browser cache policies, reverse proxy structures, CDN nodes, and database query caches."
+    },
+    {
+      "title": "slideshare: Haproxy best practice",
+      "url": "https://www.slideshare.net/haproxytech/haproxy-best-practice",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A collection of engineering best practices for building highly available HAProxy configurations. It covers multi-tenant rate limiting, connection pooling limits, SSL offloading patterns, and syslog configurations."
+    },
+    {
+      "title": "slideshare: Haproxy web performance",
+      "url": "https://www.slideshare.net/haproxytech/haproxy-web-performance-55536394",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical presentation slides focusing on HAProxy optimizations. It targets key configurations for decreasing response latency, including Keep-Alive tuning, memory buffers, and HTTP protocol compression."
+    },
+    {
+      "title": "slideshare: Load Balancing MySQL with HAProxy",
+      "url": "https://www.slideshare.net/Severalnines/load-balancing-mysql-with-haproxy-webinar-replay-english-44071270",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Slide presentation focused on load balancing MySQL database backends. It illustrates TCP level health checks, read/write splitting, query redirection patterns, and seamless failover configurations."
+    },
+    {
+      "title": "slideshare: Performance Tuning of HAProxy for Database Load Balancing",
+      "url": "https://www.slideshare.net/Severalnines/haproxy-mysql-slides",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep technical slide deck illustrating OS and kernel-level optimizations for HAProxy. It details socket buffer limits, epoll utilization, and high-concurrency TCP handshake tunings for databases."
+    },
+    {
+      "title": "slideshare: Varnish - Tips & Tricks - 4Developers 2015",
+      "url": "https://www.slideshare.net/piotrpasich/varnish-47199139",
+      "year": "2015",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A historical deep-dive into legacy Varnish tuning configurations, highlighting Varnish Configuration Language (VCL) tricks and early cache invalidation mechanisms. While architectural fundamentals remain sound, newer deployments leverage cloud-native operators or CDN-side configurations."
+    },
+    {
+      "title": "Nginxconf 2014. When Dynamic Becomes Static:The Next Step in Web Caching Techniques: Wim Godden",
+      "url": "https://www.youtube.com/watch?v=OssIuHbgzJY",
+      "year": "2014",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A progressive conference talk detailing advanced architectural patterns to transform dynamic responses into static cache structures. Explores proxy caching, microcaching, and purge mechanics on the Nginx reverse proxy layer to survive heavy traffic spikes."
+    },
+    {
+      "title": "slideshare: How To Set Up SQL Load Balancing with HAProxy",
+      "url": "https://www.slideshare.net/Severalnines/severalnines-ha-proxyjul20143",
+      "year": "2014",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A step-by-step instructional slide deck detailing the setup of robust database proxies. It explores load balancing techniques, health verification agents, and transaction limits for active SQL backends."
+    },
+    {
+      "title": "Slideshare: Introduction to Redis",
+      "url": "https://www.slideshare.net/dvirsky/introduction-to-redis",
+      "year": "2013",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A legacy educational slide deck focusing on fundamental Redis data types and master-replica layouts. Helpful for conceptual framing, though modern configurations in 2026 leverage more sophisticated cluster/sentinel topologies."
+    },
+    {
+      "title": "nczonline: How content delivery networks (CDNs) work - Nov 2011",
+      "url": "https://humanwhocodes.com/blog/2011/11/29/how-content-delivery-networks-cdns-work",
+      "year": "2011",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A timeless foundational resource detailing the transport mechanics of CDNs. It details network topological distance mapping, anycast DNS, and reverse proxy caching designs for accelerating global static assets."
+    },
+    {
+      "title": "Dzone: An Introduction to Caching: How and Why We Do It 🌟",
+      "url": "https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: An Introduction to Caching: How and Why We Do It 🌟 covering Introduction to Caching in Caching (dzone.com)."
+    }
+  ]
+}

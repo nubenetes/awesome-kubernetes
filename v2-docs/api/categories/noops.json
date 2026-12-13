@@ -1,0 +1,107 @@
+{
+  "okf_version": "0.3",
+  "slug": "noops",
+  "title": "NoOps",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/noops/",
+  "resource_count": 7,
+  "fresh_2025_2026_count": 0,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "What is NoOps? The quest for fully automated IT operations",
+      "url": "https://www.cio.com/article/220351/what-is-noops-the-quest-for-fully-automated-it-operations.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An executive CIO assessment detailing the transition of corporate IT operations into automated, zero-touch infrastructures. Covers the integration of AI-driven alert systems, programmatic security gates, and GitOps deployments."
+    },
+    {
+      "title": "devops.com: Is NoOps the Future of Cloud Networking?",
+      "url": "https://devops.com/is-noops-the-future-of-cloud-networking",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates the intersection of automated networking policies and NoOps. Outlines how SDN controllers, declarative API gateways, and service mesh automated loops handle routing and network microsegmentation automatically."
+    },
+    {
+      "title": "devops.com: Up Your DevOps Game: It’s Time for NoOps",
+      "url": "https://devops.com/up-your-devops-game-its-time-for-noops",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Proposes actionable tactics for transitioning DevOps engineering pipelines into automated, serverless-first NoOps infrastructures. Discusses standardized declarative delivery flows and policy engine setups."
+    },
+    {
+      "title": "Serverless Computing: Moving from DevOps to NoOps",
+      "url": "https://devops.com/serverless-computing-moving-from-devops-to-noops",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates how serverless architectures drive NoOps execution. Emphasizes shifting operations responsibilities (e.g., node provisioning, patching, scaling) to public cloud platforms, allowing developers to focus strictly on code components."
+    },
+    {
+      "title": "zdnet: There's no ops like NoOps: the next evolution of DevOps",
+      "url": "https://www.zdnet.com/article/theres-no-ops-like-noops-the-next-evolution-of-devops",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical piece evaluating the long-term migration of standard enterprise DevOps frameworks into a NoOps paradigm. Discusses how cloud-native serverless, PaaS platforms, and policy-as-code models reduce manually managed compute resources."
+    },
+    {
+      "title": "7 arguments against NoOps",
+      "url": "https://techbeacon.com/enterprise-it/7-arguments-against-noops",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A counter-narrative presenting real-world arguments against complete operational automation (NoOps). Highlights risks associated with opaque debugging, provider lock-in, compliance gaps, and complex on-prem infrastructure demands."
+    },
+    {
+      "title": "Dzone: What Is NoOps?",
+      "url": "https://dzone.com/articles/what-is-noops",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Dzone: What Is NoOps? in the Noops ecosystem (dzone.com)."
+    }
+  ]
+}

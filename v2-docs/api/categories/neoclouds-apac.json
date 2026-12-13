@@ -1,0 +1,280 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-apac",
+  "title": "Asia-Pacific Neoclouds & AI Clouds",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-apac/",
+  "resource_count": 18,
+  "fresh_2025_2026_count": 18,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[NEOCLOUD]",
+    "[LLM]",
+    "[MLOPS]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "E2E Networks: Listed Indian TIR AI Cloud Platform",
+      "url": "https://www.e2enetworks.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[MLOPS]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Publicly listed Indian sovereign cloud provider offering NVIDIA H100/H200 clusters, InfiniBand fabric, and TIR MLOps Workbench with rupee billing under MEITY/IndiaAI empanelment."
+    },
+    {
+      "title": "Firmus and Sustainable Metal Cloud (Singapore and Australia)",
+      "url": "https://firmus.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Immersion-cooled HyperCube AI Factory engineering company co-operating Sustainable Metal Cloud across Singapore and Tasmania (100% hydro) at up to 50% lower power consumption."
+    },
+    {
+      "title": "GMO Internet Group: Japanese Sovereign GPU Cloud",
+      "url": "https://www.gmo.jp/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Japanese cloud and infrastructure group rolling out domestic METI-supported NVIDIA H200 GPU cloud capacity tailored for Japanese enterprise and startups under APPI governance."
+    },
+    {
+      "title": "IndiaAI Mission: Sovereign Compute Portal",
+      "url": "https://indiaai.gov.in",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Government of India national program empaneling tens of thousands of subsidized domestic GPUs (across Yotta, E2E, Neysa, Jio, Tata) to democratize Indian AI development."
+    },
+    {
+      "title": "Macquarie Data Centres Sovereign AI Campuses (Australia)",
+      "url": "https://macquariedatacentres.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Australian sovereign data center operator (Sydney IC3 Super West and Canberra Bunker campuses) certified to Australian Government ISM / IRAP Strategic levels for defence and enterprise AI."
+    },
+    {
+      "title": "NEXTDC Australian AI-Ready Tier IV Data Centers",
+      "url": "https://www.nextdc.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Australia's premier IRAP-certified sovereign data center operator deploying high-density direct-to-chip liquid cooling across Sydney (S3/S4) and Melbourne (M3/M4) for NVIDIA AI Factories."
+    },
+    {
+      "title": "Neysa: Velocis AI Acceleration Cloud (India)",
+      "url": "https://neysa.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[MLOPS]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Mumbai-founded AI Neocloud delivering managed InfiniBand GPU clusters, AI-native observability, and end-to-end MLOps lifecycle platforms across India and emerging markets."
+    },
+    {
+      "title": "NHN Cloud National AI Data Center (Gwangju)",
+      "url": "https://www.nhncloud.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Korean cloud operator managing the Gwangju National AI Data Center packed with thousands of GPU accelerators powering Korean SMEs and public AI platforms."
+    },
+    {
+      "title": "Preferred Networks (Tokyo): Custom AI Silicon and Supercomputers",
+      "url": "https://preferred.jp/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Japanese frontier AI engineering firm building MN-Core accelerators, sovereign enterprise LLMs (PLaMo), and domestic high-efficiency supercomputing clouds."
+    },
+    {
+      "title": "ResetData Sovereign Liquid-Cooled Cloud (Australia)",
+      "url": "https://resetdata.com.au",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Australian NVIDIA Partner deploying immersion-cooled sovereign AI data centers directly inside CBD facilities for low-latency financial and government inference."
+    },
+    {
+      "title": "Sakura Internet: Japanese Cloud and Koukaryoku AI",
+      "url": "https://www.sakura.ad.jp",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "METI-backed Japanese domestic cloud champion operating Ishikari renewable-powered container data centers equipped with thousands of NVIDIA H100/B200 accelerators for Japanese sovereign AI."
+    },
+    {
+      "title": "Sify Technologies NVIDIA DGX-Ready AI Data Centers (India)",
+      "url": "https://www.sifytechnologies.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Carrier-neutral Indian data center and cloud operator running liquid-cooled NVIDIA DGX-ready campuses across Mumbai, Chennai, Noida, Bangalore, and Hyderabad."
+    },
+    {
+      "title": "Singtel RE:AI Sovereign AI Cloud (ASEAN)",
+      "url": "https://re-ai.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Singtel Digital InfraCo sovereign AI cloud delivering GPU-as-a-Service and Nxera liquid-cooled AI data centers across Singapore, Thailand, and Indonesia."
+    },
+    {
+      "title": "SoftBank Sovereign AI Data Center Initiative",
+      "url": "https://www.softbank.jp/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "SoftBank infrastructure group constructing domestic Japanese NVIDIA Blackwell/GB200 AI factories and Distributed AI-RAN compute nodes backed by Japanese government subsidies."
+    },
+    {
+      "title": "Sustainable Metal Cloud (SMC GPU Neocloud)",
+      "url": "https://smc.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Singapore/Australian NVIDIA Cloud Partner running total-liquid-immersion H100/B200 InfiniBand AI pods with high energy density and flat Asia-Pacific enterprise pricing."
+    },
+    {
+      "title": "Tata Communications AI Cloud Infrastructure",
+      "url": "https://www.tatacommunications.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Global Indian enterprise telco and cloud provider rolling out sovereign NVIDIA accelerated cloud fabric integrated across Mumbai and Chennai subsea hubs."
+    },
+    {
+      "title": "Yotta Shakti Cloud: India Sovereign NVIDIA Supercloud",
+      "url": "https://shakticloud.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Mumbai/Panvel NVIDIA NCP leader operating India's largest liquid-cooled H100/B200 InfiniBand superclusters built natively for DPDP Act compliance and Indic LLMs."
+    },
+    {
+      "title": "YTL Power International Green AI Campus (Johor, Malaysia)",
+      "url": "https://www.ytlpowerinternational.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Malaysian utility-backed developer constructing a 500 MW solar-powered Sea/NVIDIA AI data center park in Johor adjacent to Singapore."
+    }
+  ]
+}

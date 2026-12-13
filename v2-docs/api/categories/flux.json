@@ -1,0 +1,373 @@
+{
+  "okf_version": "0.3",
+  "slug": "flux",
+  "title": "Flux",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/flux/",
+  "resource_count": 27,
+  "fresh_2025_2026_count": 7,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "github: Flux Version 2",
+      "url": "https://github.com/fluxcd/flux2",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 8490,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official active repository for Flux v2. Rebuilt from the ground up as a set of Kubernetes controllers (GitOps Toolkit) to allow decoupled, highly parallel reconciliation of Git configurations."
+    },
+    {
+      "title": "github.com/onedr0p/flux-cluster-template: Template for deploying k3s backed by Flux",
+      "url": "https://github.com/onedr0p/cluster-template",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2760,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A production-grade template repository for provisioning home-lab and enterprise-edge K3s clusters managed end-to-end via Flux GitOps. Fully integrates essential platform components including Prometheus/Grafana stacks, cert-manager, Renovate, and automated ingress. Live Grounding confirms this is the premier community blueprint for building highly resilient, git-driven lightweight clusters."
+    },
+    {
+      "title": "github.com/flux-iac/tofu-controller",
+      "url": "https://github.com/flux-iac/tofu-controller",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1720,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The successor to the TF-controller, this project provides a Kubernetes custom controller designed to reconcile OpenTofu and Terraform resources natively using GitOps principles. Live Grounding indicates that in 2026, the Tofu-Controller is highly valued across enterprise systems, allowing teams to seamlessly declare infrastructure dependencies directly in Git alongside their Kubernetes applications."
+    },
+    {
+      "title": "github: Flux",
+      "url": "https://github.com/fluxcd/flux",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 6856,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "The deprecated and archived GitHub repository for the original Flux v1 GitOps engine. Completely succeeded by the microservice-driven, decoupled Flux v2 architecture."
+    },
+    {
+      "title": "fluxcd.io: How to GitOps Your Terraform",
+      "url": "https://fluxcd.io/blog/2022/09/how-to-gitops-your-terraform",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces declarative lifecycle management of Terraform-provisioned infrastructure resources using Kubernetes custom controllers. Highlights how reconciling Terraform state within the control plane eliminates state drift. Live Grounding reveals that this controller-driven paradigm has matured, bridging the gap between application-level GitOps and platform-level infrastructure provisioning."
+    },
+    {
+      "title": "solo.io: The 3 best ways to use Flux and Flagger for GitOps with your Envoy Proxy API gateways",
+      "url": "https://www.solo.io/blog/the-3-best-ways-to-use-flux-and-flagger-for-gitops-with-your-envoy-proxy-api-gateways",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Outlines integration patterns for orchestrating progressive delivery at the ingress boundary using Flux, Flagger, and Envoy-based gateways. Evaluates traffic-shifting methodologies including canary deployments, A/B testing, and blue-green releases. Live Grounding confirms Envoy-based ingress traffic shaping remains the de facto method for automated canary analysis in cloud-native topologies."
+    },
+    {
+      "title": "gist.github.com: GitOps for Helm Users 🌟",
+      "url": "https://gist.github.com/scottrigby/a1a42c3292ec7899837c578ffdaaf92a",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive developer-focused outline addressing the conceptual transition from manual Helm installations to fully automated Helm Controller reconciliations in Flux. Live Grounding emphasizes that treating Helm charts as declarative artifacts rather than CLI actions represents the core shift to reliable, self-healing application lifecycles inside modern Kubernetes clusters."
+    },
+    {
+      "title": "fluxcd/flux2-multi-tenancy",
+      "url": "https://github.com/fluxcd/flux2-multi-tenancy",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 610,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Demonstrates production-hardened multi-tenant configuration templates using Flux v2, establishing cryptographic and administrative boundaries via Kubernetes RBAC and ServiceAccounts. Curator Insight emphasizes its value as a secure multi-tenant bootstrap model. Live Grounding confirms that decoupling tenant namespaces while restricting cross-namespace source references is the standard for enterprise-grade shared cluster GitOps."
+    },
+    {
+      "title": "flux-subsystem-argo.github.io: GitOps Terraform Resources with Argo CD and Flux Subsystem for Argo",
+      "url": "https://flux-subsystem-argo.github.io/website/tutorials/terraform",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Examines the integration of Flux's specialized controller capabilities with Argo CD's visual application management via the Flux Subsystem for Argo (FSA). Highlights the declarative orchestration of Terraform/OpenTofu resources. Live Grounding notes that while hybrid Argo-Flux architectures exist, most modern 2026 enterprise teams prefer consolidated control planes (e.g., pure Crossplane or pure Tofu-Controller) to limit orchestration overhead."
+    },
+    {
+      "title": "fluxcd.io: GitOps Without Leaving your IDE",
+      "url": "https://fluxcd.io/blog/2022/09/gitops-without-leaving-your-ide",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the developer experience enhancements enabled by VS Code extensions for Flux, permitting local validation, visualization, and manual reconciliation of GitOps resources. Live Grounding illustrates that integrating validation tools directly into local IDE systems dramatically decreases shift-left deployment cycles and minimizes syntax/runtime misconfigurations prior to Git commits."
+    },
+    {
+      "title": "thenewstack.io: Deploy Stateful Workloads on Kubernetes with Ondat and FluxCD",
+      "url": "https://thenewstack.io/deploy-stateful-workloads-on-kubernetes-with-ondat-and-fluxcd",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores deploying resilient, stateful microservices using Ondat (formerly StorageOS) as a persistent software-defined storage layer combined with Flux for deployment state synchronization. Live Grounding notes that while Ondat offered advanced CSI-driven capabilities, consolidation in the cloud-native storage sector has shifted focus toward alternatives like Longhorn, Rook/Ceph, or cloud-managed block storage."
+    },
+    {
+      "title": "alexander.holbreich.org: (Typical) journey towards full GitOps with Flux",
+      "url": "https://alexander.holbreich.org/gitops-journey",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Chronicles an incremental architectural transition to declarative GitOps state management using Flux. Synthesizes real-world progression from initial push-based deployment topologies to pull-based continuous delivery loops. Live Grounding validates that this paradigm remains fundamental for cloud-native configurations, mitigating configuration drift through active reconciliation."
+    },
+    {
+      "title": "dirien/pulumi-civo-flux-bucket",
+      "url": "https://github.com/dirien/pulumi-civo-flux-bucket",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": 0,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Provides a practical blueprint for bootstrapping a Civo Kubernetes cluster utilizing Pulumi for resource provision and establishing Flux GitOps configuration using Object Storage (S3-compatible buckets) as the source of truth. Live Grounding reveals that utilizing object storage instead of git repositories offers lower latency and bypassing Git API rate limits, serving as a highly specialized but viable alternative in modern multi-cloud pipelines."
+    },
+    {
+      "title": "blog.aenix.io: Argo CD vs Flux CD",
+      "url": "https://blog.aenix.io/argo-cd-vs-flux-cd-7b1d67a246ca?gi=0a8d792b3223",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.aenix.io: Argo CD vs Flux CD covering ArgoCD vs FluxCD in Flux (blog.aenix.io)."
+    },
+    {
+      "title": "itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux)",
+      "url": "https://itnext.io/managing-kubernetes-secrets-securely-with-gitops-b8174b4f4d30?gi=46bee77069f8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux) covering Introduction in Flux (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Flux CD: Getting Started",
+      "url": "https://levelup.gitconnected.com/flux-cd-getting-started-1a06671d718f?gi=07cecdbbf4e8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Flux CD: Getting Started covering Introduction in Flux (levelup.gitconnected.com)."
+    },
+    {
+      "title": "Flux",
+      "url": "https://fluxcd.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The main ecosystem page for Flux, a CNCF Graduated tool designed for GitOps continuous delivery. Keeps Kubernetes clusters synchronized with version-controlled repositories, supporting declarations via Helm, Kustomize, and native YAML."
+    },
+    {
+      "title": "toolkit.fluxcd.io: GitOps Toolkit 🌟",
+      "url": "https://fluxcd.io/flux",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the modular architecture of Flux v2 (source-controller, kustomize-controller, helm-controller, notification-controller). Allows platform teams to customize GitOps engines using dedicated custom resource definitions."
+    },
+    {
+      "title": "docs.microsoft.com: Configurations and GitOps with Azure Arc enabled Kubernetes",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Microsoft's guide to deploying enterprise multi-cluster configurations using Azure Arc integrated with Flux v2 GitOps extensions. Enables unified policy-driven application deployment across hybrid cloud estates."
+    },
+    {
+      "title": "thenewstack.io: GitOps at Home: Automate Code Deploys with Kubernetes and Flux",
+      "url": "https://thenewstack.io/gitops-at-home-automate-code-deploys-with-kubernetes-and-flux",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical walkthrough for setting up self-hosted GitOps pipelines on homelabs or small clusters using Flux. Highlights automated deployment routines and resource orchestration."
+    },
+    {
+      "title": "blog.sldk.de: Introduction to GitOps on Kubernetes with Flux v2 🌟",
+      "url": "https://blog.sldk.de/2021/02/introduction-to-gitops-on-kubernetes-with-flux-v2",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A clear introduction to the fundamental architecture of Flux v2. Explains key resources including GitRepository, Kustomization, and how they combine to deploy reliable workloads."
+    },
+    {
+      "title": "docs.fluxcd.io",
+      "url": "https://docs.fluxcd.io/en/1.22.2",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Archived reference documentation for the legacy Flux v1 orchestrator. Left online purely as historical reference; teams must use modern Flux v2 systems for controller architectures and security controls."
+    },
+    {
+      "title": "A Complete Step by Step Guide to Implementing a GitOps Workflow with Flux 🌟",
+      "url": "https://managedkube.com/gitops/flux/weaveworks/guide/tutorial/2020/05/01/a-complete-step-by-step-guide-to-implementing-a-gitops-workflow-with-flux.html",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An early step-by-step tutorial outlining GitOps workflows with original Flux tools. Offers historical context but must be updated to Flux v2 and the modern GitOps Toolkit conventions."
+    },
+    {
+      "title": "alicegg.tech: Managing a Kubernetes cluster with Helm and FluxCD",
+      "url": "https://alicegg.tech/2020/11/09/helm",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed architectural analysis of managing Helm releases within Flux GitOps pipelines. Explores automated release upgrades, HelmRepository declarations, and rollback mechanisms."
+    },
+    {
+      "title": "cncf.io: Flux: Server-side reconciliation is coming",
+      "url": "https://www.cncf.io/blog/2021/10/07/server-side-reconciliation-is-coming",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for cncf.io: Flux: Server-side reconciliation is coming covering Introduction in Flux (cncf.io)."
+    },
+    {
+      "title": "dzone.com: GitOps: Flux vs Argo CD 🌟",
+      "url": "https://dzone.com/articles/gitops-flux-vs-argo-cd",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: GitOps: Flux vs Argo CD 🌟 covering ArgoCD vs FluxCD in Flux (dzone.com)."
+    },
+    {
+      "title": "dzone: Developing Applications on Multi-tenant Clusters With Flux and Kustomize",
+      "url": "https://dzone.com/articles/developing-applications-on-multitenant-clusters-wi",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Developing Applications on Multi-tenant Clusters With Flux and Kustomize covering Introduction in Flux (dzone.com)."
+    }
+  ]
+}

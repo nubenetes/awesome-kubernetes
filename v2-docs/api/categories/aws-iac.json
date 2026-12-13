@@ -1,0 +1,300 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws-iac",
+  "title": "AWS IaC",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws-iac/",
+  "resource_count": 21,
+  "fresh_2025_2026_count": 3,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "former2.com",
+      "url": "https://former2.com",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Former2 is an industry-standard open-source browser utility that imports active AWS configurations and outputs valid CloudFormation, Terraform, or AWS CDK structures. Running client-side to protect credentials, it simplifies migrating manually provisioned resources into structured Git repositories."
+    },
+    {
+      "title": "Everything after code, as code",
+      "url": "https://www.pulumi.com/blog/everything-after-code-as-code",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural synthesis by Joe Duffy introducing Pulumi Delivery and Pulumi Agents to unify post-merge release pipelines and production-to-PR agentic remediation under code."
+    },
+    {
+      "title": "onecloudplease.com: Console Recorder for AWS",
+      "url": "https://onecloudplease.com/project/console-recorder",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Console Recorder for AWS is a developer browser extension that records API actions within the AWS Console and translates them into Terraform or CloudFormation scripts. It provides a quick way to generate code while manually configuring resources for prototyping."
+    },
+    {
+      "title": "Accelerate your infrastructure deployments by up to 4x with AWS CloudFormation Express mode",
+      "url": "https://aws.amazon.com/blogs/aws/accelerate-your-infrastructure-deployments-by-up-to-4x-with-aws-cloudformation-express-mode",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Accelerate your infrastructure deployments by up to 4x with AWS CloudFormation Express mode covering AWS CloudFormation in AWS IaC (aws.amazon.com)."
+    },
+    {
+      "title": "aws.amazon.com: Generate AWS CloudFormation templates and AWS CDK apps for existing AWS resources in minutes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/02/aws-cloudformation-templates-cdk-apps-minutes",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "This AWS updates overview introduces native tooling that scans active AWS infrastructures and outputs valid CloudFormation templates or CDK setups. It simplifies bringing legacy, manually configured environments under unified infrastructure-as-code management."
+    },
+    {
+      "title": "AWS CloudFormation introduces Git management of stacks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-cloudformation-git-management-stacks",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "AWS CloudFormation native Git integration allows deployment stacks to synchronize directly with repositories in GitHub, GitLab, and Bitbucket. This feature simplifies continuous delivery of infrastructure, reducing dependencies on third-party CI pipelines."
+    },
+    {
+      "title": "Accelerate infrastructure as code development with open source Former2",
+      "url": "https://aws.amazon.com/blogs/opensource/accelerate-infrastructure-as-code-development-with-open-source-former2",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This AWS blog post reviews the integration of Former2 into migration workflows. It demonstrates how to securely parse live AWS API parameters to generate accurate, deployable templates for complex networking configurations and database deployments."
+    },
+    {
+      "title": "cloudkatha.com: How to Configure AWS SQS Dead Letter Queue using CloudFormation",
+      "url": "https://cloudkatha.com/how-to-configure-aws-sqs-dead-letter-queue-using-cloudformation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This hands-on guide details how to configure resilient AWS SQS messaging architectures, with a focus on provisioning dedicated SQS Dead Letter Queues (DLQs) using CloudFormation. Explains configuration properties like RedrivePolicies and maxReceiveCount settings."
+    },
+    {
+      "title": "cloudkatha.com: How to Create an S3 Bucket using CloudFormation",
+      "url": "https://cloudkatha.com/how-to-create-an-s3-bucket-using-cloudformation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A foundational tutorial detailing the YAML patterns required to create and lock down basic AWS S3 buckets inside CloudFormation templates. It details parameters for versioning rules, basic access controls, and server-side encryption."
+    },
+    {
+      "title": "cloudkatha.com: How to Create IAM Role using CloudFormation",
+      "url": "https://cloudkatha.com/how-to-create-iam-role-using-cloudformation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This tutorial covers how to write secure IAM roles with trust relationships and inline permissions policies using CloudFormation. It helps developers enforce least-privilege configurations for cross-service authentication."
+    },
+    {
+      "title": "cloudkatha.com: How to Setup S3 Bucket CORS Configuration using CloudFormation",
+      "url": "https://cloudkatha.com/how-to-setup-s3-bucket-cors-configuration-using-cloudformation",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical step-by-step developer tutorial outlining how to declare and format AWS S3 Bucket CORS rules using declarative CloudFormation YAML schemas. Explains proper syntax structures for configuring origins, allowed methods, headers, and security metrics."
+    },
+    {
+      "title": "cloudkatha.com: How to use CloudFormation to Create SNS Topic and Subscription",
+      "url": "https://cloudkatha.com/how-to-use-cloudformation-to-create-sns-topic-and-subscription",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This developer guide explains how to define and deploy AWS SNS topics and subscribe target endpoints using CloudFormation. It provides clear configurations for setting up decoupled, event-driven publish-subscribe messaging systems."
+    },
+    {
+      "title": "youtube.com: AWS Cloud Complete Bootcamp Course - CloudFormation | freeCodeCamp 🌟",
+      "url": "https://www.youtube.com/watch?v=zA8guDqfv40",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive, open-access video bootcamp by freeCodeCamp focusing on AWS CloudFormation. Teaches declarative resource provisioning, nested templates, drift detection, and deployment strategies for managing large AWS architectures as code."
+    },
+    {
+      "title": "cloudonaut.io: Getting Started with Free Templates for AWS CloudFormation",
+      "url": "https://cloudonaut.io/getting-started-with-aws-cf-templates",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural guide demonstrates how to deploy production-grade AWS workloads using highly optimized, open-source CloudFormation templates. It details robust configurations for basic networks (VPC), load balancing, and secure compute platforms, ensuring teams avoid common security missteps."
+    },
+    {
+      "title": "Introducing a Public Registry for AWS CloudFormation",
+      "url": "https://aws.amazon.com/es/blogs/aws/introducing-a-public-registry-for-aws-cloudformation",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The AWS CloudFormation Public Registry simplifies resource discovery, allowing platform engineers to deploy third-party resource models directly within stacks. It eliminates the need for complex, custom lambda triggers when integrating external APIs or monitoring tools."
+    },
+    {
+      "title": "luminousmen.com: A very quick introduction to the pain of AWS CloudFormation",
+      "url": "https://luminousmen.com/post/a-very-quick-introduction-to-the-pain-of-aws-cloudformation",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An objective critique analyzing the structural drawbacks of CloudFormation, including deployment delays, unhelpful rollbacks, and lack of client-side validation. It advises platform engineering teams on managing these pain points or transitioning to modern programmatic alternatives."
+    },
+    {
+      "title": "Use Git pre-commit hooks to avoid AWS CloudFormation errors",
+      "url": "https://aws.amazon.com/es/blogs/infrastructure-and-automation/use-git-pre-commit-hooks-avoid-aws-cloudformation-errors",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This AWS systems guide walks through integrating static scanners like cfn-lint, cfn-nag, and validation rules directly into git pre-commit hooks. It helps catch syntax errors and non-compliant configurations early, improving commit quality."
+    },
+    {
+      "title": "aws.amazon.com: Amazon EC2 announces Spot Blueprints, an infrastructure code template generator to get started with EC2 Spot Instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2020/12/amazon-ec2-announces-spot-blueprints-an-infrastructure-code-template-generator-to-get-started-with-ec2-spot-instances",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Amazon Spot Blueprints is a specialized generator that produces optimized CloudFormation or Terraform configurations for running workloads on EC2 Spot Instances. It helps teams deploy cost-effective, auto-scaling environments following AWS best practices."
+    },
+    {
+      "title": "Introducing Cloud Formation Guard - a new opensource CLI for infrastructure compliance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2020/06/introducing-aws-cloudformation-guard-preview",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "AWS CloudFormation Guard is an open-source policy-as-code evaluation engine designed to inspect JSON, YAML, and HCL configurations. Using a simple domain-specific language, it allows developers to write rules to prevent non-compliant resources from being deployed, integrating easily into CI/CD pipelines."
+    },
+    {
+      "title": "All the AWS Resource Types Reference for AWS CloudFormation",
+      "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-template-resource-type-ref.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for All the AWS Resource Types Reference for AWS CloudFormation covering AWS CloudFormation. Free Templates in AWS IaC (docs.aws.amazon.com)."
+    },
+    {
+      "title": "AWS Cloud Formation Release History",
+      "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/doc-history.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for AWS Cloud Formation Release History covering AWS CloudFormation. Free Templates in AWS IaC (docs.aws.amazon.com)."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-italy",
+  "title": "Italy Sovereign Cloud & Private DCs",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-italy/",
+  "resource_count": 12,
+  "fresh_2025_2026_count": 12,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[GPU]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "Agenzia per la Cybersicurezza Nazionale (ACN Italy)",
+      "url": "https://www.acn.gov.it/portale/en/home",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Italy's National Cybersecurity Agency governing cloud service qualification levels (QC1–QC3, AI1–AI3), NIS2 national transposition, and strategic public-administration cloud eligibility."
+    },
+    {
+      "title": "Aruba Cloud (Global Cloud Data Centers)",
+      "url": "https://www.arubacloud.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italy's flagship cloud and trust-services provider operating Tier IV hyper-efficient campuses near Milan (Ponte San Pietro) and Rome with Italian ACN QC3 and AI3 sovereign qualifications for public administration and regulated enterprises."
+    },
+    {
+      "title": "Aruba Global Cloud Data Center (IT3 Milan and IT4 Rome)",
+      "url": "https://www.datacenter.it",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Aruba's flagship carrier-neutral, geothermal and hydro-powered Tier IV data center campuses in Ponte San Pietro (Bergamo/Milan) and Tecnopolo Tiburtino (Rome) engineered for sovereign AI and enterprise colocation."
+    },
+    {
+      "title": "Consorzio Italia Cloud",
+      "url": "https://www.consorzioitaliacloud.it",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Coalition of independent Italian cloud and data center operators (including Seeweb and national specialists) driving open-standards cloud portability and local digital sovereignty across Italy."
+    },
+    {
+      "title": "Equinix Milan IBX Data Centers (ML2–ML5)",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/italy-colocation/milan-data-centers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Neutral Milan colocation campuses offering direct access to MIX, financial trading ecosystems, and private fiber links to Genova/Palermo subsea gateways."
+    },
+    {
+      "title": "EuroHPC Pre-Exascale Supercomputers (CINECA Leonardo and AI Factories)",
+      "url": "https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Official European High Performance Computing portal covering Italy's Bologna-based Leonardo (13,800+ NVIDIA A100 GPUs) and European sovereign AI Factory deployments."
+    },
+    {
+      "title": "MIX Milan Internet Exchange",
+      "url": "https://www.mix-it.net/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italy's primary neutral peering exchange in Milan (Caldera Campus) interconnecting Italian ISPs, sovereign cloud operators, and Mediterranean submarine hubs with multi-terabit capacity."
+    },
+    {
+      "title": "Polo Strategico Nazionale (PSN Italy)",
+      "url": "https://www.polostrategiconazionale.it",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italy's national sovereign cloud infrastructure dedicated to migrating central and local public administration, healthcare, and strategic critical data under ACN security mandates."
+    },
+    {
+      "title": "ReeVo Sovereign Cloud and Cybersecurity",
+      "url": "https://www.reevo.it/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italian hybrid cloud and MDR/SOC cybersecurity specialist operating Tier IV Italian campuses for SME and mid-enterprise IaaS, immutable sovereign backup, and NIS2/DORA adherence."
+    },
+    {
+      "title": "Seeweb Cloud and GPU AI Infrastructure",
+      "url": "https://www.seeweb.it/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent Italian cloud and data center pioneer specializing in NVIDIA H100/L40S/A100 GPU clusters, Kubernetes, sovereign AI inference, and zero hyperscaler egress traps."
+    },
+    {
+      "title": "TIM Enterprise and Noovle Cloud Solutions",
+      "url": "https://www.timenterprise.it",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Italy's major enterprise telco-cloud operator and founding partner of PSN running Tier IV Italian data centers, hybrid Kubernetes, and localized public-administration transformation platforms."
+    },
+    {
+      "title": "WIIT Premium Enterprise Cloud",
+      "url": "https://www.wiit.cloud/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italian Stock Exchange listed managed sovereign cloud champion operating Tier IV data centers in Milan and Germany with deep specialization in mission-critical SAP ERP hosting, Banking/DORA compliance, and zero-RPO DR."
+    }
+  ]
+}

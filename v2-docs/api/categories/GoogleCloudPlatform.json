@@ -1,0 +1,710 @@
+{
+  "okf_version": "0.3",
+  "slug": "GoogleCloudPlatform",
+  "title": "Google Cloud Platform (GCP)",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/GoogleCloudPlatform/",
+  "resource_count": 77,
+  "fresh_2025_2026_count": 40,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[CLOUD-AI]",
+    "[LLM]",
+    "[AI]",
+    "[MCP]"
+  ],
+  "resources": [
+    {
+      "title": "Google Agent Development Kit (ADK)",
+      "url": "https://github.com/google/adk-python",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 22116,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding: Features native support for the Model Context Protocol (MCP), the Agent2Agent (A2A) open interoperability standard, bidirectional audio/video streaming, and one-command deployment to either Google Cloud Vertex AI Agent Engine or containerized GKE/Cloud Run clusters."
+    },
+    {
+      "title": "Google Cloud Vertex AI Agent Builder",
+      "url": "https://cloud.google.com/products/agent-builder",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Google Cloud's unified enterprise platform for building, grounding, and orchestrating multi-agent systems powered by Gemini and over 200 foundation models. Live Grounding: Combines the managed Vertex AI Agent Engine runtime, Agent Development Kit (ADK), native Model Context Protocol (MCP) and Agent2Agent (A2A) interoperability, and enterprise grounding with seamless portability to Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, and the managed Agent Engine runtime. Live Grounding: Combines Google Search and enterprise data grounding, native MCP and Agent2Agent (A2A) protocols, and seamless workload portability with Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "Google Cloud Vertex AI Platform",
+      "url": "https://cloud.google.com/vertex-ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails. Provides seamless portability between managed cloud runtimes and Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17847,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function calling, multimodal pipelines, evaluation frameworks, and hybrid GKE AI inference deployments."
+    },
+    {
+      "title": "Google Cloud Buildpacks",
+      "url": "https://github.com/GoogleCloudPlatform/buildpacks",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 1177,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source implementation of Cloud Native Buildpacks optimized for GCP runtimes. It automatically transforms source code into production-ready, secured OCI container images without requiring custom, multi-stage Dockerfiles."
+    },
+    {
+      "title": "github.com/GoogleCloudPlatform/k8s-config-connector: GCP Config Connector",
+      "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 1073,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Config Connector is a Kubernetes Custom Resource Definition (CRD) controller that allows operators to manage Google Cloud resources natively as if they were standard Kubernetes objects. It bridges GitOps configurations with physical cloud infrastructure provisioning."
+    },
+    {
+      "title": "github.com/GoogleCloudPlatform/cloud-code-samples 🌟",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-code-samples",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 439,
+      "gh_license": "0BSD",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curated templates and setup workflows targeting GCP's Cloud Code extension. Helps developers structure containerized services locally before auto-deploying to Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "db-auth-gateway",
+      "url": "https://github.com/kloeckner-i/db-auth-gateway",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 26,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source authentication gateway proxy designed to facilitate secure, IAM-mediated database connections. Minimizes credential sprawl by mapping incoming traffic identities directly to modern database authorization schemas."
+    },
+    {
+      "title": "Google Agents CLI",
+      "url": "https://github.com/google/agents-cli",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 6272,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "An official command-line tool from Google built to design, test, and deploy agentic AI workflows. Leveraging the Model Context Protocol (MCP) and Google LLM APIs, it facilitates automated task orchestration across local filesystems and remote cloud APIs."
+    },
+    {
+      "title": "googlecloudcheatsheet.withgoogle.com: Google Cloud Developer cheat sheet",
+      "url": "https://cloud.google.com/products",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google's official product portal mapping its enterprise suite of cloud computing, data analytics, and machine learning services. Serves as a primary reference for system architects evaluating Google's managed offerings, providing documentation and pathing for product integration."
+    },
+    {
+      "title": "Google Cloud Vertex AI Samples",
+      "url": "https://github.com/GoogleCloudPlatform/vertex-ai-samples",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 795,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Official Google Cloud repository containing production MLOps pipelines, custom distributed training jobs, and model serving examples on Vertex AI. Live Grounding: Demonstrates Kubeflow-based Vertex AI Pipelines, Ray on Vertex AI, and GPU/TPU workload portability with Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "itnext.io: Anthos — Multi-cluster Management",
+      "url": "https://itnext.io/anthos-multi-cluster-management-aa6f2c03120d?gi=3cb3aed7aa21",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Anthos — Multi-cluster Management covering Anthos. Googles Hybrid And Multi-Cloud Platform in Googlecloudplatform (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Ingress for Anthos — Multi-cluster Ingress and Global Service Load Balancing",
+      "url": "https://itnext.io/ingress-for-anthos-multi-cluster-ingress-and-global-service-load-balancing-c56c57b97e82?gi=e5b9e8810011",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Ingress for Anthos — Multi-cluster Ingress and Global Service Load Balancing covering Anthos. Googles Hybrid And Multi-Cloud Platform in Googlecloudplatform (itnext.io)."
+    },
+    {
+      "title": "Cloud Developer Tools",
+      "url": "https://cloud.google.com/products/tools",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive directory of Google Cloud developer tools, spanning Cloud Shell, Artifact Registry, and Cloud Code extensions. The curator highlights its streamline-driven integration with local IDE environments. Live platform development metrics show these tools dramatically reduce local setup time for developers building serverless applications or microservices targeted at GCP."
+    },
+    {
+      "title": "cloud.google.com",
+      "url": "https://cloud.google.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google Cloud Platform (GCP) official portal. It features premium tier global networking, fully managed Kubernetes engines (GKE), advanced analytical and machine learning toolsets, and highly scalable data storage."
+    },
+    {
+      "title": "cloud.google.com: 5 cheat sheets to help you get started on your Google Cloud journey 🌟",
+      "url": "https://cloud.google.com/blog/products/gcp/5-google-cloud-product-cheat-sheets-2021",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A visual curation of visual decision trees and cheat sheets for GCP products. Useful for quick architecture mapping of compute options, database services, and hybrid setups."
+    },
+    {
+      "title": "cloud.google.com: Choose the best way to use and authenticate service accounts on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/identity-security/how-to-authenticate-service-accounts-to-help-keep-applications-secure",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Strategic guidelines on secure Google Cloud service account authentication, outlining identity federation, Workload Identity on GKE, and avoiding high-risk, long-lived JSON key downloads."
+    },
+    {
+      "title": "cloud.google.com: Compare AWS and Azure services to Google Cloud",
+      "url": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google Cloud's official engineering guide to translating AWS and Azure infrastructure paradigms into GCP equivalents. It describes VPC networks, database engines, and container services. Live grounding establishes its role as the industry-standard translation manual for cross-cloud architects."
+    },
+    {
+      "title": "cloud.google.com: Consume services faster, privately and securely - Private Service Connect now in GA",
+      "url": "https://cloud.google.com/blog/products/networking/private-service-connect-is-now-generally-available",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the GA release of Google Cloud Private Service Connect, allowing private endpoint connections across separate GCP networks, projects, and SaaS ecosystems over a secure Google backbone without complex VPC peering."
+    },
+    {
+      "title": "cloud.google.com: Demystifying Cloud Spanner multi-region configurations",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/demystifying-cloud-spanner-multi-region-configurations",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Technical exploration of Cloud Spanner's synchronous, multi-region replication. Explains Paxos consensus algorithms, TrueTime API synchronization, and consistency guarantees across continents."
+    },
+    {
+      "title": "cloud.google.com: DevOps",
+      "url": "https://cloud.google.com/devops",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Google Cloud's primary DevOps hub, anchoring its research around DORA (DevOps Research and Assessment) and native cloud capabilities like Cloud Build and GKE. Curator reviews emphasize high-velocity software delivery architectures. Modern GCP engineering patterns rely on these principles to deploy secure, distributed, and containerized architectures on Google Cloud Platform."
+    },
+    {
+      "title": "cloud.google.com: How to get started with Google Cloud: Introducing our new learning hub and learning benefits for Innovators",
+      "url": "https://cloud.google.com/blog/topics/training-certifications/new-learning-hub-and-benefits-for-google-cloud-innovators",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Announces Google Cloud's community-driven learning hub for Innovators, detailing access to free learning resources, interactive codelabs, live expert sessions, and peer-to-peer networking."
+    },
+    {
+      "title": "cloud.google.com: Microservices architecture on Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/microservices-architecture-google-cloud",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Architect's blueprint for designing, deploying, and managing microservices topologies on GCP using GKE, Cloud Run, API gateways, Cloud SQL, and service mesh frameworks like Anthos Service Mesh."
+    },
+    {
+      "title": "cloud.google.com: Monitor and troubleshoot your VMs in context for faster resolution",
+      "url": "https://cloud.google.com/blog/products/operations/better-access-to-observability-data-for-virtual-machines",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces contextual VM troubleshooting features in Google Cloud Operations (formerly Stackdriver), allowing developers to analyze metrics, traces, and system logs in unified dashboards to lower MTTR."
+    },
+    {
+      "title": "cloud.google.com: Secret Manager Best Practices",
+      "url": "https://docs.cloud.google.com/secret-manager/docs/best-practices",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive best practices documentation for GCP Secret Manager, reviewing rotation cycles, least-privilege IAM control policies, encryption key layers, and secure access audits."
+    },
+    {
+      "title": "cloud.google.com: Training more than 40 million new people on Google Cloud skills",
+      "url": "https://cloud.google.com/blog/topics/training-certifications/google-cloud-to-train-more-than-40-million-with-cloud-skills",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Overview of Google Cloud's strategic global training initiative, aiming to upskill developers via Google Cloud Skills Boost, interactive learning labs, and modular path certifications."
+    },
+    {
+      "title": "cloud.google.com: VPN network overview",
+      "url": "https://docs.cloud.google.com/vpc/docs/vpc",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reference documentation on GCP Cloud VPN network architecture. Highlights dynamic routing via Cloud Router, high-availability setups with IPSec protocols, and encrypted on-premises-to-cloud integrations."
+    },
+    {
+      "title": "console.cloud.google.com/products",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fconsole.cloud.google.com%2Fproducts&dsh=S-837258255%3A1779033921742301&followup=https%3A%2F%2Fconsole.cloud.google.com%2Fproducts&osid=1&passive=1209600&service=cloudconsole&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PavdLijoZE8HgBUBXNoU1YfsOf-olUjJ8JfmhFG_0QoTjdDv1sVmFwi8Eo6EXbpyWStjzuTRaQ",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The comprehensive management control plane for Google Cloud Platform (GCP) services, showcasing serverless runtimes, managed databases, and enterprise networking. It provides native Kubernetes (GKE), AI services, and IAM frameworks to construct highly available applications. Curated portal access maps directly to programmatic infrastructure control and cloud service catalogs."
+    },
+    {
+      "title": "github.com/GoogleCloudPlatform",
+      "url": "https://github.com/GoogleCloudPlatform",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The master landing organization for Google Cloud Platform's open-source projects, APIs, and CLI utilities. Holds structural frameworks, SDKs, and enterprise infrastructure design tools."
+    },
+    {
+      "title": "Google Cloud Build",
+      "url": "https://cloud.google.com/build",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google Cloud's serverless continuous integration and continuous delivery platform, enabling high-performance builds across multiple languages. The curator highlights its deep integration with GKE and secure Docker artifact pipelines. Live telemetry confirms that Cloud Build is highly effective for cost-sensitive scaling operations due to its pay-as-you-go billing model."
+    },
+    {
+      "title": "infoq.com: Google Releases Its Certificate Authority Service into General Availability",
+      "url": "https://www.infoq.com/news/2021/08/google-cloud-cas-ga",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailing GCP's Certificate Authority Service (CAS) GA release, a highly scalable, fully managed PKI engine designed to simplify CA deployment and cryptographic management for secure microservice communication."
+    },
+    {
+      "title": "kinsta.com: Top 7 Advantages of Choosing Google Cloud Hosting",
+      "url": "https://kinsta.com/blog/cloud-platform-for-developers",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details key structural advantages of hosting sites and microservices on GCP, highlighting performance perks, live VM migration capabilities, cost-effective pricing models, and private global networks."
+    },
+    {
+      "title": "New Cloud Shell Editor: Get your first cloud-native app running in minutes",
+      "url": "https://cloud.google.com/blog/products/application-development/introducing-cloud-shell-editor",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces GCP's modernized web-based IDE powered by Eclipse Theia. It provides a preconfigured container workspace, dynamic terminal access, and direct integration with local source controls."
+    },
+    {
+      "title": "techradar.com: Google Cloud is making it easier for developers to smuggle ‘secrets’ in their code",
+      "url": "https://www.techradar.com/news/google-cloud-is-making-it-easier-for-developers-to-smuggle-secrets-in-their-code",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights GCP developer platform updates aimed at facilitating secure, automated secret consumption in source codes, eliminating plain-text secrets risk using native IDE-to-Secret Manager integrations."
+    },
+    {
+      "title": "thenewstack.io: Configuring the Google Cloud Platform for High Availability",
+      "url": "https://thenewstack.io/configuring-for-high-availability-in-google-cloud-platform",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Architectural playbook on designing high-availability systems on GCP, describing regional failovers, managed instance groups, cloud load balancing strategies, and automated scaling policies."
+    },
+    {
+      "title": "whizlabs.com: Introduction To Google Cloud Platform",
+      "url": "https://www.whizlabs.com/blog/google-cloud-platform",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive introductory article mapping out GCP foundational structures, virtual machine instances, VPC networking, storage classes, and certification paths for beginners."
+    },
+    {
+      "title": "zdnet.com: Google Cloud rolls out new security tools as threat landscape heats up",
+      "url": "https://www.zdnet.com/article/google-cloud-rolls-out-new-security-tools-as-threat-landscape-heats-up",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analysis of Google Cloud's enhanced security integrations, detailing updates to Security Command Center, zero-trust tools, and threat protection measures to counter cloud-targeted attacks."
+    },
+    {
+      "title": "Config Sync",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/config-sync/docs/overview",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Config Sync is Google Cloud's GitOps-native configuration engine optimized for Anthos and GKE clusters. It securely syncs cluster state configurations and namespace boundaries directly from trusted Git, OCI, or Helm registries with continuous validation."
+    },
+    {
+      "title": "Google Cloud Code",
+      "url": "https://cloud.google.com/code",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A powerful suite of IDE plugins (VS Code, IntelliJ) designed to accelerate development of cloud-native systems on GCP. Curator highlights focus on debugging Kubernetes clusters directly from local workstations. Live engineering teams use Cloud Code to minimize the gap between local code changes and GCP deployment environments, driving faster development feedback loops."
+    },
+    {
+      "title": "Google Kubernetes Engine",
+      "url": "https://cloud.google.com/kubernetes-engine",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Core landing documentation for Google Kubernetes Engine (GKE), highlighting GKE's industry-standard capabilities. Specifically focuses on setting up node pools with custom kernel parameters, eliminating post-bootstrap script workarounds. Provides the baseline reference for standard-setting enterprise container management."
+    },
+    {
+      "title": "Level Up Your Agents: Announcing Google's Official Skills Repository",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/level-up-your-agents-announcing-googles-official-skills-repository",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google Cloud's announcement of its official skills repository designed for AI agents. This resource provides ready-made functions, connectors, and tools that can be bound to Gemini-powered agents, enabling them to query enterprise databases, execute administrative tasks, and integrate with standard GCP APIs with strict security guarantees."
+    },
+    {
+      "title": "kelseyhightower/cmd-tutorial",
+      "url": "https://github.com/kelseyhightower/cmd-tutorial",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": 67,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An educational reference by Kelsey Hightower showcasing CLI orchestration, process controls, and shell command integration. Provides idiomatic patterns for system administrators and automation engineers writing resilient command wrapper scripts."
+    },
+    {
+      "title": "A hybrid cloud-native DevSecOps pipeline with JFrog Artifactory and GKE on-prem 🌟",
+      "url": "https://docs.cloud.google.com/architecture",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Architectural reference for constructing a hybrid DevSecOps pipeline integrating JFrog Artifactory with GKE on-prem (Anthos/Google Distributed Cloud). It focuses on secure container image lifecycle management, automated vulnerability scanning, and binary promotion across hybrid control planes. This blueprint ensures consistent compliance and minimal latency for high-throughput enterprise deployments."
+    },
+    {
+      "title": "cloud.google.com: Google Cloud Deploy, now GA, makes it easier to do continuous delivery to GKE",
+      "url": "https://cloud.google.com/blog/products/devops-sre/google-cloud-deploy-now-ga",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Marks the general availability of Cloud Deploy. Highlights newly reinforced features including IAM-driven gate approvals, delivery pipeline visualization, security logging, and deep architectural telemetry across GKE target environments."
+    },
+    {
+      "title": "infoq.com: Google's Managed Continuous Delivery Service for Kubernetes Moves to GA",
+      "url": "https://www.infoq.com/news/2022/02/google-cloud-deploy",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical industry overview reporting on Google Cloud Deploy’s general availability. Analyzes its competitive positioning against GitOps tools (ArgoCD, Flux) and how it simplifies CI/CD platform engineering for cloud-native enterprises."
+    },
+    {
+      "title": "anderfernandez.com: Cómo automatizar un script de Python en Google Cloud",
+      "url": "https://anderfernandez.com/blog/automatizar-script-python-google-cloud",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A step-by-step developer tutorial demonstrating execution of Python automation workflows inside Google Cloud. Reviews orchestration using Cloud Scheduler, Cloud Functions, and Compute Engine to automate data extraction, scraping, and processing routines."
+    },
+    {
+      "title": "Announcing Apigee Integration: An API-first approach for connecting data and applications",
+      "url": "https://cloud.google.com/blog/products/api-management/google-cloud-announces-apigee-integration",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces Apigee Integration, combining Apigee's API management platform with native application integration engines. Facilitates low-latency connection patterns between enterprise systems, SaaS endpoints, and custom REST/gRPC microservices."
+    },
+    {
+      "title": "Cloud Functions, meet VPC functionality",
+      "url": "https://cloud.google.com/blog/products/serverless/learn-how-to-use-advanced-vpc-functionality-with-your-cloud-functions",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how Google Cloud Functions natively interact with VPC resources using Serverless VPC Access connectors. This integration permits secure, private database queries, internal API routing, and system execution behind private networks without public IP exposure."
+    },
+    {
+      "title": "cloud.google.com: A container story - Google Kubernetes Engine",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/container-story-google-kubernetes-engine",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines the evolutionary architecture of container orchestration leading to Google Kubernetes Engine (GKE). It covers GKE's managed control plane, automated node provisioning, and deep integration with GCP networking, offering a foundational narrative on production-grade containerization."
+    }
+  ]
+}

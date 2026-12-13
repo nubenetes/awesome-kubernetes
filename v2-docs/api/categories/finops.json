@@ -1,0 +1,709 @@
+{
+  "okf_version": "0.3",
+  "slug": "finops",
+  "title": "FinOps",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/finops/",
+  "resource_count": 71,
+  "fresh_2025_2026_count": 31,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[FINOPS]",
+    "[DRP-RESILIENCE]",
+    "[GIT]"
+  ],
+  "resources": [
+    {
+      "title": "Building a FinOps-Ready Azure Landing Zone: Infrastructure Foundations for Cost Optimization",
+      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/building-a-finops-ready-azure-landing-zone-infrastructure-foundations-for-cost-o/4411706",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details how to configure a FinOps-compliant Azure Landing Zone. Uses Azure Policy and management groups to enforce resource tag policies, mandate budget limits at subscription boundaries, and automate continuous cost governance."
+    },
+    {
+      "title": "CAST AI",
+      "url": "https://cast.ai",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces CAST AI, an automated cost-reduction system for EKS, AKS, and GKE. Highlights how its real-time algorithms adjust cluster sizing, configure spot instances, and scale down resources without manual developer effort."
+    },
+    {
+      "title": "https://learn.microsoft.com: View Kubernetes costs (AKS)",
+      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/view-kubernetes-costs",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official technical documentation on AKS-native cost views inside Azure Cost Management. Demonstrates how to configure cluster-level cost allocation, tracking pod resource requests, namespaces, and system services in multi-tenant pools."
+    },
+    {
+      "title": "InfraCost + Terraform PRs: Making Cost Awareness Effortless",
+      "url": "https://www.linkedin.com/pulse/infracost-terraform-prs-making-cost-awareness-martin-jackson-a6sge",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Demonstrates how to integrate Infracost into GitHub Pull Requests to inspect infrastructure cost differences before deployment. Evaluates how shift-left practices can prevent unexpected spend increases by highlighting charges directly in developer workflows."
+    },
+    {
+      "title": "aws.amazon.com/blogs/architecture: Overview of Data Transfer Costs for Common Architectures",
+      "url": "https://aws.amazon.com/blogs/architecture/overview-of-data-transfer-costs-for-common-architectures",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical AWS guide on standard network data transfer costs. Outlines the pricing models for NAT Gateways, transit gateways, VPC peering, and CloudFront egress, providing architectural blueprints for cost-efficient hybrid-cloud network topologies."
+    },
+    {
+      "title": "bitsand.cloud: Slashing Data Transfer Costs in AWS by 99%",
+      "url": "https://www.bitsand.cloud/posts/slashing-data-transfer-costs",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Presents a technical architectural review showing how to reduce AWS data transfer fees by up to 99%. Recommends utilizing regional VPC endpoints, configuring node-local affinity within Kubernetes, and eliminating unnecessary cross-Availability Zone traffic to limit egress bills."
+    },
+    {
+      "title": "dev.to: FinOps EKS: 10 tips to reduce the bill up to 90% on AWS managed Kubernetes clusters",
+      "url": "https://dev.to/zenika/eks-10-tips-to-reduce-the-bill-up-to-90-on-aws-managed-kubernetes-clusters-epe",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides ten advanced tips to reduce Amazon EKS costs by up to 90%. Focuses on deploying the Karpenter autoscaler, using AWS Graviton instances, rightsizing pod resources, and setting up automated dev-environment shutdown policies."
+    },
+    {
+      "title": "infoworld.com: Kubernetes cost management for the real world",
+      "url": "https://www.infoworld.com/article/2338428/kubernetes-cost-management-for-the-real-world.html",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A deep dive into the challenges of multi-tenant Kubernetes cost attribution across dynamic namespaces. Contrasts raw hyper-scaler billing records against granular container resource consumption metrics, detailing how Kubecost and OpenCost establish accurate, real-world chargeback frameworks."
+    },
+    {
+      "title": "github.com/dolevshor/azure-finops-guide: The Azure FinOps Guide 🌟",
+      "url": "https://github.com/dolevshor/azure-finops-guide",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 215,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly comprehensive community repository focused on Azure FinOps best practices. Delivers script templates, tag compliance policies, and architectural checklists to help teams set up continuous cloud financial operations."
+    },
+    {
+      "title": "Building Git infrastructure for agent-scale development",
+      "url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GIT]",
+        "[INFRASTRUCTURE]"
+      ],
+      "summary": "To accommodate the unprecedented write load generated by autonomous AI agents, GitHub is executing a foundational overhaul of its core Git infrastructure. By decoupling storage layers and rethinking durable reference state, the new architecture provides repositories with increased write headroom while seamlessly operating on a live platform. This evolution is critical for preventing push latency bottlenecks in tight-loop agentic workflows, ensuring robust scaling for the next generation of automated development."
+    },
+    {
+      "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFRASTRUCTURE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[GPU-MANAGEMENT]",
+        "[GPU]",
+        "[ORCHESTRATION]"
+      ],
+      "summary": "Curator Insight emphasizes the economic imperative of maximizing GPU utilization, comparing idle AI infrastructure to grounded aircraft. Live Grounding confirms this is a response to skyrocketing inference costs, driving a shift from over-provisioning toward strict workload orchestration. This paradigm shift underscores the necessity of pairing highly specialized models with advanced scheduling algorithms to extract maximum priority-weighted output from fixed compute resources."
+    },
+    {
+      "title": "GPU Price Index: observed GPU cloud prices across providers",
+      "url": "https://gpu-cloud-prices.pages.dev",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent real-time cloud GPU pricing benchmark normalizing roughly 3,900 on-demand and Spot offers across 138 GPU SKUs and 143 global regions into USD per GPU-hour across hyperscalers (AWS, Azure) and specialized GPU clouds (OVHcloud, Scaleway, Verda/DataCrunch). Every listed rate links directly to its observed provider source page with freshness timestamps, refreshing approximately every 15 minutes. - **Architectural Role**: Pre-provisioning FinOps selection tool for AI platform teams sizing Kubernetes GPU node pools, Karpenter NodePools, or multi-cloud training bursts. - **Open Data Feeds**: Exposes machine-readable JSON exports, an RSS feed, and a daily CC-BY-4.0 dataset on Hugging Face for automated CI/CD cost guardrails."
+    },
+    {
+      "title": "How to Size GPUs for AI Inference and TCO Without Overspending",
+      "url": "https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFERENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[GPU-PROVISIONING]",
+        "[GPU]",
+        "[GUIDE]",
+        "[TCO-OPTIMIZATION]"
+      ],
+      "summary": "**Curator Insight**: Over-provisioning GPU resources for AI inference is a pervasive anti-pattern that drastically inflates enterprise Total Cost of Ownership (TCO). **Live Grounding**: This comprehensive guide provides empirical methodologies for sizing GPU infrastructure, emphasizing techniques like memory-enforced GPU sharing in Kubernetes and multi-tenant workload placement. By accurately mapping model requirements to hardware capabilities and utilizing advanced scheduling abstractions, organizations can confidently scale AI deployments without unnecessary capital expenditure."
+    },
+    {
+      "title": "The Bridge to Agent-Scale Git Infrastructure",
+      "url": "https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[DISTRIBUTED-SYSTEMS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GIT]",
+        "[QUORUM]"
+      ],
+      "summary": "GitHub's transition to an agent-scale Git infrastructure involves migrating a vast majority of its repositories to Azure to support unprecedented automated workloads. By implementing per-reference quorums and distributed consensus mechanisms, the architecture ensures absolute data consistency and extreme availability even under massive concurrent access from CI/CD pipelines and AI agents. This engineering deep-dive illustrates the complex backend evolution required to sustain the world's largest collaborative software platform."
+    },
+    {
+      "title": "Learn to Manage Investments and Cost Efficiency of Azure and AI Workloads",
+      "url": "https://techcommunity.microsoft.com/blog/finopsblog/learn-to-manage-investments-and-cost-efficiency-of-azure-and-ai-workloads/4396862",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Addresses cost-optimization techniques for AI and large language model (LLM) workloads running on Azure. Discusses GPU node autoprovisioning, vector database optimization, and Azure OpenAI API consumption pricing models."
+    },
+    {
+      "title": "Azure Functions Cost Considerations and Optimization",
+      "url": "https://build5nines.com/azure-functions-cost-considerations-and-optimization",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines cost structures and billing patterns in serverless environments, focusing on Azure Functions. Compares Consumption, Premium, and Dedicated App Service plans, outlining how to minimize cold starts and optimize execution runtimes."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Identify your savings potential in Azure 🌟",
+      "url": "https://techcommunity.microsoft.com/blog/finopsblog/identify-your-savings-potential-in-azure/4131194",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides actionable methods to identify underutilized resources using Azure Advisor. Focuses on right-sizing virtual machines, deleting unassociated disks, and choosing cost-effective storage tiers."
+    },
+    {
+      "title": "aws.amazon.com: Understanding and Cost Optimizing Amazon EKS Control Plane Logs",
+      "url": "https://aws.amazon.com/blogs/containers/understanding-and-cost-optimizing-amazon-eks-control-plane-logs",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes the high CloudWatch cost challenges generated by Amazon EKS control plane logs (API server, authenticator, audit, scheduler). Demonstrates how to configure fluent-bit to filter and route only essential telemetry records to cheap storage."
+    },
+    {
+      "title": "hystax.com: The difference between cloud cost management and FinOps",
+      "url": "https://hystax.com/the-difference-between-cloud-cost-management-and-finops",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Delineates the operational boundaries between cloud cost management (siloed, reactive cost-cutting steps) and the FinOps lifecycle (collaborative, business-value mapping). The analysis shows that while cost management tools act as execution platforms, FinOps creates a cultural, cross-functional engineering framework."
+    },
+    {
+      "title": "info.microsoft.com: The Road to Azure Cost Governance",
+      "url": "https://info.microsoft.com/ww-landing-the-road-to-azure-cost-governance-e-book.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official Microsoft guide demonstrating how to build a corporate cost governance model. Explains how to integrate Microsoft Cost Management tools, align finance and IT departments, and set up clear internal billing methods."
+    },
+    {
+      "title": "infoworld.com: 5 steps to bringing Kubernetes costs in line",
+      "url": "https://www.infoworld.com/article/2338303/5-steps-to-bringing-kubernetes-costs-in-line.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Presents a clear five-step methodology to control Kubernetes infrastructure spend. Covers standard practices like adjusting request/limit ratios, configuring cluster autoscalers (VPA/HPA), and moving non-critical workloads to spot instance pools."
+    },
+    {
+      "title": "infoworld.com: Kubernetes costs less, but less than what?",
+      "url": "https://www.infoworld.com/article/2338474/kubernetes-costs-less-but-less-than-what.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Critically evaluates the total cost of ownership (TCO) of containerizing applications. Compares VM hosting models, serverless containers, and managed Kubernetes platforms, demonstrating how poorly configured resource requests can make Kubernetes deployments more expensive than traditional systems."
+    },
+    {
+      "title": "infoworld.com: When finops costs you more in the end",
+      "url": "https://www.infoworld.com/article/2338012/when-finops-costs-you-more-in-the-end.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines cases where FinOps operational overhead—including expensive consulting packages and over-engineered dashboard tools—surpasses the actual infrastructure cost savings achieved. Advocates for an ROI-driven approach that measures tooling spend against actual cost reduction metrics."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Azure Savings Dashboard 🌟",
+      "url": "https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/azure-savings-dashboard/3816131",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces the native Azure Savings Dashboard, designed to highlight underutilized services and suggest commitment options. Provides recommendations for Azure Reservations and Azure Savings Plans to improve resource-to-cost efficiency."
+    },
+    {
+      "title": "thenewstack.io: Grafana Wants to Help You Avoid Getting Dinged by Kubernetes Costs",
+      "url": "https://thenewstack.io/grafana-wants-to-help-you-avoid-getting-dinged-by-kubernetes-costs",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Discusses Grafana's work to build native cost-monitoring tools directly into standard monitoring dashboards. Explores using Prometheus metrics from OpenCost to display cluster financial trends alongside hardware utilization data."
+    },
+    {
+      "title": "thenewstack.io: Finout Gets a Handle on Kubernetes Costs",
+      "url": "https://thenewstack.io/finout-gets-a-handle-on-kubernetes-costs",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Reviews Finout's capability to combine multiple cloud invoices (such as AWS, Snowflake, Datadog) and Kubernetes metrics into a single interface. Demonstrates how to link infrastructure spend directly to actual business unit metrics."
+    },
+    {
+      "title": "Cloudburn: An Open-Source Policy Engine for AWS Spending",
+      "url": "https://github.com/towardsthecloud/cloudburn",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1800,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces Cloudburn, an open-source command-line tool designed to audit AWS resource groups. By using declarative policies, it alerts teams to idle resources, non-standard instance types, and unassigned Elastic IPs to keep real-world deployments within budget limits."
+    },
+    {
+      "title": "github.com/mivano/azure-cost-cli",
+      "url": "https://github.com/mivano/azure-cost-cli",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1118,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Focuses on tag-based cost-querying using the `azure-cost-cli` tool. Explains how to extract billing data grouped by tags to simplify chargeback allocations and identify untagged resources."
+    },
+    {
+      "title": "OpenOps: No-Code FinOps Automation Platform with AI",
+      "url": "https://github.com/openops-cloud/openops",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1035,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source, no-code platform utilizing AI to identify and automate cloud cost optimizations. Connects directly with Kubernetes metrics to suggest sizing adjustments and automatically remove unused resources."
+    },
+    {
+      "title": "cremich/cdk-bill-bot: Welcome to Bill - the cost optimization bot",
+      "url": "https://github.com/cremich/cdk-bill-bot",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 487,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "An open-source AWS CDK cost optimization bot named Bill. Scans cloud deployment metadata, analyzes actual usage patterns, and suggests infrastructure optimization options via Slack or Microsoft Teams channels."
+    },
+    {
+      "title": "CoreWeave Tops NVIDIA Blackwell Inference Throughput, Cuts TCO Up to 65%",
+      "url": "https://wf.coreweave.com/blog/coreweave-tops-nvidia-blackwell-inference-throughput-cuts-tco-up-to-65",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Signal65 economic and throughput analysis of a 5,000-GPU NVIDIA Blackwell deployment comparing CoreWeave against traditional hyperscalers."
+    },
+    {
+      "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
+      "url": "https://blog.cloudflare.com/spend-management",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architecture of Cloudflare's opt-in spending caps for Workers and Durable Objects, powered by a two-stage streaming metering pipeline."
+    },
+    {
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+      "url": "https://openai.com/index/openai-to-acquire-pierre",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "OpenAI announces the acquisition of Pierre, creator of Code Storage and open-source developer libraries Trees, Diffs, and Highlights, to scale agentic Git workflows in Codex."
+    },
+    {
+      "title": "oreonit.com: Extended Support Cost Calculator for EKS, GKE and AKS",
+      "url": "https://www.oreonit.com/extended-support-cost-calculator-for-eks-gke-aks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Calculates the extra control-plane cost of clusters left on a Kubernetes version past standard support, with end-of-support dates per version."
+    },
+    {
+      "title": "Scaling Git at OpenAI",
+      "url": "https://openai.com/index/scaling-git-at-openai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Deep-dive systems architecture post introducing Pando, OpenAI's Rust-based, Git-protocol-compatible monorepo backend engineered to sustain 2,442% agent-driven commit growth and ~1 PB/day of Git read traffic."
+    },
+    {
+      "title": "Terraform Provider for Crusoe Cloud v1.9.1",
+      "url": "https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Patch release v1.9.1 for the Crusoe Cloud Terraform provider, delivering bug fixes for GPU VM management and API communication reliability."
+    },
+    {
+      "title": "Terraform Provider for Nscale v1.8.0",
+      "url": "https://github.com/nscaledev/terraform-provider-nscale/releases/tag/v1.8.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Official Terraform provider release v1.8.0 for Nscale, enabling automated management of European GPU instances, AI networking, and S3-compatible storage endpoints."
+    },
+    {
+      "title": "Terraform Provider for Vultr v2.34.0",
+      "url": "https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes."
+    },
+    {
+      "title": "When You Can't Cancel the GPU Reservations, Put Them to Work",
+      "url": "https://www.finops.org/insights/put-ai-gpu-reservations-to-work",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "A FinOps Foundation practitioner case study on monetizing and scheduling idle CPU and memory on reserved GPU nodes for secondary internal workloads without distorting team billing."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Azure Pricing: How to estimate Azure project costs 🌟",
+      "url": "https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-estimate-azure-project-costs/4166297",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines best practices for utilizing the Azure Pricing Calculator and Azure Migrate to model infrastructure costs prior to production deployment. Focuses on estimating workloads with varying autoscaling patterns."
+    },
+    {
+      "title": "techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟",
+      "url": "https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A fundamental overview of Azure's pricing strategies and commitment benefits. Outlines how to leverage Azure Hybrid Benefit, Dev/Test tiers, and spot instances to lower baseline computing costs."
+    },
+    {
+      "title": "infoworld.com: Are we experiencing cloudflation?",
+      "url": "https://www.infoworld.com/article/2336761/are-we-experiencing-cloudflation.html",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates the rise of 'cloudflation' driven by hyper-scalers raising subscription costs and baseline infrastructure fees to match inflation. Evaluates enterprise risk mitigation practices, such as shifting workloads to multi-cloud topologies and renegotiating committed-use discounts."
+    },
+    {
+      "title": "replex.io: An Introduction to Kubernetes FinOps",
+      "url": "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures."
+    },
+    {
+      "title": "learnk8s/xlskubectl",
+      "url": "https://github.com/learnk8s/xlskubectl",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 2005,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source spreadsheet integration that translates raw kubectl command outputs into clean cost estimation worksheets. Helps engineers understand how container limits, requests, and node sizing translate into monthly cloud charges."
+    },
+    {
+      "title": "A scorecard for the AI age",
+      "url": "https://openai.com/index/a-scorecard-for-the-ai-age",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for A scorecard for the AI age covering Articles in Finops (openai.com)."
+    },
+    {
+      "title": "Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need.",
+      "url": "https://github.blog/news-insights/research/developers-want-more-efficient-software-heres-what-over-1000-github-users-told-us-they-need",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Developers want more efficient software. Here’s what over 1,000 GitHub users told us they need. covering Articles in Finops (github.blog)."
+    },
+    {
+      "title": "Highlights from Git 2.55",
+      "url": "https://github.blog/open-source/git/highlights-from-git-2-55",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Highlights from Git 2.55 covering English Videos in Finops (github.blog)."
+    },
+    {
+      "title": "How to connect AI usage to business value",
+      "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for How to connect AI usage to business value covering Articles in Finops (openai.com)."
+    },
+    {
+      "title": "How to manage AI investments in the agentic era",
+      "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for How to manage AI investments in the agentic era covering Articles in Finops (openai.com)."
+    },
+    {
+      "title": "What building an AI-native finance function taught me",
+      "url": "https://openai.com/index/building-an-ai-native-finance-function",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for What building an AI-native finance function taught me covering Articles in Finops (openai.com)."
+    }
+  ]
+}

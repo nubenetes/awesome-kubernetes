@@ -1,0 +1,715 @@
+{
+  "okf_version": "0.3",
+  "slug": "linux",
+  "title": "Linux",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/linux/",
+  "resource_count": 202,
+  "fresh_2025_2026_count": 68,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "zx",
+      "url": "https://github.com/google/zx",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 45829,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A modern execution tool built by Google that lets developers write robust scripting pipelines using JavaScript or TypeScript. It automates child-process management, string escaping, and error checks. Live Grounding validates it as a major evolutionary replacement for unwieldy Bash scripts in contemporary pipelines."
+    },
+    {
+      "title": "The Art of Command Line",
+      "url": "https://github.com/jlevy/the-art-of-command-line",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": 162682,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premium, single-page reference for command-line mastery. Highly dense and comprehensive, it details advanced processes, pipeline debugging, and cloud utility integrations. Live Grounding establishes this repository as a global industry standard for technical terminal operations."
+    },
+    {
+      "title": "**curl command**: Understanding the Hidden Powers of curl",
+      "url": "https://nordicapis.com/understanding-the-hidden-powers-of-curl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An in-depth analysis of advanced curl functionalities, detailing raw TCP manipulation, custom HTTP headers, proxy tunneling, and authentication. A key diagnostic asset for testing REST APIs and debugging microservice networks."
+    },
+    {
+      "title": "LWN.net",
+      "url": "https://lwn.net",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier journal for Linux kernel development, systems programming, and open-source community dynamics. Renowned for its unparalleled technical depth, LWN offers deep architectural analysis of kernel patches, filesystems, and security mechanisms."
+    },
+    {
+      "title": "redhat.com: World domination with cgroups part 8: down and dirty with cgroup v2",
+      "url": "https://www.redhat.com/en/blog/world-domination-cgroups-part-8-down-and-dirty-cgroup-v2",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Deep architectural analysis of cgroup v2, detailing the unified resource hierarchy model, memory pressure stalls (PSI), and unified controllers. Essential reading for system engineers developing container orchestrators and high-density microservices systems."
+    },
+    {
+      "title": "sysadminxpert.com: How to watch real time TCP and UDP ports on Linux (netstat & ss) 🌟",
+      "url": "https://sysadminxpert.com/how-to-watch-real-time-tcp-and-udp-ports-on-linux",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Comparative analysis of netstat and the modern ss utility for tracking socket states and interface binds in real time. Essential diagnostics for validating ingress routing, firewalls, and networking on microservices."
+    },
+    {
+      "title": "neovim",
+      "url": "https://neovim.io",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official landing page for Neovim, the highly extensible, modernized refactoring of Vim. Highlighted by its built-in LSP client, Lua configuration ecosystem, and rich asynchronous execution capabilities, establishing itself as the modern CLI standard."
+    },
+    {
+      "title": "The Linux Foundation",
+      "url": "https://www.linuxfoundation.org",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official landing portal for the Linux Foundation, the leading non-profit organization promoting open-source software, standards, and cloud-native computing development globally."
+    },
+    {
+      "title": "How-To Secure A Linux Server",
+      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32006,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines."
+    },
+    {
+      "title": "github: Safe ways to do things in bash",
+      "url": "https://github.com/anordal/shellharden/blob/master/how_to_do_things_safely_in_bash.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4784,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Serves as the authoritative style manual for compiling safe, error-free bash scripts. Maintained within the Shellharden project, it outlines rigorous quoting standards, expansion parameters, array handling, and variable declarations to prevent system exploits or unexpected command executions."
+    },
+    {
+      "title": "github.com/zsh-users/zsh-autosuggestions 🌟",
+      "url": "https://github.com/zsh-users/zsh-autosuggestions",
+      "year": "2013",
+      "stars": 5,
+      "gh_stars": 36178,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-efficiency plugin that suggest terminal execution commands as you type, pulling context dynamically from local shells. It drastically reduces keystrokes and context switching. Live Grounding demonstrates that it has become an essential productivity tool across modern engineering environments."
+    },
+    {
+      "title": "oilshell: Alternative shells",
+      "url": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3343,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptional evaluation wiki comparing next-generation Unix shells (Oils, Nushell, Fish, Zsh). Outlines parsing behaviors, JSON-first architectures, and language safety enhancements aimed at replacing classical POSIX bash scripts."
+    },
+    {
+      "title": "bpftrace",
+      "url": "https://github.com/bpftrace/bpftrace",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": 10160,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]"
+      ],
+      "summary": "A high-level tracing language and diagnostic toolkit built on top of the Linux eBPF subsystem. It allows system engineers to dynamically probe kernel modules, trace memory allocations, and analyze latency. Live Grounding shows that bpftrace is a core diagnostic pillar in production engineering."
+    },
+    {
+      "title": "Bash Pitfalls 🌟",
+      "url": "https://mywiki.wooledge.org/BashPitfalls",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical compendium of syntax traps, variable-expansion failures, and execution hazards in GNU Bash. This reference provides deep architectural insight into bash process substitution, globbing, and pipeline evaluation. Live Grounding verifies this wiki as the definitive industry guide for engineering resilient, non-deterministic system scripts."
+    },
+    {
+      "title": "gnu.org/software/parallel",
+      "url": "https://www.gnu.org/software/parallel",
+      "year": "2011",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "GNU Parallel is a high-performance command-line tool designed for executing jobs in parallel across multi-core processors. It acts as an optimization engine for streaming processing pipelines. Live Grounding establishes its foundational role in mass data transformation, performance analysis, and high-density shell workloads."
+    },
+    {
+      "title": "Oh My Zsh",
+      "url": "https://ohmyz.sh",
+      "year": "2009",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier framework for managing Zsh shell configurations. It comes packaged with thousands of community-authored helper functions, themes, and CLI integrations. Live Grounding highlights its unparalleled adoption across developer workstations, standardizing interactive command-line interfaces."
+    },
+    {
+      "title": "ntop",
+      "url": "https://www.ntop.org",
+      "year": "1998",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "ntop (ntopng) is a premier web-based network traffic analysis suite providing deep packet inspection, usage trends, and system bandwidth tracing. Live Grounding confirms ntopng as a foundational tool for live network analysis and anomaly detection in large datacenters."
+    },
+    {
+      "title": "VimWiki",
+      "url": "https://github.com/vimwiki/vimwiki",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9515,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An incredibly powerful, native Vim plugin that transforms Vim into a personal wiki engine. It manages plain-text files, automates list formatting, links diary entries, and exports to HTML dynamically. Double-Evidence: The repository establishes local, high-speed terminal note-taking; live grounding shows it is a legendary choice for terminal-based power users who value zero-latency knowledge capture."
+    },
+    {
+      "title": "termshark",
+      "url": "https://github.com/gcla/termshark",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10053,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Go-based terminal user interface (TUI) for `tshark` (Wireshark command-line engine). Enables native, interactive network packet analysis over headless SSH connections on remote servers or Kubernetes nodes without X11 overhead."
+    },
+    {
+      "title": "wcurl",
+      "url": "https://github.com/curl/wcurl",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 514,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A lightweight command wrapper designed by the curl maintainers to simplify raw file downloads. Removes the need to manually define standard flags like `-O` and `--create-dirs`, reducing script friction when packaging container layers."
+    },
+    {
+      "title": "**watchman command**: A File and Directory Watching Tool for Changes",
+      "url": "https://www.tecmint.com/watchman-monitor-file-changes-in-linux",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical breakdown of Meta's Watchman, an enterprise-grade file-watching service. Discusses recursive directory tracking, query execution, and trigger-based microservice development workflows."
+    },
+    {
+      "title": "abarrak.gitbook.io: Linux SysOps Handbook 🌟",
+      "url": "https://abarrak.gitbook.io/linux-sysops-handbook",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A high-density reference manual covering system administration, networking, performance monitoring, and scripting. Designed as a quick lookup handbook for on-call engineers resolving real-world operational incidents."
+    },
+    {
+      "title": "CLImagic",
+      "url": "https://www.youtube.com/user/climagic",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A platform and social presence showcasing the power of command-line tools, text-processing utilities, and shell syntax gymnastics. Offers practical one-liners that enhance daily terminal productivity and workflow efficiency."
+    },
+    {
+      "title": "developers.redhat.com: Linux commands for developers",
+      "url": "https://developers.redhat.com/cheat-sheets/linux-commands-cheat-sheet",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An enterprise-grade cheat sheet synthesizing primary command categories including networking, security, storage, and process management. Perfect quick-reference tool for engineers developing and debugging in enterprise Linux environments."
+    },
+    {
+      "title": "freecodecamp.org: RSync Examples – Rsync Options and How to Copy Files Over SSH",
+      "url": "https://www.freecodecamp.org/news/rsync-examples-rsync-options-and-how-to-copy-files-over-ssh",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Comprehensive walkthrough of rsync protocol options and SSH integration for secure differential backups. Explains performance flags like --partial and --progress crucial for automated disaster recovery strategies."
+    },
+    {
+      "title": "igoroseledko.com: Parallel Rsync",
+      "url": "https://www.igoroseledko.com/parallel-rsync",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explains how to orchestrate multi-threaded data transfers using parallelized rsync patterns. Crucial for transferring petabyte-scale data over high-bandwidth networks without running into single-core processing bottlenecks."
+    },
+    {
+      "title": "kalilinuxtutorials.com: Ldsview : Offline search tool for LDAP directory dumps in LDIF format",
+      "url": "https://kalilinuxtutorials.com/ldsview",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Guide for Ldsview, an offline parsing tool for LDIF format directory dumps. Excellent utility for security assessments, privilege escalation audits, and schema inspection of legacy corporate infrastructure databases."
+    },
+    {
+      "title": "learnitguide.net 🌟",
+      "url": "https://www.learnitguide.net",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A curated educational platform providing in-depth guides on enterprise Linux administration, DevOps tools, automation, and cloud platforms. Its systematic tutorials are designed to prepare system administrators for managing highly available enterprise environments."
+    },
+    {
+      "title": "linuxteck.com: 15 basic curl command in Linux with practical examples",
+      "url": "https://www.linuxteck.com/curl-command-in-linux-with-examples",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical 15-point reference manual demonstrating HTTP handshake details, file-resume transfers, and custom headers. Provides critical tactical building blocks for scripting API health checks in automated CI/CD environments."
+    },
+    {
+      "title": "nikhilism.com: Mystery Knowledge and Useful Tools",
+      "url": "https://nikhilism.com/post/2020/mystery-knowledge-useful-tools",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A compilation of esoteric systems engineering wisdom and alternative Unix diagnostic tools. Offers high-value insights on process behavior, signal handling, and hidden edge cases of standard OS tooling."
+    },
+    {
+      "title": "opensource.com 🌟",
+      "url": "https://opensource.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A foundational open-source community portal offering comprehensive guides, tutorials, and articles on Linux, open-source software, and enterprise infrastructure strategy. Serves as a widespread reference hub for systems administrators, developers, and DevOps practitioners seeking standardized patterns and open-source alternatives."
+    },
+    {
+      "title": "opensource.com: How to use the Linux grep command",
+      "url": "https://opensource.com/article/21/3/grep-cheat-sheet",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Comprehensive guide and cheat sheet for grep syntax, covering recursive searching, exclusion criteria, and basic regular expressions. Fundamental text-processing utility crucial for searching through high-volume application logs."
+    },
+    {
+      "title": "redhat.com: 5 advanced rsync tips for Linux sysadmins",
+      "url": "https://www.redhat.com/en/blog/5-rsync-tips",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Advanced operational tips for rsync, detailing exclude lists, link manipulation, bandwidth limiting, and dry runs. Increases replication precision and safeguards critical enterprise data during complex system migrations."
+    },
+    {
+      "title": "redhat.com: How to record your Linux terminal using asciinema",
+      "url": "https://www.redhat.com/en/blog/using-asciinema",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Step-by-step documentation on deploying and utilizing asciinema to capture terminal sessions as text files. Enhances technical knowledge sharing, collaborative troubleshooting, and deployment runbook audits."
+    },
+    {
+      "title": "redhat.com: Save time at the command line with HTTPie instead of curl",
+      "url": "https://www.redhat.com/en/blog/curl-hack-httpie",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Evaluation of httpie as a modern, user-friendly alternative to curl with native JSON formatting and colorization. Highlights its syntax ergonomics which streamline development and API testing workflows in microservice backends."
+    },
+    {
+      "title": "redhat.com: Using ssh-keygen and sharing for key-based authentication in Linux",
+      "url": "https://www.redhat.com/en/blog/configure-ssh-keygen",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Comprehensive guide to generating and deploying cryptographic SSH keypairs. Discusses security practices such as passphrase utilization, key algorithms (RSA vs. Ed25519), and multi-host access management."
+    },
+    {
+      "title": "redhat.com: Vim: Basic and intermediate commands",
+      "url": "https://www.redhat.com/en/blog/vim-commands",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A structured reference covering intermediate-to-advanced Vim workflows, including search-and-replace regexes and window splitting. Boosts text manipulation throughput for systems engineers editing config files on remote servers."
+    },
+    {
+      "title": "systemcodegeeks.com",
+      "url": "https://www.systemcodegeeks.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A specialized portal focused on systems architecture, development, and operational design patterns for backend engineers. Offers articles detailing the performance optimization of core infrastructure services and software integrations."
+    },
+    {
+      "title": "tecmint.com: How to Control Systemd Services on Remote Linux Server",
+      "url": "https://www.tecmint.com/control-systemd-services-on-remote-linux-server",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step tutorial on executing remote service operations using systemctl over SSH channels. Essential knowledge for maintaining distributed, multi-node Linux system environments without utilizing bloated management agents."
+    },
+    {
+      "title": "tecmint.com: How to Install and Configure ‘Collectd’ and ‘Collectd-Web’ to Monitor Server Resources in Linux",
+      "url": "https://www.tecmint.com/install-collectd-and-collectd-web-to-monitor-server-resources-in-linux",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Detailed configuration guide for deploying collectd daemon alongside collectd-web. Highlights high-performance C-based monitoring capabilities suitable for embedded or low-resource virtualized hosts."
+    },
+    {
+      "title": "tecmint.com: How to Install htop on CentOS 8",
+      "url": "https://www.tecmint.com/install-htop-on-centos-8",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A deployment guide for configuring htop on RHEL/CentOS systems, showcasing resource utilization bars, process hierarchies, and signal emission. The industry's staple tool for real-time manual system execution analysis."
+    },
+    {
+      "title": "tecmint.com: How to Run Commands from Standard Input Using Tee and Xargs in Linux",
+      "url": "https://www.tecmint.com/pipe-command-output-to-other-commands",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores the powerful concurrency and output-splitting capabilities of xargs and tee. Demonstrates how to design resilient pipeline architectures for bulk file processing and systems automation."
+    },
+    {
+      "title": "The Geek Stuff",
+      "url": "https://www.thegeekstuff.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "An exceptionally popular command reference and Linux administration blog, known for its concise \"15 practical examples\" format. Covers database tuning, bash programming, security hardening, and server automation essentials."
+    },
+    {
+      "title": "Timezone Bullshit",
+      "url": "https://blog.wesleyac.com/posts/timezone-bullshit",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical exploration of the systemic complexities and failure modes inherent to international timezones and UTC serialization. Essential reading for system designers building distributed microservices tracking strict historical audit logs."
+    },
+    {
+      "title": "goteleport.com: SSH Certificates Security. SSH Access Hardening 🌟",
+      "url": "https://goteleport.com/blog/ssh-certificates",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "In-depth structural review of SSH Certificates compared to public/private keys. Explains how SSH CAs sign cryptographic certificates to eliminate interactive public key management and enforce strict access expiry."
+    },
+    {
+      "title": "gravitational.com: How to SSH Properly 🌟",
+      "url": "https://goteleport.com/blog/how-to-ssh-properly",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Deep technical reference on modern SSH architecture and key rotation practices. Explores proper configuration, disabling password authentication, managing multiple profiles, and transitioning towards certificate-based SSH access models."
+    },
+    {
+      "title": "trimstray/test-your-sysadmin-skills",
+      "url": "https://github.com/trimstray/test-your-sysadmin-skills",
+      "year": "2018",
+      "stars": 4,
+      "gh_stars": 11892,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An intensive, community-driven collection of system administration questions covering Linux kernel parameters, networking, security controls, and CI/CD pipelines. Curator Insight flags it as an essential baseline framework. Live Grounding notes that while static, it remains a fantastic benchmarking schema."
+    },
+    {
+      "title": "iximiuz.com: A Visual Guide to SSH Tunnels: Local and Remote Port Forwarding 🌟",
+      "url": "https://iximiuz.com/en/posts/ssh-tunnels",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Exceptionally clear visual exploration of SSH tunneling mechanics. Uses detailed diagrams to illustrate local forwarding, remote reverse-tunnels, and dynamic SOCKS proxying, making it an essential reference for systems engineers."
+    },
+    {
+      "title": "opensource.com: An introduction to programming with Bash (eBook)",
+      "url": "https://opensource.com/downloads/bash-programming-guide",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An exhaustive, publication-grade manual introducing Shell programming concepts, from simple pipelines to structured error handling. It serves as a comprehensive onboarding blueprint for site reliability engineering teams. Live Grounding tracks it as an essential textbook reference for terminal mastery."
+    },
+    {
+      "title": "thevaluable.dev: A Vim Guide for Advanced Users",
+      "url": "https://thevaluable.dev/vim-advanced",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "An excellent advanced guide explaining complex Vim paradigms including registers, markers, text objects, global commands, and multi-file project refactoring techniques designed to maximize developer efficiency."
+    }
+  ]
+}

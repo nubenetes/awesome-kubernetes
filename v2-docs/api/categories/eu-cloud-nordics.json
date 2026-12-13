@@ -1,0 +1,199 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-nordics",
+  "title": "Nordics Green Cloud & AI Factories",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-nordics/",
+  "resource_count": 13,
+  "fresh_2025_2026_count": 13,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[HYPERVISOR]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "Bahnhof Swedish Sovereign Cloud and Bunker Data Centers",
+      "url": "https://bahnhof.se",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Iconic independent Swedish ISP and cloud operator running ultra-resilient underground Stockholm facilities (including Pionen) with strict Swedish privacy governance and renewable power."
+    },
+    {
+      "title": "Bulk Infrastructure Nordic Green Data Centers",
+      "url": "https://bulkinfrastructure.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Norwegian hyperscale data center and dark-fiber subsea carrier operating Norway's massive renewable-powered NO1 campus and ultra-low-latency transatlantic/Nordic connectivity."
+    },
+    {
+      "title": "Cleura: Compliant European OpenStack Cloud",
+      "url": "https://cleura.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Swedish pioneer in open-source Sovereign Cloud Stack (OpenStack + Gardener Kubernetes) offering 3-AZ Swedish regions, Frankfurt/Karlskrona zones, DORA/NIS2 readiness, and strict European legal jurisdiction."
+    },
+    {
+      "title": "Digg: Swedish Agency for Digital Government",
+      "url": "https://www.digg.se/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official Swedish public-sector digital authority issuing sovereign cloud procurement, security, and Schrems II compliance guidance across Sweden."
+    },
+    {
+      "title": "Elastx: Swedish 3-AZ Sovereign OpenStack Cloud",
+      "url": "https://elastx.se/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Swedish enterprise cloud running genuine 3-Availability-Zone OpenStack IaaS and Managed Kubernetes across three physically separated Stockholm data centers powered by 100% renewable hydro energy."
+    },
+    {
+      "title": "evroc: European Sovereign Hyperscale Cloud Initiative",
+      "url": "https://evroc.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Stockholm-headquartered initiative engineering high-security, sustainable European hyperscale cloud and AI data center regions exclusively under EU jurisdiction."
+    },
+    {
+      "title": "GleSYS Green European Cloud Infrastructure",
+      "url": "https://glesys.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Swedish independent sovereign cloud, bare metal, and colocation provider operating owned eco-friendly facilities in Falkenberg, Stockholm, and Oulu with full API/Terraform automation and zero US CLOUD Act ties."
+    },
+    {
+      "title": "Green Mountain Hydro-Powered Data Centers (Norway and UK)",
+      "url": "https://greenmountain.no",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "World-renowned Norwegian ultra-low-PUE colocation operator running fjord-cooled and 100% hydro-powered AI and sovereign enterprise data centers (Stavanger, Rjukan, Oslo)."
+    },
+    {
+      "title": "LUMI Pre-Exascale Supercomputer (CSC Kajaani Finland)",
+      "url": "https://lumi-supercomputer.eu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "One of Europe's cleanest pre-exascale EuroHPC supercomputers in Kajaani powered 100% by hydroelectricity with waste heat exported directly to the local municipal district heating grid."
+    },
+    {
+      "title": "Netnod Neutral Nordic Internet Exchange",
+      "url": "https://www.netnod.se",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Non-profit Swedish foundation operating critical Nordic IXP peering across Stockholm, Copenhagen, Gothenburg, Lulea, and Helsinki plus root DNS infrastructure."
+    },
+    {
+      "title": "Safespring Swedish and Norwegian Public-Sector Cloud",
+      "url": "https://www.safespring.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Nordic OpenStack cloud built specifically for European academia, municipalities, and public sector (**eSam / Schrems II** compliant), featuring fast automated S3/Compute APIs on 100% renewable energy."
+    },
+    {
+      "title": "UpCloud Sovereign European Cloud",
+      "url": "https://upcloud.com/docs",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Finnish-owned cloud infrastructure provider operating high-IOPS MaxIOPS NVMe VMs, Managed Kubernetes, Managed Databases, and an active Madrid (`es-mad1`) region alongside Frankfurt, Amsterdam, Helsinki, and Warsaw."
+    },
+    {
+      "title": "Verne Sustainable AI Data Centers (Iceland, Finland and UK)",
+      "url": "https://www.verne.co",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "High-density HPC and AI colocation specialist running 100% geothermal and hydro campuses across Keflavik (Iceland) and Finland tailored for multi-megawatt LLM training clusters."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "okf_version": "0.3",
+  "slug": "web-servers",
+  "title": "Web Servers",
+  "dimension": "Networking & Service Mesh",
+  "url": "https://nubenetes.com/web-servers/",
+  "resource_count": 21,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[EMERGING]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Apache Reverse Proxy for Jenkins",
+      "url": "https://github.com/nubenetes/apache-reverse-proxy-jenkins",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 1,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A historical configuration repository detailing reverse-proxy deployment configurations for Jenkins behind Apache. Due to more than 4 years of inactivity, it is maintained as a legacy setup reference."
+    },
+    {
+      "title": "Traefik",
+      "url": "https://traefik.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The canonical repository and site for Traefik, a modern cloud-native reverse proxy and ingress controller designed for dynamic service discovery. It automatically listens to platform API registries (such as Kubernetes and Consul) to dynamically update routing tables without manual reloads."
+    },
+    {
+      "title": "Apache",
+      "url": "https://httpd.apache.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The main technical site for the Apache HTTP Server, the industry-standard web server. Continues to power global web networks with highly stable modular routing rules and robust security mechanisms."
+    },
+    {
+      "title": "Apache Reverse Proxy Guide",
+      "url": "https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official engineering handbook illustrating the deployment and configuration of the Apache HTTP Server as a reverse proxy. Details mod_proxy directives, buffer limits, and load-balancer grouping policies."
+    },
+    {
+      "title": "HAProxy",
+      "url": "https://www.haproxy.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "HAProxy is an industry-standard, high-performance TCP/HTTP load balancer and proxy. It is widely praised for its raw event-driven architecture, rich session routing mechanisms, security structures, and efficiency."
+    },
+    {
+      "title": "NGINXConfig",
+      "url": "https://www.digitalocean.com/community/tools/nginx",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An interactive visual web config builder for constructing highly secure and performant NGINX configuration templates. Addresses reverse proxy configurations, SSL parameters, caching limits, and security headers."
+    },
+    {
+      "title": "unit.nginx.org",
+      "url": "https://unit.nginx.org",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official portal for NGINX Unit, a dynamic, lightweight application server designed to run polyglot microservices simultaneously. Dynamically configured on the fly via JSON REST APIs without service disruption."
+    },
+    {
+      "title": "nginx.com: Automating Multi-Cluster DNS with NGINX Ingress Controller",
+      "url": "https://www.f5.com/products/nginx",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical blueprint showcasing DNS synchronization and traffic routing automation across multi-cluster environments. Demonstrates leveraging NGINX Ingress for global load balancing and resilient geographical failovers."
+    },
+    {
+      "title": "freecodecamp.org: The NGINX Handbook 🌟",
+      "url": "https://www.freecodecamp.org/news/the-nginx-handbook",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A master handbook exploring NGINX server architecture. Reviews custom security header injections, performance caching designs, proxy configurations, and advanced debugging processes for production environments."
+    },
+    {
+      "title": "jvns.ca: New tool: an nginx playground",
+      "url": "https://jvns.ca/blog/2021/09/24/new-tool--an-nginx-playground",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An interactive configuration testing platform designed to simplify complex Nginx rulesets. While the curator positions this as an experimental learning aid, live evaluation shows it has become an indispensable debugging tool for platform engineers needing to validate route maps, regex rewrites, and upstream headers safely outside production environments."
+    },
+    {
+      "title": "nginx-playground.wizardzines.com 🌟",
+      "url": "https://nginx-playground.wizardzines.com",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The live application corresponding to Julia Evans' Nginx configuration playground. It delivers a sandboxed, browser-based runtime that dynamically executes and reports Nginx behavior on arbitrary configurations, bridging the gap between theoretical syntax and actual routing behaviors without local environment overhead."
+    },
+    {
+      "title": "opensource.com: A beginner's guide to load balancing",
+      "url": "https://opensource.com/article/21/4/load-balancing",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An essential guide outlining fundamental load-balancing mechanisms. Investigates Layer 4 vs Layer 7 routing protocols, round-robin algorithms, and performance implications across scalable microservice configurations."
+    },
+    {
+      "title": "blog.tomarrell.com: Kustomize: Traefik v2.2 as a Kubernetes Ingress Controller",
+      "url": "https://blog.tomarrell.com/post/traefik_v2_on_kubernetes",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical integration blog detailing how to deploy and customize the Traefik v2.2 Ingress Controller using Kustomize configurations. It illustrates how to define overlays for environment-specific network values, secure SSL contexts, and service exposures. Useful reference for managing non-trivial ingress manifests programmatically."
+    },
+    {
+      "title": "opensource.com: Directing Kubernetes traffic with Traefik",
+      "url": "https://opensource.com/article/20/3/kubernetes-traefik",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An introductory engineering guide outlining the mechanics of deploying Traefik to route internal cluster traffic. The resource demonstrates how Traefik processes Custom Resource Definitions (CRDs) to define advanced routing rules, headers, and SSL termination points transparently."
+    },
+    {
+      "title": "opensource.com: Try this Kubernetes HTTP router and reverse proxy",
+      "url": "https://opensource.com/article/20/4/http-kubernetes-skipper",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An overview of Skipper, an open-source HTTP router and reverse proxy designed for highly customized routing scenarios. It highlights Skipper's unique strength in dynamically modifying requests using an extensible filter chain, though it occupies a niche compared to market-dominant ingress engines."
+    },
+    {
+      "title": "Tecmint.com: How to Setup HAProxy as Load Balancer for Nginx on CentOS 8",
+      "url": "https://www.tecmint.com/setup-nginx-haproxy-load-balancer-in-centos-8",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A targeted administrative blueprint for deploying HAProxy as a frontend load balancer to manage multiple backend Nginx web server nodes. While CentOS 8 has transitioned to stream variants, the underlying architecture pattern for proxy pass and upstream failover remains structurally sound and highly applicable."
+    },
+    {
+      "title": "tecmint.com: How to Setup High-Availability Load Balancer with ‘HAProxy’ to Control Web Server Traffic",
+      "url": "https://www.tecmint.com/install-haproxy-load-balancer-in-linux",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive hands-on tutorial detailing the implementation of high-availability load balancing using HAProxy. It guides administrators through configuring active-passive failover and traffic scheduling algorithms, serving as an operational reference for classical infrastructure paradigms."
+    },
+    {
+      "title": "thenewstack.io: Using Traefik Ingress Controller with Istio Service Mesh",
+      "url": "https://thenewstack.io/using-traefik-ingress-controller-with-istio-service-mesh",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural examination of combining Traefik's edge ingress capabilities with the granular micro-segmentation of the Istio Service Mesh. This dual-layer approach optimizes ingress pathing while maintaining strict mTLS and telemetry enforcement across internal pod networks."
+    },
+    {
+      "title": "dzone.com: How to Configure HAProxy as a Proxy and Load Balancer",
+      "url": "https://dzone.com/articles/how-to-configure-ha-proxy-as-a-proxy-and-loadbalan",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: How to Configure HAProxy as a Proxy and Load Balancer covering HAProxy HTTP router and reverse proxy in Web Servers (dzone.com)."
+    },
+    {
+      "title": "Dzone: Nginx Reverse Proxy Ubuntu 18.04",
+      "url": "https://dzone.com/articles/nginx-reverse-proxy-ubuntu-1804",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: Nginx Reverse Proxy Ubuntu 18.04 covering Nginx in Web Servers (dzone.com)."
+    },
+    {
+      "title": "How To Use the Official NGINX Docker Image",
+      "url": "https://www.docker.com/blog/how-to-use-the-official-nginx-docker-image",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for How To Use the Official NGINX Docker Image covering Nginx in Web Servers (docker.com)."
+    }
+  ]
+}

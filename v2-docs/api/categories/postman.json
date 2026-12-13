@@ -1,0 +1,272 @@
+{
+  "okf_version": "0.3",
+  "slug": "postman",
+  "title": "Postman",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/postman/",
+  "resource_count": 19,
+  "fresh_2025_2026_count": 11,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[CASE STUDY]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "Postman",
+      "url": "https://www.postman.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Postman remains a prominent API collaboration platform. It offers developers comprehensive tools to design, mock, test, document, and monitor APIs within an intuitive, team-oriented development lifecycle workspace."
+    },
+    {
+      "title": "Newman",
+      "url": "https://github.com/postmanlabs/newman",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7270,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Newman is a command-line collection runner for Postman. Developed with Node.js, it facilitates direct integration of Postman test suites into Jenkins, GitLab CI, and GitHub Actions environments."
+    },
+    {
+      "title": "blog.getpostman.com",
+      "url": "https://blog.postman.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official Postman engineering blog highlighting modern practices in API design, automated testing, mocking, and API-first architectures. Contains high-depth articles on security, governance, and integrating API testing into global pipelines. Offers valuable insights into cross-team API collaboration."
+    },
+    {
+      "title": "learning.postman.com: Simulate user traffic to test your API performance",
+      "url": "https://learning.postman.com/docs/tests-and-scripts/performance-testing/testing-api-performance",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for learning.postman.com: Simulate user traffic to test your API performance covering Introduction in Postman (learning.postman.com)."
+    },
+    {
+      "title": "dev.to: 1 Tip to Double Your Productivity in Postman",
+      "url": "https://dev.to/jburroughs/1-tip-to-double-your-productivity-using-postman-3bdm",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pragmatic guide focused on boosting daily Postman testing performance. Explores quick environment switching, keyboard shortcuts, and automated pre-request scripts to streamline developers' active debugging loops."
+    },
+    {
+      "title": "Drools",
+      "url": "https://kie.apache.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Drools is a powerful, production-ready Business Rules Management System (BRMS) featuring a forward and backward-chaining inference engine (RETE OO-algorithm) for decoupling enterprise logic from complex microservice structures."
+    },
+    {
+      "title": "Hoppscotch: Open-Source Alternative to Postman",
+      "url": "https://hoppscotch.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Hoppscotch is a modern, lightweight, web-native open-source alternative to Postman. Engineered to be highly performant, it streamlines real-time operations including HTTP, GraphQL, and WebSockets."
+    },
+    {
+      "title": "KIE Server",
+      "url": "https://hub.docker.com/r/jboss/kie-server",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The KIE Server Docker container package provides an execution environment for Drools and jBPM workflow engine patterns, simplifying distributed microservices runtime decision orchestration."
+    },
+    {
+      "title": "Linkedin: API Testing with Postman",
+      "url": "https://www.linkedin.com/pulse/api-testing-postman-michael-montgomery",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An industry-proven guide addressing automated API test orchestration with Postman and Jenkins. Focuses on setting up automated collection runs as critical build gates within modern DevOps pipelines."
+    },
+    {
+      "title": "Linkedin: API Testing with Postman — Build a Dynamic Test Suite",
+      "url": "https://www.linkedin.com/pulse/api-testing-postman-build-dynamic-test-suite-michael-montgomery",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step tutorial for engineering highly dynamic, data-driven test suites inside Postman. Highlights variable scoping, pre-request scripts, and test scripting to dynamically adapt across environments."
+    },
+    {
+      "title": "Postman Pynt 🌟",
+      "url": "https://www.postman.com/pynt-io/workspace/pynt/overview",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pynt is a dynamic API security testing tool built directly inside the Postman ecosystem. It scans microservice endpoints for vulnerabilities like OWASP Top 10 exploits during regular runtime tests."
+    },
+    {
+      "title": "techwebspace.com: Get Started with the REST Assured Framework: An Example-based Guide",
+      "url": "https://www.techwebspace.com/get-started-with-the-rest-assured-framework-an-example-based-guide",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An exhaustive, code-based architectural guide detailing REST Assured, a Java DSL engine for automated API validation. It highlights domain-specific testing structures that integrate cleanly into JUnit/TestNG ecosystems."
+    },
+    {
+      "title": "blog.postman.com: Introducing the Secret Variable Type in Postman",
+      "url": "https://blog.postman.com/introducing-secret-variable-type-in-postman",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Postman's 'Secret' variable type enhances security workflows by preventing sensitive data leakage in API tests and collections. It masks sensitive values (like API keys or tokens) in the Postman UI and console logs, protecting them from accidental exposure during sharing or screen-sharing sessions. This feature represents a critical upgrade for enterprise DevSecOps pipelines integrating automated API testing."
+    },
+    {
+      "title": "blog.postman.com: First 5 Things to Try If You’re New to Postman",
+      "url": "https://blog.postman.com/postman-first-5-things-to-try",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A foundational guide covering fundamental Postman workflows, including sending requests, creating collections, executing environment variables, and automated test scripting. It introduces developers to rapid API prototyping and assertions using Chai-based test libraries. This entry point establishes robust habits for automated integration testing in microservices architectures."
+    },
+    {
+      "title": "blog.postman.com: Meet Matrix: Postman’s Internal Tool for Working with' Microservices",
+      "url": "https://blog.postman.com/matrix-postman-internal-tool-microservices",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Matrix is Postman's internal developer tool designed to orchestrate local microservices development, simplifying the execution and coordination of dependent services. It acts as a lightweight developer portal, bridging the gap between local compose files and remote staging environments. Live engineering truth reveals it as a custom service runner that enhances developer workflow automation and mitigates configuration drift."
+    },
+    {
+      "title": "blog.postman.com: Postman’s Proxy Now Fully Supports HTTPS Endpoints",
+      "url": "https://blog.postman.com/postmans-proxy-now-fully-supports-https-endpoints",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Postman's built-in proxy captures HTTPS traffic directly from mobile devices and desktop clients, facilitating API inspection. Utilizing custom SSL certificates, it decrypts SSL/TLS payloads locally to allow seamless request debugging. This integration accelerates contract testing and troubleshooting within local microservices environments."
+    },
+    {
+      "title": "freecodecamp.org: Master API Testing with Postman",
+      "url": "https://www.freecodecamp.org/news/master-api-testing-with-postman",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Curator Insight presents this masterclass from FreeCodeCamp for comprehensive API testing utilizing Postman. Live Grounding notes that while GUI based testing is powerful for debugging, exporting these suites for CLI integration via Newman remains the gold standard for automated pipelines. It serves as an essential foundational guide for quality engineering."
+    },
+    {
+      "title": "developers.redhat.com: Automated API testing for the KIE Server",
+      "url": "https://developers.redhat.com/blog/2020/05/01/automated-api-testing-for-the-kie-server",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Focuses on setting up automated REST API test runners for KIE decision services. Demonstrates performance execution metrics, payload validation models, and CI integration pipelines using Postman and Newman test wrappers."
+    },
+    {
+      "title": "Dzone: how to use postman to manage and execute your APIs",
+      "url": "https://dzone.com/articles/how-to-use-postman-to-manage-and-execute-your-apis",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Dzone: how to use postman to manage and execute your APIs covering Introduction in Postman (dzone.com)."
+    }
+  ]
+}

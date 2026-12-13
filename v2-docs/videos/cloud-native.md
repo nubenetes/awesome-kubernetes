@@ -15,8 +15,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HlAXp0-M6SY" data-video-url="https://www.youtube.com/embed/HlAXp0-M6SY?clip=UgkxWpu3QFPEDZBuMgy_Xq4mBR--uLA-3CSZ&amp;clipt=EMSoKxiG3C4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HlAXp0-M6SY/hqdefault.jpg" alt="Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HlAXp0-M6SY" data-video-url="https://www.youtube-nocookie.com/embed/HlAXp0-M6SY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HlAXp0-M6SY/hqdefault.jpg" alt="Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -32,8 +32,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="UmbjwSK9b3I" data-video-url="https://www.youtube.com/embed/UmbjwSK9b3I?clip=UgkxRGuBMDAVDqKckQ1lhk-9U2jLBhBIBI5l&amp;clipt=EP2dHhjd8iE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/UmbjwSK9b3I/hqdefault.jpg" alt="Keynote: 7 Years of Running Kubernetes for Mercedes-Benz" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="UmbjwSK9b3I" data-video-url="https://www.youtube-nocookie.com/embed/UmbjwSK9b3I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/UmbjwSK9b3I/hqdefault.jpg" alt="Keynote: 7 Years of Running Kubernetes for Mercedes-Benz" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -49,8 +49,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5rtMWPU8O8I" data-video-url="https://www.youtube.com/embed/5rtMWPU8O8I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5rtMWPU8O8I/hqdefault.jpg" alt="Stop Setting Blind Kubernetes CPU Limits: CFS Throttling, Spot & PDBs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5rtMWPU8O8I" data-video-url="https://www.youtube-nocookie.com/embed/5rtMWPU8O8I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5rtMWPU8O8I/hqdefault.jpg" alt="Stop Setting Blind Kubernetes CPU Limits: CFS Throttling, Spot & PDBs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -66,8 +66,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BUuSOd0D-Uo" data-video-url="https://www.youtube.com/embed/BUuSOd0D-Uo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BUuSOd0D-Uo/hqdefault.jpg" alt="The Premature Kubernetes Trap: Why Moving a €120 VM Triples Your Bill" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BUuSOd0D-Uo" data-video-url="https://www.youtube-nocookie.com/embed/BUuSOd0D-Uo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BUuSOd0D-Uo/hqdefault.jpg" alt="The Premature Kubernetes Trap: Why Moving a €120 VM Triples Your Bill" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -83,8 +83,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DCKagaDxWLQ" data-video-url="https://www.youtube.com/embed/DCKagaDxWLQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DCKagaDxWLQ/hqdefault.jpg" alt="Hidden Kubernetes Cloud Taxes: NAT Gateways, Load Balancers & Multi-AZ [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DCKagaDxWLQ" data-video-url="https://www.youtube-nocookie.com/embed/DCKagaDxWLQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DCKagaDxWLQ/hqdefault.jpg" alt="Hidden Kubernetes Cloud Taxes: NAT Gateways, Load Balancers & Multi-AZ [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -100,8 +100,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EB_VRvbFcl4" data-video-url="https://www.youtube.com/embed/EB_VRvbFcl4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EB_VRvbFcl4/hqdefault.jpg" alt="Slash Cross-AZ & NAT Taxes: Topology-Aware Routing, VPC Endpoints & S3 Kafka [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EB_VRvbFcl4" data-video-url="https://www.youtube-nocookie.com/embed/EB_VRvbFcl4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EB_VRvbFcl4/hqdefault.jpg" alt="Slash Cross-AZ & NAT Taxes: Topology-Aware Routing, VPC Endpoints & S3 Kafka [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -117,8 +117,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="F1wUROEkHyU" data-video-url="https://www.youtube.com/embed/F1wUROEkHyU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/F1wUROEkHyU/hqdefault.jpg" alt="Cut Your Kubernetes Bill up to 65% Tonight: Non-Prod Scale-to-Zero & Spot [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="F1wUROEkHyU" data-video-url="https://www.youtube-nocookie.com/embed/F1wUROEkHyU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/F1wUROEkHyU/hqdefault.jpg" alt="Cut Your Kubernetes Bill up to 65% Tonight: Non-Prod Scale-to-Zero & Spot [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -134,8 +134,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="F6KbsTZaptk" data-video-url="https://www.youtube.com/embed/F6KbsTZaptk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/F6KbsTZaptk/hqdefault.jpg" alt="AKS vs EKS vs GKE vs Red Hat OpenShift vs Lightweight K3s [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="F6KbsTZaptk" data-video-url="https://www.youtube-nocookie.com/embed/F6KbsTZaptk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/F6KbsTZaptk/hqdefault.jpg" alt="AKS vs EKS vs GKE vs Red Hat OpenShift vs Lightweight K3s [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -151,8 +151,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="FTYNStOBJ4s" data-video-url="https://www.youtube.com/embed/FTYNStOBJ4s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/FTYNStOBJ4s/hqdefault.jpg" alt="The €67 Lie: What a 'Cheap' Kubernetes Cluster Actually Costs Monthly" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="FTYNStOBJ4s" data-video-url="https://www.youtube-nocookie.com/embed/FTYNStOBJ4s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/FTYNStOBJ4s/hqdefault.jpg" alt="The €67 Lie: What a 'Cheap' Kubernetes Cluster Actually Costs Monthly" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -168,8 +168,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HZdH-LANNmk" data-video-url="https://www.youtube.com/embed/HZdH-LANNmk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HZdH-LANNmk/hqdefault.jpg" alt="The 5-Minute 10-Point CTO & Architect Scorecard: VMs vs Serverless vs K8s" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HZdH-LANNmk" data-video-url="https://www.youtube-nocookie.com/embed/HZdH-LANNmk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HZdH-LANNmk/hqdefault.jpg" alt="The 5-Minute 10-Point CTO & Architect Scorecard: VMs vs Serverless vs K8s" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -185,8 +185,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JoIUoGHiT_8" data-video-url="https://www.youtube.com/embed/JoIUoGHiT_8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JoIUoGHiT_8/hqdefault.jpg" alt="Moving from docker-compose.yml to Kubernetes: Raw YAML vs Kustomize vs Helm [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JoIUoGHiT_8" data-video-url="https://www.youtube-nocookie.com/embed/JoIUoGHiT_8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JoIUoGHiT_8/hqdefault.jpg" alt="Moving from docker-compose.yml to Kubernetes: Raw YAML vs Kustomize vs Helm [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -202,8 +202,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PLSg1Y2Qc8E" data-video-url="https://www.youtube.com/embed/PLSg1Y2Qc8E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PLSg1Y2Qc8E/hqdefault.jpg" alt="Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PLSg1Y2Qc8E" data-video-url="https://www.youtube-nocookie.com/embed/PLSg1Y2Qc8E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PLSg1Y2Qc8E/hqdefault.jpg" alt="Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -219,8 +219,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="T8K-DcR8Z_0" data-video-url="https://www.youtube.com/embed/T8K-DcR8Z_0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/T8K-DcR8Z_0/hqdefault.jpg" alt="Coolify, Dokploy, Docker Swarm & Nomad vs Serverless & Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="T8K-DcR8Z_0" data-video-url="https://www.youtube-nocookie.com/embed/T8K-DcR8Z_0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/T8K-DcR8Z_0/hqdefault.jpg" alt="Coolify, Dokploy, Docker Swarm & Nomad vs Serverless & Kubernetes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -236,8 +236,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ah8Tjp5ic7Q" data-video-url="https://www.youtube.com/embed/ah8Tjp5ic7Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ah8Tjp5ic7Q/hqdefault.jpg" alt="Docker Compose in Production: Genius or Mistake? (3 Danger Signals)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ah8Tjp5ic7Q" data-video-url="https://www.youtube-nocookie.com/embed/ah8Tjp5ic7Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ah8Tjp5ic7Q/hqdefault.jpg" alt="Docker Compose in Production: Genius or Mistake? (3 Danger Signals)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -253,8 +253,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="f4t9I7E9PNg" data-video-url="https://www.youtube.com/embed/f4t9I7E9PNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/f4t9I7E9PNg/hqdefault.jpg" alt="When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="f4t9I7E9PNg" data-video-url="https://www.youtube-nocookie.com/embed/f4t9I7E9PNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/f4t9I7E9PNg/hqdefault.jpg" alt="When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -268,7 +268,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLfL-UbeVCZqs" title="Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfL-UbeVCZqs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfL-UbeVCZqs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -280,8 +289,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hhxW4azWSRY" data-video-url="https://www.youtube.com/embed/hhxW4azWSRY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="hhxW4azWSRY" data-video-url="https://www.youtube-nocookie.com/embed/hhxW4azWSRY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hhxW4azWSRY/hqdefault.jpg" alt="The Real Differences Between ARO and AKS [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -297,8 +306,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="pJ2njiTF5xA" data-video-url="https://www.youtube.com/embed/pJ2njiTF5xA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pJ2njiTF5xA/hqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="pJ2njiTF5xA" data-video-url="https://www.youtube-nocookie.com/embed/pJ2njiTF5xA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pJ2njiTF5xA/hqdefault.jpg" alt="Azure Red Hat OpenShift (ARO) vs AKS & Container Apps: Enterprise Kubernetes Strategy" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -314,8 +323,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-cwXdqYqZgc" data-video-url="https://www.youtube.com/embed/-cwXdqYqZgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-cwXdqYqZgc/hqdefault.jpg" alt="Production Guardrails for Kubernetes Autoscaling: Anti-Conflict Rules & FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-cwXdqYqZgc" data-video-url="https://www.youtube-nocookie.com/embed/-cwXdqYqZgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-cwXdqYqZgc/hqdefault.jpg" alt="Production Guardrails for Kubernetes Autoscaling: Anti-Conflict Rules & FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -331,8 +340,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7TaMSrY2LME" data-video-url="https://www.youtube.com/embed/7TaMSrY2LME" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7TaMSrY2LME/hqdefault.jpg" alt="Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7TaMSrY2LME" data-video-url="https://www.youtube-nocookie.com/embed/7TaMSrY2LME" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7TaMSrY2LME/hqdefault.jpg" alt="Modern Kubernetes Autoscaling Guide: HPA, VPA, KEDA, Knative, CA & Karpenter" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -348,8 +357,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="D_twmWLrBbI" data-video-url="https://www.youtube.com/embed/D_twmWLrBbI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/D_twmWLrBbI/hqdefault.jpg" alt="Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="D_twmWLrBbI" data-video-url="https://www.youtube-nocookie.com/embed/D_twmWLrBbI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/D_twmWLrBbI/hqdefault.jpg" alt="Karpenter vs. Cluster Autoscaler: Deep Dive on Node Autoscaling & Consolidation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -365,8 +374,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KbRcPBzgnk8" data-video-url="https://www.youtube.com/embed/KbRcPBzgnk8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KbRcPBzgnk8/hqdefault.jpg" alt="Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KbRcPBzgnk8" data-video-url="https://www.youtube-nocookie.com/embed/KbRcPBzgnk8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KbRcPBzgnk8/hqdefault.jpg" alt="Why Karpenter Beats Cluster Autoscaler: Dynamic Node Provisioning & Speed [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -382,8 +391,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="VPu2Rmt2sBs" data-video-url="https://www.youtube.com/embed/VPu2Rmt2sBs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VPu2Rmt2sBs/hqdefault.jpg" alt="How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="VPu2Rmt2sBs" data-video-url="https://www.youtube-nocookie.com/embed/VPu2Rmt2sBs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VPu2Rmt2sBs/hqdefault.jpg" alt="How In-Place Pod Resizing Stops Kubernetes Waste: VPA Without Evictions [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -399,8 +408,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ZNMJVmmo6IA" data-video-url="https://www.youtube.com/embed/ZNMJVmmo6IA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ZNMJVmmo6IA/hqdefault.jpg" alt="Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ZNMJVmmo6IA" data-video-url="https://www.youtube-nocookie.com/embed/ZNMJVmmo6IA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ZNMJVmmo6IA/hqdefault.jpg" alt="Kubernetes Autoscaling Architecture: Layer 1 Workload vs. Layer 2 Infrastructure Deep Dive" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -416,8 +425,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="odCadu7u5c4" data-video-url="https://www.youtube.com/embed/odCadu7u5c4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/odCadu7u5c4/hqdefault.jpg" alt="How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="odCadu7u5c4" data-video-url="https://www.youtube-nocookie.com/embed/odCadu7u5c4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/odCadu7u5c4/hqdefault.jpg" alt="How to Autoscale Kubernetes Microservices: HPA vs. VPA vs. KEDA [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -431,7 +440,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLF-sI1t2ehbs" title="Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLF-sI1t2ehbs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLF-sI1t2ehbs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -443,8 +461,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="AdKSA50W4P4" data-video-url="https://www.youtube.com/embed/AdKSA50W4P4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/AdKSA50W4P4/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="AdKSA50W4P4" data-video-url="https://www.youtube-nocookie.com/embed/AdKSA50W4P4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AdKSA50W4P4/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Enterprise Kubernetes Strategy & Hybrid Cloud" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -460,8 +478,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="NHeyQpW6i5s" data-video-url="https://www.youtube.com/embed/NHeyQpW6i5s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/NHeyQpW6i5s/hqdefault.jpg" alt="AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="NHeyQpW6i5s" data-video-url="https://www.youtube-nocookie.com/embed/NHeyQpW6i5s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/NHeyQpW6i5s/hqdefault.jpg" alt="AKS vs Azure Container Apps: The Cost of Control & Scale-to-Zero FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -477,8 +495,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="R8JUMZPpXA8" data-video-url="https://www.youtube.com/embed/R8JUMZPpXA8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/R8JUMZPpXA8/hqdefault.jpg" alt="How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="R8JUMZPpXA8" data-video-url="https://www.youtube-nocookie.com/embed/R8JUMZPpXA8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/R8JUMZPpXA8/hqdefault.jpg" alt="How to Choose Your Azure Container Strategy: ACI, ACA, AKS Automatic & Standard" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -494,8 +512,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="RyxKRdYWnuE" data-video-url="https://www.youtube.com/embed/RyxKRdYWnuE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RyxKRdYWnuE/hqdefault.jpg" alt="VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="RyxKRdYWnuE" data-video-url="https://www.youtube-nocookie.com/embed/RyxKRdYWnuE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RyxKRdYWnuE/hqdefault.jpg" alt="VMware Tanzu vs vSphere Kubernetes Service (VKS): Enterprise Modernization [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -511,8 +529,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gbXCFGCR1-Q" data-video-url="https://www.youtube.com/embed/gbXCFGCR1-Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gbXCFGCR1-Q/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gbXCFGCR1-Q" data-video-url="https://www.youtube-nocookie.com/embed/gbXCFGCR1-Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gbXCFGCR1-Q/hqdefault.jpg" alt="AKS vs AKS Local vs OpenShift: Choosing Your Enterprise Kubernetes Platform" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -528,8 +546,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jGvJ4tCzH90" data-video-url="https://www.youtube.com/embed/jGvJ4tCzH90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jGvJ4tCzH90/hqdefault.jpg" alt="SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jGvJ4tCzH90" data-video-url="https://www.youtube-nocookie.com/embed/jGvJ4tCzH90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jGvJ4tCzH90/hqdefault.jpg" alt="SUSE Rancher vs VMware Tanzu: Multi-Cloud vs Private Cloud Kubernetes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -545,8 +563,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="kSlp-I6WvqE" data-video-url="https://www.youtube.com/embed/kSlp-I6WvqE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kSlp-I6WvqE/hqdefault.jpg" alt="Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="kSlp-I6WvqE" data-video-url="https://www.youtube-nocookie.com/embed/kSlp-I6WvqE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kSlp-I6WvqE/hqdefault.jpg" alt="Control vs Productivity: AKS, OpenShift, Tanzu & Rancher Multi-Distro Matrix" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -562,8 +580,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rzSGdZlZXOg" data-video-url="https://www.youtube.com/embed/rzSGdZlZXOg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rzSGdZlZXOg/hqdefault.jpg" alt="Azure Containers Explained: Developer Velocity vs Infrastructure Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="rzSGdZlZXOg" data-video-url="https://www.youtube-nocookie.com/embed/rzSGdZlZXOg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rzSGdZlZXOg/hqdefault.jpg" alt="Azure Containers Explained: Developer Velocity vs Infrastructure Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -577,7 +595,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLAs2nHm8nh2A" title="Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLAs2nHm8nh2A" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLAs2nHm8nh2A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu & Rancher</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -589,8 +616,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="4-ceeutc5i0" data-video-url="https://www.youtube.com/embed/4-ceeutc5i0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/4-ceeutc5i0/hqdefault.jpg" alt="De Ingress a Gateway API en OpenShift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="4-ceeutc5i0" data-video-url="https://www.youtube-nocookie.com/embed/4-ceeutc5i0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/4-ceeutc5i0/hqdefault.jpg" alt="De Ingress a Gateway API en OpenShift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -606,8 +633,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KqAyeiHs-dQ" data-video-url="https://www.youtube.com/embed/KqAyeiHs-dQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KqAyeiHs-dQ/hqdefault.jpg" alt="CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KqAyeiHs-dQ" data-video-url="https://www.youtube-nocookie.com/embed/KqAyeiHs-dQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KqAyeiHs-dQ/hqdefault.jpg" alt="CRDs contra Gateway API en OpenShift ROSA" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -623,8 +650,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gG0_tsX8eXs" data-video-url="https://www.youtube.com/embed/gG0_tsX8eXs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gG0_tsX8eXs/hqdefault.jpg" alt="Podcast CRDs contra Gateway API en OpenShift ROSA" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gG0_tsX8eXs" data-video-url="https://www.youtube-nocookie.com/embed/gG0_tsX8eXs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gG0_tsX8eXs/hqdefault.jpg" alt="Podcast CRDs contra Gateway API en OpenShift ROSA" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -640,8 +667,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5uz9Ip04c84" data-video-url="https://www.youtube.com/embed/5uz9Ip04c84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5uz9Ip04c84/hqdefault.jpg" alt="Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5uz9Ip04c84" data-video-url="https://www.youtube-nocookie.com/embed/5uz9Ip04c84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5uz9Ip04c84/hqdefault.jpg" alt="Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -657,8 +684,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KUq_ycKVmOQ" data-video-url="https://www.youtube.com/embed/KUq_ycKVmOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KUq_ycKVmOQ/hqdefault.jpg" alt="Podcast: Beyond Ingress with Dual Plane FQDN" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KUq_ycKVmOQ" data-video-url="https://www.youtube-nocookie.com/embed/KUq_ycKVmOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KUq_ycKVmOQ/hqdefault.jpg" alt="Podcast: Beyond Ingress with Dual Plane FQDN" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -674,8 +701,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="t4uOuRq5FSc" data-video-url="https://www.youtube.com/embed/t4uOuRq5FSc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/t4uOuRq5FSc/hqdefault.jpg" alt="Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="t4uOuRq5FSc" data-video-url="https://www.youtube-nocookie.com/embed/t4uOuRq5FSc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t4uOuRq5FSc/hqdefault.jpg" alt="Podcast: How Math Keeps OpenShift 4.20 Alive: P99 Latency & etcd" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -691,8 +718,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yDesSwJUtwM" data-video-url="https://www.youtube.com/embed/yDesSwJUtwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yDesSwJUtwM/hqdefault.jpg" alt="Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yDesSwJUtwM" data-video-url="https://www.youtube-nocookie.com/embed/yDesSwJUtwM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yDesSwJUtwM/hqdefault.jpg" alt="Scaling from 1-2 VMs & Docker to Serverless Containers & Kubernetes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -708,8 +735,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="zEPjw_pf2yw" data-video-url="https://www.youtube.com/embed/zEPjw_pf2yw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/zEPjw_pf2yw/hqdefault.jpg" alt="Podcast: The 2026 GKE Golden Path Blueprint" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="zEPjw_pf2yw" data-video-url="https://www.youtube-nocookie.com/embed/zEPjw_pf2yw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/zEPjw_pf2yw/hqdefault.jpg" alt="Podcast: The 2026 GKE Golden Path Blueprint" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -727,8 +754,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="FUu4kMc0PL8" data-video-url="https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxFMdlFKBQze7NVVd7q2nIwBYWkeaKeoX8&amp;clipt=EIzBzwIY1fnSAg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/FUu4kMc0PL8/hqdefault.jpg" alt="Thursday morning general session - May 9 - Red Hat Summit 2019" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="FUu4kMc0PL8" data-video-url="https://www.youtube-nocookie.com/embed/FUu4kMc0PL8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/FUu4kMc0PL8/hqdefault.jpg" alt="Thursday morning general session - May 9 - Red Hat Summit 2019" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -744,8 +771,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="V7PSnH8YnTk" data-video-url="https://www.youtube.com/embed/V7PSnH8YnTk?si=6Mq4wjpipTLwUvYe" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/V7PSnH8YnTk/hqdefault.jpg" alt="Red Hat OpenShift Platform Plus - Overview" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="V7PSnH8YnTk" data-video-url="https://www.youtube-nocookie.com/embed/V7PSnH8YnTk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/V7PSnH8YnTk/hqdefault.jpg" alt="Red Hat OpenShift Platform Plus - Overview" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -759,7 +786,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLDbL5Dh24a5g" title="Nubenetes OpenShift 4.20 Installation (Day 0 to Day 2) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLDbL5Dh24a5g" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLDbL5Dh24a5g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes OpenShift 4.20 Installation (Day 0 to Day 2) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -769,7 +805,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLOb7y_S6Kcd8" title="Nubenetes OpenShift Legacy Java and Air-Gapped Migration (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOb7y_S6Kcd8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOb7y_S6Kcd8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes OpenShift Legacy Java and Air-Gapped Migration (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -783,8 +828,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ghzsBm8vOms" data-video-url="https://www.youtube.com/embed/ghzsBm8vOms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ghzsBm8vOms/hqdefault.jpg" alt="What is Platform Engineering and how it fits into DevOps and Cloud world" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ghzsBm8vOms" data-video-url="https://www.youtube-nocookie.com/embed/ghzsBm8vOms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ghzsBm8vOms/hqdefault.jpg" alt="What is Platform Engineering and how it fits into DevOps and Cloud world" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -802,8 +847,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rkXGSLf-rVQ" data-video-url="https://www.youtube.com/embed/rkXGSLf-rVQ?si=Ho8Zzxbrecn7Yncb" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rkXGSLf-rVQ/hqdefault.jpg" alt="David Heinemeier Hansson: Microservices vs. Monolith" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="rkXGSLf-rVQ" data-video-url="https://www.youtube-nocookie.com/embed/rkXGSLf-rVQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rkXGSLf-rVQ/hqdefault.jpg" alt="David Heinemeier Hansson: Microservices vs. Monolith" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -821,8 +866,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TcE56uuB1Qc" data-video-url="https://www.youtube.com/embed/TcE56uuB1Qc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TcE56uuB1Qc/hqdefault.jpg" alt="Kubernetes vs. OpenShift: Choosing DevOps and CI/CD Workflows" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TcE56uuB1Qc" data-video-url="https://www.youtube-nocookie.com/embed/TcE56uuB1Qc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TcE56uuB1Qc/hqdefault.jpg" alt="Kubernetes vs. OpenShift: Choosing DevOps and CI/CD Workflows" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -838,8 +883,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ioMFzCbMfz8" data-video-url="https://www.youtube.com/embed/ioMFzCbMfz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ioMFzCbMfz8/hqdefault.jpg" alt="How OpenShift 5 Modernizes Cloud Native Development: Dev Spaces & Tooling" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ioMFzCbMfz8" data-video-url="https://www.youtube-nocookie.com/embed/ioMFzCbMfz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ioMFzCbMfz8/hqdefault.jpg" alt="How OpenShift 5 Modernizes Cloud Native Development: Dev Spaces & Tooling" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -855,8 +900,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Tr4onEST70I" data-video-url="https://www.youtube.com/embed/Tr4onEST70I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Tr4onEST70I/hqdefault.jpg" alt="Fran Heeran, Red Hat | Red Hat Summit 2026" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Tr4onEST70I" data-video-url="https://www.youtube-nocookie.com/embed/Tr4onEST70I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Tr4onEST70I/hqdefault.jpg" alt="Fran Heeran, Red Hat | Red Hat Summit 2026" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -872,8 +917,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="mD9JHSTPdkk" data-video-url="https://www.youtube.com/embed/mD9JHSTPdkk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/mD9JHSTPdkk/hqdefault.jpg" alt="Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="mD9JHSTPdkk" data-video-url="https://www.youtube-nocookie.com/embed/mD9JHSTPdkk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mD9JHSTPdkk/hqdefault.jpg" alt="Podcast: The OpenShift 4.20 Architecture Podcast: Complete Day 0 to Day 2 Enterprise Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -891,8 +936,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="IFUPG9KCJ4E" data-video-url="https://www.youtube.com/embed/IFUPG9KCJ4E?si=KMEXeVlcKTp87-Ja" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IFUPG9KCJ4E/hqdefault.jpg" alt="The creator of Rails on JavaScript FE vs. Classic Server-side Rendering" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IFUPG9KCJ4E" data-video-url="https://www.youtube-nocookie.com/embed/IFUPG9KCJ4E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IFUPG9KCJ4E/hqdefault.jpg" alt="The creator of Rails on JavaScript FE vs. Classic Server-side Rendering" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -910,8 +955,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="I8Qh-TafMvQ" data-video-url="https://www.youtube.com/embed/I8Qh-TafMvQ?si=1A2-kmq6mV-S-03c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/I8Qh-TafMvQ/hqdefault.jpg" alt="Murli Thirumale | KubeCon CloudNativeCon EU 2023" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="I8Qh-TafMvQ" data-video-url="https://www.youtube-nocookie.com/embed/I8Qh-TafMvQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/I8Qh-TafMvQ/hqdefault.jpg" alt="Murli Thirumale | KubeCon CloudNativeCon EU 2023" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -927,7 +972,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLWGYAgXdQh44" title="Nubenetes Istio Ambient Mesh and Gateway API on OpenShift (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLWGYAgXdQh44" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLWGYAgXdQh44" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Istio Ambient Mesh and Gateway API on OpenShift (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -941,8 +995,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="L8eJh1sfc1U" data-video-url="https://www.youtube.com/embed/L8eJh1sfc1U?si=y546MyZpRe-thoad" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/L8eJh1sfc1U/hqdefault.jpg" alt="¿De verdad son necesarios los microservicios?" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="L8eJh1sfc1U" data-video-url="https://www.youtube-nocookie.com/embed/L8eJh1sfc1U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/L8eJh1sfc1U/hqdefault.jpg" alt="¿De verdad son necesarios los microservicios?" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -960,8 +1014,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="U_IFGpJDbeU" data-video-url="https://www.youtube.com/embed/U_IFGpJDbeU?si=XzHSGU9dTH-1_0EW" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/U_IFGpJDbeU/hqdefault.jpg" alt="Branching Strategies Explained" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="U_IFGpJDbeU" data-video-url="https://www.youtube-nocookie.com/embed/U_IFGpJDbeU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/U_IFGpJDbeU/hqdefault.jpg" alt="Branching Strategies Explained" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -979,8 +1033,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cdZZpaB2kDM" data-video-url="https://www.youtube.com/embed/cdZZpaB2kDM?clip=UgkxWAPHZbVaNZzk9pi0lMu6k5ABLuMHBtRL&amp;clipt=EK2rfRjW9YAB" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cdZZpaB2kDM/hqdefault.jpg" alt="Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cdZZpaB2kDM" data-video-url="https://www.youtube-nocookie.com/embed/cdZZpaB2kDM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cdZZpaB2kDM/hqdefault.jpg" alt="Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -998,8 +1052,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="LiSb82Lug7M" data-video-url="https://www.youtube.com/embed/LiSb82Lug7M" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/LiSb82Lug7M/hqdefault.jpg" alt="GitOps Guide to the Galaxy: Hosted Control Planes (HyperShift)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="LiSb82Lug7M" data-video-url="https://www.youtube-nocookie.com/embed/LiSb82Lug7M" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/LiSb82Lug7M/hqdefault.jpg" alt="GitOps Guide to the Galaxy: Hosted Control Planes (HyperShift)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1017,8 +1071,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2ffpzxZmYK4" data-video-url="https://www.youtube.com/embed/2ffpzxZmYK4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2ffpzxZmYK4/hqdefault.jpg" alt="Noisy-Neighbor OOMs: How AI Engines & Kafka Crash Shared-VM PostgreSQL" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2ffpzxZmYK4" data-video-url="https://www.youtube-nocookie.com/embed/2ffpzxZmYK4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2ffpzxZmYK4/hqdefault.jpg" alt="Noisy-Neighbor OOMs: How AI Engines & Kafka Crash Shared-VM PostgreSQL" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1036,8 +1090,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="50bN3fLq38I" data-video-url="https://www.youtube.com/embed/50bN3fLq38I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/50bN3fLq38I/hqdefault.jpg" alt="Tiered Model Routing FinOps: Stop Overpaying Frontier LLMs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="50bN3fLq38I" data-video-url="https://www.youtube-nocookie.com/embed/50bN3fLq38I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/50bN3fLq38I/hqdefault.jpg" alt="Tiered Model Routing FinOps: Stop Overpaying Frontier LLMs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1055,8 +1109,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="9IwV5d5vBFc" data-video-url="https://www.youtube.com/embed/9IwV5d5vBFc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/9IwV5d5vBFc/hqdefault.jpg" alt="The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="9IwV5d5vBFc" data-video-url="https://www.youtube-nocookie.com/embed/9IwV5d5vBFc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9IwV5d5vBFc/hqdefault.jpg" alt="The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1074,8 +1128,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="C5_t_JlUd1o" data-video-url="https://www.youtube.com/embed/C5_t_JlUd1o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/C5_t_JlUd1o/hqdefault.jpg" alt="Rule #1 of Migration: Decouple PostgreSQL (CDC) & Kafka (MirrorMaker 2) First" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="C5_t_JlUd1o" data-video-url="https://www.youtube-nocookie.com/embed/C5_t_JlUd1o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/C5_t_JlUd1o/hqdefault.jpg" alt="Rule #1 of Migration: Decouple PostgreSQL (CDC) & Kafka (MirrorMaker 2) First" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1093,8 +1147,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="bdVQCwHbLX4" data-video-url="https://www.youtube.com/embed/bdVQCwHbLX4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bdVQCwHbLX4/hqdefault.jpg" alt="Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="bdVQCwHbLX4" data-video-url="https://www.youtube-nocookie.com/embed/bdVQCwHbLX4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bdVQCwHbLX4/hqdefault.jpg" alt="Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1112,8 +1166,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="qMQPEvcdbn8" data-video-url="https://www.youtube.com/embed/qMQPEvcdbn8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qMQPEvcdbn8/hqdefault.jpg" alt="Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="qMQPEvcdbn8" data-video-url="https://www.youtube-nocookie.com/embed/qMQPEvcdbn8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qMQPEvcdbn8/hqdefault.jpg" alt="Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1129,7 +1183,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLGAd0E0sFnHo" title="⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLGAd0E0sFnHo" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLGAd0E0sFnHo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Modern Web Guidance (GoogleChrome): INP, Built-in AI, Passkeys & CSS</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1143,8 +1206,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="88YYYSQ4pLo" data-video-url="https://www.youtube.com/embed/88YYYSQ4pLo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="88YYYSQ4pLo" data-video-url="https://www.youtube-nocookie.com/embed/88YYYSQ4pLo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/88YYYSQ4pLo/hqdefault.jpg" alt="How Hosted Control Planes Slash ARO Costs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1162,8 +1225,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KTCzZvJ5U04" data-video-url="https://www.youtube.com/embed/KTCzZvJ5U04" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KTCzZvJ5U04/hqdefault.jpg" alt="How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KTCzZvJ5U04" data-video-url="https://www.youtube-nocookie.com/embed/KTCzZvJ5U04" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KTCzZvJ5U04/hqdefault.jpg" alt="How scheduler.yield() Fixes Main-Thread Blocking & INP [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1181,8 +1244,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PlwC6Iwo-BU" data-video-url="https://www.youtube.com/embed/PlwC6Iwo-BU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PlwC6Iwo-BU/hqdefault.jpg" alt="ARO Hosted Control Planes: Deployment, Scaling & Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PlwC6Iwo-BU" data-video-url="https://www.youtube-nocookie.com/embed/PlwC6Iwo-BU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PlwC6Iwo-BU/hqdefault.jpg" alt="ARO Hosted Control Planes: Deployment, Scaling & Operations" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1200,8 +1263,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ctuygjjVHkM" data-video-url="https://www.youtube.com/embed/ctuygjjVHkM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ctuygjjVHkM/hqdefault.jpg" alt="Why Hosted Control Planes Change OpenShift on Azure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ctuygjjVHkM" data-video-url="https://www.youtube-nocookie.com/embed/ctuygjjVHkM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ctuygjjVHkM/hqdefault.jpg" alt="Why Hosted Control Planes Change OpenShift on Azure [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1219,8 +1282,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="oc8u0axlLUU" data-video-url="https://www.youtube.com/embed/oc8u0axlLUU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/oc8u0axlLUU/hqdefault.jpg" alt="Why Choose Azure Container Apps vs ARO & AKS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="oc8u0axlLUU" data-video-url="https://www.youtube-nocookie.com/embed/oc8u0axlLUU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/oc8u0axlLUU/hqdefault.jpg" alt="Why Choose Azure Container Apps vs ARO & AKS [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1238,8 +1301,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="p_LnIoUPDiI" data-video-url="https://www.youtube.com/embed/p_LnIoUPDiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/p_LnIoUPDiI/hqdefault.jpg" alt="How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="p_LnIoUPDiI" data-video-url="https://www.youtube-nocookie.com/embed/p_LnIoUPDiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/p_LnIoUPDiI/hqdefault.jpg" alt="How Isovalent Secures Kubernetes Traffic on Azure & OpenShift [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1255,7 +1318,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLMgCx_Yg_x48" title="Nubenetes Gateway API & Traefik Ingress Mesh" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLMgCx_Yg_x48" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLMgCx_Yg_x48" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Gateway API & Traefik Ingress Mesh</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1269,8 +1341,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BZvGKb855cs" data-video-url="https://www.youtube.com/embed/BZvGKb855cs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BZvGKb855cs/hqdefault.jpg" alt="How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BZvGKb855cs" data-video-url="https://www.youtube-nocookie.com/embed/BZvGKb855cs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BZvGKb855cs/hqdefault.jpg" alt="How Kafka 4.0 Isolates KRaft Controllers from Brokers with Strimzi [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1286,8 +1358,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JDLt0Vt83Ec" data-video-url="https://www.youtube.com/embed/JDLt0Vt83Ec" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JDLt0Vt83Ec/hqdefault.jpg" alt="Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JDLt0Vt83Ec" data-video-url="https://www.youtube-nocookie.com/embed/JDLt0Vt83Ec" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JDLt0Vt83Ec/hqdefault.jpg" alt="Kafka 4.x Next-Gen Messaging: KIP-848 Rebalance & KIP-932 Share Groups" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1303,8 +1375,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Off52robJwE" data-video-url="https://www.youtube.com/embed/Off52robJwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Off52robJwE/hqdefault.jpg" alt="How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Off52robJwE" data-video-url="https://www.youtube-nocookie.com/embed/Off52robJwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Off52robJwE/hqdefault.jpg" alt="How Kafka 4.0 Fixes Rebalance Pauses & Adds Share Groups [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1320,8 +1392,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Rb0NCefXOk0" data-video-url="https://www.youtube.com/embed/Rb0NCefXOk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Rb0NCefXOk0/hqdefault.jpg" alt="How Kafka Schema Registry Prevents Pipeline Crashes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Rb0NCefXOk0" data-video-url="https://www.youtube-nocookie.com/embed/Rb0NCefXOk0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Rb0NCefXOk0/hqdefault.jpg" alt="How Kafka Schema Registry Prevents Pipeline Crashes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1337,8 +1409,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Y4ctPuDIXhY" data-video-url="https://www.youtube.com/embed/Y4ctPuDIXhY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Y4ctPuDIXhY/hqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Y4ctPuDIXhY" data-video-url="https://www.youtube-nocookie.com/embed/Y4ctPuDIXhY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Y4ctPuDIXhY/hqdefault.jpg" alt="Kafka Disaster Recovery: Multi-Region DR, MirrorMaker 2 & Failback Runbooks" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1354,8 +1426,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gOcDUB-jiLI" data-video-url="https://www.youtube.com/embed/gOcDUB-jiLI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gOcDUB-jiLI/hqdefault.jpg" alt="Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gOcDUB-jiLI" data-video-url="https://www.youtube-nocookie.com/embed/gOcDUB-jiLI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gOcDUB-jiLI/hqdefault.jpg" alt="Kafka Storage Evolution: Tiered Storage (KIP-405) to Diskless (KIP-1150)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1371,8 +1443,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hacr-JaxbZk" data-video-url="https://www.youtube.com/embed/hacr-JaxbZk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hacr-JaxbZk/hqdefault.jpg" alt="Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="hacr-JaxbZk" data-video-url="https://www.youtube-nocookie.com/embed/hacr-JaxbZk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hacr-JaxbZk/hqdefault.jpg" alt="Apache Kafka 4.0 Architecture: KRaft Consensus, Strimzi NodePools & Day-2 Ops" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1388,8 +1460,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="qK-LHFBmadE" data-video-url="https://www.youtube.com/embed/qK-LHFBmadE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qK-LHFBmadE/hqdefault.jpg" alt="How Kafka Consumers Survive Data Center Disasters (MM2) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="qK-LHFBmadE" data-video-url="https://www.youtube-nocookie.com/embed/qK-LHFBmadE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qK-LHFBmadE/hqdefault.jpg" alt="How Kafka Consumers Survive Data Center Disasters (MM2) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1405,8 +1477,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="tzKK4hHuQms" data-video-url="https://www.youtube.com/embed/tzKK4hHuQms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/tzKK4hHuQms/hqdefault.jpg" alt="How Kafka Decouples Compute & Storage (Tiered to Diskless)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="tzKK4hHuQms" data-video-url="https://www.youtube-nocookie.com/embed/tzKK4hHuQms" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/tzKK4hHuQms/hqdefault.jpg" alt="How Kafka Decouples Compute & Storage (Tiered to Diskless)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1424,8 +1496,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DTnPk1CgSO8" data-video-url="https://www.youtube.com/embed/DTnPk1CgSO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DTnPk1CgSO8/hqdefault.jpg" alt="How Kafka Partitions Fail on Kubernetes (URP & MinISR)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DTnPk1CgSO8" data-video-url="https://www.youtube-nocookie.com/embed/DTnPk1CgSO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DTnPk1CgSO8/hqdefault.jpg" alt="How Kafka Partitions Fail on Kubernetes (URP & MinISR)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1443,8 +1515,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YP5R5RkED_Y" data-video-url="https://www.youtube.com/embed/YP5R5RkED_Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YP5R5RkED_Y/hqdefault.jpg" alt="Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YP5R5RkED_Y" data-video-url="https://www.youtube-nocookie.com/embed/YP5R5RkED_Y" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YP5R5RkED_Y/hqdefault.jpg" alt="Event Broker Battles: Kafka vs Redpanda vs Pulsar vs RabbitMQ vs NATS" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1462,8 +1534,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sWWfqvnXsCE" data-video-url="https://www.youtube.com/embed/sWWfqvnXsCE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sWWfqvnXsCE/hqdefault.jpg" alt="Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sWWfqvnXsCE" data-video-url="https://www.youtube-nocookie.com/embed/sWWfqvnXsCE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sWWfqvnXsCE/hqdefault.jpg" alt="Choosing Your Messaging Broker: Kafka vs Pulsar vs RabbitMQ vs NATS [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1479,7 +1551,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLNGug_lQ4z8" title="Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLLNGug_lQ4z8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLLNGug_lQ4z8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Apache Kafka 4.x: KRaft, Tiered/Diskless Storage, Schema Registry & SRE Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1493,8 +1574,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="SQ7e-AyqsSA" data-video-url="https://www.youtube.com/embed/SQ7e-AyqsSA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SQ7e-AyqsSA/hqdefault.jpg" alt="Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SQ7e-AyqsSA" data-video-url="https://www.youtube-nocookie.com/embed/SQ7e-AyqsSA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SQ7e-AyqsSA/hqdefault.jpg" alt="Azure Naming Tool Architecture Teardown: .NET 10, Blazor & Dual Storage" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1512,8 +1593,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gTggR2USsEs" data-video-url="https://www.youtube.com/embed/gTggR2USsEs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gTggR2USsEs/hqdefault.jpg" alt="How the Azure Naming Tool Enforces Cloud Standards [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gTggR2USsEs" data-video-url="https://www.youtube-nocookie.com/embed/gTggR2USsEs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gTggR2USsEs/hqdefault.jpg" alt="How the Azure Naming Tool Enforces Cloud Standards [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1531,8 +1612,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jzIrxX-73nc" data-video-url="https://www.youtube.com/embed/jzIrxX-73nc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jzIrxX-73nc/hqdefault.jpg" alt="How the Azure Naming Tool Validates Resources" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jzIrxX-73nc" data-video-url="https://www.youtube-nocookie.com/embed/jzIrxX-73nc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jzIrxX-73nc/hqdefault.jpg" alt="How the Azure Naming Tool Validates Resources" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1550,8 +1631,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="keltNNs66Zk" data-video-url="https://www.youtube.com/embed/keltNNs66Zk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/keltNNs66Zk/hqdefault.jpg" alt="How Azure Naming Tool Stores Data [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="keltNNs66Zk" data-video-url="https://www.youtube-nocookie.com/embed/keltNNs66Zk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/keltNNs66Zk/hqdefault.jpg" alt="How Azure Naming Tool Stores Data [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1569,8 +1650,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2MNcmkj9PMk" data-video-url="https://www.youtube.com/embed/2MNcmkj9PMk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2MNcmkj9PMk/hqdefault.jpg" alt="How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2MNcmkj9PMk" data-video-url="https://www.youtube-nocookie.com/embed/2MNcmkj9PMk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2MNcmkj9PMk/hqdefault.jpg" alt="How AWS Emulator Fakes the Cloud (Smithy, Router & State) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1588,8 +1669,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DAH5vQMVQDI" data-video-url="https://www.youtube.com/embed/DAH5vQMVQDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DAH5vQMVQDI/hqdefault.jpg" alt="How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DAH5vQMVQDI" data-video-url="https://www.youtube-nocookie.com/embed/DAH5vQMVQDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DAH5vQMVQDI/hqdefault.jpg" alt="How AWS Emulator Tests Code In-Process (Embedded Rust) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1607,8 +1688,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Uzosrqiq4I8" data-video-url="https://www.youtube.com/embed/Uzosrqiq4I8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Uzosrqiq4I8/hqdefault.jpg" alt="How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Uzosrqiq4I8" data-video-url="https://www.youtube-nocookie.com/embed/Uzosrqiq4I8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Uzosrqiq4I8/hqdefault.jpg" alt="How to Reroute AWS Requests Locally (CLI, SDK & CA Bundle)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1624,7 +1705,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPVDu1Q58BQM" title="Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLPVDu1Q58BQM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLPVDu1Q58BQM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1638,8 +1728,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-YbJ4TgLUg4" data-video-url="https://www.youtube.com/embed/-YbJ4TgLUg4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-YbJ4TgLUg4/hqdefault.jpg" alt="Three OpenShift 5 Breaking Changes to Address Before Upgrading" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-YbJ4TgLUg4" data-video-url="https://www.youtube-nocookie.com/embed/-YbJ4TgLUg4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-YbJ4TgLUg4/hqdefault.jpg" alt="Three OpenShift 5 Breaking Changes to Address Before Upgrading" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1657,8 +1747,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="H4U7khZdAoI" data-video-url="https://www.youtube.com/embed/H4U7khZdAoI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/H4U7khZdAoI/hqdefault.jpg" alt="How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="H4U7khZdAoI" data-video-url="https://www.youtube-nocookie.com/embed/H4U7khZdAoI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H4U7khZdAoI/hqdefault.jpg" alt="How O-Cloud Manager Deploys Telco & Edge Clusters on OpenShift 5 [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1676,8 +1766,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="N3u6VpDj6Bw" data-video-url="https://www.youtube.com/embed/N3u6VpDj6Bw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/N3u6VpDj6Bw/hqdefault.jpg" alt="How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="N3u6VpDj6Bw" data-video-url="https://www.youtube-nocookie.com/embed/N3u6VpDj6Bw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/N3u6VpDj6Bw/hqdefault.jpg" alt="How Change Block Tracking (CBT) Speeds Up OpenShift Virtualization 5 Backups [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1695,8 +1785,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rMlEo2dowJg" data-video-url="https://www.youtube.com/embed/rMlEo2dowJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rMlEo2dowJg/hqdefault.jpg" alt="How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="rMlEo2dowJg" data-video-url="https://www.youtube-nocookie.com/embed/rMlEo2dowJg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rMlEo2dowJg/hqdefault.jpg" alt="How Knative Panic Mode Scales HTTP Traffic: Concurrency & Latency Defense [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1714,8 +1804,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="27qa8ycKKqQ" data-video-url="https://www.youtube.com/embed/27qa8ycKKqQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/27qa8ycKKqQ/hqdefault.jpg" alt="Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="27qa8ycKKqQ" data-video-url="https://www.youtube-nocookie.com/embed/27qa8ycKKqQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/27qa8ycKKqQ/hqdefault.jpg" alt="Azure Container Apps vs AKS: The 5 Enterprise Evaluation Dimensions" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1733,8 +1823,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KHuhkhgc2Ck" data-video-url="https://www.youtube.com/embed/KHuhkhgc2Ck" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KHuhkhgc2Ck/hqdefault.jpg" alt="How Azure Container Autoscaling Works: KEDA Queue Scaling vs Cluster Autoscaler" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KHuhkhgc2Ck" data-video-url="https://www.youtube-nocookie.com/embed/KHuhkhgc2Ck" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KHuhkhgc2Ck/hqdefault.jpg" alt="How Azure Container Autoscaling Works: KEDA Queue Scaling vs Cluster Autoscaler" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1752,8 +1842,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="OAS-Ptba1Ls" data-video-url="https://www.youtube.com/embed/OAS-Ptba1Ls" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/OAS-Ptba1Ls/hqdefault.jpg" alt="The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="OAS-Ptba1Ls" data-video-url="https://www.youtube-nocookie.com/embed/OAS-Ptba1Ls" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OAS-Ptba1Ls/hqdefault.jpg" alt="The Hybrid Azure Container Strategy: Combining Container Apps & AKS Core [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1771,8 +1861,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cFEVTanz10Q" data-video-url="https://www.youtube.com/embed/cFEVTanz10Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cFEVTanz10Q/hqdefault.jpg" alt="Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cFEVTanz10Q" data-video-url="https://www.youtube-nocookie.com/embed/cFEVTanz10Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cFEVTanz10Q/hqdefault.jpg" alt="Picking the Right Azure Container Service: ACI vs ACA vs AKS Control Spectrum" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1790,8 +1880,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="fiDX1UQEJGk" data-video-url="https://www.youtube.com/embed/fiDX1UQEJGk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/fiDX1UQEJGk/hqdefault.jpg" alt="Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="fiDX1UQEJGk" data-video-url="https://www.youtube-nocookie.com/embed/fiDX1UQEJGk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/fiDX1UQEJGk/hqdefault.jpg" alt="Azure Container Apps vs AKS Architecture: Subnet Delegation & Network Isolation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1809,8 +1899,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="gIBnUR1CHNY" data-video-url="https://www.youtube.com/embed/gIBnUR1CHNY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/gIBnUR1CHNY/hqdefault.jpg" alt="Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="gIBnUR1CHNY" data-video-url="https://www.youtube-nocookie.com/embed/gIBnUR1CHNY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/gIBnUR1CHNY/hqdefault.jpg" alt="Azure Container Strategy: ACI vs ACA vs AKS Architectural Decision Guide" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1824,7 +1914,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLUlxI33bzjWQ" title="⭐ Nubenetes Azure Container Strategy: ACI, Container Apps & AKS Architecture" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLUlxI33bzjWQ" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLUlxI33bzjWQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Azure Container Strategy: ACI, Container Apps & AKS Architecture</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1838,8 +1937,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="u9TLuO1wNPw" data-video-url="https://www.youtube.com/embed/u9TLuO1wNPw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/u9TLuO1wNPw/hqdefault.jpg" alt="Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="u9TLuO1wNPw" data-video-url="https://www.youtube-nocookie.com/embed/u9TLuO1wNPw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/u9TLuO1wNPw/hqdefault.jpg" alt="Why Azure Container Apps Blocks Custom Operators: CRDs & API Abstraction Walls" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1855,7 +1954,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLI0K_-6LrXgM" title="Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLI0K_-6LrXgM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLI0K_-6LrXgM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Service Mesh vs. Kernel eBPF (OBI) (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1867,7 +1975,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLNtKxnT9mK7g" title="Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLNtKxnT9mK7g" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLNtKxnT9mK7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Google Cloud (GCP) and GKE Architecture (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1879,7 +1996,16 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLcgcGU_pGpv8" title="Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLcgcGU_pGpv8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLcgcGU_pGpv8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Multi-Distro Kubernetes and Portable Ingress (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1893,8 +2019,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="QBqRAMVTmwE" data-video-url="https://www.youtube.com/embed/QBqRAMVTmwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/QBqRAMVTmwE/hqdefault.jpg" alt="Building Secure, Well‑Architected Azure Workloads with Azure Verified Modules and GitHub Copilot" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="QBqRAMVTmwE" data-video-url="https://www.youtube-nocookie.com/embed/QBqRAMVTmwE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/QBqRAMVTmwE/hqdefault.jpg" alt="Building Secure, Well‑Architected Azure Workloads with Azure Verified Modules and GitHub Copilot" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1912,8 +2038,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="niuJpAKyb7c" data-video-url="https://www.youtube.com/embed/niuJpAKyb7c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/niuJpAKyb7c/hqdefault.jpg" alt="Remote VS Code with Dev Tunnels: access the editor from your browser" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="niuJpAKyb7c" data-video-url="https://www.youtube-nocookie.com/embed/niuJpAKyb7c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/niuJpAKyb7c/hqdefault.jpg" alt="Remote VS Code with Dev Tunnels: access the editor from your browser" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1931,8 +2057,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EnJgbDC2bDI" data-video-url="https://www.youtube.com/embed/EnJgbDC2bDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EnJgbDC2bDI/hqdefault.jpg" alt="Cómo ztunnel en Istio Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EnJgbDC2bDI" data-video-url="https://www.youtube-nocookie.com/embed/EnJgbDC2bDI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EnJgbDC2bDI/hqdefault.jpg" alt="Cómo ztunnel en Istio Ambient Elimina el Impuesto del Sidecar en OpenShift 4.20" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1948,8 +2074,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="H8VQ8sEHlBU" data-video-url="https://www.youtube.com/embed/H8VQ8sEHlBU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/H8VQ8sEHlBU/hqdefault.jpg" alt="OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="H8VQ8sEHlBU" data-video-url="https://www.youtube-nocookie.com/embed/H8VQ8sEHlBU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H8VQ8sEHlBU/hqdefault.jpg" alt="OpenShift Aislado: Seguridad Zero-Trust con Traefik, Keycloak y Vault" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1965,8 +2091,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JP5bagloh5c" data-video-url="https://www.youtube.com/embed/JP5bagloh5c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JP5bagloh5c/hqdefault.jpg" alt="Kubernetes Gateway API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JP5bagloh5c" data-video-url="https://www.youtube-nocookie.com/embed/JP5bagloh5c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JP5bagloh5c/hqdefault.jpg" alt="Kubernetes Gateway API en entornos de Red Hat OpenShift 4.20 sobre AWS con Traefik" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1982,8 +2108,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PACqEYWuRQ8" data-video-url="https://www.youtube.com/embed/PACqEYWuRQ8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PACqEYWuRQ8/hqdefault.jpg" alt="OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PACqEYWuRQ8" data-video-url="https://www.youtube-nocookie.com/embed/PACqEYWuRQ8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PACqEYWuRQ8/hqdefault.jpg" alt="OpenShift 4.20 Ambient Mesh: Matriz de Decisión, 12 Escenarios y Redes Modernas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1999,8 +2125,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PN98rBaf0vM" data-video-url="https://www.youtube.com/embed/PN98rBaf0vM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PN98rBaf0vM/hqdefault.jpg" alt="Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PN98rBaf0vM" data-video-url="https://www.youtube-nocookie.com/embed/PN98rBaf0vM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PN98rBaf0vM/hqdefault.jpg" alt="Cuándo Usar Istio Ambient Mesh en OpenShift 4.20: Batch Jobs, IA y Aislamiento" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2016,8 +2142,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="T9Xv91o_awE" data-video-url="https://www.youtube.com/embed/T9Xv91o_awE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/T9Xv91o_awE/hqdefault.jpg" alt="La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="T9Xv91o_awE" data-video-url="https://www.youtube-nocookie.com/embed/T9Xv91o_awE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/T9Xv91o_awE/hqdefault.jpg" alt="La Evolución de las Redes en OpenShift 4.20: De Ingress a Gateway API y Ambient" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2033,8 +2159,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TBkAAdcwoOQ" data-video-url="https://www.youtube.com/embed/TBkAAdcwoOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TBkAAdcwoOQ/hqdefault.jpg" alt="Cómo Traefik Redirige Hacia Keycloak" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TBkAAdcwoOQ" data-video-url="https://www.youtube-nocookie.com/embed/TBkAAdcwoOQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TBkAAdcwoOQ/hqdefault.jpg" alt="Cómo Traefik Redirige Hacia Keycloak" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2050,8 +2176,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ZnUcxt7ADN8" data-video-url="https://www.youtube.com/embed/ZnUcxt7ADN8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ZnUcxt7ADN8/hqdefault.jpg" alt="Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ZnUcxt7ADN8" data-video-url="https://www.youtube-nocookie.com/embed/ZnUcxt7ADN8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ZnUcxt7ADN8/hqdefault.jpg" alt="Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2067,8 +2193,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="b7M_M9dYPsk" data-video-url="https://www.youtube.com/embed/b7M_M9dYPsk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/b7M_M9dYPsk/hqdefault.jpg" alt="OpenShift East West con Traefik en AWS - Split Horizon de AWS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="b7M_M9dYPsk" data-video-url="https://www.youtube-nocookie.com/embed/b7M_M9dYPsk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/b7M_M9dYPsk/hqdefault.jpg" alt="OpenShift East West con Traefik en AWS - Split Horizon de AWS" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2084,8 +2210,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cvgCPUqnwwQ" data-video-url="https://www.youtube.com/embed/cvgCPUqnwwQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cvgCPUqnwwQ/hqdefault.jpg" alt="GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cvgCPUqnwwQ" data-video-url="https://www.youtube-nocookie.com/embed/cvgCPUqnwwQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cvgCPUqnwwQ/hqdefault.jpg" alt="GitOps en OpenShift Desconectado: Automatización con ArgoCD y Traefik" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2101,8 +2227,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hUSGPVtyidc" data-video-url="https://www.youtube.com/embed/hUSGPVtyidc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hUSGPVtyidc/hqdefault.jpg" alt="OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="hUSGPVtyidc" data-video-url="https://www.youtube-nocookie.com/embed/hUSGPVtyidc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hUSGPVtyidc/hqdefault.jpg" alt="OpenShift 4.20 Gateway API: Modernización de Ingress, HTTPRoute y Tráfico L4-L7" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2118,8 +2244,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="j9HNF-73zDQ" data-video-url="https://www.youtube.com/embed/j9HNF-73zDQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/j9HNF-73zDQ/hqdefault.jpg" alt="Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="j9HNF-73zDQ" data-video-url="https://www.youtube-nocookie.com/embed/j9HNF-73zDQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/j9HNF-73zDQ/hqdefault.jpg" alt="Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2135,8 +2261,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="pWIy-3vABQo" data-video-url="https://www.youtube.com/embed/pWIy-3vABQo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pWIy-3vABQo/hqdefault.jpg" alt="Interceptación L7 - Traefik en OpenShift AWS" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="pWIy-3vABQo" data-video-url="https://www.youtube-nocookie.com/embed/pWIy-3vABQo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pWIy-3vABQo/hqdefault.jpg" alt="Interceptación L7 - Traefik en OpenShift AWS" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2154,8 +2280,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="_1Uq6GKiD7g" data-video-url="https://www.youtube.com/embed/_1Uq6GKiD7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_1Uq6GKiD7g/hqdefault.jpg" alt="Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_1Uq6GKiD7g" data-video-url="https://www.youtube-nocookie.com/embed/_1Uq6GKiD7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_1Uq6GKiD7g/hqdefault.jpg" alt="Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2171,8 +2297,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="_SWMWEVFAtg" data-video-url="https://www.youtube.com/embed/_SWMWEVFAtg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_SWMWEVFAtg/hqdefault.jpg" alt="Cómo un clúster aislado engaña a la nube" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_SWMWEVFAtg" data-video-url="https://www.youtube-nocookie.com/embed/_SWMWEVFAtg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_SWMWEVFAtg/hqdefault.jpg" alt="Cómo un clúster aislado engaña a la nube" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2190,8 +2316,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MdQ59TwA0dg" data-video-url="https://www.youtube.com/embed/MdQ59TwA0dg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MdQ59TwA0dg/hqdefault.jpg" alt="Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MdQ59TwA0dg" data-video-url="https://www.youtube-nocookie.com/embed/MdQ59TwA0dg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MdQ59TwA0dg/hqdefault.jpg" alt="Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2209,8 +2335,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="M9kpx1CLpJk" data-video-url="https://www.youtube.com/embed/M9kpx1CLpJk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/M9kpx1CLpJk/hqdefault.jpg" alt="Podcast: Azure FinOps Hacks to Save Millions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="M9kpx1CLpJk" data-video-url="https://www.youtube-nocookie.com/embed/M9kpx1CLpJk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M9kpx1CLpJk/hqdefault.jpg" alt="Podcast: Azure FinOps Hacks to Save Millions" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2226,8 +2352,8 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="eD81hI_Xi28" data-video-url="https://www.youtube.com/embed/eD81hI_Xi28" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/eD81hI_Xi28/hqdefault.jpg" alt="Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="eD81hI_Xi28" data-video-url="https://www.youtube-nocookie.com/embed/eD81hI_Xi28" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eD81hI_Xi28/hqdefault.jpg" alt="Azure Verified Modules Replace Monolithic Architectures | ALZ 2026 Podcast" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>

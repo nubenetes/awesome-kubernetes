@@ -1,0 +1,103 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-resilience-sla",
+  "title": "RPO, RTO, SLAs, DRP & Replication",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-resilience-sla/",
+  "resource_count": 6,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[EMERGING]",
+    "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]",
+    "[HYPERVISOR]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "Rook Ceph Cloud-Native Storage Operator",
+      "url": "https://github.com/rook/rook",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 13723,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers."
+    },
+    {
+      "title": "CloudNativePG PostgreSQL Operator",
+      "url": "https://cloudnative-pg.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "CNCF PostgreSQL operator enabling synchronous quorum HA across European availability zones, continuous WAL archiving (Barman Cloud), and sub-minute cross-region replica cluster recovery in S3 sovereign buckets."
+    },
+    {
+      "title": "Proxmox Backup Server (PBS)",
+      "url": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Enterprise deduplicating backup server with client-side encryption, Zstandard compression, and offsite pull/sync replication for zero-license sovereign Proxmox VE estates."
+    },
+    {
+      "title": "Veeam Data Platform and CDP Replication",
+      "url": "https://www.veeam.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "De facto enterprise standard across Spanish and European Sovereign Cloud MSPs for near-zero RPO Continuous Data Protection (CDP), immutable Hardened Linux Repositories, and S3 Object Lock cross-cloud DR."
+    },
+    {
+      "title": "Velero Kubernetes Backup and DR",
+      "url": "https://velero.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Standard Kubernetes cluster state and persistent volume snapshot tool supporting multi-cloud migration and scheduled cross-region DR into European S3-compatible object stores."
+    },
+    {
+      "title": "Zerto Continuous Data Protection and DRaaS",
+      "url": "https://www.zerto.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Journal-based continuous VM replication achieving 5–15 second RPO and minutes-level orchestrated RTO failover across VMware Cloud Director, private data centers, and sovereign MSPs."
+    }
+  ]
+}
