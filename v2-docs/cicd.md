@@ -54,7 +54,15 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 </center>
 
-*Cross-Linked Hubs: **Reference Repos [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
+> **Battle-Tested Provenance (`nubenetes/jenkins-2026`) &amp; Multi-Cloud Comparison:** Co-developed with **Claude Code Opus 4.8** (plus Gemini Google AI Ultra contributions) over a month of live GCP validation (**34 keyless GitHub Actions IaC workflows**, **28 guides**, **41 infographics**, **97 screenshots**, and real GCP compute investment). See why **GKE** leads end-to-end IaC automation vs. **EKS** and **AKS** and how the platform maps to **[Google Cloud Architecture Framework (`CAF`)](https://cloud.google.com/architecture/framework)** in **[Google Cloud Platform](GoogleCloudPlatform.md#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks)**.
+
+<center markdown="1">
+
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
+
+</center>
+
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · [Full-Lifecycle GKE CAF &amp; GKE vs. EKS vs. AKS](GoogleCloudPlatform.md#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks) · [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
 
 
 ## AI and Platform Engineering
