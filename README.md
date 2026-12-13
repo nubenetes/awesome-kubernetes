@@ -227,9 +227,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **21864+** |
+| **Total Technical Resources (Links)** | **21865+** |
 | **Specialized MD Pages** | **193** |
-| **Total Commits** | **7955+** |
+| **Total Commits** | **7957+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -242,7 +242,7 @@ Top 10 categories by link volume in the exhaustive V1 archive.
 | [Kubernetes](docs/kubernetes.md) | 1322 |
 | [Kubernetes Tools](docs/kubernetes-tools.md) | 854 |
 | [Terraform](docs/terraform.md) | 795 |
-| [Azure](docs/azure.md) | 678 |
+| [Azure](docs/azure.md) | 679 |
 | [Demos](docs/demos.md) | 623 |
 | [Git](docs/git.md) | 605 |
 | [Ai Agents Mcp](docs/ai-agents-mcp.md) | 578 |
@@ -267,7 +267,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4396 | 18,155 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4398 | 18,163 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -283,8 +283,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 19000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18155]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4396]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18163]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4398]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -297,7 +297,7 @@ xychart-beta
 | 2026-06 | 853 | 3,522 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
-| 2026-12 | 334 | 1,379 | Active Curation |
+| 2026-12 | 336 | 1,387 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
 | 2026-09 | 77 | 318 | Active Curation |
 | 2026-08 | 60 | 247 | Active Curation |
@@ -313,7 +313,7 @@ This chart shows the high-level distribution across the primary domains of Cloud
 <!-- PILLAR_CHART_START -->
 ```mermaid
 pie title Nubenetes Major Ecosystem Pillars
-    "Specialized Topics" : 7464
+    "Specialized Topics" : 7465
     "Kubernetes Ecosystem" : 3500
     "Developer Ecosystem" : 3000
     "Public/Private Cloud" : 2500
@@ -334,7 +334,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19677
+    "English" : 19678
     "Spanish" : 1311
     "French" : 218
     "Others" : 655
