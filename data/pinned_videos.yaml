@@ -38,7 +38,7 @@ pinned_videos:
   - id: PLfdgU1_-HAx8
     url: https://www.youtube.com/playlist?list=PLfdgU1_-HAx8
     thumb_video_id: U-0idLC4JKA
-    hub_href: /videos/#official-cloud-vendor-video-courses-and-learning-playlists
+    hub_href: /videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins
     order: 3
     spotlight_label: "Microsoft Learn · AKS for IT Admins (36 Eps)"
     badge: "OFFICIAL COURSE · MS LEARN"

@@ -63,7 +63,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **28-Part VMs & Docker to Kubernetes FinOps Playlist (1 Podcast + 6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 
-**Official Vendor Hands-On Course (Microsoft Learn)**: [🎓 **AKS for IT Admins — 36-Episode Series by Vinicius Apolinario (Starts with Ep 1.1: Why Containers? A VM Admin's Perspective)**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [📚 **7-Module Syllabus in Video Hub**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists)
+**Official Vendor Hands-On Course (Microsoft Learn)**: [🎓 **AKS for IT Admins — 36-Episode Series by Vinicius Apolinario (Starts with Ep 1.1: Why Containers? A VM Admin's Perspective)**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [🎥 **Watch in Video Hub (Cloud Native Core)**](/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins)
 
 
 ## Alternative Cloud
