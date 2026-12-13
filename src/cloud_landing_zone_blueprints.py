@@ -2711,6 +2711,54 @@ spec:
 - **[Kubernetes SIGs Agent Sandbox (`kubernetes-sigs/agent-sandbox`)](https://github.com/kubernetes-sigs/agent-sandbox)** &amp; **[SPIFFE Standard](https://spiffe.io/)** — Standardized declarative AI agent sandbox APIs and cryptographic workload identity specifications.
 
 *Cross-Linked Hubs: [When to Switch From VMs &amp; Docker to Kubernetes](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Production Agentic AI System Design](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+## Architectural Blueprint: Enterprise Kubernetes Virtualization and VMware Exit Platforms (OpenShift 5, SUSE Harvester RKE2 and Talos)
+
+!!! info "From Raw KubeVirt Engine to Turnkey Enterprise HCI: Connecting Virtualization, Container Storage and Multi-Cluster Control"
+    In enterprise production, teams rarely deploy upstream **[KubeVirt](https://kubevirt.io/)** ([CNCF Graduated](https://www.cncf.io/projects/kubevirt/)) in isolation—they consume it through a **packaged Kubernetes HCI platform** unifying OS hardening, storage (`Rook-Ceph` vs. `Longhorn`), SDN networking, VMware/Hyper-V migration tooling, and multi-cluster orchestration. Understanding **Layer 2 Packaged HCI Platforms** clarifies how **[Red Hat OpenShift Virtualization 5](https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization)**, **[SUSE Harvester HCI (`RKE2`)](https://harvesterhci.io/)**, and **[Talos Linux](https://www.talos.dev/) + KubeVirt** compare against hypervisor-first **[Proxmox VE + CAPMOX](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** *(note: legacy `RKE1` reached End of Life, making FIPS-hardened **[`RKE2`](https://docs.rke2.io/)** the active Rancher/SUSE standard)*.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Enterprise HCI · OpenShift Virtualization 5 · SUSE Harvester (RKE2 + Longhorn) · Talos + KubeVirt · Proxmox CAPMOX</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
+
+  </div>
+</div>
+
+### Enterprise Kubernetes Virtualization and HCI Comparison Matrix
+
+| Dimension | Red Hat OpenShift Virtualization 5 | SUSE Harvester HCI (`RKE2`) | Talos Linux + KubeVirt (`Cozystack`) | Proxmox VE + `CAPMOX` *(Hypervisor-First Contrast)* |
+| :--- | :--- | :--- | :--- | :--- |
+| **Base OS and Kubernetes** | **RHCOS 10** (`RHEL 10.2`) + **[OpenShift 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)** (`K8s 1.36`, `OLM v1`, `PQC`). | **SLE Micro** + **[`RKE2`](https://docs.rke2.io/)** (FIPS-hardened; replaces EOL `RKE1`). | **[Talos Linux](https://www.talos.dev/)** immutable gRPC-API OS (zero SSH/shell). | Debian + Proxmox KVM/LXC kernel (VMs sit outside Kubernetes). |
+| **Default Storage Backbone** | **OpenShift Data Foundation (`Rook-Ceph`)** + SAN/enterprise CSI. | **[Longhorn](https://docs.harvesterhci.io/)** (`CNCF Incubating`) + LVM Local Storage. | **`Rook-Ceph`** (`CNCF Graduated`) or OpenEBS `Mayastor`. | Native ZFS / Ceph / NFS + Proxmox Backup Server (`PBS`). |
+| **Networking and L2 VLANs** | `OVN-Kubernetes` + `Multus` + `SR-IOV` + BGP cloud connector. | `Kube-OVN` / `Canal` + built-in L2 `Multus` VLAN trunks. | `Cilium` eBPF + `Kube-OVN` + `Multus`. | Linux Bridge / Open vSwitch / Proxmox SDN. |
+| **VMware and Hyper-V Exit** | **[`MTV` (`Konveyor Forklift`)](https://github.com/kubev2v/forklift)**: direct vSphere and **[Microsoft Hyper-V](https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5)** migration + Autopilot Day-1. | `vm-import-controller` for VMware vSphere and KVM imports. | Upstream `Konveyor Forklift` + `CDI` disk ingestion. | Native Proxmox ESXi live import wizard. |
+| **Multi-Cluster and `KaaS`** | Red Hat ACM + **[Hosted Control Planes (`HyperShift`)](https://github.com/openshift/hypershift)** default. | Rancher UI manages VMs alongside tenant `RKE2` clusters. | **[Cozystack](https://cozystack.io/)** (`Kamaji` + `CAPK`) + Metal3 bare metal. | **[`CAPMOX`](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** provisions Kubernetes clusters on Proxmox VMs. |
+| **Licensing and Commercial SLA** | Red Hat commercial subscription (up to **5-year ELC** SLA). | **100% Apache 2.0 OSS** + optional **Harvester Prime** enterprise SLA. | **100% Apache 2.0 / MPL-2.0 OSS** (optional Sidero Omni support). | AGPLv3 OSS + optional low-cost Proxmox enterprise support. |
+| **Best-Fit Enterprise Profile** | Regulated finance, gov, 5-yr ELC fleets &amp; Azure ARO hybrid. | Rancher-standardized teams, lean edge, SMB &amp; turnkey HCI appliances. | EU sovereign clouds, GitOps/API purists &amp; license-free bare metal. | Classic sysadmin teams keeping traditional KVM virtualization separate. |
+
+### Connecting the Complete Nubenetes On-Premise Architecture Stack
+
+- **Want Commercial 5-Year ELC, Autopilot Day-1 &amp; Hyper-V/vSphere Exits?**: Start with **[OpenShift Virtualization 5 (`ocp5.md`)](ocp5.md)** backed by **Rook-Ceph / ODF** ([Kubernetes Storage](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)) and **HyperShift** Hosted Control Planes.
+- **Want Turnkey Open-Source Appliance HCI With Low Memory Overhead?**: Adopt **[SUSE Harvester (`RKE2` + `KubeVirt` + `Longhorn`)](https://harvesterhci.io/)** inside Rancher multi-cluster environments.
+- **Want Immutable Zero-SSH Bare Metal &amp; Sovereign Cloud Density?**: Pair **[Talos Linux](https://github.com/siderolabs/talos)** + **KubeVirt** + **`Rook-Ceph`** (or **[Cozystack](https://cozystack.io/)** with `Kamaji`) to eliminate hypervisor licensing while automating multi-tenant `KaaS` ([Cluster API Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes)).
+
+### Official Documentation and References
+
+- **[Red Hat OpenShift Virtualization](https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization)** · **[OpenShift 5 Overview](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)** · **[What is New in OpenShift Virtualization 5](https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5)** · **[`openshift/hypershift`](https://github.com/openshift/hypershift)** — Red Hat OCP 5 virtualization, Autopilot Day-1, Hyper-V direct migration, and HyperShift HCPs.
+- **[`kubev2v/forklift` (Konveyor Forklift / MTV)](https://github.com/kubev2v/forklift)** — Upstream migration toolkit moving VMware vSphere, Hyper-V, and OpenStack VMs onto KubeVirt.
+- **[SUSE Harvester HCI Website](https://harvesterhci.io/)** · **[Harvester Documentation](https://docs.harvesterhci.io/)** · **[`harvester/harvester`](https://github.com/harvester/harvester)** · **[RKE2 Documentation](https://docs.rke2.io/)** — Open-source `RKE2` + KubeVirt + Longhorn hyperconverged infrastructure.
+- **[Talos Linux Website](https://www.talos.dev/)** · **[`siderolabs/talos`](https://github.com/siderolabs/talos)** · **[Cozystack PaaS](https://cozystack.io/)** — Immutable API-driven Kubernetes OS and open-source Talos + KubeVirt + Kamaji PaaS stack.
+- **[Cluster API Provider Proxmox (`CAPMOX`)](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** — Declarative Kubernetes cluster orchestration atop Proxmox VE.
+
+*Cross-Linked Hubs: [OpenShift 5 Resource Hub](ocp5.md) · [Private Cloud Solutions](private-cloud-solutions.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas).*
 """,
     "kubernetes-operators-controllers.md": """## Architectural Blueprint: Cluster API Infrastructure Providers — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes
 

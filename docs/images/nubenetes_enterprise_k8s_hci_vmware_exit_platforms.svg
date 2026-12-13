@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="hci-title hci-desc">
+  <title id="hci-title">Enterprise Kubernetes Virtualization and VMware Exit Platforms (2026)</title>
+  <desc id="hci-desc">Vendor-neutral Nubenetes architectural comparison of OpenShift Virtualization 5, SUSE Harvester HCI (RKE2), Talos Linux with KubeVirt/Cozystack, and Proxmox VE with Cluster API Provider Proxmox (CAPMOX).</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="hc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="hc-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="35%" stop-color="#10B981" />
+      <stop offset="70%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="hc-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#hc-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#hc-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Enterprise Kubernetes Virtualization &amp; VMware Exit Platforms (2026)</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos + KubeVirt vs. Proxmox VE + CAPMOX</text>
+
+  <rect x="1288" y="36" width="272" height="36" rx="18" fill="#065F46" stroke="#10B981" stroke-width="1.4" />
+  <text x="1424" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#ECFDF5">KUBEVIRT HCI · VMWARE EXIT</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="256" height="28" rx="14" fill="#450A0A" stroke="#EF4444" stroke-width="1.2" />
+  <text x="168" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FECACA">OCP 5: RHCOS 10 + ODF + HyperShift</text>
+
+  <rect x="308" y="104" width="266" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="441" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Harvester: RKE2 (RKE1 EOL) + Longhorn</text>
+
+  <rect x="586" y="104" width="248" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="710" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Talos: API-Only OS + KubeVirt</text>
+
+  <rect x="846" y="104" width="256" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="974" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Proxmox VE + CAPMOX (Hypervisor 1st)</text>
+
+  <!-- ZONE 1: 4 PACKAGED PLATFORM STACKS (TOP ROW) -->
+  <rect x="36" y="148" width="1528" height="270" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#hc-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. PACKAGED ENTERPRISE PLATFORMS CONNECTING KUBEVIRT, STORAGE (ROOK-CEPH / LONGHORN) &amp; MULTI-CLUSTER CONTROL</text>
+
+  <!-- Card 1: OCP 5 -->
+  <rect x="56" y="192" width="360" height="206" rx="10" fill="#1F1215" stroke="#EF4444" stroke-width="1.6" />
+  <text x="74" y="216" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCA5A5">OpenShift Virtualization 5</text>
+  <text x="74" y="239" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FECACA">OCP 5 (K8s 1.36) · RHCOS 10 + OLM v1</text>
+  <text x="74" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Core: KubeVirt + OVN-K + ODF (Rook-Ceph).</text>
+  <text x="74" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Autopilot Day-1 baseline &amp; VM Templates.</text>
+  <text x="74" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• MTV / Forklift: vSphere &amp; Hyper-V direct.</text>
+  <text x="74" y="334" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• HyperShift HCP, Lightspeed MCP, ARO Direct.</text>
+  <rect x="74" y="356" width="324" height="28" rx="6" fill="#450A0A" />
+  <text x="236" y="370" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.3" font-weight="800" fill="#FECACA">Up to 5-Yr ELC · Highest Enterprise SLA</text>
+
+  <!-- Card 2: SUSE Harvester (RKE2) -->
+  <rect x="432" y="192" width="360" height="206" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="450" y="216" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">SUSE Harvester HCI (RKE2)</text>
+  <text x="450" y="239" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">RKE2 (FIPS; RKE1 EOL) · KubeVirt + Longhorn</text>
+  <text x="450" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Open-source turnkey HCI (RKE2 + Longhorn).</text>
+  <text x="450" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Rancher unified UI for VMs + RKE2 fleets.</text>
+  <text x="450" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Built-in Kube-OVN, VLANs &amp; Local Storage.</text>
+  <text x="450" y="334" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Harvester Prime optional SUSE commercial SLA.</text>
+  <rect x="450" y="356" width="324" height="28" rx="6" fill="#064E3B" />
+  <text x="612" y="370" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.3" font-weight="800" fill="#ECFDF5">Lean Edge / SMB / Rancher HCI Standard</text>
+
+  <!-- Card 3: Talos + KubeVirt -->
+  <rect x="808" y="192" width="360" height="206" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="826" y="216" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Talos Linux + KubeVirt / Cozystack</text>
+  <text x="826" y="239" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">API-Only Immutable OS · Zero SSH · Open Stack</text>
+  <text x="826" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Minimal immutable OS managed via gRPC API.</text>
+  <text x="826" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Pairs cleanly with KubeVirt + Rook-Ceph.</text>
+  <text x="826" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Cozystack adds Kamaji KaaS + GPU / DaaS.</text>
+  <text x="826" y="334" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Zero per-socket hypervisor license fees.</text>
+  <rect x="826" y="356" width="324" height="28" rx="6" fill="#0C4A6E" />
+  <text x="988" y="370" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.3" font-weight="800" fill="#E0F2FE">Sovereign Bare Metal · High-Security API</text>
+
+  <!-- Card 4: Proxmox VE + CAPMOX -->
+  <rect x="1184" y="192" width="360" height="206" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.6" />
+  <text x="1202" y="216" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FDE68A">Proxmox VE + CAPMOX (Contrast)</text>
+  <text x="1202" y="239" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FCD34D">Hypervisor-First · Debian/KVM + ZFS/Ceph</text>
+  <text x="1202" y="268" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Traditional KVM/LXC hypervisor outside K8s.</text>
+  <text x="1202" y="290" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Proven Proxmox Web UI + PBS snapshots.</text>
+  <text x="1202" y="312" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Cluster API (CAPMOX) automates K8s on top.</text>
+  <text x="1202" y="334" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Separate VM &amp; K8s control planes.</text>
+  <rect x="1202" y="356" width="324" height="28" rx="6" fill="#78350F" />
+  <text x="1364" y="370" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.3" font-weight="800" fill="#FEF3C7">Hypervisor-First · Fast VMware Replacement</text>
+
+  <!-- ZONE 2: 7-DIMENSION COMPARISON MATRIX -->
+  <rect x="36" y="434" width="1528" height="466" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#hc-shadow)" />
+  <text x="56" y="458" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">2. ARCHITECTURAL COMPARISON ACROSS STORAGE, NETWORKING, MIGRATION &amp; GOVERNANCE</text>
+
+  <!-- Column Headers -->
+  <rect x="52" y="478" width="212" height="36" rx="7" fill="#1E293B" stroke="#475569" />
+  <text x="158" y="496" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#F8FAFC">Dimension</text>
+
+  <rect x="274" y="478" width="318" height="36" rx="7" fill="#7F1D1D" stroke="#EF4444" />
+  <text x="433" y="496" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FECACA">OpenShift Virtualization 5</text>
+
+  <rect x="602" y="478" width="318" height="36" rx="7" fill="#065F46" stroke="#10B981" />
+  <text x="761" y="496" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#ECFDF5">SUSE Harvester (RKE2)</text>
+
+  <rect x="930" y="478" width="312" height="36" rx="7" fill="#0C4A6E" stroke="#38BDF8" />
+  <text x="1086" y="496" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#E0F2FE">Talos + KubeVirt</text>
+
+  <rect x="1252" y="478" width="296" height="36" rx="7" fill="#78350F" stroke="#F59E0B" />
+  <text x="1400" y="496" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FEF3C7">Proxmox VE + CAPMOX</text>
+
+  <!-- 7 Rows (height 48 each, gap 6) -->
+  <rect x="52" y="522" width="1496" height="48" rx="6" fill="#162032" />
+  <text x="66" y="546" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">1. Base OS &amp; K8s</text>
+  <text x="284" y="546" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">RHCOS 10 (RHEL 10.2) + OCP 5 (K8s 1.36)</text>
+  <text x="612" y="546" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">SLE Micro + RKE2 (FIPS; RKE1 EOL)</text>
+  <text x="940" y="546" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Talos Immutable Linux (no SSH/shell)</text>
+  <text x="1262" y="546" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Debian + Proxmox Kernel (non-K8s)</text>
+
+  <rect x="52" y="576" width="1496" height="48" rx="6" fill="#0F172A" />
+  <text x="66" y="600" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">2. Storage Backbone</text>
+  <text x="284" y="600" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">ODF (Rook-Ceph) + SAN / Enterprise CSI</text>
+  <text x="612" y="600" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Longhorn (Incubating) + LVM Local Storage</text>
+  <text x="940" y="600" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Rook-Ceph (Graduated) or Mayastor</text>
+  <text x="1262" y="600" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Native ZFS / Ceph / NFS + PBS</text>
+
+  <rect x="52" y="630" width="1496" height="48" rx="6" fill="#162032" />
+  <text x="66" y="654" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">3. Network &amp; VLANs</text>
+  <text x="284" y="654" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">OVN-Kubernetes + Multus + SR-IOV + BGP</text>
+  <text x="612" y="654" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Kube-OVN / Canal + Multus VLANs</text>
+  <text x="940" y="654" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Cilium eBPF + Kube-OVN + Multus</text>
+  <text x="1262" y="654" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Linux Bridge / Open vSwitch / SDN</text>
+
+  <rect x="52" y="684" width="1496" height="48" rx="6" fill="#0F172A" />
+  <text x="66" y="708" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">4. VMware / Hyper-V</text>
+  <text x="284" y="708" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#6EE7B7">MTV (Forklift): vSphere &amp; Hyper-V direct</text>
+  <text x="612" y="708" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">vm-import-controller (vSphere / KVM)</text>
+  <text x="940" y="708" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Upstream Konveyor Forklift / CDI import</text>
+  <text x="1262" y="708" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#6EE7B7">Native Proxmox ESXi live import wizard</text>
+
+  <rect x="52" y="738" width="1496" height="48" rx="6" fill="#162032" />
+  <text x="66" y="762" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">5. Multi-Cluster / KaaS</text>
+  <text x="284" y="762" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">ACM + Hosted Control Planes (HyperShift)</text>
+  <text x="612" y="762" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Rancher node driver provisions RKE2 VMs</text>
+  <text x="940" y="762" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Cozystack (Kamaji) + CAPK / Metal3</text>
+  <text x="1262" y="762" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">CAPI Provider Proxmox (CAPMOX)</text>
+
+  <rect x="52" y="792" width="1496" height="48" rx="6" fill="#0F172A" />
+  <text x="66" y="816" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">6. Licensing &amp; SLA</text>
+  <text x="284" y="816" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Red Hat subscription (up to 5-yr ELC)</text>
+  <text x="612" y="816" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">100% Apache 2.0 OSS / Harvester Prime</text>
+  <text x="940" y="816" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">100% OSS (optional Sidero Omni/SLA)</text>
+  <text x="1262" y="816" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">AGPLv3 OSS / low-cost Proxmox subs</text>
+
+  <rect x="52" y="846" width="1496" height="42" rx="6" fill="#162032" />
+  <text x="66" y="867" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#FDE68A">7. Enterprise Fit</text>
+  <text x="284" y="867" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#FCA5A5">Regulated Finance, Gov &amp; ARO Hybrid</text>
+  <text x="612" y="867" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#6EE7B7">Rancher Shops, Edge &amp; Lean HCI</text>
+  <text x="940" y="867" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#7DD3FC">Sovereign Clouds &amp; GitOps Purists</text>
+  <text x="1262" y="867" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#FDE68A">Classic Infra Teams Keeping KVM</text>
+
+  <!-- ZONE 3: 4 CONCISE SELECTION RULE CARDS -->
+  <rect x="36" y="916" width="368" height="128" rx="10" fill="#1F1215" stroke="#EF4444" stroke-width="1.3" />
+  <text x="54" y="942" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCA5A5">Pick OpenShift Virtualization 5</text>
+  <text x="54" y="970" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Need Autopilot Day-1 hardening, PQC,</text>
+  <text x="54" y="990" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Hyper-V/vSphere migration &amp; 5-yr ELC SLA.</text>
+  <text x="54" y="1018" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FECACA">KubeVirt + ODF (Rook-Ceph) + HyperShift</text>
+
+  <rect x="422" y="916" width="368" height="128" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.3" />
+  <text x="440" y="942" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">Pick SUSE Harvester (RKE2)</text>
+  <text x="440" y="970" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Want turnkey appliance HCI with minimal RAM,</text>
+  <text x="440" y="990" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">built-in UI &amp; unified Rancher multi-cluster.</text>
+  <text x="440" y="1018" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">RKE2 + KubeVirt + Longhorn HCI</text>
+
+  <rect x="808" y="916" width="368" height="128" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="826" y="942" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Pick Talos + KubeVirt / Cozystack</text>
+  <text x="826" y="970" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Want API-only immutable hosts (zero SSH),</text>
+  <text x="826" y="990" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">EU sovereign clouds &amp; zero license lock-in.</text>
+  <text x="826" y="1018" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">Talos + KubeVirt + Rook-Ceph + Kamaji</text>
+
+  <rect x="1194" y="916" width="370" height="128" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="1212" y="942" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">Pick Proxmox VE + CAPMOX</text>
+  <text x="1212" y="970" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Prefer keeping hypervisor ops traditional</text>
+  <text x="1212" y="990" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">while provisioning K8s via Cluster API.</text>
+  <text x="1212" y="1018" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FCD34D">Proxmox VE + CAPMOX + PBS</text>
+
+  <!-- Footer -->
+  <text x="800" y="1078" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Enterprise Kubernetes Virtualization &amp; VMware Exit Platforms · OCP 5 vs. Harvester (RKE2) vs. Talos vs. Proxmox</text>
+</svg>

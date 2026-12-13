@@ -1,5 +1,13 @@
 # Private Cloud Solutions
 
+> **2026+ Nubenetes Architectural Blueprint — Enterprise Kubernetes Virtualization &amp; VMware Exit Platforms (`OCP 5` vs. `SUSE Harvester RKE2` vs. `Talos + KubeVirt` vs. `Proxmox + CAPMOX`):** Explore our 4-platform HCI comparison connecting CNCF Graduated **KubeVirt**, **Rook-Ceph vs. Longhorn** storage, and **HyperShift / Rancher / CAPI** multi-cluster operations in the **[Enterprise K8s Virtualization Blueprint](/kubernetes-on-premise/#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos)**.
+
+<center markdown="1">
+
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg)](/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg)
+
+</center>
+
 - [==thenewstack.io: Bad News for Cloud Computing: OpenStack Use Plummets and Discounts Dry Up==](https://thenewstack.io/bad-news-for-cloud-computing-openstack-use-plummets-and-discounts-dry-up)
   - **(2026)** [Achieve Productive AI Capacity Faster and More Predictably with NVIDIA DSX POD](https://developer.nvidia.com/blog/achieve-productive-ai-capacity-faster-and-more-predictably-with-nvidia-dsx-pod) 🌟 - An overview of NVIDIA DSX POD, a standardized, factory-built reference design for rapidly deploying rack-scale AI infrastructure.
   - **(2026)** [Harvester HCI v1.10.0-rc4 Release Candidate](https://github.com/harvester/harvester/releases/tag/v1.10.0-rc4) 🌟 - Fourth release candidate for SUSE Harvester v1.10.0, an open-source Kubernetes-native hyperconverged infrastructure platform built on RKE2, KubeVirt, and Longhorn.
