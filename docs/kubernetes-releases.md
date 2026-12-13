@@ -1,5 +1,13 @@
 # Kubernetes Releases
 
+> **2026+ Nubenetes Architectural Blueprint — Kubernetes 1.38 (`KEP-3541` Beta) StatefulSet `Recreate` Update Strategy:** `StatefulSetRecreateStrategy` graduates to Beta by default in Kubernetes 1.38, adding `spec.updateStrategy.type: Recreate` to delete all old-revision pods (including stuck `ImagePullBackOff` or `Pending` pods), wait for full termination with zero mixed-version overlap, and recreate pods via `podManagementPolicy` while keeping every `PersistentVolumeClaim` untouched — explore the full comparison, YAML manifest, and `LeaderWorkerSet` trade-offs in the **[Kubernetes 1.38 KEP-3541 StatefulSet Recreate Blueprint](/kubernetes-releases/#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy)**.
+
+<center markdown="1">
+
+[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](/images/nubenetes_k8s_statefulset_recreate_kep3541.svg)](/images/nubenetes_k8s_statefulset_recreate_kep3541.svg)
+
+</center>
+
 ## Kubernetes Operators and Controllers
   - [Kueue Release v0.14.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.14.0) - *(Related to kubernetes-operators-controllers topic)*
 

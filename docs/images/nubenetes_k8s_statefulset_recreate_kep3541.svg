@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1160" width="1600" height="1160" role="img" aria-labelledby="kep3541-title kep3541-desc">
+  <title id="kep3541-title">Kubernetes 1.38 (KEP-3541 Beta): StatefulSet Recreate Update Strategy</title>
+  <desc id="kep3541-desc">Vendor-neutral Nubenetes architectural diagram comparing StatefulSet RollingUpdate, OnDelete, and Recreate strategies, the 3-phase Recreate cutover flow, annotated YAML manifest, operational rules, and ideal workloads including LeaderWorkerSet.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="bg-slate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="header-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <filter id="panel-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1160" fill="url(#bg-slate)" />
+  <rect x="16" y="16" width="1568" height="1128" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#header-accent)" />
+
+  <!-- Header Banner -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="28" font-weight="800" fill="#F8FAFC">Kubernetes 1.38 (KEP-3541 · Beta): StatefulSet Recreate Update Strategy</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">StatefulSetRecreateStrategy enabled by default · Zero Mixed-Version Overlap · Clean Cutover with Preserved PVCs</text>
+
+  <!-- Right Header Badge -->
+  <rect x="1286" y="38" width="274" height="36" rx="18" fill="#0F766E" stroke="#14B8A6" stroke-width="1.2" />
+  <text x="1423" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FFFFFF">KEP-3541 · SIG-APPS · BETA 1.38</text>
+
+  <!-- Header Feature Pills -->
+  <rect x="40" y="106" width="256" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="168" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Alpha → Beta (Default On in 1.38)</text>
+
+  <rect x="308" y="106" width="192" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="404" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Zero Version Overlap</text>
+
+  <rect x="512" y="106" width="166" height="28" rx="14" fill="#312E81" stroke="#6366F1" stroke-width="1.2" />
+  <text x="595" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#C7D2FE">PVCs Untouched</text>
+
+  <rect x="690" y="106" width="224" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="802" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Unblocks Stuck Pod Rollouts</text>
+
+  <rect x="926" y="106" width="250" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="1051" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">OrderedReady or Parallel Boot</text>
+
+  <!-- ZONE 1: 3 StatefulSet Update Strategies Compared + 3-Phase Cutover Flow -->
+  <rect x="36" y="150" width="1528" height="274" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#panel-shadow)" />
+  <text x="56" y="173" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. STATEFULSET UPDATE STRATEGIES COMPARED &amp; RECREATE 3-PHASE CUTOVER FLOW</text>
+
+  <!-- Strategy Card 1: RollingUpdate -->
+  <rect x="56" y="192" width="484" height="96" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="74" y="213" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">RollingUpdate (Default Strategy)</text>
+  <rect x="424" y="201" width="100" height="22" rx="11" fill="#334155" />
+  <text x="474" y="212" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#CBD5E1">Mixed Versions</text>
+  <text x="74" y="242" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Replaces pods one ordinal at a time (or via maxUnavailable); supports partition.</text>
+  <text x="74" y="266" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FCA5A5">• Risk: briefly runs v1 + v2 together; stalls on ImagePullBackOff / Pending pods.</text>
+
+  <!-- Strategy Card 2: OnDelete -->
+  <rect x="558" y="192" width="484" height="96" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="576" y="213" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">OnDelete (Manual Pod Deletion)</text>
+  <rect x="932" y="201" width="94" height="22" rx="11" fill="#334155" />
+  <text x="979" y="212" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#CBD5E1">Custom Scripts</text>
+  <text x="576" y="242" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Controller updates pods only when an operator or script deletes them by hand.</text>
+  <text x="576" y="266" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FCD34D">• Trade-off: avoids automatic overlap only via manual steps &amp; custom wrappers.</text>
+
+  <!-- Strategy Card 3: Recreate -->
+  <rect x="1060" y="192" width="484" height="96" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="2" />
+  <text x="1078" y="213" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#ECFDF5">Recreate (KEP-3541 · Beta in 1.38)</text>
+  <rect x="1420" y="201" width="108" height="22" rx="11" fill="#10B981" />
+  <text x="1474" y="212" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#022C22">Clean Cutover</text>
+  <text x="1078" y="242" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Deletes ALL old pods first (even stuck ones), waits for full termination.</text>
+  <text x="1078" y="266" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">• Guarantee: 0% version overlap · PVCs preserved · boots via podManagementPolicy.</text>
+
+  <!-- 3-Phase Cutover Timeline -->
+  <rect x="56" y="304" width="452" height="102" rx="10" fill="#1F122B" stroke="#F43F5E" stroke-width="1.5" />
+  <text x="74" y="326" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDA4AF">Phase 1 · Delete Entire Old Revision</text>
+  <text x="74" y="354" dominant-baseline="central" class="font-mono" font-size="12" fill="#FECDD3">web-0 (v1) · web-1 (v1) · web-2 (ImagePullBackOff)</text>
+  <text x="74" y="382" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">All old pods deleted together regardless of Ready or Pending state.</text>
+
+  <line x1="514" y1="355" x2="548" y2="355" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrow-cyan)" />
+
+  <rect x="558" y="304" width="484" height="102" rx="10" fill="#291A05" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="576" y="326" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Phase 2 · Wait for Full Pod Termination</text>
+  <text x="576" y="354" dominant-baseline="central" class="font-mono" font-size="12" fill="#FCD34D">0 Pods Running (grace=30s) · PVCs data-web-0..2 Retained</text>
+  <text x="576" y="382" dominant-baseline="central" class="font-sans" font-size="12" fill="#FEF3C7">Controller blocks new creation until every old Pod finishes terminating.</text>
+
+  <line x1="1048" y1="355" x2="1082" y2="355" stroke="#10B981" stroke-width="2.5" marker-end="url(#arrow-emerald)" />
+
+  <rect x="1092" y="304" width="452" height="102" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.5" />
+  <text x="1110" y="326" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#6EE7B7">Phase 3 · Recreate New Revision &amp; Mount PVCs</text>
+  <text x="1110" y="354" dominant-baseline="central" class="font-mono" font-size="12" fill="#A7F3D0">OrderedReady (0→1→2) OR Parallel (all at once)</text>
+  <text x="1110" y="382" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">New web-0..2 pods launch cleanly and reattach to untouched PVCs.</text>
+
+  <!-- ZONE 2 LEFT: Annotated YAML Manifest Card -->
+  <rect x="36" y="440" width="748" height="498" rx="14" fill="#0B1220" stroke="#334155" stroke-width="1.5" filter="url(#panel-shadow)" />
+  <path d="M 50,440 H 770 A 14,14 0 0 1 784,454 V 478 H 36 V 454 A 14,14 0 0 1 50,440 Z" fill="#1E293B" />
+  <line x1="36" y1="478" x2="784" y2="478" stroke="#334155" stroke-width="1" />
+  <circle cx="58" cy="459" r="6" fill="#EF4444" />
+  <circle cx="78" cy="459" r="6" fill="#F59E0B" />
+  <circle cx="98" cy="459" r="6" fill="#10B981" />
+  <text x="410" y="459" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#E2E8F0">statefulset-recreate.yaml · apps/v1 StatefulSet (Kubernetes 1.38)</text>
+
+  <!-- Highlight rows for key KEP-3541 fields -->
+  <rect x="44" y="572" width="732" height="12.5" rx="3" fill="#0C4A6E" fill-opacity="0.45" />
+  <rect x="44" y="596" width="732" height="13.5" rx="3" fill="#065F46" fill-opacity="0.65" stroke="#10B981" stroke-width="0.6" />
+  <rect x="44" y="708" width="732" height="12.5" rx="3" fill="#78350F" fill-opacity="0.35" />
+  <rect x="44" y="833" width="732" height="12.5" rx="3" fill="#312E81" fill-opacity="0.45" />
+
+  <!-- YAML Lines (36 lines, y start 491, step 12.4) -->
+  <text x="64" y="491.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 1</text>
+  <text x="76" y="491.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">apiVersion</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">apps/v1</tspan></text>
+  <text x="64" y="503.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 2</text>
+  <text x="76" y="503.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">kind</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">StatefulSet</tspan></text>
+  <text x="64" y="515.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 3</text>
+  <text x="76" y="515.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">metadata</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="528.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 4</text>
+  <text x="76" y="528.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">web</tspan></text>
+  <text x="64" y="540.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 5</text>
+  <text x="76" y="540.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">spec</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="553.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 6</text>
+  <text x="76" y="553.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  serviceName</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">web</tspan></text>
+  <text x="64" y="565.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 7</text>
+  <text x="76" y="565.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  replicas</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">3</tspan></text>
+  <text x="64" y="577.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 8</text>
+  <text x="76" y="577.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  podManagementPolicy</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#38BDF8" font-weight="700">Parallel</tspan><tspan fill="#94A3B8">     # Or OrderedReady (default)</tspan></text>
+  <text x="64" y="590.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B"> 9</text>
+  <text x="76" y="590.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  updateStrategy</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="602.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#6EE7B7" font-weight="700">10</text>
+  <text x="76" y="602.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">    type</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#34D399" font-weight="800">Recreate</tspan><tspan fill="#A7F3D0">              # Graduating to Beta in KEP-3541</tspan></text>
+  <text x="64" y="615.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">11</text>
+  <text x="76" y="615.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  selector</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="627.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">12</text>
+  <text x="76" y="627.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">    matchLabels</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="639.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">13</text>
+  <text x="76" y="639.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      app</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">web</tspan></text>
+  <text x="64" y="652.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">14</text>
+  <text x="76" y="652.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">  template</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="664.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">15</text>
+  <text x="76" y="664.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">    metadata</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="677.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">16</text>
+  <text x="76" y="677.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      labels</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="689.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">17</text>
+  <text x="76" y="689.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">        app</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">web</tspan></text>
+  <text x="64" y="701.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">18</text>
+  <text x="76" y="701.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">    spec</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="714.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#FCD34D">19</text>
+  <text x="76" y="714.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      terminationGracePeriodSeconds</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDE68A" font-weight="700">30</tspan><tspan fill="#94A3B8">  # Bounded shutdown wait</tspan></text>
+  <text x="64" y="726.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">20</text>
+  <text x="76" y="726.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      containers</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="739.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">21</text>
+  <text x="76" y="739.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#CBD5E1">      - </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">nginx</tspan></text>
+  <text x="64" y="751.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">22</text>
+  <text x="76" y="751.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">        image</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">nginx:1.27</tspan></text>
+  <text x="64" y="763.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">23</text>
+  <text x="76" y="763.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">        ports</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="776.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">24</text>
+  <text x="76" y="776.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#CBD5E1">        - </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">http</tspan></text>
+  <text x="64" y="788.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">25</text>
+  <text x="76" y="788.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">          containerPort</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">80</tspan></text>
+  <text x="64" y="801.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">26</text>
+  <text x="76" y="801.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">        volumeMounts</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="813.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">27</text>
+  <text x="76" y="813.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#CBD5E1">        - </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">data</tspan></text>
+  <text x="64" y="825.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">28</text>
+  <text x="76" y="825.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">          mountPath</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">/usr/share/nginx/html</tspan></text>
+  <text x="64" y="838.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#C7D2FE">29</text>
+  <text x="76" y="838.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#A5B4FC" font-weight="700">  volumeClaimTemplates</tspan><tspan fill="#CBD5E1">:</tspan><tspan fill="#94A3B8">               # PVCs stay untouched &amp; reattach</tspan></text>
+  <text x="64" y="850.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">30</text>
+  <text x="76" y="850.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#CBD5E1">  - </tspan><tspan fill="#7DD3FC">metadata</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="863.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">31</text>
+  <text x="76" y="863.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">data</tspan></text>
+  <text x="64" y="875.4" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">32</text>
+  <text x="76" y="875.4" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">    spec</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="887.8" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">33</text>
+  <text x="76" y="887.8" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      accessModes</tspan><tspan fill="#CBD5E1">: [</tspan><tspan fill="#FDBA74">"ReadWriteOnce"</tspan><tspan fill="#CBD5E1">]</tspan></text>
+  <text x="64" y="900.2" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">34</text>
+  <text x="76" y="900.2" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">      resources</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="912.6" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">35</text>
+  <text x="76" y="912.6" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">        requests</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="925.0" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#64748B">36</text>
+  <text x="76" y="925.0" dominant-baseline="central" class="font-mono" font-size="11.5" xml:space="preserve"><tspan fill="#7DD3FC">          storage</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">1Gi</tspan></text>
+
+  <!-- ZONE 2 RIGHT: Operational Rules & Guardrails -->
+  <rect x="804" y="440" width="760" height="498" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#panel-shadow)" />
+  <text x="824" y="464" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. OPERATIONAL RULES, ROLLOUT TRIGGERS &amp; GUARDRAILS</text>
+
+  <!-- Rule Card 1 -->
+  <rect x="824" y="484" width="720" height="78" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="844" y="508" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">1. Feature Gate Enabled by Default in Kubernetes 1.38</text>
+  <text x="844" y="534" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">StatefulSetRecreateStrategy promotes from Alpha to Beta and turns on by default.</text>
+  <text x="844" y="551" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Configure directly with spec.updateStrategy.type: Recreate on apps/v1 StatefulSets.</text>
+
+  <!-- Rule Card 2 -->
+  <rect x="824" y="574" width="720" height="78" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="844" y="598" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">2. No partition or maxUnavailable Fine-Tuning Knobs</text>
+  <text x="844" y="624" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">Recreate performs an all-at-once revision cutover without partial ordinal partitions.</text>
+  <text x="844" y="641" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Do not combine Recreate with rollingUpdate.partition or maxUnavailable overrides.</text>
+
+  <!-- Rule Card 3 -->
+  <rect x="824" y="664" width="720" height="78" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="844" y="688" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">3. Automatically Unblocks ImagePullBackOff &amp; Pending Pods</text>
+  <text x="844" y="714" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">Solves the classic RollingUpdate deadlock where a broken Pod blocks further progress.</text>
+  <text x="844" y="731" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Recreate deletes pods regardless of status—push a corrected template to self-recover.</text>
+
+  <!-- Rule Card 4 -->
+  <rect x="824" y="754" width="720" height="78" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.2" />
+  <text x="844" y="778" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#C7D2FE">4. Respects podManagementPolicy &amp; Preserves Every PVC</text>
+  <text x="844" y="804" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">After full termination, new pods launch in ordinal order (OrderedReady) or Parallel.</text>
+  <text x="844" y="821" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">PersistentVolumeClaims remain untouched so each ordinal reattaches to its existing disk.</text>
+
+  <!-- Rule Card 5 -->
+  <rect x="824" y="844" width="720" height="78" rx="10" fill="#1E293B" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="844" y="868" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">5. Trigger Semantics: Switching Strategy Alone Is a No-Op</text>
+  <text x="844" y="894" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">Changing updateStrategy.type from RollingUpdate to Recreate does not restart pods.</text>
+  <text x="844" y="911" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">A Recreate rollout starts only on spec.template edits or kubectl rollout restart.</text>
+
+  <!-- ZONE 3: Ideal Workloads & Downtime Trade-Off -->
+  <rect x="36" y="954" width="496" height="90" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="56" y="976" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Databases With On-Disk Format Changes</text>
+  <text x="56" y="1001" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Storage-engine or schema-binary upgrades where two</text>
+  <text x="56" y="1020" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">minor/major versions cannot safely read/write together.</text>
+
+  <rect x="552" y="954" width="496" height="90" rx="10" fill="#111827" stroke="#A855F7" stroke-width="1.3" />
+  <text x="572" y="976" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E9D5FF">Protocol-Consensus Distributed Systems</text>
+  <text x="572" y="1001" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Cluster members that must agree on an identical wire or</text>
+  <text x="572" y="1020" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">protocol version without mixed-revision split-brain risk.</text>
+
+  <rect x="1068" y="954" width="496" height="90" rx="10" fill="#111827" stroke="#10B981" stroke-width="1.3" />
+  <text x="1088" y="976" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">Coupled Pod Groups (LeaderWorkerSet / LWS)</text>
+  <text x="1088" y="1001" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Multi-host AI inference &amp; gang-scheduled groups that must</text>
+  <text x="1088" y="1020" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">tear down and boot together as a single cohesive unit.</text>
+
+  <!-- Trade-Off Banner -->
+  <rect x="36" y="1056" width="1528" height="44" rx="10" fill="#451A03" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="800" y="1078" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#FEF3C7">Availability Trade-Off: Intentional downtime occurs between old-pod deletion and new-pod creation — choose Recreate when a clean cutover beats continuous availability.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1124" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="600" fill="#94A3B8">Nubenetes.com · Kubernetes 1.38 Architectural Reference · KEP-3541 (StatefulSetRecreateStrategy Beta)</text>
+</svg>
