@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud Native Software Supply Chain Security (SLSA L3)</title>
+  <desc id="desc">Signed Source -&gt; OIDC Hermetic CI -&gt; Syft SBOM &amp; Trivy Gate -&gt; Sigstore Cosign (Fulcio + Rekor) -&gt; Kyverno Digest Pin</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #67 · TRACK 4 · DEVSECOPS &amp; SLSA L3</text>
+  <text x="58" y="95" class="t-h1">Cloud Native Software Supply Chain Security (SLSA L3)</text>
+  <text x="58" y="119" class="t-sub">Signed Source -&gt; OIDC Hermetic CI -&gt; Syft SBOM &amp; Trivy Gate -&gt; Sigstore Cosign (Fulcio + Rekor) -&gt; Kyverno Digest Pin</text>
+  <rect x="36" y="154" width="296" height="520" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="54" y="174" width="236" height="24" rx="12" fill="#38BDF8"/>
+  <text x="172" y="190" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STAGE 1: SOURCE &amp; LOCKS</text>
+<text x="54" y="224" class="t-card-h">Git Repo &amp; Dependencies</text>
+  <rect x="54" y="250" width="260" height="62" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="68" y="286" class="t-body">Verified Commit Signatures</text>
+  <rect x="54" y="328" width="260" height="62" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="68" y="364" class="t-body">Branch Protection + 2-Person PR</text>
+  <rect x="54" y="406" width="260" height="62" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="68" y="442" class="t-body">Pinned Lockfiles (go.sum / npm)</text>
+  <rect x="54" y="484" width="260" height="62" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="68" y="520" class="t-body">Base Image Digest Pinning</text>
+  <rect x="54" y="562" width="260" height="62" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="68" y="598" class="t-body">Dependabot / Renovate PRs</text>
+<line x1="332" y1="414" x2="376" y2="414" stroke="#38BDF8" stroke-width="2.6" marker-end="url(#arrCyan)"/>
+  <rect x="344" y="154" width="296" height="520" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="362" y="174" width="236" height="24" rx="12" fill="#A78BFA"/>
+  <text x="480" y="190" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STAGE 2: HERMETIC CI + OIDC</text>
+<text x="362" y="224" class="t-card-h">Isolated Builder (SLSA L3)</text>
+  <rect x="362" y="250" width="260" height="62" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="376" y="286" class="t-body">Ephemeral GitHub / Tekton Runner</text>
+  <rect x="362" y="328" width="260" height="62" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="376" y="364" class="t-body">OIDC JWT (id-token: write)</text>
+  <rect x="362" y="406" width="260" height="62" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="376" y="442" class="t-body">Zero Static Registry Secrets</text>
+  <rect x="362" y="484" width="260" height="62" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="376" y="520" class="t-body">Isolated Buildkit / Kaniko</text>
+  <rect x="362" y="562" width="260" height="62" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="376" y="598" class="t-body">Non-Falsifiable Provenance</text>
+<line x1="640" y1="414" x2="684" y2="414" stroke="#A78BFA" stroke-width="2.6" marker-end="url(#arrCyan)"/>
+  <rect x="652" y="154" width="296" height="520" rx="16" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="670" y="174" width="236" height="24" rx="12" fill="#FBBF24"/>
+  <text x="788" y="190" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STAGE 3: SBOM &amp; CVE GATE</text>
+<text x="670" y="224" class="t-card-h">Syft + Trivy Inspection</text>
+  <rect x="670" y="250" width="260" height="62" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="684" y="286" class="t-body">Syft generates SPDX / CycloneDX</text>
+  <rect x="670" y="328" width="260" height="62" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="684" y="364" class="t-body">Trivy scans OS + Lang Packages</text>
+  <rect x="670" y="406" width="260" height="62" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="684" y="442" class="t-body">Block CRITICAL / HIGH + Fixable</text>
+  <rect x="670" y="484" width="260" height="62" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="684" y="520" class="t-body">Apply VEX Not-Affected Filter</text>
+  <rect x="670" y="562" width="260" height="62" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="684" y="598" class="t-body">SARIF Upload to Security Tab</text>
+<line x1="948" y1="414" x2="992" y2="414" stroke="#FBBF24" stroke-width="2.6" marker-end="url(#arrCyan)"/>
+  <rect x="960" y="154" width="296" height="520" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="978" y="174" width="236" height="24" rx="12" fill="#34D399"/>
+  <text x="1096" y="190" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STAGE 4: SIGN &amp; ATTEST</text>
+<text x="978" y="224" class="t-card-h">Sigstore Cosign + Rekor</text>
+  <rect x="978" y="250" width="260" height="62" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.1"/>
+  <text x="992" y="286" class="t-body">Push Immutable @sha256 Digest</text>
+  <rect x="978" y="328" width="260" height="62" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.1"/>
+  <text x="992" y="364" class="t-body">Fulcio issues 10m OIDC X.509</text>
+  <rect x="978" y="406" width="260" height="62" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.1"/>
+  <text x="992" y="442" class="t-body">Cosign signs Image + Attestations</text>
+  <rect x="978" y="484" width="260" height="62" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.1"/>
+  <text x="992" y="520" class="t-body">Attach SBOM + SLSA Provenance</text>
+  <rect x="978" y="562" width="260" height="62" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.1"/>
+  <text x="992" y="598" class="t-body">Append to Public/Private Rekor</text>
+<line x1="1256" y1="414" x2="1300" y2="414" stroke="#34D399" stroke-width="2.6" marker-end="url(#arrCyan)"/>
+  <rect x="1268" y="154" width="296" height="520" rx="16" fill="#0F172A" stroke="#FB7185" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1286" y="174" width="236" height="24" rx="12" fill="#FB7185"/>
+  <text x="1404" y="190" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STAGE 5: K8S ADMISSION</text>
+<text x="1286" y="224" class="t-card-h">Kyverno / Ratify Runtime</text>
+  <rect x="1286" y="250" width="260" height="62" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="1300" y="286" class="t-body">Reject Mutable :latest Tags</text>
+  <rect x="1286" y="328" width="260" height="62" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="1300" y="364" class="t-body">Verify Cosign OIDC Issuer+Repo</text>
+  <rect x="1286" y="406" width="260" height="62" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="1300" y="442" class="t-body">Verify SLSA L3 &amp; SBOM Present</text>
+  <rect x="1286" y="484" width="260" height="62" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="1300" y="520" class="t-body">Mutate tag -&gt; @sha256:digest</text>
+  <rect x="1286" y="562" width="260" height="62" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="1300" y="598" class="t-body">Continuous Runtime Trivy Scan</text>
+  <rect x="36" y="700" width="1528" height="346" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="734" class="t-card-h">Inside the OCI Artifact Graph &amp; Zero-Key Signing Architecture (Harbor / GHCR / GAR / ACR)</text>
+  <rect x="58" y="756" width="474" height="266" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="74" y="782" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Immutable OCI Digest Bundle</text>
+  <text x="74" y="804" class="t-body">registry.example.com/apps/payments@sha256:9f84...</text>
+  <text x="74" y="825" class="t-body">├─ Application Image Layers (distroless / wolfi)</text>
+  <text x="74" y="846" class="t-body">├─ Referrer 1: .sig (Cosign Keyless Signature)</text>
+  <text x="74" y="867" class="t-body">├─ Referrer 2: .att (SLSA v1.0 Build Provenance)</text>
+  <text x="74" y="888" class="t-body">├─ Referrer 3: .att (Syft SPDX/CycloneDX SBOM)</text>
+  <text x="74" y="909" class="t-body">└─ Referrer 4: .att (Trivy Vulnerability Scan + VEX)</text>
+  <text x="74" y="930" class="t-body">Zero long-lived private signing keys to rotate or leak!</text>
+  <text x="74" y="951" class="t-body">Digest pin ensures CI binary == Production container.</text>
+  <rect x="562" y="756" width="474" height="266" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="578" y="782" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">SLSA Level 1 -&gt; Level 3 Progression</text>
+  <text x="578" y="804" class="t-body">SLSA L1: Automated build generates basic provenance.</text>
+  <text x="578" y="825" class="t-body">SLSA L2: Version-controlled source + hosted CI service</text>
+  <text x="578" y="846" class="t-body">signs provenance with a service-managed identity.</text>
+  <text x="578" y="867" class="t-body">SLSA L3: Hardened isolated build platform prevents build</text>
+  <text x="578" y="888" class="t-body">script tampering, injects OIDC provenance outside user</text>
+  <text x="578" y="909" class="t-body">steps (GitHub Attestations / Tekton Chains), and</text>
+  <text x="578" y="930" class="t-body">verifies both builder identity + source repo URI</text>
+  <text x="578" y="951" class="t-body">inside Kyverno / OPA Ratify admission policy.</text>
+  <rect x="1066" y="756" width="476" height="266" rx="12" fill="#26121A" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="1082" y="782" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FECDD3;">Three Production Supply-Chain Pitfalls</text>
+  <text x="1082" y="804" class="t-body">1. Signing After Push Without Admission Gate: Useless if</text>
+  <text x="1082" y="825" class="t-body">Kubernetes still pulls unsigned :latest images freely.</text>
+  <text x="1082" y="846" class="t-body">2. Ignoring Init/Sidecar Images: Verify policy scope</text>
+  <text x="1082" y="867" class="t-body">covers containers, initContainers &amp; ephemeralContainers.</text>
+  <text x="1082" y="888" class="t-body">3. Public Rekor Exposure in Private Orgs: Use private</text>
+  <text x="1082" y="909" class="t-body">Sigstore/Harbor trust or scoped private Rekor when</text>
+  <text x="1082" y="930" class="t-body">internal microservice names or OIDC claims must stay</text>
+  <text x="1082" y="951" class="t-body">strictly confidential inside sovereign networks.</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: slsa.dev · docs.sigstore.dev · github.com/anchore/syft · trivy.dev/docs/latest · kyverno.io</text>
+</svg>

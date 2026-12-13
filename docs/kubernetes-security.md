@@ -46,6 +46,22 @@
 
 > **Kubernetes Security in 9 Layers (Defense-in-Depth Blueprint)**: Production infrastructure demands layered preventive, detective, and remediation controls rather than any single tool — uniting **[Trivy](https://trivy.dev/docs/latest/)** + **[Harbor](https://goharbor.io/docs/)** image scanning, **[Sigstore Cosign](https://docs.sigstore.dev/)** immutable `@sha256` signing, **[Kyverno](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** / **[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/)** / **[Kubernetes CEL `ValidatingAdmissionPolicy`](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** admission gates, least-privilege **[RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)** (`kubectl auth can-i --list -n <ns>`), `default-deny` **[Cilium](https://docs.cilium.io/en/stable/security/policy/)** **[NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)**, **[Istio `PeerAuthentication: STRICT` mTLS](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/)**, dynamic **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs/auth/kubernetes)** / **[ESO](https://external-secrets.io/latest/)** credentials, **[Falco](https://falco.org/docs/)** + **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** / **[Tetragon](https://tetragon.io/docs/)** eBPF runtime detection, and **[`kube-bench`](https://github.com/aquasecurity/kube-bench)** + **[OpenSCAP](https://www.open-scap.org/)** + **[Ansible](https://docs.ansible.com/)** **[CIS](https://www.cisecurity.org/benchmark/kubernetes)** node hardening. Start with scanning, RBAC, `default-deny` networking, and **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** (`Phase 1`), then layer signing, Vault, mTLS, runtime, and CIS remediation (`Phase 2`) in the [V2 Kubernetes Security Blueprint](/kubernetes-security/#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
 
+<center markdown="1">
+
+[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Zero-Trust Workload Identity & PKI Hub](/kubernetes-security/#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)):** Pair **[cert-manager (`CNCF Graduated`)](https://cert-manager.io/docs/)** + **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** (automated X.509 ingress/webhook TLS and namespace CA bundles) with **[SPIFFE / SPIRE (`CNCF Graduated`)](https://spiffe.io/docs/latest/spiffe-about/overview/)** (**[SPIRE Docs](https://spiffe.io/docs/latest/spire-about/)**, attested ephemeral X.509/JWT-SVIDs) and cloud OIDC Workload Identity to eliminate static keys.
+
+<center markdown="1">
+
+[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Policy-as-Code & Admission Hub](/kubernetes-security/#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper)):** Combine zero-webhook **[Native Kubernetes `ValidatingAdmissionPolicy` (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** (`<1ms` core checks), **[Kyverno (`CNCF Incubating`)](https://kyverno.io/docs/)** (YAML validate/mutate/generate + Cosign supply chain), and **[OPA Gatekeeper (`CNCF Graduated`)](https://open-policy-agent.github.io/gatekeeper/website/docs/)** (cross-stack Rego governance across K8s & Terraform CI).
+
 - [cilium.io](https://cilium.io)
     - [github Kyverno - Kubernetes Native Policy Management](https://github.com/nirmata/kyverno)
     - [nirmata.com: Auto-labeling Kubernetes resources with Kyverno](https://nirmata.com/2020/10/30/auto-labeling-kubernetes-resources-with-kyverno)

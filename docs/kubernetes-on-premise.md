@@ -189,6 +189,8 @@ $ sudo mv kops-linux-amd64 /usr/local/bin/kops
     - K3s
     - K3d
 
+- **(2026)** [Kamaji Hosted Control Planes (`clastix/kamaji`)](https://github.com/clastix/kamaji) 🌟 - Control-Plane-as-Pods Kubernetes-as-a-Service (`KaaS`) engine that runs tenant control planes as Pods for dense sovereign, bare-metal (`Metal3`), and `KubeVirt`/`CAPK` on-prem clusters ([Kamaji Docs](https://kamaji.clastix.io/)).
+
 ### Red Hat OpenShift
 
 - [Openshift Container Platform](openshift.md)

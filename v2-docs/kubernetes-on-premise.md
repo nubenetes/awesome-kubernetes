@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "On-Premise Production Kubernetes Cluster Installers"
 dimension: "The Container Stack"
-resource_count: 75
-fresh_2025_2026_count: 24
+resource_count: 76
+fresh_2025_2026_count: 25
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md"
@@ -337,6 +337,13 @@ spec:
 #### Productivity
 
   - **(2021)** [Kubernetes productivity tips and tricks 🌟](https://www.theodo.com/en-fr/blog)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A practitioner's guide to enhancing CLI-based Kubernetes productivity. It explores advanced setups such as custom shell autocompletion, kubectx/kubens utilities, smart aliases, and log-tailing helpers designed to reduce cognitive overhead during real-time incident responses.
+## Kubernetes Operations
+
+### Operators and Multi-tenancy
+
+#### Hosted Control Planes
+
+  - **(2026)** [==clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods==](https://github.com/clastix/kamaji) <span class='md-tag md-tag--info'>⭐ 2114</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-917b0f83" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 12 L 20 10 L 30 13 L 40 5 L 50 5" fill="none" stroke="url(#spark-grad-917b0f83)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager, and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL, or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3, or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane VMs per tenant cluster and accelerates API provisioning to sub-minute readiness.
 ## Kubernetes Platforms
 
 ### Mirantis

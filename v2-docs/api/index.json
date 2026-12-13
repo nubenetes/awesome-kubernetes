@@ -12,14 +12,14 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21863,
-    "v2_total_resources": 17666,
-    "v2_verified_online": 13497,
-    "v2_fresh_2025_2026": 4755,
-    "v2_deep_ai_summaries": 12566,
+    "v1_total_inventory": 21864,
+    "v2_total_resources": 17667,
+    "v2_verified_online": 13498,
+    "v2_fresh_2025_2026": 4756,
+    "v2_deep_ai_summaries": 12567,
     "v2_cncf_projects": 64,
     "v2_categories": 166,
-    "v2_architecture_blueprints": 61
+    "v2_architecture_blueprints": 68
   },
   "dimensions": [
     "AI",
@@ -10045,8 +10045,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-on-premise/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-on-premise.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md",
-      "resource_count": 75,
-      "fresh_2025_2026_count": 24,
+      "resource_count": 76,
+      "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10137,15 +10137,15 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-operators-controllers/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-operators-controllers.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md",
-      "resource_count": 138,
-      "fresh_2025_2026_count": 68,
+      "resource_count": 139,
+      "fresh_2025_2026_count": 69,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[EMERGING]",
-        "[GPU]",
         "[ENTERPRISE-STABLE]",
+        "[GPU]",
         "[GUIDE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]"

@@ -18,6 +18,64 @@ description: "Top DevSecOps resources for 2026, AI-ranked: argon2-cffi, Clair an
 !!! info "Architectural Context"
     Detailed reference for DevSecOps and Security. Container in the context of Hardened Infrastructure.
 
+## Architectural Blueprint: Cloud Native Software Supply Chain Security (SLSA L3, Syft, Trivy, Cosign and Kyverno)
+
+!!! info "Signing Without Admission Enforcement Leaves Clusters Vulnerable — Close the Loop From Commit to Immutable `@sha256` Execution"
+    Securing modern software delivery means uniting **[SLSA Level 3](https://slsa.dev/)** non-falsifiable hermetic CI provenance (using short-lived **OIDC** tokens instead of static registry keys), **[Syft (`anchore/syft`)](https://github.com/anchore/syft)** SPDX/CycloneDX SBOM generation, **[Trivy](https://trivy.dev/docs/latest/)** CVE/VEX gates, **[Sigstore Cosign](https://docs.sigstore.dev/)** keyless Fulcio + Rekor signing/attestation, and **[Kyverno](https://kyverno.io/docs/)** runtime verification rejecting mutable `:latest` tags.
+
+| Stage | Control / Tool | Artifact Generated / Verified | Keyless Security Guarantee |
+| :--- | :--- | :--- | :--- |
+| **1. Source Integrity** | Signed commits, `CODEOWNERS`, dependency lockfiles (`go.sum`, `package-lock.json`) | Verified base digests &amp; pinned lockfiles | Eliminates unreviewed PR/dependency drift |
+| **2. Hermetic CI Build** | Ephemeral GitHub Actions / Tekton Chains + `id-token: write` OIDC | **SLSA v1.0 Build Provenance** | Zero long-lived CI secrets; non-falsifiable builder metadata |
+| **3. SBOM and CVE Gate** | **[Syft](https://github.com/anchore/syft)** + **[Trivy](https://trivy.dev/docs/latest/)** (`--exit-code 1` + VEX) | **SPDX / CycloneDX SBOM** + SARIF | Blocks `CRITICAL`/`HIGH` fixable CVEs pre-push |
+| **4. Sign &amp; Attest** | **[Sigstore Cosign](https://docs.sigstore.dev/)** + Fulcio + Rekor (`@sha256:...`) | `.sig` + `.att` OCI Referrers | Ephemeral 10-min OIDC certs logged to transparency log |
+| **5. Runtime Admission** | **[Kyverno `verifyImages`](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** | Signature + OIDC issuer + SLSA/SBOM attestation | Mutates tags to immutable **`@sha256`**, blocks unsigned Pods |
+
+```yaml
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: verify-slsa-signed-images
+spec:
+  validationFailureAction: Enforce
+  background: false
+  rules:
+    - name: verify-cosign-oidc-and-attestation
+      match:
+        any:
+          - resources:
+              kinds: ["Pod"]
+              namespaces: ["payments-prod"]
+      verifyImages:
+        - imageReferences: ["ghcr.io/example-org/*"]
+          mutateDigest: true
+          verifyDigest: true
+          attestors:
+            - entries:
+                - keyless:
+                    subject: "https://github.com/example-org/*"
+                    issuer: "https://token.actions.githubusercontent.com"
+                    rekor:
+                      url: "https://rekor.sigstore.dev"
+```
+
+*What to Notice:* **Signing an image in CI accomplishes nothing if the cluster admits unsigned `:latest` tags**, ensure admission policies cover `initContainers` and `ephemeralContainers` too, and evaluate **private Sigstore / Harbor trust** when internal microservice metadata cannot appear in public transparency logs.
+
+### Supply Chain Official Documentation
+
+- **[SLSA Framework (`slsa.dev`)](https://slsa.dev/)** — Build Levels 1–3, provenance format, and hermetic build requirements.
+- **[Sigstore Cosign Docs](https://docs.sigstore.dev/)** — Keyless Fulcio X.509 signing, Rekor transparency log, and OCI attestations.
+- **[Anchore Syft (`anchore/syft`)](https://github.com/anchore/syft)** &amp; **[Trivy Documentation](https://trivy.dev/docs/latest/)** ([GitHub](https://github.com/aquasecurity/trivy)) — SBOM generation and comprehensive vulnerability scanning.
+
+<center markdown="1">
+
+[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Policy-as-Code &amp; Admission Control](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper) · [GitOps Engines](gitops.md).*
+
+
 ## AI Security And Standards
 
   - **(2026)** [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Technical report on OpenAI's autonomous vulnerability discovery, exploitation, and patching pipeline that validated 948 Linux kernel local privilege-escalation bugs at $1.2M API cost.

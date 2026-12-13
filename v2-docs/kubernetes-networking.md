@@ -52,6 +52,57 @@ description: "Top Kubernetes Networking resources for 2026, AI-ranked: Flannel, 
 
 </center>
 
+## Architectural Blueprint: Kubernetes CNI and eBPF Data Planes Compared (Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs)
+
+!!! info "Select the Cluster CNI Early — Replacing `kube-proxy` With eBPF, Planning IPAM and Aligning Overlay MTU Prevent Silent Failures"
+    Choosing between **[Cilium (`CNCF Graduated`)](https://docs.cilium.io/en/stable/)**, **[Project Calico](https://docs.tigera.io/calico/latest/about/)**, **[OVN-Kubernetes](https://ovn-kubernetes.io/)**, and cloud VPC CNIs (`AWS VPC CNI`, `Azure CNI Powered by Cilium`, `GKE Dataplane V2`) defines your cluster's packet path (`O(1)` eBPF vs. `O(n)` `iptables`), **IPAM scalability**, WireGuard/IPsec encryption overhead, and deep L7/DNS runtime visibility (**[Cilium Tetragon](https://tetragon.io/docs/)** / Hubble).
+
+| Comparison Dimension | Cilium (`CNCF Graduated`, eBPF) | Project Calico (`BGP` / `iptables` / `eBPF`) | OVN-Kubernetes (`OpenShift Default`) | Cloud VPC CNIs (`EKS` / `AKS` / `GKE`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Data Plane &amp; Service Routing** | Kernel **eBPF** (`XDP` / `tc` / `sockops`); replaces `kube-proxy` | **BGP** unencapsulated PodCIDR, VXLAN, or Calico eBPF | **OVS + OVN** (`Geneve` overlay + hardware DPU offload) | Native cloud ENI / VPC IPs + eBPF on Azure Cilium &amp; GKE V2 |
+| **Policy &amp; L7 Granularity** | L3/L4 + L7 HTTP/gRPC &amp; `toFQDNs` DNS policies | `GlobalNetworkPolicy` + Linux/Windows HostEndpoints | `NetworkPolicy`, `EgressIP`, `AdminNetworkPolicy`, `UDN` | Native VPC security groups + eBPF NetworkPolicy |
+| **Telemetry &amp; Security Runtime** | **Hubble** real-time L3-L7 flows + **Tetragon** eBPF alerts | Felix metrics &amp; Calico flow logs | OVN/OVS flow exporter + Prometheus metrics | Cloud VPC Flow Logs + Hubble on eBPF tiers |
+| **Primary Tradeoff** | Needs modern Linux kernels (`5.10+`) for full eBPF features | Default `iptables` mode slows down at `5k+` cluster Services | Central NB/SB DB scaling &amp; `Geneve` MTU overhead | VPC subnet IPv4 exhaustion without Prefix Delegation / overlay |
+
+```yaml
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: payments-egress-fqdn-guard
+  namespace: payments-prod
+spec:
+  endpointSelector:
+    matchLabels:
+      app: checkout-api
+  egress:
+    - toEndpoints:
+        - matchLabels:
+            k8s:io.kubernetes.pod.namespace: kube-system
+            k8s-app: kube-dns
+      toPorts:
+        - ports: [{port: "53", protocol: "ANY"}]
+          rules:
+            dns: [{matchPattern: "*.example.org"}]
+    - toFQDNs:
+        - matchPattern: "api.example.org"
+      toPorts:
+        - ports: [{port: "443", protocol: "TCP"}]
+```
+
+*What to Notice:* **Flannel alone does not enforce Kubernetes `NetworkPolicy`**, VPC subnet **IP exhaustion** halts EKS autoscaling unless Prefix Delegation or eBPF overlay is planned early, and unadjusted overlay **MTU** (`-50B` VXLAN / `-58B` Geneve / WireGuard overhead) causes silent large-payload TLS hangs.
+
+### Official CNI Documentation
+
+- **[Cilium Documentation](https://docs.cilium.io/en/stable/)** &amp; **[Cilium Tetragon Documentation](https://tetragon.io/docs/)** — eBPF CNI, `kube-proxy` replacement, Hubble, and kernel runtime security.
+- **[Project Calico Documentation](https://docs.tigera.io/calico/latest/about/)** — BGP Pod networking, `GlobalNetworkPolicy`, and Calico eBPF data plane.
+- **[OVN-Kubernetes Documentation](https://ovn-kubernetes.io/)** — Open Virtual Network CNI, UserDefinedNetworks (UDN), and BGP/hardware offload.
+
+<center markdown="1">
+
+[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)
+
+</center>
+
 *Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 
 

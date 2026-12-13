@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Operators and Controllers"
 dimension: "The Container Stack"
-resource_count: 138
-fresh_2025_2026_count: 68
+resource_count: 139
+fresh_2025_2026_count: 69
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md"
@@ -127,6 +127,61 @@ spec:
 - **[Metal³ Documentation](https://metal3.io/)** · **[CNCF Metal³ Project](https://www.cncf.io/projects/metal3-io/)** · **[`cluster-api-provider-metal3`](https://github.com/metal3-io/cluster-api-provider-metal3)** — CNCF Incubating bare-metal CAPI provisioning via Ironic.
 - **[Kamaji Documentation](https://kamaji.clastix.io/)** &amp; **[`cluster-api-control-plane-provider-kamaji`](https://github.com/clastix/cluster-api-control-plane-provider-kamaji)** — Control-Plane-as-Pods provider for high-density Kubernetes-as-a-Service.
 - **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** &amp; **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** — Virtualized VM worker infrastructure providers for K8s-on-K8s.
+
+## Architectural Blueprint: Kubernetes Multi-Tenancy and Hosted Control Planes (Capsule vs. vCluster vs. Kamaji and HyperShift)
+
+!!! info "Choose the Strictest Tenant Boundary You Actually Need — Shared Namespaces (`Capsule`), Virtual APIs (`vCluster`), or Hosted Control Planes (`Kamaji` / `HyperShift`)"
+    Not every multi-tenant problem justifies managing full dedicated control-plane VMs per team. Compare **[Capsule (`CNCF Sandbox`)](https://projectcapsule.dev/)** (shared-cluster namespace tenant groups with zero extra control planes), **[vCluster](https://www.vcluster.com/docs/)** (lightweight virtual API servers synced onto host namespaces for independent CRDs and fast CI previews), and **Hosted Control Planes** via **[Kamaji (`clastix/kamaji`)](https://github.com/clastix/kamaji)** ([Docs](https://kamaji.clastix.io/)) or **[HyperShift](https://hypershift-docs.netlify.app/)** (`Control-Plane-as-Pods` backed by separate worker clusters and `60–75%` lower CP compute cost).
+
+| Architectural Dimension | Capsule (`CNCF Sandbox`) | vCluster (`Virtual K8s-on-K8s`) | Kamaji &amp; HyperShift (`Hosted Control Planes`) |
+| :--- | :--- | :--- | :--- |
+| **Control-Plane Isolation** | Single shared cluster API &amp; `etcd` | Dedicated virtual API + SQLite/etcd per tenant namespace | Dedicated `kube-apiserver`, CM &amp; scheduler **Pods** in Tier-0 Mgmt cluster |
+| **Worker &amp; Kernel Isolation** | Shared host nodes (separated by NetPol + Quotas) | Shared host nodes by default (optional node selector isolation) | **Full physical/VM worker isolation** via CAPI (`Metal3`, `CAPK`, `BYOH`) |
+| **Custom CRDs &amp; K8s Version Skew** | Restricted (shared cluster-scoped CRDs &amp; one K8s version) | **Independent CRDs &amp; API versions** per virtual cluster | **Full independent CRDs, CNIs, K8s minor versions &amp; kernel tuning** |
+| **Control-Plane Overhead** | ~`0` extra pods | `1–3` lightweight pods (`~150–400 MB` RAM) | Small Pod deployment backed by shared multi-tenant datastore (`60–75%` vs. 3x VMs) |
+| **Production Sweet Spot** | Internal enterprise app squads sharing managed EKS/AKS/GKE | Self-service dev sandboxes, ephemeral PR previews, CRD testing | Sovereign/bare-metal `KaaS`, multi-tenant Platform Engineering, OpenShift HCP |
+
+```yaml
+apiVersion: kamaji.clastix.io/v1alpha1
+kind: TenantControlPlane
+metadata:
+  name: tenant-eu-sovereign-01
+  namespace: kamaji-tenants
+spec:
+  controlPlane:
+    deployment:
+      replicas: 2
+    service:
+      serviceType: LoadBalancer
+  kubernetes:
+    version: "v1.34.0"
+    kubelet:
+      cgroupfs: systemd
+  networkProfile:
+    podCidr: 10.244.0.0/16
+    serviceCidr: 10.96.0.0/12
+  addons:
+    coreDNS: {}
+    kubeProxy: {}
+    konnectivity:
+      server:
+        port: 8132
+```
+
+*What to Notice:* **Never expose cluster-wide host `etcd` or shared nodes to untrusted workloads** under soft namespace tenancy; isolate tenant datastores and `APIServer` request rates carefully on **Kamaji / HyperShift** Tier-0 management clusters so one noisy tenant's list/watch storm never degrades sibling control planes.
+
+### Multi-Tenancy and Hosted Control Plane References
+
+- **[Kamaji GitHub (`clastix/kamaji`)](https://github.com/clastix/kamaji)** &amp; **[Kamaji Docs](https://kamaji.clastix.io/)** — Production-grade Control-Plane-as-Pods operator for Cluster API &amp; KaaS.
+- **[Project Capsule Documentation](https://projectcapsule.dev/)** — CNCF Sandbox multi-tenancy policy operator using `Tenant` CRDs.
+- **[vCluster Documentation](https://www.vcluster.com/docs/)** — Virtual Kubernetes clusters running inside host namespaces.
+- **[HyperShift Documentation](https://hypershift-docs.netlify.app/)** &amp; **[Gardener Docs](https://gardener.cloud/docs/)** — Enterprise Hosted Control Plane architectures for OpenShift and multi-cloud KaaS.
+
+<center markdown="1">
+
+[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)
+
+</center>
 
 *Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Container Storage on Kubernetes (Rook-Ceph vs. Longhorn)](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [European Sovereign Cloud IaC Maturity](eu-cloud-iac-maturity.md).*
 
@@ -452,6 +507,13 @@ spec:
 #### UI Visualization
 
   - **(2024)** [==feat(ui): Add AppSet to Application Resource Tree in Argo CD==](https://github.com/argoproj/argo-cd/pull/26601) <span class='md-tag md-tag--info'>⭐ 23128</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-c23c8a66" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 2 L 20 9 L 30 13 L 40 5 L 50 5" fill="none" stroke="url(#spark-grad-c23c8a66)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators.
+## Kubernetes Operations
+
+### Operators and Multi-tenancy
+
+#### Hosted Control Planes
+
+  - **(2026)** [==clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods==](https://github.com/clastix/kamaji) <span class='md-tag md-tag--info'>⭐ 2114</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-917b0f83" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 12 L 20 10 L 30 13 L 40 5 L 50 5" fill="none" stroke="url(#spark-grad-917b0f83)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager, and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL, or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3, or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane VMs per tenant cluster and accelerates API provisioning to sub-minute readiness.
 ## Kubernetes Operators Controllers
 
 ### Introduction

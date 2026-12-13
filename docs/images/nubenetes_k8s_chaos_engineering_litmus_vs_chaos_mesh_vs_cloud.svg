@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud Native Chaos Engineering &amp; Resilience Testing</title>
+  <desc id="desc">Steady-State Hypothesis -&gt; Guarded Fault Injection -&gt; Auto-Abort Conditions -&gt; Verified SLO &amp; EU DORA Evidence</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #68 · TRACK 5 · CHAOS ENGINEERING &amp; RESILIENCE</text>
+  <text x="58" y="95" class="t-h1">Cloud Native Chaos Engineering &amp; Resilience Testing</text>
+  <text x="58" y="119" class="t-sub">Steady-State Hypothesis -&gt; Guarded Fault Injection -&gt; Auto-Abort Conditions -&gt; Verified SLO &amp; EU DORA Evidence</text>
+  <rect x="36" y="150" width="1528" height="178" rx="16" fill="#0D1526" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="182" class="t-card-h">Guarded Continuous Resilience Loop (Never Inject Faults Without Automated Abort Probes)</text>
+  <rect x="58" y="200" width="270" height="108" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">1. Steady State</text>
+  <text x="74" y="248" class="t-body">Define baseline SLO</text>
+  <text x="74" y="269" class="t-body">p99 &lt; 150ms, 5xx &lt; 0.1%</text>
+<line x1="328" y1="254" x2="360" y2="254" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="362" y="200" width="270" height="108" rx="12" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="378" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">2. Narrow Blast</text>
+  <text x="378" y="248" class="t-body">1 non-prod namespace,</text>
+  <text x="378" y="269" class="t-body">1 deployment or 1 AZ</text>
+<line x1="632" y1="254" x2="664" y2="254" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="666" y="200" width="270" height="108" rx="12" fill="#111C33" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="682" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">3. Inject Fault</text>
+  <text x="682" y="248" class="t-body">Pod kill, network lag,</text>
+  <text x="682" y="269" class="t-body">disk stress, AZ blackhole</text>
+<line x1="936" y1="254" x2="968" y2="254" stroke="#FB7185" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="970" y="200" width="270" height="108" rx="12" fill="#111C33" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="986" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">4. Watch &amp; Abort</text>
+  <text x="986" y="248" class="t-body">Prometheus/CloudWatch</text>
+  <text x="986" y="269" class="t-body">auto-halt if budget burns</text>
+<line x1="1240" y1="254" x2="1272" y2="254" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="1274" y="200" width="270" height="108" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1290" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">5. Fix &amp; Automate</text>
+  <text x="1290" y="248" class="t-body">Tune PDB, timeouts, HPA</text>
+  <text x="1290" y="269" class="t-body">re-run in CI / Game Day</text>
+  <rect x="36" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="58" y="368" width="250" height="24" rx="12" fill="#38BDF8"/>
+  <text x="183" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1. K8S GITOPS WORKFLOWS</text>
+<text x="58" y="418" class="t-card-h">LitmusChaos (CNCF Incubating)</text>
+<text x="58" y="441" class="t-muted">CRD-Driven ChaosHub, Game Days &amp; Resilience Scorecards</text>
+  <rect x="58" y="462" width="444" height="146" rx="12" fill="#13223D" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Architecture &amp;amp; CRDs</text>
+  <text x="74" y="510" class="t-body">ChaosCenter control plane schedules ChaosWorkflows</text>
+  <text x="74" y="531" class="t-body">ChaosEngine + ChaosExperiment target labelled Pods</text>
+  <text x="74" y="552" class="t-body">Pre-built Probes (HTTP, Command, PromQL, K8s status)</text>
+  <text x="74" y="573" class="t-body">validate steady state before, during &amp; after injection</text>
+  <rect x="58" y="624" width="444" height="202" rx="12" fill="#0D1729" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="74" y="650" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">Best Fit &amp;amp; Operational Strengths</text>
+  <text x="74" y="672" class="t-body">CI/CD &amp; GitOps Gates: Integrates directly into Argo</text>
+  <text x="74" y="693" class="t-body">CD SyncWaves or GitHub Actions post-deploy checks.</text>
+  <text x="74" y="714" class="t-body">Team UX: Polished multi-tenant web ChaosCenter</text>
+  <text x="74" y="735" class="t-body">and resilience percentage scorecards per service.</text>
+  <text x="74" y="756" class="t-body">Best For: Platform teams running repeatable</text>
+  <text x="74" y="777" class="t-body">application-level Chaos Game Days via GitOps.</text>
+  <rect x="556" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="578" y="368" width="250" height="24" rx="12" fill="#A78BFA"/>
+  <text x="703" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2. DEEP KERNEL / EBPF FAULTS</text>
+<text x="578" y="418" class="t-card-h">Chaos Mesh (CNCF Incubating)</text>
+<text x="578" y="441" class="t-muted">Fine-Grained Kernel, Network, I/O, DNS &amp; Clock Faults</text>
+  <rect x="578" y="462" width="444" height="146" rx="12" fill="#1C1838" stroke="#8B5CF6" stroke-width="1.4"/>
+  <text x="594" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Architecture &amp;amp; CRDs</text>
+  <text x="594" y="510" class="t-body">Chaos Daemon DaemonSet runs privileged host hooks</text>
+  <text x="594" y="531" class="t-body">Supports PodChaos, NetworkChaos (jitter/partition),</text>
+  <text x="594" y="552" class="t-body">IOChaos (FUSE disk latency), TimeChaos (clock skew),</text>
+  <text x="594" y="573" class="t-body">DNSChaos &amp; JVM/KernelChaos via ChaosDashboard</text>
+  <rect x="578" y="624" width="444" height="202" rx="12" fill="#0D1729" stroke="#4C1D95" stroke-width="1.4"/>
+  <text x="594" y="650" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Best Fit &amp;amp; Operational Strengths</text>
+  <text x="594" y="672" class="t-body">Stateful Systems Testing: Ideal for distributed DBs</text>
+  <text x="594" y="693" class="t-body">(CloudNativePG, Kafka, etcd) sensitive to clock drift,</text>
+  <text x="594" y="714" class="t-body">disk fsync stalls, or asymmetric packet loss.</text>
+  <text x="594" y="735" class="t-body">Schedule &amp; Workflows: Serial + parallel DAGs.</text>
+  <text x="594" y="756" class="t-body">Security Note: Lock down ChaosDaemon RBAC/namespaces</text>
+  <text x="594" y="777" class="t-body">strictly so only authorized SREs inject kernel faults.</text>
+  <rect x="1076" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1098" y="368" width="268" height="24" rx="12" fill="#FBBF24"/>
+  <text x="1232" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3. INFRASTRUCTURE &amp;amp; AZ FAULTS</text>
+<text x="1098" y="418" class="t-card-h">AWS FIS &amp; Azure Chaos Studio</text>
+<text x="1098" y="441" class="t-muted">Managed Control-Plane &amp; Multi-AZ Outage Simulation</text>
+  <rect x="1098" y="462" width="444" height="146" rx="12" fill="#261E0B" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1114" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">Cloud Layer Beyond Kubernetes Pods</text>
+  <text x="1114" y="510" class="t-body">Simulates full Availability Zone blackholes &amp; routing</text>
+  <text x="1114" y="531" class="t-body">Triggers managed RDS / Aurora / Azure SQL failovers</text>
+  <text x="1114" y="552" class="t-body">Detaches EBS / Managed Disks or throttles cloud APIs</text>
+  <text x="1114" y="573" class="t-body">Native IAM permission scopes + CloudWatch/AzMon Stop</text>
+  <rect x="1098" y="624" width="444" height="202" rx="12" fill="#0D1729" stroke="#92400E" stroke-width="1.4"/>
+  <text x="1114" y="650" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">Best Fit &amp;amp; Hybrid Pairing</text>
+  <text x="1114" y="672" class="t-body">Why Pair Both: K8s chaos tools test Pod/Network</text>
+  <text x="1114" y="693" class="t-body">resilience; Cloud FIS / Chaos Studio proves your EKS</text>
+  <text x="1114" y="714" class="t-body">or AKS control plane + managed DBs survive real AZ</text>
+  <text x="1114" y="735" class="t-body">isolation and multi-region failover.</text>
+  <text x="1114" y="756" class="t-body">Compliance: Produces immutable audit trails useful</text>
+  <text x="1114" y="777" class="t-body">for EU DORA operational resilience evidence.</text>
+  <rect x="36" y="868" width="1528" height="178" rx="16" fill="#0B1324" stroke="#FB7185" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="900" class="t-card-h">Enterprise Resilience Proof: Connecting Chaos Faults to PDBs, Retries &amp; EU DORA Audits</text>
+  <rect x="58" y="918" width="346" height="110" rx="12" fill="#26121A" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="74" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FECDD3;">1. Mandatory Stop Conditions</text>
+  <text x="74" y="966" class="t-body">Bind every experiment to PromQL or</text>
+  <text x="74" y="987" class="t-body">CloudWatch/Azure Monitor alert that</text>
+  <text x="74" y="1008" class="t-body">rolls back fault within &lt;30s on breach</text>
+  <rect x="430" y="918" width="346" height="110" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="446" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">2. Validate PDBs &amp;amp; Timeouts</text>
+  <text x="446" y="966" class="t-body">Verify PodDisruptionBudgets allow node</text>
+  <text x="446" y="987" class="t-body">drains without causing Istio/Gateway</text>
+  <text x="446" y="1008" class="t-body">503 outages or retry storm cascades</text>
+  <rect x="802" y="918" width="346" height="110" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="818" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">3. Progress Across Envs</text>
+  <text x="818" y="966" class="t-body">Automated Staging CI -&gt; Canary Nightly</text>
+  <text x="818" y="987" class="t-body">-&gt; Quarterly Production Game Days</text>
+  <text x="818" y="1008" class="t-body">with SRE + App Owner observation</text>
+  <rect x="1174" y="918" width="368" height="110" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1190" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">4. Pair With Velero &amp;amp; VolSync</text>
+  <text x="1190" y="966" class="t-body">Inject chaos alongside DR restore drills</text>
+  <text x="1190" y="987" class="t-body">to prove actual RTO/RPO targets under</text>
+  <text x="1190" y="1008" class="t-body">load rather than trusting paper plans</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: litmuschaos.io · chaos-mesh.org/docs · docs.aws.amazon.com/fis · learn.microsoft.com/azure/chaos-studio</text>
+</svg>

@@ -7,6 +7,15 @@
 5. [Videos](#videos)
 
 ## Introduction
+
+<center markdown="1">
+
+[![Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. AWS FIS and Azure Chaos Studio by Nubenetes](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Chaos Engineering Hub](/chaos-engineering/#architectural-blueprint-cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud)):** Prove steady-state SLOs and **EU DORA** operational resilience safely by pairing GitOps-driven **[LitmusChaos (`CNCF Incubating`)](https://litmuschaos.io/)**, kernel/network fault injection with **[Chaos Mesh (`CNCF Incubating`)](https://chaos-mesh.org/docs/)**, and AZ/cloud failover drills via **[AWS Fault Injection Service](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** and **[Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)** behind mandatory automated abort probes.
+
   - [Awesome Chaos Engineering](https://github.com/dastergon/awesome-chaos-engineering) 🌟 - A curated list of Chaos Engineering resources, covering principles, culture, books, tools, papers, and community events.
 
 - [thenewstack.io: Chaos Engineering Is Not Just for Ops](https://thenewstack.io/chaos-engineering-is-not-just-for-ops)

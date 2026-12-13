@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Kubernetes Policy-as-Code &amp; Admission Control</title>
+  <desc id="desc">API Admission Pipeline · Native Kubernetes CEL (ValidatingAdmissionPolicy) vs. Kyverno vs. OPA Gatekeeper</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #66 · TRACK 4 · POLICY-AS-CODE &amp; ADMISSION</text>
+  <text x="58" y="95" class="t-h1">Kubernetes Policy-as-Code &amp; Admission Control</text>
+  <text x="58" y="119" class="t-sub">API Admission Pipeline · Native Kubernetes CEL (ValidatingAdmissionPolicy) vs. Kyverno vs. OPA Gatekeeper</text>
+  <rect x="36" y="150" width="1528" height="178" rx="16" fill="#0D1526" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="182" class="t-card-h">Kubernetes API Server Admission Request Lifecycle (And CI Shift-Left Parity)</text>
+  <rect x="58" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#64748B" stroke-width="1.4"/>
+  <text x="74" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">1. API Request</text>
+  <text x="74" y="248" class="t-body">kubectl / Argo CD</text>
+  <text x="74" y="269" class="t-body">YAML -&gt; API Server</text>
+<line x1="276" y1="254" x2="306" y2="254" stroke="#64748B" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="308" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="324" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">2. AuthN &amp; RBAC</text>
+  <text x="324" y="248" class="t-body">OIDC / Cert + RBAC</text>
+  <text x="324" y="269" class="t-body">Can actor write CRD?</text>
+<line x1="526" y1="254" x2="556" y2="254" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="558" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="574" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">3. Mutating Phase</text>
+  <text x="574" y="248" class="t-body">MutatingAdmission</text>
+  <text x="574" y="269" class="t-body">Inject labels/defaults</text>
+<line x1="776" y1="254" x2="806" y2="254" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="808" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="824" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">4. Validating Phase</text>
+  <text x="824" y="248" class="t-body">Native CEL + Webhooks</text>
+  <text x="824" y="269" class="t-body">Kyverno / Gatekeeper</text>
+<line x1="1026" y1="254" x2="1056" y2="254" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="1058" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1074" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">5. Persist in etcd</text>
+  <text x="1074" y="248" class="t-body">Only policy-compliant</text>
+  <text x="1074" y="269" class="t-body">manifests stored</text>
+<line x1="1276" y1="254" x2="1306" y2="254" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="1308" y="200" width="218" height="108" rx="12" fill="#111C33" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="1324" y="226" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">6. Audit + CI Gate</text>
+  <text x="1324" y="248" class="t-body">Periodic PolicyReport</text>
+  <text x="1324" y="269" class="t-body">CI PR dry-run checks</text>
+  <rect x="36" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="58" y="368" width="250" height="24" rx="12" fill="#38BDF8"/>
+  <text x="183" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1. BUILT-IN / ZERO WEBHOOK</text>
+<text x="58" y="418" class="t-card-h">Native Kubernetes CEL</text>
+<text x="58" y="441" class="t-muted">ValidatingAdmissionPolicy (GA) &amp; MutatingAdmissionPolicy</text>
+  <rect x="58" y="462" width="444" height="134" rx="12" fill="#13223D" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">In-Process Execution Architecture</text>
+  <text x="74" y="510" class="t-body">Compiled Common Expression Language in kube-apiserver</text>
+  <text x="74" y="531" class="t-body">Zero external webhook pods, TLS certs, or network hops</text>
+  <text x="74" y="552" class="t-body">Paired with Pod Security Standards (Restricted)</text>
+  <rect x="58" y="612" width="444" height="214" rx="12" fill="#0D1729" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="74" y="638" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">Strengths, Limits &amp;amp; Sweet Spot</text>
+  <text x="74" y="660" class="t-body">Latency: Sub-millisecond (&lt;1ms), never blocks API upgrades</text>
+  <text x="74" y="681" class="t-body">Policy Scope: Schema validation &amp; deterministic checks</text>
+  <text x="74" y="702" class="t-body">Limitations: No OCI Cosign signature lookup, no cross-</text>
+  <text x="74" y="723" class="t-body">resource generation (e.g. auto-create NetworkPolicy)</text>
+  <text x="74" y="744" class="t-body">Best For: Core baseline invariants (ban hostPath,</text>
+  <text x="74" y="765" class="t-body">enforce readOnlyRootFilesystem, label checks).</text>
+  <rect x="556" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="578" y="368" width="260" height="24" rx="12" fill="#34D399"/>
+  <text x="708" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2. KUBERNETES-NATIVE YAML</text>
+<text x="578" y="418" class="t-card-h">Kyverno (CNCF Incubating)</text>
+<text x="578" y="441" class="t-muted">Declarative YAML Policies + Supply-Chain Verification</text>
+  <rect x="578" y="462" width="444" height="134" rx="12" fill="#0D2622" stroke="#10B981" stroke-width="1.4"/>
+  <text x="594" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Validate + Mutate + Generate + VerifyImages</text>
+  <text x="594" y="510" class="t-body">Pure Kubernetes ClusterPolicy / Policy YAML (no Rego)</text>
+  <text x="594" y="531" class="t-body">Mutates Pod defaults &amp; generates namespace NetworkPolicies</text>
+  <text x="594" y="552" class="t-body">Native Cosign signature + SBOM/SLSA attestation verification</text>
+  <rect x="578" y="612" width="444" height="214" rx="12" fill="#0D1729" stroke="#065F46" stroke-width="1.4"/>
+  <text x="594" y="638" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Strengths, Limits &amp;amp; Sweet Spot</text>
+  <text x="594" y="660" class="t-body">DX: Easiest adoption for Kubernetes &amp; GitOps engineers</text>
+  <text x="594" y="681" class="t-body">Reporting: Native Open Policy WG PolicyReport CRDs</text>
+  <text x="594" y="702" class="t-body">HA Mode: Scale AdmissionController &gt;= 3 replicas across AZs</text>
+  <text x="594" y="723" class="t-body">Best For: Kubernetes platform &amp; DevSecOps teams needing</text>
+  <text x="594" y="744" class="t-body">YAML-native validation, namespace bootstrapping, and</text>
+  <text x="594" y="765" class="t-body">OCI image signature/SBOM enforcement in one engine.</text>
+  <rect x="1076" y="348" width="488" height="500" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1098" y="368" width="260" height="24" rx="12" fill="#A78BFA"/>
+  <text x="1228" y="384" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3. ENTERPRISE REGO STANDARD</text>
+<text x="1098" y="418" class="t-card-h">OPA Gatekeeper (CNCF Graduated)</text>
+<text x="1098" y="441" class="t-muted">Rego Policy Language Shared Across K8s, IaC &amp; Apps</text>
+  <rect x="1098" y="462" width="444" height="134" rx="12" fill="#1C1838" stroke="#8B5CF6" stroke-width="1.4"/>
+  <text x="1114" y="488" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">ConstraintTemplate (Rego) + Constraint CRDs</text>
+  <text x="1114" y="510" class="t-body">Separates reusable Rego logic from parameterized CRDs</text>
+  <text x="1114" y="531" class="t-body">External Data Provider &amp; K8s sync-set cross-resource checks</text>
+  <text x="1114" y="552" class="t-body">Same Rego rules run in CI over Terraform Plan (conftest)</text>
+  <rect x="1098" y="612" width="444" height="214" rx="12" fill="#0D1729" stroke="#4C1D95" stroke-width="1.4"/>
+  <text x="1114" y="638" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Strengths, Limits &amp;amp; Sweet Spot</text>
+  <text x="1114" y="660" class="t-body">Expressiveness: Arbitrary graph/set math in Rego</text>
+  <text x="1114" y="681" class="t-body">Cross-Stack: Shares one language across K8s, Envoy &amp; HCL</text>
+  <text x="1114" y="702" class="t-body">Learning Curve: Requires Rego expertise &amp; unit testing</text>
+  <text x="1114" y="723" class="t-body">Best For: Enterprises with existing Open Policy Agent</text>
+  <text x="1114" y="744" class="t-body">security teams enforcing unified Rego governance across</text>
+  <text x="1114" y="765" class="t-body">CI Terraform plans, APIs, and Kubernetes clusters.</text>
+  <rect x="36" y="868" width="1528" height="178" rx="16" fill="#0B1324" stroke="#FB7185" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="900" class="t-card-h">Production Admission Rollout Guardrails: Prevent Control-Plane Deadlocks</text>
+  <rect x="58" y="918" width="346" height="110" rx="12" fill="#26121A" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="74" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FECDD3;">1. Exempt Critical Namespaces</text>
+  <text x="74" y="966" class="t-body">Always exclude kube-system, CNI,</text>
+  <text x="74" y="987" class="t-body">&amp; policy controller namespaces via</text>
+  <text x="74" y="1008" class="t-body">namespaceSelector match rules</text>
+  <rect x="430" y="918" width="346" height="110" rx="12" fill="#1E180A" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="446" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">2. Progressive Warn -&gt; Enforce</text>
+  <text x="446" y="966" class="t-body">Ship new rules in Audit / Warn mode</text>
+  <text x="446" y="987" class="t-body">Clear PolicyReport drift for 1-2 weeks</text>
+  <text x="446" y="1008" class="t-body">before flipping validationAction: Deny</text>
+  <rect x="802" y="918" width="346" height="110" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="818" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">3. Webhook Failure &amp; Timeouts</text>
+  <text x="818" y="966" class="t-body">Set tight webhook timeoutSeconds (3-5s)</text>
+  <text x="818" y="987" class="t-body">Run &gt;= 2-3 HA webhook replicas + PDB</text>
+  <text x="818" y="1008" class="t-body">Never block Node Lease heartbeats</text>
+  <rect x="1174" y="918" width="368" height="110" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1190" y="944" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">4. Shift-Left Before Argo CD</text>
+  <text x="1190" y="966" class="t-body">Run kyverno test / conftest / CEL checks</text>
+  <text x="1190" y="987" class="t-body">inside Pull Request CI so bad YAML fails</text>
+  <text x="1190" y="1008" class="t-body">in PR review rather than Argo SyncError</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy · kyverno.io · gatekeeper</text>
+</svg>

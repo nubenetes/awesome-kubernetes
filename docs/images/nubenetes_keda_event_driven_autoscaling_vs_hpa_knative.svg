@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Event-Driven &amp; Scale-to-Zero Autoscaling on Kubernetes</title>
+  <desc id="desc">Native HPA v2 (CPU/Memory) vs. KEDA (65+ Event Scalers + 0-&gt;N) vs. Knative Serving (HTTP Request Concurrency 0-&gt;N)</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #63 · TRACK 1 · EVENT-DRIVEN AUTOSCALING</text>
+  <text x="58" y="95" class="t-h1">Event-Driven &amp; Scale-to-Zero Autoscaling on Kubernetes</text>
+  <text x="58" y="119" class="t-sub">Native HPA v2 (CPU/Memory) vs. KEDA (65+ Event Scalers + 0-&gt;N) vs. Knative Serving (HTTP Request Concurrency 0-&gt;N)</text>
+  <rect x="36" y="152" width="480" height="680" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="58" y="172" width="210" height="24" rx="12" fill="#38BDF8"/>
+  <text x="163" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1. CORE METRIC SCALING</text>
+<text x="58" y="222" class="t-card-h">Kubernetes HPA v2 + Metrics Server</text>
+<text x="58" y="245" class="t-muted">Built-In Replica Scaling (Min 1 -> N Replicas)</text>
+  <rect x="58" y="266" width="436" height="130" rx="12" fill="#13223D" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Control Loop (Every 15s Sync)</text>
+  <text x="74" y="314" class="t-body">Metrics Server scrapes kubelet cAdvisor CPU/Mem</text>
+  <text x="74" y="335" class="t-body">desired = ceil(current * (metric / target))</text>
+  <text x="74" y="356" class="t-body">Updates Deployment / StatefulSet spec.replicas</text>
+<line x1="276" y1="396" x2="276" y2="426" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <rect x="58" y="430" width="436" height="130" rx="12" fill="#0B162B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="456" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">Capabilities &amp; Constraints</text>
+  <text x="74" y="478" class="t-body">Always Warm: Minimum replicas &gt;= 1 (cannot scale to 0)</text>
+  <text x="74" y="499" class="t-body">Custom/External metrics require extra Adapter setup</text>
+  <text x="74" y="520" class="t-body">StabilizationWindow prevents replica flapping</text>
+  <rect x="58" y="580" width="436" height="228" rx="12" fill="#0D1729" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="74" y="606" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Best Fit &amp; Production Rule</text>
+  <text x="74" y="628" class="t-body">Best For: Low-latency stateless REST/gRPC APIs</text>
+  <text x="74" y="649" class="t-body">requiring continuous warm Pods and zero cold starts.</text>
+  <text x="74" y="670" class="t-body">Pair With: Karpenter / Cluster Autoscaler for Nodes.</text>
+  <text x="74" y="691" class="t-body">Warning: NEVER pair HPA + VPA in Auto mode on the</text>
+  <text x="74" y="712" class="t-body">exact same CPU/Memory metric (oscillation conflict).</text>
+  <text x="74" y="733" class="t-body">Use VPA in Off / Recommendation mode alongside HPA.</text>
+  <rect x="550" y="152" width="500" height="680" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="572" y="172" width="260" height="24" rx="12" fill="#34D399"/>
+  <text x="702" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2. CNCF EVENT-DRIVEN (0 -&gt; N)</text>
+<text x="572" y="222" class="t-card-h">KEDA (CNCF Graduated)</text>
+<text x="572" y="245" class="t-muted">65+ Event Scalers Extending Kubernetes HPA Safely</text>
+  <rect x="572" y="266" width="456" height="146" rx="12" fill="#0D2622" stroke="#10B981" stroke-width="1.4"/>
+  <text x="588" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Event Sources -&gt; KEDA Operator (0 &lt;-&gt; 1)</text>
+  <text x="588" y="314" class="t-body">Kafka Topic Lag · AWS SQS · Azure Service Bus · RabbitMQ</text>
+  <text x="588" y="335" class="t-body">Prometheus PromQL · PostgreSQL · Cron Schedules</text>
+  <text x="588" y="356" class="t-body">Operator scales 0 -&gt; 1 on event arrival, then sleeps</text>
+  <text x="588" y="377" class="t-body">back to 0 after cooldownPeriod with idle queue</text>
+<line x1="800" y1="412" x2="800" y2="442" stroke="#34D399" stroke-width="2" marker-end="url(#arrEmerald)"/>
+  <rect x="572" y="446" width="456" height="130" rx="12" fill="#0B1E1B" stroke="#059669" stroke-width="1.4"/>
+  <text x="588" y="472" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#6EE7B7;">KEDA Metrics Adapter -&gt; HPA v2 (1 &lt;-&gt; N)</text>
+  <text x="588" y="494" class="t-body">Exposes external.metrics.k8s.io directly to HPA</text>
+  <text x="588" y="515" class="t-body">HPA drives smooth 1 -&gt; N replica math &amp; stabilization</text>
+  <text x="588" y="536" class="t-body">ScaledJob isolates heavy 1-Pod-per-message batch jobs</text>
+  <rect x="572" y="594" width="456" height="214" rx="12" fill="#0D1729" stroke="#065F46" stroke-width="1.4"/>
+  <text x="588" y="620" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Best Fit &amp; Production Guardrails</text>
+  <text x="588" y="642" class="t-body">Best For: Async queue workers, Kafka consumers,</text>
+  <text x="588" y="663" class="t-body">batch ML/ETL jobs, and spiky cron/event pipelines.</text>
+  <text x="588" y="684" class="t-body">Security: TriggerAuthentication binds Workload Identity</text>
+  <text x="588" y="705" class="t-body">instead of embedding broker keys in ScaledObject.</text>
+  <text x="588" y="726" class="t-body">Caution: Cap maxReplicaCount to protect downstreams</text>
+  <text x="588" y="747" class="t-body">(RDS / third-party APIs) from consumer stampedes.</text>
+  <rect x="1084" y="152" width="480" height="680" rx="16" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1106" y="172" width="260" height="24" rx="12" fill="#FBBF24"/>
+  <text x="1236" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3. SERVERLESS HTTP (0 -&gt; N)</text>
+<text x="1106" y="222" class="t-card-h">Knative Serving (CNCF Incubating)</text>
+<text x="1106" y="245" class="t-muted">Request-Driven Serverless HTTP / gRPC Scale-to-Zero</text>
+  <rect x="1106" y="266" width="436" height="146" rx="12" fill="#261E0B" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1122" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">Ingress + Activator Cold-Start Buffer</text>
+  <text x="1122" y="314" class="t-body">Gateway API / Kourier receives synchronous HTTP request</text>
+  <text x="1122" y="335" class="t-body">When 0 Pods exist: Activator holds request in memory</text>
+  <text x="1122" y="356" class="t-body">Triggers immediate 0 -&gt; 1 cold boot &amp; proxies call</text>
+  <text x="1122" y="377" class="t-body">Immutable Revisions allow 5% -&gt; 95% Canary splits</text>
+<line x1="1324" y1="412" x2="1324" y2="442" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <rect x="1106" y="446" width="436" height="130" rx="12" fill="#1E180A" stroke="#D97706" stroke-width="1.4"/>
+  <text x="1122" y="472" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FCD34D;">KPA (Knative Pod Autoscaler) + Queue-Proxy</text>
+  <text x="1122" y="494" class="t-body">Sidecar measures exact per-second in-flight requests</text>
+  <text x="1122" y="515" class="t-body">Scales on containerConcurrency &amp; RPS (sub-15s panic)</text>
+  <text x="1122" y="536" class="t-body">Rapid burst protection without waiting on CPU lag</text>
+  <rect x="1106" y="594" width="436" height="214" rx="12" fill="#0D1729" stroke="#92400E" stroke-width="1.4"/>
+  <text x="1122" y="620" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">Best Fit &amp; Production Guardrails</text>
+  <text x="1122" y="642" class="t-body">Best For: Internal developer functions, webhook APIs,</text>
+  <text x="1122" y="663" class="t-body">inference endpoints with bursty synchronous HTTP load.</text>
+  <text x="1122" y="684" class="t-body">Cold-Start Tip: Heavy JVM/LLM containers should set</text>
+  <text x="1122" y="705" class="t-body">min-scale: '1' during business hours to mask pull/init.</text>
+  <text x="1122" y="726" class="t-body">Note: KEDA HTTP Add-on covers lighter HTTP 0-&gt;1 without</text>
+  <text x="1122" y="747" class="t-body">adopting Knative Service CRDs when already using KEDA.</text>
+  <rect x="36" y="852" width="1528" height="194" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="884" class="t-card-h">Full-Stack Autoscaling Chain: Pod Replicas + Right-Sizing + Just-in-Time Nodes</text>
+  <rect x="58" y="902" width="345" height="126" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">1. Workload Replicas</text>
+  <text x="74" y="950" class="t-body">HPA (CPU/Mem) or KEDA (Queues)</text>
+  <text x="74" y="971" class="t-body">or Knative (HTTP Concurrency)</text>
+  <text x="74" y="992" class="t-body">Scales Pod count dynamically</text>
+<line x1="403" y1="965" x2="439" y2="965" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <rect x="443" y="902" width="345" height="126" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="459" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">2. Resource Requests (VPA Off)</text>
+  <text x="459" y="950" class="t-body">VPA Recommender profiles usage</text>
+  <text x="459" y="971" class="t-body">Right-sizes CPU/Mem requests</text>
+  <text x="459" y="992" class="t-body">Zero HPA conflict in Off mode</text>
+<line x1="788" y1="965" x2="824" y2="965" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+  <rect x="828" y="902" width="345" height="126" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="844" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">3. Node Provisioning</text>
+  <text x="844" y="950" class="t-body">Pending Pods trigger Karpenter</text>
+  <text x="844" y="971" class="t-body">NodePool or Cluster Autoscaler</text>
+  <text x="844" y="992" class="t-body">Pre-warmed Spot/On-Demand VMs</text>
+<line x1="1173" y1="965" x2="1209" y2="965" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrAmber)"/>
+  <rect x="1213" y="902" width="329" height="126" rx="12" fill="#1E180A" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="1229" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">4. Cost &amp; Guardrails</text>
+  <text x="1229" y="950" class="t-body">KEDA cools back to 0 overnight</text>
+  <text x="1229" y="971" class="t-body">Karpenter consolidates idle Nodes</text>
+  <text x="1229" y="992" class="t-body">PDB + MaxReplicas protect DBs</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: keda.sh · knative.dev · kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale</text>
+</svg>

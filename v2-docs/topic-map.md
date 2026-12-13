@@ -180,14 +180,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/ocp4/" title="OCP 4 — 194 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">194</span></a>
 <a class="topic-heatcell th-5" href="/docker/" title="Docker — 180 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">180</span></a>
-<a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" title="Kubernetes Operators & Controllers — 138 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">138</span></a>
+<a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" title="Kubernetes Operators & Controllers — 139 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">139</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" title="Kubernetes Storage — 85 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">85</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-based-devel/" title="Kubernetes Local Dev — 81 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">81</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-troubleshooting/" title="Kubernetes Troubleshooting — 79 resources"><span class="topic-heatcell__name">Kubernetes Troubleshooting</span><span class="topic-heatcell__n">79</span></a>
 <a class="topic-heatcell th-4" href="/container-managers/" title="Container Managers — 78 resources"><span class="topic-heatcell__name">Container Managers</span><span class="topic-heatcell__n">78</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-monitoring/" title="Kubernetes Monitoring — 78 resources"><span class="topic-heatcell__name">Kubernetes Monitoring</span><span class="topic-heatcell__n">78</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-on-premise/" title="Kubernetes On Premise — 76 resources"><span class="topic-heatcell__name">Kubernetes On Premise</span><span class="topic-heatcell__n">76</span></a>
 <a class="topic-heatcell th-4" href="/openshift/" title="OpenShift — 75 resources"><span class="topic-heatcell__name">OpenShift</span><span class="topic-heatcell__n">75</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-on-premise/" title="Kubernetes On Premise — 75 resources"><span class="topic-heatcell__name">Kubernetes On Premise</span><span class="topic-heatcell__n">75</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-releases/" title="Kubernetes Releases — 71 resources"><span class="topic-heatcell__name">Kubernetes Releases</span><span class="topic-heatcell__n">71</span></a>
 <a class="topic-heatcell th-4" href="/rancher/" title="Rancher — 67 resources"><span class="topic-heatcell__name">Rancher</span><span class="topic-heatcell__n">67</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-autoscaling/" title="Kubernetes Autoscaling — 67 resources"><span class="topic-heatcell__name">Kubernetes Autoscaling</span><span class="topic-heatcell__n">67</span></a>
@@ -465,8 +465,8 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Big Data](./kubernetes-bigdata.md)** <span class="topic-count">11</span>
 - **[Kubernetes Client Libraries](./kubernetes-client-libraries.md)** <span class="topic-count">36</span>
 - **[Kubernetes Monitoring](./kubernetes-monitoring.md)** <span class="topic-count">78</span>
-- **[Kubernetes On Premise](./kubernetes-on-premise.md)** <span class="topic-count">75</span>
-- **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">138</span>
+- **[Kubernetes On Premise](./kubernetes-on-premise.md)** <span class="topic-count">76</span>
+- **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">139</span>
 - **[Kubernetes Releases](./kubernetes-releases.md)** <span class="topic-count">71</span>
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">85</span>
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">79</span>

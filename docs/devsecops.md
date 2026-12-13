@@ -76,6 +76,14 @@
 
 ## Introduction
 
+<center markdown="1">
+
+[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Software Supply Chain Hub](/devsecops/#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno)):** End-to-end verifiable software delivery combining **[SLSA Level 3](https://slsa.dev/)** OIDC hermetic provenance, **[Syft (`anchore/syft`)](https://github.com/anchore/syft)** SPDX/CycloneDX SBOMs, **[Trivy](https://trivy.dev/docs/latest/)** CVE/VEX gates, **[Sigstore Cosign](https://docs.sigstore.dev/)** keyless Fulcio + Rekor signing, and **[Kyverno](https://kyverno.io/docs/)** runtime `@sha256` digest verification.
+
 - [devopszone.info: DevSecOps Explained](https://www.devopszone.info/post/devsecops-explained)
 - [linkedin: Dear Google, my data has left your building!](https://www.linkedin.com/pulse/dear-google-my-data-has-left-your-building-zakir-khan)
 - [snyk.io: The State of Open Source Security 2020](https://snyk.io/articles/open-source-security)

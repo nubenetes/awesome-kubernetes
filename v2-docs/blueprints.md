@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 61 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 68 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "61 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **61 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "68 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **68 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -24,11 +24,11 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (12)</option>
-<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (8)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (15)</option>
+<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (10)</option>
-<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (13)</option>
-<option value="5">5. Observability and AIOps (6)</option>
+<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
+<option value="5">5. Observability and AIOps (7)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (10)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
 </select>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">61</strong> of <strong>61</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">68</strong> of <strong>68</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -153,6 +153,20 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 </div>
 </div>
 </article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Event-Driven and Scale-to-Zero Autoscaling: KEDA vs. HPA vs. VPA vs. Knative KEDA (CNCF Graduated) · HPA v2 · VPA (Off Mode) · Knative Serving · Scale-to-Zero · ScaledJob Native HPA keeps stateless APIs warm (&gt;= 1 Pod), while KEDA (CNCF Graduated) triggers 0 → N scaling from 65+ queue/stream/PromQL/cron sources (ScaledObject &amp; batch ScaledJob), and Knative Serving (CNCF Incubating) scales synchronous HTTP/gRPC workloads 0 →... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Event-Driven and Scale-to-Zero Autoscaling: KEDA vs. HPA vs. VPA vs. Knative"><img class="nb-bp-card__img" src="/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg" alt="Event-Driven and Scale-to-Zero Autoscaling: KEDA vs. HPA vs. VPA vs. Knative" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">KEDA (CNCF Graduated) · HPA v2 · VPA (Off Mode) · Knative Serving · Scale-to-Zero · ScaledJob</span>
+</div>
+<h3 class="nb-bp-card__title">Event-Driven and Scale-to-Zero Autoscaling: KEDA vs. HPA vs. VPA vs. Knative</h3>
+<p class="nb-bp-card__summary">Native HPA keeps stateless APIs warm (&gt;= 1 Pod), while KEDA (CNCF Graduated) triggers 0 → N scaling from 65+ queue/stream/PromQL/cron sources (ScaledObject &amp; batch ScaledJob), and Knative Serving (CNCF Incubating) scales synchronous HTTP/gRPC workloads 0 →...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-autoscaling/#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
 <article class="nb-bp-card" data-track="1" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-search="Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes FinOps · 1–2 VMs + Docker/Podman · Serverless Containers · AKS / EKS / GKE / OpenShift Running Nginx + App + AI Engine + Kafka + DB on 1–2 VMs via Docker Compose / Podman and Bitbucket Pipelines minimizes early cost (~€40–€250/mo), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax... Foundations, Kubernetes and Multi-Cloud Security Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy">
 <a class="nb-bp-card__visual" href="/images/nubenetes_vm_docker_to_kubernetes_migration.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes"><img class="nb-bp-card__img" src="/images/nubenetes_vm_docker_to_kubernetes_migration.svg" alt="Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
@@ -196,6 +210,20 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 </div>
 </div>
 </article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Zero-Trust Workload Identity and PKI: cert-manager, trust-manager and SPIFFE SPIRE cert-manager · trust-manager · SPIFFE / SPIRE · X.509-SVID &amp; JWT-SVID · OIDC Workload Identity Pair cert-manager (CNCF Graduated) + trust-manager (automated Gateway TLS, webhook cainjector, and namespace CA distribution) with SPIFFE / SPIRE (CNCF Graduated) (SPIRE Docs) attested spiffe:// SVIDs and cloud OIDC Workload Identity so no workload ever... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Zero-Trust Workload Identity and PKI: cert-manager, trust-manager and SPIFFE SPIRE"><img class="nb-bp-card__img" src="/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg" alt="Zero-Trust Workload Identity and PKI: cert-manager, trust-manager and SPIFFE SPIRE" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">cert-manager · trust-manager · SPIFFE / SPIRE · X.509-SVID &amp; JWT-SVID · OIDC Workload Identity</span>
+</div>
+<h3 class="nb-bp-card__title">Zero-Trust Workload Identity and PKI: cert-manager, trust-manager and SPIFFE SPIRE</h3>
+<p class="nb-bp-card__summary">Pair cert-manager (CNCF Graduated) + trust-manager (automated Gateway TLS, webhook cainjector, and namespace CA distribution) with SPIFFE / SPIRE (CNCF Graduated) (SPIRE Docs) attested spiffe:// SVIDs and cloud OIDC Workload Identity so no workload ever...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-security/#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
 <article class="nb-bp-card" data-track="1" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP Multi-Cloud 3-Tier Security · AWS (SG-to-SG) · Azure (NSG/ASG + Private Link) · GCP (SA Firewalls + PSC + VPC-SC) Across every public cloud, 3-tier defense-in-depth isolates your public entrypoint, keeps application compute off the internet, and seals the database behind private backbone endpoints — yet how each cloud implements tier trust boundaries differs... Foundations, Kubernetes and Multi-Cloud Security Azure AWS GCP Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
 <a class="nb-bp-card__visual" href="/images/nubenetes_aws_3tier_security_checklist.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP"><img class="nb-bp-card__img" src="/images/nubenetes_aws_3tier_security_checklist.svg" alt="Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
@@ -222,6 +250,20 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 <a class="nb-bp-card__action" href="/openshift/#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_openshift_420_data_plane_evolution.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (3) ↗</a>
 <a class="nb-bp-card__action" href="https://github.com/nubenetes/cloudnative-ingress-mesh-lab" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="AWS|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs Cilium eBPF (CNCF Graduated) · Calico BGP/eBPF · OVN-Kubernetes · Cloud VPC CNIs · IPAM &amp; MTU Compare Cilium (CNCF Graduated) (kernel eBPF O(1) kube-proxy replacement, L7/DNS policies, Hubble &amp; Tetragon), Project Calico (unencapsulated BGP + iptables/eBPF + Windows), OVN-Kubernetes (OpenShift UDN, BGP EVPN &amp; hardware DPU offload), and native Cloud... Foundations, Kubernetes and Multi-Cloud Security AWS EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg" alt="Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Cilium eBPF (CNCF Graduated) · Calico BGP/eBPF · OVN-Kubernetes · Cloud VPC CNIs · IPAM &amp; MTU</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs</h3>
+<p class="nb-bp-card__summary">Compare Cilium (CNCF Graduated) (kernel eBPF O(1) kube-proxy replacement, L7/DNS policies, Hubble &amp; Tetragon), Project Calico (unencapsulated BGP + iptables/eBPF + Windows), OVN-Kubernetes (OpenShift UDN, BGP EVPN &amp; hardware DPU offload), and native Cloud...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-networking/#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
@@ -297,6 +339,20 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/kubernetes-operators-controllers/#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_capi_providers_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift Capsule (CNCF Sandbox) · vCluster · Kamaji (Control-Plane-as-Pods) · HyperShift · KaaS Isolation Compare Capsule (CNCF Sandbox) (shared-cluster namespace tenant groups with zero extra control planes), vCluster (isolated virtual API + SQLite/etcd inside host namespaces for custom CRDs &amp; fast CI), and Hosted Control Planes via Kamaji (clastix/kamaji)... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg" alt="Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Capsule (CNCF Sandbox) · vCluster · Kamaji (Control-Plane-as-Pods) · HyperShift · KaaS Isolation</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift</h3>
+<p class="nb-bp-card__summary">Compare Capsule (CNCF Sandbox) (shared-cluster namespace tenant groups with zero extra control planes), vCluster (isolated virtual API + SQLite/etcd inside host namespaces for custom CRDs &amp; fast CI), and Hosted Control Planes via Kamaji (clastix/kamaji)...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-operators-controllers/#architectural-blueprint-kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
@@ -679,6 +735,34 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 </div>
 </div>
 </article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper Native K8s CEL · Kyverno (CNCF Incubating) · OPA Gatekeeper (CNCF Graduated) · Shift-Left CI Pair Pod Security Standards and built-in Kubernetes ValidatingAdmissionPolicy (CEL) (&lt;1ms, zero external webhooks) with Kyverno (CNCF Incubating) (declarative YAML validate/mutate/generate + Cosign supply-chain checks) or OPA Gatekeeper (CNCF Graduated)... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg" alt="Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Native K8s CEL · Kyverno (CNCF Incubating) · OPA Gatekeeper (CNCF Graduated) · Shift-Left CI</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper</h3>
+<p class="nb-bp-card__summary">Pair Pod Security Standards and built-in Kubernetes ValidatingAdmissionPolicy (CEL) (&lt;1ms, zero external webhooks) with Kyverno (CNCF Incubating) (declarative YAML validate/mutate/generate + Cosign supply-chain checks) or OPA Gatekeeper (CNCF Graduated)...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-security/#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno SLSA Level 3 · OIDC Keyless · Syft SBOM · Trivy VEX · Sigstore Cosign + Rekor · Kyverno Digest Pin Chain SLSA Level 3 hermetic OIDC builds (zero static registry keys), Syft (anchore/syft) SPDX/CycloneDX SBOMs, Trivy CVE/VEX gates, Sigstore Cosign keyless Fulcio + Rekor signing, and Kyverno cluster admission rejecting mutable :latest tags. Expand below... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno"><img class="nb-bp-card__img" src="/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg" alt="Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">SLSA Level 3 · OIDC Keyless · Syft SBOM · Trivy VEX · Sigstore Cosign + Rekor · Kyverno Digest Pin</span>
+</div>
+<h3 class="nb-bp-card__title">Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno</h3>
+<p class="nb-bp-card__summary">Chain SLSA Level 3 hermetic OIDC builds (zero static registry keys), Syft (anchore/syft) SPDX/CycloneDX SBOMs, Trivy CVE/VEX gates, Sigstore Cosign keyless Fulcio + Rekor signing, and Kyverno cluster admission rejecting mutable :latest tags. Expand below...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/devsecops/#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
 </div>
 </section>
 <section class="nb-bp-track-section" data-track-section="5">
@@ -765,6 +849,20 @@ description: "Interactive visual catalog of all 61 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/kubernetes-troubleshooting/#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="Azure|AWS|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud LitmusChaos (CNCF) · Chaos Mesh (CNCF) · AWS FIS · Azure Chaos Studio · Auto-Abort Probes · EU DORA Pair LitmusChaos (CNCF Incubating) (GitOps/CI workflows + ChaosCenter scorecards) and Chaos Mesh (CNCF Incubating) (kernel/FUSE Pod, network jitter/partition, DNS, and clock faults) with cloud-layer injectors (AWS Fault Injection Service &amp; Azure Chaos... Observability and AIOps Azure AWS EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg" alt="Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">LitmusChaos (CNCF) · Chaos Mesh (CNCF) · AWS FIS · Azure Chaos Studio · Auto-Abort Probes · EU DORA</span>
+</div>
+<h3 class="nb-bp-card__title">Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud</h3>
+<p class="nb-bp-card__summary">Pair LitmusChaos (CNCF Incubating) (GitOps/CI workflows + ChaosCenter scorecards) and Chaos Mesh (CNCF Incubating) (kernel/FUSE Pod, network jitter/partition, DNS, and clock faults) with cloud-layer injectors (AWS Fault Injection Service &amp; Azure Chaos...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/chaos-engineering/#architectural-blueprint-cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

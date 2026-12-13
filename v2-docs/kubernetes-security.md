@@ -66,6 +66,88 @@ Building all nine layers simultaneously overwhelms small platform teams. Treat K
 
 </center>
 
+## Architectural Blueprint: Zero-Trust Workload Identity and PKI (cert-manager, trust-manager and SPIFFE SPIRE)
+
+!!! info "Eliminate Static Credentials and Stale PEMs Across Ingress, East-West Service Mesh and Cloud IAM"
+    **[cert-manager (`CNCF Graduated`)](https://cert-manager.io/docs/)** + **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** automate X.509 lifecycle, Gateway TLS, webhook `cainjector`, and namespace CA distribution, while **[SPIFFE / SPIRE (`CNCF Graduated`)](https://spiffe.io/docs/latest/spiffe-about/overview/)** (**[SPIRE Docs](https://spiffe.io/docs/latest/spire-about/)**) binds cryptographic `spiffe://` workload identity via kernel/kubelet attestation rather than IP allowlists or long-lived tokens. Combine both with Kubernetes **OIDC Workload Identity** (`IRSA / Pod Identity`, `Entra Workload ID`, `GKE Workload Identity`, and `Vault + ESO`) so no Pod ever stores static cloud keys.
+
+| Capability / Plane | `cert-manager` + `trust-manager` (`CNCF Graduated`) | `SPIFFE` / `SPIRE` (`CNCF Graduated`) | Cloud OIDC Workload Identity (`SA JWT`) |
+| :--- | :--- | :--- | :--- |
+| **Primary Identity Scope** | Edge Gateway/Ingress HTTPS, API Webhooks, internal DNS/SAN PKI | Cross-workload cryptographic attestation (`X.509-SVID`, `JWT-SVID`) | Cloud control-plane STS exchange (`AWS`, `Azure`, `GCP`, `Vault`) |
+| **Delivery Mechanism** | K8s TLS `Secret` or zero-`etcd` `cert-manager-csi-driver` (`tmpfs`) | Node `SPIRE Agent` Unix Domain Socket (`Workload API`) | Projected bound ServiceAccount JWT (`expirationSeconds`) |
+| **Rotation &amp; Revocation** | Automated renewal window (`2/3` lifetime) &amp; `Issuer` trust bundles | Ephemeral ~`1h` rotated in-memory SVIDs (`NodeAttestor` + selectors) | Short-lived cloud STS session tokens (`15m–1h`) |
+| **Production Sweet Spot** | Public/Private CA TLS + corporate trust distribution | Zero-trust multi-cluster mesh/VM/bare-metal identity federation | Cloud-managed DB/KMS/Object Storage permissions with zero IAM keys |
+
+```yaml
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: api-gateway-tls
+  namespace: platform-ingress
+spec:
+  secretName: api-gateway-tls-cert
+  duration: 2160h     # 90d lifecycle, auto-renewed by cert-manager
+  renewBefore: 360h   # 15d before expiration
+  dnsNames:
+    - api.example.org
+  issuerRef:
+    name: enterprise-vault-pki
+    kind: ClusterIssuer
+```
+
+*What to Notice:* Use **`DNS-01` challenges or internal Vault/Private CA `ClusterIssuer`s** for private/air-gapped clusters where public ACME `HTTP-01` fails, distribute private root bundles cleanly with **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** instead of manual ConfigMap copies, and align **SPIFFE trust domains** (`spiffe://prod.example.org/...`) before federating multi-cluster workloads.
+
+<center markdown="1">
+
+[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)
+
+</center>
+
+## Architectural Blueprint: Kubernetes Policy-as-Code and Admission Control (Native CEL vs. Kyverno vs. OPA Gatekeeper)
+
+!!! info "Choose Native In-Process CEL for Speed, Kyverno for YAML Supply-Chain Guards, and Gatekeeper for Cross-Stack Rego"
+    Pair **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** and native **[Kubernetes `ValidatingAdmissionPolicy` (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** (`&lt;1ms`, zero external webhook pods) with **[Kyverno (`CNCF Incubating`)](https://kyverno.io/docs/)** (Kubernetes YAML validate/mutate/generate + Cosign image verification) or **[OPA Gatekeeper (`CNCF Graduated`)](https://open-policy-agent.github.io/gatekeeper/website/docs/)** (Rego shared with Terraform CI via `conftest`).
+
+| Dimension | Native Kubernetes CEL (`ValidatingAdmissionPolicy`) | Kyverno (`CNCF Incubating`) | OPA Gatekeeper (`CNCF Graduated`) |
+| :--- | :--- | :--- | :--- |
+| **Execution Model** | In-process inside `kube-apiserver` (zero webhooks) | Admission webhook controllers (`validate`, `mutate`, `generate`) | Admission webhook (`ConstraintTemplate` + `Constraint`) |
+| **Policy Language** | Common Expression Language (`CEL`) expressions | Pure Kubernetes YAML (`ClusterPolicy` / `Policy`) | Declarative `Rego` (shared across K8s, Envoy, CI) |
+| **Mutation &amp; Resource Generation** | Core validation (`MutatingAdmissionPolicy` maturing) | First-class Pod defaults, `NetworkPolicy` bootstrap &amp; cleanup | Mutation CRDs (`Assign`, `ModifySet`); no object generation |
+| **Supply Chain Verification** | Schema &amp; metadata checks only | Native **Sigstore Cosign**, **SLSA**, and **SBOM** checks | Requires external data / Ratify integration |
+| **Recommended Role** | Mandatory baseline cluster invariants (`<1ms` overhead) | Preferred K8s-native guardrails + Cosign enforcement | Enterprises already standardized on OPA/Rego across CI + IaC |
+
+```yaml
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: require-nonroot-readonly-root.example.org
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        operations: ["CREATE", "UPDATE"]
+        resources: ["pods"]
+  validations:
+    - expression: "object.spec.containers.all(c, has(c.securityContext) && c.securityContext.runAsNonRoot == true && c.securityContext.readOnlyRootFilesystem == true)"
+      message: "All containers must run as non-root with readOnlyRootFilesystem=true."
+```
+
+*What to Notice:* Always exempt **`kube-system` and CNI/policy namespaces**, ship new policies in **`Audit` / `Warn` mode first**, enforce short webhook timeouts (`3–5s`) with `&gt;= 3` HA webhook replicas, and run `kyverno test` / `conftest` in Pull Request CI before **Argo CD** reconciliation hits a blocked cluster webhook.
+
+### Policy and Identity Official Documentation
+
+- **[cert-manager Docs](https://cert-manager.io/docs/)** &amp; **[trust-manager Docs](https://cert-manager.io/docs/trust/trust-manager/)** — Automated X.509 certificate lifecycle and CA trust distribution.
+- **[SPIFFE Overview](https://spiffe.io/docs/latest/spiffe-about/overview/)** &amp; **[SPIRE Documentation](https://spiffe.io/docs/latest/spire-about/)** — Cryptographic workload identity and attestation.
+- **[Kubernetes ValidatingAdmissionPolicy](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** · **[Kyverno Docs](https://kyverno.io/docs/)** · **[OPA Gatekeeper Docs](https://open-policy-agent.github.io/gatekeeper/website/docs/)** — Admission control and Policy-as-Code engines.
+
+<center markdown="1">
+
+[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)
+
+</center>
+
 *Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero Trust Security](zero-trust-security.md) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
 
 

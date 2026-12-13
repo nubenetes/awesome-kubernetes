@@ -60,7 +60,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1401 resources">De Facto Standard<span class="v2-heat-n">1401</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1402 resources">De Facto Standard<span class="v2-heat-n">1402</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -73,7 +73,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#emerging" title="1672 resources">Emerging<span class="v2-heat-n">1672</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1599 resources">Enterprise-Stable<span class="v2-heat-n">1599</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1600 resources">Enterprise-Stable<span class="v2-heat-n">1600</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
@@ -85,7 +85,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#go-javascript-content" title="2 resources">Go / Javascript<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#go-yaml-content" title="2 resources">Go / Yaml<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#go-content" title="1036 resources">Go<span class="v2-heat-n">1036</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#go-content" title="1037 resources">Go<span class="v2-heat-n">1037</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#go-yaml-content-2" title="3 resources">Go/Yaml<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
@@ -104,7 +104,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#hypervisor" title="95 resources">HYPERVISOR<span class="v2-heat-n">95</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
@@ -222,8 +222,8 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Maturity and Quality
 
-1. [De Facto Standard](#de-facto-standard) (1401 resources)
-1. [Enterprise-Stable](#enterprise-stable) (1599 resources)
+1. [De Facto Standard](#de-facto-standard) (1402 resources)
+1. [Enterprise-Stable](#enterprise-stable) (1600 resources)
 1. [Emerging](#emerging) (1672 resources)
 1. [Guide](#guide) (1253 resources)
 1. [Case Study](#case-study) (180 resources)
@@ -233,20 +233,20 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Technical Domains
 
-[GPU](#gpu) (411) · [MCP](#mcp) (314) · [LLM](#llm) (291) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [HYPERVISOR](#hypervisor) (94) · [CLOUD-AI](#cloud-ai) (93) · [EBPF](#ebpf) (84) · [Ai-Agents](#ai-agents) (83) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (35) · [Security](#security) (35) · [Azure](#azure) (26) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (411) · [MCP](#mcp) (314) · [LLM](#llm) (291) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [HYPERVISOR](#hypervisor) (95) · [CLOUD-AI](#cloud-ai) (93) · [EBPF](#ebpf) (84) · [Ai-Agents](#ai-agents) (83) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (35) · [Security](#security) (35) · [Azure](#azure) (26) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
 Resources indexed by their primary source language or document format.
 
-[Go](#go-content) (1036) · [Java](#java-content) (446) · [Yaml](#yaml-content) (409) · [Python](#python-content) (380) · [Markdown](#markdown-content) (334) · [Hcl](#hcl-content) (221) · [Typescript](#typescript-content) (190) · [Shell](#shell-content) (182) · [Javascript](#javascript-content) (133) · [Bash](#bash-content) (110) · [Powershell](#powershell-content) (65) · [Groovy](#groovy-content) (59) · [Agnostic](#agnostic-content) (58) · [Sql](#sql-content) (42) · [Rust](#rust-content) (38) · [Html](#html-content) (36) · [C](#c-content) (29) · [C#](#c-sharp-content) (27) · [C++](#c-plus-plus-content) (22) · [Json](#json-content) (22) · [Dockerfile](#dockerfile-content) (20) · [Ruby](#ruby-content) (20) · [Bicep](#bicep-content) (17) · [Conceptual](#conceptual-content) (13) · [Pdf](#pdf-content) (10) · [Rego](#rego-content) (8) · [Terraform](#terraform-content) (8) · [Jsonnet](#jsonnet-content) (5) · [Kql](#kql-content) (5) · [Xml](#xml-content) (5) · [Haskell](#haskell-content) (4) · [Hcl/Yaml](#hcl-yaml-content) (4) · [Kotlin](#kotlin-content) (4) · [Php](#php-content) (4) · [Scala](#scala-content) (4) · [Yml](#yml-content) (4) · [Ansible](#ansible-content) (3) · [Awk](#awk-content) (3) · [French](#french-content) (3) · [Go/Yaml](#go-yaml-content-2) (3) · [Node.Js](#node-js-content) (3) · [Powershell/Cli](#powershell-cli-content) (3) · [Promql](#promql-content) (3) · [Python/Yaml](#python-yaml-content) (3) · [Go / Javascript](#go-javascript-content) (2) · [Go / Yaml](#go-yaml-content) (2) · [Java / Yaml](#java-yaml-content) (2) · [Javascript/Typescript](#javascript-typescript-content) (2) · [Lua](#lua-content) (2) · [Multi](#multi-content) (2) · [Nix](#nix-content) (2) · [Perl](#perl-content) (2) · [Python/Shell](#python-shell-content) (2) · [Shell/Dockerfile](#shell-dockerfile-content) (2) · [Smarty](#smarty-content) (2) · [Yaml/Bash](#yaml-bash-content) (2) · [Yaml/Go](#yaml-go-content) (2) · [Yaml/Hcl](#yaml-hcl-content) (2) · [Yaml/Helm](#yaml-helm-content) (2)
+[Go](#go-content) (1037) · [Java](#java-content) (446) · [Yaml](#yaml-content) (409) · [Python](#python-content) (380) · [Markdown](#markdown-content) (334) · [Hcl](#hcl-content) (221) · [Typescript](#typescript-content) (190) · [Shell](#shell-content) (182) · [Javascript](#javascript-content) (133) · [Bash](#bash-content) (110) · [Powershell](#powershell-content) (65) · [Groovy](#groovy-content) (59) · [Agnostic](#agnostic-content) (58) · [Sql](#sql-content) (42) · [Rust](#rust-content) (38) · [Html](#html-content) (36) · [C](#c-content) (29) · [C#](#c-sharp-content) (27) · [C++](#c-plus-plus-content) (22) · [Json](#json-content) (22) · [Dockerfile](#dockerfile-content) (20) · [Ruby](#ruby-content) (20) · [Bicep](#bicep-content) (17) · [Conceptual](#conceptual-content) (13) · [Pdf](#pdf-content) (10) · [Rego](#rego-content) (8) · [Terraform](#terraform-content) (8) · [Jsonnet](#jsonnet-content) (5) · [Kql](#kql-content) (5) · [Xml](#xml-content) (5) · [Haskell](#haskell-content) (4) · [Hcl/Yaml](#hcl-yaml-content) (4) · [Kotlin](#kotlin-content) (4) · [Php](#php-content) (4) · [Scala](#scala-content) (4) · [Yml](#yml-content) (4) · [Ansible](#ansible-content) (3) · [Awk](#awk-content) (3) · [French](#french-content) (3) · [Go/Yaml](#go-yaml-content-2) (3) · [Node.Js](#node-js-content) (3) · [Powershell/Cli](#powershell-cli-content) (3) · [Promql](#promql-content) (3) · [Python/Yaml](#python-yaml-content) (3) · [Go / Javascript](#go-javascript-content) (2) · [Go / Yaml](#go-yaml-content) (2) · [Java / Yaml](#java-yaml-content) (2) · [Javascript/Typescript](#javascript-typescript-content) (2) · [Lua](#lua-content) (2) · [Multi](#multi-content) (2) · [Nix](#nix-content) (2) · [Perl](#perl-content) (2) · [Python/Shell](#python-shell-content) (2) · [Shell/Dockerfile](#shell-dockerfile-content) (2) · [Smarty](#smarty-content) (2) · [Yaml/Bash](#yaml-bash-content) (2) · [Yaml/Go](#yaml-go-content) (2) · [Yaml/Hcl](#yaml-hcl-content) (2) · [Yaml/Helm](#yaml-helm-content) (2)
 
 <div class="v2-tag-section" markdown="1">
 
 ## De Facto Standard {#de-facto-standard}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1401 resources under De Facto Standard</summary>
+<summary>Click to view top 60 of 1402 resources under De Facto Standard</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==Markdown Cheat Sheet 4==](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
@@ -309,7 +309,7 @@ Resources indexed by their primary source language or document format.
   - **(2023)** [==github.com/openai/openai-cookbook: OpenAI Cookbook==](https://github.com/openai/openai-cookbook) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> — *Go to [Section](./ai-eng-core-stack.md)*
   - **(2023)** [==github.com/microsoft/ML-For-Beginners: Machine Learning for Beginners' - A Curriculum==](https://github.com/microsoft/ML-For-Beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> — *Go to [Section](./ai.md)*
 
-*... and 1341 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1342 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -319,7 +319,7 @@ Resources indexed by their primary source language or document format.
 ## Enterprise-Stable {#enterprise-stable}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1599 resources under Enterprise-Stable</summary>
+<summary>Click to view top 60 of 1600 resources under Enterprise-Stable</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==Microsoft Agent Framework==](https://github.com/microsoft/agent-framework) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -382,7 +382,7 @@ Resources indexed by their primary source language or document format.
   - **(2021)** [==engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟==](https://engineering.backmarket.com/how-we-improved-third-party-availability-and-latency-with-nginx-in-kubernetes-bb3fc7224ae4?gi=50b8610c2c31) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./kubernetes-networking.md)*
   - **(2021)** [==itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic)==](https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=a262fce62ee7) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./kubernetes-networking.md)*
 
-*... and 1539 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1540 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2402,7 +2402,7 @@ Resources indexed by their primary source language or document format.
 ## Go Content {#go-content}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1036 resources under Go Content</summary>
+<summary>Click to view top 60 of 1037 resources under Go Content</summary>
 
   - **(2026)** [==Helm==](https://github.com/helm/helm) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./about.md)*
   - **(2026)** [==kubectx + kubens: : Power tools for kubectl🌟🌟==](https://github.com/ahmetb/kubectx) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./kubernetes-tools.md)*
@@ -2465,7 +2465,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [==github.com/tektoncd==](https://github.com/tektoncd) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./tekton.md)*
   - **(2024)** [==tekton.dev==](https://tekton.dev) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./tekton.md)*
 
-*... and 976 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 977 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2954,10 +2954,11 @@ Resources indexed by their primary source language or document format.
 ## HYPERVISOR {#hypervisor}
 
 <details markdown="1">
-<summary>Click to view top 60 of 94 resources under HYPERVISOR</summary>
+<summary>Click to view top 60 of 95 resources under HYPERVISOR</summary>
 
   - **(2025)** [==iximiuz.com: How Kubernetes Reinvented Virtual Machines (in a good sense) 🌟🌟==](https://labs.iximiuz.com/tutorials/kubernetes-vs-virtual-machines) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./kubernetes.md)*
   - **(2025)** [==Harvester==](https://github.com/harvester/harvester) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./rancher.md)*
+  - **(2026)** [==clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods==](https://github.com/clastix/kamaji) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./kubernetes-on-premise.md)*
   - **(2024)** [==krd==](https://github.com/electrocucaracha/krd) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[SHELL/ANSIBLE CONTENT]</span> — *Go to [Section](./kubernetes-on-premise.md)*
   - **(2023)** [==github.com/kubevirt/monitoring==](https://github.com/kubevirt/monitoring) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./grafana.md)*
   - **(2023)** [==mikeroyal/Kubernetes-Guide: Kubernetes Guide 🌟==](https://github.com/mikeroyal/Kubernetes-Guide) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./other-awesome-lists.md)*
@@ -3015,9 +3016,8 @@ Resources indexed by their primary source language or document format.
   - **(2019)** [thenewstack.io: Bad News for Cloud Computing: OpenStack Use Plummets and Discounts Dry Up](https://thenewstack.io/bad-news-for-cloud-computing-openstack-use-plummets-and-discounts-dry-up) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./kubernetes-on-premise.md)*
   - **(2016)** [Avoiding pitfalls running Mongo 3.2 in Docker on OSX](https://iainhunter.wordpress.com/2016/01/12/avoiding-pitfalls-running-mongo-3-2-in-docker-on-osx) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[SHELL CONTENT]</span> — *Go to [Section](./nosql.md)*
   - **(2020)** [Domain-harvester](https://github.com/shurshun/domain-harvester) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./kubernetes-operators-controllers.md)*
-  - [blog.devgenius.io: Kubernetes on Proxmox with Terraform](https://blog.devgenius.io/kubernetes-on-proxmox-with-terraform-6880921af6e4?gi=2e505c380289) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./terraform.md)*
 
-*... and 34 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 35 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

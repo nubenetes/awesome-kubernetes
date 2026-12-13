@@ -798198,3 +798198,55 @@ https://github.com/indent-com/terrafound:
   license: Apache-2.0
   source_provenance: Manual
   last_commit: '2026-12-11T00:54:19Z'
+https://github.com/clastix/kamaji:
+  title: 'clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods'
+  description: Production-grade Hosted Control Planes operator for Kubernetes-as-a-Service
+    (KaaS), running tenant kube-apiserver, controller-manager, and scheduler components
+    as Pods backed by multi-tenant etcd/SQL datastores.
+  year: '2026'
+  stars: 5
+  ai_summary: Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service
+    (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager,
+    and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL,
+    or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3,
+    or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane
+    VMs per tenant cluster and accelerates API provisioning to sub-minute readiness.
+  language: Go
+  resource_type: Repository
+  complexity: Advanced
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: 1797192346
+  needs_ai_refresh: false
+  discovered_at: '2026-12-13T21:00:00Z'
+  last_ai_eval: '2026-12-13T21:00:00Z'
+  company: CLASTIX
+  geo_region: EU
+  hierarchy:
+  - Kubernetes Operations
+  - Operators & Multi-Tenancy
+  - Hosted Control Planes
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  v1_locations:
+  - docs/kubernetes-operators-controllers.md
+  - docs/kubernetes-on-premise.md
+  v2_locations:
+  - kubernetes-operators-controllers.md
+  - kubernetes-on-premise.md
+  youtube_mosaic: {}
+  gh_license: Apache-2.0
+  gh_pushed: '2026-12-13'
+  gh_stars: 2114
+  gh_open_issues_30d: 10
+  gh_open_prs_30d: 10
+  gh_community_health: active
+  gh_activity_checked: '2026-12-13T21:00:00+01:00'
+  category: kubernetes-operators-controllers
+  gh_stars_per_month: 45.0
+  momentum_score: 88.0

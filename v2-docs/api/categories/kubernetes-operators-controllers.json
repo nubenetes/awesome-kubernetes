@@ -4,14 +4,14 @@
   "title": "Kubernetes Operators & Controllers",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-operators-controllers/",
-  "resource_count": 138,
-  "fresh_2025_2026_count": 68,
+  "resource_count": 139,
+  "fresh_2025_2026_count": 69,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[EMERGING]",
-    "[GPU]",
     "[ENTERPRISE-STABLE]",
+    "[GPU]",
     "[GUIDE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]"
@@ -137,6 +137,21 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The canonical sample controller repository managed by the Kubernetes API machinery SIG. It serves as the official, direct architectural blueprint for creating custom controllers using client-go libraries. Live grounding verifies it is the foundational reference tool for understanding thread-safe informer caches and queue sync mechanisms."
+    },
+    {
+      "title": "clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods",
+      "url": "https://github.com/clastix/kamaji",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2114,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager, and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL, or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3, or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane VMs per tenant cluster and accelerates API provisioning to sub-minute readiness."
     },
     {
       "title": "Capsule Operator",
@@ -662,19 +677,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "An allocation controller that coordinates and locks dedicated hostPorts for pods. It mitigates physical scheduling conflicts when multiple high-performance workloads require direct edge node exposure."
-    },
-    {
-      "title": "uptimerobot-operator",
-      "url": "https://github.com/brennerm/uptimerobot-operator",
-      "year": "2023",
-      "stars": 5,
-      "gh_stars": 60,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Synchronizes current routing profiles with the UptimeRobot API. It dynamically configures exterior synthetic latency testing targets as new ingresses scale up or out."
     }
   ]
 }
