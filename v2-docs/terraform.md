@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Hashicorp Terraform and Packer. Kubernetes Boilerplates"
 dimension: "Hardened Infrastructure"
-resource_count: 435
-fresh_2025_2026_count: 114
+resource_count: 436
+fresh_2025_2026_count: 115
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md"
@@ -185,6 +185,70 @@ stages:
 - **[Azure DevOps `ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0)** · **[Azure Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[Azure Verified Modules (`AVM`)](https://azure.github.io/Azure-Verified-Modules/)** — Microsoft CI/CD federation, approval gates, and AVM references.
 
 *Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Microsoft Azure Landing Zones](azure.md) · [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines).*
+
+## Architectural Blueprint: Terraform and OpenTofu State Disaster Recovery and HCP Migration (terrafound vs. Terraformer vs. aztfexport)
+
+!!! info "Have the .tf Code and Live AWS Infrastructure, but Lost Your State File or HCP Terraform Access?"
+    Reverse-engineering tools are built for **different disaster scenarios**. **[`indent-com/terrafound`](https://github.com/indent-com/terrafound)** (`Apache-2.0`, `Python`, **[PyPI](https://pypi.org/project/terrafound/)**) reconstructs lost **Terraform**, **[OpenTofu](https://opentofu.org/docs/language/import/)**, and **HCP Terraform** `.tfstate` directly from your existing `.tf` repository, CI logs (`Refreshing state... [id=...]`), prior state snapshots, and **read-only AWS APIs** without ever running `apply` or modifying HCL source files — including marker-value plan diffing to recover state-only `random_password` secrets without rotation. By contrast, **[`GoogleCloudPlatform/terraformer`](https://github.com/GoogleCloudPlatform/terraformer)** and **[`Azure/aztfexport`](https://github.com/Azure/aztfexport)** reverse-generate *new HCL* from uncodified infrastructure, while declarative **[`import {}` blocks](https://developer.hashicorp.com/terraform/language/import)** cover targeted multi-cloud imports.
+
+<center markdown="1">
+
+[![Terraform and OpenTofu State Disaster Recovery and HCP Migration: terrafound vs. Terraformer vs. aztfexport by Nubenetes](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)
+
+</center>
+
+### State Recovery and Reverse-IaC Tool Decision Matrix
+
+| Scenario | Primary Choice | Inputs Required | Outputs &amp; Strengths | Key Boundaries |
+| :--- | :--- | :--- | :--- | :--- |
+| **Have `.tf` code, lost `.tfstate` or exiting HCP Terraform** | **[`indent-com/terrafound`](https://github.com/indent-com/terrafound)** | Existing `.tf` modules + read-only AWS creds (+ optional `--from` CI logs / `--ids`) | Rebuilt `.tfstate`, `report.md`/`report.json`, recovers state-only `random_password`, safe S3 push, bundled `SKILL.md` agent runbook | AWS-first API discovery; Azure/GCP/other providers rely on `--from` CI logs or `--ids` |
+| **Small set of known resources across any provider** | **[Native `import {}` Blocks](https://developer.hashicorp.com/terraform/language/import)** / **[OpenTofu Import](https://opentofu.org/docs/language/import/)** | Target resource address + exact cloud resource ID | Native plan-previewed import (`-generate-config-out` optional), Git-reviewed PRs, zero external CLI | Manual ID lookup; tedious across `500+` resources or deep `for_each` trees |
+| **Multi-cloud Click-Ops estate with zero existing HCL** | **[`GoogleCloudPlatform/terraformer`](https://github.com/GoogleCloudPlatform/terraformer)** | Read-only cloud API credentials | Generates brand-new HCL `.tf` files + initial `.tfstate` across AWS, GCP, Kubernetes, and 25+ providers | Generated HCL requires manual refactoring into reusable modules |
+| **Azure-native Subscription / Resource Group export** | **[`Azure/aztfexport`](https://github.com/Azure/aztfexport)** | Azure RBAC read access + RG / Subscription / Resource Graph query | Official Microsoft exporter producing clean AzureRM/AzAPI HCL + state for AVM/CAF onboarding | Azure-only scope |
+
+### 6-Step Read-Only Reconstruction Loop and S3 Backend Migration
+
+1. **Empty-State Plan:** `terrafound rebuild` plans the existing root module against a temporary empty state (using a temporary `terrafound_override.tf` removed on exit) to expand `count`, `for_each`, and nested modules.
+2. **4-Tier ID Resolution:** Checks explicit `--ids`, parses `--from` artifacts (`Refreshing state... [id=...]` lines in CI logs, old `.tfstate`, plan JSON), applies ~90 deterministic config-derived rules (bucket/role names), and queries read-only AWS APIs.
+3. **Zero-Apply `import {}` Plan Capture:** Writes generated `import {}` blocks, builds a single Terraform/OpenTofu plan, and copies refreshed attributes from the plan directly into `terrafound-out/&lt;dir&gt;/terraform.tfstate`.
+4. **Multi-Pass Parent-to-Child Convergence:** Re-plans iteratively as imported parent resources (`VPC`, `EKS Cluster`) unlock downstream child resource IDs until convergence.
+5. **State-Only Secret Recovery:** Temporarily imports marker values for state-only resources (`random_password`) and inspects diffs against live AWS Secrets Manager / SSM Parameter updates to extract original strings cleanly without rotating production secrets.
+6. **Human + Agent Triage and S3 Push:** Writes `report.md` / `report.json` listing any remaining plan diffs (pairable with the bundled `skills/terrafound/SKILL.md`), then pushes state non-destructively to encrypted S3 with native locking.
+
+```bash
+# 1. Reconstruct lost AWS/HCP state read-only using CI logs or old state hints
+uvx terrafound rebuild ./infra/prod --var-file prod.tfvars --from ci-logs/*.txt
+
+# 2. Review terrafound-out/prod/report.md, then push safely to S3 (never overwrites existing key)
+terrafound push terrafound-out/prod/terraform.tfstate s3://my-tf-state/prod/terraform.tfstate
+```
+
+```hcl
+terraform {
+  backend "s3" {
+    bucket       = "my-tf-state"
+    key          = "prod/terraform.tfstate"
+    region       = "us-west-2"
+    encrypt      = true
+    use_lockfile = true
+  }
+}
+```
+
+### What to Notice
+
+1. **Never Run `apply` Before Plan Parity:** After replacing `cloud {}` / `backend "remote"` and running `terraform init -reconfigure`, inspect `terraform plan` carefully until remaining diffs match `report.md`—never blindly apply destructive replacements on recovered state.
+2. **Treat Recovered State Artifacts as Plaintext Secrets:** `terrafound-out/.../terraform.tfstate` and `recovered.tfvars.json` hold sensitive credentials and recovered secrets; never commit them to Git, store remote state in encrypted versioned buckets (`S3 KMS`), or layer **[OpenTofu State Encryption](https://opentofu.org/docs/language/state/encryption/)**.
+3. **Preserve CI Plan Logs for Disaster Recovery:** Even truncated `Refreshing state... [id=...]` build logs let `terrafound --from` recover multi-provider resources outside AWS in seconds.
+
+### Official Documentation and References (1)
+
+- **[`indent-com/terrafound`](https://github.com/indent-com/terrafound)** &amp; **[PyPI `terrafound`](https://pypi.org/project/terrafound/)** — Open-source Apache-2.0 CLI, architecture internals, and bundled `skills/terrafound/SKILL.md` agent skill.
+- **[Terraform Declarative `import {}` Blocks](https://developer.hashicorp.com/terraform/language/import)** &amp; **[OpenTofu `import` Documentation](https://opentofu.org/docs/language/import/)** — Native plan-previewed import syntax.
+- **[Terraform S3 Backend (`use_lockfile`)](https://developer.hashicorp.com/terraform/language/backend/s3)** &amp; **[OpenTofu State Encryption](https://opentofu.org/docs/language/state/encryption/)** — Encrypted remote state locking without separate DynamoDB lock tables and client-side state encryption.
+- **[`GoogleCloudPlatform/terraformer`](https://github.com/GoogleCloudPlatform/terraformer)** &amp; **[`Azure/aztfexport` Overview](https://learn.microsoft.com/en-us/azure/developer/terraform/azure-export-for-terraform/export-terraform-overview)** ([GitHub](https://github.com/Azure/aztfexport)) — Reverse-HCL exporters for legacy non-IaC cloud estates.
+
+*Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [AWS IaC Hub](aws-iac.md) · [Multi-Region Azure Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [IaC Control Planes](iac.md).*
 
 
 ## Standard Reference
@@ -1029,6 +1093,9 @@ stages:
 #### Providers (4)
 
   - **(2020)** [mitchellh/terraform-provider-multispace](https://github.com/mitchellh/terraform-provider-multispace) <span class='md-tag md-tag--info'>⭐ 147</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-94e3b389" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 9 L 20 12 L 30 5 L 40 9 L 50 4" fill="none" stroke="url(#spark-grad-94e3b389)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="4" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — A highly specialized custom provider allowing interaction with external workspaces within a single run. Solves state dependency sharing patterns dynamically, conceptualized by Mitchell Hashimoto.
+#### State Recovery And HCP Migration
+
+  - **(2026)** [**indent-com/terrafound**](https://github.com/indent-com/terrafound) <span class='md-tag md-tag--info'>⭐ 15</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-b94303c9" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 8 L 10 10 L 20 11 L 30 3 L 40 10 L 50 12" fill="none" stroke="url(#spark-grad-b94303c9)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="12" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENT-SKILLS]</span> <span class='md-tag md-tag--primary'>[AWS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — Rebuilds lost Terraform, OpenTofu, and HCP Terraform state files strictly read-only from existing `.tf` code, CI plan logs, prior state snapshots, 90+ config rules, and AWS read-only API lookups without running `apply` or modifying HCL sources. Uses multi-pass `import {}` plan capture plus marker-value diffing to recover state-only `random_password` secrets and HCP workspace variables without forcing credential rotation. Includes `terrafound push` for safe migration to encrypted S3 state backends (`use_lockfile = true`) and a bundled `skills/terrafound/SKILL.md` workflow for AI coding agents.
 ### Terraform (4)
 
 #### AWS (3)

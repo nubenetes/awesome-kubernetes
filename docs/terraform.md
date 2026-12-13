@@ -523,6 +523,7 @@ module "virtual_network" {
 - [hashicorp.com: Terraform Cloud adds aggregated VCS reviews](https://www.hashicorp.com/blog/terraform-cloud-adds-aggregated-vcs-reviews)
 - [hashicorp.com: 7 ways to optimize cloud spend with Terraform](https://www.hashicorp.com/blog/7-ways-to-optimize-cloud-spend-with-terraform) Learn about Terraform features that can optimize cloud spending at every stage of growth.
   - **(2026)** [Terraform introduces tfpolicy support for Stacks, SCIM support, and more](https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more) 🌟 - HCP Terraform and Terraform Enterprise announce GA of HCL-native tfpolicy for Terraform Stacks, multi-deployment orchestration, agent-ready JSON CLI workflows, and SCIM 2.0.
+- *See also: [indent-com/terrafound](https://github.com/indent-com/terrafound) in [Terraform Tools](#terraform-tools) — read-only HCP Terraform / Terraform Cloud state reconstruction and S3 migration.*
 
 ## Hashicorp Infrastructure Cloud
 
@@ -1184,6 +1185,14 @@ network_plugin = "kubenet"  # use Azure CNI network plugin when windows node poo
 	6. Recreate from TF
 	7. Test and iterate w/ IaC
 
+<center markdown="1">
+
+[![Terraform and OpenTofu State Disaster Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport by Nubenetes](images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)](https://github.com/indent-com/terrafound)
+
+</center>
+
+> **Architectural Blueprint ([V2 Terraform Hub](/terraform/#architectural-blueprint-terraform-and-opentofu-state-disaster-recovery-and-hcp-migration-terrafound-vs-terraformer-vs-aztfexport)):** Use **[`indent-com/terrafound`](https://github.com/indent-com/terrafound)** when you still have `.tf` code and live cloud infrastructure (such as lost state or HCP Terraform → S3 migrations), **[`Terraformer`](https://github.com/GoogleCloudPlatform/terraformer)** / **[`aztfexport`](https://github.com/Azure/aztfexport)** when reverse-generating HCL from Click-Ops resources, and native **`import {}` blocks** for small targeted imports.
+
 ## Terraform Tools
 
 - [Brainboard 🌟](https://www.brainboard.co) Interesting solution for building infrastructure visually before generating terraform code automatically from the designed architecture
@@ -1221,6 +1230,7 @@ network_plugin = "kubenet"  # use Azure CNI network plugin when windows node poo
     - Supports workspaces
     - Automatically loads workspace variable files
     - Backend agnostic (s3, cloud, etc)
+- **(2026)** [indent-com/terrafound](https://github.com/indent-com/terrafound) 🌟 - Read-only Python CLI and Agent Skill (`skills/terrafound/SKILL.md`) that rebuilds lost Terraform, OpenTofu, and HCP Terraform state from `.tf` code, CI logs, prior state files, and AWS read-only APIs—including marker-based recovery of state-only `random_password`/workspace variables and safe S3 backend migration without running `apply` or modifying `.tf` files.
 
 ## Writing Terraform for unsupported resources with TerraCurl
 

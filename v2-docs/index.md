@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">59 Blueprints</div>
+      <div class="hero-badge-title">60 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,862 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,665 curated references (80.8% density ratio).
-    - **Verified Online Links**: 13,496 / 17,665 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,754 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,565 / 17,665 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,165 / 2,255 (96.0%) repositories tracked (1,680 with verified open-source licenses)
+    - **V1 Base Archive**: 21,863 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,666 curated references (80.8% density ratio).
+    - **Verified Online Links**: 13,497 / 17,666 (76.4%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,755 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,566 / 17,666 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,166 / 2,256 (96.0%) repositories tracked (1,680 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -1291,12 +1291,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **59 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **55 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `59` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **60 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **56 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `60` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
-4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`12` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).
+4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`13` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).
 5. **[Observability and AIOps](#observability-and-aiops)** (`5` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), and regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.
@@ -1309,7 +1309,7 @@ Nubenetes curates **59 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `59` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `60` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1324,7 +1324,7 @@ Nubenetes curates **59 original, vendor-neutral visual architecture blueprints**
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
 | **PostgreSQL on K8s vs. Managed RDS/SQL** | **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)** | Pair CloudNativePG with `OpenEBS LocalPV` (avoid 9x Ceph/Longhorn amplification) for dense fleets; keep Tier-0 ledgers on Managed DBaaS. |
-| **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** · **[Simulated Stacks &amp; CAF/WAF `v2.5.0`](#real-world-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters (or Day-0-to-Decommission CAF/WAF Azure Simulated Stacks without HCP lock-in) and Crossplane/`Kro` for Day-2 IDP claims. |
+| **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** · **[Simulated Stacks &amp; CAF/WAF `v2.5.0`](#real-world-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization)** · **[State Recovery (`terrafound`)](#terraform-and-opentofu-state-recovery-and-hcp-exit-terrafound-vs-terraformer-vs-aztfexport)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters (or Day-0-to-Decommission CAF/WAF Azure Simulated Stacks without HCP lock-in), Crossplane/`Kro` for Day-2 IDP claims, and **`terrafound`** to rebuild lost AWS/HCP state read-only without running `apply`. |
 | **Canary / Blue-Green GitOps rollbacks** | **[Progressive Delivery: Argo vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** | Automate Gateway API weight shifting with Prometheus/OTel SLO gates via Argo Rollouts or non-invasive Flux Flagger. |
 | **Self-hosting LLMs on Kubernetes GPUs** | **[AI Inference &amp; GPU Scheduling](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Route by KV-cache prefix via Gateway API Inference Extension, queue with Kueue + `DRA`, and scale on `KV-Cache %` / `TTFT`. |
 | **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, and quarterly restore drills. |
@@ -3118,6 +3118,46 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport
+
+!!! info "Rebuild Lost Terraform, OpenTofu and HCP State Read-Only From Code, CI Logs and Live AWS APIs — Zero Apply"
+    **[indent-com/terrafound](https://github.com/indent-com/terrafound)** (`Apache-2.0`, **[PyPI](https://pypi.org/project/terrafound/)**) reconstructs lost `.tfstate` directly from existing `.tf` code, `--from` CI plan logs/old state files, 90+ config rules, and read-only AWS API lookups without running `apply` or editing HCL — even recovering state-only `random_password` secrets via marker-diffing before pushing to S3 (`use_lockfile = true`). Compare it cleanly against **[Native `import {}` Blocks](https://developer.hashicorp.com/terraform/language/import)**, **[`Terraformer`](https://github.com/GoogleCloudPlatform/terraformer)**, and **[`aztfexport`](https://github.com/Azure/aztfexport)** in [Terraform and IaC](terraform.md#architectural-blueprint-terraform-and-opentofu-state-disaster-recovery-and-hcp-migration-terrafound-vs-terraformer-vs-aztfexport).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">indent-com/terrafound · Read-Only AWS Recovery · HCP → S3 Exit · random_password Rescue · SKILL.md · Terraformer &amp; aztfexport</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📦 GitHub Repo ↗](https://github.com/indent-com/terrafound){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🛟 Expand Terraform &amp; OpenTofu State Disaster Recovery (`terrafound` vs. Terraformer &amp; aztfexport) Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Terraform and OpenTofu State Disaster Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport by Nubenetes](images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Terraform State Recovery with terrafound" }
+
+</div>
+
+1. **6-Step Read-Only Reconstruction + Secret Recovery ([`indent-com/terrafound`](https://github.com/indent-com/terrafound))**
+    - Plans against empty state, resolves IDs (`--ids`, `--from` CI logs/old `.tfstate`, 90 config rules, read-only AWS APIs), captures read attributes via generated `import {}` plans in parent-to-child passes, recovers state-only `random_password`/HCP vars via marker-diffing, and includes `skills/terrafound/SKILL.md` for AI agents.
+2. **4-Tool Decision Rule (`terrafound` vs. Native `import {}` vs. `Terraformer` vs. `aztfexport`)**
+    - Pick **`terrafound`** when `.tf` code exists and `.tfstate`/HCP access is lost; **[Native `import {}`](https://developer.hashicorp.com/terraform/language/import)** for small known IDs; **[`Terraformer`](https://github.com/GoogleCloudPlatform/terraformer)** / **[`aztfexport`](https://github.com/Azure/aztfexport)** when reverse-generating HCL from Click-Ops resources.
+3. **Production Pitfall to Avoid — Treat Rebuilt State as Plaintext Secrets &amp; Verify Plan Parity**: Never run `apply` until `terraform init -reconfigure` + `terraform plan` match `report.md`; keep `terraform.tfstate` and `recovered.tfvars.json` out of Git behind S3 KMS and native `use_lockfile = true` (or **[OpenTofu State Encryption](https://opentofu.org/docs/language/state/encryption/)**).
+
+👉 [**Explore the full State Recovery matrix, CLI commands &amp; S3 backend HCL in Terraform →**](terraform.md#architectural-blueprint-terraform-and-opentofu-state-disaster-recovery-and-hcp-migration-terrafound-vs-terraformer-vs-aztfexport) · [📦 **Open `terrafound` Repo** ↗](https://github.com/indent-com/terrafound)
+
+</details>
+
+  </div>
+</div>
+
 ## Observability and AIOps
 
 ### Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
@@ -3925,7 +3965,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#awk-content" title="3 resources">Awk<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="5 resources">AWS<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="26 resources">Azure<span class="v2-heat-n">26</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#bash-content" title="110 resources">Bash<span class="v2-heat-n">110</span></a>
@@ -3961,9 +4001,9 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1671 resources">Emerging<span class="v2-heat-n">1671</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1672 resources">Emerging<span class="v2-heat-n">1672</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1598 resources">Enterprise-Stable<span class="v2-heat-n">1598</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1599 resources">Enterprise-Stable<span class="v2-heat-n">1599</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
@@ -3995,7 +4035,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="54 resources">IAC<span class="v2-heat-n">54</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#java-yaml-content" title="2 resources">Java / Yaml<span class="v2-heat-n">2</span></a>
@@ -4050,7 +4090,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#promql-content" title="3 resources">Promql<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#python-content" title="379 resources">Python<span class="v2-heat-n">379</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#python-content" title="380 resources">Python<span class="v2-heat-n">380</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#python-shell-content" title="2 resources">Python/Shell<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#python-yaml-content" title="3 resources">Python/Yaml<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
@@ -4084,7 +4124,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#terraform" title="40 resources">Terraform<span class="v2-heat-n">40</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#terraform" title="41 resources">Terraform<span class="v2-heat-n">41</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#terraform-content" title="8 resources">Terraform<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
@@ -4110,4 +4150,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 59 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 60 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

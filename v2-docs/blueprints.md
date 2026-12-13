@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 59 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 60 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "59 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **59 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "60 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **60 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ description: "Interactive visual catalog of all 59 original Nubenetes Cloud Nati
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (12)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (8)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (10)</option>
-<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (12)</option>
+<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (13)</option>
 <option value="5">5. Observability and AIOps (5)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (10)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 59 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">59</strong> of <strong>59</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">60</strong> of <strong>60</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -662,6 +662,20 @@ description: "Interactive visual catalog of all 59 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/gitops/#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="AWS|Kubernetes &amp; CNCF|Platform &amp; IaC" data-search="Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport indent-com/terrafound · Read-Only AWS Recovery · HCP → S3 Exit · random_password Rescue · SKILL.md · Terraformer &amp; aztfexport indent-com/terrafound (Apache-2.0, PyPI) reconstructs lost .tfstate directly from existing .tf code, --from CI plan logs/old state files, 90+ config rules, and read-only AWS API lookups without running apply or editing HCL — even recovering state-only... Infrastructure as Code, GitOps and Platform Engineering AWS Kubernetes &amp; CNCF Platform &amp; IaC">
+<a class="nb-bp-card__visual" href="/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport"><img class="nb-bp-card__img" src="/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg" alt="Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">indent-com/terrafound · Read-Only AWS Recovery · HCP → S3 Exit · random_password Rescue · SKILL.md · Terraformer &amp; aztfexport</span>
+</div>
+<h3 class="nb-bp-card__title">Terraform and OpenTofu State Recovery and HCP Exit: terrafound vs. Terraformer vs. aztfexport</h3>
+<p class="nb-bp-card__summary">indent-com/terrafound (Apache-2.0, PyPI) reconstructs lost .tfstate directly from existing .tf code, --from CI plan logs/old state files, 90+ config rules, and read-only AWS API lookups without running apply or editing HCL — even recovering state-only...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/terraform/#architectural-blueprint-terraform-and-opentofu-state-disaster-recovery-and-hcp-migration-terrafound-vs-terraformer-vs-aztfexport">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

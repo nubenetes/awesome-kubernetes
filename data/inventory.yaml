@@ -798145,3 +798145,56 @@ https://github.com/daimoniac/suppline:
   gh_stars: 13
   gh_pushed: '2026-12-11T17:02:32Z'
   gh_license: Apache-2.0
+https://github.com/indent-com/terrafound:
+  title: indent-com/terrafound
+  description: Read-only Python CLI and Agent Skill (skills/terrafound/SKILL.md) that
+    rebuilds lost Terraform, OpenTofu, and HCP Terraform state from .tf code, CI logs,
+    prior state files, and AWS read-only APIs—including marker-based recovery of state-only
+    random_password/workspace variables and safe S3 backend migration without running
+    apply.
+  year: '2026'
+  stars: 4
+  ai_summary: Rebuilds lost Terraform, OpenTofu, and HCP Terraform state files strictly
+    read-only from existing `.tf` code, CI plan logs, prior state snapshots, 90+ config
+    rules, and AWS read-only API lookups without running `apply` or modifying HCL
+    sources. Uses multi-pass `import {}` plan capture plus marker-value diffing to
+    recover state-only `random_password` secrets and HCP workspace variables without
+    forcing credential rotation. Includes `terrafound push` for safe migration to
+    encrypted S3 state backends (`use_lockfile = true`) and a bundled `skills/terrafound/SKILL.md`
+    workflow for AI coding agents.
+  language: Python
+  resource_type: null
+  complexity: null
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-13T19:05:00+00:00'
+  last_ai_eval: '2026-12-13T19:05:00+00:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Infrastructure As Code
+  - State Management
+  - State Recovery and HCP Migration
+  tags:
+  - '[AGENT-SKILLS]'
+  - '[AWS]'
+  - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
+  - '[IAC]'
+  - '[TERRAFORM]'
+  v1_locations:
+  - docs/terraform.md
+  - docs/aws-iac.md
+  v2_locations:
+  - terraform.md
+  - aws-iac.md
+  youtube_mosaic: {}
+  gh_stars: 15
+  license: Apache-2.0
+  source_provenance: Manual
+  last_commit: '2026-12-11T00:54:19Z'
