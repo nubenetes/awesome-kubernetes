@@ -408,7 +408,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="/videos/#official-cloud-vendor-video-courses-and-learning-playlists" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
 <img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 OFFICIAL COURSE · MS LEARN</span>
 <span class="video-spotlight-card__lang">EN</span>
@@ -416,10 +416,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </a>
 <div class="video-spotlight-card__body">
 <div class="video-spotlight-card__meta">Cloud Native Core · 2026 · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
-<div class="video-spotlight-card__title"><a href="/videos/#official-cloud-vendor-video-courses-and-learning-playlists">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
 <p class="video-spotlight-card__summary">Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#official-cloud-vendor-video-courses-and-learning-playlists" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
@@ -1757,7 +1757,7 @@ Nubenetes curates **71 original, vendor-neutral visual architecture blueprints**
 3. **Platform Operations, Fleet &amp; FinOps ([NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision), [KEDA](https://learn.microsoft.com/en-us/azure/aks/keda-about), [Fleet Manager](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview))**
     - Centralized **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)** telemetry, Karpenter/NAP autoscaling, multi-cluster lifecycle, and team cost allocation.
 
-👉 [**Explore the full 5-pillar Shared AKS Platform guide and multi-cloud matrix in Azure →**](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [🎓 **Official Microsoft Learn: AKS for IT Admins (36 Eps)** ↗](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [📚 **7-Module Syllabus**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists)
+👉 [**Explore the full 5-pillar Shared AKS Platform guide and multi-cloud matrix in Azure →**](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [🎓 **Official Microsoft Learn: AKS for IT Admins (36 Eps)** ↗](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [🎥 **Watch in Video Hub (Cloud Native Core)**](/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins)
 
 </details>
 

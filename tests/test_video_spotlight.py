@@ -541,29 +541,29 @@ class TestVideoSpotlight(unittest.TestCase):
         with open("v2-docs/index.md", "r", encoding="utf-8") as f:
             idx_md = f.read()
 
-        # Dedicated Official Cloud Vendor section precedes @nubenetes NotebookLM tracks
+        # Dedicated Official Cloud Vendor table precedes @nubenetes NotebookLM tracks (with zero embedded player/syllabus clutter)
         vendor_heading = "## Official Cloud Vendor Video Courses and Learning Playlists"
         nube_heading = "## Official Nubenetes NotebookLM Video Playlists"
         self.assertIn(vendor_heading, hub_md)
         self.assertIn(nube_heading, hub_md)
         self.assertLess(hub_md.index(vendor_heading), hub_md.index(nube_heading))
         self.assertIn("https://www.youtube.com/playlist?list=PLfdgU1_-HAx8", hub_md)
-        self.assertIn("https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg", hub_md)
-        for ep_marker in ("Ep 1.1", "Ep 2.1", "Ep 3.1", "Ep 4.1", "Ep 5.1", "Ep 6.1", "Ep 7.7"):
-            self.assertIn(ep_marker, hub_md)
+        self.assertIn("/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins", hub_md)
+        self.assertNotIn("video-lazy-container", hub_md)
+        self.assertNotIn("Expand Complete 36-Episode Syllabus", hub_md)
         self.assertNotIn("<iframe", hub_md)
         # Keep official vendor playlist isolated from @nubenetes-only NotebookLM section
         nube_section = hub_md[hub_md.index(nube_heading):]
         self.assertNotIn("PLfdgU1_-HAx8", nube_section)
 
-        # Homepage Spotlight renders PLfdgU1_-HAx8 cleanly inside the 3-card row with Ep 1.1 thumb
-        self.assertIn('href="/videos/#official-cloud-vendor-video-courses-and-learning-playlists"', idx_md)
+        # Homepage Spotlight renders PLfdgU1_-HAx8 cleanly inside the 3-card row linking to Learning Dimensions
+        self.assertIn('href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins"', idx_md)
         self.assertIn("https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg", idx_md)
         self.assertIn("https://www.youtube.com/playlist?list=PLfdgU1_-HAx8", idx_md)
 
-        # Track subpage labels Microsoft Learn playlist accurately (not misattributed to @nubenetes)
+        # Learning Dimensions subpage keeps the collapsible embedded playlist player with accurate vendor badge
         self.assertIn("Microsoft Learn · Official Vendor Video Playlist", cn_md)
-        self.assertIn("data-video-id=\"playlist-PLfdgU1_-HAx8\"", cn_md)
+        self.assertIn('data-video-id="playlist-PLfdgU1_-HAx8"', cn_md)
 
 
 if __name__ == "__main__":
