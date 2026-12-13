@@ -13,6 +13,11 @@ on:
       - 'data/curation_sources.yaml'
       - 'README.md'
       - 'GEMINI.md'
+      - 'v2-docs/index.md'
+      - 'v2-docs/blueprints.md'
+      - 'v2-docs/api/blueprints.json'
+      - 'v2-docs/api/index.json'
+      - 'docs/images/**'
   workflow_dispatch:
 
 permissions:
