@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 35 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 36 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2655,6 +2655,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Account for asynchronous complexity upfront: bounded **retries &amp; Dead-Letter Queues**, **idempotency keys**, **partition ordering**, and end-to-end trace propagation.
 
 👉 [**Explore the full REST vs. Event-Driven guide in APIs →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [**Compare Messaging &amp; Streaming Brokers →**](message-queue.md#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives)
+
+</details>
+
+  </div>
+</div>
+
+### API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)
+
+!!! info "REST Is the Architectural Style; RESTful Is an API That Truly Implements It"
+    Coined by **[Roy Fielding (2000)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)** as 6 architectural constraints (not a protocol), true **RESTful** compliance culminates at **[Richardson Maturity Model Level 3](https://martinfowler.com/articles/richardsonMaturityModel.html)** by embedding **HATEOAS** links in responses so servers can evolve URLs without breaking clients. In practice, nearly all everyday "REST" APIs stay at **Level 2** (resources + **[HTTP verbs &amp; status codes](https://www.rfc-editor.org/rfc/rfc9110.html)** + **[OpenAPI](https://spec.openapis.org/oas/latest.html)**) for simplicity and speed, reserving Level 3 for long-lived public APIs. Expand below or inspect the full constraint matrix and JSON comparison in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-vs-restful-fielding-constraints-richardson-maturity-model-and-hateoas).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">API Design · Fielding 6 Constraints · Richardson Levels 0–3 · Level 2 vs. Level 3 HATEOAS</span>
+
+[🔌 Open Full-Page Diagram ↗](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔌 Expand REST vs. RESTful (Richardson Maturity Model &amp; HATEOAS) Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: REST vs. RESTful (Richardson Maturity Model)" }
+
+</div>
+
+1. **REST vs. RESTful &amp; [Fielding's 6 Constraints](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)**
+    - REST defines 6 constraints (`Client-Server`, `Stateless`, `Cacheable`, `Uniform Interface`, `Layered System`, `Code on Demand*`); an API is strictly **RESTful** when it honors all uniform-interface rules including hypermedia.
+2. **[Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html) (`Level 0 → Level 3`)**
+    - Advances from `Level 0` (`POST /api` RPC tunnel) and `Level 1` (resource URIs) to `Level 2` (HTTP verbs + status codes) and `Level 3` (**HATEOAS** response links).
+3. **Pragmatic Trade-Off: Level 2 vs. Level 3 (`JSON:API` / HAL)**
+    - Choose **Level 2** for internal microservices, web frontends, and mobile apps (`OpenAPI`-driven); adopt **Level 3 HATEOAS** ([JSON:API](https://jsonapi.org/)) for long-lived public APIs where decoupled URL evolution justifies higher client/server effort.
+
+👉 [**Explore the full REST vs. RESTful blueprint in APIs →**](api.md#architectural-blueprint-rest-vs-restful-fielding-constraints-richardson-maturity-model-and-hateoas) · [**Compare REST vs. Event-Driven →**](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous)
 
 </details>
 

@@ -91,6 +91,68 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[RFC 9110 HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)** · **[OpenAPI Specification](https://spec.openapis.org/oas/latest.html)** · **[AsyncAPI Docs](https://www.asyncapi.com/docs)** · **[CNCF CloudEvents](https://cloudevents.io/)** · **[Transactional Outbox Pattern](https://microservices.io/patterns/data/transactional-outbox.html)** · **[OpenTelemetry Traces](https://opentelemetry.io/docs/concepts/signals/traces/)** · **[OpenTelemetry Messaging SemConv](https://opentelemetry.io/docs/specs/semconv/messaging/)** · [Message Queue and Streaming](message-queue.md) · [Service Mesh](servicemesh.md) · [Kubernetes Networking](kubernetes-networking.md).*
+
+## Architectural Blueprint: REST vs. RESTful — Fielding Constraints, Richardson Maturity Model and HATEOAS
+
+> **Everyone says "REST API" — yet how RESTful is your API in reality?** **[REST (`Representational State Transfer`)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)** is an architectural style defined by **Roy Fielding (2000)** made of 6 architectural constraints — **not a protocol**. A **RESTful** API is one that genuinely satisfies those constraints in practice, including **hypermedia controls (`HATEOAS`)**.
+
+<center markdown="1">
+
+[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)
+
+</center>
+
+### 1. Roy Fielding's 6 Architectural Constraints (`*Optional`)
+
+1. **Client-Server**: Separate user-interface / client concerns from data-storage / server concerns so each evolves independently.
+2. **Stateless**: Every request from client to server must carry all context required to understand and process it — zero server-side session state between calls.
+3. **Cacheable**: Responses explicitly declare cacheability (`Cache-Control`, `ETag` per **[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)**) so clients and intermediaries reuse valid responses safely.
+4. **Uniform Interface**: Standardize resource identification (`URI`), manipulation through representations, self-descriptive messages, and **Hypermedia as the Engine of Application State (`HATEOAS`)**.
+5. **Layered System**: Clients cannot tell whether they communicate directly with the end server or through intermediaries (API Gateways, CDNs, reverse proxies, load balancers).
+6. **Code on Demand** *(Optional)*: Servers can optionally extend client functionality by returning executable code (scripts/applets).
+
+### 2. The [Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html) (Levels 0 to 3)
+
+| Level | Pattern Name | Canonical HTTP Example | Industry Reality &amp; Classification |
+| :--- | :--- | :--- | :--- |
+| **Level 0** | **The Swamp of POX (`HTTP as Tunnel`)** | `POST /api` (`200 OK` with method name inside payload) | **RPC over HTTP** — uses HTTP strictly as a transport pipe without leveraging resources or verbs |
+| **Level 1** | **Resources** | `POST /orders/12` | **One step toward REST** — introduces distinct resource URIs, but still tunnels actions over a single verb (`POST`) |
+| **Level 2** | **HTTP Verbs and Status Codes** | `GET /orders/12` → `200 OK`, `POST /orders` → `201 Created`, `DELETE /orders/12` → `204` | **Everyday "REST" today** — clean, fast, cacheable (`GET`), and universally backed by **[OpenAPI](https://spec.openapis.org/oas/latest.html)**; lacks HATEOAS |
+| **Level 3** | **Hypermedia Controls (`HATEOAS`)** | Response body embeds discoverable links (`_links`, **[JSON:API](https://jsonapi.org/)**) for valid next transitions | **Full RESTful** — client discovers available actions and evolving URIs dynamically from server responses |
+
+### 3. Level 2 ("Everyday REST") vs. Level 3 ("True RESTful") — Trade-Offs and Payload Contrast
+
+```json
+// Level 2 ("Everyday REST"): fast & simple — client must know action URLs beforehand
+{
+  "orderId": 12,
+  "status": "PENDING_PAYMENT",
+  "total": 148.00
+}
+
+// Level 3 ("Full RESTful" with HATEOAS): client discovers valid state transitions dynamically
+{
+  "orderId": 12,
+  "status": "PENDING_PAYMENT",
+  "total": 148.00,
+  "_links": {
+    "self": { "href": "/v2/orders/12", "method": "GET" },
+    "pay":  { "href": "/v2/orders/12/payment", "method": "POST" },
+    "cancel": { "href": "/v2/orders/12", "method": "DELETE" }
+  }
+}
+```
+
+| Selection Criterion | Level 2 — Everyday "REST" API | Level 3 — Full RESTful API (`HATEOAS`) |
+| :--- | :--- | :--- |
+| **Engineering Cost &amp; Speed** | Simple, fast to ship, lightweight JSON, backed natively by **[OpenAPI](https://spec.openapis.org/oas/latest.html)** SDK generators | Higher design/client cost, heavier responses, and fewer teams implement end-to-end hypermedia parsing |
+| **URL Evolution &amp; Coupling** | Clients hardcode paths from docs; renaming URL paths breaks tightly coupled consumers | Server can change endpoint URIs and drive state transitions via links without breaking compliant clients |
+| **When to Choose Each** | **Default choice** for your own web frontend, mobile apps, internal microservices, and most product APIs | **Best reserved** for long-lived public or partner platforms with many independent external consumers |
+
+!!! tip "In Short — Style vs. Compliance"
+    **REST is the architectural style; RESTful is an API that truly implements it.** In day-to-day software engineering, teams often treat *"REST"* and *"RESTful"* as synonyms — the practical distinction is simply how many of Fielding's constraints your API actually honors.
+
+*Official Documentation &amp; Cross-Linked Hubs: **[Roy Fielding Dissertation (REST Architectural Style)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)** · **[Martin Fowler — Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html)** · **[RFC 9110 — HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)** · **[MDN HTTP Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods)** · **[MDN HTTP Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)** · **[OpenAPI Specification](https://spec.openapis.org/oas/latest.html)** · **[JSON:API](https://jsonapi.org/)** · [REST vs. Event-Driven Architecture](#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [Message Queue and Streaming](message-queue.md) · [8 Architecture Patterns Traced Through One Order](introduction.md).*
 """,
     "azure.md": """## Architectural Blueprint: Azure Landing Zones (Core vs. Platform)
 

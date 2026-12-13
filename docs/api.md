@@ -140,6 +140,14 @@
 
 ### REST API Protocol (Representational State Transfer)
 
+> **2026+ Nubenetes Architectural Blueprint — REST vs. RESTful (`Fielding 2000`, `Richardson Maturity Model` &amp; `HATEOAS`):** **REST** is an architectural style built on 6 constraints (not a protocol), whereas **RESTful** means obeying those constraints including **Level 3 hypermedia (`HATEOAS`)** — contrast pragmatic **Level 2** everyday APIs with **Level 3** public APIs in the **[REST vs. RESTful Blueprint](/api/#architectural-blueprint-rest-vs-restful-fielding-constraints-richardson-maturity-model-and-hateoas)**.
+
+<center markdown="1">
+
+[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)
+
+</center>
+
 - [wikipedia: REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 - [geeksforgeeks.org: REST API (Introduction)](https://www.geeksforgeeks.org/node-js/rest-api-introduction)
 - [geeksforgeeks.org: REST API Architectural Constraints](https://www.geeksforgeeks.org/javascript/rest-api-architectural-constraints)
