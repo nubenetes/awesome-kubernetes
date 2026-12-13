@@ -10,21 +10,24 @@
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]"
+    "[ENTERPRISE-STABLE]",
+    "[IAC]"
   ],
   "resources": [
     {
       "title": "itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize",
       "url": "https://itnext.io/generating-transforming-and-patching-kubernetes-configuration-with-kustomize-fb7b02476a1b?gi=058ff53ee08e",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize covering Introduction in Kustomize (itnext.io)."
+      "summary": "Demonstrates declarative configuration management using Kustomize to generate, transform, and patch Kubernetes manifests without templating engines. It covers base-overlay architectures for managing environment-specific configurations cleanly. Kustomize enables native Kubernetes manifest customization while preserving readability."
     },
     {
       "title": "Kubestack Gitops Framework",

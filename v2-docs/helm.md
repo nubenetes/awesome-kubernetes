@@ -20,8 +20,6 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 
 ## Standard Reference
 
-  - [==blog.devops.dev: Stop cloning helm charts! Enough! 🌟==](https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and architectural reference for blog.devops.dev: Stop cloning helm charts! Enough! 🌟 in the Helm ecosystem (blog.devops.dev).
-  - [==itnext.io: Reference Other Values in Helm Chart Values File==](https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and architectural reference for itnext.io: Reference Other Values in Helm Chart Values File in the Helm ecosystem (itnext.io).
   - [blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser](https://blog.devops.dev/hosting-your-own-helm-chart-on-github-with-chart-releaser-a356ac10ce5c?gi=555cc235ace8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser in the Helm ecosystem (blog.devops.dev).
   - [blog.searce.com: Transform Kubernetes Manifests into Helm Chart](https://blog.searce.com/transform-kubernetes-manifests-into-helm-chart-f3d100688423?gi=e3b904bce1f6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.searce.com: Transform Kubernetes Manifests into Helm Chart in the Helm ecosystem (blog.searce.com).
   - [faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟](https://faun.pub/helm-template-actions-functions-and-pipelines-16ed23ed336f?gi=ab56fbd27d79) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟 in the Helm ecosystem (faun.pub).
@@ -235,6 +233,16 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 #### Prometheus Deployment
 
   - **(2023)** [Setup Prometheus Using Helm Chart on Kubernetes](https://devopscube.com/setup-prometheus-helm-chart)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical guide on installing a production-ready Prometheus instance into Kubernetes using Helm. Explains configuring persistent storage claims, setting retention policies, and overriding default ingress objects.
+## Kubernetes
+
+### Helm (4)
+
+#### Chart Management Anti-patterns
+
+  - **(2023)** [==blog.devops.dev: Stop cloning helm charts! Enough! 🌟==](https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This article critiques the anti-pattern of cloning and modifying third-party Helm charts, advocating instead for proper dependency management and umbrella chart patterns. It demonstrates how to leverage chart dependencies and patch configurations cleanly without forking codebases. The architectural benefit is maintainable upstream upgrades and reduced maintenance debt. It promotes robust packaging standards in Kubernetes GitOps workflows.
+#### Value Reference Patterns
+
+  - **(2023)** [==itnext.io: Reference Other Values in Helm Chart Values File==](https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper templates and Go template functions to achieve dynamic configuration inheritance. Architectural trade-offs involve increased template complexity versus configuration DRYness. It is valuable for maintainers of large-scale enterprise Helm charts.
 ## Multi-cluster Management
 
 ### Project Sveltos

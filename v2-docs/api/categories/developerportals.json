@@ -5,14 +5,14 @@
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/developerportals/",
   "resource_count": 81,
-  "fresh_2025_2026_count": 45,
+  "fresh_2025_2026_count": 44,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
-    "[DRP-RESILIENCE]",
     "[ENTERPRISE-STABLE]",
+    "[DRP-RESILIENCE]",
     "[CASE STUDY]",
     "[LEGACY]"
   ],
@@ -319,20 +319,6 @@
       "summary": "A curated catalog of vehicle-related APIs on the RapidAPI platform. It showcases options for vehicle specifications, license plate lookups, VIN decoding, and telematics APIs, providing a hub for rapidly testing mock automotive payloads."
     },
     {
-      "title": "REST Auto API Tutorial",
-      "url": "https://www.high-mobility.com/car-api",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DRP-RESILIENCE]",
-        "[EMERGING]"
-      ],
-      "summary": "REST Auto API Tutorial: Curated technical resource in Developerportals."
-    },
-    {
       "title": "santalucia.es",
       "url": "https://api-market.santalucia.es",
       "year": "2026",
@@ -427,6 +413,20 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An architectural review of the Backend-for-Frontend (BFF) and API Gateway patterns. It details how tailoring dedicated backend gateways to specific user interfaces (web, mobile, IoT) minimizes payload size, decouples frontend release cycles, and limits over-fetching."
+    },
+    {
+      "title": "REST Auto API Tutorial",
+      "url": "https://www.high-mobility.com/car-api",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "The High Mobility REST Auto API tutorial guides developers through interacting with connected vehicle telemetry, locks, and remote commands via standardized web APIs. It emphasizes secure OAuth-based authentication flows and data schema handling for automotive hardware integration. Architectural challenges involve handling intermittent network connectivity and strict latency requirements in mobile environments. It demonstrates modern IoT API integration paradigms."
     },
     {
       "title": "krakend.io: KrakenD framework becomes a Linux Foundation project",

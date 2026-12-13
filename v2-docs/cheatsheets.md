@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Cheat Sheets"
 dimension: "Architectural Foundations"
 resource_count: 190
-fresh_2025_2026_count: 75
+fresh_2025_2026_count: 74
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cheatsheets.md"
@@ -365,6 +365,13 @@ description: "Top Cheatsheets resources for 2026, AI-ranked: Markdown Cheat Shee
 ## Kafka
 
   - [betterprogramming.pub: 15 Kafka CLI Commands For Everyday Programming](https://gmyrianthous.medium.com/kafka-cli-commands-1a135a4ae1bd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for betterprogramming.pub: 15 Kafka CLI Commands For Everyday Programming covering Kafka in Cheatsheets (gmyrianthous.medium.com).
+## Kubernetes
+
+### API Reference
+
+#### Kubernetes V1.28 API
+
+  - **(2023)** [manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The Kubernetes v1.28 API reference manual details core resource schemas, CRDs, and endpoint specifications for the container orchestration control plane. It serves as the definitive schema authority for cluster administrators, operators, and controller developers. Understanding these resource definitions is critical for building custom controllers and validating manifest structures. It directly supports Kubernetes extensibility and Operator pattern implementations.
 ## Kubernetes and Scaling
 
 ### Resource Management
@@ -379,7 +386,6 @@ description: "Top Cheatsheets resources for 2026, AI-ranked: Markdown Cheat Shee
 ## Kubernetes Knowledge Hubs And Glossary
 
   - [==manifests.io 🌟==](https://www.manifests.io/kubernetes/1.37) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — [manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28/)
-  - **(2026)** [manifests.io/kubernetes/1.28](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — manifests.io/kubernetes/1.28: Curated technical resource in Cheatsheets.
 ## Maven Cheat Sheets
 
   - [jrebel.com/blog/maven-cheat-sheet](https://www.jrebel.com/blog/maven-cheat-sheet)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for jrebel.com/blog/maven-cheat-sheet covering Maven Cheat Sheets in Cheatsheets (jrebel.com).
@@ -400,7 +406,7 @@ description: "Top Cheatsheets resources for 2026, AI-ranked: Markdown Cheat Shee
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - Moving Average, Max, Min, etc (Aggregation Over Time)](https://iximiuz.com/en/posts/prometheus-functions-agg-over-time) <span class='md-tag md-tag--warning'>[PROMQL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A technical guide for applying aggregate-over-time algorithms inside Prometheus. Curator Insight highlights performance metrics monitoring. Live Grounding confirms these specific metrics equations are critical for building standard Grafana dashboards.
 ## Orchestration
 
-### Kubernetes
+### Kubernetes (1)
 
 #### CLI Management
 
@@ -456,7 +462,7 @@ description: "Top Cheatsheets resources for 2026, AI-ranked: Markdown Cheat Shee
 
 ### Container Orchestration (1)
 
-#### Kubernetes (1)
+#### Kubernetes (2)
 
   - **(2026)** [garba.org: Kubernetes Pod Life Cycle Cheat Sheet](https://garba.org/posts/2018/k8s_pod_lc) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical breakdown of Pod lifecycle states, start probes, and termination parameters. Curator Insight notes its value in troubleshooting restart loops. Live Grounding underscores how pod lifecycles affect blue-green deployment strategies.
   - **(2026)** [https://dev.to/aurelievache: Understanding Kubernetes: part 1 – Pods](https://dev.to/aurelievache/kubernetes-sketchnotes-pods-4ib0)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An illustrated sketchnote guide mapping the basic structures and concepts of Kubernetes Pods. Curator Insight praises the clarity of visual-oriented learning. Live Grounding confirms its heavy usage as an onboarding tool for junior engineers.

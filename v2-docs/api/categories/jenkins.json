@@ -5,11 +5,11 @@
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/jenkins/",
   "resource_count": 312,
-  "fresh_2025_2026_count": 87,
+  "fresh_2025_2026_count": 85,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[EMERGING]",
     "[GUIDE]",
@@ -214,6 +214,36 @@
       "summary": "A specialized Jenkins plugin designed to coordinate container deployment pipelines, allowing seamless application delivery onto Kubernetes clusters. It handles cluster authentication, manifest interpolation, and rollout verification, although modern enterprise GitOps architectures have largely transitioned target deployments to ArgoCD or Flux."
     },
     {
+      "title": "faun.pub: Set up Jenkins on a Kubernetes Cluster",
+      "url": "https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9dbf0",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "This architectural guide covers deploying Jenkins masters and dynamic worker agents on a Kubernetes cluster using persistent volumes and Helm charts. It highlights the elastic scaling of build agents using the Kubernetes plugin, spinning up isolated pods per build job. The trade-off involves managing Jenkins control plane state while benefiting from ephemeral compute resources. It bridges legacy automation tooling with cloud-native infrastructure."
+    },
+    {
+      "title": "inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration",
+      "url": "https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-95b8e894a110?gi=06ee14792654",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This tutorial demonstrates setting up functional CI/CD pipelines in minutes using minimal YAML configuration templates. It focuses on streamlined syntax, rapid runner execution, and automated testing hooks. The architectural benefit is reduced onboarding friction for development teams adopting continuous delivery. It aligns with modern lightweight automation standards."
+    },
+    {
       "title": "openshift-client",
       "url": "https://plugins.jenkins.io/openshift-client",
       "year": "2022",
@@ -251,32 +281,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A specialized Jenkins plugin designed to continuously synchronize Jenkins Job states, configurations, and build logs directly with OpenShift’s Build configurations and pipelines. By unifying build states, it provides developers with a single dashboard experience within the native OpenShift console interface."
-    },
-    {
-      "title": "faun.pub: Set up Jenkins on a Kubernetes Cluster",
-      "url": "https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9dbf0",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for faun.pub: Set up Jenkins on a Kubernetes Cluster in the Jenkins ecosystem (faun.pub)."
-    },
-    {
-      "title": "inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration",
-      "url": "https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-95b8e894a110?gi=06ee14792654",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration in the Jenkins ecosystem (towardsdev.com)."
     },
     {
       "title": "kubernetes-plugin: Kubernetes plugin for Jenkins 🌟",

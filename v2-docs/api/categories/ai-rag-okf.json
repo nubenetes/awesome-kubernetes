@@ -83,6 +83,22 @@
       "summary": "$30 (~€27.60), 3h focused lab on building domain-aware RAG benchmarks, synthetic test datasets, retrieval precision/recall checks, and LLM-as-a-Judge evaluation pipelines."
     },
     {
+      "title": "Graphify: Deterministic Vectorless Codebase and Multimodal Knowledge Graph",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 160531,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[GRAPHRAG]",
+        "[MCP]"
+      ],
+      "summary": "Open-source AI agent skill and MCP server that converts codebases, SQL schemas, Terraform configs, docs, and PDFs into a deterministic AST-parsed knowledge graph without a vector store."
+    },
+    {
       "title": "GitHub: infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "year": "2026",
@@ -204,6 +220,22 @@
       "summary": "High-performance Rust vector and hybrid search engine featuring binary/scalar quantization, sparse + dense fusion, payload filtering, and native Kubernetes horizontal sharding."
     },
     {
+      "title": "Graphiti Core v0.32.0 - Bi-Temporal Knowledge Graph Engine",
+      "url": "https://github.com/getzep/graphiti/releases/tag/v0.32.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 33523,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[GRAPHRAG]",
+        "[MCP]"
+      ],
+      "summary": "Core Python library release of Graphiti introducing group-scoped graph operations required by the MCP v1.1.x series."
+    },
+    {
       "title": "GitHub: topoteretes/cognee",
       "url": "https://github.com/topoteretes/cognee",
       "year": "2026",
@@ -247,6 +279,21 @@
         "[LLM]"
       ],
       "summary": "Stateful Agent OS enabling LLMs to explicitly manage their own tiered memory hierarchy (in-context core memory vs archival recall storage) across long-running autonomous tasks."
+    },
+    {
+      "title": "Ragas v0.4.4",
+      "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 16600,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[RAG]"
+      ],
+      "summary": "Critical security and compatibility release for the Ragas RAG/agent evaluation library fixing SSRF CVE-2026-6587 and restoring langchain-community 0.4 and Claude/OpenAI support."
     },
     {
       "title": "GitHub: deepset-ai/haystack",
@@ -611,36 +658,6 @@
       "summary": "Apache 2.0 500M and 2B vision-language models from IBM converting page images directly into DocLang structured markup—preserving tables, LaTeX formulas, reading order, and bounding boxes for RAG pipelines."
     },
     {
-      "title": "Graphify: Deterministic Vectorless Codebase and Multimodal Knowledge Graph",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GRAPHRAG]",
-        "[MCP]"
-      ],
-      "summary": "Open-source AI agent skill and MCP server that converts codebases, SQL schemas, Terraform configs, docs, and PDFs into a deterministic AST-parsed knowledge graph without a vector store."
-    },
-    {
-      "title": "Graphiti Core v0.32.0 - Bi-Temporal Knowledge Graph Engine",
-      "url": "https://github.com/getzep/graphiti/releases/tag/v0.32.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GRAPHRAG]",
-        "[MCP]"
-      ],
-      "summary": "Core Python library release of Graphiti introducing group-scoped graph operations required by the MCP v1.1.x series."
-    },
-    {
       "title": "How AI Agents Remember Everything (Mem0, Graphiti & Letta)",
       "url": "https://www.youtube.com/shorts/OrOifrNAO64",
       "year": "2026",
@@ -728,20 +745,6 @@
         "[EMERGING]"
       ],
       "summary": "This video details a Zero-Trust RAG architecture designed to prevent enterprise AI data leaks by utilizing Microsoft Foundry IQ, Azure AI Search document-level security trimming, and Microsoft Entra ID OAuth 2.0 On-Behalf-Of (OBO) delegated tokens. It enforces ACL and RBAC filtering directly across data sources like ADLS Gen2, Blob Storage, and SharePoint prior to prompt assembly, ensuring users only retrieve data they are explicitly authorized to access."
-    },
-    {
-      "title": "Improving Developer Experience in the Age of Agents",
-      "url": "https://weaviate.io/blog/developer-experience-agentic-age",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[RAG]"
-      ],
-      "summary": "Empirical engineering analysis by Weaviate on adapting technical documentation, SDK guidance, and Markdown endpoints for AI coding agents."
     }
   ]
 }

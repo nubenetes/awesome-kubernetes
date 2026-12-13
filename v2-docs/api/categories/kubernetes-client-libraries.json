@@ -10,8 +10,8 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
-    "[LEGACY]",
     "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
     "[EMERGING]",
     "[CASE STUDY]"
   ],
@@ -33,7 +33,7 @@
     {
       "title": "itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟",
       "url": "https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -41,20 +41,21 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟 covering Java Clients for Kubernetes in Kubernetes Client Libraries (itnext.io)."
+      "summary": "This architectural comparison evaluates Fabric8 versus the official Kubernetes Java client library for JVM-based applications interacting with cluster APIs. It analyzes builder patterns, CRD generation support, fluent APIs, and asynchronous performance characteristics. The trade-off involves Fabric8's rich feature set versus the official client's strict API alignment. It guides Java developers in selecting robust client libraries for operator development."
     },
     {
       "title": "levelup.gitconnected.com: First Try on Java Operator SDK",
       "url": "https://levelup.gitconnected.com/first-try-on-java-operator-sdk-5a07f30771de?gi=3695a278e444",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: First Try on Java Operator SDK covering Fabric8 Java Client for Kubernetes in Kubernetes Client Libraries (levelup.gitconnected.com)."
+      "summary": "This tutorial explores the Java Operator SDK, providing a walkthrough for building custom Kubernetes controllers and operators using Java and the Fabric8 client. It highlights event-driven reconciliation loops, dependency injection, and CRD status management. The architectural advantage allows enterprise Java teams to author custom controllers without mastering Go. It expands the accessibility of the Kubernetes Operator pattern across language ecosystems."
     },
     {
       "title": "kubernetes/client-go: Go client for Kubernetes 🌟",
@@ -194,11 +195,12 @@
       "url": "https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.1",
       "year": "2026",
       "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
+      "gh_stars": 11685,
+      "gh_license": "MPL-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]"
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
       ],
       "summary": "Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1."
     },

@@ -112,19 +112,25 @@ description: "Top Kubernetes Client Libraries resources for 2026, AI-ranked: cdk
 #### Maven Integration
 
   - **(2025)** [**JKube**](https://eclipse.dev/jkube) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Eclipse JKube is a collection of plugins and libraries used for building container images and generating Kubernetes manifests out of Java projects. Successor to the popular Fabric8 Maven Plugin, it integrates natively into Maven and Gradle builds. In 2026, it remains a robust enterprise choice for teams seeking to automate image builds and deployments directly from their existing JVM build pipelines.
-## Fabric8 Java Client For Kubernetes
-
-  - [==levelup.gitconnected.com: First Try on Java Operator SDK==](https://levelup.gitconnected.com/first-try-on-java-operator-sdk-5a07f30771de?gi=3695a278e444) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: First Try on Java Operator SDK covering Fabric8 Java Client for Kubernetes in Kubernetes Client Libraries (levelup.gitconnected.com).
 ## Go Clients For Kubernetes
 
   - [blog.devgenius.io: Learn Kubernetes Programming — Part 1](https://blog.devgenius.io/learn-kubernetes-programming-part-1-7384e5f3c481?gi=2241474fe428) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Learn Kubernetes Programming — Part 1 covering Go Clients for Kubernetes in Kubernetes Client Libraries (blog.devgenius.io).
   - [itnext.io: Writing a Kubernetes CLI in Go](https://itnext.io/writing-a-kubernetes-cli-in-go-a3970ad58299?gi=1679d538877a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Writing a Kubernetes CLI in Go covering Go Clients for Kubernetes in Kubernetes Client Libraries (itnext.io).
-## Java Clients For Kubernetes
-
-  - [==itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟==](https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟 covering Java Clients for Kubernetes in Kubernetes Client Libraries (itnext.io).
 ## Java Operator SDK
 
-  - **(2026)** [Talos pkg/machinery v1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1.
+  - **(2026)** [Talos pkg/machinery v1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.1) <span class='md-tag md-tag--info'>⭐ 11685</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-fdaefc51" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 2 L 10 8 L 20 12 L 30 4 L 40 7 L 50 5" fill="none" stroke="url(#spark-grad-fdaefc51)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Pre-release Go SDK and machine configuration schema module (`pkg/machinery`) for Talos Linux v1.15.0-beta.1.
+## Kubernetes
+
+### Client Libraries
+
+#### Java Clients fabric8 Vs Official
+
+  - **(2022)** [==itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟==](https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This architectural comparison evaluates Fabric8 versus the official Kubernetes Java client library for JVM-based applications interacting with cluster APIs. It analyzes builder patterns, CRD generation support, fluent APIs, and asynchronous performance characteristics. The trade-off involves Fabric8's rich feature set versus the official client's strict API alignment. It guides Java developers in selecting robust client libraries for operator development.
+### Operator SDK
+
+#### Java Operator SDK (1)
+
+  - **(2022)** [==levelup.gitconnected.com: First Try on Java Operator SDK==](https://levelup.gitconnected.com/first-try-on-java-operator-sdk-5a07f30771de?gi=3695a278e444) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This tutorial explores the Java Operator SDK, providing a walkthrough for building custom Kubernetes controllers and operators using Java and the Fabric8 client. It highlights event-driven reconciliation loops, dependency injection, and CRD status management. The architectural advantage allows enterprise Java teams to author custom controllers without mastering Go. It expands the accessibility of the Kubernetes Operator pattern across language ecosystems.
 ## Kubernetes Development
 
 ### Code Generation

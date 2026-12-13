@@ -125,9 +125,6 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - **(2023)** [Setup Prometheus Using Helm Chart on Kubernetes](https://devopscube.com/setup-prometheus-helm-chart)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical guide on installing a production-ready Prometheus instance into Kubernetes using Helm. Explains configuring persistent storage claims, setting retention policies, and overriding default ingress objects.
 ## Introduction
 
-  - [==aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes==](https://aws.plainenglish.io/mastering-monitoring-the-complete-guide-to-using-prometheus-and-grafana-with-kubernetes-e53d8306123d?gi=779256015eab) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes covering Introduction in Kubernetes Monitoring (aws.plainenglish.io).
-  - [==blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig==](https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig covering Introduction in Kubernetes Monitoring (blog.devops.dev).
-  - [==signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟==](https://signoz.io/blog/opentelemetry-kubernetes) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟 covering Introduction in Kubernetes Monitoring (signoz.io).
   - [awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm](https://awstip.com/monitoring-your-eks-cluster-with-the-power-of-prometheus-and-grafana-through-helm-%EF%B8%8F-1e8dc1ad5620?gi=d247862505d1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Monitoring Your EKS Cluster with the Power of Prometheus and Grafana through Helm covering Introduction in Kubernetes Monitoring (awstip.com).
   - [faun.pub: Becoming DevOps — Observability](https://faun.pub/becoming-devops-observability-152b292c05b9?gi=20fd2ff1af79) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Becoming DevOps — Observability covering Introduction in Kubernetes Monitoring (faun.pub).
   - [itnext.io: How to tackle Kubernetes observability challenges with Pixie](https://itnext.io/how-to-tackle-kubernetes-observability-challenges-with-pixie-4c6414ca913?gi=4274967ca73d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: How to tackle Kubernetes observability challenges with Pixie covering Introduction in Kubernetes Monitoring (itnext.io).
@@ -138,6 +135,11 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - [cncf.io: Avoiding Kubernetes cluster outages with synthetic monitoring](https://www.cncf.io/blog/2021/08/10/avoiding-kubernetes-cluster-outages-with-synthetic-monitoring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Avoiding Kubernetes cluster outages with synthetic monitoring covering Introduction in Kubernetes Monitoring (cncf.io).
 ## Kubernetes (3)
 
+### Monitoring
+
+#### Prometheus Metrics
+
+  - **(2022)** [==blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig==](https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This architectural overview examines Prometheus metrics collection within Kubernetes clusters, covering ServiceMonitors, PodMonitors, and scraping topologies via the Prometheus Operator. It details how time-series data is ingested from microservice pods and infrastructure components for observability. The trade-off requires careful cardinality management to prevent metric storage bloat. It is a foundational reference for cloud-native monitoring and alerting stacks.
 ### Resource Management
 
 #### CPU Throttling
@@ -152,11 +154,8 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - [cncf.io: Logging in Kubernetes: EFK vs PLG Stack](https://www.cncf.io/blog/2020/07/27/logging-in-kubernetes-efk-vs-plg-stack)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Logging in Kubernetes: EFK vs PLG Stack covering Kubernetes Logging in Kubernetes Monitoring (cncf.io).
 ## Kubernetes Metrics
 
+  - **(2026)** [NVIDIA DCGM Exporter 4.10.0](https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0) <span class='md-tag md-tag--info'>⭐ 1953</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-b4a67107" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 12 L 10 10 L 20 13 L 30 13 L 40 11 L 50 2" fill="none" stroke="url(#spark-grad-b4a67107)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="2" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands.
   - **(2026)** [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kubernetes Blog guide demonstrating how Linux Pressure Stall Information (PSI) metrics expose hidden CPU contention and CFS throttling in latency-sensitive workloads.
-  - **(2026)** [NVIDIA DCGM Exporter 4.10.0](https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands.
-## Kubeshark
-
-  - [==kubeshark.co==](https://erp.immo-pop.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for kubeshark.co covering kubeshark in Kubernetes Monitoring (erp.immo-pop.com).
 ## Log Management and Diagnostics
 
 ### Audit Logging
@@ -247,6 +246,16 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 #### Telegraf
 
   - **(2021)** [influxdata.com: Expand Kubernetes Monitoring with Telegraf Operator](https://www.influxdata.com/blog/expand-kubernetes-monitoring-telegraf-operator)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural blueprint detailing how to auto-inject Telegraf sidecar containers into application pods using a specialized Kubernetes Operator. Streamlines deep telemetry collection across heterogeneous clusters without requiring manual deployment manifests modifications.
+### Monitoring (1)
+
+#### Prometheus and Grafana
+
+  - **(2023)** [==aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes==](https://aws.plainenglish.io/mastering-monitoring-the-complete-guide-to-using-prometheus-and-grafana-with-kubernetes-e53d8306123d?gi=779256015eab) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This comprehensive guide explores architectural patterns for implementing cluster-wide telemetry using Prometheus and Grafana within cloud-native environments. It details the setup of metric scrapers, alerting rules, and dashboard provisioning to maintain high visibility into pod performance. Production trade-offs involve balancing high-cardinality metric storage costs against query performance in large-scale Kubernetes deployments.
+### Network Diagnostics
+
+#### Kubeshark
+
+  - [==kubeshark.co==](https://erp.immo-pop.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Examines real-time API traffic visualization and packet inspection inside Kubernetes clusters using modern diagnostic tools. The tool functions as an in-cluster packet analyzer, leveraging lightweight daemon sets to capture Layer 7 protocols without modifying application code. Production teams weigh the deep visibility benefits against potential kernel-space resource footprints.
 ### Networking
 
 #### Deep Packet Inspection
@@ -260,6 +269,11 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 #### Interoperability
 
   - **(2022)** [Prometheus and OpenTelemetry Compatibility Issues](https://thenewstack.io/prometheus-and-opentelemetry-just-couldnt-get-along) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Critically analyzes the historical divergence and friction between Prometheus metrics conventions and OpenTelemetry metrics data models. Explores alignment efforts, such as native OTLP support in Prometheus, to achieve semantic parity across enterprise cloud-native telemetry pipelines.
+### Tracing
+
+#### Opentelemetry
+
+  - **(2023)** [==signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟==](https://signoz.io/blog/opentelemetry-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — A detailed technical tutorial on deploying OpenTelemetry collectors for centralized cluster monitoring and distributed tracing across microservices. It highlights the architectural shift from legacy agent silos to standardized OTLP pipelines compatible with modern observability backends. Key operational considerations include managing collector memory overhead and sampling rates under high network throughput.
 ## Observability and Monitoring
 
 ### Grafana
@@ -281,7 +295,7 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 #### Prometheus Operator
 
   - **(2024)** [==grafana.com: How to monitor Kubernetes clusters with the Prometheus Operator==](https://grafana.com/blog/how-to-monitor-kubernetes-clusters-with-the-prometheus-operator) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Comprehensive configuration guide for deploying and managing the Prometheus Operator on Kubernetes. Demonstrates configuring ServiceMonitor and PodMonitor custom resources to automate collection of dynamic microservice targets.
-## Opentelemetry
+## Opentelemetry (1)
 
   - **(2026)** [Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead](https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT.
   - **(2026)** [OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo](https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural deep dive on how OpenChoreo's hexagonal Observer plane uses OpenTelemetry Collector for distributed tracing and persistent, enriched Kubernetes events.

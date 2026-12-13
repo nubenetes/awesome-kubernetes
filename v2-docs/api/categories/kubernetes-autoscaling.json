@@ -33,7 +33,7 @@
     {
       "title": "chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟",
       "url": "https://chrisedwardrego.medium.com/kubernetes-autoscaling-series-cluster-autoscaler-5d60c10c3dc1",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -41,7 +41,7 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟 covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling (chrisedwardrego.medium.com)."
+      "summary": "This deep-dive covers the Kubernetes Cluster Autoscaler, explaining how it dynamically adjusts node pool sizes based on pending pod resource requests and node utilization thresholds. It details integration mechanics with cloud provider auto-scaling groups and un-schedulable pod triggers. The architectural trade-off involves tuning scaling cooldown periods to prevent cluster thrashing. It is a fundamental component for cost-efficient cloud-native resource management."
     },
     {
       "title": "github.com/kedacore/keda/issues/2214",
@@ -108,6 +108,19 @@
       "summary": "The Kubernetes v1.37 release introduces an Alpha feature enabling scheduler preemption for in-place Pod resizing, fundamentally altering legacy static resource allocation paradigms. By allowing kube-scheduler to preempt lower-priority workloads, the control plane can now satisfy increased CPU or memory requests for critical pods without triggering disruptive container restarts. * **Curator Insight**: This capability is particularly transformative for stateful operators and 2026-era AI/ML inference workloads, where pod termination incurs severe latency penalties due to prolonged model-weight loading into GPU memory. * **Architectural Trade-offs**: While providing seamless vertical autoscaling integration, cluster administrators must rigorously define `PriorityClass` hierarchies and resource quotas to prevent cascading eviction storms when system-wide node utilization peaks."
     },
     {
+      "title": "Karpenter v1.15.2 Release",
+      "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2308,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs."
+    },
+    {
       "title": "alexandre-vazquez.com: Kubernetes HPA Best Practices: Metrics, CPU & Memory Examples",
       "url": "https://alexandre-vazquez.com/kubernetes-hpa-best-practices",
       "year": "2026",
@@ -132,19 +145,6 @@
         "[EMERGING]"
       ],
       "summary": "GKE control-plane and Cluster Autoscaler engineering enhancements enabling self-service burst scaling to 5,000 nodes in under five minutes without support tickets."
-    },
-    {
-      "title": "Karpenter v1.15.2 Release",
-      "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Stability and security patch release for Kubernetes SIGs Karpenter fixing NodeClaim state healing and Go runtime CVEs."
     },
     {
       "title": "github.com/jthomperoo: Predictive Horizontal Pod Autoscaler",

@@ -87,7 +87,6 @@ description: "Top kubectl Commands resources for 2026, AI-ranked: complete-alias
   - [Copy secrets between namespaces](https://stackoverflow.com/questions/55515594/is-there-a-way-to-share-a-configmap-in-kubernetes-between-namespaces)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Copy secrets between namespaces covering Copy secrets in kubernetes between namespaces in Kubectl Commands (stackoverflow.com).
 ### Introduction
 
-  - [==itnext.io: How to Restart Kubernetes Pods With Kubectl 🌟==](https://itnext.io/how-to-restart-kubernetes-pods-with-kubectl-2a7834a6b961?gi=f0dc7a811eeb) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: How to Restart Kubernetes Pods With Kubectl 🌟 covering Introduction in Kubectl Commands (itnext.io).
   - [awstip.com: Kubernetes — Creating deployments via command line and with YAML files](https://awstip.com/kubernetes-creating-deployments-via-command-line-and-with-yaml-files-783eaad7b3be?gi=bccab80596c6) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Kubernetes — Creating deployments via command line and with YAML files covering Introduction in Kubectl Commands (awstip.com).
   - [blog.devgenius.io: K8s — Manage Multiple Clusters Using kubectl at Scale](https://blog.devgenius.io/k8s-manage-multiple-clusters-using-kubectl-at-scale-9f200c692099?gi=05153fdb0788) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: K8s — Manage Multiple Clusters Using kubectl at Scale covering Introduction in Kubectl Commands (blog.devgenius.io).
   - [pixelstech.net: Update & Delete Kubernetes resources in one-line command](https://www.pixelstech.net/article/1604225312-Update-&amp-Delete-Kubernetes-resources-in-one-line-command)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for pixelstech.net: Update & Delete Kubernetes resources in one-line command covering Introduction in Kubectl Commands (pixelstech.net).
@@ -97,11 +96,16 @@ description: "Top kubectl Commands resources for 2026, AI-ranked: complete-alias
 ### Kubectl Exec
 
   - [itnext.io: Connect to containers using Kubectl Exec](https://itnext.io/connect-to-containers-using-kubectl-exec-b1fb5c171f03?gi=b92128dbb7b2) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Connect to containers using Kubectl Exec covering kubectl exec in Kubectl Commands (itnext.io).
-### Kubectl Explain
-
-  - [==itnext.io: Using ‘kubectl explain’ for Custom Resources==](https://itnext.io/understanding-kubectl-explain-9d703396cc8?gi=45cba007f649) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Using ‘kubectl explain’ for Custom Resources covering Kubectl explain in Kubectl Commands (itnext.io).
 ## Kubernetes (3)
 
+### CLI Commands
+
+#### Kubectl Explain
+
+  - **(2022)** [==itnext.io: Using ‘kubectl explain’ for Custom Resources==](https://itnext.io/understanding-kubectl-explain-9d703396cc8?gi=45cba007f649) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This article details how to leverage `kubectl explain` to inspect custom resource definitions (CRDs) and native Kubernetes API schemas directly from the command line. It explains recursive schema traversal and field documentation discovery without external web lookups. The architectural benefit is accelerated operator development and manifest debugging. It is a vital utility skill for Kubernetes platform engineers.
+#### Pod Lifecycle Management
+
+  - **(2022)** [==itnext.io: How to Restart Kubernetes Pods With Kubectl 🌟==](https://itnext.io/how-to-restart-kubernetes-pods-with-kubectl-2a7834a6b961?gi=f0dc7a811eeb) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This technical reference explains various methods to restart Kubernetes pods using `kubectl`, covering rolling restarts via deployments, statefulset pod deletion, and imperative command patterns. It clarifies the distinction between graceful termination and immediate pod eviction. The architectural significance lies in operational troubleshooting and forcing configuration re-loads without downtime. It is an essential day-2 operations cheat sheet for Kubernetes administrators.
 ### Developer Experience (1)
 
 #### Container Builds

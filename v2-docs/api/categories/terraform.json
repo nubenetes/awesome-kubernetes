@@ -9,8 +9,8 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
     "[IAC]",
     "[TERRAFORM]",
     "[LEGACY]",
@@ -497,6 +497,35 @@
       "summary": "Examines the governance, coordination, and structural methodologies required for collaborative Terraform operations within growing development teams. Covers essential components like remote state management, distributed state locking, pull-request code review workflows, and decoupled environments. Live grounding highlights that without these collaborative controls, engineering organizations frequently face state corruption issues and deployment race conditions."
     },
     {
+      "title": "faun.pub: 5 Best Terraform Tools That You Need in 2022 🌟",
+      "url": "https://faun.pub/5-best-terraform-tools-that-you-need-in-2022-a3db2334c524?gi=17eafd682403",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[IAC]"
+      ],
+      "summary": "A curated review of top-tier Terraform ecosystem tools designed to enhance state management, validation, and security compliance. It evaluates utilities that bridge gaps in native Terraform workflows, such as cost estimation and linting engines. Platform engineers leverage these tools to scale secure Infrastructure as Code practices."
+    },
+    {
+      "title": "itnext.io: Build EKS cluster with Terraform 🌟",
+      "url": "https://itnext.io/build-an-eks-cluster-with-terraform-d35db8005963?gi=0ff5e22cd287",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]"
+      ],
+      "summary": "A comprehensive boilerplate guide for provisioning production-grade Amazon EKS clusters using Terraform. It configures VPC networking, IAM roles, node groups, and cluster add-ons declaratively. Platform teams utilize this framework to accelerate secure, repeatable Kubernetes cluster deployments on AWS."
+    },
+    {
       "title": "terraform.io: Refactoring",
       "url": "https://developer.hashicorp.com/terraform/language/modules/develop/refactoring",
       "year": "2022",
@@ -510,56 +539,34 @@
       "summary": "Official reference for Terraform's native refactoring features, specifically the \"moved\" block introduced in version 1.1. These blocks allow engineers to rename resources or transfer them to nested modules without manual, error-prone state surgical operations via CLI. Live grounding highlights its role in continuous integration pipelines, where state migration must be safe, declarative, and collision-free."
     },
     {
-      "title": "faun.pub: 5 Best Terraform Tools That You Need in 2022 🌟",
-      "url": "https://faun.pub/5-best-terraform-tools-that-you-need-in-2022-a3db2334c524?gi=17eafd682403",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for faun.pub: 5 Best Terraform Tools That You Need in 2022 🌟 in the Terraform ecosystem (faun.pub)."
-    },
-    {
-      "title": "itnext.io: Build EKS cluster with Terraform 🌟",
-      "url": "https://itnext.io/build-an-eks-cluster-with-terraform-d35db8005963?gi=0ff5e22cd287",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Build EKS cluster with Terraform 🌟 covering Terraform EKS Boilerplates in Terraform (itnext.io)."
-    },
-    {
       "title": "towardsaws.com: Creating a Bastion Host for Secure Access to Your AWS Infrastructure with Terraform",
       "url": "https://towardsaws.com/creating-a-bastion-host-for-secure-access-to-your-aws-infrastructure-with-terraform-17ee287bb3d?gi=6e2f0315bfe5",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]"
       ],
-      "summary": "Technical documentation and implementation reference for towardsaws.com: Creating a Bastion Host for Secure Access to Your AWS Infrastructure with Terraform covering Terraform and AWS in Terraform (towardsaws.com)."
+      "summary": "An implementation blueprint for provisioning a secure AWS Bastion Host utilizing Terraform modules and strict security group parameters. It establishes hardened network perimeters for administrative access to private VPC subnets. Cloud architects rely on this pattern to enforce zero-trust access principles."
     },
     {
       "title": "towardsaws.com: Import Existing AWS Infrastructure to Terraform",
       "url": "https://towardsaws.com/import-existing-aws-architecture-to-terraform-368b66c48275?gi=a4d271293d36",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]"
       ],
-      "summary": "Technical documentation and architectural reference for towardsaws.com: Import Existing AWS Infrastructure to Terraform in the Terraform ecosystem (towardsaws.com)."
+      "summary": "A technical walkthrough detailing strategies for importing pre-existing AWS cloud resources into Terraform state files using import blocks and CLI commands. It addresses drift management and state syntax mapping for brownfield environments. This technique is critical for organizations transitioning unmanaged infrastructure into declarative pipelines."
     },
     {
       "title": "blog.gruntwork.io: Terraform tips & tricks: loops, if-statements, and gotchas",

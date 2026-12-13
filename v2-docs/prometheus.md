@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Prometheus"
 dimension: "Architectural Foundations"
 resource_count: 139
-fresh_2025_2026_count: 40
+fresh_2025_2026_count: 39
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md"
@@ -193,8 +193,6 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
   - **(2020)** [grafana-6.7.2-1.x86_64.rpm](https://grafana.com)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy RPM binary package of Grafana 6.7.2. Kept as a reference point for historical dashboards and older enterprise network configurations.
 ## Introduction (1)
 
-  - [==blog.devops.dev: How to Monitor your Application using Prometheus 🌟==](https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for blog.devops.dev: How to Monitor your Application using Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev).
-  - [==blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟==](https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev).
   - [blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA](https://blog.devops.dev/deploying-prometheus-and-grafana-in-a-multi-node-kubernetes-cluster-and-auto-scaling-with-keda-eccecfbd8950?gi=762526e7e461) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA covering Introduction in Prometheus (blog.devops.dev).
   - [blog.devops.dev: Observability Concept in Prometheus](https://blog.devops.dev/observability-concept-in-prometheus-9f0093fa7495?gi=8cd86782784d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Observability Concept in Prometheus covering Introduction in Prometheus (blog.devops.dev).
   - [blog.devops.dev: Observability: Better CI for your prometheus alerts with pint instead of promtool 🌟](https://blog.devops.dev/observability-better-ci-for-your-prometheus-alerts-32aaea3b3d77?gi=cc7605b482a2) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Observability: Better CI for your prometheus alerts with pint instead of promtool 🌟 covering Introduction in Prometheus (blog.devops.dev).
@@ -208,6 +206,13 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
   - [Ensure High Availability and Uptime With Kubernetes Horizontal Pod Autoscaler (HPA) and Prometheus](https://dzone.com/articles/ensure-high-availability-and-uptime-with-kubernete)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Ensure High Availability and Uptime With Kubernetes Horizontal Pod Autoscaler (HPA) and Prometheus covering Introduction in Prometheus (dzone.com).
   - [Monitoring Self-Destructing Apps Using Prometheus](https://dzone.com/articles/prometheus-collectors)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Monitoring Self-Destructing Apps Using Prometheus covering Introduction in Prometheus (dzone.com).
   - [Set Up and Integrate Prometheus With Grafana for Monitoring.](https://dzone.com/articles/monitoring-using-spring-boot-20-prometheus-and-gra)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Set Up and Integrate Prometheus With Grafana for Monitoring. covering Introduction in Prometheus (dzone.com).
+## Messaging
+
+### Message Brokers (1)
+
+#### Activemq (1)
+
+  - **(2024)** [Apache ActiveMQ Artemis Metrics](https://artemis.apache.org/components/artemis/documentation/latest/metrics.html) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official documentation detailing the metrics exposure mechanisms for Apache ActiveMQ Artemis brokers. It outlines telemetry integration points compatible with Prometheus and JMX endpoints for queue depth and throughput tracking. Architects use this reference to enforce robust messaging SLOs in high-concurrency event-driven systems.
 ## Middleware
 
 ### Messaging Orchestration
@@ -269,6 +274,10 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 #### Interoperability
 
   - **(2026)** [==Telegraf Prometheus Output Plugin==](https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client) <span class='md-tag md-tag--info'>⭐ 17891</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-6d66d1c2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 2 L 10 2 L 20 7 L 30 12 L 40 3 L 50 4" fill="none" stroke="url(#spark-grad-6d66d1c2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="4" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API.
+#### Prometheus (2)
+
+  - **(2023)** [==blog.devops.dev: How to Monitor your Application using Prometheus 🌟==](https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article bridges the gap between raw application runtimes and centralized monitoring planes.
+  - **(2023)** [==blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟==](https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> — An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor definitions to automate dynamic target discovery. Production architectures benefit from its standardized approach to JVM telemetry and health aggregation.
 ### Monitoring
 
 #### Metrics Collection
@@ -308,7 +317,7 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 #### Zero-code Instrumentation
 
   - **(2021)** [thenewstack.io: Lightstep’s OpenTelemetry Launchers Simplify Integration to Line of Code](https://thenewstack.io/lightsteps-opentelemetry-launchers-simplify-integration-to-line-of-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historical analysis of Lightstep’s OTel Launchers, designed to streamline SDK initialization down to a single configuration command. Curator Insight: Provides simplified bootstrappers. Live Grounding: Modern architectures have shifted fully to official upstream OpenTelemetry auto-instrumentation packages.
-### Prometheus (2)
+### Prometheus (3)
 
 #### Core Platform (1)
 
@@ -410,9 +419,6 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 ## Opentelemetry Collector
 
   - **(2021)** [cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level](https://www.cncf.io/blog/2021/04/29/from-distributed-tracing-to-apm-taking-opentelemetry-and-jaeger-up-a-level)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level covering OpenTelemetry Collector in Prometheus (cncf.io).
-## Poc Activemq Artemis Monitoring With Prometheus Metrics Plugin Micrometer Collector And Prometheus. Grafana Dashboard Not Available
-
-  - **(2026)** [Apache ActiveMQ Artemis Metrics](https://artemis.apache.org/components/artemis/documentation/latest/metrics.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Apache ActiveMQ Artemis Metrics: Curated technical resource in Prometheus.
 ## Prometheus Agent
 
   - [cncf.io: Prometheus announces an Agent to address a new range of use cases](https://www.cncf.io/blog/2021/11/16/prometheus-announces-an-agent-to-address-a-new-range-of-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Prometheus announces an Agent to address a new range of use cases covering Prometheus Agent in Prometheus (cncf.io).
@@ -443,5 +449,5 @@ description: "Top Prometheus resources for 2026, AI-ranked: kube-prometheus, Ope
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

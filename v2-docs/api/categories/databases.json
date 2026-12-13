@@ -46,15 +46,17 @@
     {
       "title": "Cockroach",
       "url": "https://docs.cockroachlabs.com/docs/stable/kubernetes-overview",
-      "year": "N/A",
+      "year": "2024",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DB]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
       ],
-      "summary": "Technical documentation and implementation reference for Cockroach covering Cockroach Cloud Native Database in Databases (docs.cockroachlabs.com)."
+      "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and automated multi-region data distribution across cluster failure domains. The architectural trade-off involves higher storage overhead and CPU cost in exchange for resilient, linear scalability. It integrates natively via custom operators and StatefulSets in enterprise Kubernetes environments."
     },
     {
       "title": "SQL Studio: A Unified SQL Database Explorer",

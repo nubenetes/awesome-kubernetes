@@ -197,9 +197,6 @@ spec:
 #### Kubernetes Operators (1)
 
   - **(2022)** [learnk8s.io: Provisioning cloud resources (AWS, GCP, Azure) in Kubernetes](https://learnkube.com/cloud-resources-kubernetes) <span class='md-tag md-tag--warning'>[YAML/GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the paradigm shift of utilizing Kubernetes-native custom resource definitions (CRDs) and operators to provision external cloud resources (such as AWS ACK, GCP Config Connector, and Azure Service Operator). This declarative Infrastructure-as-Code pattern replaces external Terraform runs with continuous control loops inside the cluster. (Live Grounding: Standardizes management under unified Kubernetes control planes, resolving out-of-band drifts).
-## Cockroach Cloud Native Database
-
-  - [==Cockroach==](https://docs.cockroachlabs.com/docs/stable/kubernetes-overview) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for Cockroach covering Cockroach Cloud Native Database in Databases (docs.cockroachlabs.com).
 ## Data Analytics
 
 ### Real-time Analytics
@@ -382,6 +379,9 @@ spec:
 ### APIs
 
   - **(2021)** [dev.to: REST Data Service on YugabyteDB / PostgreSQL](https://dev.to/yugabyte/rest-data-service-on-yugabytedb-postgresql-5f2h) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed walk-through demonstrating how to configure and deploy a high-throughput REST data microservice backed by YugabyteDB's PostgreSQL-compatible distributed SQL core. Bridges database replication and horizontally scalable API development patterns.
+### Cockroachdb Kubernetes
+
+  - **(2024)** [==Cockroach==](https://docs.cockroachlabs.com/docs/stable/kubernetes-overview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DB]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and automated multi-region data distribution across cluster failure domains. The architectural trade-off involves higher storage overhead and CPU cost in exchange for resilient, linear scalability. It integrates natively via custom operators and StatefulSets in enterprise Kubernetes environments.
 ## Graph Databases
 
 ### Comparisons

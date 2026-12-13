@@ -337,19 +337,6 @@
       "summary": "gRPC-Gateway is an essential reverse-proxy tool that automatically translates incoming RESTful JSON requests into high-performance gRPC calls. By parsing protobuf service definitions, it maintains single-source API schemas while accommodating heterogeneous web clients. This tool is widely adopted across high-throughput microservice meshes that require seamless external-facing REST APIs."
     },
     {
-      "title": "blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟",
-      "url": "https://blog.devops.dev/how-to-use-the-kubernetes-resource-recommender-tool-in-a-gke-cluster-ef48a6dea85c?gi=b5f385707d13",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟 covering Robusta in Kubernetes Tools (blog.devops.dev)."
-    },
-    {
       "title": "ramitsurana/awesome-kubernetes: Tools 🌟",
       "url": "https://github.com/ramitsurana/awesome-kubernetes",
       "year": "2026",
@@ -374,6 +361,21 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Nerdctl is a Docker-compatible CLI designed specifically for containerd, offering matching CLI experiences (e.g., nerdctl run, nerdctl compose) for non-Docker environments. It supports advanced container features like lazy pulling (e.g., eStargz/soci), rootless execution, IPFS container sharing, and encryption. It acts as a bridge for developers migrating to pure containerd-based systems."
+    },
+    {
+      "title": "blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟",
+      "url": "https://blog.devops.dev/how-to-use-the-kubernetes-resource-recommender-tool-in-a-gke-cluster-ef48a6dea85c?gi=b5f385707d13",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores utilization-based optimization tools like Robusta and Google Kubernetes Engine resource recommenders to right-size container requests and limits. These tools analyze historical metrics to suggest optimal resource allocations, reducing cluster waste. Continuous recommendation loops help prevent both out-of-memory (OOM) kills and idle resource over-provisioning."
     },
     {
       "title": "NVIDIA/k8s-device-plugin: NVIDIA device plugin for Kubernetes",

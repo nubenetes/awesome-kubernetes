@@ -257,19 +257,6 @@
       "summary": "Presents developer survey feedback and architectural trade-offs between hosting standard containers in Kubernetes versus deploying logic within serverless frameworks."
     },
     {
-      "title": "itnext.io: **arkade** by example — Kubernetes apps, the easy way 🌟",
-      "url": "https://itnext.io/kubernetes-apps-the-easy-way-f06d9e5cad3c?gi=9683e834ed15",
-      "year": "N/A",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[ENTERPRISE-STABLE]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: **arkade** by example — Kubernetes apps, the easy way 🌟 covering CICD Tools in Kubernetes Tools (itnext.io)."
-    },
-    {
       "title": "cloudnowtech.com: Kubernetes vs Serverless – How do you choose? 🌟",
       "url": "https://www.cloudnowtech.com/blog/kubernetes-vs-serverless-how-do-you-choose",
       "year": "2021",
@@ -348,6 +335,20 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Compares open-source serverless frameworks like OpenFaaS and Knative, focusing on custom deployment controllers, API routing architectures, and native scale-to-zero capabilities."
+    },
+    {
+      "title": "itnext.io: **arkade** by example — Kubernetes apps, the easy way 🌟",
+      "url": "https://itnext.io/kubernetes-apps-the-easy-way-f06d9e5cad3c?gi=9683e834ed15",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Demonstrates the usage of Arkade as a portable CLI tool for streamlining the installation of common Kubernetes applications and charts with a single command. It abstracts away complex Helm repository management and manual binary downloads. Ideal for developer onboarding and rapid edge cluster bootstrapping."
     },
     {
       "title": "openfaas.com: Learn how to build functions faster using Rancher's kim and K3s",

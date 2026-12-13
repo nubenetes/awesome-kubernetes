@@ -5,12 +5,12 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/demos/",
   "resource_count": 370,
-  "fresh_2025_2026_count": 66,
+  "fresh_2025_2026_count": 65,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
+    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[EMERGING]",
     "[DRP-RESILIENCE]",
@@ -73,15 +73,17 @@
     {
       "title": "towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform?",
       "url": "https://towardsaws.com/how-to-deploy-two-tier-aws-architecture-with-terraform-59db7b11dd47?gi=f5982b661dfc",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]"
       ],
-      "summary": "Technical documentation and implementation reference for towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform? covering Terraform in Demos (towardsaws.com)."
+      "summary": "This tutorial provides a step-by-step walkthrough for deploying a resilient two-tier AWS cloud architecture using HashiCorp Terraform. It covers VPC creation, subnet segregation, security group tuning, and database instance provisioning as code. Architectural advantages include reproducible infrastructure states and simplified environment promotion workflows. It serves as a practical baseline for cloud automation and infrastructure version control."
     },
     {
       "title": "github.com/kelseyhightower/nocode",

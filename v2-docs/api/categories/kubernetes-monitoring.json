@@ -8,10 +8,10 @@
   "fresh_2025_2026_count": 14,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[EBPF]",
     "[GPU]",
     "[METRICS]"
@@ -46,20 +46,37 @@
     {
       "title": "aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes",
       "url": "https://aws.plainenglish.io/mastering-monitoring-the-complete-guide-to-using-prometheus-and-grafana-with-kubernetes-e53d8306123d?gi=779256015eab",
-      "year": "N/A",
+      "year": "2023",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes covering Introduction in Kubernetes Monitoring (aws.plainenglish.io)."
+      "summary": "This comprehensive guide explores architectural patterns for implementing cluster-wide telemetry using Prometheus and Grafana within cloud-native environments. It details the setup of metric scrapers, alerting rules, and dashboard provisioning to maintain high visibility into pod performance. Production trade-offs involve balancing high-cardinality metric storage costs against query performance in large-scale Kubernetes deployments."
+    },
+    {
+      "title": "signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟",
+      "url": "https://signoz.io/blog/opentelemetry-kubernetes",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "A detailed technical tutorial on deploying OpenTelemetry collectors for centralized cluster monitoring and distributed tracing across microservices. It highlights the architectural shift from legacy agent silos to standardized OTLP pipelines compatible with modern observability backends. Key operational considerations include managing collector memory overhead and sampling rates under high network throughput."
     },
     {
       "title": "blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig",
       "url": "https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -67,7 +84,7 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig covering Introduction in Kubernetes Monitoring (blog.devops.dev)."
+      "summary": "This architectural overview examines Prometheus metrics collection within Kubernetes clusters, covering ServiceMonitors, PodMonitors, and scraping topologies via the Prometheus Operator. It details how time-series data is ingested from microservice pods and infrastructure components for observability. The trade-off requires careful cardinality management to prevent metric storage bloat. It is a foundational reference for cloud-native monitoring and alerting stacks."
     },
     {
       "title": "kubeshark.co",
@@ -78,22 +95,10 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[EBPF]"
       ],
-      "summary": "Technical documentation and implementation reference for kubeshark.co covering kubeshark in Kubernetes Monitoring (erp.immo-pop.com)."
-    },
-    {
-      "title": "signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟",
-      "url": "https://signoz.io/blog/opentelemetry-kubernetes",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟 covering Introduction in Kubernetes Monitoring (signoz.io)."
+      "summary": "Examines real-time API traffic visualization and packet inspection inside Kubernetes clusters using modern diagnostic tools. The tool functions as an in-cluster packet analyzer, leveraging lightweight daemon sets to capture Layer 7 protocols without modifying application code. Production teams weigh the deep visibility benefits against potential kernel-space resource footprints."
     },
     {
       "title": "kube-prometheus",
@@ -246,6 +251,21 @@
       "summary": "Introduces Grafana Cloud's integrated Kubernetes monitoring platform. Showcases automated cluster discovery, pre-configured dashboards, and seamless Prometheus/Grafana integration for instant visibility into infrastructure and workload health."
     },
     {
+      "title": "NVIDIA DCGM Exporter 4.10.0",
+      "url": "https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 1953,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands."
+    },
+    {
       "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
       "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
       "year": "2026",
@@ -271,21 +291,6 @@
         "[EMERGING]"
       ],
       "summary": "STCLab SRE Team shares production fixes for OpenTelemetry Collector gateway counter skew and empirical CPU overhead benchmarks for Inspektor Gadget eBPF tracers feeding HolmesGPT."
-    },
-    {
-      "title": "NVIDIA DCGM Exporter 4.10.0",
-      "url": "https://github.com/NVIDIA/dcgm-exporter/releases/tag/4.10.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Prometheus exporter release built on DCGM 4.8.0 with DRA ResourceSlice label refresh, mixed-GPU node profiling resilience, and offline configuration validation CLI commands."
     },
     {
       "title": "OpenTelemetry-Powered Distributed Tracing and Kubernetes Events in OpenChoreo",

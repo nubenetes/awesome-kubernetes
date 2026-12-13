@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Jenkins Alternatives for Continuous Integration and Continuous Deployment"
 dimension: "Engineering Pipeline"
 resource_count: 86
-fresh_2025_2026_count: 48
+fresh_2025_2026_count: 47
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md"
@@ -21,7 +21,6 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 ## Alternatives
 
   - **(2026)** [harness.io: AutoStopping Rules For Kubernetes Clusters](https://www.harness.io/blog/cloud-autostopping-complements-kubernetes-cluster-autoscaling-cost-savings) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Harness Intelligent Cloud AutoStopping Rules help manage your resources automatically to make sure that they run only when used, never when idle.
-  - **(2026)** [harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm](https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm: Curated technical resource in Jenkins Alternatives.
   - [GitLab CI](https://dzone.com/articles/gitlab-ci-with-docker-environment-variable-quirks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for GitLab CI covering Alternatives in Jenkins Alternatives (dzone.com).
 ## Argocd
 
@@ -52,6 +51,13 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
   - **(2024)** [cBamboo vs Jenkins: Showdown Of CI/CD Tools](https://www.testmuai.com/blog/bamboo-vs-jenkins-showdown-of-ci-cd-tools) <span class='md-tag md-tag--warning'>[AGNOSTIC CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Compares Atlassian's commercial Bamboo platform against open-source Jenkins. Investigates how Bamboo's native integrations with Jira and Bitbucket simplify build-to-deploy traceability for enterprise engineering operations, weighing these out-of-the-box benefits against the licensing model and configuration flexibility of Jenkins.
   - **(2024)** [lambdatest.com: CircleCI Vs. GitLab: Choosing The Right CI/CD Tool](https://www.testmuai.com/blog/circleci-vs-gitlab) <span class='md-tag md-tag--warning'>[AGNOSTIC CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines SaaS-first CircleCI against the all-in-one DevOps platform of GitLab CI. Contrasts CircleCI's fast docker-in-docker execution and orb-based pipeline sharing with GitLab's comprehensive feature set, which covers source control management, security scanning, and pipeline delivery in a unified framework.
   - **(2024)** [lambdatest.com: TeamCity vs. Jenkins: Picking The Right CI/CD Tool](https://www.testmuai.com/blog/teamcity-vs-jenkins-picking-the-right-ci-cd-tool) <span class='md-tag md-tag--warning'>[AGNOSTIC CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the structural and financial differences between JetBrains TeamCity and open-source Jenkins. Highlights Jenkins' raw extensibility via thousands of community-authored plugins against TeamCity's high-quality out-of-the-box features, configuration-as-code capabilities, and refined user-access controls.
+## CICD and DevOps
+
+### Jenkins Migration
+
+#### Harness and Helm
+
+  - **(2023)** [harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm](https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd) 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This migration guide details the process of transitioning continuous delivery pipelines from legacy Jenkins servers to Harness, leveraging Helm charts for standardized deployments. It highlights the elimination of imperative pipeline maintenance in favor of declarative, template-driven delivery models. Architectural trade-offs include platform migration friction versus drastically improved deployment velocity and governance. It assists organizations modernizing their CI/CD toolchains.
 ## Cloud Infrastructure
 
 ### GCP Ecosystem

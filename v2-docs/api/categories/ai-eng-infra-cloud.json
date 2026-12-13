@@ -12,9 +12,9 @@
     "[LLM]",
     "[NEOCLOUD]",
     "[CLOUD-AI]",
+    "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
-    "[MLOPS]",
-    "[DE FACTO STANDARD]"
+    "[ENTERPRISE-STABLE]"
   ],
   "resources": [
     {
@@ -55,6 +55,52 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM, Ray (KubeRay), Kueue, NVIDIA GPU/AWS Trainium/Inferentia scheduling, and hybrid integration with Amazon SageMaker HyperPod and Bedrock."
+    },
+    {
+      "title": "LiteLLM v1.108.26 (LTS)",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 65036,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
+    },
+    {
+      "title": "SGLang v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 39789,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
+    },
+    {
+      "title": "SkyPilot v1.0.0.dev20261124",
+      "url": "https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 10968,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Development iteration incorporating cloud credential validator enhancements and distributed logging cleanups."
     },
     {
       "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
@@ -443,20 +489,6 @@
       "summary": "Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks."
     },
     {
-      "title": "LiteLLM v1.108.26 (LTS)",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
-    },
-    {
       "title": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
       "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control",
       "year": "2026",
@@ -643,35 +675,6 @@
         "[GPU]"
       ],
       "summary": "General availability announcement and deployment walkthrough for serving 150+ open-weight Hugging Face models and custom LoRA weights on dedicated NVIDIA and AMD GPUs in Microsoft Foundry."
-    },
-    {
-      "title": "SGLang v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
-    },
-    {
-      "title": "SkyPilot v1.0.0.dev20261124",
-      "url": "https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Development iteration incorporating cloud credential validator enhancements and distributed logging cleanups."
     },
     {
       "title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",

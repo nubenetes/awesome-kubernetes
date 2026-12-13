@@ -154,6 +154,11 @@ description: "Top MLOps resources for 2026, AI-ranked: AI on EKS (AWS Labs), Dat
 #### Workload Scheduling
 
   - **(2026)** [**Topology-Aware Workload Scheduling with NVIDIA Topograph**](https://developer.nvidia.com/blog/topology-aware-workload-scheduling-with-nvidia-topograph) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-FACTORY]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU-SCHEDULING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[SLURM]</span> — NVIDIA Topograph is an open-source toolkit engineered to discover cluster network topologies from cloud APIs or on-premises fabric systems and publish them in formats tailored for Kubernetes, Slurm, and Slinky. By transforming power-limited AI factories into topology-aware execution environments, it ensures optimal GPU workload placement and synchronizes physical cluster configurations with the scheduler's view. Real-world validation demonstrates significant efficiency gains by dynamically regenerating configuration maps when physical links or node deployments shift.
+### MLOps Infrastructure
+
+#### GPU Acceleration
+
+  - **(2024)** [==catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟==](https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — The NVIDIA GPU Operator uses Kubernetes custom resource definitions (CRDs) to automate the management of all NVIDIA software components needed to provision GPUs. It handles driver installation, container toolkits, and device plugins seamlessly within cloud-native clusters. Production teams rely on it to eliminate manual node bootstrapping overhead while ensuring native Kubernetes compatibility for AI workloads.
 ## Automl
 
 ### Low-code
@@ -532,9 +537,6 @@ description: "Top MLOps resources for 2026, AI-ranked: AI on EKS (AWS Labs), Dat
 ### Machine Learning Operations  Pipeline Orchestration  Deployment
 
   - **(2026)** [**Wire It, Run It, Deploy It: AI Workflows in Gradio**](https://huggingface.co/blog/gradio-workflow-guide) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GRADIO]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[WORKFLOW-ORCHESTRATION]</span> — This tutorial demonstrates how to construct, execute, and deploy complex AI workflows directly within Gradio. Curator Insight highlights Gradio's evolution into a robust pipeline orchestrator that drastically accelerates moving models from prototype to live Hugging Face Spaces. Live Grounding confirms this capability allows developers to seamlessly stitch multiple API nodes into a single functional canvas without writing heavy boilerplate code.
-## Machine Learning Workloads In Kubernetes Using Nix And NVIDIA. Running NVIDIA GPUs On Kubernetes
-
-  - [==catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟==](https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Technical documentation and implementation reference for catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟 covering Machine Learning workloads in kubernetes using Nix and NVIDIA. Running NVIDIA GPUs on Kubernetes in MLOps (catalog.ngc.nvidia.com).
 ## Medical Imaging (2)
 
 ### End-to-end Pipeline

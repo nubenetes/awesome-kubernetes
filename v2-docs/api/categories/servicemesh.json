@@ -13,7 +13,8 @@
     "[LEGACY]",
     "[EMERGING]",
     "[EBPF]",
-    "[GUIDE]"
+    "[GUIDE]",
+    "[SERVICE-MESH]"
   ],
   "resources": [
     {
@@ -100,15 +101,17 @@
     {
       "title": "itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟",
       "url": "https://itnext.io/stupid-simple-service-mesh-what-when-why-e9be9e5f4d41?gi=f17cdb565828",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[SERVICE-MESH]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟 covering Introduction in Servicemesh (itnext.io)."
+      "summary": "A conceptual breakdown of service mesh architectures, demystifying traffic management, mutual TLS, and observability sidecars. It addresses the trade-offs between operational complexity and enterprise security requirements in microservice topologies. The article serves as an introductory compass for teams evaluating service mesh adoption."
     },
     {
       "title": "consul.io",

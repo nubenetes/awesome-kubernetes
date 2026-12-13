@@ -8,8 +8,8 @@
   "fresh_2025_2026_count": 54,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
@@ -191,15 +191,16 @@
     {
       "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
       "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Software development in containers — a cookbook 🌟🌟🌟 covering Introduction and Tutorials in Docker (itnext.io)."
+      "summary": "Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams."
     },
     {
       "title": "slim.ai",

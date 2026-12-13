@@ -85,15 +85,16 @@
     {
       "title": "levelup.gitconnected.com: GitHub may replace DockerHub",
       "url": "https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
+        "[ARTICLE]",
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: GitHub may replace DockerHub covering GitHub in Git (levelup.gitconnected.com)."
+      "summary": "Duplicate reference examining GitHub Packages versus DockerHub for container image management, emphasizing pipeline integration benefits. It highlights how unified authentication token management across source code and package storage streamlines CI/CD execution. Platform teams use these insights to optimize developer toolchain overhead."
     },
     {
       "title": "blog.gitguardian.com: Rewriting your git history, removing files permanently - cheatsheet & guide",

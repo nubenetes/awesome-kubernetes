@@ -124,58 +124,6 @@
       "summary": "An expansive, authoritative reference encyclopedia covering the entirety of the Kubernetes networking domain. Provides deep architectural insights into CNI interface contracts, CoreDNS resolutions, kube-proxy iptables or IPVS modes, and advanced routing patterns."
     },
     {
-      "title": "engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟",
-      "url": "https://engineering.backmarket.com/how-we-improved-third-party-availability-and-latency-with-nginx-in-kubernetes-bb3fc7224ae4?gi=50b8610c2c31",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟 covering Nginx Ingress Controller in Kubernetes Networking (engineering.backmarket.com)."
-    },
-    {
-      "title": "faun.pub: Kubernetes Ingress with Nginx",
-      "url": "https://faun.pub/kubernetes-ingress-with-nginx-3c77e703e91a?gi=d556c0b88eaa",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Kubernetes Ingress with Nginx covering Introduction in Kubernetes Networking (faun.pub)."
-    },
-    {
-      "title": "itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic)",
-      "url": "https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=a262fce62ee7",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic) covering Kubernetes Ingress Specification in Kubernetes Networking (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Kubernetes Service Type LB for On Prem Deployments",
-      "url": "https://itnext.io/kubernetes-service-type-lb-for-on-prem-deployments-89e9b2a73a0c?gi=e34dfe24b597",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Service Type LB for On Prem Deployments covering Introduction in Kubernetes Networking (itnext.io)."
-    },
-    {
       "title": "NGINX Ingress Controller - v1.0.0",
       "url": "https://github.com/kubernetes/ingress-nginx/releases/tag/controller-v1.0.0",
       "year": "2021",
@@ -188,6 +136,65 @@
         "[LEGACY]"
       ],
       "summary": "Landmark v1.0.0 release of the community ingress-nginx controller. Highlights include compatibility with the GA ingress API specification, significant security enhancements, and optimized resource consumption."
+    },
+    {
+      "title": "engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟",
+      "url": "https://engineering.backmarket.com/how-we-improved-third-party-availability-and-latency-with-nginx-in-kubernetes-bb3fc7224ae4?gi=50b8610c2c31",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A real-world engineering case study detailing optimizations made to NGINX Ingress Controllers to drastically improve third-party API availability and latency. The architecture utilizes advanced connection pooling, upstream keepalive directives, and custom Lua scripts for dynamic traffic shaping. This approach mitigates cascading failures when interacting with unstable external dependencies."
+    },
+    {
+      "title": "faun.pub: Kubernetes Ingress with Nginx",
+      "url": "https://faun.pub/kubernetes-ingress-with-nginx-3c77e703e91a?gi=d556c0b88eaa",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A foundational tutorial on routing external HTTP/HTTPS traffic into Kubernetes clusters using the NGINX Ingress Controller. It covers path-based routing, TLS termination, and upstream configuration tuning via custom annotations. Architects must manage controller scaling limits and configuration reload latencies in high-churn environments."
+    },
+    {
+      "title": "itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic)",
+      "url": "https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=a262fce62ee7",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Addresses the operational challenge of dynamic workload scaling for edge proxy components under fluctuating traffic loads. It details the integration of Horizontal Pod Autoscalers (HPA) with custom metrics pipelines to scale Ingress controllers based on active connections or CPU utilization. Trade-offs involve tuning cooldown periods to prevent oscillation during traffic spikes."
+    },
+    {
+      "title": "itnext.io: Kubernetes Service Type LB for On Prem Deployments",
+      "url": "https://itnext.io/kubernetes-service-type-lb-for-on-prem-deployments-89e9b2a73a0c?gi=e34dfe24b597",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores architectural approaches for exposing Kubernetes services via LoadBalancer types in bare-metal or on-premises environments without native cloud provider integrations. It contrasts software-defined load balancers like MetalLB with BGP routing strategies to achieve high availability. The primary trade-off centers on network topology complexity versus hardware redundancy overhead."
     },
     {
       "title": "kubernetes.io: Scaling Kubernetes Networking With EndpointSlices",

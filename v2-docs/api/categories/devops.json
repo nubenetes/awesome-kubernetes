@@ -72,15 +72,17 @@
     {
       "title": "itnext.io: DevOps Big Picture (On-Premises)",
       "url": "https://itnext.io/devops-big-picture-on-premises-d07f61d6c34c?gi=b38a6d7ee028",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: DevOps Big Picture (On-Premises) covering DevOps Docs in DevOps (itnext.io)."
+      "summary": "This architectural overview examines the comprehensive DevOps landscape within traditional on-premises enterprise data centers, spanning legacy virtualization, bare-metal orchestration, and tooling chains. It addresses the friction points of integrating modern CI/CD patterns with strict hardware provisioning constraints. The primary trade-off involves balancing the agility of container adoption against legacy hardware maintenance overhead. It helps organizations bridge traditional enterprise IT with modern cloud-native methodologies."
     },
     {
       "title": "softwareengineeringdaily.com: The Rise of Platform Engineering 🌟",

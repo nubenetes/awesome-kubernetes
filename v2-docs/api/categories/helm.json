@@ -57,7 +57,7 @@
     {
       "title": "blog.devops.dev: Stop cloning helm charts! Enough! 🌟",
       "url": "https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5",
-      "year": "N/A",
+      "year": "2023",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -65,12 +65,12 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and architectural reference for blog.devops.dev: Stop cloning helm charts! Enough! 🌟 in the Helm ecosystem (blog.devops.dev)."
+      "summary": "This article critiques the anti-pattern of cloning and modifying third-party Helm charts, advocating instead for proper dependency management and umbrella chart patterns. It demonstrates how to leverage chart dependencies and patch configurations cleanly without forking codebases. The architectural benefit is maintainable upstream upgrades and reduced maintenance debt. It promotes robust packaging standards in Kubernetes GitOps workflows."
     },
     {
       "title": "itnext.io: Reference Other Values in Helm Chart Values File",
       "url": "https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194",
-      "year": "N/A",
+      "year": "2023",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -78,7 +78,7 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and architectural reference for itnext.io: Reference Other Values in Helm Chart Values File in the Helm ecosystem (itnext.io)."
+      "summary": "This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper templates and Go template functions to achieve dynamic configuration inheritance. Architectural trade-offs involve increased template complexity versus configuration DRYness. It is valuable for maintainers of large-scale enterprise Helm charts."
     },
     {
       "title": "github.com/helmfile/helmfile",

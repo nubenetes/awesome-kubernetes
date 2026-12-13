@@ -5,7 +5,7 @@
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/python/",
   "resource_count": 250,
-  "fresh_2025_2026_count": 29,
+  "fresh_2025_2026_count": 28,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -13,8 +13,8 @@
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
-    "[LLM]"
+    "[LLM]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -164,6 +164,20 @@
       "summary": "Curator Insight presents Google Fire as a library that instantly derives fully operational CLI endpoints from any Python object. Live Grounding confirms its extensive use in data engineering pipelines to easily export complex programmatic code without setting up manual parsing boilerplate."
     },
     {
+      "title": "python.plainenglish.io: How to Perform Read and Write Operations on JSON Files in Python",
+      "url": "https://python.plainenglish.io/how-to-perform-read-and-write-operations-on-json-files-in-python-a5bac724320d?gi=2a57fe6ea20f",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A structured implementation reference for serializing and deserializing JSON data structures using native Python libraries. It covers exception handling during I/O bottlenecks and memory optimization for large payload streams. Developers leverage these patterns for configuration parsing and data interchange scripts."
+    },
+    {
       "title": "github.com/microsoft/pyright",
       "url": "https://github.com/microsoft/pyright",
       "year": "2025",
@@ -188,19 +202,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Curator Insight introduces Faker as an extensive database for mocking data. Live Grounding highlights its standard integration into QA pipelines, where generating randomized, structured database schemas is crucial to test application resilience safely under privacy rules."
-    },
-    {
-      "title": "python.plainenglish.io: How to Perform Read and Write Operations on JSON Files in Python",
-      "url": "https://python.plainenglish.io/how-to-perform-read-and-write-operations-on-json-files-in-python-a5bac724320d?gi=2a57fe6ea20f",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for python.plainenglish.io: How to Perform Read and Write Operations on JSON Files in Python covering Python docs in Python (python.plainenglish.io)."
     },
     {
       "title": "github.com/reactive-python/reactpy",
@@ -519,19 +520,6 @@
       "summary": "Curator Insight highlights Twint as an advanced tool designed to extract social datasets without API authentication. Live Grounding confirms that due to aggressive structural mutations and API restrictions on Twitter/X, Twint is largely non-functional, serving as an indicator of the end of unauthenticated scrapers."
     },
     {
-      "title": "Transcript for Episode #39: Getting your first dev job as a Python developer (part 1)",
-      "url": "https://talkpython.fm/episodes/show/39/getting-your-first-dev-job-as-a-python-developer-part-1",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Transcript for Episode #39: Getting your first dev job as a Python developer (part 1): Curated technical resource in Python."
-    },
-    {
       "title": "ty 1.0",
       "url": "https://simonwillison.net/2026/Dec/1/ty",
       "year": "2026",
@@ -661,6 +649,20 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight explores execution pipelines for scientific workloads on top of Kubernetes. Live Grounding demonstrates that cloud-native environments rely heavily on containerized execution pools (such as Kubeflow or Ray Core) to provide scalable, on-demand compute fabrics for heavy machine learning and mathematical computations."
+    },
+    {
+      "title": "Transcript for Episode #39: Getting your first dev job as a Python developer (part 1)",
+      "url": "https://talkpython.fm/episodes/show/39/getting-your-first-dev-job-as-a-python-developer-part-1",
+      "year": "2018",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "An archival podcast transcript addressing entry-level software engineering pathways within the Python ecosystem. It provides foundational career insights, technical skill benchmarking, and interview preparation methodologies. Though dated, it remains a nostalgic reference for foundational Python developer onboarding."
     },
     {
       "title": "oreilly.com: how to use pivot tables in Pandas step-by-step",

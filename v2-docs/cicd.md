@@ -190,7 +190,6 @@ stages:
 #### Azure DevOps
 
   - **(2025)** [Automate Terraform Testing with Azure DevOps Pipelines](https://skundunotes.com/2025/01/22/automate-terraform-testing-with-azure-devops-pipelines) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical blueprint demonstrating the integration of automated security verification and configuration syntax checks inside Azure DevOps release steps for HashiCorp Terraform.
-  - [==levelup.gitconnected.com: Basics of CI/CD==](https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Basics of CI/CD covering CICD Continuous Integration and Continuous Delivery in CI/CD (levelup.gitconnected.com).
   - [Automating Kubernetes Deployments with Helm Charts](https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5?gi=c9d378207430) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Automating Kubernetes Deployments with Helm Charts covering CICD Pipelines With Kubernetes in CI/CD (blog.devops.dev).
   - [devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions](https://web.archive.org/web/20201021000000/https://www.devopsonline.co.uk/chatops-devops-scrumops-and-5-other-ops-religions) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions covering CICD Continuous Integration and Continuous Delivery in CI/CD (web.archive.org).
   - [harness.io: Streamlining CI/CD and Optimizing AWS Cloud Spend](https://www.harness.io/blog-sub-categories/continuous-integration) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for harness.io: Streamlining CI/CD and Optimizing AWS Cloud Spend covering CICD Continuous Integration and Continuous Delivery in CI/CD (harness.io).
@@ -206,9 +205,14 @@ stages:
 #### Terraform Release Management
 
   - **(2026)** [Terraform Module Releaser GitHub Action](https://github.com/techpivot/terraform-module-releaser) <span class='md-tag md-tag--info'>⭐ 234</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-2ab0fdde" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 12 L 20 2 L 30 7 L 40 12 L 50 13" fill="none" stroke="url(#spark-grad-2ab0fdde)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="13" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automated GitHub Action that manages release tagging, semantic version tracking, and registration publication processes for Terraform modules. Mitigates distribution overhead by auto-generating changelogs and managing tags.
+### Continuous Integration
+
+#### CICD (2)
+
+  - **(2022)** [==levelup.gitconnected.com: Basics of CI/CD==](https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This foundational guide outlines the core principles of Continuous Integration and Continuous Delivery (CI/CD), focusing on automated testing, build verification, and deployment pipelines. It highlights how fast feedback loops minimize integration debt and accelerate software delivery cadences. Architectural trade-offs center around pipeline execution speed versus comprehensive test coverage rigor. It remains a cornerstone practice supporting rapid microservices iteration and deployment automation.
 ## Cloud DevOps
 
-### CICD (2)
+### CICD (3)
 
 #### Build Environments
 
@@ -222,14 +226,14 @@ stages:
 #### Automated Deployment
 
   - **(2020)** [aws.amazon.com: Automating safe, hands-off deployments 🌟🌟](https://aws.amazon.com/es/builders-library/automating-safe-hands-off-deployments) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly technical AWS Builders Library analysis detailing Amazon's safe, automated deployment methodologies. Highlights pipeline design using fractional wave rollouts, automated synthetic testing, and automated rollbacks triggered by alarm thresholds.
-### CICD (3)
+### CICD (4)
 
 #### Architecture (1)
 
   - **(2022)** [thenewstack.io: Are Monolith CI/CD Pipelines Killing Quality in Your Software?](https://thenewstack.io/are-monolith-ci-cd-pipelines-killing-quality-in-your-software)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyses the risks of monolithic pipelines on deployment safety. Recommends aligning decoupled micro-pipelines with distinct microservice models to avoid pipeline dependency bottlenecks.
 ### Cloud Native
 
-#### CICD (4)
+#### CICD (5)
 
   - **(2022)** [jfrog.com: Cloud Native CI/CD: The Ultimate Checklist](https://jfrog.com/blog/cloud-native-ci-cd-the-ultimate-checklist)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Presents an essential checklist for establishing cloud-native CI/CD systems. Highlights immutable container registry processes, in-cluster execution mechanics, and automated shift-left security evaluations.
 ### DevOps
@@ -252,7 +256,7 @@ stages:
 #### Best Practices
 
   - **(2023)** [spacelift.io: Kubernetes CI/CD Pipelines – 7 Best Practices and Tools | James Walker 🌟](https://spacelift.io/blog/kubernetes-ci-cd) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Covers seven best practices for running production-grade Kubernetes CI/CD pipelines. Evaluates declarative branch states, secure RBAC configurations, health check integrations, and automatic drift detection.
-#### CICD (5)
+#### CICD (6)
 
   - **(2023)** [thenewstack.io: Kubernetes CI/CD Pipelines Explained](https://thenewstack.io/kubernetes-ci-cd-pipelines-explained)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep dive into Kubernetes delivery designs, analyzing how declarative resources and continuous reconcilers differ from classical build steps. Evaluates the use of Helm charts and GitOps loops.
 #### Cloud Native (1)
@@ -276,7 +280,7 @@ stages:
   - [Azure Landing Zone IaC Accelerator](https://azure.github.io/Azure-Landing-Zones/accelerator)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Landing Zone IaC Accelerator covering Azure Landing Zones in Azure (azure.github.io).
 ## Continuous Delivery (1)
 
-### CICD (6)
+### CICD (7)
 
 #### Learning Paths
 
@@ -294,7 +298,7 @@ stages:
   - **(2024)** [==harness.io: Intro to Deployment Strategies: Blue-Green, Canary, and More 🌟==](https://www.harness.io/blog/blue-green-canary-deployment-strategies) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Highly detailed structural evaluation of Kubernetes deployment paradigms. Contrasts blue-green switches, canary rollouts, and rolling deployments based on system overhead, traffic redirection latency, and blast-radius containment.
 ## Deployment and Delivery
 
-### CICD (7)
+### CICD (8)
 
 #### AWS Architecture
 
@@ -363,10 +367,10 @@ stages:
   - **(2022)** [community.dataminer.services: CI/CD and the Agile Principles](https://community.dataminer.services/ci-cd-and-the-agile-principles)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates the alignment of continuous integration pipelines with foundational Agile methodologies. Focuses on how automated testing and daily release cycles strengthen feedback loops.
 ### Automation
 
-#### CICD (8)
+#### CICD (9)
 
   - **(2022)** [harness.io: 3 Ways to Use Automation in CI/CD Pipelines](https://thenewstack.io/3-ways-to-use-automation-in-ci-cd-pipelines)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights three strategic insertion points for advanced pipeline automation. Focuses on automated rolling deployments, policy-as-code configuration validations, and dynamic, risk-based pipeline security policies.
-### CICD (9)
+### CICD (10)
 
 #### Best Practices (1)
 
@@ -417,7 +421,7 @@ stages:
 #### Patterns (1)
 
   - **(2020)** [continuousdelivery.com: Patterns 🌟](https://continuousdelivery.com/implementing/patterns) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A seminal reference of continuous delivery patterns. Evaluates technical blueprints for automated schema updates, blue-green environments, canary verification loops, and clean decoupling of software builds from configurations.
-### Continuous Integration
+### Continuous Integration (1)
 
 #### Fundamentals (1)
 
@@ -474,7 +478,7 @@ stages:
 #### Copilot For Azure
 
   - **(2025)** [Enhancing Infrastructure as Code Generation with GitHub Copilot for Azure](https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/enhancing-infrastructure-as-code-generation-with-github-copilot-for-azure/4388514)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical optimization guide exploring the use of GitHub Copilot for drafting Bicep, ARM, and Terraform configurations. Shows how to engineer precise prompt schemas to maintain syntax standards.
-### CICD (10)
+### CICD (11)
 
 #### Security and Compliance
 
@@ -505,7 +509,7 @@ stages:
   - **(2018)** [opensource.com: What is CI/CD?](https://opensource.com/article/18/8/what-cicd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A foundational educational guide detailing the concepts, benefits, and components of Continuous Integration and Continuous Deployment (CI/CD). It explains how pipeline automation accelerates software delivery, guarantees build consistency, and serves as the operational substrate for DevOps cultures.
 ## Platform Engineering (1)
 
-### CICD (11)
+### CICD (12)
 
 #### Argo Workflows
 
@@ -519,7 +523,7 @@ stages:
   - **(2023)** [thenewstack.io: Improve Dev Experience to Maximize the Business Value of CD](https://thenewstack.io/improve-dev-experience-to-maximize-the-business-value-of-cd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores developer experience (DevEx) as an accelerator for continuous deployment initiatives. Details how centralized developer portals and self-service pipeline catalogs eliminate delivery friction.
 ## Security and Governance
 
-### CICD (12)
+### CICD (13)
 
 #### Azure and Github Integration
 

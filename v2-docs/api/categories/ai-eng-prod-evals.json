@@ -11,11 +11,56 @@
     "[LLM]",
     "[CLOUD-AI]",
     "[NEOCLOUD]",
+    "[DE FACTO STANDARD]",
     "[GPU]",
-    "[MCP]",
-    "[RAG]"
+    "[ENTERPRISE-STABLE]",
+    "[MCP]"
   ],
   "resources": [
+    {
+      "title": "Promptfoo v0.127.0 (LLM Evaluation and Red Teaming CLI)",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 28329,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
+    },
+    {
+      "title": "DeepEval Python v4.3.7 (LLM Evaluation Framework)",
+      "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 20222,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
+    },
+    {
+      "title": "Arize Phoenix v22.1.0",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 12644,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
+    },
     {
       "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
       "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
@@ -55,19 +100,6 @@
         "[EMERGING]"
       ],
       "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform."
-    },
-    {
-      "title": "Arize Phoenix v22.1.0",
-      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
     },
     {
       "title": "AutoFA: Towards Targeted AI Improvement",
@@ -135,20 +167,6 @@
         "[LLM]"
       ],
       "summary": "Pytest-compatible evaluation framework for unit-testing RAG and agentic LLM outputs."
-    },
-    {
-      "title": "DeepEval Python v4.3.7 (LLM Evaluation Framework)",
-      "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
     },
     {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -342,20 +360,6 @@
         "[LLM]"
       ],
       "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
-    },
-    {
-      "title": "Promptfoo v0.127.0 (LLM Evaluation and Red Teaming CLI)",
-      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
     },
     {
       "title": "Ragas Documentation",

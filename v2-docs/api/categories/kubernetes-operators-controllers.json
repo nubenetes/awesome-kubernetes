@@ -11,9 +11,9 @@
     "[DE FACTO STANDARD]",
     "[EMERGING]",
     "[GPU]",
-    "[LEGACY]",
-    "[GUIDE]",
     "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[LEGACY]",
     "[DRP-RESILIENCE]"
   ],
   "resources": [
@@ -31,19 +31,6 @@
       "summary": "The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators."
     },
     {
-      "title": "faun.pub: A Definitive guide to Kubernetes Operator — The crawl!",
-      "url": "https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28b?gi=60f8f23aaf47",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: A Definitive guide to Kubernetes Operator — The crawl! covering Introduction in Kubernetes Operators Controllers (faun.pub)."
-    },
-    {
       "title": "faun.pub: Kubernetes Controllers, Custom Resources, and Operators Explained",
       "url": "https://faun.pub/kubernetes-controllers-custom-resources-and-operators-explained-8e92f46829f6?gi=4d59b99b4df5",
       "year": "N/A",
@@ -57,30 +44,46 @@
       "summary": "This article will dive deep into one of Kubernetes’ core concepts — Controllers, Kubernetes API, CRDs, and Operators. This 4-part series covers: Kubernetes controllers, Custom Resources, and operators Building Kubernetes operators Testing Kubebuilder operators Deploying Kubebuilder operators to Kubernetes"
     },
     {
-      "title": "itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟",
-      "url": "https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-know-about-ab46bdc1c7d5?gi=4e7b2da470e4",
-      "year": "N/A",
+      "title": "faun.pub: A Definitive guide to Kubernetes Operator — The crawl!",
+      "url": "https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28b?gi=60f8f23aaf47",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟 covering Introduction in Kubernetes Operators Controllers (itnext.io)."
+      "summary": "A progressive tutorial outlining the initial phases of designing, scaffolding, and testing custom Kubernetes operators. It walks through event handling, queue management, and status updates within the controller runtime framework. Developers must balance reconciliation loop frequency with API server load to prevent rate limiting."
+    },
+    {
+      "title": "itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟",
+      "url": "https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-know-about-ab46bdc1c7d5?gi=4e7b2da470e4",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Surveys advanced production-grade operators that streamline database management, security compliance, and GitOps workflows in enterprise clusters. These controllers reduce human intervention by programmatically enforcing policies and remediating drift. Evaluating third-party operators requires auditing their RBAC permissions and CRD upgrade safety."
     },
     {
       "title": "levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities",
       "url": "https://levelup.gitconnected.com/operators-extending-kubernetes-capabilities-184df001b7e?gi=fa44f0ee9340",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities covering Introduction in Kubernetes Operators Controllers (levelup.gitconnected.com)."
+      "summary": "Introduces the Operator pattern as a core mechanism for extending Kubernetes control loops to manage complex stateful applications. It explains how Custom Resource Definitions (CRDs) and reconciliation controllers automate Day-2 operational tasks like backups and schema migrations. The architecture requires careful handling of leader election and concurrent reconciliation loops."
     },
     {
       "title": "NVIDIA/k8s-device-plugin: NVIDIA device plugin for Kubernetes",

@@ -132,9 +132,24 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Jenkins
 
   - **(2022)** [youtube: Create a Jenkins Pipeline on Kubernetes with CI/CD Pipeline Template in KubeSphere](https://www.youtube.com/watch?v=MU5LdM83x9s&ab_channel=KubeSphere) <span class='md-tag md-tag--warning'>[GROOVY/YAML CONTENT]</span>  <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — A visual demonstration detailing the creation of declarative Jenkins pipelines within the KubeSphere platform interface. Covers pipeline templates, integrated credential stores, and multi-stage container build-to-deploy workflows inside Kubernetes namespaces. (Live Grounding: Demonstrates how KubeSphere bridges legacy Jenkins pipelines with cloud-native execution runners).
-## Cloud Infrastructure
+## Cloud
 
 ### AWS
+
+#### EKS IAM Integration
+
+  - **(2021)** [==faun.pub: How to access AWS services from EKS==](https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Outlines architectural patterns for securely authenticating and accessing AWS services from pods running on Amazon EKS using IAM Roles for Service Accounts (IRSA). This mechanism eliminates the anti-pattern of storing long-lived AWS credentials within container environments. Proper configuration ensures strict least-privilege access to cloud resources per pod.
+### Azure
+
+#### AKS Networking
+
+  - **(2021)** [==inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay)==](https://inders-ai.medium.com/aks-networking-deep-dive-kubenet-vs-azure-cni-vs-azure-cni-overlay-a51709171ce9) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Compares Azure Kubernetes Service (AKS) networking models—Kubenet, Azure CNI, and Azure CNI Overlay—analyzing IP address consumption, routing complexity, and network performance trade-offs. Azure CNI allocates virtual network IPs directly to pods, while overlay models optimize IP conservation at the cost of encapsulation overhead. Selecting the correct CNI is vital for large-scale cluster deployments.
+#### Landing Zone
+
+  - **(2023)** [==learn.microsoft.com: AKS landing zone accelerator==](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network topology, governance, and business continuity. This blueprint establishes a standardized enterprise foundation for production workloads.
+## Cloud Infrastructure
+
+### AWS (1)
 
 #### Container Orchestration
 
@@ -437,7 +452,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 ##### Persistent Volumes
 
   - **(2021)** [aws.amazon.com: Persistent storage for Kubernetes](https://aws.amazon.com/blogs/storage/persistent-storage-for-kubernetes) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive architectural assessment of persistent storage paradigms in AWS-hosted Kubernetes. Contrasts EBS, EFS, and FSx for Lustre, outlining optimal use cases, performance characteristics, and mounting protocols across containerized applications.
-### Azure
+### Azure (1)
 
 #### Networking (3)
 
@@ -739,8 +754,6 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 
 ### AKS Azure Kubernetes Service
 
-  - [==inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay)==](https://inders-ai.medium.com/aks-networking-deep-dive-kubenet-vs-azure-cni-vs-azure-cni-overlay-a51709171ce9) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay) covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (inders-ai.medium.com).
-  - [==learn.microsoft.com: AKS landing zone accelerator==](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for learn.microsoft.com: AKS landing zone accelerator covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (learn.microsoft.com).
   - [itnext.io: AKS Performance: Limit Ranges](https://itnext.io/aks-performance-limit-ranges-8e18cbebe351?gi=cb3c392e9b77) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: AKS Performance: Limit Ranges covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (itnext.io).
   - [itnext.io: Kubernetes Ingress on Azure using the Application Gateway](https://itnext.io/kubernetes-ingress-on-azure-using-the-application-gateway-2779b647deb5?gi=909f0b7fa0c9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes Ingress on Azure using the Application Gateway covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (itnext.io).
   - [itnext.io: Network Isolated AKS — Part 1: Controlling network traffic](https://itnext.io/network-isolated-aks-part-1-controlling-network-traffic-2cd0e045352d?gi=38b9af491c0a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Network Isolated AKS — Part 1: Controlling network traffic covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (itnext.io).
@@ -755,7 +768,6 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 
 ### AWS EKS Hostedmanaged Kubernetes On AWS
 
-  - [==faun.pub: How to access AWS services from EKS==](https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for faun.pub: How to access AWS services from EKS covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (faun.pub).
   - [aws.plainenglish.io: 6 Tips to Improve Availability with AWS Load Balancers and Kubernetes](https://aws.plainenglish.io/6-tips-to-improve-availability-with-aws-load-balancers-and-kubernetes-ad8d4d1c0f61?gi=eed16a0c5623) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: 6 Tips to Improve Availability with AWS Load Balancers and Kubernetes covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (aws.plainenglish.io).
   - [awstip.com: Amazon Elastic Kubernetes Service (Amazon EKS) — The Only Resource Hub You Ever Need](https://awstip.com/amazon-elastic-kubernetes-service-amazon-eks-the-only-resource-hub-you-ever-need-3b802687df36?gi=4797347bc935) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Amazon Elastic Kubernetes Service (Amazon EKS) — The Only Resource Hub You Ever Need covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (awstip.com).
   - [awstip.com: Per-pod PIDs limit on EKS](https://awstip.com/per-pod-pids-limit-on-eks-fe320638c7e9?gi=286c57c44697) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Per-pod PIDs limit on EKS covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (awstip.com).

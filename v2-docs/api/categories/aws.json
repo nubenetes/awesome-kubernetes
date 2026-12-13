@@ -169,6 +169,21 @@
       "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
     },
     {
+      "title": "awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture",
+      "url": "https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a?gi=1f6b410cd2f9",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[IAC]"
+      ],
+      "summary": "This technical blueprint illustrates the secure implementation of a classic three-tier web application architecture inside Amazon Web Services. It segregates workloads into public presentation layers, private application tiers, and isolated database subnets protected by strict security groups and network ACLs. Production trade-offs center around operational complexity versus fine-grained security boundary enforcement. The topology natively maps to cloud-native ingress controllers and microservice deployment boundaries on managed Kubernetes (EKS)."
+    },
+    {
       "title": "calculator.aws: AWS Total Cost of Ownership (TCO) Calculators",
       "url": "https://calculator.aws",
       "year": "2022",
@@ -180,19 +195,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "The official pricing modeling platform for AWS cloud architectures. Empowers engineers to compute operational expenses and model total cost of ownership forecasts before initiating system builds."
-    },
-    {
-      "title": "awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture",
-      "url": "https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a?gi=1f6b410cd2f9",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture covering Introduction in AWS (awstip.com)."
     },
     {
       "title": "cast.ai: Keep your AWS Kubernetes costs in check with intelligent allocation' (EKS)",

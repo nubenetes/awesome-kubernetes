@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Sonarqube"
 dimension: "Engineering Pipeline"
 resource_count: 14
-fresh_2025_2026_count: 4
+fresh_2025_2026_count: 3
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sonarqube.md"
@@ -37,7 +37,14 @@ description: "Top SonarQube resources for 2026, AI-ranked: SonarQube Scanner Ove
 #### Vulnerability Assessment
 
   - **(2022)** [**thenewstack.io: How to Analyze Code and Find Vulnerabilities with SonarQube**](https://thenewstack.io/how-to-analyze-code-and-find-vulnerabilities-with-sonarqube) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Teaches developers how to interpret SonarQube dashboards to discover common security vulnerabilities and code smells. Demonstrates optimization rules and quality profiles adjustment methods.
-## Sonarqube (1)
+## Quality Assurance
+
+### Static Analysis
+
+#### Sonarqube (1)
+
+  - **(2024)** [Ant - SonarScanner for Ant](https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/scanner-environment/general-requirements) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Technical documentation outlining SonarScanner environment requirements for legacy Ant build systems. It provides baseline compliance parameters for running static code analysis within older enterprise build pipelines. Software architects reference this to maintain code quality gates across non-standard build toolchains.
+## Sonarqube (2)
 
 ### Analyzing Code With Sonarqube
 
@@ -51,12 +58,9 @@ description: "Top SonarQube resources for 2026, AI-ranked: SonarQube Scanner Ove
 ### Introduction
 
   - [Dzone: Why SonarQube](https://dzone.com/articles/why-sonarqube-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Why SonarQube covering Introduction in Sonarqube (dzone.com).
-### Sonarqube Scanners
-
-  - **(2026)** [Ant - SonarScanner for Ant](https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/scanner-environment/general-requirements) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Ant - SonarScanner for Ant: Curated technical resource in Sonarqube.
 
 ---
 💡 **Explore Related:** [CI/CD](./cicd.md) | [GitOps](./gitops.md) | [Argo](./argo.md)
 
-🔗 **See Also:** [About](./about.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

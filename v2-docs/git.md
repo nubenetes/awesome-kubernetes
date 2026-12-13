@@ -567,7 +567,6 @@ Assists developers from specification to implementation, verification, and code 
   - [itnext.io: Setup a Private Git-Repository in Kubernetes with Gitea](https://itnext.io/setup-a-private-git-repository-in-kubernetes-with-gitea-64f5ea1e5070?gi=6753b6ff96d7) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Setup a Private Git-Repository in Kubernetes with Gitea covering Gitea in Git (itnext.io).
 ## Github (1)
 
-  - [==levelup.gitconnected.com: GitHub may replace DockerHub==](https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: GitHub may replace DockerHub covering GitHub in Git (levelup.gitconnected.com).
   - [dev.to: Git and GitHub: The Complete Guides - Chapter 6: GitHub Merging](https://dev.to/warakateng/git-and-github-the-complete-guides-chapter-6-2c74) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dev.to: Git and GitHub: The Complete Guides - Chapter 6: GitHub Merging covering GitHub in Git (dev.to).
   - [itnext.io: Build & Ship: GitHub Container Registry & Kubernetes](https://itnext.io/build-ship-github-container-registry-kubernetes-aa06029b3f21?gi=9f7750cf6700) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Build & Ship: GitHub Container Registry & Kubernetes covering GitHub in Git (itnext.io).
 ## Github Actions (3)
@@ -986,6 +985,11 @@ Assists developers from specification to implementation, verification, and code 
 
   - **(2022)** [freecodecamp.org: How to Write Commit Messages that Project Maintainers Will Appreciate](https://www.freecodecamp.org/news/how-to-write-commit-messages-maintainers-will-like)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines industry-standard practices for crafting high-quality commit messages, emphasizing the Conventional Commits specification. By structuring messages with imperative-mood titles, descriptive bodies, and footer metadata, developers ensure long-term codebase maintainability and automated changelog generation.
   - **(2021)** [dev.to/varbsan: A Simplified Convention for Naming Branches and Commits in Git](https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Proposes highly uniform namespace conventions for branches (e.g., feat/, fix/, chore/) and commits. Aligning team styles improves workspace transparency, simplifies DevOps build matching filters, and enables seamless automation integration.
+### Container Registries
+
+#### Github Vs Dockerhub
+
+  - **(2022)** [==levelup.gitconnected.com: GitHub may replace DockerHub==](https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25c85281a862) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[ARTICLE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Duplicate reference examining GitHub Packages versus DockerHub for container image management, emphasizing pipeline integration benefits. It highlights how unified authentication token management across source code and package storage streamlines CI/CD execution. Platform teams use these insights to optimize developer toolchain overhead.
 ### Development Models
 
 #### Branching Strategy

@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "API Marketplaces. API Management with API Gateways and Developer Portals"
 dimension: "Platform & Site Reliability"
 resource_count: 81
-fresh_2025_2026_count: 45
+fresh_2025_2026_count: 44
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/developerportals.md"
@@ -18,6 +18,13 @@ description: "Top Developer Portals resources for 2026, AI-ranked: apisix, Backs
 !!! info "Architectural Context"
     Detailed reference for API Marketplaces. API Management with API Gateways and Developer Portals in the context of Platform & Site Reliability.
 
+## API Development
+
+### Automotive Apis
+
+#### REST Auto API
+
+  - **(2022)** [REST Auto API Tutorial](https://www.high-mobility.com/car-api) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — The High Mobility REST Auto API tutorial guides developers through interacting with connected vehicle telemetry, locks, and remote commands via standardized web APIs. It emphasizes secure OAuth-based authentication flows and data schema handling for automotive hardware integration. Architectural challenges involve handling intermittent network connectivity and strict latency requirements in mobile environments. It demonstrates modern IoT API integration paradigms.
 ## Application Development
 
 ### Mobile
@@ -127,9 +134,6 @@ description: "Top Developer Portals resources for 2026, AI-ranked: apisix, Backs
   - **(2022)** [GitHub for Beginners: Getting Started with OSS Contributions](https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Practical handbook introducing developers to open-source software (OSS) contribution workflows on GitHub. Explains fork-and-pull-request models, issue triage, branch hygiene, and code review communication norms.
 ## Developerportals
 
-### Auto API
-
-  - **(2026)** [REST Auto API Tutorial](https://www.high-mobility.com/car-api) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — REST Auto API Tutorial: Curated technical resource in Developerportals.
 ### Kong API Manager
 
   - [dzone: Breaking Up a Monolithic Database with Kong](https://dzone.com/articles/breaking-up-a-monolithic-database-with-kong)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Technical documentation and implementation reference for dzone: Breaking Up a Monolithic Database with Kong covering Kong API Manager in Developerportals (dzone.com).

@@ -11,12 +11,26 @@
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[EMERGING]",
+    "[GUIDE]",
     "[LEGACY]",
     "[YAML]",
-    "[GUIDE]",
     "[IAC]"
   ],
   "resources": [
+    {
+      "title": "blog.devgenius.io: YAML with Python",
+      "url": "https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A developer-focused tutorial on parsing, validating, and generating YAML documents programmatically using Python. It explores library selection trade-offs such as PyYAML versus ruamel.yaml for preserving comments and ordering. The guide is indispensable for automation scripts handling Kubernetes manifest manipulation."
+    },
     {
       "title": "yamllint.com: YAML Lint - The YAML Validator",
       "url": "https://www.yamllint.com",
@@ -42,19 +56,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A highly popular command-line YAML, JSON, and XML processor written in Go. yq allows operators to search, filter, update, and convert files directly within shell environments. It is a critical component for shell scripts and automated deployment pipelines."
-    },
-    {
-      "title": "blog.devgenius.io: YAML with Python",
-      "url": "https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devgenius.io: YAML with Python covering Introduction. Templating YAML Files in Yaml (blog.devgenius.io)."
     },
     {
       "title": "Kubectl output options 🌟",

@@ -5,14 +5,14 @@
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-based-devel/",
   "resource_count": 81,
-  "fresh_2025_2026_count": 28,
+  "fresh_2025_2026_count": 23,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
-    "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[DE FACTO STANDARD]",
     "[MCP]",
     "[KUBERNETES]"
   ],
@@ -59,15 +59,16 @@
     {
       "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
       "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Software development in containers — a cookbook 🌟🌟🌟 covering Introduction and Tutorials in Docker (itnext.io)."
+      "summary": "Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams."
     },
     {
       "title": "**kind**",
@@ -261,19 +262,6 @@
       "summary": "Kubevious is an open-source visualizer and validation engine for Kubernetes. It constructs an application-centric graph database of resource hierarchies, allowing rapid detection of manifest anomalies, cross-namespace conflicts, and misconfigurations."
     },
     {
-      "title": "engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟",
-      "url": "https://engineering.cloudflight.io/en/running-the-openshift-console-in-plain-kubernetes",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟: Curated technical resource in Kubernetes Based Devel."
-    },
-    {
       "title": "faun.pub: Accessing a remote minikube from a local computer",
       "url": "https://faun.pub/accessing-a-remote-minikube-from-a-local-computer-fd6180dd66dd?gi=c61c20c9e49f",
       "year": "2026",
@@ -298,19 +286,6 @@
         "[EMERGING]"
       ],
       "summary": "How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned."
-    },
-    {
-      "title": "itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles",
-      "url": "https://itnext.io/how-to-experiment-locally-on-kubernetes-with-minikube-and-your-local-dockerfiles-48833fcd90c9?gi=13651e082a04",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles: Curated technical resource in Kubernetes Based Devel."
     },
     {
       "title": "Kubernetes Dashboard Is Archived: 9 Alternatives (2026)",
@@ -353,45 +328,6 @@
         "[LEGACY]"
       ],
       "summary": "In that previous blog post, I also mentioned another tool – Skaffold. While Skaffold has limited ability to define Kubernetes applications and build and deploy them in CI/CD pipelines, it’s core functionality is creating a development environment for Kubernetes. In this blog post, I’ll discuss the alternative tools of doing just that – spinning up a development environment on Kubernetes. So let’s go into an in-depth comparison of Skaffold, Tilt, and Garden. **I will not be covering Microsoft Draft, as the Github repository appears to be archived and has had no new versions in 2020.**"
-    },
-    {
-      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5)",
-      "url": "https://web.archive.org/web/20251114094132/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-development-machines-part-5",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5): Curated technical resource in Kubernetes Based Devel."
-    },
-    {
-      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4)",
-      "url": "https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-4",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4): Curated technical resource in Kubernetes Based Devel."
-    },
-    {
-      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3)",
-      "url": "https://web.archive.org/web/20251014014009/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-3",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3): Curated technical resource in Kubernetes Based Devel."
     },
     {
       "title": "github.com/unxsist/jet-pilot",
@@ -524,6 +460,33 @@
       "summary": "A deep-dive technical analysis evaluating Okteto Cloud as an alternative to traditional, resource-heavy local container setups like Minikube. Explores synchronization lag, network tunneling, and team collaboration setups."
     },
     {
+      "title": "engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟",
+      "url": "https://engineering.cloudflight.io/en/running-the-openshift-console-in-plain-kubernetes",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This engineering article demonstrates how to run the OpenShift web console on top of a plain, upstream Kubernetes cluster. It examines the operator deployment and authentication setup required to leverage OpenShift's advanced UI tooling in non-OpenShift environments. The architectural trade-off involves managing additional administrative controllers for UI visualization. It offers teams familiar with OpenShift dashboards a path to reuse them on vanilla Kubernetes."
+    },
+    {
+      "title": "itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles",
+      "url": "https://itnext.io/how-to-experiment-locally-on-kubernetes-with-minikube-and-your-local-dockerfiles-48833fcd90c9?gi=13651e082a04",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This guide details local Kubernetes experimentation using Minikube and direct local Docker daemon integration, bypassing remote container registry pushes. It explains how to point the local shell to Minikube's Docker environment for rapid iteration. The architectural advantage is significantly reduced feedback loops during manifest development. It serves as an accessible entry point for local cloud-native testing."
+    },
+    {
       "title": "thenewstack.io: Who Needs a Dashboard? Why the Kubernetes Command Line Is Not Enough",
       "url": "https://thenewstack.io/who-needs-a-dashboard-why-the-kubernetes-command-line-is-not-enough",
       "year": "2022",
@@ -535,6 +498,48 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A high-level systems analysis of cognitive load in Kubernetes operations. Compares direct CLI administration to modern visual dashboards, highlighting why visual layouts are necessary to map complex resource topology and debug quickly."
+    },
+    {
+      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5)",
+      "url": "https://web.archive.org/web/20251114094132/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-development-machines-part-5",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "Part 5 of the Rookout developer tooling series explores remote development machine setups and cloud-based IDE environments for Kubernetes workflows. It reviews tools designed to bridge local codebases with remote clusters seamlessly. The trade-off balances cloud workstation subscription costs against robust compute isolation. It highlights early trends in remote cloud development environments."
+    },
+    {
+      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4)",
+      "url": "https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-4",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "Part 4 of the Rookout developer tooling series examines container image building mechanisms tailored for Kubernetes, including Kaniko, Buildpacks, Jib, and Docker daemonless builders. It highlights security benefits of running rootless builds inside cluster pipelines without privileged Docker sockets. The architectural significance lies in secure supply chain construction. It represents a key milestone in modern container image compilation."
+    },
+    {
+      "title": "rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3)",
+      "url": "https://web.archive.org/web/20251014014009/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-3",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "Part 3 of the Rookout developer tooling series surveys Kubernetes management interfaces including Lens, VSCode extensions, IntelliJ plugins, and Gitpod environments. It evaluates how graphical control planes and IDE integrations enhance cluster observability and debugging. The architectural trade-off weighs convenience and visual clarity against raw CLI proficiency. While slightly dated, it outlines core developer experience tooling evolution."
     },
     {
       "title": "Lumovi",

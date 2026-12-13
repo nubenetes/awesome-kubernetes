@@ -151,15 +151,17 @@
     {
       "title": "emirayhan.medium.com: What is the difference Message Queue and Message Bus? 🌟",
       "url": "https://blog.stackademic.com/what-is-the-difference-message-queue-and-message-bus-7f2e2867eff6?gi=c427ed6b30be",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for emirayhan.medium.com: What is the difference Message Queue and Message Bus? 🌟 covering Message Queue in Kubernetes. Event-driven Messaging. Real-Time Data Streaming in Message Queue (blog.stackademic.com)."
+      "summary": "Contrasts the architectural roles of message queues (point-to-point task distribution) and message buses (publish-subscribe event broadcasting) within distributed microservice topologies. It examines delivery guarantees, decoupling characteristics, and scalability implications. Choosing the appropriate messaging paradigm ensures reliable asynchronous communication across cloud-native systems."
     },
     {
       "title": "Kafdrop – Kafka Web UI 🌟",

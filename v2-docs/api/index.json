@@ -15,8 +15,8 @@
     "v1_total_inventory": 21862,
     "v2_total_resources": 17665,
     "v2_verified_online": 13496,
-    "v2_fresh_2025_2026": 4777,
-    "v2_deep_ai_summaries": 12452,
+    "v2_fresh_2025_2026": 4754,
+    "v2_deep_ai_summaries": 12565,
     "v2_cncf_projects": 64,
     "v2_categories": 166,
     "v2_architecture_blueprints": 59
@@ -150,10 +150,40 @@
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
+        "[DE FACTO STANDARD]",
         "[MCP]",
         "[RAG]"
       ],
       "top_resources": [
+        {
+          "title": "LangGraph Runtime v1.2.25",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 46274,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]"
+          ],
+          "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
+        },
+        {
+          "title": "Pydantic AI v2.79.0",
+          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 21677,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[MCP]"
+          ],
+          "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."
+        },
         {
           "title": "Haystack by deepset",
           "url": "https://haystack.deepset.ai",
@@ -181,19 +211,6 @@
           "summary": "Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines."
         },
         {
-          "title": "LangGraph Runtime v1.2.25",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
-        },
-        {
           "title": "LlamaIndex Documentation",
           "url": "https://docs.llamaindex.ai",
           "year": "2026",
@@ -206,20 +223,6 @@
             "[RAG]"
           ],
           "summary": "Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing."
-        },
-        {
-          "title": "Model Context Protocol (MCP) Specification",
-          "url": "https://modelcontextprotocol.io",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[MCP]"
-          ],
-          "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
         }
       ]
     },
@@ -238,8 +241,8 @@
       "top_tags": [
         "[EMERGING]",
         "[LLM]",
-        "[GPU]",
         "[DE FACTO STANDARD]",
+        "[GPU]",
         "[COMMUNITY-TOOL]",
         "[GUIDE]"
       ],
@@ -287,6 +290,20 @@
           "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
         },
         {
+          "title": "FastAPI 0.165.2",
+          "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 105366,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]"
+          ],
+          "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
+        },
+        {
           "title": "Anthropic Prompt Engineering Overview",
           "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
           "year": "2026",
@@ -298,20 +315,6 @@
             "[EMERGING]"
           ],
           "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
-        },
-        {
-          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
-          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]"
-          ],
-          "summary": "Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel."
         }
       ]
     },
@@ -333,9 +336,9 @@
         "[LLM]",
         "[NEOCLOUD]",
         "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[MLOPS]",
-        "[DE FACTO STANDARD]"
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -378,45 +381,50 @@
           "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM,..."
         },
         {
-          "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-          "url": "https://huggingface.co/blog/moe-expert-streaming",
+          "title": "LiteLLM v1.108.26 (LTS)",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
+          "gh_stars": 65036,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Streaming Mixture-of-Experts weights from SSD using a preallocated LRU slot pool in Hugging Face Transformers to run a 180B-parameter model on 32GB unified memory."
-        },
-        {
-          "title": "AI training and KV Cache inference on GKE with Managed Lustre",
-          "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]"
-          ],
-          "summary": "Kubernetes AI infrastructure deep dive on eliminating GPU/TPU I/O stalls using Google Cloud Managed Lustre CSI for burst checkpointing and shared KV-cache offloading."
-        },
-        {
-          "title": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky? — Latent Space",
-          "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
+            "[DE FACTO STANDARD]",
             "[EMERGING]",
             "[LLM]"
           ],
-          "summary": "Technical analysis of Amazon Ergo-1.0 (1.1T/55B active MoE, 1M context), Hugging Face MXFP4/MXFP8 checkpoints, vLLM/SGLang recipes, and Bedrock Trainium3 inference."
+          "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
+        },
+        {
+          "title": "SGLang v1.0.0",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 39789,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
+        },
+        {
+          "title": "SkyPilot v1.0.0.dev20261124",
+          "url": "https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 10968,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DRP-RESILIENCE]",
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]",
+            "[NEOCLOUD]"
+          ],
+          "summary": "Development iteration incorporating cloud credential validator enhancements and distributed logging cleanups."
         }
       ]
     },
@@ -437,11 +445,56 @@
         "[LLM]",
         "[CLOUD-AI]",
         "[NEOCLOUD]",
+        "[DE FACTO STANDARD]",
         "[GPU]",
-        "[MCP]",
-        "[RAG]"
+        "[ENTERPRISE-STABLE]",
+        "[MCP]"
       ],
       "top_resources": [
+        {
+          "title": "Promptfoo v0.127.0 (LLM Evaluation and Red Teaming CLI)",
+          "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 28329,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
+        },
+        {
+          "title": "DeepEval Python v4.3.7 (LLM Evaluation Framework)",
+          "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 20222,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EMERGING]",
+            "[LLM]"
+          ],
+          "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
+        },
+        {
+          "title": "Arize Phoenix v22.1.0",
+          "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": 12644,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]"
+          ],
+          "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
+        },
         {
           "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
           "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
@@ -468,46 +521,6 @@
             "[EMERGING]"
           ],
           "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
-        },
-        {
-          "title": "Arize Phoenix Documentation",
-          "url": "https://docs.arize.com/phoenix",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform."
-        },
-        {
-          "title": "Arize Phoenix v22.1.0",
-          "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
-        },
-        {
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]"
-          ],
-          "summary": "NVIDIA's open-source evaluation diagnostic toolkit pairing a fixed taxonomy judge with an agentic coding loop that generates reusable Python detectors to uncover root-cause model and benchmark failures."
         }
       ]
     },
@@ -687,19 +700,20 @@
           "summary": "$30 (~€27.60), 3h focused lab on building domain-aware RAG benchmarks, synthetic test datasets, retrieval precision/recall checks, and LLM-as-a-Judge evaluation pipelines."
         },
         {
-          "title": "GitHub: infiniflow/ragflow",
-          "url": "https://github.com/infiniflow/ragflow",
+          "title": "Graphify: Deterministic Vectorless Codebase and Multimodal Knowledge Graph",
+          "url": "https://github.com/Graphify-Labs/graphify",
           "year": "2026",
           "stars": 3,
-          "gh_stars": 94532,
+          "gh_stars": 160531,
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
             "[EMERGING]",
-            "[RAG]"
+            "[GRAPHRAG]",
+            "[MCP]"
           ],
-          "summary": "Leading open-source enterprise RAG engine built on deep document understanding (complex layout analysis, tables, charts, OCR), grounded citations, and agentic retrieval workflows."
+          "summary": "Open-source AI agent skill and MCP server that converts codebases, SQL schemas, Terraform configs, docs, and PDFs into a deterministic AST-parsed knowledge graph without a vector store."
         }
       ]
     },
@@ -713,7 +727,7 @@
       "api_url": "https://nubenetes.com/api/categories/ai.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
       "resource_count": 125,
-      "fresh_2025_2026_count": 83,
+      "fresh_2025_2026_count": 82,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1271,7 +1285,7 @@
       "api_url": "https://nubenetes.com/api/categories/cheatsheets.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cheatsheets.md",
       "resource_count": 190,
-      "fresh_2025_2026_count": 75,
+      "fresh_2025_2026_count": 74,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1633,13 +1647,13 @@
       "api_url": "https://nubenetes.com/api/categories/demos.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/demos.md",
       "resource_count": 370,
-      "fresh_2025_2026_count": 66,
+      "fresh_2025_2026_count": 65,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[EMERGING]",
         "[DRP-RESILIENCE]",
@@ -1702,15 +1716,17 @@
         {
           "title": "towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform?",
           "url": "https://towardsaws.com/how-to-deploy-two-tier-aws-architecture-with-terraform-59db7b11dd47?gi=f5982b661dfc",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]",
+            "[IAC]"
           ],
-          "summary": "Technical documentation and implementation reference for towardsaws.com: How to Deploy Two-Tier AWS Architecture with Terraform? covering Terraform in Demos (towardsaws.com)."
+          "summary": "This tutorial provides a step-by-step walkthrough for deploying a resilient two-tier AWS cloud architecture using HashiCorp Terraform. It covers VPC creation, subnet segregation, security group tuning, and database..."
         }
       ]
     },
@@ -2131,7 +2147,7 @@
         {
           "title": "blog.devops.dev: Stop cloning helm charts! Enough! 🌟",
           "url": "https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5",
-          "year": "N/A",
+          "year": "2023",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
@@ -2139,12 +2155,12 @@
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "Technical documentation and architectural reference for blog.devops.dev: Stop cloning helm charts! Enough! 🌟 in the Helm ecosystem (blog.devops.dev)."
+          "summary": "This article critiques the anti-pattern of cloning and modifying third-party Helm charts, advocating instead for proper dependency management and umbrella chart patterns. It demonstrates how to leverage chart..."
         },
         {
           "title": "itnext.io: Reference Other Values in Helm Chart Values File",
           "url": "https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194",
-          "year": "N/A",
+          "year": "2023",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
@@ -2152,7 +2168,7 @@
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "Technical documentation and architectural reference for itnext.io: Reference Other Values in Helm Chart Values File in the Helm ecosystem (itnext.io)."
+          "summary": "This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper..."
         }
       ]
     },
@@ -2442,7 +2458,7 @@
       "api_url": "https://nubenetes.com/api/categories/kubernetes.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md",
       "resource_count": 668,
-      "fresh_2025_2026_count": 95,
+      "fresh_2025_2026_count": 92,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2450,9 +2466,9 @@
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -2786,15 +2802,15 @@
       "api_url": "https://nubenetes.com/api/categories/monitoring.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md",
       "resource_count": 185,
-      "fresh_2025_2026_count": 33,
+      "fresh_2025_2026_count": 32,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[EBPF]",
         "[LLM]"
       ],
@@ -2966,15 +2982,15 @@
       "api_url": "https://nubenetes.com/api/categories/prometheus.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md",
       "resource_count": 139,
-      "fresh_2025_2026_count": 40,
+      "fresh_2025_2026_count": 39,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
         "[CASE STUDY]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]"
       ],
@@ -3019,30 +3035,33 @@
           "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern..."
         },
         {
-          "title": "Telegraf Prometheus Output Plugin",
-          "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 17891,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
-        },
-        {
           "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
           "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
-          "year": "N/A",
+          "year": "2023",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]"
           ],
-          "summary": "Technical documentation and implementation reference for blog.devops.dev: How to Monitor your Application using Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev)."
+          "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article..."
+        },
+        {
+          "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
+          "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[MICROSERVICES]"
+          ],
+          "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor..."
         }
       ]
     },
@@ -3143,15 +3162,15 @@
       "api_url": "https://nubenetes.com/api/categories/developerportals.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/developerportals.md",
       "resource_count": 81,
-      "fresh_2025_2026_count": 45,
+      "fresh_2025_2026_count": 44,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]",
         "[ENTERPRISE-STABLE]",
+        "[DRP-RESILIENCE]",
         "[CASE STUDY]",
         "[LEGACY]"
       ],
@@ -3302,15 +3321,17 @@
         {
           "title": "itnext.io: DevOps Big Picture (On-Premises)",
           "url": "https://itnext.io/devops-big-picture-on-premises-d07f61d6c34c?gi=b38a6d7ee028",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[LEGACY]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: DevOps Big Picture (On-Premises) covering DevOps Docs in DevOps (itnext.io)."
+          "summary": "This architectural overview examines the comprehensive DevOps landscape within traditional on-premises enterprise data centers, spanning legacy virtualization, bare-metal orchestration, and tooling chains. It..."
         }
       ]
     },
@@ -3593,7 +3614,7 @@
       "api_url": "https://nubenetes.com/api/categories/qa.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/qa.md",
       "resource_count": 51,
-      "fresh_2025_2026_count": 17,
+      "fresh_2025_2026_count": 16,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4049,7 +4070,7 @@
       "api_url": "https://nubenetes.com/api/categories/ansible.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md",
       "resource_count": 191,
-      "fresh_2025_2026_count": 22,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4057,8 +4078,8 @@
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[CLOUD-AI]"
       ],
       "top_resources": [
@@ -4143,7 +4164,8 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]"
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -4151,11 +4173,12 @@
           "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.4",
           "year": "2026",
           "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
+          "gh_stars": 12318,
+          "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
+            "[EMERGING]",
+            "[ENTERPRISE-STABLE]"
           ],
           "summary": "Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies."
         },
@@ -4427,12 +4450,12 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[EBPF]",
-        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -4491,15 +4514,16 @@
         {
           "title": "blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners",
           "url": "https://blog.cloudsecque.com/how-to-improve-the-security-of-your-applications-with-kubernetes-security-scanners-cda97fd2f574?gi=3ebd3bbf7134",
-          "year": "N/A",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]"
           ],
-          "summary": "Technical documentation and implementation reference for blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners covering Kubernetes Security Scanners in Kubernetes..."
+          "summary": "Evaluates container and cluster security scanners designed to detect misconfigurations, exposed secrets, and CVEs in running workloads. These tools integrate with admission controllers to block non-compliant pods at..."
         }
       ]
     },
@@ -4519,21 +4543,24 @@
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[ENTERPRISE-STABLE]",
+        "[IAC]"
       ],
       "top_resources": [
         {
           "title": "itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize",
           "url": "https://itnext.io/generating-transforming-and-patching-kubernetes-configuration-with-kustomize-fb7b02476a1b?gi=058ff53ee08e",
-          "year": "N/A",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]",
+            "[IAC]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: Generating, transforming, and patching Kubernetes configuration with Kustomize covering Introduction in Kustomize (itnext.io)."
+          "summary": "Demonstrates declarative configuration management using Kustomize to generate, transform, and patch Kubernetes manifests without templating engines. It covers base-overlay architectures for managing..."
         },
         {
           "title": "Kubestack Gitops Framework",
@@ -4867,8 +4894,8 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]",
         "[IAC]",
         "[TERRAFORM]",
         "[LEGACY]",
@@ -5380,7 +5407,7 @@
       "api_url": "https://nubenetes.com/api/categories/aws-newfeatures.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-newfeatures.md",
       "resource_count": 136,
-      "fresh_2025_2026_count": 27,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5870,8 +5897,8 @@
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
-        "[EMERGING]",
         "[LEGACY]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
         "[CLOUD-AI]"
       ],
@@ -6313,43 +6340,49 @@
           "summary": "A deep dive into the challenges of multi-tenant Kubernetes cost attribution across dynamic namespaces. Contrasts raw hyper-scaler billing records against granular container resource consumption metrics, detailing how..."
         },
         {
-          "title": "faun.pub: How to access AWS services from EKS",
-          "url": "https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb",
-          "year": "N/A",
+          "title": "learn.microsoft.com: AKS landing zone accelerator",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here",
+          "year": "2023",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for faun.pub: How to access AWS services from EKS covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (faun.pub)."
+          "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network..."
+        },
+        {
+          "title": "faun.pub: How to access AWS services from EKS",
+          "url": "https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb",
+          "year": "2021",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]"
+          ],
+          "summary": "Outlines architectural patterns for securely authenticating and accessing AWS services from pods running on Amazon EKS using IAM Roles for Service Accounts (IRSA). This mechanism eliminates the anti-pattern of..."
         },
         {
           "title": "inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay)",
           "url": "https://inders-ai.medium.com/aks-networking-deep-dive-kubenet-vs-azure-cni-vs-azure-cni-overlay-a51709171ce9",
-          "year": "N/A",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay) covering AKS Azure Kubernetes Service in Managed Kubernetes In..."
-        },
-        {
-          "title": "learn.microsoft.com: AKS landing zone accelerator",
-          "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here",
-          "year": "N/A",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Technical documentation and implementation reference for learn.microsoft.com: AKS landing zone accelerator covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (learn.microsoft.com)."
+          "summary": "Compares Azure Kubernetes Service (AKS) networking models—Kubenet, Azure CNI, and Azure CNI Overlay—analyzing IP address consumption, routing complexity, and network performance trade-offs. Azure CNI allocates..."
         }
       ]
     },
@@ -8639,11 +8672,11 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[EBPF]",
         "[LEGACY]",
-        "[CASE STUDY]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]"
+        "[SERVICE-MESH]",
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -8662,28 +8695,34 @@
         {
           "title": "inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟",
           "url": "https://faun.pub/on-premise-to-cloud-migration-mock-drills-using-istio-ea89aee5ea38?gi=bd3b64972e30",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]",
+            "[SERVICE-MESH]"
           ],
-          "summary": "Technical documentation and implementation reference for inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟 covering Docs in Istio (faun.pub)."
+          "summary": "This guide demonstrates how to execute on-premise to cloud migration mock drills utilizing Istio service mesh capabilities for traffic shifting and fault injection. It outlines canary deployments, circuit breaking,..."
         },
         {
           "title": "itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic",
           "url": "https://itnext.io/traffic-shaping-with-kubernetes-and-istio-7e44fbfca200?gi=f9d53776f5ac",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]",
+            "[SERVICE-MESH]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic covering Docs in Istio (itnext.io)."
+          "summary": "This technical tutorial by Daniele Polencic explores advanced traffic shaping techniques in Kubernetes using Istio service mesh, including weighted routing, header-based splitting, and fault injection. It covers..."
         },
         {
           "title": "monzo.com: Controlling outbound traffic from Kubernetes",
@@ -8910,7 +8949,8 @@
         "[LEGACY]",
         "[EMERGING]",
         "[EBPF]",
-        "[GUIDE]"
+        "[GUIDE]",
+        "[SERVICE-MESH]"
       ],
       "top_resources": [
         {
@@ -9171,8 +9211,8 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
@@ -9470,7 +9510,7 @@
         {
           "title": "chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟",
           "url": "https://chrisedwardrego.medium.com/kubernetes-autoscaling-series-cluster-autoscaler-5d60c10c3dc1",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
@@ -9478,7 +9518,7 @@
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "Technical documentation and implementation reference for chrisedrego.medium.com: Kubernetes AutoScaling Series: Cluster AutoScaler 🌟 covering Cluster Autoscaler Kubernetes Tool in Kubernetes Autoscaling..."
+          "summary": "This deep-dive covers the Kubernetes Cluster Autoscaler, explaining how it dynamically adjusts node pool sizes based on pending pod resource requests and node utilization thresholds. It details integration mechanics..."
         },
         {
           "title": "github.com/kedacore/keda/issues/2214",
@@ -9630,15 +9670,15 @@
       "api_url": "https://nubenetes.com/api/categories/kubernetes-based-devel.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-based-devel.md",
       "resource_count": 81,
-      "fresh_2025_2026_count": 28,
+      "fresh_2025_2026_count": 23,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
+        "[DE FACTO STANDARD]",
         "[MCP]",
         "[KUBERNETES]"
       ],
@@ -9685,15 +9725,16 @@
         {
           "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
           "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: Software development in containers — a cookbook 🌟🌟🌟 covering Introduction and Tutorials in Docker (itnext.io)."
+          "summary": "Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams."
         },
         {
           "title": "**kind**",
@@ -9818,8 +9859,8 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[LEGACY]",
         "[ENTERPRISE-STABLE]",
+        "[LEGACY]",
         "[EMERGING]",
         "[CASE STUDY]"
       ],
@@ -9841,7 +9882,7 @@
         {
           "title": "itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟",
           "url": "https://itnext.io/difference-between-fabric8-and-official-kubernetes-java-client-3e0a994fd4af?gi=a8678db6e2d6",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
@@ -9849,20 +9890,21 @@
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: Difference between Fabric8 and Official Kubernetes Java Client 🌟 covering Java Clients for Kubernetes in Kubernetes Client Libraries (itnext.io)."
+          "summary": "This architectural comparison evaluates Fabric8 versus the official Kubernetes Java client library for JVM-based applications interacting with cluster APIs. It analyzes builder patterns, CRD generation support,..."
         },
         {
           "title": "levelup.gitconnected.com: First Try on Java Operator SDK",
           "url": "https://levelup.gitconnected.com/first-try-on-java-operator-sdk-5a07f30771de?gi=3695a278e444",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: First Try on Java Operator SDK covering Fabric8 Java Client for Kubernetes in Kubernetes Client Libraries (levelup.gitconnected.com)."
+          "summary": "This tutorial explores the Java Operator SDK, providing a walkthrough for building custom Kubernetes controllers and operators using Java and the Fabric8 client. It highlights event-driven reconciliation loops,..."
         },
         {
           "title": "kubernetes/client-go: Go client for Kubernetes 🌟",
@@ -9906,10 +9948,10 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[EBPF]",
         "[GPU]",
         "[METRICS]"
@@ -9944,20 +9986,37 @@
         {
           "title": "aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes",
           "url": "https://aws.plainenglish.io/mastering-monitoring-the-complete-guide-to-using-prometheus-and-grafana-with-kubernetes-e53d8306123d?gi=779256015eab",
-          "year": "N/A",
+          "year": "2023",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for aws.plainenglish.io: Mastering Monitoring: The Complete Guide to Using Prometheus and Grafana with Kubernetes covering Introduction in Kubernetes Monitoring..."
+          "summary": "This comprehensive guide explores architectural patterns for implementing cluster-wide telemetry using Prometheus and Grafana within cloud-native environments. It details the setup of metric scrapers, alerting rules,..."
+        },
+        {
+          "title": "signoz.io: Kubernetes Cluster Monitoring with OpenTelemetry | Complete Tutorial 🌟",
+          "url": "https://signoz.io/blog/opentelemetry-kubernetes",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]",
+            "[LEGACY]"
+          ],
+          "summary": "A detailed technical tutorial on deploying OpenTelemetry collectors for centralized cluster monitoring and distributed tracing across microservices. It highlights the architectural shift from legacy agent silos to..."
         },
         {
           "title": "blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig",
           "url": "https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418?gi=6a64384376a4",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
@@ -9965,20 +10024,7 @@
           "tags": [
             "[DE FACTO STANDARD]"
           ],
-          "summary": "Technical documentation and implementation reference for blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig covering Introduction in Kubernetes Monitoring (blog.devops.dev)."
-        },
-        {
-          "title": "kubeshark.co",
-          "url": "https://erp.immo-pop.com",
-          "year": "N/A",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Technical documentation and implementation reference for kubeshark.co covering kubeshark in Kubernetes Monitoring (erp.immo-pop.com)."
+          "summary": "This architectural overview examines Prometheus metrics collection within Kubernetes clusters, covering ServiceMonitors, PodMonitors, and scraping topologies via the Prometheus Operator. It details how time-series..."
         }
       ]
     },
@@ -10091,9 +10137,9 @@
         "[DE FACTO STANDARD]",
         "[EMERGING]",
         "[GPU]",
-        "[LEGACY]",
-        "[GUIDE]",
         "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LEGACY]",
         "[DRP-RESILIENCE]"
       ],
       "top_resources": [
@@ -10111,19 +10157,6 @@
           "summary": "The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators."
         },
         {
-          "title": "faun.pub: A Definitive guide to Kubernetes Operator — The crawl!",
-          "url": "https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28b?gi=60f8f23aaf47",
-          "year": "N/A",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Technical documentation and implementation reference for faun.pub: A Definitive guide to Kubernetes Operator — The crawl! covering Introduction in Kubernetes Operators Controllers (faun.pub)."
-        },
-        {
           "title": "faun.pub: Kubernetes Controllers, Custom Resources, and Operators Explained",
           "url": "https://faun.pub/kubernetes-controllers-custom-resources-and-operators-explained-8e92f46829f6?gi=4d59b99b4df5",
           "year": "N/A",
@@ -10137,30 +10170,46 @@
           "summary": "This article will dive deep into one of Kubernetes’ core concepts — Controllers, Kubernetes API, CRDs, and Operators. This 4-part series covers: Kubernetes controllers, Custom Resources, and operators Building..."
         },
         {
-          "title": "itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟",
-          "url": "https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-know-about-ab46bdc1c7d5?gi=4e7b2da470e4",
-          "year": "N/A",
+          "title": "faun.pub: A Definitive guide to Kubernetes Operator — The crawl!",
+          "url": "https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28b?gi=60f8f23aaf47",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟 covering Introduction in Kubernetes Operators Controllers (itnext.io)."
+          "summary": "A progressive tutorial outlining the initial phases of designing, scaffolding, and testing custom Kubernetes operators. It walks through event handling, queue management, and status updates within the controller..."
+        },
+        {
+          "title": "itnext.io: 5 Advanced Kubernetes Operators Every DevOps Engineer Should Know About 🌟",
+          "url": "https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-know-about-ab46bdc1c7d5?gi=4e7b2da470e4",
+          "year": "2021",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]"
+          ],
+          "summary": "Surveys advanced production-grade operators that streamline database management, security compliance, and GitOps workflows in enterprise clusters. These controllers reduce human intervention by programmatically..."
         },
         {
           "title": "levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities",
           "url": "https://levelup.gitconnected.com/operators-extending-kubernetes-capabilities-184df001b7e?gi=fa44f0ee9340",
-          "year": "N/A",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Operators : Extending Kubernetes Capabilities covering Introduction in Kubernetes Operators Controllers (levelup.gitconnected.com)."
+          "summary": "Introduces the Operator pattern as a core mechanism for extending Kubernetes control loops to manage complex stateful applications. It explains how Custom Resource Definitions (CRDs) and reconciliation controllers..."
         }
       ]
     },
@@ -10190,15 +10239,17 @@
         {
           "title": "blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application?",
           "url": "https://blog.runx.dev/will-that-kubernetes-v1-22-upgrade-break-my-application-cc339dc2e2c7?gi=b309b20fd1f7",
-          "year": "N/A",
+          "year": "2021",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application? covering Kubernetes Operators and Controllers in Kubernetes Releases (blog.runx.dev)."
+          "summary": "Examines the impact of Kubernetes API deprecations, specifically focusing on breaking changes introduced in version 1.22 such as the removal of beta Ingress and PodSecurityPolicy APIs. It provides methodologies for..."
         },
         {
           "title": "Announcing etcd v3.7.0",
@@ -10371,26 +10422,13 @@
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[EBPF]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[BATCH]"
       ],
       "top_resources": [
-        {
-          "title": "faun.pub: Kubernetes — Debugging NetworkPolicy (Part 1)",
-          "url": "https://faun.pub/debugging-networkpolicy-part-1-249921cdba37?gi=d0c46ea5dfd0",
-          "year": "N/A",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Technical documentation and implementation reference for faun.pub: Kubernetes — Debugging NetworkPolicy (Part 1) covering Introduction in Kubernetes Troubleshooting (faun.pub)."
-        },
         {
           "title": "itnext.io: Distroless Container Debugging on K8s/OpenShift",
           "url": "https://itnext.io/distroless-container-debugging-on-k8s-openshift-e418fd66fdad?gi=d0d5fe8a33c5",
@@ -10403,6 +10441,22 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "When people focusing more on the security of containers, distroless based images are frequently used to reduce the attack surface. In these images, the package manager, the non-dependent modules or libraries, even..."
+        },
+        {
+          "title": "faun.pub: Kubernetes — Debugging NetworkPolicy (Part 1)",
+          "url": "https://faun.pub/debugging-networkpolicy-part-1-249921cdba37?gi=d0c46ea5dfd0",
+          "year": "2021",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[EBPF]",
+            "[ENTERPRISE-STABLE]",
+            "[GUIDE]"
+          ],
+          "summary": "Provides a systematic debugging methodology for diagnosing misconfigured Kubernetes NetworkPolicies that block legitimate inter-pod communication. It covers validating CNI plugin compatibility, inspecting..."
         },
         {
           "title": "Awesome Chaos Engineering",
@@ -11222,15 +11276,17 @@
         {
           "title": "Cockroach",
           "url": "https://docs.cockroachlabs.com/docs/stable/kubernetes-overview",
-          "year": "N/A",
+          "year": "2024",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DB]",
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]"
           ],
-          "summary": "Technical documentation and implementation reference for Cockroach covering Cockroach Cloud Native Database in Databases (docs.cockroachlabs.com)."
+          "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and..."
         },
         {
           "title": "SQL Studio: A Unified SQL Database Explorer",
@@ -11360,16 +11416,17 @@
       "api_url": "https://nubenetes.com/api/categories/nosql.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md",
       "resource_count": 34,
-      "fresh_2025_2026_count": 10,
+      "fresh_2025_2026_count": 9,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[EMERGING]",
         "[DE FACTO STANDARD]",
+        "[LEGACY]",
+        "[DB]",
         "[GPU]",
-        "[HYPERVISOR]",
-        "[LEGACY]"
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -11458,12 +11515,26 @@
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[GUIDE]",
         "[LEGACY]",
         "[YAML]",
-        "[GUIDE]",
         "[IAC]"
       ],
       "top_resources": [
+        {
+          "title": "blog.devgenius.io: YAML with Python",
+          "url": "https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1",
+          "year": "2022",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "A developer-focused tutorial on parsing, validating, and generating YAML documents programmatically using Python. It explores library selection trade-offs such as PyYAML versus ruamel.yaml for preserving comments and..."
+        },
         {
           "title": "yamllint.com: YAML Lint - The YAML Validator",
           "url": "https://www.yamllint.com",
@@ -11489,19 +11560,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "A highly popular command-line YAML, JSON, and XML processor written in Go. yq allows operators to search, filter, update, and convert files directly within shell environments. It is a critical component for shell..."
-        },
-        {
-          "title": "blog.devgenius.io: YAML with Python",
-          "url": "https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1",
-          "year": "N/A",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Technical documentation and implementation reference for blog.devgenius.io: YAML with Python covering Introduction. Templating YAML Files in Yaml (blog.devgenius.io)."
         },
         {
           "title": "Kubectl output options 🌟",
@@ -11779,15 +11837,16 @@
         {
           "title": "levelup.gitconnected.com: Basics of CI/CD",
           "url": "https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6",
-          "year": "N/A",
+          "year": "2022",
           "stars": 5,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]"
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
           ],
-          "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Basics of CI/CD covering CICD Continuous Integration and Continuous Delivery in CI/CD (levelup.gitconnected.com)."
+          "summary": "This foundational guide outlines the core principles of Continuous Integration and Continuous Delivery (CI/CD), focusing on automated testing, build verification, and deployment pipelines. It highlights how fast..."
         },
         {
           "title": "Azure DevOps MCP Server",
@@ -11998,7 +12057,7 @@
       "api_url": "https://nubenetes.com/api/categories/jenkins-alternatives.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md",
       "resource_count": 86,
-      "fresh_2025_2026_count": 48,
+      "fresh_2025_2026_count": 47,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12006,9 +12065,9 @@
         "[GUIDE]",
         "[LEGACY]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]"
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -12090,12 +12149,12 @@
       "api_url": "https://nubenetes.com/api/categories/jenkins.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins.md",
       "resource_count": 312,
-      "fresh_2025_2026_count": 87,
+      "fresh_2025_2026_count": 85,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[EMERGING]",
         "[GUIDE]",
@@ -12448,13 +12507,13 @@
       "api_url": "https://nubenetes.com/api/categories/sonarqube.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/sonarqube.md",
       "resource_count": 14,
-      "fresh_2025_2026_count": 4,
+      "fresh_2025_2026_count": 3,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[LEGACY]"
       ],
       "top_resources": [
         {
@@ -13902,7 +13961,7 @@
       "api_url": "https://nubenetes.com/api/categories/python.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/python.md",
       "resource_count": 250,
-      "fresh_2025_2026_count": 29,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13911,8 +13970,8 @@
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[LLM]"
+        "[LLM]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {

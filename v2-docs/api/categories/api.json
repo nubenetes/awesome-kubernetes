@@ -244,6 +244,20 @@
       "summary": "An architectural guide comparing the four most common web communication protocols: SOAP, REST, GraphQL, and gRPC. It breaks down the network characteristics, payload sizes, typing capabilities, and typical use cases for each. REST is presented as the modern web default, GraphQL for complex client-driven data fetching, gRPC for high-performance low-latency inter-service microservice communication, and SOAP for enterprise legacy transactions."
     },
     {
+      "title": "blog.devgenius.io: REST APIs with Python 🌟",
+      "url": "https://blog.devgenius.io/rest-apis-with-python-f330c7ffc6ab?gi=a705bdfc1aff",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural guide details the creation of RESTful APIs using Python and lightweight frameworks like Flask, focusing on routing, request validation, and serialization. It outlines structural best practices for decoupling backend logic from client-facing applications to support horizontal scalability. The primary trade-off involves choosing lightweight micro-frameworks over full-stack batteries-included alternatives like Django, depending on service boundaries. It aligns with cloud-native microservice designs where lightweight HTTP endpoints form the backbone of service meshes."
+    },
+    {
       "title": "infoq.com: A Standardized, Specification-Driven API Lifecycle",
       "url": "https://www.infoq.com/articles/Standardized-Specification-Driven-API-Lifecycle",
       "year": "2022",
@@ -295,19 +309,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "An architectural evaluation of employing gRPC to construct a microservices ecosystem. Discusses how using Protocol Buffers and HTTP/2 optimizes backplane performance, minimizes payload sizes, and guarantees interface contracts."
-    },
-    {
-      "title": "blog.devgenius.io: REST APIs with Python 🌟",
-      "url": "https://blog.devgenius.io/rest-apis-with-python-f330c7ffc6ab?gi=a705bdfc1aff",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devgenius.io: REST APIs with Python 🌟 covering Python REST APIs with flask in API (blog.devgenius.io)."
     },
     {
       "title": "APIDog",

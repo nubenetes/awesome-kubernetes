@@ -72,26 +72,6 @@ graph TD
 
 ## Standard Reference
 
-??? note "betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture"
-    **[Access Resource](https://awstip.com/how-to-transform-a-monolith-application-into-a-microservices-architecture-1e00363a03ba?gi=a1cd21714ef8)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and architectural reference for betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture in the Introduction ecosystem (awstip.com).
-
-??? note "blog.devgenius.io: Distributed Monolith"
-    **[Access Resource](https://blog.devgenius.io/distributed-monolith-1d2d9f86a68f?gi=193994382a71)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and architectural reference for blog.devgenius.io: Distributed Monolith in the Introduction ecosystem (blog.devgenius.io).
-
-??? note "eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022"
-    **[Access Resource](https://www.eficode.com/insights/blog/the-future-of-kubernetes-and-why-developers-should-look-beyond-kubernetes-in-2022)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and architectural reference for eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022 in the Introduction ecosystem (eficode.com).
-
-??? note "itnext.io: You Don’t Need Microservices 🌟"
-    **[Access Resource](https://itnext.io/you-dont-need-microservices-2ad8508b9e27?gi=d130fef5ab27)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and architectural reference for itnext.io: You Don’t Need Microservices 🌟 in the Introduction ecosystem (itnext.io).
-
   - [levelup.gitconnected.com: Do you know Distributed Job Scheduling in Microservices Architecture? 🌟](https://levelup.gitconnected.com/do-you-know-distributed-job-scheduling-in-microservices-architecture-44082adad8ac?gi=44950d221c7d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Do you know Distributed Job Scheduling in Microservices Architecture? 🌟 in the Introduction ecosystem (levelup.gitconnected.com).
   - [cncf.io: How to justify infrastructure replacement to your manager](https://www.cncf.io/blog/2021/10/29/how-to-justify-infrastructure-replacement-to-your-manager)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: How to justify infrastructure replacement to your manager in the Introduction ecosystem (cncf.io).
   - [cncf.io: Top 7 challenges to becoming cloud native](https://www.cncf.io/blog/2020/09/15/top-7-challenges-to-becoming-cloud-native)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: Top 7 challenges to becoming cloud native in the Introduction ecosystem (cncf.io).
@@ -838,6 +818,26 @@ graph TD
 #### Europe
 
   - **(2022)** [cincodias.elpais.com: El sector del 'data center' eleva a 6.837 millones su inversión directa en nuevos centros en España hasta 2026](https://cincodias.elpais.com/cincodias/2022/03/31/companias/1648738965_952353.html) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Industrial report tracking data center investments in Spain up to 2026. Highlights structural upgrades and major hardware infrastructure investments needed to support highly dense, low-latency regional cloud-native workloads.
+## Kubernetes (2)
+
+### Design Patterns (3)
+
+#### Container Design Patterns
+
+??? note "itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟"
+    **[Access Resource](https://itnext.io/4-container-design-patterns-for-kubernetes-a8593028b4cd?gi=4e27e8bc544e)** 🌟🌟🌟🌟🌟 | Level: Intermediate
+    
+    This technical article details four essential container design patterns for Kubernetes—Sidecar, Ambassador, Adapter, and Init containers—as outlined by Daniele Polencic. It explains how multi-container pod architectures solve cross-cutting concerns like logging, proxying, and data transformation. The architectural benefit is clean separation of concerns within atomic pod lifecycles. It is a mandatory conceptual reference for cloud-native application developers.
+
+### Future Trends (1)
+
+#### Beyond Kubernetes
+
+??? note "eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022"
+    **[Access Resource](https://www.eficode.com/insights/blog/the-future-of-kubernetes-and-why-developers-should-look-beyond-kubernetes-in-2022)** 🌟🌟🌟🌟🌟 | Level: Intermediate
+    
+    This forward-looking piece explores the evolution of cloud-native infrastructure beyond raw Kubernetes orchestration, examining serverless containers, managed platforms, and developer experience layers. It discusses the operational burden placed on developers when managing complex cluster primitives directly. The architectural trend emphasizes abstracting infrastructure details through platforms like Knative, Vercel, and internal developer platforms (IDPs). It helps architects plan long-term platform engineering roadmaps.
+
 ## Methodology (1)
 
 ### Careers
@@ -907,7 +907,7 @@ graph TD
 #### Event-driven Architecture
 
   - **(2016)** [infoq.com: Turning Microservices Inside-Out](https://www.infoq.com/articles/microservices-inside-out) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This piece outlines Martin Kleppmann's paradigm of 'turning the database inside-out'. It advocates for treating state logs as a first-class citizen, enabling downstream services to process and construct specialized read-optimized views.
-### Design Patterns (3)
+### Design Patterns (4)
 
 #### Best Practices (2)
 
@@ -1036,11 +1036,6 @@ graph TD
 
 ## Microservices Best Practices And Design Patterns
 
-??? note "itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟"
-    **[Access Resource](https://itnext.io/4-container-design-patterns-for-kubernetes-a8593028b4cd?gi=4e27e8bc544e)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and implementation reference for itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟 covering Microservices Best Practices and Design Patterns in Introduction (itnext.io).
-
   - [dzone: 7 Microservices Best Practices for Developers 🌟](https://dzone.com/articles/7-microservices-best-practices-for-developers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: 7 Microservices Best Practices for Developers 🌟 covering Microservices Best Practices and Design Patterns in Introduction (dzone.com).
 ## Monolith To Microservices Using The Strangler Pattern
 
@@ -1066,7 +1061,7 @@ graph TD
   - **(2023)** [bunnyshell.com: DR in DevOps: How to Guarantee an Effective Disaster Recovery Plan with DevOps](https://www.bunnyshell.com/blog/disaster-recovery-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Explores integrating DR validation directly within DevOps lifecycles. Details setting up automated environment cloning, infrastructure-as-code state synchronization, and defining recovery point objectives (RPO) and recovery time objectives (RTO).
 ## Orchestration (2)
 
-### Kubernetes (2)
+### Kubernetes (3)
 
 #### Anti-patterns (2)
 
@@ -1148,17 +1143,19 @@ graph TD
 #### Obfuscation
 
   - **(2023)** [welivesecurity.com: La ofuscación de código: un arte que reina en la ciberseguridad](https://www.welivesecurity.com/es/recursos-herramientas/ofuscacion-de-codigo-arte-ciberseguridad) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explica cómo la ofuscación de código protege la propiedad intelectual y dificulta la ingeniería inversa por parte de actores maliciosos. Describe métodos comunes como el cambio de flujos de control y cifrado de cadenas.
-## Service-oriented Arhitecture Vs Event-driven Architecture
-
-??? note "eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟"
-    **[Access Resource](https://kurrentdb.kurrent.io/blog/service-oriented-architecture-vs-event-driven-architecture)** 🌟🌟🌟🌟🌟 | Level: Intermediate
-    
-    Technical documentation and implementation reference for eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟 covering Service-Oriented Arhitecture vs Event-Driven Architecture in Introduction (kurrentdb.kurrent.io).
-
 ## Shift-left
 
   - [dzone.com: Shift-Left: A Developer's Pipe(line) Dream?](https://dzone.com/articles/shift-left-a-developers-pipeline-dream)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Shift-Left: A Developer's Pipe(line) Dream? covering Shift-Left in Introduction (dzone.com).
 ## Software Architecture
+
+### Design Patterns (5)
+
+#### Distributed Monoliths
+
+??? note "blog.devgenius.io: Distributed Monolith"
+    **[Access Resource](https://blog.devgenius.io/distributed-monolith-1d2d9f86a68f?gi=193994382a71)** 🌟🌟🌟🌟🌟 | Level: Advanced
+    
+    This architectural study examines the 'distributed monolith' anti-pattern, where applications are split into multiple microservices while retaining tightly coupled synchronous dependencies and shared databases. It analyzes failure propagation, network latency, and deployment bottlenecks inherent in this design. The trade-off highlights the necessity of domain-driven design and asynchronous communication over mere physical service separation. It is essential reading for teams migrating from legacy systems to cloud-native architectures.
 
 ### Event-driven Systems
 
@@ -1168,6 +1165,13 @@ graph TD
     **[Access Resource](https://thenewstack.io/react-in-real-time-with-event-driven-apis)** 🌟🌟🌟🌟 | Level: Advanced
     
     Evaluates the shifting architectural landscape towards event-driven API patterns. Discusses protocols and specifications like WebSockets, Server-Sent Events, and AsyncAPI, analyzing how they enable real-time asynchronous streaming and responsive microservice architectures.
+
+#### SOA Vs EDA
+
+??? note "eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟"
+    **[Access Resource](https://kurrentdb.kurrent.io/blog/service-oriented-architecture-vs-event-driven-architecture)** 🌟🌟🌟🌟🌟 | Level: Advanced
+    
+    This architectural comparison analyzes Service-Oriented Architecture (SOA) and Event-Driven Architecture (EDA), contrasting synchronous request-response contracts with asynchronous event broadcasting. It evaluates decoupling mechanisms, eventual consistency trade-offs, and scalability bottlenecks. The architectural insight demonstrates how EDA enables highly responsive, loosely coupled distributed systems at scale. It guides cloud architects in selecting appropriate integration patterns for microservices.
 
 ### Microservices (6)
 
@@ -1193,7 +1197,7 @@ graph TD
     
     Provides an enterprise architectural path for decomposing traditional monoliths into distributed services. It focuses on identifying bounded contexts, managing cross-service communication via asynchronous events, and restructuring development teams around microservices boundaries.
 
-#### Design Patterns (4)
+#### Design Patterns (6)
 
 ??? note "infoq.com: Principles for Microservice Design: Think IDEALS, Rather than SOLID"
     **[Access Resource](https://www.infoq.com/articles/microservices-design-ideals)** 🌟🌟🌟🌟🌟 | Level: Advanced
@@ -1229,11 +1233,29 @@ graph TD
 #### Value Proposition
 
   - **(2020)** [devops.com: 6 Advantages of Microservices](https://devops.com/6-advantages-of-microservices) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines the foundational architectural advantages of adopting a microservices pattern, including technological flexibility, autonomous deployability, localized scaling, fault isolation, and improved team ownership over distinct domain services.
+### Migration Strategies
+
+#### Monolith To Microservices (1)
+
+??? note "betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture"
+    **[Access Resource](https://awstip.com/how-to-transform-a-monolith-application-into-a-microservices-architecture-1e00363a03ba?gi=a1cd21714ef8)** 🌟🌟🌟🌟🌟 | Level: Advanced
+    
+    This guide outlines systematic methodologies for decomposing legacy monolithic applications into decoupled microservices architectures, utilizing the Strangler Fig pattern. It covers boundary identification using domain-driven design, incremental database splitting, and routing traffic transition. The architectural challenge involves managing data consistency and dual-write phases during migration. It is an indispensable roadmap for enterprise application modernization.
+
 ### Monoliths (2)
 
 #### Modular Monolith
 
   - **(2021)** [kamilgrzybek.com: Modular Monolith: A Primer 🌟](https://www.kamilgrzybek.com/blog/posts/modular-monolith-primer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural deep dive arguing that modular monoliths are a robust alternative to premature microservices. Outlines domain boundaries, strict module encapsulation, asynchronous internal communication, and database schema segregation rules.
+### Monoliths Vs Microservices
+
+#### Modularity
+
+??? note "itnext.io: You Don’t Need Microservices 🌟"
+    **[Access Resource](https://itnext.io/you-dont-need-microservices-2ad8508b9e27?gi=d130fef5ab27)** 🌟🌟🌟🌟🌟 | Level: Intermediate
+    
+    This architectural thought piece argues against premature microservice adoption, advocating for modular monoliths as a superior starting point for many development teams. It weighs the operational overhead, network complexity, and distributed tracing requirements of microservices against the simplicity of well-structured monolithic codebases. The trade-off emphasizes deferring distributed systems complexity until scale explicitly demands it. It serves as a grounding guide for pragmatic software system design.
+
 ## Software Delivery
 
 ### DevOps (3)
@@ -1293,12 +1315,16 @@ graph TD
 #### Toolkits
 
   - **(2022)** [ubiqum.com: 20 Software Development Tools that will make you more productive](https://ubiqum.com/blog/20-software-development-tools-that-will-make-you-more-productive)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curated technical list analyzing software development tools engineered to enhance engineering velocity. Explores IDE extensions, local container utilities, source control clients, and task automators critical for scaling developer operations.
-## Solution Architect. IT Architecture Frameworks
+## Solution Architecture
+
+### Enterprise Frameworks
+
+#### Architect Path 101
 
 ??? note "towardsdev.com: Solution architecture 101 — Are you ready for the Solution Architect Path 🌟"
-    **[Access Resource](https://towardsdev.com/solution-architecture-101-are-you-ready-for-the-solution-architect-path-5a2d01aebbb?gi=bbb0044efdcb)** 🌟🌟🌟🌟🌟 | Level: Intermediate
+    **[Access Resource](https://towardsdev.com/solution-architecture-101-are-you-ready-for-the-solution-architect-path-5a2d01aebbb?gi=bbb0044efdcb)** 🌟🌟🌟🌟🌟 | Level: Beginner
     
-    Technical documentation and implementation reference for towardsdev.com: Solution architecture 101 — Are you ready for the Solution Architect Path 🌟 covering Solution Architect. IT Architecture Frameworks in Introduction (towardsdev.com).
+    This foundational guide prepares technical professionals for the Solution Architect career path, covering essential IT architecture frameworks, trade-off analysis, and stakeholder communication. It emphasizes non-functional requirements such as scalability, security, maintainability, and cost optimization. The architectural value lies in bridging business objectives with reliable technical implementations. It acts as a core reference for engineers transitioning into formal enterprise architecture roles.
 
 ## Twelve-factor Apps In Kubernetes
 
@@ -1312,5 +1338,5 @@ graph TD
 ---
 💡 **Explore Related:** [FAQ](./faq.md) | [Kubernetes](./kubernetes.md) | [Linux](./linux.md)
 
-🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Kubernetes On Premise](./kubernetes-on-premise.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Artificial Intelligence"
 dimension: "AI"
 resource_count: 125
-fresh_2025_2026_count: 83
+fresh_2025_2026_count: 82
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md"
@@ -222,11 +222,6 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 *External Source &amp; Credit: **[Mapa de la IA (`https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** · Cross-linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
 
 
-## AI
-
-### Llmops
-
-  - **(2026)** [CIOQuest LLM Cost Calculator](https://cioquest.com/llm-cost-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — CIOQuest LLM Cost Calculator: Curated technical resource in Ai.
 ## AI and Agents
 
 ### Environments
@@ -392,6 +387,13 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 #### NVIDIA Infrastructure Kubernetes And Paid Courses
 
   - **(2026)** [**The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified (DLI S-FX-24)**](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-24+V1) <span class='md-tag md-tag--info'>⏱️ 08:00</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — $90 (~€82.80), 8h deep technical lab on structured pruning, knowledge distillation, quantization, and accuracy-latency benchmarking to cut GPU inference footprint and TCO.
+## Cloud Finops
+
+### Cost Optimization
+
+#### LLM Pricing Calculator
+
+  - **(2024)** [CIOQuest LLM Cost Calculator](https://cioquest.com/llm-cost-calculator) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — The CIOQuest LLM Cost Calculator serves as an essential financial planning instrument for organizations integrating large language models into enterprise cloud architectures. It maps out token-based consumption costs against varying model parameters and hosting topologies. In production, teams weigh exact per-token billing against private deployment overhead, utilizing such tools to budget inference at scale. Fully compatible with cloud-native FinOps practices, it aids Kubernetes-hosted AI gateway analytics and rate-limiting strategies.
 ## Cloud Infrastructure
 
 ### CICD and DevOps
@@ -584,7 +586,7 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 
   - **(2026)** [Prove it in the region, run it in the enclave: 4 questions for sovereign AI](https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural case study from Codvo and Red Hat detailing how to validate sovereign AI agent pipelines on Red Hat OpenShift AI (ROSA) with in-cluster IBM Granite models before migrating to air-gapped on-premises enclaves.
   - **(2026)** [Securing the autonomous enterprise: Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA](https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Reference architecture combining Red Hat OpenShift, Kata Containers, OpenShell, and NVIDIA BlueField DPUs to enforce hardware-isolated zero-trust boundaries for multi-tenant agentic AI.
-## Llmops (1)
+## Llmops
 
   - **(2026)** [Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural upgrade integrating the open-source Strands harness into Amazon Bedrock AgentCore's managed microVM runtime with built-in subagent tools, prompt caching, and deterministic lifecycle hooks.
   - **(2026)** [Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Technical overview of default-on continuous inference monitoring in Amazon SageMaker AI that surfaces latency drift, underutilized GPUs, and vLLM optimization gaps via AWS Health.

@@ -20,15 +20,17 @@
     {
       "title": "blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application?",
       "url": "https://blog.runx.dev/will-that-kubernetes-v1-22-upgrade-break-my-application-cc339dc2e2c7?gi=b309b20fd1f7",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for blog.runx.dev: Will That Kubernetes v1.22 Upgrade Break My Application? covering Kubernetes Operators and Controllers in Kubernetes Releases (blog.runx.dev)."
+      "summary": "Examines the impact of Kubernetes API deprecations, specifically focusing on breaking changes introduced in version 1.22 such as the removal of beta Ingress and PodSecurityPolicy APIs. It provides methodologies for auditing cluster manifests and Helm charts prior to execution. Proactive migration strategies prevent catastrophic deployment failures during control plane upgrades."
     },
     {
       "title": "Announcing etcd v3.7.0",

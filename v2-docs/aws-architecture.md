@@ -20,6 +20,11 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
 
 ## Cloud Architecture
 
+### AWS Infrastructure
+
+#### 3-tier Patterns
+
+  - **(2023)** [==awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture==](https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a?gi=1f6b410cd2f9) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — This technical blueprint illustrates the secure implementation of a classic three-tier web application architecture inside Amazon Web Services. It segregates workloads into public presentation layers, private application tiers, and isolated database subnets protected by strict security groups and network ACLs. Production trade-offs center around operational complexity versus fine-grained security boundary enforcement. The topology natively maps to cloud-native ingress controllers and microservice deployment boundaries on managed Kubernetes (EKS).
 ### Case Studies
 
 #### Enterprise Scale
@@ -67,7 +72,7 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
   - **(2024)** [AWS Organizations: The Key to Managing Your Cloud Infrastructure Effectively](https://awsfundamentals.com/blog/aws-organizations-the-key-to-managing-your-cloud-infrastructure-effectively)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores core configuration benefits of AWS Organizations for multi-account governance. Highlights service control policies (SCPs), unified billing, and secure programmatic account instantiation using IaC.
 ## Cloud Platform
 
-### AWS Infrastructure
+### AWS Infrastructure (1)
 
 #### Reference Architectures
 
@@ -79,9 +84,6 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
 #### AWS Architecture Blog Official Blog AWS Labs AWS Quick Start
 
   - [AWS Official Blog](https://aws.amazon.com/blogs/aws) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Official Blog covering AWS Architecture Blog Official Blog AWS Labs AWS Quick Start in AWS (aws.amazon.com).
-#### Introduction
-
-  - [==awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture==](https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a?gi=1f6b410cd2f9) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture covering Introduction in AWS (awstip.com).
 ## Data Architecture
 
 ### Databases
@@ -133,5 +135,5 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md) | [Ansible](./ansible.md)
 

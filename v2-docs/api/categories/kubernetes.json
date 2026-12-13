@@ -5,16 +5,16 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/kubernetes/",
   "resource_count": 668,
-  "fresh_2025_2026_count": 95,
+  "fresh_2025_2026_count": 92,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
-    "[EMERGING]",
     "[DRP-RESILIENCE]",
-    "[CASE STUDY]"
+    "[CASE STUDY]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -245,239 +245,18 @@
       "summary": "An official advisory detailing the definitive deprecation and removal of Dockershim in Kubernetes 1.24. Instructs cluster administrators on migrating node environments to direct CNI/CRI engines like containerd or CRI-O."
     },
     {
-      "title": "awstip.com: Essential plugins for Kubectl CLI",
-      "url": "https://awstip.com/essential-plugins-for-kubectl-cli-e35cbc99037b?gi=992a81a2b606",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for awstip.com: Essential plugins for Kubectl CLI covering Krew a plugin manager for kubectl plugins in Kubernetes (awstip.com)."
-    },
-    {
-      "title": "blog.devgenius.io: Choosing an Optimal Kubernetes Worker Node Size for Your Startup 🌟",
-      "url": "https://blog.devgenius.io/choosing-an-optimal-kubernetes-worker-node-size-e0eacab408c4?gi=f8e6b1442df7",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Choosing an Optimal Kubernetes Worker Node Size for Your Startup 🌟 covering Introduction in Kubernetes (blog.devgenius.io)."
-    },
-    {
-      "title": "chrisedrego.medium.com: Power of PriorityClass in Kubernetes 🌟",
-      "url": "https://chrisedwardrego.medium.com/power-of-priorityclass-in-kubernetes-87505260ecb6",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for chrisedrego.medium.com: Power of PriorityClass in Kubernetes 🌟 covering Kubernetes Pods in Kubernetes (chrisedwardrego.medium.com)."
-    },
-    {
-      "title": "faun.pub: Git Clone using Init-container | Kubernetes",
-      "url": "https://faun.pub/git-clone-using-init-container-kubernetes-b49535be6968?gi=ce75be56aab9",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Git Clone using Init-container | Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub)."
-    },
-    {
-      "title": "faun.pub: Hierarchical Namespaces in Kubernetes",
-      "url": "https://faun.pub/hierarchical-namespaces-in-kubernetes-5b07ea2c3e65?gi=f0439e501e1c",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Hierarchical Namespaces in Kubernetes covering Kubernetes Namespaces and Multi Tenancy. Self Service Namespaces in Kubernetes (faun.pub)."
-    },
-    {
-      "title": "itnext.io: CPU Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
-      "url": "https://itnext.io/cpu-limits-and-requests-in-kubernetes-fa9d55948b7c?gi=7fb6acf72fdd",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: CPU Request + Limit in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Quality of Service QOS. Kubernetes Resource and Capacity Management. Capacity Planning. Resource Quotas per namespace LimitRanges per namespace Limits and Requests per POD in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Do You Need Multi-Clusters? 🌟",
-      "url": "https://itnext.io/do-you-need-multi-clusters-6e58556f7f06?gi=3cecdb212034",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Do You Need Multi-Clusters? 🌟 covering Architecting Kubernetes clusters. Node Size. Multi Clusters and Hybrid Cloud in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Integrating Compliance for Kubernetes Pipeline",
-      "url": "https://itnext.io/integrating-compliance-for-kubernetes-pipeline-c538415401c5?gi=c9ab60e1c07e",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Integrating Compliance for Kubernetes Pipeline covering Kubernetes Best Practices and Tips in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Kubernetes Graceful Shutdown | Daniele Polencic 🌟",
-      "url": "https://itnext.io/how-do-you-gracefully-shut-down-pods-in-kubernetes-fb19f617cd67?gi=f042b9745e0d",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Graceful Shutdown | Daniele Polencic 🌟 covering Kubernetes Pods in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Kubernetes Scheduler Deep Dive | Daniele Polencic",
-      "url": "https://itnext.io/kubernetes-scheduler-deep-dive-fdfcb516be30?gi=ecf1e53d42df",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Scheduler Deep Dive | Daniele Polencic covering Kubernetes Pods in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Labels & Annotations in Kubernetes | Daniele Polencic",
-      "url": "https://itnext.io/labels-and-annotations-in-kubernetes-234944b0f7ab?gi=f2083de568c7",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Labels & Annotations in Kubernetes | Daniele Polencic covering Kubernetes Labels and Selectors in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Memory Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
-      "url": "https://itnext.io/memory-requests-and-limits-in-kubernetes-1c9cd573b3ab?gi=638377ee2bdf",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Memory Request + Limit in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Quality of Service QOS. Kubernetes Resource and Capacity Management. Capacity Planning. Resource Quotas per namespace LimitRanges per namespace Limits and Requests per POD in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Multi-Tenancy in Kubernetes | Daniele Polencic 🌟🌟",
-      "url": "https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8?gi=09268a3dee6e",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Multi-Tenancy in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Namespaces and Multi Tenancy. Self Service Namespaces in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: POD rebalancing and allocations in kubernetes | Daniele Polencic 🌟🌟",
-      "url": "https://itnext.io/pod-rebalancing-and-allocations-in-kubernetes-df3dbfb1e2f9?gi=81ab1171fcde",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: POD rebalancing and allocations in kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Pods in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Sticky sessions canary releases in kubernetes Daniele Polencic",
-      "url": "https://itnext.io/sticky-sessions-and-canary-releases-in-kubernetes-8c45de2b0a2e?gi=916aeeb61819",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Sticky sessions canary releases in kubernetes Daniele Polencic covering Kubernetes Deployment ReplicaSet Rollling Updates and Rollbacks in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "itnext.io: Working with the kubernetes API | Daniele Polencic 🌟",
-      "url": "https://itnext.io/working-with-the-kubernetes-api-587bc5941992?gi=191e4f2ce204",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Working with the kubernetes API | Daniele Polencic 🌟 covering Kubernetes API in Kubernetes (itnext.io)."
-    },
-    {
-      "title": "levelup.gitconnected.com: How to guess the right size for your Kubernetes Pods?",
-      "url": "https://levelup.gitconnected.com/how-to-guess-the-right-size-for-your-kubernetes-pods-9c88686fec?gi=6ed9367f7c65",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: How to guess the right size for your Kubernetes Pods? covering Kubernetes Best Practices and Tips in Kubernetes (levelup.gitconnected.com)."
-    },
-    {
       "title": "mixi-developers.mixi.co.jp: Comparing External Secrets Operator with Secret Storage CSI as Kubernetes External Secrets is Deprecated",
       "url": "https://mixi-developers.mixi.co.jp/compare-eso-with-secret-csi-402bf37f20bc?gi=64ddf3e4fb8c",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[LEGACY]"
+        "[ENTERPRISE-STABLE]"
       ],
-      "summary": "Technical documentation and implementation reference for mixi-developers.mixi.co.jp: Comparing External Secrets Operator with Secret Storage CSI as Kubernetes External Secrets is Deprecated covering Kubernetes Secrets in Kubernetes (mixi-developers.mixi.co.jp)."
+      "summary": "Compares the External Secrets Operator (ESO) with the Secret Store CSI Driver, evaluating their architectures in light of the deprecation of native external-secrets integrations. ESO provides robust synchronization from cloud vaults into standard Kubernetes Secret objects, while CSI drivers mount secrets directly as ephemeral volumes. Teams must weigh the immobility of volume mounts against the familiarity of environment and volume-injected secrets."
     },
     {
       "title": "github.com/kubecost: kubecost-exporter - Running Kubecost as a Prometheus metric exporter",
@@ -506,6 +285,34 @@
       "summary": "Duplicate entry for Kustomize, highlighting its role as a CNCF-backed declarative customization engine. It uses a composition-based system to configure variations of YAML files without standard template parameters, serving as a clean alternative to Helm."
     },
     {
+      "title": "awstip.com: Essential plugins for Kubectl CLI",
+      "url": "https://awstip.com/essential-plugins-for-kubectl-cli-e35cbc99037b?gi=992a81a2b606",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Explores essential `kubectl` plugins managed via Krew that enhance operator productivity, cluster diagnostics, and security auditing. Plugins like `kubectx`, `neat`, and `stern` streamline daily administrative workflows. Integrating these tools into operator environments reduces command-line friction during incident response."
+    },
+    {
+      "title": "blog.devgenius.io: Choosing an Optimal Kubernetes Worker Node Size for Your Startup 🌟",
+      "url": "https://blog.devgenius.io/choosing-an-optimal-kubernetes-worker-node-size-e0eacab408c4?gi=f8e6b1442df7",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Outlines strategic guidelines for selecting optimal Kubernetes worker node instance types and sizes based on workload density, CPU-to-memory ratios, and burst requirements. It addresses the trade-off between massive monolithic nodes versus numerous lightweight nodes regarding scheduling granularity and blast radius. Proper node sizing minimizes stranded cluster capacity."
+    },
+    {
       "title": "bmuschko/ckad-crash-course: Certified Kubernetes Application Developer (CKAD)' Crash Course",
       "url": "https://github.com/bmuschko/ckad-crash-course",
       "year": "2021",
@@ -532,6 +339,51 @@
       "summary": "An alternative preparation repository designed by Benjamin Muschko, offering structured sample solutions, resource manifests, and command-line blueprints to ace the CKAD exam. It isolates complex concepts like readiness/liveness probes, service definition, and rolling updates into easy-to-digest exercises."
     },
     {
+      "title": "chrisedrego.medium.com: Power of PriorityClass in Kubernetes 🌟",
+      "url": "https://chrisedwardrego.medium.com/power-of-priorityclass-in-kubernetes-87505260ecb6",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores how PriorityClasses and preemption policies enable deterministic workload scheduling during resource contention. Critical system components or high-priority batch jobs can evict lower-priority pods to secure compute resources. Architects must establish clear tiering policies to prevent critical production services from starving standard workloads."
+    },
+    {
+      "title": "faun.pub: Git Clone using Init-container | Kubernetes",
+      "url": "https://faun.pub/git-clone-using-init-container-kubernetes-b49535be6968?gi=ce75be56aab9",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Demonstrates the architectural utility of init containers for performing setup tasks such as cloning Git repositories or awaiting dependent service readiness prior to main application container execution. They execute sequentially to completion, ensuring prerequisite state is established. This pattern decouples configuration ingestion logic from application code."
+    },
+    {
+      "title": "faun.pub: Hierarchical Namespaces in Kubernetes",
+      "url": "https://faun.pub/hierarchical-namespaces-in-kubernetes-5b07ea2c3e65?gi=f0439e501e1c",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores the Hierarchical Namespace Controller (HNC) as a solution for propagating policies, RBAC, and quotas across parent-child namespace trees. HNC simplifies organizational structuring within large Kubernetes clusters by automating governance inheritance. This pattern eliminates redundant policy duplication across multi-team business units."
+    },
+    {
       "title": "infoq.com: The Great Lambda Migration to Kubernetes Jobs—a Journey in Three Parts 🌟",
       "url": "https://www.infoq.com/articles/lambda-migration-k8s-jobs",
       "year": "2021",
@@ -544,6 +396,166 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A thorough post-mortem migrating heavy serverless infrastructure (AWS Lambda) into native Kubernetes batch Jobs. Discusses runtime optimizations, cost benefits, and developer velocity differences of running self-hosted orchestrations."
+    },
+    {
+      "title": "itnext.io: CPU Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/cpu-limits-and-requests-in-kubernetes-fa9d55948b7c?gi=7fb6acf72fdd",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Explores CPU request and limit mechanics, explaining how Completely Fair Scheduler (CFS) quotas throttle container CPU usage when limits are exceeded. It warns against common anti-patterns involving restrictive CPU limits that cause artificial latency spikes in multi-threaded applications. Architects must balance CPU guarantees against burst flexibility."
+    },
+    {
+      "title": "itnext.io: Do You Need Multi-Clusters? 🌟",
+      "url": "https://itnext.io/do-you-need-multi-clusters-6e58556f7f06?gi=3cecdb212034",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Evaluates architectural drivers for adopting multi-cluster topologies, weighing operational complexity against requirements for high availability, disaster recovery, and data residency compliance. It contrasts federated management planes with independent cluster architectures. Organizations must assess team maturity before committing to multi-cluster operations."
+    },
+    {
+      "title": "itnext.io: Integrating Compliance for Kubernetes Pipeline",
+      "url": "https://itnext.io/integrating-compliance-for-kubernetes-pipeline-c538415401c5?gi=c9ab60e1c07e",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[IAC]"
+      ],
+      "summary": "Details the integration of automated compliance scanning tools into CI/CD pipelines to enforce security benchmarks and organizational policies prior to cluster deployment. It covers policy engines like OPA Gatekeeper and Kyverno. Continuous compliance verification prevents regulatory drift and blocks insecure manifests early in the software delivery lifecycle."
+    },
+    {
+      "title": "itnext.io: Kubernetes Graceful Shutdown | Daniele Polencic 🌟",
+      "url": "https://itnext.io/how-do-you-gracefully-shut-down-pods-in-kubernetes-fb19f617cd67?gi=f042b9745e0d",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Details implementation patterns for achieving zero-downtime, graceful pod terminations by handling SIGTERM signals and configuring appropriate termination grace periods. It explains the synchronization between Kubernetes endpoint removal and application connection draining. Proper shutdown handling prevents dropped client requests during rolling deployments."
+    },
+    {
+      "title": "itnext.io: Kubernetes Scheduler Deep Dive | Daniele Polencic",
+      "url": "https://itnext.io/kubernetes-scheduler-deep-dive-fdfcb516be30?gi=ecf1e53d42df",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides a deep dive into the Kubernetes scheduler's two-phase architecture consisting of filtering (predicates) and scoring (priorities). It discusses extending scheduling logic via custom scheduler profiles and plugins. Tuning the scheduler optimizes placement decisions for latency-sensitive or resource-heavy workloads."
+    },
+    {
+      "title": "itnext.io: Labels & Annotations in Kubernetes | Daniele Polencic",
+      "url": "https://itnext.io/labels-and-annotations-in-kubernetes-234944b0f7ab?gi=f2083de568c7",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Differentiates between Kubernetes labels (used for identification, selection, and routing) and annotations (used for non-identifying metadata and tooling state). It establishes naming conventions and operational best practices to prevent metadata pollution. Proper labeling is fundamental for effective service discovery, monitoring selectors, and policy enforcement."
+    },
+    {
+      "title": "itnext.io: Memory Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/memory-requests-and-limits-in-kubernetes-1c9cd573b3ab?gi=638377ee2bdf",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes memory request and limit configurations in Kubernetes, detailing how Linux cgroups enforce memory caps and trigger OOM killers when limits are breached. It highlights the architectural implications of setting limits too tight versus leaving them unbounded. Proper memory configuration prevents cascading node failures caused by rogue memory-leaking pods."
+    },
+    {
+      "title": "itnext.io: Multi-Tenancy in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8?gi=09268a3dee6e",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Outlines multi-tenancy models in Kubernetes, ranging from soft multi-tenancy via namespaces, resource quotas, and network policies to hard multi-tenancy using virtual clusters (vcluster) or dedicated worker nodes. It emphasizes isolating tenant namespaces to prevent noisy-neighbor syndromes and security breaches. Choosing the right tenancy model depends on trust boundaries and isolation requirements."
+    },
+    {
+      "title": "itnext.io: POD rebalancing and allocations in kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/pod-rebalancing-and-allocations-in-kubernetes-df3dbfb1e2f9?gi=81ab1171fcde",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes workload density and resource allocation challenges across heterogeneous worker nodes, exploring strategies for pod rebalancing and bin-packing. It highlights the use of Descheduler and custom eviction strategies to optimize cluster utilization. Balancing workloads prevents hot-spotting and reduces cloud infrastructure costs."
+    },
+    {
+      "title": "itnext.io: Sticky sessions canary releases in kubernetes Daniele Polencic",
+      "url": "https://itnext.io/sticky-sessions-and-canary-releases-in-kubernetes-8c45de2b0a2e?gi=916aeeb61819",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Details advanced progressive delivery patterns, combining canary rollouts with sticky session affinity to route returning users consistently to specific application versions. It leverages Ingress or Service Mesh traffic splitting capabilities to minimize user-facing disruption during updates. Managing session persistence during canary phases requires careful cookie or header routing configuration."
+    },
+    {
+      "title": "itnext.io: Working with the kubernetes API | Daniele Polencic 🌟",
+      "url": "https://itnext.io/working-with-the-kubernetes-api-587bc5941992?gi=191e4f2ce204",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Examines the internal architecture of the Kubernetes API server, covering request authentication, authorization, admission control, and etcd persistence. It provides practical patterns for interacting with the API programmatically via client libraries or `kubectl proxy`. Understanding API request lifecycles is essential for building custom controllers and auditing cluster activity."
     },
     {
       "title": "iximiuz.com: How To Call Kubernetes API using Simple HTTP Client 🌟🌟🌟",
@@ -624,6 +636,20 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "This reference analyzes pod termination lifecycles (SIGTERM, preStop hooks, and endpoint slice propagation delay). It contrasts standard rolling updates with the necessity of configuring a preStop hook to handle delayed traffic shifts, resolving the classic race condition between kubernetes API endpoint updates and pod eviction."
+    },
+    {
+      "title": "levelup.gitconnected.com: How to guess the right size for your Kubernetes Pods?",
+      "url": "https://levelup.gitconnected.com/how-to-guess-the-right-size-for-your-kubernetes-pods-9c88686fec?gi=6ed9367f7c65",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Reviews sizing strategies for Kubernetes pods using performance profiling tools and load testing metrics to prevent resource starvation. It highlights the interplay between QoS classes (Guaranteed, Burstable, BestEffort) and eviction policies. Correct pod sizing ensures predictable scheduling behavior under heavy cluster load."
     },
     {
       "title": "submarinerio",

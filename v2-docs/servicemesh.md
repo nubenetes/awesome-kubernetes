@@ -274,6 +274,11 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 #### Traefik
 
   - **(2022)** [Transitioning from ingress-nginx to Traefik in Kubernetes](https://traefik.io/blog/transition-from-ingress-nginx-to-traefik)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A migration blueprint walking developers through transitioning from ingress-nginx to Traefik. Details how Traefik's native middleware, dynamic routing, and CRDs simplify TLS management and traffic splitting in dynamic environments.
+### Service Mesh (5)
+
+#### Architecture
+
+  - **(2022)** [==itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟==](https://itnext.io/stupid-simple-service-mesh-what-when-why-e9be9e5f4d41?gi=f17cdb565828) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[SERVICE-MESH]</span> — A conceptual breakdown of service mesh architectures, demystifying traffic management, mutual TLS, and observability sidecars. It addresses the trade-offs between operational complexity and enterprise security requirements in microservice topologies. The article serves as an introductory compass for teams evaluating service mesh adoption.
 ## Networking and Security
 
 ### Load Balancing (2)
@@ -302,7 +307,6 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
   - [consul Connect](https://developer.hashicorp.com/consul/docs/connect)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for consul Connect covering Consul Connect in Servicemesh (developer.hashicorp.com).
 ### Introduction
 
-  - [==itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟==](https://itnext.io/stupid-simple-service-mesh-what-when-why-e9be9e5f4d41?gi=f17cdb565828) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟 covering Introduction in Servicemesh (itnext.io).
   - [infoq.com: Service Mesh Ultimate Guide - Second Edition: Next Generation Microservices Development](https://www.infoq.com/articles/service-mesh-ultimate-guide/-2021) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for infoq.com: Service Mesh Ultimate Guide - Second Edition: Next Generation Microservices Development covering Introduction in Servicemesh (infoq.com).
   - [cncf.io: Networking with a service mesh: use cases, best practices, and' comparison of top mesh options](https://www.cncf.io/blog/2021/07/15/networking-with-a-service-mesh-use-cases-best-practices-and-comparison-of-top-mesh-options)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Networking with a service mesh: use cases, best practices, and' comparison of top mesh options covering Introduction in Servicemesh (cncf.io).
   - [cncf.io: Service Mesh Is Still Hard](https://www.cncf.io/blog/2020/10/26/service-mesh-is-still-hard)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Service Mesh Is Still Hard covering Introduction in Servicemesh (cncf.io).

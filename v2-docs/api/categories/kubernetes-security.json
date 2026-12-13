@@ -8,12 +8,12 @@
   "fresh_2025_2026_count": 34,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[DE FACTO STANDARD]",
     "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[EBPF]",
-    "[ENTERPRISE-STABLE]",
     "[CASE STUDY]"
   ],
   "resources": [
@@ -72,93 +72,104 @@
     {
       "title": "blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners",
       "url": "https://blog.cloudsecque.com/how-to-improve-the-security-of-your-applications-with-kubernetes-security-scanners-cda97fd2f574?gi=3ebd3bbf7134",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
       ],
-      "summary": "Technical documentation and implementation reference for blog.cloudsecque.com: How to Improve the Security of Your Applications with Kubernetes Security Scanners covering Kubernetes Security Scanners in Kubernetes Security (blog.cloudsecque.com)."
+      "summary": "Evaluates container and cluster security scanners designed to detect misconfigurations, exposed secrets, and CVEs in running workloads. These tools integrate with admission controllers to block non-compliant pods at runtime. Operations teams must manage scanner alert fatigue by setting appropriate severity thresholds and automated triage rules."
     },
     {
       "title": "faun.pub: Give Users and Groups Access to Kubernetes Cluster Using RBAC",
       "url": "https://faun.pub/give-users-and-groups-access-to-kubernetes-cluster-using-rbac-b614b6c0b383?gi=974d066f36c6",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Give Users and Groups Access to Kubernetes Cluster Using RBAC covering RBAC and Access Control in Kubernetes Security (faun.pub)."
+      "summary": "Outlines best practices for implementing Role-Based Access Control (RBAC) to enforce the principle of least privilege across users, service accounts, and groups. It demonstrates how to scope permissions using Roles and ClusterRoles mapped via RoleBindings. Improper RBAC scoping represents a primary vector for horizontal privilege escalation within compromised clusters."
     },
     {
       "title": "faun.pub: Let’s encrypt and CertManager",
       "url": "https://faun.pub/lets-encrypt-and-certmanager-aa88775730b8?gi=20af4e9518a2",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Let’s encrypt and CertManager covering Kubernetes Cert-Manager. Encrypting the certificate for Kubernetes. SSL certificates with Lets Encrypt in Kubernetes Ingress via cert-manager in Kubernetes Security (faun.pub)."
+      "summary": "Details the automated provisioning and lifecycle management of TLS certificates using Cert-Manager and Let's Encrypt within Kubernetes ingress architectures. The controller automates ACME protocol challenges to ensure seamless certificate renewal without downtime. High-availability setups require configuring proper issuer failover and rate-limit handling."
     },
     {
       "title": "faun.pub: Secrets | Kubernetes",
       "url": "https://faun.pub/secrets-kubernetes-298ea8dd9911?gi=306bc120679c",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for faun.pub: Secrets | Kubernetes covering Kubernetes Secrets in Kubernetes Security (faun.pub)."
+      "summary": "Explores the native Kubernetes Secret object model, highlighting its inherent limitations regarding encryption-at-rest and audit logging. It recommends architectural patterns for integrating external secret stores like HashiCorp Vault or cloud KMS solutions. Proper secret injection prevents accidental exposure of credentials via environment variables or unencrypted etcd backups."
     },
     {
       "title": "itnext.io: Introduction to Kubernetes Security for Security Professionals",
       "url": "https://itnext.io/introduction-to-kubernetes-security-for-security-professionals-a61b424f7a2a?gi=b46e4b8e3fce",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Introduction to Kubernetes Security for Security Professionals covering Introduction in Kubernetes Security (itnext.io)."
+      "summary": "Provides a security-first primer tailored for practitioners transitioning into cloud-native environments, covering the Kubernetes threat model and defense-in-depth strategies. It explains authentication, authorization, and network isolation boundaries across cluster nodes. Maintaining cluster security demands continuous auditing of service accounts and cluster-role bindings."
     },
     {
       "title": "itnext.io: Journey Of A Microservice Application In The Kubernetes World 🌟",
       "url": "https://itnext.io/journey-of-a-microservice-application-in-the-kubernetes-world-6abd625c60fe?gi=f844ff179fcd",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Journey Of A Microservice Application In The Kubernetes World 🌟 covering Introduction in Kubernetes Security (itnext.io)."
+      "summary": "Traces the security hardening lifecycle of a microservices architecture from local container builds to secure production deployment on Kubernetes. Emphasizes immutable infrastructure principles, minimal base images, and runtime vulnerability scanning. The architectural trade-off balances strict security boundaries against developer iteration speed."
     },
     {
       "title": "itnext.io: Performing Security Checks for Deployed Kubernetes Manifests",
       "url": "https://itnext.io/performing-security-checks-for-deployed-kubernetes-manifests-fa9d442b7951?gi=896ee60f66d9",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[IAC]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Performing Security Checks for Deployed Kubernetes Manifests covering Introduction in Kubernetes Security (itnext.io)."
+      "summary": "Focuses on shifting security left by performing automated static analysis and policy checks on Kubernetes infrastructure-as-code manifests prior to cluster admission. Tools like Conftest or Checkov validate configurations against security benchmarks such as CIS Kubernetes. Integrating these checks into CI/CD pipelines prevents misconfigurations from reaching production environments."
     },
     {
       "title": "Tetragon (Cilium)",
@@ -448,6 +459,20 @@
       "summary": "Shopify's kubeaudit is a popular open-source tool targeting configuration analysis. Curators note its ability to audit running clusters or local manifests for root execution or privilege escalations. *Live Grounding (2026)*: The repository is archived/read-only, but its audit logic remains highly influential for policy structures."
     },
     {
+      "title": "Kyverno v1.20.0",
+      "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 8442,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation."
+    },
+    {
       "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
       "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
       "year": "2026",
@@ -474,19 +499,6 @@
       "summary": "CRI-O maintainers end support for container-level checkpoint restore across all supported versions due to security-context boundary risks, shifting focus toward Pod-level restore."
     },
     {
-      "title": "daimoniac/suppline",
-      "url": "https://github.com/daimoniac/suppline",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Self-hosted gate for third-party images: mirrors them into your registry, rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings, and generates Kyverno policies that verify its cosign attestations at admission"
-    },
-    {
       "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
       "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
       "year": "2026",
@@ -499,19 +511,6 @@
         "[EMERGING]"
       ],
       "summary": "Reference GitOps security workflow connecting Falco runtime detections, deterministic noise filters, and a read-only AI agent to generate Kyverno policies via GitLab merge requests."
-    },
-    {
-      "title": "Kyverno v1.20.0",
-      "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation."
     },
     {
       "title": "Optimizing Kubernetes Admission Control: Where Kyverno's CEL Admission Cost Actually Goes",
@@ -554,6 +553,19 @@
         "[EMERGING]"
       ],
       "summary": "Landmark release of Isovalent/Cilium Tetragon introducing stateful cross-hook policies, command-line argument filtering, in-place uprobe function replacement, and least-privilege agent isolation."
+    },
+    {
+      "title": "daimoniac/suppline",
+      "url": "https://github.com/daimoniac/suppline",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 13,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Self-hosted gate for third-party images: mirrors them into your registry, rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings, and generates Kyverno policies that verify its cosign attestations at admission"
     },
     {
       "title": "github.com/iLLeniumStudios/protem",

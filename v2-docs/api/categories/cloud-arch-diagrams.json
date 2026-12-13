@@ -191,11 +191,12 @@
       "url": "https://github.com/Agents365-ai/drawio-skill",
       "year": "2026",
       "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
+      "gh_stars": 11267,
+      "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams."

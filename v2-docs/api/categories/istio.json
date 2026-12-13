@@ -10,11 +10,11 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
     "[EBPF]",
     "[LEGACY]",
-    "[CASE STUDY]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]"
+    "[SERVICE-MESH]",
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -33,28 +33,34 @@
     {
       "title": "inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟",
       "url": "https://faun.pub/on-premise-to-cloud-migration-mock-drills-using-istio-ea89aee5ea38?gi=bd3b64972e30",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[SERVICE-MESH]"
       ],
-      "summary": "Technical documentation and implementation reference for inder-devops.medium.com: On-premise to cloud migration mock drills using Istio 🌟 covering Docs in Istio (faun.pub)."
+      "summary": "This guide demonstrates how to execute on-premise to cloud migration mock drills utilizing Istio service mesh capabilities for traffic shifting and fault injection. It outlines canary deployments, circuit breaking, and telemetry monitoring during hybrid cloud migration phases. The architectural advantage is risk mitigation through controlled traffic mirroring and routing validation. It integrates natively with Kubernetes ingress and gateway API specifications."
     },
     {
       "title": "itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic",
       "url": "https://itnext.io/traffic-shaping-with-kubernetes-and-istio-7e44fbfca200?gi=f9d53776f5ac",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[SERVICE-MESH]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Taffic Shaping - Kubernetes & Istio | Daniele Polencic covering Docs in Istio (itnext.io)."
+      "summary": "This technical tutorial by Daniele Polencic explores advanced traffic shaping techniques in Kubernetes using Istio service mesh, including weighted routing, header-based splitting, and fault injection. It covers VirtualService and DestinationRule custom resources for fine-grained traffic control. The architectural significance lies in enabling robust A/B testing and zero-downtime progressive delivery. It represents a core operational pattern for modern microservice mesh deployments."
     },
     {
       "title": "monzo.com: Controlling outbound traffic from Kubernetes",

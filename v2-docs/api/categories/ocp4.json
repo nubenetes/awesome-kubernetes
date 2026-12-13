@@ -570,6 +570,19 @@
       "summary": "A comprehensive community repository providing structured technical references for OpenShift. Includes instructions for cluster setup, networking tools, persistent storage, and third-party integrations."
     },
     {
+      "title": "OpenShift MicroShift 4.21.44-202612010846.p0",
+      "url": "https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 851,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Maintenance and security release of MicroShift 4.21 (RHSA-2026:104055) delivering edge-optimized OpenShift 4.21 for RHEL 9 across x86_64 and aarch64."
+    },
+    {
       "title": "kubernetes-sigs: Trimaran: Load-aware scheduling plugins 🌟",
       "url": "https://github.com/kubernetes-sigs/scheduler-plugins/tree/master/pkg/trimaran",
       "year": "2024",
@@ -581,19 +594,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A collection of scheduling plugins (TargetLoadPacked and LoadWatcher) under the Trimaran umbrella that enable real-time, load-aware scheduling in Kubernetes. Instead of scheduling purely based on static requests, it utilizes actual node resource utilization metrics. Active in 2026, it is vital for optimizing cluster efficiency and reducing overall infrastructure costs."
-    },
-    {
-      "title": "OpenShift MicroShift 4.21.44-202612010846.p0",
-      "url": "https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Maintenance and security release of MicroShift 4.21 (RHSA-2026:104055) delivering edge-optimized OpenShift 4.21 for RHEL 9 across x86_64 and aarch64."
     },
     {
       "title": "github.com/openshift/hive",

@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Monitoring and Performance. Prometheus, Grafana, APMs and more"
 dimension: "Architectural Foundations"
 resource_count: 185
-fresh_2025_2026_count: 33
+fresh_2025_2026_count: 32
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md"
@@ -413,9 +413,6 @@ processors:
 #### Node.js
 
   - **(2026)** [==PM2==](https://github.com/Unitech/pm2) <span class='md-tag md-tag--info'>⭐ 43210</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-e50e094c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 13 L 10 7 L 20 2 L 30 7 L 40 2 L 50 5" fill="none" stroke="url(#spark-grad-e50e094c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[JAVASCRIPT CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and IoT microservices running at the edge in 2026.
-## Distributed Tracing. Opentelemetry And Jaeger
-
-  - **(2026)** [faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)](https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series): Curated technical resource in Monitoring.
 ## Elasticsearch (1)
 
   - [search-guard.com/sgctl-elasticsearch: SGCTL - TAKE BACK CONTROL](https://search-guard.com/blog/sgctl-elasticsearch) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for search-guard.com/sgctl-elasticsearch: SGCTL - TAKE BACK CONTROL covering ElasticSearch in Monitoring (search-guard.com).
@@ -719,6 +716,9 @@ processors:
 #### Grafana Tempo
 
   - **(2020)** [grafana.com: Announcing Grafana Tempo, a massively scalable distributed tracing system 🌟](https://grafana.com/blog/announcing-grafana-tempo-a-massively-scalable-distributed-tracing-system) <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Grafana Tempo is an open-source, high-scale, easy-to-use, and cost-effective distributed tracing backend. Designed to require only object storage (like S3 or GCS) to operate, it eliminates the operational overhead and high costs of running complex indexes via Elasticsearch or Cassandra. Tempo integrates deeply with Grafana, Prometheus, and Loki, enabling seamless correlation between logs, metrics, and traces.
+#### Jaeger (1)
+
+  - **(2022)** [faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)](https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> — This multi-part guide outlines the end-to-end deployment of Jaeger for distributed tracing within Kubernetes environments. It establishes architectural foundations for request tracking, contextualizing latency bottlenecks across complex microservice topologies. Engineers utilize this resource to configure collector backends, in-memory or persistent storage, and sidecar injection strategies.
 ### Visualization (1)
 
 #### Dashboards

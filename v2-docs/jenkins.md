@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Jenkins and CloudBees"
 dimension: "Engineering Pipeline"
 resource_count: 312
-fresh_2025_2026_count: 87
+fresh_2025_2026_count: 85
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins.md"
@@ -71,11 +71,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
 
 ## Standard Reference
 
-  - [==faun.pub: Set up Jenkins on a Kubernetes Cluster==](https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9dbf0) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and architectural reference for faun.pub: Set up Jenkins on a Kubernetes Cluster in the Jenkins ecosystem (faun.pub).
-  - [==inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration==](https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-95b8e894a110?gi=06ee14792654) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and architectural reference for inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration in the Jenkins ecosystem (towardsdev.com).
   - [**itnext.io: Jenkins Tutorial — Part 1 — Pipelines 🌟**](https://itnext.io/jenkins-tutorial-part-1-pipelines-bd1397cf5509?gi=67b4a24546f0) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — [itnext.io: Jenkins Tutorial — Part 2 — Pipeline Variables 🌟](https://itnext.io/jenkins-tutorial-part-2-pipeline-variables-5e4783aa2c07?gi=f693c558a03a) [itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟](https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi=8139b93da62c) [itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟](https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=248d3a073994)
-  - **(2026)** [itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟](https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi=8139b93da62c) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟: Curated technical resource in Jenkins.
-  - **(2026)** [itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟](https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=248d3a073994) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟: Curated technical resource in Jenkins.
   - [blog.devops.dev: Blue-Green Deployment (CI/CD) Pipelines with Docker, GitHub, Jenkins and SonarQube](https://blog.devops.dev/blue-green-deployment-ci-cd-pipelines-with-docker-github-and-jenkins-6a262b2994c6?gi=aeffacbc4c29) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.devops.dev: Blue-Green Deployment (CI/CD) Pipelines with Docker, GitHub, Jenkins and SonarQube in the Jenkins ecosystem (blog.devops.dev).
   - [blog.searce.com: Jenkins Distributed Cluster Using Dynamic Build Agents On GKE](https://blog.searce.com/jenkins-distributed-cluster-using-dynamic-build-agents-on-gke-e2262a59dcb3?gi=16e344048ac4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.searce.com: Jenkins Distributed Cluster Using Dynamic Build Agents On GKE in the Jenkins ecosystem (blog.searce.com).
   - [itnext.io: Accelerate Development with Jenkins Pipelines and Continuous Integration](https://itnext.io/accelerate-development-with-jenkins-pipelines-and-continuous-integration-9a6c7857ccd2?gi=5f4dc0d2e5eb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for itnext.io: Accelerate Development with Jenkins Pipelines and Continuous Integration in the Jenkins ecosystem (itnext.io).
@@ -586,6 +582,11 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2023)** [Parameter Separator](https://plugins.jenkins.io/parameter-separator) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Enhances the visual layout of parameterized Jenkins jobs by adding custom line separators and CSS styled labels between fields. Helps organize massive build form structures for improved operator ergonomics.
 ## CICD and DevOps
 
+### CICD (2)
+
+#### Rapid YAML Pipelines
+
+  - **(2022)** [==inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration==](https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-95b8e894a110?gi=06ee14792654) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This tutorial demonstrates setting up functional CI/CD pipelines in minutes using minimal YAML configuration templates. It focuses on streamlined syntax, rapid runner execution, and automated testing hooks. The architectural benefit is reduced onboarding friction for development teams adopting continuous delivery. It aligns with modern lightweight automation standards.
 ### Enterprise Jenkins
 
 #### Openshift Integration (1)
@@ -594,9 +595,20 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2018)** [opensource.com: Running Jenkins builds in Openshift containers](https://opensource.com/article/18/4/running-jenkins-builds-containers) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Guide detailing the setup and execution of transient Jenkins agents within OpenShift containers. Focuses on orchestrating dynamic pod allocations for build execution, maximizing cluster efficiency and isolating build contexts.
 ### Jenkins (1)
 
+#### Interactive Pipelines
+
+  - **(2022)** [itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟](https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=248d3a073994) 🌟🌟🌟 <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Part 7 of the Jenkins tutorial series explores interactive pipeline patterns, enabling human-in-the-loop approvals, user inputs, and step halts within automated workflows. It illustrates how to handle manual gate validations in production deployment sequences. Architectural considerations include balancing release velocity against required compliance checkpoints. It supports transitional CI/CD workflows requiring active operator oversight.
 #### Kubernetes Agents (1)
 
   - **(2021)** [pushbuildtestdeploy.com/jenkins-on-kubernetes-building-docker-images 🌟](https://pushbuildtestdeploy.com/jenkins-on-kubernetes-building-docker-images) <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive technical guide exploring the orchestration of Jenkins agents inside Kubernetes. Illustrates how to dynamically provision agent pods to build and push Docker images using secure mechanisms like Kaniko or Docker-in-Docker (DinD).
+#### Parameterized Pipelines
+
+  - **(2022)** [itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟](https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi=8139b93da62c) 🌟🌟🌟 <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Part 3 of the Jenkins tutorial series covers the implementation of parameterized pipelines to pass dynamic variables and environment configurations into build jobs. It details Groovy syntax and declarative pipeline parameter blocks. The trade-off involves maintaining complex script-based pipeline definitions compared to modern gitops-native CI tools. It remains relevant for teams maintaining legacy Jenkins automation footprints.
+### Jenkins On Kubernetes
+
+#### Cluster Setup
+
+  - **(2022)** [==faun.pub: Set up Jenkins on a Kubernetes Cluster==](https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9dbf0) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This architectural guide covers deploying Jenkins masters and dynamic worker agents on a Kubernetes cluster using persistent volumes and Helm charts. It highlights the elastic scaling of build agents using the Kubernetes plugin, spinning up isolated pods per build job. The trade-off involves managing Jenkins control plane state while benefiting from ephemeral compute resources. It bridges legacy automation tooling with cloud-native infrastructure.
 ## Cloud Integration
 
 ### Artifact Storage
@@ -618,7 +630,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2024)** [**eksctl: EKS installer**](https://github.com/eksctl-io/eksctl) <span class='md-tag md-tag--info'>⭐ 5217</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-ded25d6c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 4 L 10 12 L 20 8 L 30 3 L 40 12 L 50 4" fill="none" stroke="url(#spark-grad-ded25d6c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="4" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The official CLI orchestration tool for provisioning AWS EKS clusters. It compiles high-level YAML inputs into CloudFormation actions to automatically establish VPC, IAM, and worker nodes.
 ### Continuous Integration
 
-#### CICD (2)
+#### CICD (3)
 
 ##### Red Hat Openshift
 
@@ -639,7 +651,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2021)** [**github.com/jenkins-infra/jenkins.io/issues**](https://github.com/jenkins-infra/jenkins.io/issues) <span class='md-tag md-tag--info'>⭐ 432</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-4d81f32f" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 9 L 10 12 L 20 13 L 30 5 L 40 11 L 50 2" fill="none" stroke="url(#spark-grad-4d81f32f)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="2" r="2" fill="var(--md-accent-fg-color)" /></svg> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — The official issue tracker for the Jenkins project documentation and core infrastructure. *Curator Insight*: Issues tracking portal. *Live Grounding*: Vital reference resource for looking up plugin deprecations and configuration workarounds.
 ## Continuous Delivery
 
-### CICD (3)
+### CICD (4)
 
 #### Jenkins Ecosystem
 
@@ -725,7 +737,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2026)** [pipeline-graph-view 🌟](https://plugins.jenkins.io/pipeline-graph-view) <span class='md-tag md-tag--warning'>[JAVASCRIPT CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Delivers a modernized and responsive visual interface for tracking pipeline execution runs. Replaces old visualization interfaces by providing clean DAG trees, making parallel step runs, sequential phases, and step execution statuses readily apparent to developers.
 ## Continuous Integration and Delivery
 
-### CICD (4)
+### CICD (5)
 
 #### Hybrid Integration
 
@@ -740,7 +752,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - [Dzone: Running Jenkins Server With Configuration-as-Code 🌟](https://dzone.com/articles/running-jenkins-server-with-configuration-as-code)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Running Jenkins Server With Configuration-as-Code 🌟 covering DSL 3. Jenkins Configuration as Code JCasC in Jenkins (dzone.com).
 ## Deployment and Delivery
 
-### CICD (5)
+### CICD (6)
 
 #### Jenkins (3)
 
@@ -769,7 +781,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2022)** [Defines a Groovy CPS DSL definition: pipelineJob definition cps script](https://jenkinsci.github.io/job-dsl-plugin) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight presents an aggregative documentation path detailing Groovy CPS execution layouts, pipeline migrations, and auxiliary utility plugins. Live Grounding asserts that despite modern cloud-native shifts, these JobDSL APIs and diagnostic tools (like the Plugin Installation Manager) form the backbone of highly reliable enterprise environments. It provides essential guidelines for maintaining complex pipelines.
 ## Devsecops and Automation
 
-### CICD (6)
+### CICD (7)
 
 #### Jenkins Basics
 
@@ -909,7 +921,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2023)** [Least Load](https://plugins.jenkins.io/leastload) <span class='md-tag md-tag--warning'>[JAVA CONTENT]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Replaces the default Jenkins executor selection algorithm, routing build tasks to agents with the least active load instead of historical preference. Extremely useful in multi-tenant, heterogeneous physical or virtual VM agent environments.
 ## Infrastructure and DevOps
 
-### CICD (7)
+### CICD (8)
 
 #### Dockerized Jenkins
 
@@ -1030,7 +1042,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - [itnext.io: Jenkins X — Managing Jenkins](https://itnext.io/jenkins-x-managing-jenkins-926f0e0f8bcf?gi=0f2499fb3b38) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Jenkins X — Managing Jenkins covering Jenkins X Serverless in Jenkins (itnext.io).
 ## Kubernetes and Cloud Native
 
-### CICD (8)
+### CICD (9)
 
 #### Dockerization
 
@@ -1107,7 +1119,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2021)** [jenkins.io: Docker images use Java 11 by default 🌟](https://www.jenkins.io/blog/2021/08/17/docker-images-use-jdk-11-by-default)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical update notes the migration of official Jenkins base container images to Java 11 by default. *Curator Insight*: Java 11 upgrades. *Live Grounding*: Standard operational shift that paved the way for JDK 17, delivering substantial performance and GC stability updates.
 ## Platform Architecture
 
-### CICD (9)
+### CICD (10)
 
 #### Jenkins Pipelines
 
@@ -1115,7 +1127,7 @@ description: "Top Jenkins resources for 2026, AI-ranked: Credentials Binding, gi
   - **(2018)** [Building Declarative Pipelines with OpenShift DSL Plugin 🌟🌟](https://www.redhat.com/en/blog/building-declarative-pipelines-openshift-dsl-plugin) <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span>  <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Provides a comprehensive overview of building declarative CI/CD routines utilizing the OpenShift DSL Plugin. Enables developers to construct clean pipeline workflows with native OpenShift resource operations directly inside Jenkins files.
 ## Platform Engineering
 
-### CICD (10)
+### CICD (11)
 
 #### Argo Workflows
 

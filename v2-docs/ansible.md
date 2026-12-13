@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Configuration Management. Ansible"
 dimension: "Hardened Infrastructure"
 resource_count: 191
-fresh_2025_2026_count: 22
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md"
@@ -566,6 +566,11 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2023)** [tomsitcafe.com: How to test Ansible code with Molecule](https://tomsitcafe.com/2023/04/27/how-to-test-ansible-code-with-molecule) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical walkthrough highlighting modern Ansible Molecule paradigms. The guide explores configuring the `molecule.yml` control file, executing syntax verification, lint checks, and provisioning isolated test drivers for validation.
   - **(2018)** [jeffgeerling.com: Testing your Ansible roles with Molecule](https://www.jeffgeerling.com/blog/2018/testing-your-ansible-roles-molecule) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An industry-standard guide authored by Jeff Geerling exploring test-driven development for Ansible roles. It introduces Molecule's core workflow, demonstrating how to use Docker drivers to spin up clean instances, execute roles, and verify states.
   - **(2018)** [opensource.com: Testing Ansible roles with Molecule](https://opensource.com/article/18/12/testing-ansible-roles-molecule)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduction to testing Ansible configuration playbooks using the Molecule framework. The guide focuses on improving role determinism and reliability by enforcing lint checks and testing playbooks inside standardized container environments.
+### Automation Platforms
+
+#### Ansible Navigator
+
+  - **(2021)** [ansible.com: What's new in Ansible Automation Platform 2: automation content navigator](https://www.redhat.com/en/blog/whats-new-in-ansible-automation-platform-2-automation-content-navigator) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — Red Hat's Ansible Automation Platform 2 introduces the automation content navigator, providing a modernized terminal-based interface for authoring and troubleshooting playbooks. It standardizes execution environments by packaging collections and dependencies into container images, ensuring parity across local developer machines and CI/CD pipelines. This architecture eliminates 'works on my machine' syndromes in configuration management. It natively integrates with container platforms, enabling seamless execution of orchestration tasks inside Kubernetes pods.
 ### Configuration Management (3)
 
 #### Enterprise Tooling
@@ -603,9 +608,6 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 
   - [stackoverflow.com: Ansible playbook to execute Oracle script](https://stackoverflow.com/questions/41796466/ansible-playbook-to-execute-oracle-script)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: Ansible playbook to execute Oracle script covering Oracle Database with Ansible in Ansible (stackoverflow.com).
   - [stackoverflow.com: Running Oracle SQL scripts with Ansible playbook](https://stackoverflow.com/questions/41341823/running-oracle-sql-scripts-with-ansible-playbook)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: Running Oracle SQL scripts with Ansible playbook covering Oracle Database with Ansible in Ansible (stackoverflow.com).
-## Red Hat Ansible Automation Platform
-
-  - **(2026)** [ansible.com: What's new in Ansible Automation Platform 2: automation content navigator](https://www.redhat.com/en/blog/whats-new-in-ansible-automation-platform-2-automation-content-navigator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — ansible.com: What's new in Ansible Automation Platform 2: automation content navigator: Curated technical resource in Ansible.
 ## Running Ansible Playbooks From Jenkins
 
   - [itnext.io: Ansible and Jenkins — automate your scritps 🌟](https://itnext.io/ansible-and-jenkins-automate-your-scritps-8dff99ef653?gi=98da6965f4e9) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Ansible and Jenkins — automate your scritps 🌟 covering Running Ansible Playbooks From Jenkins in Ansible (itnext.io).

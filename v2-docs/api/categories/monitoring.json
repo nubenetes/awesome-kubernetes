@@ -5,14 +5,14 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/monitoring/",
   "resource_count": 185,
-  "fresh_2025_2026_count": 33,
+  "fresh_2025_2026_count": 32,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
     "[EBPF]",
     "[LLM]"
   ],
@@ -285,19 +285,6 @@
       "summary": "A modern APM for metrics,traces and logs, also datav is a lightweight alternative to Grafana. It has fully native support for open-telemetry, is an open-source alternative to DataDog, NewRelic."
     },
     {
-      "title": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)",
-      "url": "https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series): Curated technical resource in Monitoring."
-    },
-    {
       "title": "LogBrew",
       "url": "https://logbrew.co",
       "year": "2026",
@@ -310,6 +297,21 @@
         "[MCP]"
       ],
       "summary": "Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs."
+    },
+    {
+      "title": "faun.pub: How to deploy Jaeger on Kubernetes. A beginner’s guide to Jaeger (5 Part Series)",
+      "url": "https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]",
+        "[MICROSERVICES]"
+      ],
+      "summary": "This multi-part guide outlines the end-to-end deployment of Jaeger for distributed tracing within Kubernetes environments. It establishes architectural foundations for request tracking, contextualizing latency bottlenecks across complex microservice topologies. Engineers utilize this resource to configure collector backends, in-memory or persistent storage, and sidecar injection strategies."
     },
     {
       "title": "replex.io: An Introduction to Kubernetes FinOps",

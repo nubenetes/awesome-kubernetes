@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "QA/TestOps - Continuous Testing. Software Quality Test Automation"
 dimension: "Platform & Site Reliability"
 resource_count: 51
-fresh_2025_2026_count: 17
+fresh_2025_2026_count: 16
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/qa.md"
@@ -102,7 +102,6 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
 
 ### Tools
 
-  - **(2026)** [grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana](https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-with-k6-github-actions-and-grafana) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana: Curated technical resource in Qa.
   - **(2026)** [itnext.io: How to run distributed performance tests in Kubernetes with K6](https://itnext.io/how-to-run-distributed-performance-tests-in-kubernetes-with-k6-and-elasticsearch-4ff8142bc774?gi=22375a83545f) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator
 ## Quality Assurance (1)
 
@@ -111,6 +110,11 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
 #### AI Code Review
 
   - **(2026)** [**Greptile takes bug detection beyond code review with GPT-6 Astra**](https://openai.com/index/greptile-code-review-codex-astra) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-QA]</span> <span class='md-tag md-tag--primary'>[AUTOMATED-TESTING]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPT-6]</span> — Greptile is advancing beyond traditional static analysis by employing GPT-6 Astra's computer-use capabilities to autonomously test user workflows and detect runtime bugs. Combined with Daybreak for security audits and Codex for context-aware code remediation, the platform allows enterprises to validate pull requests with unprecedented depth. This multi-model architecture highlights the evolution of QA towards fully autonomous, AI-driven software testing pipelines.
+### Performance Testing
+
+#### Grafana K6
+
+  - **(2023)** [grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana](https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-with-k6-github-actions-and-grafana) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A practical guide integrating Grafana k6 performance testing scripts directly into GitHub Actions CI/CD pipelines. It enables automated load testing thresholds to prevent regressions before code reaches production environments. The approach ensures shift-left reliability engineering practices across cloud-native teams.
 ## Security
 
 ### CICD (1)

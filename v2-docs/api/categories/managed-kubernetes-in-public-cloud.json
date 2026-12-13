@@ -44,43 +44,49 @@
       "summary": "A deep dive into the challenges of multi-tenant Kubernetes cost attribution across dynamic namespaces. Contrasts raw hyper-scaler billing records against granular container resource consumption metrics, detailing how Kubecost and OpenCost establish accurate, real-world chargeback frameworks."
     },
     {
-      "title": "faun.pub: How to access AWS services from EKS",
-      "url": "https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb",
-      "year": "N/A",
+      "title": "learn.microsoft.com: AKS landing zone accelerator",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here",
+      "year": "2023",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for faun.pub: How to access AWS services from EKS covering AWS EKS HostedManaged Kubernetes on AWS in Managed Kubernetes In Public Cloud (faun.pub)."
+      "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network topology, governance, and business continuity. This blueprint establishes a standardized enterprise foundation for production workloads."
+    },
+    {
+      "title": "faun.pub: How to access AWS services from EKS",
+      "url": "https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015efb",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Outlines architectural patterns for securely authenticating and accessing AWS services from pods running on Amazon EKS using IAM Roles for Service Accounts (IRSA). This mechanism eliminates the anti-pattern of storing long-lived AWS credentials within container environments. Proper configuration ensures strict least-privilege access to cloud resources per pod."
     },
     {
       "title": "inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay)",
       "url": "https://inders-ai.medium.com/aks-networking-deep-dive-kubenet-vs-azure-cni-vs-azure-cni-overlay-a51709171ce9",
-      "year": "N/A",
+      "year": "2021",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for inder-devops.medium.com: AKS Networking Deep Dive: Kubenet vs Azure-CNI vs Azure-CNI (overlay) covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (inders-ai.medium.com)."
-    },
-    {
-      "title": "learn.microsoft.com: AKS landing zone accelerator",
-      "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for learn.microsoft.com: AKS landing zone accelerator covering AKS Azure Kubernetes Service in Managed Kubernetes In Public Cloud (learn.microsoft.com)."
+      "summary": "Compares Azure Kubernetes Service (AKS) networking models—Kubenet, Azure CNI, and Azure CNI Overlay—analyzing IP address consumption, routing complexity, and network performance trade-offs. Azure CNI allocates virtual network IPs directly to pods, while overlay models optimize IP conservation at the cost of encapsulation overhead. Selecting the correct CNI is vital for large-scale cluster deployments."
     },
     {
       "title": "AWS Controllers for Kubernetes (ACK) 🌟",

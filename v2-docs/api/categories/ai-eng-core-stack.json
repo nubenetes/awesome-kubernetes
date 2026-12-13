@@ -9,8 +9,8 @@
   "top_tags": [
     "[EMERGING]",
     "[LLM]",
-    "[GPU]",
     "[DE FACTO STANDARD]",
+    "[GPU]",
     "[COMMUNITY-TOOL]",
     "[GUIDE]"
   ],
@@ -56,6 +56,20 @@
         "[LLM]"
       ],
       "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
+    },
+    {
+      "title": "FastAPI 0.165.2",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 105366,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
     },
     {
       "title": "Anthropic Prompt Engineering Overview",
@@ -109,19 +123,6 @@
         "[EMERGING]"
       ],
       "summary": "Hugging Face introduces the Decision Model interface (`DecisionPipeline`, `AutoModelForDecision`, `/v1/systemone`) to replace slow generative JSON routing with single-pass calibrated probabilities."
-    },
-    {
-      "title": "FastAPI 0.165.2",
-      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
     },
     {
       "title": "Palette: Teaching a Small Model to Build Decks in Your Design Language",

@@ -221,6 +221,11 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 #### MCP Server
 
   - **(2026)** [Announcing Azure MCP Server 2.0 Stable Release for Self-Hosted Agentic Cloud Automation](https://devblogs.microsoft.com/azure-sdk/announcing-azure-mcp-server-2-0-stable-release) <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Details the stable release of Azure MCP (Model Context Protocol) Server 2.0, enabling secure, self-hosted agentic automation workflows. It provides architectural patterns for running local AI agents with direct, API-driven access to Azure resource management, optimizing operational automation via language model integrations.
+### Scripting and Apis
+
+#### Microsoft Graph API
+
+  - **(2023)** [==techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API==](https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This tutorial explores administrative automation using PowerShell core and the Microsoft Graph API to manage M365 and Azure Active Directory resources efficiently. It provides scriptable patterns for bulk user management, permission audits, and cloud tenant configurations. The architectural significance lies in replacing legacy MSOnline modules with a unified, standards-compliant REST endpoint query pattern. It fits well into enterprise automation frameworks requiring robust identity and access management workflows.
 ## Automation and Orchestration
 
 ### CICD
@@ -256,12 +261,6 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ## Azure Container Instances
 
   - [azure.microsoft.com: Azure Container Instances](https://azure.microsoft.com/en-us/products/container-instances) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure Container Instances covering Azure Container Instances in Azure (azure.microsoft.com).
-## Azure Cross Region Load Balancer
-
-  - [==azure.microsoft.com: How Microsoft Azure Cross-region Load Balancer helps create region redundancy and low latency 🌟==](https://azure.microsoft.com/en-us/blog/how-microsoft-azure-crossregion-load-balancer-helps-create-region-redundancy-and-low-latency) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for azure.microsoft.com: How Microsoft Azure Cross-region Load Balancer helps create region redundancy and low latency 🌟 covering Azure Cross region Load Balancer in Azure (azure.microsoft.com).
-## Azure DevOps
-
-  - [==towardsdev.com: Azure DevOps Project Creation and Setup via Terraform==](https://towardsdev.com/azure-devops-project-creation-and-setup-via-terraform-3444ff985bae?gi=28346a9a682c) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for towardsdev.com: Azure DevOps Project Creation and Setup via Terraform covering Azure DevOps in Azure (towardsdev.com).
 ## Azure Extended Zones
 
   - [Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads](https://learn.microsoft.com/en-us/azure/extended-zones) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads covering Azure Extended Zones in Azure (learn.microsoft.com).
@@ -321,7 +320,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2024)** [==Azure DevOps Dashboard==](https://github.com/cschotte/Azure-DevOps-Dashboard) <span class='md-tag md-tag--info'>⭐ 16</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-b7a4398b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 11 L 20 10 L 30 5 L 40 9 L 50 9" fill="none" stroke="url(#spark-grad-b7a4398b)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="9" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[JAVASCRIPT CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Community-driven dashboard tool for monitoring multi-project pipelines and deployment progress inside a single, unified view. Helps development leads observe pipeline backlogs and release tempos.
 ### Pipeline Integration
 
-#### Azure DevOps (1)
+#### Azure DevOps
 
   - **(2024)** [dev.to: Setting up a CI-CD Pipeline Using Azure DevOps 🌟](https://dev.to/gbengelebs/setting-up-a-ci-cd-pipeline-using-azure-devops-4gb) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Clear walk-through of establishing initial continuous delivery templates in Azure DevOps. Covers agent configurations, testing setups, and artifact publishing phases.
 ### SDLC Optimization
@@ -364,9 +363,16 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2025)** [Azure DevOps Terraform Pipeline (Complete Guide + YAML Examples)](https://deniscooper.co.uk/azure-devops-terraform-pipeline) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive configuration guide showing how to set up robust, multi-stage YAML pipelines in Azure DevOps for Terraform configurations. Solves remote backend locking and authentication hurdles.
 ### Terraform Testing
 
-#### Azure DevOps (2)
+#### Azure DevOps (1)
 
   - **(2025)** [Automate Terraform Testing with Azure DevOps Pipelines](https://skundunotes.com/2025/01/22/automate-terraform-testing-with-azure-devops-pipelines) <span class='md-tag md-tag--warning'>[YAML CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical blueprint demonstrating the integration of automated security verification and configuration syntax checks inside Azure DevOps release steps for HashiCorp Terraform.
+## CICD and DevOps
+
+### Infrastructure As Code (1)
+
+#### Azure DevOps Terraform
+
+  - **(2023)** [==towardsdev.com: Azure DevOps Project Creation and Setup via Terraform==](https://towardsdev.com/azure-devops-project-creation-and-setup-via-terraform-3444ff985bae?gi=28346a9a682c) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — This reference documents the automated provisioning and configuration of Azure DevOps projects, service connections, and pipelines using HashiCorp Terraform. It establishes an Infrastructure-as-Code pipeline pattern for continuous delivery toolchains, eliminating manual configuration drift in project onboarding. The trade-off involves managing Terraform state files securely within CI/CD storage backends. It integrates seamlessly into enterprise platform engineering strategies aiming for self-service developer portals.
 ## Cloud And Infrastructure
 
 ### Azure
@@ -448,7 +454,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 #### Extensibility and Custom Tasks
 
   - **(2026)** [==Microsoft/azure-pipelines-tasks==](https://github.com/Microsoft/azure-pipelines-tasks) <span class='md-tag md-tag--info'>⭐ 3660</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-77cc9606" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 3 L 20 6 L 30 8 L 40 2 L 50 5" fill="none" stroke="url(#spark-grad-77cc9606)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official open-source repository containing the task libraries that run on Azure Pipelines. Monitoring this codebase is essential in 2026 for platform engineers who need to debug execution behaviors, trace custom step outputs, or build optimized, private extension packages.
-#### Infrastructure As Code (1)
+#### Infrastructure As Code (2)
 
 ##### Declarative Pipelines
 
@@ -488,7 +494,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
   - **(2024)** [**https://github.com/michaelmsonne/AzureDevOpsBackupTool**](https://github.com/michaelmsonne/AzureDevOpsBackupTool) <span class='md-tag md-tag--info'>⭐ 40</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-9d145821" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 2 L 10 9 L 20 13 L 30 6 L 40 9 L 50 12" fill="none" stroke="url(#spark-grad-9d145821)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="12" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> <span class='md-tag md-tag--warning'>[C# CONTENT]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A highly functional community CLI utility engineered to automate the backup of Azure DevOps configurations, including repositories, boards, pipelines, and variable groups. In 2026, this tool remains highly useful for system migrations, air-gapped compliance baselines, and cross-organization disaster recovery testing.
   - **(2024)** [blog.sonnes.cloud: Introducing Azure DevOps Backup Tool 1.1.0.0: Major update with new features, bug fixes and enhanced security!](https://blog.sonnes.cloud/introducing-azure-devops-backup-tool-1-1-0-0-major-update-with-new-features-bug-fixes-and-enhanced-security) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces major feature releases of the Azure DevOps Backup Tool (v1.1.0.0), highlighting enhancements in API throughput, credential safety, and automated backup schedules. 2026 engineering audits confirm this tool is reliable for securing multi-tenant environments against accidental service deletions.
-### Infrastructure As Code (2)
+### Infrastructure As Code (3)
 
 #### End-to-end Lab Guides
 
@@ -549,7 +555,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
   - **(2026)** [learn.microsoft.com: What is the Microsoft Cloud Adoption Framework for Azure?](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/overview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The Microsoft Cloud Adoption Framework (CAF) for Azure provides a comprehensive structured methodology for shifting enterprise workloads to the cloud. It spans strategy, planning, readiness, adoption, governance, and management phases. Architects utilize CAF to align business strategy with technical execution, implementing baseline policies and landing zones that satisfy long-term security and operational requirements.
   - **(2024)** [linkedin.com: The Ultimate Guide to Azure Cloud Adoption Framework Lifecycle](https://www.linkedin.com/pulse/ultimate-guide-azure-cloud-adoption-framework-gregor-wohlfarter-hb4sf)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive breakdown of the CAF lifecycle, illustrating the logical progression from business strategy alignment to continuous operation and optimization. It offers real-world perspectives on executing migrations with minimized operational friction. Architects use this roadmap to navigate the governance and architectural alignment challenges of enterprise transitions.
-### Infrastructure As Code (3)
+### Infrastructure As Code (4)
 
 #### Asset Management
 
@@ -641,7 +647,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 #### Entra ID Fundamentals
 
   - **(2023)** [nathannellans.com: App Registrations, Enterprise Apps, and Service Principals 🌟](https://www.nathannellans.com/post/app-registrations-enterprise-apps-and-service-principals) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural deep-dive clarifying the fundamental distinctions and relationships between App Registrations, Enterprise Applications, and Service Principals within Entra ID. It explains how multi-tenant applications project identities across directory boundaries. This conceptual foundation is vital for configuring secure enterprise delegation and delegated vs. application permissions correctly.
-### Infrastructure As Code (4)
+### Infrastructure As Code (5)
 
 #### Advanced Bicep
 
@@ -782,6 +788,23 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 #### Core Reference
 
   - **(2026)** [Microsoft Docs](https://learn.microsoft.com/en-us) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive training and API library directory for Microsoft's cloud catalog, supporting deep software development, compliance auditing, and automation setups.
+## Cloud Networking
+
+### Azure Security
+
+#### Azure Bastion
+
+  - **(2023)** [==azure.microsoft.com: General availability: Azure Bastion native client support==](https://azure.microsoft.com/en-us/updates?id=general-availability-azure-bastion-native-client-support) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Azure Bastion native client support enables secure RDP and SSH connectivity directly from local administrative terminals using native client applications rather than web browsers. This feature streamlines developer workflows while maintaining zero-standing-privilege posture and eliminating public IP exposure on virtual machines. Architectural trade-offs include client-side configuration requirements versus enhanced interactive tunneling performance. It functions as an essential component for secure cloud-native operational management and administrative auditing.
+### Global Load Balancing
+
+#### Azure Cross-region
+
+  - **(2023)** [==azure.microsoft.com: How Microsoft Azure Cross-region Load Balancer helps create region redundancy and low latency 🌟==](https://azure.microsoft.com/en-us/blog/how-microsoft-azure-crossregion-load-balancer-helps-create-region-redundancy-and-low-latency) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Azure Cross-Region Load Balancer provides low-latency, highly available regional redundancy for mission-critical cloud applications spanning multiple geographic zones. It operates at Layer 4, ensuring rapid failover and optimal routing across regional backends without application-layer overhead. Architectural trade-offs include increased routing complexity versus maximum fault domain isolation. It is vital for resilient, globally distributed Kubernetes and microservices architectures requiring multi-region disaster recovery.
+### Topology Management
+
+#### Azure Virtual Network Manager
+
+  - **(2023)** [==azure.microsoft.com: Azure Virtual Network Manager topology view now generally available==](https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topology-view-now-generally-available) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Azure Virtual Network Manager (AVNM) introduces general availability for its comprehensive topology view, simplifying large-scale multi-region network management and mesh connectivity visualization. It allows cloud architects to centrally define, configure, and monitor security rules and network groups across hundreds of subscriptions. The architectural benefit is reduced operational toil in complex enterprise hub-and-spoke topologies. It serves as a foundational networking layer for hybrid cloud and distributed microservice environments.
 ## Cloud Platform
 
 ### Architecture Patterns
@@ -808,7 +831,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 #### Security Auditing
 
   - **(2024)** [==github.com/JulianHayward/AzADServicePrincipalInsights==](https://github.com/JulianHayward/AzADServicePrincipalInsights) <span class='md-tag md-tag--info'>⭐ 258</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-bf010518" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 12 L 10 13 L 20 5 L 30 8 L 40 11 L 50 5" fill="none" stroke="url(#spark-grad-bf010518)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[POWERSHELL CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Automated reporting utility designed to audit Entra ID (Azure AD) Service Principals, highlighting over-permissioned applications, API vulnerabilities, and expiring credential/certificate payloads.
-### Infrastructure As Code (5)
+### Infrastructure As Code (6)
 
 #### Azure Resource Manager
 
@@ -894,7 +917,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 #### Azure Key Vault
 
-##### Infrastructure As Code (6)
+##### Infrastructure As Code (7)
 
   - **(2023)** [techcommunity.microsoft.com: Announcing template-based previews of Azure CLI and Azure PowerShell for Key Vault deployments](https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-template-based-previews-of-azure-cli-and-azure-powershell-for-key-vau/3933802) <span class='md-tag md-tag--warning'>[POWERSHELL CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Product update presenting template-backed deployment techniques in Azure CLI/PowerShell, streamlining Key Vault configuration procedures.
 ##### Infrastructure Automation
@@ -1104,7 +1127,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2024)** [marketplace.visualstudio.com: Learn Cloud 🌟](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud) <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Visual Studio Code extension designed to accelerate cloud onboarding directly within the developer workspace. It streamlines access to Azure training modules and sandboxed labs, reducing cognitive context switching during technical training.
 ## Devsecops and Platform Engineering
 
-### CICD and DevOps
+### CICD and DevOps (1)
 
 #### App Center Distribution
 
@@ -1231,7 +1254,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2021)** [techcommunity.microsoft.com: How to create a VPN between Azure and AWS using only managed solutions](https://techcommunity.microsoft.com/blog/fasttrackforazureblog/how-to-create-a-vpn-between-azure-and-aws-using-only-managed-solutions/2281900)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A detailed deployment blueprint for configuring secure, high-availability IPSec VPN tunnels between Azure Virtual Network Gateways and AWS Virtual Private Gateways. Emphasizes managed, software-defined networking solutions to bypass third-party Virtual Appliance overhead. Provides structural guidance for hybrid, multi-cloud enterprise topologies.
 ### Network Security
 
-#### Azure Bastion
+#### Azure Bastion (1)
 
   - **(2024)** [allazureblog.wordpress.com: Azure Bastion vs UDR](https://allazureblog.wordpress.com/2024/01/18/azure-bastion-and-udrs) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analysis of the routing interactions between Azure Bastion and User-Defined Routes (UDRs). Identifies structural routing traps that cause connectivity failure when forced-tunneling internet-bound traffic through virtual appliances. Provides architectural patterns to maintain secure administrative access to private spokes.
 #### DNS Resolution
@@ -1302,7 +1325,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ##### Group Administration
 
   - **(2022)** [**techcommunity.microsoft.com: Dynamic user membership rules, Azure Active Directory Administrative Units and password reset! 🌟**](https://techcommunity.microsoft.com/discussions/azure/dynamic-user-membership-rules-azure-active-directory-administrative-units-and-pa/3281164) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Explains how to configure Entra ID dynamic groups, set up scoped Administrative Units, and implement self-service password reset policies. In 2026, Administrative Units are key for dividing directory administration across regional groups while keeping a single consolidated tenant.
-##### Infrastructure As Code (7)
+##### Infrastructure As Code (8)
 
   - **(2025)** [**EntraExporter**](https://github.com/microsoft/entraexporter) <span class='md-tag md-tag--info'>⭐ 889</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-e45a48f7" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 9 L 10 5 L 20 4 L 30 4 L 40 4 L 50 13" fill="none" stroke="url(#spark-grad-e45a48f7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="13" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[POWERSHELL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits.
 #### Identity Administration (1)
@@ -1348,7 +1371,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ##### Administration
 
   - **(2024)** [github.com/admindroid-community/powershell-scripts: PowerShell Scripts for' Microsoft 365 Management, Reporting, and Auditing](https://github.com/admindroid-community/powershell-scripts) <span class='md-tag md-tag--warning'>[POWERSHELL CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A collection of administrative scripts designed for auditing active users, licensing allocations, and configuration status within Microsoft 365 tenants.
-### Microsoft Graph API
+### Microsoft Graph API (1)
 
 #### App Registration
 
@@ -1394,7 +1417,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ##### Quotas and Service Limits
 
   - **(2024)** [**learn.microsoft.com: Azure subscription and service limits, quotas, and constraints**](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A comprehensive catalog of Azure service limits, performance quotas, and resource constraints. Modern platform architects in 2026 actively reference this guide to design resilient, multi-region setups, ensuring applications are built to operate well within subscription and API limits.
-## Infrastructure As Code (8)
+## Infrastructure As Code (9)
 
 ### AI Integration
 
@@ -1489,7 +1512,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 ##### Azure Policy
 
   - **(2024)** [azure.github.io/enterprise-azure-policy-as-code: Enterprise Azure Policy as Code Overview](https://azure.github.io/enterprise-azure-policy-as-code) <span class='md-tag md-tag--warning'>[POWERSHELL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive guide for the Enterprise Azure Policy as Code framework. Enables teams to define, test, and release centralized policies via Git pipelines across nested Azure subscription directories.
-### Infrastructure As Code (9)
+### Infrastructure As Code (10)
 
 #### Azure Bicep (2)
 
@@ -1578,7 +1601,6 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2020)** [techcommunity.microsoft.com: Building a path to success for microservices and .NET Core - Project Tye + GitHub Actions](https://techcommunity.microsoft.com/blog/appsonazureblog/building-a-path-to-success-for-microservices-and-net-core---project-tye--github-/1502270)  <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Explores local microservice discovery and container orchestration using Microsoft's experimental Project Tye alongside GitHub Actions. While Project Tye is legacy, it represents a core structural stage in .NET microservices evolution.
 ## Microsoft Graph Powershell SDK
 
-  - [==techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API==](https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API covering Microsoft Graph PowerShell SDK in Azure (techtarget.com).
   - [docs.microsoft.com: Microsoft Graph migration](https://learn.microsoft.com/en-us/cli/azure/microsoft-graph-migration?view=azure-cli-latest&tabs=powershell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Microsoft Graph migration covering Microsoft Graph PowerShell SDK in Azure (learn.microsoft.com).
 ## Microsoft Sentinel
 
@@ -1625,7 +1647,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2024)** [learn.microsoft.com: Azure network security overview](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive structural baseline for cloud perimeter security, private links, virtual firewalls, and application gateways. Forms the backbone of Azure's architectural recommendations for implementing defense-in-depth security.
 ## Networking (1)
 
-### Infrastructure As Code (10)
+### Infrastructure As Code (11)
 
 #### Architecture Code Patterns
 
@@ -1645,8 +1667,6 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
   - **(2019)** [mvark.blogspot.com: Comparison of Azure Front Door, Traffic Manager, Application Gateway & Load Balancer](https://mvark.blogspot.com/2019/12/comparison-of-azure-front-door-traffic.html)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy comparison contrasting features of Azure Front Door, Traffic Manager, Application Gateway, and Load Balancer. Though older, it offers fundamental routing paradigms that remain architecturally relevant.
 ## New Features
 
-  - [==azure.microsoft.com: Azure Virtual Network Manager topology view now generally available==](https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topology-view-now-generally-available) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure Virtual Network Manager topology view now generally available covering New Features in Azure (azure.microsoft.com).
-  - [==azure.microsoft.com: General availability: Azure Bastion native client support==](https://azure.microsoft.com/en-us/updates?id=general-availability-azure-bastion-native-client-support) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for azure.microsoft.com: General availability: Azure Bastion native client support covering New Features in Azure (azure.microsoft.com).
   - **(2026)** [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Introduces Azure Catalyst for agent-led estate modernization alongside AKS Agent Sandbox VM isolation, Agent Grid authenticated networking, and AKS AI Manager for GPU scheduling.
   - **(2026)** [Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Executive architectural overview of Azure's Ignite 2026 AI stack, covering Azure Catalyst, Azure HorizonDB and Fabric HorizonDB for PostgreSQL, Cobalt 200 silicon, Microsoft Foundry, and Microsoft IQ.
   - [azure.microsoft.com: Generally Available: Durable Functions support of managed identity for Azure Storage](https://azure.microsoft.com/en-us/updates?id=generally-available-durable-functions-support-of-managed-identity-for-azure-storage) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Generally Available: Durable Functions support of managed identity for Azure Storage covering New Features in Azure (azure.microsoft.com).

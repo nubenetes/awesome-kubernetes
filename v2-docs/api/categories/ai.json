@@ -5,7 +5,7 @@
   "dimension": "AI",
   "url": "https://nubenetes.com/ai/",
   "resource_count": 125,
-  "fresh_2025_2026_count": 83,
+  "fresh_2025_2026_count": 82,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
@@ -608,20 +608,6 @@
       "summary": "OpenAI launches ChatGPT Enterprise (including Chat, ChatGPT Work, Codex, Dots, and Healthcare/Financial Services SKUs) on AWS Marketplace for unified cloud procurement and EDP commitment drawdown."
     },
     {
-      "title": "CIOQuest LLM Cost Calculator",
-      "url": "https://cioquest.com/llm-cost-calculator",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "CIOQuest LLM Cost Calculator: Curated technical resource in Ai."
-    },
-    {
       "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
       "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload",
       "year": "2026",
@@ -731,6 +717,20 @@
         "[EMERGING]"
       ],
       "summary": "Production-grade runtime enhancements for Foundry Hosted Agents including shared subnet IPs, egress controls, private CA trust, BYO-AKS deployment, resilient execution, and memory snapshots."
+    },
+    {
+      "title": "Hosted agents in your own virtual network: five checks when the Agents page times out",
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Deep technical troubleshooting guide for isolating and resolving DNS, TLS inspection, routing, and subnet-delegation failures in BYO-VNet Microsoft Foundry hosted agents."
     }
   ]
 }

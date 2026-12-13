@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "NoSQL Databases and NewSQL"
 dimension: "Data & Advanced Analytics"
 resource_count: 34
-fresh_2025_2026_count: 10
+fresh_2025_2026_count: 9
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md"
@@ -110,6 +110,13 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 #### NoSQL
 
   - **(2012)** [Youtube: Introduction to NoSQL by Martin Fowler](https://www.youtube.com/watch?v=qI_g07C_Q5I)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Martin Fowler’s classic presentation detailing NoSQL database paradigms. Analyzes key-value, document, column-family, and graph databases, clarifying aggregate-oriented modeling and performance trade-offs against relational databases.
+## Databases (1)
+
+### NoSQL (1)
+
+#### Mongodb
+
+  - **(2023)** [Connecting to your MongoDB at MongoLab](https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas) <span class='md-tag md-tag--warning'>[EN CONTENT]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DB]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — A technical tutorial detailing secure connection paradigms for MongoDB deployments hosted on Atlas or legacy MongoLab configurations. It emphasizes connection string validation, authentication credential management, and TLS/SSL certificate enforcement from desktop IDEs. This document serves as a baseline reference for secure database perimeter navigation.
 ## Infrastructure
 
 ### Caching
@@ -121,11 +128,6 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 
   - [code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage](https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad?gi=73bd5bb561ae) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io).
   - **(2015)** [MongoDB Tutorial – A Scalable NoSQL DB](https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com).
-## NoSQL (1)
-
-### Mongodb Tools And Mongodb As A Service (1)
-
-  - **(2026)** [Connecting to your MongoDB at MongoLab](https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Connecting to your MongoDB at MongoLab: Curated technical resource in Nosql.
 ## Observability
 
 ### Microservices Monitoring

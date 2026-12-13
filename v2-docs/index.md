@@ -138,9 +138,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **V1 Base Archive**: 21,862 total resources indexed since 2018.
     - **V2 Elite Selection**: 17,665 curated references (80.8% density ratio).
     - **Verified Online Links**: 13,496 / 17,665 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,777 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,452 / 17,665 (70.5%) *(+5,213 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 1,943 / 2,255 (86.2%) repositories tracked (1,485 with verified open-source licenses)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,754 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,565 / 17,665 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,165 / 2,255 (96.0%) repositories tracked (1,680 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -156,15 +156,36 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">Data, Messaging & Storage</div>
   <div class="trending-card__title"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">Velero v1.19.0</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
+  <div class="trending-card__meta">2026-12-13 · 10.4k★</div>
   <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) support for efficient block-level incremental backups.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">Networking & Service Mesh</div>
   <div class="trending-card__title"><a href="https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5">Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
+  <div class="trending-card__meta">2026-12-13 · 26k★</div>
   <div class="trending-card__why">Cilium 1.21 pre-release advances enterprise security by enabling Kubernetes ClusterNetworkPolicy by default alongside new Network QoS controls.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Platform Engineering & DevEx</div>
+  <div class="trending-card__title"><a href="https://github.com/backstage/backstage/releases/tag/v1.57.0">Backstage v1.57.0: New Frontend System 1.0 & Router-Independent Navigation</a></div>
+  <div class="trending-card__meta">2026-12-13 · 35k★</div>
+  <div class="trending-card__why">Promotes the New Frontend System APIs to GA, establishing a major milestone for enterprise internal developer portals.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Virtualization & Private Cloud</div>
+  <div class="trending-card__title"><a href="https://github.com/harvester/harvester/releases/tag/v1.9.1">Harvester v1.9.1</a></div>
+  <div class="trending-card__meta">2026-12-13 · 5.3k★</div>
+  <div class="trending-card__why">Delivers production-ready hyperconverged infrastructure with GA Local Storage and VM Auto Balance.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">FinOps & Cloud Cost</div>
+  <div class="trending-card__title"><a href="https://github.com/opencost/opencost/releases/tag/v1.121.5">OpenCost v1.121.5</a></div>
+  <div class="trending-card__meta">2026-12-13 · 6.9k★</div>
+  <div class="trending-card__why">CNCF OpenCost v1.121.5 delivers critical security patching for Kubernetes cost monitoring pipelines.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
@@ -179,27 +200,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__title"><a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era">Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">General availability of 132-core Arm-based Cobalt 200 VMs delivers major price-performance shifts for cloud native compute and AKS node pools.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Platform Engineering & DevEx</div>
-  <div class="trending-card__title"><a href="https://github.com/backstage/backstage/releases/tag/v1.57.0">Backstage v1.57.0: New Frontend System 1.0 & Router-Independent Navigation</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Promotes the New Frontend System APIs to GA, establishing a major milestone for enterprise internal developer portals.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Virtualization & Private Cloud</div>
-  <div class="trending-card__title"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Demonstrates enterprise-scale migration from VMware vSphere to KubeVirt and Metal3 for thousands of production VMs.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">FinOps & Cloud Cost</div>
-  <div class="trending-card__title"><a href="https://github.com/opencost/opencost/releases/tag/v1.121.5">OpenCost v1.121.5</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">CNCF OpenCost v1.121.5 delivers critical security patching for Kubernetes cost monitoring pipelines.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
@@ -261,7 +261,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">Architecture & Microservices</div>
   <div class="trending-card__title"><a href="https://github.com/Agents365-ai/drawio-skill">drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams</a></div>
-  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
+  <div class="trending-card__meta">2026-12-13 · 11.3k★</div>
   <div class="trending-card__why">Provides an AI agent skill and MCP server to automatically generate CI-tested architecture diagrams from code and IaC.</div>
 </div>
 </div>
@@ -3935,13 +3935,13 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-3" href="/tags/#c-content" title="29 resources">C<span class="v2-heat-n">29</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#c-sharp-content" title="27 resources">C#<span class="v2-heat-n">27</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#c-plus-plus-content" title="22 resources">C++<span class="v2-heat-n">22</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="179 resources">Case Study<span class="v2-heat-n">179</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="180 resources">Case Study<span class="v2-heat-n">180</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="91 resources">CLOUD-AI<span class="v2-heat-n">91</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="93 resources">CLOUD-AI<span class="v2-heat-n">93</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8391 resources">Community-Tool<span class="v2-heat-n">8391</span></a>
+<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8398 resources">Community-Tool<span class="v2-heat-n">8398</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -3950,20 +3950,20 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1386 resources">De Facto Standard<span class="v2-heat-n">1386</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1401 resources">De Facto Standard<span class="v2-heat-n">1401</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#dockerfile-content" title="20 resources">Dockerfile<span class="v2-heat-n">20</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="268 resources">DRP-RESILIENCE<span class="v2-heat-n">268</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="82 resources">EBPF<span class="v2-heat-n">82</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="267 resources">DRP-RESILIENCE<span class="v2-heat-n">267</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1692 resources">Emerging<span class="v2-heat-n">1692</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1671 resources">Emerging<span class="v2-heat-n">1671</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1544 resources">Enterprise-Stable<span class="v2-heat-n">1544</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1598 resources">Enterprise-Stable<span class="v2-heat-n">1598</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
@@ -3984,7 +3984,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#groovy-content" title="59 resources">Groovy<span class="v2-heat-n">59</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1178 resources">Guide<span class="v2-heat-n">1178</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1253 resources">Guide<span class="v2-heat-n">1253</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#haskell-content" title="4 resources">Haskell<span class="v2-heat-n">4</span></a>
@@ -3995,7 +3995,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="43 resources">IAC<span class="v2-heat-n">43</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="54 resources">IAC<span class="v2-heat-n">54</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#java-yaml-content" title="2 resources">Java / Yaml<span class="v2-heat-n">2</span></a>
@@ -4008,7 +4008,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#kotlin-content" title="4 resources">Kotlin<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#kql-content" title="5 resources">Kql<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="35 resources">Kubernetes<span class="v2-heat-n">35</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="660 resources">Legacy<span class="v2-heat-n">660</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="675 resources">Legacy<span class="v2-heat-n">675</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="291 resources">LLM<span class="v2-heat-n">291</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
@@ -4019,7 +4019,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="314 resources">MCP<span class="v2-heat-n">314</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="4 resources">Microservices<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#multi-content" title="2 resources">Multi<span class="v2-heat-n">2</span></a>
@@ -4070,7 +4070,8 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#scala-content" title="4 resources">Scala<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="35 resources">Security<span class="v2-heat-n">35</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="8 resources">Serverless<span class="v2-heat-n">8</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#shell-content" title="182 resources">Shell<span class="v2-heat-n">182</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#shell-dockerfile-content" title="2 resources">Shell/Dockerfile<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>

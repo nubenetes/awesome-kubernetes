@@ -672529,6 +672529,7 @@ https://blog.devgenius.io/rest-apis-with-python-f330c7ffc6ab?gi=a705bdfc1aff:
   - API Design
   - Python REST APIs
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/api.md
@@ -673417,6 +673418,7 @@ https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architec
   - AWS Infrastructure
   - 3-Tier Patterns
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[IAC]'
   v1_locations:
@@ -677026,6 +677028,7 @@ https://azure.microsoft.com/en-us/updates?id=general-availability-azure-bastion-
   - Azure Security
   - Azure Bastion
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/azure.md
@@ -677102,6 +677105,7 @@ https://azure.microsoft.com/en-us/updates?id=azure-virtual-network-manager-topol
   - Topology Management
   - Azure Virtual Network Manager
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/azure.md
@@ -677279,6 +677283,7 @@ https://towardsdev.com/azure-devops-project-creation-and-setup-via-terraform-344
   - Infrastructure as Code
   - Azure DevOps Terraform
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[IAC]'
   v1_locations:
@@ -677462,7 +677467,9 @@ https://www.techtarget.com/it-infrastructure/tutorial/Get-up-to-speed-with-Power
   - Scripting & APIs
   - Microsoft Graph API
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/azure.md
   v2_locations:
@@ -677605,6 +677612,7 @@ https://blog.apac.insight.com/2023/12/04/getting-started-bicep:
   - Global Load Balancing
   - Azure Cross-Region
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/azure.md
@@ -678873,6 +678881,7 @@ https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6:
   - Continuous Integration
   - CI/CD Fundamentals
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/cicd.md
@@ -680257,8 +680266,9 @@ https://docs.cockroachlabs.com/docs/stable/kubernetes-overview:
   - Distributed SQL
   - CockroachDB Kubernetes
   tags:
-  - '[ENTERPRISE-STABLE]'
   - '[DB]'
+  - '[DE FACTO STANDARD]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/databases.md
   v2_locations:
@@ -681482,6 +681492,7 @@ https://towardsaws.com/how-to-deploy-two-tier-aws-architecture-with-terraform-59
   - Terraform
   - AWS 2-Tier Deployment
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[IAC]'
   v1_locations:
@@ -682189,7 +682200,9 @@ https://itnext.io/devops-big-picture-on-premises-d07f61d6c34c?gi=b38a6d7ee028:
   - On-Premises DevOps
   - Enterprise DevOps Big Picture
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/devops.md
   v2_locations:
@@ -682465,6 +682478,7 @@ https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-
   - DevSecOps
   - AWS Database Auditing
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/devsecops.md
@@ -682923,7 +682937,7 @@ https://itnext.io/manage-auto-generated-secrets-in-your-helm-charts-5aee48ba6918
   - Helm & Security
   - Auto-Generated Secrets
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/devsecops.md
   v2_locations:
@@ -683643,6 +683657,7 @@ https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=
   - Docker
   - Container Development Cookbook
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/docker.md
@@ -685401,6 +685416,7 @@ https://levelup.gitconnected.com/github-may-replace-dockerhub-a5da5e547f01?gi=25
   - GitHub vs DockerHub
   tags:
   - '[ARTICLE]'
+  - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/git.md
   v2_locations:
@@ -686507,7 +686523,7 @@ https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?
   - Helm
   - Value Reference Patterns
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/helm.md
   v2_locations:
@@ -686613,7 +686629,7 @@ https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad132
   - Helm
   - Chart Management Anti-Patterns
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   v1_locations:
   - docs/helm.md
   v2_locations:
@@ -687426,7 +687442,9 @@ https://blog.devgenius.io/distributed-monolith-1d2d9f86a68f?gi=193994382a71:
   - Design Patterns
   - Distributed Monoliths
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/introduction.md
   v2_locations:
@@ -687467,6 +687485,7 @@ https://www.eficode.com/insights/blog/the-future-of-kubernetes-and-why-developer
   - Future Trends
   - Beyond Kubernetes
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[SERVERLESS]'
   v1_locations:
@@ -687508,6 +687527,7 @@ https://itnext.io/you-dont-need-microservices-2ad8508b9e27?gi=d130fef5ab27:
   - Monoliths vs Microservices
   - Modularity
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/introduction.md
@@ -687548,7 +687568,9 @@ https://awstip.com/how-to-transform-a-monolith-application-into-a-microservices-
   - Migration Strategies
   - Monolith to Microservices
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/introduction.md
   v2_locations:
@@ -687624,6 +687646,7 @@ https://towardsdev.com/solution-architecture-101-are-you-ready-for-the-solution-
   - Enterprise Frameworks
   - Architect Path 101
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/introduction.md
@@ -687665,6 +687688,7 @@ https://kurrentdb.kurrent.io/blog/service-oriented-architecture-vs-event-driven-
   - Event-Driven Systems
   - SOA vs EDA
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/introduction.md
@@ -688131,7 +688155,9 @@ https://faun.pub/on-premise-to-cloud-migration-mock-drills-using-istio-ea89aee5e
   - Istio
   - Cloud Migration Drills
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   - '[SERVICE-MESH]'
   v1_locations:
   - docs/istio.md
@@ -688172,7 +688198,9 @@ https://itnext.io/traffic-shaping-with-kubernetes-and-istio-7e44fbfca200?gi=f9d5
   - Istio
   - Traffic Shaping
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   - '[SERVICE-MESH]'
   v1_locations:
   - docs/istio.md
@@ -689003,6 +689031,7 @@ https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-
   - CI/CD Setup
   - Rapid YAML Pipelines
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   v1_locations:
   - docs/jenkins.md
@@ -689077,7 +689106,10 @@ https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9
   - Jenkins on Kubernetes
   - Cluster Setup
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/jenkins.md
   v2_locations:
@@ -691645,6 +691677,7 @@ https://levelup.gitconnected.com/first-try-on-java-operator-sdk-5a07f30771de?gi=
   - Java Operator SDK
   tags:
   - '[DE FACTO STANDARD]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-client-libraries.md
   v2_locations:
@@ -692004,8 +692037,10 @@ https://signoz.io/blog/opentelemetry-kubernetes:
   - Tracing
   - OpenTelemetry
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/kubernetes-monitoring.md
   v2_locations:
@@ -692214,7 +692249,7 @@ https://erp.immo-pop.com:
   - Network Diagnostics
   - Kubeshark
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   - '[EBPF]'
   v1_locations:
   - docs/kubernetes-monitoring.md
@@ -692395,6 +692430,7 @@ https://itnext.io/kubernetes-service-type-lb-for-on-prem-deployments-89e9b2a73a0
   - Load Balancing
   - On-Premises
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -692901,6 +692937,7 @@ https://github.com/kubernetes-retired/ingate:
   - Performance Tuning
   tags:
   - '[CASE STUDY]'
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/kubernetes-networking.md
@@ -693213,6 +693250,7 @@ https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=
   - Ingress
   - Autoscaling
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -693644,8 +693682,8 @@ https://faun.pub/a-definitive-guide-to-kubernetes-operator-the-crawl-7647b278c28
   - Operators
   - Development
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/kubernetes-operators-controllers.md
   v2_locations:
@@ -693754,8 +693792,8 @@ https://itnext.io/5-advanced-kubernetes-operators-every-devops-engineer-should-k
   - Operators
   - Ecosystem
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/kubernetes-operators-controllers.md
   v2_locations:
@@ -693864,6 +693902,7 @@ https://blog.runx.dev/will-that-kubernetes-v1-22-upgrade-break-my-application-cc
   - Upgrades
   - API Deprecations
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -694289,7 +694328,9 @@ https://itnext.io/performing-security-checks-for-deployed-kubernetes-manifests-f
   - Compliance
   - Static Analysis
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   - '[IAC]'
   v1_locations:
   - docs/kubernetes-security.md
@@ -694328,8 +694369,9 @@ https://itnext.io/introduction-to-kubernetes-security-for-security-professionals
   - Fundamentals
   - Access Control
   tags:
-  - '[GUIDE]'
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-security.md
   v2_locations:
@@ -694368,8 +694410,8 @@ https://itnext.io/introduction-to-kubernetes-security-for-security-professionals
   - Vulnerability Management
   - Scanners
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/kubernetes-security.md
   v2_locations:
@@ -694986,6 +695028,7 @@ https://faun.pub/lets-encrypt-and-certmanager-aa88775730b8?gi=20af4e9518a2:
   tags:
   - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-security.md
   v2_locations:
@@ -695658,7 +695701,7 @@ https://itnext.io/kubernetes-apps-the-easy-way-f06d9e5cad3c?gi=9683e834ed15:
   - Package Management
   - Arkade
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-tools.md
@@ -696176,8 +696219,9 @@ https://blog.devops.dev/how-to-use-the-kubernetes-resource-recommender-tool-in-a
   - Resource Optimization
   - Robusta
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
@@ -696526,6 +696570,8 @@ https://faun.pub/debugging-networkpolicy-part-1-249921cdba37?gi=d0c46ea5dfd0:
   - Networking
   - NetworkPolicies
   tags:
+  - '[DE FACTO STANDARD]'
+  - '[EBPF]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -697113,6 +697159,7 @@ https://blog.devgenius.io/choosing-an-optimal-kubernetes-worker-node-size-e0eaca
   - Capacity Planning
   - Node Sizing
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -698435,6 +698482,7 @@ https://faun.pub/git-clone-using-init-container-kubernetes-b49535be6968?gi=ce75b
   - Workloads
   - Init Containers
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -698854,6 +698902,7 @@ https://chrisedwardrego.medium.com/power-of-priorityclass-in-kubernetes-87505260
   - Scheduling
   - PriorityClass
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -698966,6 +699015,7 @@ https://itnext.io/pod-rebalancing-and-allocations-in-kubernetes-df3dbfb1e2f9?gi=
   - Scheduling
   - Pod Rebalancing
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -699004,6 +699054,7 @@ https://itnext.io/kubernetes-scheduler-deep-dive-fdfcb516be30?gi=ecf1e53d42df:
   - Scheduling
   - Scheduler Deep Dive
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -699256,8 +699307,9 @@ https://faun.pub/hierarchical-namespaces-in-kubernetes-5b07ea2c3e65?gi=f0439e501
   - Multi-Tenancy
   - Hierarchical Namespaces
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes.md
   v2_locations:
@@ -699541,6 +699593,7 @@ https://itnext.io/sticky-sessions-and-canary-releases-in-kubernetes-8c45de2b0a2e
   - Release Strategies
   - Canary & Sticky Sessions
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -700617,7 +700670,9 @@ https://itnext.io/integrating-compliance-for-kubernetes-pipeline-c538415401c5?gi
   - Compliance
   - CI/CD Integration
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   - '[IAC]'
   v1_locations:
   - docs/kubernetes.md
@@ -700727,6 +700782,7 @@ https://itnext.io/do-you-need-multi-clusters-6e58556f7f06?gi=3cecdb212034:
   - Multi-Cluster
   - Hybrid Cloud
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -700838,7 +700894,6 @@ https://awstip.com/essential-plugins-for-kubectl-cli-e35cbc99037b?gi=992a81a2b60
   - Krew
   tags:
   - '[DE FACTO STANDARD]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/kubernetes.md
   v2_locations:
@@ -701286,6 +701341,7 @@ https://itnext.io/generating-transforming-and-patching-kubernetes-configuration-
   - Kustomize
   tags:
   - '[DE FACTO STANDARD]'
+  - '[GUIDE]'
   - '[IAC]'
   v1_locations:
   - docs/kustomize.md
@@ -701810,6 +701866,7 @@ https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6?gi=e05ff2015ef
   tags:
   - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
   v1_locations:
   - docs/managed-kubernetes-in-public-cloud.md
   v2_locations:
@@ -702575,6 +702632,7 @@ https://inders-ai.medium.com/aks-networking-deep-dive-kubenet-vs-azure-cni-vs-az
   - Azure
   - AKS Networking
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -702650,6 +702708,7 @@ https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/con
   - Azure
   - Landing Zone
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -703109,6 +703168,7 @@ https://blog.stackademic.com/what-is-the-difference-message-queue-and-message-bu
   - Event-Driven
   - Queues vs Buses
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[GUIDE]'
   v1_locations:
@@ -703844,10 +703904,10 @@ https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1:
   - MLOps Infrastructure
   - GPU Acceleration
   tags:
-  - '[DE FACTO STANDARD], [ENTERPRISE-STABLE]'
+  - '[CLOUD-AI]'
+  - '[DE FACTO STANDARD]'
   - '[GPU]'
   - '[MLOPS]'
-  - '[CLOUD-AI]'
   v1_locations:
   - docs/mlops.md
   v2_locations:
@@ -705539,8 +705599,8 @@ https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-
   - Metrics
   - Prometheus
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   - '[MICROSERVICES]'
   v1_locations:
   - docs/prometheus.md
@@ -705578,8 +705638,8 @@ https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-
   - Metrics
   - Prometheus
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/prometheus.md
   v2_locations:
@@ -706365,8 +706425,8 @@ https://python.plainenglish.io/how-to-perform-read-and-write-operations-on-json-
   - Python
   - File Operations
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/python.md
   v2_locations:
@@ -707538,6 +707598,7 @@ https://itnext.io/stupid-simple-service-mesh-what-when-why-e9be9e5f4d41?gi=f17cd
   - Service Mesh
   - Architecture
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[SERVICE-MESH]'
   v1_locations:
@@ -708098,7 +708159,7 @@ https://faun.pub/5-best-terraform-tools-that-you-need-in-2022-a3db2334c524?gi=17
   - Terraform
   - Tooling
   tags:
-  - '[COMMUNITY-TOOL]'
+  - '[DE FACTO STANDARD]'
   - '[IAC]'
   v1_locations:
   - docs/terraform.md
@@ -708171,6 +708232,7 @@ https://towardsaws.com/import-existing-aws-architecture-to-terraform-368b66c4827
   - Terraform
   - AWS
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[IAC]'
   v1_locations:
@@ -708590,6 +708652,7 @@ https://towardsaws.com/terraform-basics-creating-custom-aws-vpc-subnets-and-rout
   - Terraform
   - Security
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
   - '[IAC]'
   v1_locations:
@@ -708798,6 +708861,7 @@ https://itnext.io/build-an-eks-cluster-with-terraform-d35db8005963?gi=0ff5e22cd2
   - Terraform
   - Kubernetes
   tags:
+  - '[DE FACTO STANDARD]'
   - '[ENTERPRISE-STABLE]'
   - '[IAC]'
   v1_locations:
@@ -709701,8 +709765,8 @@ https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1:
   - Python
   - Data Serialization
   tags:
+  - '[DE FACTO STANDARD]'
   - '[GUIDE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/yaml.md
   v2_locations:
@@ -746494,8 +746558,8 @@ https://cioquest.com/llm-cost-calculator:
   - Cost Optimization
   - LLM Pricing Calculator
   tags:
-  - '[EMERGING]'
   - '[CLOUD-AI]'
+  - '[EMERGING]'
   - '[LLM]'
   v1_locations:
   - docs/ai.md
@@ -747330,7 +747394,7 @@ https://docs.sonarsource.com/sonarqube-server/analyzing-source-code/scanners/sca
   - SonarQube
   tags:
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
+  - '[LEGACY]'
   v1_locations:
   - docs/sonarqube.md
   v2_locations:
@@ -748279,6 +748343,7 @@ https://itnext.io/guide-installing-an-okd-4-5-cluster-508a2631cbee?gi=4592f95621
   - OpenShift
   - OKD 4.5 Cluster
   tags:
+  - '[GUIDE]'
   - '[LEGACY]'
   v1_locations:
   - docs/demos.md
@@ -748318,6 +748383,7 @@ https://www.high-mobility.com/car-api:
   - REST Auto API
   tags:
   - '[COMMUNITY-TOOL]'
+  - '[GUIDE]'
   v1_locations:
   - docs/developerportals.md
   v2_locations:
@@ -748624,6 +748690,8 @@ https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd:
   - Harness & Helm
   tags:
   - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/jenkins-alternatives.md
   v2_locations:
@@ -748694,6 +748762,7 @@ https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi
   - Jenkins
   - Parameterized Pipelines
   tags:
+  - '[GUIDE]'
   - '[LEGACY]'
   v1_locations:
   - docs/jenkins.md
@@ -748732,6 +748801,7 @@ https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=
   - Jenkins
   - Interactive Pipelines
   tags:
+  - '[GUIDE]'
   - '[LEGACY]'
   v1_locations:
   - docs/jenkins.md
@@ -748805,6 +748875,7 @@ https://itnext.io/how-to-experiment-locally-on-kubernetes-with-minikube-and-your
   - Minikube & Docker
   tags:
   - '[COMMUNITY-TOOL]'
+  - '[GUIDE]'
   v1_locations:
   - docs/kubernetes-based-devel.md
   v2_locations:
@@ -748925,8 +748996,8 @@ https://web.archive.org/web/20251014014009/https://www.rookout.com/blog/develope
   - Developer Tooling
   - IDE & Lens (Part 3)
   tags:
-  - '[LEGACY]'
   - '[COMMUNITY-TOOL]'
+  - '[LEGACY]'
   v1_locations:
   - docs/kubernetes-based-devel.md
   v2_locations:
@@ -748965,8 +749036,8 @@ https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/develope
   - Developer Tooling
   - Build Systems (Part 4)
   tags:
-  - '[LEGACY]'
   - '[COMMUNITY-TOOL]'
+  - '[LEGACY]'
   v1_locations:
   - docs/kubernetes-based-devel.md
   v2_locations:
@@ -749004,8 +749075,8 @@ https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/develope
   - Developer Tooling
   - Development Machines (Part 5)
   tags:
-  - '[LEGACY]'
   - '[COMMUNITY-TOOL]'
+  - '[LEGACY]'
   v1_locations:
   - docs/kubernetes-based-devel.md
   v2_locations:
@@ -749180,8 +749251,9 @@ https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas:
   - NoSQL
   - MongoDB
   tags:
-  - '[GUIDE]'
   - '[DB]'
+  - '[GUIDE]'
+  - '[LEGACY]'
   v1_locations:
   - docs/nosql.md
   v2_locations:
@@ -749252,7 +749324,6 @@ https://artemis.apache.org/components/artemis/documentation/latest/metrics.html:
   - ActiveMQ
   tags:
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/prometheus.md
   v2_locations:
@@ -749330,7 +749401,6 @@ https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-wi
   - Grafana k6
   tags:
   - '[ENTERPRISE-STABLE]'
-  - '[COMMUNITY-TOOL]'
   v1_locations:
   - docs/qa.md
   v2_locations:
@@ -749571,8 +749641,8 @@ https://faun.pub/how-to-deploy-jaeger-on-kubernetes-69cf48447182?gi=c975914f6fa7
   - Tracing
   - Jaeger
   tags:
-  - '[GUIDE]'
   - '[COMMUNITY-TOOL]'
+  - '[GUIDE]'
   - '[MICROSERVICES]'
   v1_locations:
   - docs/monitoring.md
@@ -772992,6 +773062,7 @@ https://github.com/langchain-ai/langgraph/releases/tag/1.2.25:
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-app-frameworks.md
@@ -773198,6 +773269,7 @@ https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0:
   - 'AI Engineering: App Frameworks'
   - Curated References and Frameworks
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[MCP]'
   v1_locations:
@@ -773442,6 +773514,7 @@ https://github.com/fastapi/fastapi/releases/tag/0.165.2:
   - 'AI Engineering: Core AI & Models'
   - Production Python for AI Systems
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   v1_locations:
   - docs/ai-eng-core-stack.md
@@ -774292,6 +774365,7 @@ https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124:
   tags:
   - '[DRP-RESILIENCE]'
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[NEOCLOUD]'
   v1_locations:
   - docs/ai-eng-infra-cloud.md
@@ -774405,6 +774479,7 @@ https://github.com/BerriAI/litellm/releases/tag/v1.108.26:
   - 'AI Engineering: Cloud & Kubernetes'
   - Kubernetes Inference Serving and Gateway Routing
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[LLM]'
   v1_locations:
@@ -775782,6 +775857,7 @@ https://github.com/sgl-project/sglang/releases/tag/v1.0.0:
   - 'AI Engineering: Cloud & Kubernetes'
   - AI Inference Serving Engines and Optimization
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[LLM]'
   v1_locations:
@@ -776544,6 +776620,7 @@ https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0:
   - Distributed LLM Tracing and Observability Stack
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
   v2_locations:
@@ -777346,6 +777423,7 @@ https://github.com/promptfoo/promptfoo/releases/tag/0.127.0:
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[LLM]'
   v1_locations:
@@ -777422,6 +777500,7 @@ https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7:
   - 'AI Engineering: Evals & Observability'
   - Curated References and Evals Tooling
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[LLM]'
   v1_locations:
@@ -778772,6 +778851,7 @@ https://github.com/getzep/graphiti/releases/tag/v0.32.0:
   - AI RAG & OKF
   - GraphRAG and Hybrid Knowledge Graphs
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[GRAPHRAG]'
   - '[MCP]'
@@ -778812,6 +778892,7 @@ https://github.com/Graphify-Labs/graphify:
   - AI RAG & OKF
   - GraphRAG and Hybrid Knowledge Graphs
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[GRAPHRAG]'
   - '[MCP]'
@@ -780239,6 +780320,7 @@ https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4:
   - AI RAG & OKF
   - Vector Databases Hybrid Search and RAG Evaluation
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   - '[RAG]'
   v1_locations:
@@ -782980,6 +783062,7 @@ https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0:
   - AWS
   - Metrics
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EMERGING]'
   v1_locations:
   - docs/aws.md
@@ -784728,6 +784811,7 @@ https://github.com/Agents365-ai/drawio-skill:
   - AI Diagramming Tools
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[MCP]'
   v1_locations:
   - docs/cloud-arch-diagrams.md
@@ -784801,6 +784885,7 @@ https://github.com/crossplane/crossplane/releases/tag/v2.4.4:
   - Releases
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/crossplane.md
   v2_locations:
@@ -788370,6 +788455,7 @@ https://github.com/siderolabs/talos/releases/tag/pkg%2Fmachinery%2Fv1.15.0-beta.
   - Java Operator SDK
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/kubernetes-client-libraries.md
   v2_locations:
@@ -788799,6 +788885,7 @@ https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5:
   - Kubernetes Networking
   - Cilium
   tags:
+  - '[DE FACTO STANDARD]'
   - '[EBPF]'
   - '[EMERGING]'
   v1_locations:
@@ -789692,6 +789779,7 @@ https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2:
   tags:
   - '[DRP-RESILIENCE]'
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/kubernetes-operators-controllers.md
   v2_locations:
@@ -789839,6 +789927,7 @@ https://github.com/NVIDIA/gpu-operator/releases/tag/v26.7.3:
   - NVIDIA GPU Operator
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[GPU]'
   v1_locations:
   - docs/kubernetes-operators-controllers.md
@@ -790665,6 +790754,7 @@ https://github.com/kyverno/kyverno/releases/tag/v1.20.0:
   - Admission Control
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/kubernetes-security.md
   v2_locations:
@@ -794245,6 +794335,7 @@ https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4:
   - Gruntwork Terragrunt
   tags:
   - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   v1_locations:
   - docs/terraform.md
   v2_locations:

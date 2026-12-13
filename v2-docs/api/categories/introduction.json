@@ -85,6 +85,92 @@
       "summary": "A real-world architectural dissection of how monday.com implemented a highly resilient, multi-regional cloud strategy to improve latency and adhere to strict regional data regulations. Explains state replication strategies, request routing optimizations, and database scaling bottlenecks encountered during global scaling."
     },
     {
+      "title": "betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture",
+      "url": "https://awstip.com/how-to-transform-a-monolith-application-into-a-microservices-architecture-1e00363a03ba?gi=a1cd21714ef8",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "This guide outlines systematic methodologies for decomposing legacy monolithic applications into decoupled microservices architectures, utilizing the Strangler Fig pattern. It covers boundary identification using domain-driven design, incremental database splitting, and routing traffic transition. The architectural challenge involves managing data consistency and dual-write phases during migration. It is an indispensable roadmap for enterprise application modernization."
+    },
+    {
+      "title": "blog.devgenius.io: Distributed Monolith",
+      "url": "https://blog.devgenius.io/distributed-monolith-1d2d9f86a68f?gi=193994382a71",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "This architectural study examines the 'distributed monolith' anti-pattern, where applications are split into multiple microservices while retaining tightly coupled synchronous dependencies and shared databases. It analyzes failure propagation, network latency, and deployment bottlenecks inherent in this design. The trade-off highlights the necessity of domain-driven design and asynchronous communication over mere physical service separation. It is essential reading for teams migrating from legacy systems to cloud-native architectures."
+    },
+    {
+      "title": "eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022",
+      "url": "https://www.eficode.com/insights/blog/the-future-of-kubernetes-and-why-developers-should-look-beyond-kubernetes-in-2022",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[SERVERLESS]"
+      ],
+      "summary": "This forward-looking piece explores the evolution of cloud-native infrastructure beyond raw Kubernetes orchestration, examining serverless containers, managed platforms, and developer experience layers. It discusses the operational burden placed on developers when managing complex cluster primitives directly. The architectural trend emphasizes abstracting infrastructure details through platforms like Knative, Vercel, and internal developer platforms (IDPs). It helps architects plan long-term platform engineering roadmaps."
+    },
+    {
+      "title": "eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟",
+      "url": "https://kurrentdb.kurrent.io/blog/service-oriented-architecture-vs-event-driven-architecture",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural comparison analyzes Service-Oriented Architecture (SOA) and Event-Driven Architecture (EDA), contrasting synchronous request-response contracts with asynchronous event broadcasting. It evaluates decoupling mechanisms, eventual consistency trade-offs, and scalability bottlenecks. The architectural insight demonstrates how EDA enables highly responsive, loosely coupled distributed systems at scale. It guides cloud architects in selecting appropriate integration patterns for microservices."
+    },
+    {
+      "title": "itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟",
+      "url": "https://itnext.io/4-container-design-patterns-for-kubernetes-a8593028b4cd?gi=4e27e8bc544e",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This technical article details four essential container design patterns for Kubernetes—Sidecar, Ambassador, Adapter, and Init containers—as outlined by Daniele Polencic. It explains how multi-container pod architectures solve cross-cutting concerns like logging, proxying, and data transformation. The architectural benefit is clean separation of concerns within atomic pod lifecycles. It is a mandatory conceptual reference for cloud-native application developers."
+    },
+    {
+      "title": "itnext.io: You Don’t Need Microservices 🌟",
+      "url": "https://itnext.io/you-dont-need-microservices-2ad8508b9e27?gi=d130fef5ab27",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural thought piece argues against premature microservice adoption, advocating for modular monoliths as a superior starting point for many development teams. It weighs the operational overhead, network complexity, and distributed tracing requirements of microservices against the simplicity of well-structured monolithic codebases. The trade-off emphasizes deferring distributed systems complexity until scale explicitly demands it. It serves as a grounding guide for pragmatic software system design."
+    },
+    {
       "title": "nathanpeck.com: Why should I use an orchestrator like Kubernetes, Amazon ECS, or Hashicorp Nomad?",
       "url": "https://nathanpeck.com/why-should-use-container-orchestration",
       "year": "2022",
@@ -111,95 +197,18 @@
       "summary": "Evaluates six distinct multi-cloud topologies including Multi-Cloud Disaster Recovery, Cloud-to-Cloud Federation, and Split-Brain architectures. The guide explains practical ingress routing, state synchronization, and database replication patterns needed to sustain highly resilient, cross-cloud operations."
     },
     {
-      "title": "betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture",
-      "url": "https://awstip.com/how-to-transform-a-monolith-application-into-a-microservices-architecture-1e00363a03ba?gi=a1cd21714ef8",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for betterprogramming.pub: How to Transform a Monolith Application Into a Microservices Architecture in the Introduction ecosystem (awstip.com)."
-    },
-    {
-      "title": "blog.devgenius.io: Distributed Monolith",
-      "url": "https://blog.devgenius.io/distributed-monolith-1d2d9f86a68f?gi=193994382a71",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for blog.devgenius.io: Distributed Monolith in the Introduction ecosystem (blog.devgenius.io)."
-    },
-    {
-      "title": "eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022",
-      "url": "https://www.eficode.com/insights/blog/the-future-of-kubernetes-and-why-developers-should-look-beyond-kubernetes-in-2022",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for eficode.com: The future of Kubernetes – and why developers should look beyond Kubernetes in 2022 in the Introduction ecosystem (eficode.com)."
-    },
-    {
-      "title": "eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟",
-      "url": "https://kurrentdb.kurrent.io/blog/service-oriented-architecture-vs-event-driven-architecture",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for eventstore.com: Service-Oriented Architecture vs Event-Driven Architecture 🌟 covering Service-Oriented Arhitecture vs Event-Driven Architecture in Introduction (kurrentdb.kurrent.io)."
-    },
-    {
-      "title": "itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟",
-      "url": "https://itnext.io/4-container-design-patterns-for-kubernetes-a8593028b4cd?gi=4e27e8bc544e",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: 4 Design Patterns for Containers in Kubernetes | Daniele Polencic 🌟 covering Microservices Best Practices and Design Patterns in Introduction (itnext.io)."
-    },
-    {
-      "title": "itnext.io: You Don’t Need Microservices 🌟",
-      "url": "https://itnext.io/you-dont-need-microservices-2ad8508b9e27?gi=d130fef5ab27",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and architectural reference for itnext.io: You Don’t Need Microservices 🌟 in the Introduction ecosystem (itnext.io)."
-    },
-    {
       "title": "towardsdev.com: Solution architecture 101 — Are you ready for the Solution Architect Path 🌟",
       "url": "https://towardsdev.com/solution-architecture-101-are-you-ready-for-the-solution-architect-path-5a2d01aebbb?gi=bbb0044efdcb",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for towardsdev.com: Solution architecture 101 — Are you ready for the Solution Architect Path 🌟 covering Solution Architect. IT Architecture Frameworks in Introduction (towardsdev.com)."
+      "summary": "This foundational guide prepares technical professionals for the Solution Architect career path, covering essential IT architecture frameworks, trade-off analysis, and stakeholder communication. It emphasizes non-functional requirements such as scalability, security, maintainability, and cost optimization. The architectural value lies in bridging business objectives with reliable technical implementations. It acts as a core reference for engineers transitioning into formal enterprise architecture roles."
     },
     {
       "title": "thoughtworks.com: Kubernetes",

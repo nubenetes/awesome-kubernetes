@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Kubernetes Based Development. Kubernetes Distributions for local environments. Kubernetes Development Tools and Dashboards"
 dimension: "The Container Stack"
 resource_count: 81
-fresh_2025_2026_count: 28
+fresh_2025_2026_count: 23
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-based-devel.md"
@@ -35,6 +35,13 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 #### Shell Automation
 
   - **(2020)** [Metal Kubes](https://github.com/shank-git/metal-kubes) <span class='md-tag md-tag--info'>⭐ 34</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-e9bb6c22" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 5 L 10 7 L 20 2 L 30 2 L 40 5 L 50 6" fill="none" stroke="url(#spark-grad-e9bb6c22)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="6" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--warning'>[SHELL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An early bare-metal helper script collection. Live Grounding verifies that the repository is archived and inactive, as the ecosystem has shifted entirely to production automation like Cluster API or Talos OS.
+## Containerization
+
+### Docker
+
+#### Container Development Cookbook
+
+  - **(2022)** [==itnext.io: Software development in containers — a cookbook 🌟🌟🌟==](https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams.
 ## Development Workflow
 
 ### CICD
@@ -47,18 +54,33 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 #### Evaluation
 
   - **(2023)** [blog.palark.com: Okteto Cloud as another way for local development in Kubernetes](https://palark.com/blog/okteto-cloud-for-local-development-in-kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep-dive technical analysis evaluating Okteto Cloud as an alternative to traditional, resource-heavy local container setups like Minikube. Explores synchronization lag, network tunneling, and team collaboration setups.
-## Docker
+## Kubernetes
 
-### Introduction And Tutorials
+### Dashboards
 
-  - [==itnext.io: Software development in containers — a cookbook 🌟🌟🌟==](https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for itnext.io: Software development in containers — a cookbook 🌟🌟🌟 covering Introduction and Tutorials in Docker (itnext.io).
+#### Openshift Console On Vanilla Kubernetes
+
+  - **(2022)** [engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟](https://engineering.cloudflight.io/en/running-the-openshift-console-in-plain-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This engineering article demonstrates how to run the OpenShift web console on top of a plain, upstream Kubernetes cluster. It examines the operator deployment and authentication setup required to leverage OpenShift's advanced UI tooling in non-OpenShift environments. The architectural trade-off involves managing additional administrative controllers for UI visualization. It offers teams familiar with OpenShift dashboards a path to reuse them on vanilla Kubernetes.
+### Developer Tooling
+
+#### Build Systems part 4
+
+  - **(2021)** [rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4)](https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-4) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Part 4 of the Rookout developer tooling series examines container image building mechanisms tailored for Kubernetes, including Kaniko, Buildpacks, Jib, and Docker daemonless builders. It highlights security benefits of running rootless builds inside cluster pipelines without privileged Docker sockets. The architectural significance lies in secure supply chain construction. It represents a key milestone in modern container image compilation.
+#### Development Machines part 5
+
+  - **(2021)** [rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5)](https://web.archive.org/web/20251114094132/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-development-machines-part-5) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Part 5 of the Rookout developer tooling series explores remote development machine setups and cloud-based IDE environments for Kubernetes workflows. It reviews tools designed to bridge local codebases with remote clusters seamlessly. The trade-off balances cloud workstation subscription costs against robust compute isolation. It highlights early trends in remote cloud development environments.
+#### IDE and Lens part 3
+
+  - **(2021)** [rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3)](https://web.archive.org/web/20251014014009/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-3) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Part 3 of the Rookout developer tooling series surveys Kubernetes management interfaces including Lens, VSCode extensions, IntelliJ plugins, and Gitpod environments. It evaluates how graphical control planes and IDE integrations enhance cluster observability and debugging. The architectural trade-off weighs convenience and visual clarity against raw CLI proficiency. While slightly dated, it outlines core developer experience tooling evolution.
+### Local Development (1)
+
+#### Minikube and Docker
+
+  - **(2022)** [itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles](https://itnext.io/how-to-experiment-locally-on-kubernetes-with-minikube-and-your-local-dockerfiles-48833fcd90c9?gi=13651e082a04) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This guide details local Kubernetes experimentation using Minikube and direct local Docker daemon integration, bypassing remote container registry pushes. It explains how to point the local shell to Minikube's Docker environment for rapid iteration. The architectural advantage is significantly reduced feedback loops during manifest development. It serves as an accessible entry point for local cloud-native testing.
 ## Kubernetes Based Devel
 
 ### Kubernetes Based Development. Kubernetes Development Tools
 
-  - **(2026)** [rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5)](https://web.archive.org/web/20251114094132/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-development-machines-part-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — rookout.com: Developer Tools for Kubernetes in 2021: Development Machines (Part 5): Curated technical resource in Kubernetes Based Devel.
-  - **(2026)** [rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4)](https://web.archive.org/web/20251114081646/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-4) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — rookout.com: Developer Tools for Kubernetes in 2021: Docker, Kaniko, Buildpack & Jib (Part 4): Curated technical resource in Kubernetes Based Devel.
-  - **(2026)** [rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3)](https://web.archive.org/web/20251014014009/https://www.rookout.com/blog/developer-tooling-for-kubernetes-in-2021-part-3) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — rookout.com: Developer Tools for Kubernetes in 2021: Lens, VSCode, IntelliJ, & Gitpod (Part 3): Curated technical resource in Kubernetes Based Devel.
   - [itnext.io: Kubernetes in a box](https://itnext.io/kubernetes-in-a-box-7a146ba9f681?gi=9e9347efd086) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes in a box covering Kubernetes Based Development. Kubernetes Development Tools in Kubernetes Based Devel (itnext.io).
   - [cncf.io: Tools to develop apps on Kubernetes 🌟](https://www.cncf.io/blog/2021/05/10/tools-to-develop-apps-on-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Tools to develop apps on Kubernetes 🌟 covering Kubernetes Based Development. Kubernetes Development Tools in Kubernetes Based Devel (cncf.io).
 
@@ -69,7 +91,6 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 
 ### Kubernetes Clients And Dashboards
 
-  - **(2026)** [engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟](https://engineering.cloudflight.io/en/running-the-openshift-console-in-plain-kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — engineering.cloudflight.io: Running the OpenShift console in plain Kubernetes 🌟: Curated technical resource in Kubernetes Based Devel.
   - **(2026)** [Lumovi](https://github.com/Lumovi/Lumovi) <span class='md-tag md-tag--info'>⭐ 39</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-0525caac" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 13 L 10 10 L 20 13 L 30 4 L 40 12 L 50 9" fill="none" stroke="url(#spark-grad-0525caac)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="9" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ AGPL-3.0</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Free and open-source (AGPL-3.0) Kubernetes dashboard engineered for both local desktop workflows and multi-user in-cluster team operations.
 - **Security & Auditability**: Surfaces failing workloads first, enforces each user's native Kubernetes RBAC, previews exact `kubectl` commands before execution, and records mutations in a hash-chained audit log.
 - **Agentic Integration**: Ships a built-in Model Context Protocol (MCP) server letting AI agents inspect cluster state and propose guarded changes requiring explicit approval by default.
@@ -82,7 +103,6 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
 ### Non-production Kubernetes Local Installers. Kubernetes Distributions For Local Environments. Desktop Kubernetes
 
   - **(2026)** [faun.pub: Accessing a remote minikube from a local computer](https://faun.pub/accessing-a-remote-minikube-from-a-local-computer-fd6180dd66dd?gi=c61c20c9e49f) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Minikube is a lightweight Kubernetes implementation that creates a VM on your local machine. how to connect to a remote computer with minikube installed.
-  - **(2026)** [itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles](https://itnext.io/how-to-experiment-locally-on-kubernetes-with-minikube-and-your-local-dockerfiles-48833fcd90c9?gi=13651e082a04) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — itnext.io: How to experiment locally on Kubernetes with minikube and your local Dockerfiles: Curated technical resource in Kubernetes Based Devel.
   - [nodejs-k8s](https://github.com/Megapixel99/nodejs-k8s) <span class='md-tag md-tag--info'>⭐ 124</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-79e9052c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 3 L 20 6 L 30 10 L 40 9 L 50 10" fill="none" stroke="url(#spark-grad-79e9052c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="10" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for nodejs-k8s covering Non-production Kubernetes Local Installers. Kubernetes distributions for local environments. Desktop K8s in Kubernetes Based Devel (github.com).
   - [faun.pub: Finally, (successfully…) setup docker registry inside kind Kubernetes cluster](https://faun.pub/finally-successfully-setup-docker-registry-inside-kind-kubernetes-cluster-5b0381dbb2ec?gi=67d6e06c8bfc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [==blog.kubesimplify.com: Yours Kindly Drone==](https://blog.kubesimplify.com/yours-kindly-drone) **Kubernetes Native Continuous Integration (CI) on your laptops. A hands-on tutorial on how to use KinD and Drone to set up CI with Kubernetes on your local machine. At the end of these steps, you will have a completely functional Kubernetes & CI to build and deploy cloud-native apps on K8s** [medyagh/setup-minikube](https://github.com/medyagh/setup-minikube) setup-minikube is a Github action that creates a temporary minikube cluster for testing [dev.to: How to run Minikube on Apple M1 chip without Docker Desktop using Colima](https://dev.to/everythingdevops/how-to-run-minikube-on-apple-m1-chip-without-docker-desktop-h76)
   - [itnext.io: Kubernetes local playground alternatives](https://itnext.io/kubernetes-local-playground-alternatives-e1a590632b9f?gi=0955fbd1ac42) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Kubernetes local playground alternatives covering Non-production Kubernetes Local Installers. Kubernetes distributions for local environments. Desktop K8s in Kubernetes Based Devel (itnext.io).
@@ -211,7 +231,7 @@ description: "Top Kubernetes Local Dev resources for 2026, AI-ranked: Lens Kuber
   - **(2021)** [murchie85.github.io: Installling minikube](https://murchie85.github.io/Kubernetes.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical collection of guides covering Minikube configuration strategies. Includes details on exposing cluster nodes to remote endpoints, running direct container updates via local Dockerfiles, and comparing local orchestration setups.
 ## Observability
 
-### Dashboards
+### Dashboards (1)
 
 #### Tooling Evaluation
 

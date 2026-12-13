@@ -5,7 +5,7 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/cheatsheets/",
   "resource_count": 190,
-  "fresh_2025_2026_count": 75,
+  "fresh_2025_2026_count": 74,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -664,19 +664,6 @@
       "summary": "A community-contributed aggregation of software-specific cheat sheets designed for Dash. Provides immediate keybinding and structural shortcuts across various developer tools, languages, and container technologies."
     },
     {
-      "title": "manifests.io/kubernetes/1.28",
-      "url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.28",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "manifests.io/kubernetes/1.28: Curated technical resource in Cheatsheets."
-    },
-    {
       "title": "intellipaat.com: Ansible Basic Cheat Sheet",
       "url": "https://intellipaat.com/blog/tutorial/devops-tutorial/ansible-basic-cheat-sheet",
       "year": "2025",
@@ -690,6 +677,19 @@
         "[GUIDE]"
       ],
       "summary": "Curator Insight: Basic reference compiling syntax patterns for Ansible inventory files and variable declarations. Live Grounding: Simplifies early-stage host configurations, dynamic inventory grouping, and baseline connection parameters (SSH/WinRM) for rapid platform configuration."
+    },
+    {
+      "title": "joshnh/Git-Commands 🌟",
+      "url": "https://github.com/joshnh/Git-Commands/blob/master/README.md",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": 5466,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight: A curated, text-based catalog of advanced Git parameters and commands hosted directly on GitHub. Live Grounding: Primarily targets automation workflows and repository maintenance, offering rapid copy-paste commands to clean dead branches or verify history integrity."
     }
   ]
 }

@@ -5,14 +5,14 @@
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/prometheus/",
   "resource_count": 139,
-  "fresh_2025_2026_count": 40,
+  "fresh_2025_2026_count": 39,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
     "[CASE STUDY]",
-    "[ENTERPRISE-STABLE]",
     "[GPU]",
     "[GUIDE]"
   ],
@@ -57,6 +57,35 @@
       "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
     },
     {
+      "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
+      "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article bridges the gap between raw application runtimes and centralized monitoring planes."
+    },
+    {
+      "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
+      "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[MICROSERVICES]"
+      ],
+      "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor definitions to automate dynamic target discovery. Production architectures benefit from its standardized approach to JVM telemetry and health aggregation."
+    },
+    {
       "title": "Telegraf Prometheus Output Plugin",
       "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
       "year": "2026",
@@ -68,32 +97,6 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
-    },
-    {
-      "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
-      "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devops.dev: How to Monitor your Application using Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev)."
-    },
-    {
-      "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
-      "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev)."
     },
     {
       "title": "github.com/cortexproject/cortex",
@@ -385,19 +388,6 @@
       "summary": "Apache ActiveMQ Artemis is the next-generation messaging broker featuring a high-performance, asynchronous non-blocking execution model. Supporting AMQP, MQTT, STOMP, and JMS, it represents the primary engine under Red Hat AMQ deployments."
     },
     {
-      "title": "Apache ActiveMQ Artemis Metrics",
-      "url": "https://artemis.apache.org/components/artemis/documentation/latest/metrics.html",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Apache ActiveMQ Artemis Metrics: Curated technical resource in Prometheus."
-    },
-    {
       "title": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
       "url": "https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust",
       "year": "2026",
@@ -409,6 +399,19 @@
         "[EMERGING]"
       ],
       "summary": "Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics."
+    },
+    {
+      "title": "Apache ActiveMQ Artemis Metrics",
+      "url": "https://artemis.apache.org/components/artemis/documentation/latest/metrics.html",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official documentation detailing the metrics exposure mechanisms for Apache ActiveMQ Artemis brokers. It outlines telemetry integration points compatible with Prometheus and JMX endpoints for queue depth and throughput tracking. Architects use this reference to enforce robust messaging SLOs in high-concurrency event-driven systems."
     },
     {
       "title": "influxdb-templates",

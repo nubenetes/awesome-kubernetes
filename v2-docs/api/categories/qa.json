@@ -5,7 +5,7 @@
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/qa/",
   "resource_count": 51,
-  "fresh_2025_2026_count": 17,
+  "fresh_2025_2026_count": 16,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
@@ -183,19 +183,6 @@
       "summary": "Diagnostic tool created by VMware Tanzu that facilitates understanding of Kubernetes cluster state by running conformance tests, security benchmarks, and custom extensions."
     },
     {
-      "title": "grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana",
-      "url": "https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-with-k6-github-actions-and-grafana",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana: Curated technical resource in Qa."
-    },
-    {
       "title": "itnext.io: How to run distributed performance tests in Kubernetes with K6",
       "url": "https://itnext.io/how-to-run-distributed-performance-tests-in-kubernetes-with-k6-and-elasticsearch-4ff8142bc774?gi=22375a83545f",
       "year": "2026",
@@ -207,6 +194,19 @@
         "[EMERGING]"
       ],
       "summary": "you'll learn how to perform load testing natively on a Kubernetes cluster using multiple pods simulating real-world traffic to test an ElasticSearch cluster deployed using the ECK Operator"
+    },
+    {
+      "title": "grafana.com: How to build performance tests into your CI pipeline with k6, GitHub Actions, and Grafana",
+      "url": "https://grafana.com/blog/how-to-build-performance-tests-into-your-ci-pipeline-with-k6-github-actions-and-grafana",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A practical guide integrating Grafana k6 performance testing scripts directly into GitHub Actions CI/CD pipelines. It enables automated load testing thresholds to prevent regressions before code reaches production environments. The approach ensures shift-left reliability engineering practices across cloud-native teams."
     },
     {
       "title": "Chainsaw - The ultimate end to end testing tool for Kubernetes operators",

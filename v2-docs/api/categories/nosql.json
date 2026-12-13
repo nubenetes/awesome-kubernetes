@@ -5,15 +5,16 @@
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/nosql/",
   "resource_count": 34,
-  "fresh_2025_2026_count": 10,
+  "fresh_2025_2026_count": 9,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[EMERGING]",
     "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[DB]",
     "[GPU]",
-    "[HYPERVISOR]",
-    "[LEGACY]"
+    "[GUIDE]"
   ],
   "resources": [
     {
@@ -246,15 +247,17 @@
     {
       "title": "Connecting to your MongoDB at MongoLab",
       "url": "https://studio3t.com/knowledge-base/desktop-ide/connect-to-mongodb-atlas",
-      "year": "2026",
+      "year": "2023",
       "stars": 3,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]"
+        "[DB]",
+        "[GUIDE]",
+        "[LEGACY]"
       ],
-      "summary": "Connecting to your MongoDB at MongoLab: Curated technical resource in Nosql."
+      "summary": "A technical tutorial detailing secure connection paradigms for MongoDB deployments hosted on Atlas or legacy MongoLab configurations. It emphasizes connection string validation, authentication credential management, and TLS/SSL certificate enforcement from desktop IDEs. This document serves as a baseline reference for secure database perimeter navigation."
     },
     {
       "title": "intellipaat.com: NoSQL vs. SQL - Difference between SQL and NoSQL",

@@ -217,6 +217,22 @@
       "summary": "Meta's core repository for scaling LLM deployments. It offers highly robust templates for PEFT (Parameter-Efficient Fine-Tuning) such as LoRA, model quantization, and optimization strategies that enable low-latency inference setups inside microservices frameworks."
     },
     {
+      "title": "catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟",
+      "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[MLOPS]"
+      ],
+      "summary": "The NVIDIA GPU Operator uses Kubernetes custom resource definitions (CRDs) to automate the management of all NVIDIA software components needed to provision GPUs. It handles driver installation, container toolkits, and device plugins seamlessly within cloud-native clusters. Production teams rely on it to eliminate manual node bootstrapping overhead while ensuring native Kubernetes compatibility for AI workloads."
+    },
+    {
       "title": "Kaggle Competitions",
       "url": "https://www.kaggle.com/competitions",
       "year": "2024",
@@ -258,21 +274,6 @@
         "[LLM]"
       ],
       "summary": "A seminal, highly-cited framework for deploying Large Language Model applications in production environments. Addresses technical hurdles such as context window management, prompting reliability, latency optimization, cost-efficiency trade-offs, and structural output sanitization. Essential reading for modern generative AI architects."
-    },
-    {
-      "title": "catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟",
-      "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/gpu-operator/-?_lr=1",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[GPU]",
-        "[MLOPS]"
-      ],
-      "summary": "Technical documentation and implementation reference for catalog.ngc.nvidia.com: NVIDIA GPU Operator - Helm chart 🌟🌟🌟 covering Machine Learning workloads in kubernetes using Nix and NVIDIA. Running NVIDIA GPUs on Kubernetes in MLOps (catalog.ngc.nvidia.com)."
     },
     {
       "title": "github.com/Netflix/metaflow 🌟",

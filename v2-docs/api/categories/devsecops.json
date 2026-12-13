@@ -142,6 +142,19 @@
       "summary": "An essential open-source tool for file-level encryption inside configuration management pipelines. SOPS supports partial file encryption for formats like YAML, JSON, and ENV, integrating natively with AWS KMS, GCP KMS, Azure Key Vault, HashiCorp Vault, age, and PGP. It is highly valued in GitOps workflows for its ability to securely commit encrypted configurations."
     },
     {
+      "title": "itnext.io: Manage Auto-generated Secrets In Your Helm Charts 🌟",
+      "url": "https://itnext.io/manage-auto-generated-secrets-in-your-helm-charts-5aee48ba6918?gi=7fbfeb99508d",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This technical article demonstrates patterns for programmatically managing and injecting auto-generated secrets within Helm chart deployments without exposing sensitive values in plain-text repositories. It explores pre-install hooks, job execution, and secret reconciliation strategies. The architectural trade-off weighs dynamic credential generation complexity against static secret management risks. It enhances security postures in GitOps-driven Kubernetes deployments."
+    },
+    {
       "title": "github.blog: Safeguard your containers with new container signing capability in GitHub Actions (cosign)",
       "url": "https://github.blog/security/supply-chain-security/safeguard-container-signing-capability-actions",
       "year": "2022",
@@ -158,28 +171,16 @@
     {
       "title": "infosecwriteups.com: How I Discovered Thousands of Open Databases on AWS",
       "url": "https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32?gi=e33fed68a2fb",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for infosecwriteups.com: How I Discovered Thousands of Open Databases on AWS covering Introduction in Devsecops (infosecwriteups.com)."
-    },
-    {
-      "title": "itnext.io: Manage Auto-generated Secrets In Your Helm Charts 🌟",
-      "url": "https://itnext.io/manage-auto-generated-secrets-in-your-helm-charts-5aee48ba6918?gi=7fbfeb99508d",
-      "year": "N/A",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Manage Auto-generated Secrets In Your Helm Charts 🌟 covering Helm Charts Security. Helm Secrets in Devsecops (itnext.io)."
+      "summary": "This security analysis highlights common misconfigurations leading to publicly exposed databases on AWS, providing tactical remediation strategies for cloud administrators. It emphasizes the importance of zero-trust network boundaries, explicit S3 bucket policies, and security posture management tools. The architectural significance lies in enforcing shift-left security principles during infrastructure provisioning. It serves as an essential case study for cloud security engineers mitigating data leakage vectors."
     },
     {
       "title": "github.com/prowler-cloud/prowler 🌟🌟",

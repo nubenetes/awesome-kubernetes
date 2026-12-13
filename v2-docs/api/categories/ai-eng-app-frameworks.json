@@ -8,10 +8,40 @@
   "fresh_2025_2026_count": 8,
   "top_tags": [
     "[EMERGING]",
+    "[DE FACTO STANDARD]",
     "[MCP]",
     "[RAG]"
   ],
   "resources": [
+    {
+      "title": "LangGraph Runtime v1.2.25",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 46274,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
+    },
+    {
+      "title": "Pydantic AI v2.79.0",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 21677,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."
+    },
     {
       "title": "Haystack by deepset",
       "url": "https://haystack.deepset.ai",
@@ -37,19 +67,6 @@
         "[EMERGING]"
       ],
       "summary": "Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines."
-    },
-    {
-      "title": "LangGraph Runtime v1.2.25",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
     },
     {
       "title": "LlamaIndex Documentation",
@@ -78,20 +95,6 @@
         "[MCP]"
       ],
       "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
-    },
-    {
-      "title": "Pydantic AI v2.79.0",
-      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[MCP]"
-      ],
-      "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."
     },
     {
       "title": "PydanticAI Official Documentation",

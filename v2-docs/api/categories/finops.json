@@ -507,48 +507,6 @@
       "summary": "Deep-dive systems architecture post introducing Pando, OpenAI's Rust-based, Git-protocol-compatible monorepo backend engineered to sustain 2,442% agent-driven commit growth and ~1 PB/day of Git read traffic."
     },
     {
-      "title": "Terraform Provider for Crusoe Cloud v1.9.1",
-      "url": "https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.1",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Patch release v1.9.1 for the Crusoe Cloud Terraform provider, delivering bug fixes for GPU VM management and API communication reliability."
-    },
-    {
-      "title": "Terraform Provider for Nscale v1.8.0",
-      "url": "https://github.com/nscaledev/terraform-provider-nscale/releases/tag/v1.8.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]"
-      ],
-      "summary": "Official Terraform provider release v1.8.0 for Nscale, enabling automated management of European GPU instances, AI networking, and S3-compatible storage endpoints."
-    },
-    {
-      "title": "Terraform Provider for Vultr v2.34.0",
-      "url": "https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes."
-    },
-    {
       "title": "When You Can't Cancel the GPU Reservations, Put Them to Work",
       "url": "https://www.finops.org/insights/put-ai-gpu-reservations-to-work",
       "year": "2026",
@@ -561,6 +519,19 @@
         "[GPU]"
       ],
       "summary": "A FinOps Foundation practitioner case study on monetizing and scheduling idle CPU and memory on reserved GPU nodes for secondary internal workloads without distorting team billing."
+    },
+    {
+      "title": "Terraform Provider for Vultr v2.34.0",
+      "url": "https://github.com/vultr/terraform-provider-vultr/releases/tag/v2.34.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 224,
+      "gh_license": "MPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Terraform provider v2.34.0 for Vultr, introducing new VPN resources, bare metal server status attributes, and VPC-only Kubernetes node pool fixes."
     },
     {
       "title": "techcommunity.microsoft.com: Azure Pricing: How to estimate Azure project costs 🌟",
@@ -615,6 +586,21 @@
       "summary": "An introductory resource explaining how to divide shared Kubernetes costs across teams. Describes using namespace resource limits and pod metadata tags to set up fair chargeback structures."
     },
     {
+      "title": "Terraform Provider for Crusoe Cloud v1.9.1",
+      "url": "https://github.com/crusoecloud/terraform-provider-crusoe/releases/tag/v1.9.1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 29,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Patch release v1.9.1 for the Crusoe Cloud Terraform provider, delivering bug fixes for GPU VM management and API communication reliability."
+    },
+    {
       "title": "learnk8s/xlskubectl",
       "url": "https://github.com/learnk8s/xlskubectl",
       "year": "2023",
@@ -626,6 +612,20 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An open-source spreadsheet integration that translates raw kubectl command outputs into clean cost estimation worksheets. Helps engineers understand how container limits, requests, and node sizing translate into monthly cloud charges."
+    },
+    {
+      "title": "Terraform Provider for Nscale v1.8.0",
+      "url": "https://github.com/nscaledev/terraform-provider-nscale/releases/tag/v1.8.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Official Terraform provider release v1.8.0 for Nscale, enabling automated management of European GPU instances, AI networking, and S3-compatible storage endpoints."
     },
     {
       "title": "A scorecard for the AI age",

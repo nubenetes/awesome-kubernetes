@@ -86,7 +86,7 @@
     {
       "title": "itnext.io: How to Restart Kubernetes Pods With Kubectl 🌟",
       "url": "https://itnext.io/how-to-restart-kubernetes-pods-with-kubectl-2a7834a6b961?gi=f0dc7a811eeb",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -94,12 +94,12 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: How to Restart Kubernetes Pods With Kubectl 🌟 covering Introduction in Kubectl Commands (itnext.io)."
+      "summary": "This technical reference explains various methods to restart Kubernetes pods using `kubectl`, covering rolling restarts via deployments, statefulset pod deletion, and imperative command patterns. It clarifies the distinction between graceful termination and immediate pod eviction. The architectural significance lies in operational troubleshooting and forcing configuration re-loads without downtime. It is an essential day-2 operations cheat sheet for Kubernetes administrators."
     },
     {
       "title": "itnext.io: Using ‘kubectl explain’ for Custom Resources",
       "url": "https://itnext.io/understanding-kubectl-explain-9d703396cc8?gi=45cba007f649",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
@@ -107,7 +107,7 @@
       "tags": [
         "[DE FACTO STANDARD]"
       ],
-      "summary": "Technical documentation and implementation reference for itnext.io: Using ‘kubectl explain’ for Custom Resources covering Kubectl explain in Kubectl Commands (itnext.io)."
+      "summary": "This article details how to leverage `kubectl explain` to inspect custom resource definitions (CRDs) and native Kubernetes API schemas directly from the command line. It explains recursive schema traversal and field documentation discovery without external web lookups. The architectural benefit is accelerated operator development and manifest debugging. It is a vital utility skill for Kubernetes platform engineers."
     },
     {
       "title": "ahmetb/kubectl-aliases",

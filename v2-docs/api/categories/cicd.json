@@ -59,15 +59,16 @@
     {
       "title": "levelup.gitconnected.com: Basics of CI/CD",
       "url": "https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6",
-      "year": "N/A",
+      "year": "2022",
       "stars": 5,
       "gh_stars": null,
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
       ],
-      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Basics of CI/CD covering CICD Continuous Integration and Continuous Delivery in CI/CD (levelup.gitconnected.com)."
+      "summary": "This foundational guide outlines the core principles of Continuous Integration and Continuous Delivery (CI/CD), focusing on automated testing, build verification, and deployment pipelines. It highlights how fast feedback loops minimize integration debt and accelerate software delivery cadences. Architectural trade-offs center around pipeline execution speed versus comprehensive test coverage rigor. It remains a cornerstone practice supporting rapid microservices iteration and deployment automation."
     },
     {
       "title": "Azure DevOps MCP Server",
