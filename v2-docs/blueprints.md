@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 70 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 71 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "70 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **70 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "71 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **71 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -29,7 +29,7 @@ description: "Interactive visual catalog of all 70 original Nubenetes Cloud Nati
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (11)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
 <option value="5">5. Observability and AIOps (7)</option>
-<option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (10)</option>
+<option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
 </select>
 </div>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 70 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">70</strong> of <strong>70</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">71</strong> of <strong>71</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -938,6 +938,20 @@ description: "Interactive visual catalog of all 70 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/api/#architectural-blueprint-rest-vs-restful-fielding-constraints-richardson-maturity-model-and-hateoas">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|Security &amp; Governance" data-search="API and Serverless Security Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions Mutual TLS (mTLS) · Azure Functions · X-ARR-ClientCert · .NET X509Certificate2 · Self-Signed &amp; Key Vault Rotation Standard HTTPS authenticates the server only, whereas Mutual TLS (mTLS, RFC 8446) verifies both client and server identities during the TLS handshake. With Azure Functions, you can enforce client certificates (clientCertMode: Required) (supporting... APIs, Messaging, Streaming and Enterprise Integration Azure Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_mtls_authentication_azure_functions.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: API and Serverless Security Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions"><img class="nb-bp-card__img" src="/images/nubenetes_mtls_authentication_azure_functions.svg" alt="API and Serverless Security Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Mutual TLS (mTLS) · Azure Functions · X-ARR-ClientCert · .NET X509Certificate2 · Self-Signed &amp; Key Vault Rotation</span>
+</div>
+<h3 class="nb-bp-card__title">API and Serverless Security Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions</h3>
+<p class="nb-bp-card__summary">Standard HTTPS authenticates the server only, whereas Mutual TLS (mTLS, RFC 8446) verifies both client and server identities during the TLS handshake. With Azure Functions, you can enforce client certificates (clientCertMode: Required) (supporting...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/serverless/#architectural-blueprint-mutual-tls-mtls-authentication-with-azure-functions-and-cloud-apis">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_mtls_authentication_azure_functions.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

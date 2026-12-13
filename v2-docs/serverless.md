@@ -61,6 +61,62 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 
 </center>
 
+## Architectural Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions and Cloud APIs
+
+!!! info "Standard HTTPS Authenticates the Server Only — Mutual TLS (`mTLS`) Verifies Both Client and Server in the Handshake"
+    Standard HTTPS proves the server's identity to the caller, whereas **[Mutual TLS (`mTLS`, RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446)** exchanges and verifies **both** the server certificate and the client X.509 certificate during the TLS handshake before application payloads execute. On **[Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)**, enabling **[TLS mutual authentication (`clientCertEnabled: true`, `clientCertMode: Required`)](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** lets Function Apps require client certificates—including properly validated self-signed or private-CA certificates—to secure trusted application-to-application API calls.
+
+| mTLS Stage | Azure Functions Implementation | Key Operational &amp; Security Controls |
+| :--- | :--- | :--- |
+| **1. Client Certificate Issuance** | Enterprise Private CA or trusted self-signed client certificates | Store private keys safely in **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates)** or HSMs; never commit `.pfx`/private keys into Git |
+| **2. Function App Front-End Enforcement** | `clientCertEnabled: true` + `clientCertMode: Required` | Front end rejects callers missing a client cert and forwards Base64 cert via **`X-ARR-ClientCert`**; exempt `/healthz` probes with `clientCertExclusionPaths` if unauthenticated |
+| **3. `.NET` Certificate Validation** | Parse `X-ARR-ClientCert` into `X509Certificate2` inside HTTP trigger/middleware | Explicitly verify **NotBefore / NotAfter expiry**, **chain trust / root CA** (or pinned self-signed thumbprints), and **Subject / SAN** matching authorized callers |
+| **4. Rotation &amp; Trust Governance** | Overlapping dual-thumbprint / root rotation windows | Automate renewal before expiration, monitor 30d/14d expiry alerts, and support instant revocation lists in app config or **[Azure APIM](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)** |
+
+```csharp
+// Example Azure Functions (.NET Isolated) X-ARR-ClientCert Validation (Placeholders Only)
+using System.Security.Cryptography.X509Certificates;
+
+public static bool IsAuthorizedClientCert(string? base64Header, IReadOnlySet<string> allowedThumbprints)
+{
+    if (string.IsNullOrWhiteSpace(base64Header)) return false;
+
+    var certBytes = Convert.FromBase64String(base64Header);
+    using var cert = new X509Certificate2(certBytes);
+    var now = DateTimeOffset.UtcNow;
+
+    // Step 1: Reject expired or not-yet-valid certificates
+    if (now < cert.NotBefore || now > cert.NotAfter) return false;
+
+    // Step 2: Verify exact allowlisted thumbprint (or X509Chain against private trusted Root CA)
+    return allowedThumbprints.Contains(cert.Thumbprint);
+}
+```
+
+### Multi-Cloud Serverless and API mTLS Parity
+
+| Cloud Platform | Ingress / API Layer Certificate Enforcement | Certificate Trust &amp; Validation Pattern |
+| :--- | :--- | :--- |
+| **Microsoft Azure** | **[Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** (`clientCertMode: Required`) or **Azure API Management** | Validate `X-ARR-ClientCert` in `.NET` middleware (`X509Certificate2`), or offload policy to APIM `validate-client-certificate` |
+| **Amazon Web Services** | **[AWS API Gateway Mutual TLS](https://docs.aws.amazon.com/apigateway/latest/developerguide/rest-api-mutual-tls.html)** → AWS Lambda | Custom domain verifies client cert against an **S3 PEM truststore**; pair with a Lambda Authorizer for revocation/SAN checks |
+| **Kubernetes / CNCF** | **Kubernetes Gateway API** + **[cert-manager](https://cert-manager.io/docs/)** + **Istio `STRICT`** | Edge gateway validates caller client certs, while East-West pods use SPIFFE `X.509-SVID` mTLS automatically |
+
+*What to Notice:* **Setting `clientCertMode: Required` on Azure Functions only verifies that *a* client certificate was presented**—if your `.NET` function code (or an upstream API Management / App Gateway gateway) skips checking issuer trust, thumbprint/SAN allowlists, and `NotBefore`/`NotAfter` timestamps, unauthorized certificates can still pass through. Pair self-signed certificates with explicit thumbprint pinning and overlapping rotation windows.
+
+### Mutual TLS Official Documentation
+
+- **[Configure TLS Mutual Authentication (`App Service` &amp; `Azure Functions`)](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** — Enabling `clientCertEnabled`, `clientCertMode`, `clientCertExclusionPaths`, and reading `X-ARR-ClientCert`.
+- **[Azure Functions Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)** &amp; **[Azure Functions Security Concepts](https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts)** — Trigger isolation, ingress bindings, and identity/certificate defense-in-depth.
+- **[Azure Key Vault Certificates](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates)** · **[AWS API Gateway Mutual TLS](https://docs.aws.amazon.com/apigateway/latest/developerguide/rest-api-mutual-tls.html)** · **[TLS 1.3 RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)** — Lifecycle management and multi-cloud mTLS standards.
+
+<center markdown="1">
+
+[![mTLS (Mutual TLS) Authentication With Azure Functions by Nubenetes](/images/nubenetes_mtls_authentication_azure_functions.svg)](/images/nubenetes_mtls_authentication_azure_functions.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Zero-Trust Workload Identity &amp; PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [REST APIs vs. Event-Driven Architecture](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
+
 
 ## AI
 

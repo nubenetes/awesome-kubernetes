@@ -58,6 +58,14 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 
 </center>
 
+<center markdown="1">
+
+[![mTLS (Mutual TLS) Authentication With Azure Functions by Nubenetes](/images/nubenetes_mtls_authentication_azure_functions.svg)](/images/nubenetes_mtls_authentication_azure_functions.svg)
+
+</center>
+
+> **Architectural Blueprint — Mutual TLS (`mTLS`) With Azure Functions ([V2 Serverless Hub](/serverless/#architectural-blueprint-mutual-tls-mtls-authentication-with-azure-functions-and-cloud-apis))**: Unlike 1-way HTTPS, **[Mutual TLS (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446)** verifies both client and server X.509 certificates during the TLS handshake. Configure **`clientCertEnabled: true` / `clientCertMode: Required`** on **[Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth)** (supporting CA-issued or explicitly trusted self-signed certs), validate **`X-ARR-ClientCert`** (`X509Certificate2` trust chain, thumbprint/SAN, and `NotBefore`/`NotAfter`) inside `.NET` code or APIM, and manage rotation/expiry cleanly through **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates)**.
+
 - [martinfowler.com: Serverless Architectures](https://martinfowler.com/articles/serverless.html)
 - [developers.redhat.com: Serverless Architecture](https://developers.redhat.com/topics/serverless-architecture)
 - [itnext.io: Scaling My App: Serverless vs Kubernetes 🌟](https://itnext.io/scaling-my-app-serverless-vs-kubernetes-cdb8adf446e1?gi=2b72868d50d4)

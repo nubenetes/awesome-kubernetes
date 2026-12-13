@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">mTLS (Mutual TLS) Authentication With Azure Functions</title>
+  <desc id="desc">Comparing standard 1-way HTTPS vs 2-way Mutual TLS (mTLS) during the TLS handshake, showing Azure Functions Require Client Certificates enforcement, .NET X-ARR-ClientCert certificate validation, self-signed trust and rotation hygiene, and multi-cloud serverless mTLS equivalents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 19px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15.5px; font-weight: 800; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12.5px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 700; fill: #7DD3FC; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="36" y="22" width="1528" height="102" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="36" width="445" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="53" class="t-badge">BLUEPRINT #71 · TRACK 6 · MUTUAL TLS &amp; SERVERLESS APIS</text>
+  <text x="58" y="87" class="t-h1">mTLS (Mutual TLS) Authentication With Azure Functions</text>
+  <text x="58" y="111" class="t-sub">Both Client and Server Exchange &amp; Verify X.509 Certificates During the TLS Handshake — Securing Trusted App-to-API Calls</text>
+
+  <!-- Section 1: 1-Way HTTPS vs 2-Way Mutual TLS -->
+  <!-- Left Card: Standard HTTPS -->
+  <rect x="36" y="144" width="600" height="270" rx="16" fill="#0F172A" stroke="#64748B" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="56" y="162" width="230" height="24" rx="12" fill="#64748B"/>
+  <text x="171" y="178" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">STANDARD HTTPS (1-WAY TLS)</text>
+  <text x="56" y="212" class="t-card-h">Server Identity Verified Only</text>
+  <text x="56" y="236" class="t-muted">Server proves identity; client uses separate tokens/keys</text>
+
+  <rect x="56" y="256" width="170" height="84" rx="12" fill="#111C33" stroke="#64748B" stroke-width="1.3"/>
+  <text x="141" y="294" text-anchor="middle" class="t-sec-h">Client</text>
+  <text x="141" y="318" text-anchor="middle" class="t-muted">Verifies server cert</text>
+
+  <line x1="226" y1="298" x2="394" y2="298" stroke="#94A3B8" stroke-width="2" marker-start="url(#arrCyan)"/>
+  <rect x="256" y="268" width="110" height="24" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+  <text x="311" y="284" text-anchor="middle" class="t-mono">Server Cert</text>
+
+  <rect x="398" y="256" width="218" height="84" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="507" y="294" text-anchor="middle" class="t-sec-h">API / Server</text>
+  <text x="507" y="318" text-anchor="middle" class="t-muted">Presents public TLS cert</text>
+
+  <text x="56" y="374" class="t-body">Client identity is NOT authenticated inside TLS handshake.</text>
+  <text x="56" y="396" class="t-muted">Relies on API keys, SAS tokens, or OAuth bearer tokens downstream.</text>
+
+  <!-- Right Card: Mutual TLS (mTLS) -->
+  <rect x="656" y="144" width="908" height="270" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="676" y="162" width="268" height="24" rx="12" fill="#34D399"/>
+  <text x="810" y="178" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">MUTUAL TLS (2-WAY mTLS HANDSHAKE)</text>
+  <text x="676" y="212" class="t-card-h">Cryptographic Mutual Identity Verification (Client &lt;-&gt; Azure Functions)</text>
+  <text x="676" y="236" class="t-muted">Both sides exchange certificates and verify each other before any HTTP payload runs</text>
+
+  <rect x="676" y="256" width="210" height="88" rx="12" fill="#0D2622" stroke="#34D399" stroke-width="1.6"/>
+  <text x="781" y="290" text-anchor="middle" class="t-sec-h" fill="#A7F3D0">Trusted Client App</text>
+  <text x="781" y="314" text-anchor="middle" class="t-body">Presents Client Cert</text>
+  <text x="781" y="334" text-anchor="middle" class="t-muted">CA or Trusted Self-Signed</text>
+
+  <line x1="888" y1="286" x2="1032" y2="286" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrEmerald)" marker-start="url(#arrCyan)"/>
+  <line x1="1194" y1="286" x2="1338" y2="286" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrEmerald)" marker-start="url(#arrCyan)"/>
+
+  <rect x="1034" y="252" width="158" height="92" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="1113" y="280" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:14px;font-weight:800;fill:#7DD3FC;">mTLS (HTTPS)</text>
+  <text x="1113" y="304" text-anchor="middle" class="t-mono">Client Cert &lt;-&gt;</text>
+  <text x="1113" y="324" text-anchor="middle" class="t-mono">Server Cert</text>
+
+  <rect x="1340" y="256" width="204" height="88" rx="12" fill="#1A1710" stroke="#FBBF24" stroke-width="1.6"/>
+  <text x="1442" y="290" text-anchor="middle" class="t-sec-h" fill="#FDE68A">Azure Functions</text>
+  <text x="1442" y="314" text-anchor="middle" class="t-body">Requires &amp; Validates</text>
+  <text x="1442" y="334" text-anchor="middle" class="t-muted">Client Cert in Handshake</text>
+
+  <text x="676" y="376" class="t-body">Mutual authentication stops unauthorized callers before HTTP routes execute.</text>
+  <text x="676" y="398" class="t-muted">Ideal for B2B partner webhooks, service-to-service APIs, and IoT / device telemetry ingestion.</text>
+
+  <!-- Section 2: 4-Stage Azure Functions mTLS Enforcement Flow -->
+  <rect x="36" y="432" width="1528" height="390" rx="16" fill="#0B1324" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="58" y="464" class="t-card-h">Azure Functions mTLS Request Enforcement &amp; Certificate Validation Lifecycle (4 Stages)</text>
+
+  <rect x="58" y="484" width="346" height="316" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="76" y="512" class="t-sec-h" fill="#7DD3FC">1. Client Certificate Provisioning</text>
+  <text x="76" y="534" class="t-muted">CA-Issued or Self-Signed X.509</text>
+  <rect x="76" y="550" width="310" height="60" rx="8" fill="#162544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="90" y="574" class="t-mono">PKI / Key Vault / Private CA</text>
+  <text x="90" y="596" class="t-body">Client holds private key + leaf</text>
+  <text x="76" y="636" class="t-body">Supports Enterprise Private PKI</text>
+  <text x="76" y="658" class="t-body">OR explicitly trusted self-signed</text>
+  <text x="76" y="680" class="t-body">certificates configured in app.</text>
+  <text x="76" y="724" class="t-muted">Store private keys in Azure Key</text>
+  <text x="76" y="746" class="t-muted">Vault or hardware/HSM stores —</text>
+  <text x="76" y="768" class="t-muted">never commit .pfx files into Git.</text>
+
+  <line x1="404" y1="642" x2="434" y2="642" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+
+  <rect x="438" y="484" width="346" height="316" rx="12" fill="#0D2622" stroke="#34D399" stroke-width="1.4"/>
+  <text x="456" y="512" class="t-sec-h" fill="#A7F3D0">2. Azure Functions Front End</text>
+  <text x="456" y="534" class="t-muted">App Service / Functions Platform</text>
+  <rect x="456" y="550" width="310" height="60" rx="8" fill="#112A25" stroke="#34D399" stroke-width="1"/>
+  <text x="470" y="574" class="t-mono">clientCertEnabled: true</text>
+  <text x="470" y="596" class="t-body">clientCertMode: Required</text>
+  <text x="456" y="636" class="t-body">Platform requests client TLS cert</text>
+  <text x="456" y="658" class="t-body">at handshake and forwards Base64</text>
+  <text x="456" y="680" class="t-body">header: X-ARR-ClientCert</text>
+  <text x="456" y="724" class="t-muted">Tip: Exclude /healthz probes via</text>
+  <text x="456" y="746" class="t-muted">clientCertExclusionPaths if your</text>
+  <text x="456" y="768" class="t-muted">health monitor lacks a client cert.</text>
+
+  <line x1="784" y1="642" x2="814" y2="642" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+
+  <rect x="818" y="484" width="346" height="316" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="836" y="512" class="t-sec-h" fill="#DDD6FE">3. .NET / Function Validation</text>
+  <text x="836" y="534" class="t-muted">Mandatory Application Verification</text>
+  <rect x="836" y="550" width="310" height="60" rx="8" fill="#211D44" stroke="#A78BFA" stroke-width="1"/>
+  <text x="850" y="574" class="t-mono">new X509Certificate2(raw)</text>
+  <text x="850" y="596" class="t-body">Verify Trust, Thumbprint, Expiry</text>
+  <text x="836" y="636" class="t-body">Check NotBefore &lt;= Now &lt;= NotAfter</text>
+  <text x="836" y="658" class="t-body">Verify Issuer / Root Chain or match</text>
+  <text x="836" y="680" class="t-body">allowlisted Thumbprints / SAN</text>
+  <text x="836" y="724" style="font-family:Inter,sans-serif;font-size:12.5px;font-weight:700;fill:#FBBF24;">Crucial: Setting Required alone</text>
+  <text x="836" y="746" class="t-muted">only ensures a cert is sent — your</text>
+  <text x="836" y="768" class="t-muted">.NET code or APIM must validate it!</text>
+
+  <line x1="1164" y1="642" x2="1194" y2="642" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrAmber)"/>
+
+  <rect x="1198" y="484" width="344" height="316" rx="12" fill="#21180E" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="1216" y="512" class="t-sec-h" fill="#FDE68A">4. Rotation, Expiry &amp; Trust</text>
+  <text x="1216" y="534" class="t-muted">Zero-Downtime Lifecycle Ops</text>
+  <rect x="1216" y="550" width="308" height="60" rx="8" fill="#2C2012" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1230" y="574" class="t-mono">Dual-Thumbprint Overlap</text>
+  <text x="1230" y="596" class="t-body">Auto-renew via Key Vault</text>
+  <text x="1216" y="636" class="t-body">Keep old + new cert thumbprints</text>
+  <text x="1216" y="658" class="t-body">trusted during rotation windows</text>
+  <text x="1216" y="680" class="t-body">before retiring expiring keys.</text>
+  <text x="1216" y="724" class="t-muted">Alert 30d/14d before NotAfter</text>
+  <text x="1216" y="746" class="t-muted">via Azure Monitor and keep CRL /</text>
+  <text x="1216" y="768" class="t-muted">allowlist revocation immediate.</text>
+
+  <!-- Section 3: Multi-Cloud Parity & Security Rule -->
+  <rect x="36" y="840" width="1528" height="210" rx="16" fill="#0F172A" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="58" y="870" class="t-card-h">Multi-Cloud Serverless &amp; API mTLS Parity (Azure Functions vs. AWS API Gateway vs. Kubernetes)</text>
+
+  <rect x="58" y="888" width="474" height="106" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="76" y="914" class="t-sec-h" fill="#7DD3FC">Azure Functions / API Management / App GW</text>
+  <text x="76" y="938" class="t-body">Enable clientCertMode: Required + validate X-ARR-ClientCert</text>
+  <text x="76" y="960" class="t-body">in .NET code (or offload to APIM validate-client-certificate)</text>
+
+  <rect x="563" y="888" width="474" height="106" rx="12" fill="#1E180A" stroke="#FBBF24" stroke-width="1.3"/>
+  <text x="581" y="914" class="t-sec-h" fill="#FDE68A">AWS API Gateway mTLS -&gt; AWS Lambda</text>
+  <text x="581" y="938" class="t-body">Custom domain Mutual TLS verified against S3 PEM truststore</text>
+  <text x="581" y="960" class="t-body">with Lambda Authorizer revocation / SAN validation checks</text>
+
+  <rect x="1068" y="888" width="474" height="106" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1086" y="914" class="t-sec-h" fill="#A7F3D0">Kubernetes (Gateway API + cert-manager + Istio)</text>
+  <text x="1086" y="938" class="t-body">Edge ClientCertificate validation + Istio PeerAuthentication:</text>
+  <text x="1086" y="960" class="t-body">STRICT (SPIFFE X.509-SVID) for east-west microservices</text>
+
+  <text x="800" y="1028" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:14px;font-weight:800;fill:#FBBF24;">Key Rule: Requiring a client certificate on the Azure Function App is Step 1 — validating chain, thumbprint &amp; expiry is what secures the API.</text>
+
+  <!-- Footer -->
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Track 6 (nubenetes.com/serverless/)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: Microsoft Learn (App Service / Azure Functions TLS Mutual Auth · Security Concepts · Key Vault) · AWS API Gateway mTLS · RFC 8446</text>
+</svg>
