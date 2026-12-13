@@ -144,6 +144,15 @@
 ## Ebooks
 
 ## Cloud Native Storage Solutions
+
+> **2026+ Nubenetes Architectural Blueprints — Container Storage on Kubernetes (`Rook-Ceph` CNCF Graduated vs. `Longhorn` CNCF Incubating &amp; `OpenEBS`):** **[Rook-Ceph](/kubernetes-storage/#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** is the **preferred enterprise unified standard** (Block `RBD`, native `CephFS` `RWX`, and S3 `RGW`), while **[Longhorn + OpenEBS + Cloud CSI](/kubernetes-storage/#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers)** serve edge/SMB/Harvester HCI clusters, zero-network local NVMe databases, and managed cloud fleets — explore all 3 diagrams in the V2 hub.
+
+<center markdown="1">
+
+[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg)](/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg)
+
+</center>
+
   - [Ceph: A Distributed Object, Block, and File Storage Platform](https://github.com/ceph/ceph) 🌟 - This repository contains the source code for Ceph, a powerful and highly scalable distributed storage system. Ceph provides object, block, and file storage interfaces, making it suitable for a wide range of cloud-native and enterprise storage needs, including integration with Kubernetes.
 
 - [itnext.io: State of Persistent Storage in K8s — A Benchmark](https://itnext.io/state-of-persistent-storage-in-k8s-a-benchmark-77a96bb1ac29?gi=048a91313c0f)

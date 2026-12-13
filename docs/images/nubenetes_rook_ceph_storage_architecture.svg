@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="rook-title rook-desc">
+  <title id="rook-title">Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated)</title>
+  <desc id="rook-desc">Vendor-neutral Nubenetes architectural diagram illustrating Rook Operator control plane (CNCF Graduated), Ceph MON/MGR/OSD/MDS/RGW distributed data plane, Ceph-CSI and COSI integration, and unified Block RBD, File CephFS, and S3 Object storage modalities.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="rk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="rk-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <marker id="rk-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <marker id="rk-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <filter id="rk-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#rk-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#rk-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Rook-Ceph Architecture — Unified Cloud-Native Storage (CNCF Graduated)</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">CNCF Graduated (Oct 2020) · Preferred Enterprise Standard · Distributed Block (RBD), Shared File (CephFS) &amp; Object (S3)</text>
+
+  <rect x="1296" y="38" width="264" height="36" rx="18" fill="#065F46" stroke="#10B981" stroke-width="1.5" />
+  <text x="1428" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#ECFDF5">CNCF GRADUATED · PREFERRED</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="106" width="222" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="151" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">CNCF Graduated (Rook v1.21+)</text>
+
+  <rect x="274" y="106" width="218" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="383" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Block (RBD) + File (CephFS)</text>
+
+  <rect x="504" y="106" width="226" height="28" rx="14" fill="#312E81" stroke="#6366F1" stroke-width="1.2" />
+  <text x="617" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#C7D2FE">S3 Object (RGW + COSI)</text>
+
+  <rect x="742" y="106" width="234" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="859" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Erasure Coding &amp; 3x Replica</text>
+
+  <rect x="988" y="106" width="246" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="1111" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">OpenShift Data Foundation Core</text>
+
+  <!-- ZONE 1: ROOK OPERATOR CONTROL PLANE -->
+  <rect x="36" y="150" width="1528" height="196" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#rk-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">1. ROOK OPERATOR CONTROL PLANE — DECLARATIVE KUBERNETES STORAGE ORCHESTRATION</text>
+
+  <rect x="56" y="196" width="466" height="130" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.4" />
+  <text x="76" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#ECFDF5">Rook Ceph Operator (Kubernetes Controller)</text>
+  <text x="76" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#A7F3D0">CephCluster · CephBlockPool · CephFilesystem</text>
+  <text x="76" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#D1FAE5">• Automates Ceph bootstrap, raw disk discovery, CRUSH</text>
+  <text x="88" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#D1FAE5">failure-domain placement &amp; zero-downtime rolling upgrades.</text>
+
+  <line x1="528" y1="261" x2="564" y2="261" stroke="#10B981" stroke-width="2.5" marker-end="url(#rk-arrow-emerald)" />
+
+  <rect x="572" y="196" width="466" height="130" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="592" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Ceph-CSI &amp; Kubernetes Storage APIs</text>
+  <text x="592" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#BAE6FD">StorageClass · PVC · VolumeSnapshot · VolumeClone</text>
+  <text x="592" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Dynamically provisions RBD block (RWO/RWX raw) and</text>
+  <text x="604" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">CephFS shared filesystems with encryption &amp; resize.</text>
+
+  <line x1="1044" y1="261" x2="1080" y2="261" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#rk-arrow-cyan)" />
+
+  <rect x="1088" y="196" width="456" height="130" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.4" />
+  <text x="1108" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#C7D2FE">COSI &amp; Object Bucket Claim (OBC)</text>
+  <text x="1108" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#A5B4FC">CephObjectStore · BucketClaim · BucketAccess</text>
+  <text x="1108" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Declaratively provisions multi-tenant S3 buckets for</text>
+  <text x="1120" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">AI datasets, RAG pipelines, Loki/Tempo &amp; Velero backups.</text>
+
+  <line x1="800" y1="346" x2="800" y2="376" stroke="#10B981" stroke-width="2.5" marker-end="url(#rk-arrow-emerald)" />
+
+  <!-- ZONE 2: CEPH DISTRIBUTED DATA PLANE ON KUBERNETES NODES -->
+  <rect x="36" y="380" width="1528" height="332" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#rk-shadow)" />
+  <text x="56" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">2. CEPH DISTRIBUTED DATA PLANE — QUORUM CONTROL, RAW NVME/SSD OSDS &amp; GATEWAY DAEMONS</text>
+
+  <!-- MON + MGR Card -->
+  <rect x="56" y="426" width="350" height="264" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="76" y="452" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">MON &amp; MGR (Quorum + Telemetry)</text>
+  <rect x="76" y="476" width="310" height="84" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="92" y="498" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#F8FAFC">3x–5x Ceph MON Pods</text>
+  <text x="92" y="520" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Paxos cluster map, OSD health quorum &amp;</text>
+  <text x="92" y="539" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">auth keys pinned across availability zones.</text>
+  <rect x="76" y="574" width="310" height="94" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="92" y="596" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Ceph MGR + Prometheus</text>
+  <text x="92" y="618" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Exports cluster IOPS, PG recovery, &amp; RBD</text>
+  <text x="92" y="637" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">latency metrics + orchestrates mgr plugins.</text>
+
+  <!-- RADOS OSD Fleet Card (Centerpiece) -->
+  <rect x="424" y="426" width="732" height="264" rx="10" fill="#0B1528" stroke="#10B981" stroke-width="1.8" />
+  <text x="444" y="452" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">RADOS Distributed Object Store — Ceph OSD Pods on Raw NVMe / SSD Disks</text>
+
+  <!-- 3 Node OSD Columns -->
+  <rect x="444" y="476" width="220" height="194" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="554" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#ECFDF5">Node / AZ 1</text>
+  <rect x="460" y="518" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="554" y="540" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.0 (BlueStore)</text>
+  <rect x="460" y="570" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="554" y="592" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.1 (Raw NVMe)</text>
+  <text x="554" y="640" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">No host filesystem overhead</text>
+
+  <rect x="680" y="476" width="220" height="194" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="790" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#ECFDF5">Node / AZ 2</text>
+  <rect x="696" y="518" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="790" y="540" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.2 (BlueStore)</text>
+  <rect x="696" y="570" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="790" y="592" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.3 (Raw NVMe)</text>
+  <text x="790" y="640" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">CRUSH Failure-Domain Sync</text>
+
+  <rect x="916" y="476" width="220" height="194" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="1026" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#ECFDF5">Node / AZ 3</text>
+  <rect x="932" y="518" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="1026" y="540" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.4 (BlueStore)</text>
+  <rect x="932" y="570" width="188" height="44" rx="6" fill="#064E3B" />
+  <text x="1026" y="592" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">osd.5 (Raw NVMe)</text>
+  <text x="1026" y="640" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Self-healing rebalance + KMS</text>
+
+  <!-- MDS & RGW Card -->
+  <rect x="1174" y="426" width="370" height="264" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.4" />
+  <text x="1194" y="452" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#C7D2FE">MDS &amp; RGW (File + Object)</text>
+  <rect x="1194" y="476" width="330" height="84" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="1210" y="498" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Ceph MDS (Active/Standby)</text>
+  <text x="1210" y="520" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Manages POSIX directories &amp; metadata</text>
+  <text x="1210" y="539" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">for native distributed RWX CephFS.</text>
+  <rect x="1194" y="574" width="330" height="94" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="1210" y="596" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Ceph RGW (RADOS Gateway)</text>
+  <text x="1210" y="618" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">High-throughput S3 &amp; Swift HTTP APIs</text>
+  <text x="1210" y="637" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">backed directly by RADOS pools.</text>
+
+  <!-- ZONE 3: THREE UNIFIED STORAGE MODALITIES -->
+  <rect x="36" y="730" width="1528" height="320" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#rk-shadow)" />
+  <text x="56" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#FDE68A">3. THREE UNIFIED ENTERPRISE STORAGE MODALITIES IN ONE CLUSTER (ZERO SILOED APPLIANCES)</text>
+
+  <!-- Modality 1: Block RBD -->
+  <rect x="56" y="778" width="484" height="250" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="76" y="804" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#6EE7B7">1. Block Storage (RBD · RWO / RWX Raw)</text>
+  <text x="76" y="834" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Low-latency distributed block volumes for</text>
+  <text x="88" y="854" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">CloudNativePG, Kafka, Redis &amp; stateful DBs.</text>
+  <text x="76" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Raw block ReadWriteMany (RWX) enables</text>
+  <text x="88" y="906" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">zero-downtime KubeVirt VM live migration.</text>
+  <text x="76" y="938" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">• RBD mirroring supports async/sync DR</text>
+  <text x="88" y="958" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">replication across peer data centers.</text>
+  <rect x="76" y="984" width="444" height="28" rx="6" fill="#064E3B" />
+  <text x="298" y="998" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#ECFDF5">provisioner: rook-ceph.rbd.csi.ceph.com</text>
+
+  <!-- Modality 2: Shared File CephFS -->
+  <rect x="558" y="778" width="484" height="250" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="578" y="804" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#7DD3FC">2. Shared Filesystem (CephFS · Native RWX)</text>
+  <text x="578" y="834" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• True multi-node POSIX ReadWriteMany (RWX)</text>
+  <text x="590" y="854" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">without single-point NFS server bottlenecks.</text>
+  <text x="578" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Ideal for ML training checkpoints, Hugging Face</text>
+  <text x="590" y="906" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">model caches, CI workspaces &amp; CMS media.</text>
+  <text x="578" y="938" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">• Subvolume snapshots &amp; quotas managed</text>
+  <text x="590" y="958" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">declaratively via standard K8s CSI.</text>
+  <rect x="578" y="984" width="444" height="28" rx="6" fill="#0C4A6E" />
+  <text x="800" y="998" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#E0F2FE">provisioner: rook-ceph.cephfs.csi.ceph.com</text>
+
+  <!-- Modality 3: Object Storage S3 RGW -->
+  <rect x="1060" y="778" width="484" height="250" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.4" />
+  <text x="1080" y="804" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#E9D5FF">3. Object Storage (RGW S3 API · EC Pools)</text>
+  <text x="1080" y="834" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Erasure-coded S3 object store inside Kubernetes</text>
+  <text x="1092" y="854" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">with 1.33x–1.5x raw capacity efficiency.</text>
+  <text x="1080" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Stores Apache Iceberg lakehouse tables, AI RAG</text>
+  <text x="1092" y="906" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">documents, Prometheus Mimir &amp; CNPG WAL archives.</text>
+  <text x="1080" y="938" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D8B4FE">• Multi-site bucket replication &amp; KMS encryption</text>
+  <text x="1092" y="958" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D8B4FE">match enterprise sovereign cloud mandates.</text>
+  <rect x="1080" y="984" width="444" height="28" rx="6" fill="#4C1D95" />
+  <text x="1302" y="998" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#F3E8FF">CephObjectStore + OBC / COSI Standard</text>
+
+  <!-- Footer -->
+  <text x="800" y="1080" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · CNCF Graduated Storage Architecture · Rook-Ceph (Preferred Enterprise Standard)</text>
+</svg>

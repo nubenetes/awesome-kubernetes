@@ -18,6 +18,119 @@ description: "Top Kubernetes Operators & Controllers resources for 2026, AI-rank
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Operators and Controllers in the context of The Container Stack.
 
+## Architectural Blueprint: Cluster API Infrastructure Providers — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes
+
+!!! info "Official SIG Cluster Lifecycle Multi-Cluster Automation Across Public Cloud, Metal3 Bare Metal and Hosted KaaS"
+    **[Kubernetes Cluster API (`CAPI`)](https://cluster-api.sigs.k8s.io/)** turns cluster provisioning, Kubernetes upgrades, and node self-healing into declarative YAML reconciled by a management cluster (`Cluster`, `ClusterClass`, `MachineDeployment`, `MachineHealthCheck` across the `v1beta2` contract). Teams choose between **Dedicated Cloud and Bare-Metal Infrastructure Providers** (**preferred production default** for strict fault-domain isolation) and **Hosted Control Planes paired with Virtualized KaaS Providers** (`Kamaji` + `CAPK` or `KubeSwift CAPI`) for high-density internal Kubernetes-as-a-Service (`KaaS`).
+
+### Dedicated Cloud and Bare-Metal CAPI Providers (`CAPA`, `CAPZ`, `CAPG`, `Metal3`, `CAPV`)
+
+> **Status: Official Kubernetes SIG Cluster Lifecycle &amp; [Metal3 (CNCF Incubating)](https://www.cncf.io/projects/metal3-io/) · Preferred Enterprise Standard.** Provisions dedicated HA control-plane machines and worker pools per workload cluster with zero shared control-plane blast radius.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">CAPI v1beta2 · CAPA (AWS) · CAPZ (Azure) · CAPG (GCP) · Metal3 Bare Metal · CAPV / CAPO / CAPH</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Dedicated Cloud and Bare-Metal Providers Architecture by Nubenetes](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-image }](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cluster API Dedicated Providers" }
+
+  </div>
+</div>
+
+- **Hyperscaler Native Infrastructure &amp; Managed Control Planes**: **[`CAPA`](https://cluster-api-aws.sigs.k8s.io/)** (AWS EC2 / EKS), **[`CAPZ`](https://capz.sigs.k8s.io/)** (Azure VMs / AKS), and **[`CAPG`](https://github.com/kubernetes-sigs/cluster-api-provider-gcp)** (GCP GCE / GKE) automate VPCs, load balancers, IAM, and immutable node rollouts from one unified API.
+- **Physical Bare Metal (`Metal3` / `CAPM3`)**: **[Metal3](https://metal3.io/)** (CNCF Incubating) represents physical servers as `BareMetalHost` CRDs driven by Ironic IPMI/Redfish power control, BIOS/RAID configuration, and PXE/image provisioning with zero hypervisor overhead.
+- **Private &amp; Sovereign Clouds**: **[`CAPV`](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** (VMware vSphere), OpenStack (`CAPO`), Hetzner (`CAPH`), and Proxmox (`CAPMOX`) power EU sovereign data centers and cloud-exit portability.
+
+### Hosted Control Planes and Virtualized KaaS (`Kamaji`, `CAPK`, `KubeSwift CAPI`)
+
+> **Status: Control-Plane-as-Pods FinOps Architecture.** Combines **[Kamaji](https://kamaji.clastix.io/)** (`KamajiControlPlane`) with virtualized worker infrastructure drivers (**[`CAPK`](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** on CNCF Graduated KubeVirt or **[`cluster-api-provider-kubeswift`](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)**) to eliminate 3 control-plane VMs per tenant cluster.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Hosted KaaS · Kamaji Control-Plane-as-Pods · CAPK (KubeVirt VMs) · KubeSwift CAPI + Tenant CSI</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Hosted Control Planes and Virtualized KaaS Architecture (Kamaji, CAPK and KubeSwift) by Nubenetes](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-image }](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Hosted Control Planes and Virtualized KaaS" }
+
+  </div>
+</div>
+
+- **`Kamaji` Control-Plane-as-Pods**: Runs each tenant `kube-apiserver`, `kube-controller-manager`, and `kube-scheduler` as lightweight Pods inside the management cluster backed by a shared HA datastore (`etcd`, PostgreSQL, or MySQL), cutting `60–75%` of control-plane compute overhead.
+- **VM-Isolated Tenant Workers (`CAPK` &amp; `KubeSwift CAPI`)**: Pair hosted control planes with **[`CAPK`](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** (preferred CNCF Graduated QEMU/KVM boundaries) or **[KubeSwift CAPI](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** + its **Tenant CSI Driver** so inner tenant clusters provision dynamic host volumes safely.
+
+```yaml
+apiVersion: cluster.x-k8s.io/v1beta2
+kind: Cluster
+metadata:
+  name: prod-eu-west-01
+spec:
+  topology:
+    class: enterprise-k8s-v138
+    version: v1.38.0
+    controlPlane:
+      replicas: 3 # Dedicated HA control plane (or swap to KamajiControlPlane for KaaS density)
+    workers:
+      machineDeployments:
+        - class: default-worker
+          name: md-0
+          replicas: 6
+```
+
+## Architectural Blueprint: Cluster API Provider Comparison — Dedicated Multi-Cloud and Bare-Metal vs. Hosted KaaS
+
+!!! info "Selection Rule: Dedicated SIG CAPI for Isolated Enterprise Production; Hosted CPs (Kamaji + CAPK/KubeSwift) for Dense Multi-Tenant KaaS"
+    Default to **Dedicated SIG Cluster API providers** (`CAPA`, `CAPZ`, `CAPG`, `Metal3`, `CAPV`) for Tier-1 production workloads needing strict shared-nothing etcd isolation, direct hardware NICs/NVMe, or cloud managed control planes. Adopt **Kamaji + Virtualized Workers** (`CAPK` / `KubeSwift CAPI`) when platform teams operate dozens or hundreds of conformant tenant Kubernetes clusters and must eliminate 3 dedicated control-plane VMs per cluster.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">CAPI Comparison · Dedicated Cloud / Bare-Metal vs. Hosted Control Planes (Kamaji + CAPK / KubeSwift)</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Providers Comparison — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes by Nubenetes](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-image }](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Cluster API Providers" }
+
+  </div>
+</div>
+
+### Head-to-Head Cluster API Provider Comparison Matrix
+
+| Dimension | Dedicated SIG CAPI (`CAPA` / `CAPZ` / `CAPG` / `Metal3`) | Hosted CPs and Virtual KaaS (`Kamaji` + `CAPK` / `KubeSwift`) |
+| :--- | :--- | :--- |
+| **Governance and Maturity** | **Kubernetes SIG Cluster Lifecycle** (`v1beta2`) + **[Metal3 (CNCF Incubating)](https://www.cncf.io/projects/metal3-io/)**. | `Kamaji` OSS + **[CAPK (CNCF Graduated KubeVirt)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** or pre-1.0 KubeSwift CAPI. |
+| **Control-Plane Footprint** | `3x` dedicated control-plane VMs or bare-metal servers (or EKS/AKS/GKE control plane). | **Control-Plane-as-Pods** on shared HA datastore (`60–75%` lower CP compute cost). |
+| **Fault-Domain Blast Radius** | **Shared nothing** — each cluster keeps an independent etcd quorum and control plane. | **Shared management cluster** — requires multi-AZ Tier-0 management HA &amp; backups. |
+| **Provisioning Speed** | `4–15` minutes (cloud VPC/LB/VM or bare-metal PXE imaging + etcd init). | **Sub-minute control-plane API readiness** plus fast VM worker attachment. |
+| **Bare-Metal and Sovereign Fit** | Direct IPMI/Redfish bare metal via **`Metal3`**, OpenStack, vSphere &amp; Hetzner. | Slices bare-metal hosts into isolated multi-tenant Kubernetes clusters safely. |
+| **Multi-Tenant KaaS Density** | Low-to-medium (`5–50` core enterprise clusters). | **Very high** (hundreds of tenant clusters, ephemeral CI clusters, IDP portals). |
+| **Upgrades and Remediation** | Rolling `KubeadmControlPlane` VM replacement + `MachineHealthCheck`. | Fast Pod Deployment control-plane rollouts + VM worker replacement. |
+| **Storage and CNI Integration** | Direct cloud EBS/Disk CSI, Ceph bare-metal NVMe, and native SR-IOV/CNI. | KubeVirt CSI passthrough or KubeSwift **Tenant CSI Driver** isolating host credentials. |
+| **Recommended Production Role** | **Preferred Default** for production enterprise fleets, telco, and bare metal. | **Best for Dense KaaS** internal developer platforms and cost-optimized control planes. |
+
+### Official Documentation and References
+
+- **[Kubernetes Cluster API Book](https://cluster-api.sigs.k8s.io/)** &amp; **[`kubernetes-sigs/cluster-api`](https://github.com/kubernetes-sigs/cluster-api)** — Official Cluster API architecture, `ClusterClass`, and `v1beta2` contract documentation.
+- **[CAPA (AWS)](https://cluster-api-aws.sigs.k8s.io/)** · **[`CAPA` Repo](https://github.com/kubernetes-sigs/cluster-api-provider-aws)** · **[CAPZ (Azure)](https://capz.sigs.k8s.io/)** · **[`CAPZ` Repo](https://github.com/kubernetes-sigs/cluster-api-provider-azure)** · **[`CAPG` (GCP) Repo](https://github.com/kubernetes-sigs/cluster-api-provider-gcp)** · **[`CAPV` (vSphere) Repo](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** — Official hyperscaler and vSphere CAPI providers.
+- **[Metal³ Documentation](https://metal3.io/)** · **[CNCF Metal³ Project](https://www.cncf.io/projects/metal3-io/)** · **[`cluster-api-provider-metal3`](https://github.com/metal3-io/cluster-api-provider-metal3)** — CNCF Incubating bare-metal CAPI provisioning via Ironic.
+- **[Kamaji Documentation](https://kamaji.clastix.io/)** &amp; **[`cluster-api-control-plane-provider-kamaji`](https://github.com/clastix/cluster-api-control-plane-provider-kamaji)** — Control-Plane-as-Pods provider for high-density Kubernetes-as-a-Service.
+- **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** &amp; **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** — Virtualized VM worker infrastructure providers for K8s-on-K8s.
+
+*Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Container Storage on Kubernetes (Rook-Ceph vs. Longhorn)](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [European Sovereign Cloud IaC Maturity](eu-cloud-iac-maturity.md).*
+
+
 ## Application Delivery
 
 ### Continuous Deployment

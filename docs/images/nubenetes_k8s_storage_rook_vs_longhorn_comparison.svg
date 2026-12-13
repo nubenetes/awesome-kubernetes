@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="stg-cmp-title stg-cmp-desc">
+  <title id="stg-cmp-title">Kubernetes Container Storage Comparison: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI</title>
+  <desc id="stg-cmp-desc">Vendor-neutral Nubenetes comparison diagram contrasting CNCF Graduated Rook-Ceph (preferred enterprise unified storage standard) with CNCF Incubating Longhorn (lightweight block storage), OpenEBS LocalPV/Mayastor, and managed Cloud CSI drivers.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="sc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="sc-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="sc-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#sc-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#sc-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26.5" font-weight="800" fill="#F8FAFC">Container Storage on Kubernetes: Rook-Ceph (Graduated) vs. Longhorn &amp; OpenEBS</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Objective CSI Architecture Comparison: Unified Enterprise Storage vs. Lean Distributed Block, Local NVMe &amp; Cloud CSI</text>
+
+  <!-- Top Strip -->
+  <rect x="36" y="106" width="756" height="56" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.8" />
+  <text x="56" y="125" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#ECFDF5">Rook-Ceph (CNCF Graduated) — Preferred Enterprise Unified Standard</text>
+  <text x="56" y="147" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">Graduated Oct 2020 · Unified Block + Native RWX File + S3 Object · Petabyte scale &amp; ODF base</text>
+
+  <rect x="808" y="106" width="756" height="56" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="828" y="125" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#E0F2FE">Longhorn (CNCF Incubating) — Lean K8s-Native Block (+ OpenEBS Local/NVMe)</text>
+  <text x="828" y="147" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">Incubating Nov 2021 · Simple host-FS deployment · Ideal for edge, SMB, Harvester HCI &amp; DR</text>
+
+  <!-- Matrix -->
+  <rect x="36" y="176" width="1528" height="698" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#sc-shadow)" />
+
+  <rect x="52" y="192" width="276" height="42" rx="8" fill="#1E293B" stroke="#475569" />
+  <text x="190" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F8FAFC">Storage Dimension</text>
+
+  <rect x="340" y="192" width="600" height="42" rx="8" fill="#065F46" stroke="#10B981" />
+  <text x="640" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Rook-Ceph (CNCF Graduated · Preferred Unified)</text>
+
+  <rect x="952" y="192" width="596" height="42" rx="8" fill="#0C4A6E" stroke="#38BDF8" />
+  <text x="1250" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E0F2FE">Longhorn (CNCF Incubating) &amp; OpenEBS</text>
+
+  <!-- 9 Rows -->
+  <rect x="52" y="244" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="275" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">1. CNCF Maturity &amp; Status</text>
+  <text x="356" y="264" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">CNCF Graduated (Oct 2020) · Rook v1.21+</text>
+  <text x="356" y="286" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Highest CNCF governance tier; underpins Red Hat OpenShift Data Foundation.</text>
+  <text x="968" y="264" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#7DD3FC">Longhorn: CNCF Incubating · OpenEBS: CNCF Sandbox</text>
+  <text x="968" y="286" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Longhorn powers SUSE Harvester HCI; OpenEBS re-accepted to Sandbox Oct 2024.</text>
+
+  <rect x="52" y="314" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="345" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">2. Storage Modalities</text>
+  <text x="356" y="334" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Block (RBD) + Native POSIX File (CephFS) + S3 Object (RGW)</text>
+  <text x="356" y="356" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">True RWO, RWX raw block (KubeVirt), native RWX file, and COSI/S3 buckets.</text>
+  <text x="968" y="334" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Block Storage (RWO) + NFSv4-Backed RWX (No S3 Object)</text>
+  <text x="968" y="356" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">RWX uses an internal NFS share-manager Pod; pair with external S3 for objects.</text>
+
+  <rect x="52" y="384" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="415" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">3. Disk &amp; Hardware Reqs</text>
+  <text x="356" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Dedicated Unformatted Raw Block Devices (BlueStore)</text>
+  <text x="356" y="426" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Requires raw partitions/NVMe/SSDs + 10GbE/25GbE+ replication network for scale.</text>
+  <text x="968" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Existing Host Filesystems (ext4 / xfs) — Zero Raw Disk Setup</text>
+  <text x="968" y="426" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Longhorn installs on standard cloud VMs or edge nodes using /var/lib/longhorn.</text>
+
+  <rect x="52" y="454" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="485" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">4. Ops Complexity &amp; Footprint</text>
+  <text x="356" y="474" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FDE68A">Higher Baseline RAM/CPU &amp; Ceph CRUSH Expertise</text>
+  <text x="356" y="496" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Runs MONs, MGRs, OSDs, MDS &amp; RGW; justified once storage spans tens/hundreds of TB.</text>
+  <text x="968" y="474" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Minimal Footprint · 10-Minute Install &amp; Built-In Web UI</text>
+  <text x="968" y="496" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Per-volume Engine/Replica model avoids global quorum rebalancing complexity.</text>
+
+  <rect x="52" y="524" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="555" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">5. Snapshots &amp; Disaster Recovery</text>
+  <text x="356" y="544" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">CSI VolumeSnapshots, Clones &amp; RBD/RGW Multi-Site Mirroring</text>
+  <text x="356" y="566" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Peer-cluster block &amp; S3 mirroring + Erasure Coding (1.33x–1.5x raw efficiency).</text>
+  <text x="968" y="544" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#7DD3FC">Built-In Recurring S3/NFS Diff Backups + Standby DR Volumes</text>
+  <text x="968" y="566" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Turnkey off-cluster S3 backup chains without external Velero volume movers.</text>
+
+  <rect x="52" y="594" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="625" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">6. Throughput &amp; Latency</text>
+  <text x="356" y="614" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Scales Linearly to Petabytes &amp; High Concurrent Throughput</text>
+  <text x="356" y="636" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Best aggregate throughput at scale with BlueStore NVMe + multi-OSD striping.</text>
+  <text x="968" y="614" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Longhorn V2 (SPDK) / OpenEBS Mayastor &amp; LocalPV</text>
+  <text x="968" y="636" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">V1 iSCSI has modest network hop; V2 SPDK &amp; OpenEBS LocalPV/Mayastor maximize IOPS.</text>
+
+  <rect x="52" y="664" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="695" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">7. KubeVirt &amp; Stateful DBs</text>
+  <text x="356" y="684" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">First-Class KubeVirt Live Migration (RWX Block) &amp; CNPG/AI</text>
+  <text x="356" y="706" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">RBD raw RWX + CDI cloning power enterprise OpenShift Virt &amp; RAG pipelines.</text>
+  <text x="968" y="684" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Longhorn Powers Harvester HCI; OpenEBS LocalPV for Raft DBs</text>
+  <text x="968" y="706" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Use OpenEBS LocalPV (ZFS/LVM) when Kafka/Postgres handles its own replication.</text>
+
+  <rect x="52" y="734" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="765" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">8. Public Cloud CSI Alternative</text>
+  <text x="356" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">AWS EBS/EFS CSI · Azure Disk/Files CSI · GCP PD/Filestore CSI</text>
+  <text x="356" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Prefer cloud-native managed CSI on EKS/AKS/GKE unless avoiding cross-AZ lock-in.</text>
+  <text x="968" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Cross-AZ Synchronous Replication Override</text>
+  <text x="968" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Rook/Longhorn bridge single-AZ EBS/Disk limits when apps demand multi-AZ PVCs.</text>
+
+  <rect x="52" y="804" width="1496" height="58" rx="8" fill="#162032" />
+  <text x="68" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FDE68A">9. Recommended Production Role</text>
+  <text x="356" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#34D399">PREFERRED ENTERPRISE STANDARD (Scale, Unified Block/File/S3)</text>
+  <text x="968" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">BEST FOR EDGE / SMB / HARVESTER (+ OpenEBS LocalPV for DBs)</text>
+
+  <!-- Bottom Decision Cards -->
+  <rect x="36" y="890" width="756" height="162" rx="12" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="56" y="916" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Choose Rook-Ceph Today (Preferred Enterprise Standard)</text>
+  <text x="56" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• On-premise, sovereign cloud &amp; OpenShift clusters needing Block + File + S3 together.</text>
+  <text x="56" y="970" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Dedicated raw NVMe/SSD drives, 10GbE/25GbE+ networking &amp; petabyte erasure coding.</text>
+  <text x="56" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Mission-critical KubeVirt VM live migration and CNCF Graduated governance.</text>
+  <text x="56" y="1024" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#34D399">Default CNCF Graduated storage backbone for enterprise Kubernetes platforms.</text>
+
+  <rect x="808" y="890" width="756" height="162" rx="12" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="828" y="916" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Choose Longhorn / OpenEBS / Cloud CSI When...</text>
+  <text x="828" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Longhorn (CNCF Incubating): Small/edge K3s/RKE2 fleets, Harvester HCI &amp; S3 DR backups.</text>
+  <text x="828" y="970" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• OpenEBS LocalPV / Mayastor: Ultra-low-latency NVMe for Kafka/CNPG self-replicated DBs.</text>
+  <text x="828" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Managed Cloud CSI (EBS/PD/Azure Disk): Default zero-ops choice on EKS/GKE/AKS.</text>
+  <text x="828" y="1024" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Match storage complexity to cluster scale—never over-engineer 3-node edge labs.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1082" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Container Storage Architecture Comparison · Rook-Ceph (Graduated) vs. Longhorn, OpenEBS &amp; Cloud CSI</text>
+</svg>

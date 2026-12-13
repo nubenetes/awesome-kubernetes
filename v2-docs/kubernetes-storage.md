@@ -18,6 +18,114 @@ description: "Top Kubernetes Storage resources for 2026, AI-ranked: Kadalu, Long
 !!! info "Architectural Context"
     Detailed reference for Kubernetes Storage. Cloud Native Storage in the context of The Container Stack.
 
+## Architectural Blueprint: Container Storage on Kubernetes — Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)
+
+!!! info "Choosing Your Kubernetes CSI Backbone: Unified Enterprise Rook-Ceph vs. Lightweight Longhorn and OpenEBS Local/NVMe"
+    Stateful workloads, databases, AI datasets, and KubeVirt virtual machines depend on **[Kubernetes CSI (`Container Storage Interface`)](https://kubernetes-csi.github.io/docs/)** drivers to decouple pod scheduling from storage lifecycles via **[`PersistentVolumes` and `StorageClasses`](https://kubernetes.io/docs/concepts/storage/volumes/)**. **[Rook-Ceph](https://rook.io/)** (**[CNCF Graduated](https://www.cncf.io/projects/rook/)**) is the **preferred enterprise unified standard** when clusters need distributed block (`RBD`), shared POSIX file (`CephFS`), and S3 object storage (`RGW`) at scale, while **[Longhorn](https://longhorn.io/)** (**[CNCF Incubating](https://www.cncf.io/projects/longhorn/)**) delivers turnkey, lightweight distributed block storage for edge, SMB, and SUSE Harvester HCI fleets alongside **[OpenEBS](https://openebs.io/)** (`LocalPV` and `Mayastor` NVMe-oF) for specialized database workloads.
+
+### Rook-Ceph Architecture: CNCF Graduated Enterprise Unified Storage Standard
+
+> **Status: [CNCF Graduated (Oct 2020)](https://www.cncf.io/projects/rook/) · Preferred Enterprise Standard.** Automated Kubernetes operator (`Rook v1.21+`) managing Ceph `MON`, `MGR`, raw NVMe/SSD `OSD` daemons, `MDS`, and `RGW` gateways across one unified data platform—also serving as the upstream core of Red Hat OpenShift Data Foundation.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Rook-Ceph · CNCF Graduated · Preferred Enterprise Standard · RBD Block + CephFS RWX + S3 RGW + COSI</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
+
+  </div>
+</div>
+
+- **Three Storage Modalities in One Cluster**: Provisions `RBD` block (`RWO` for databases and `RWX` raw block for **KubeVirt VM live migration**), native POSIX `CephFS` (`RWX` for AI checkpoints, model caches, and CI artifacts), and erasure-coded **`RGW` S3 Object Storage** (`ObjectBucketClaim` / `COSI`) with `1.33x–1.5x` raw storage efficiency.
+- **Enterprise Resilience**: Uses raw unformatted NVMe/SSD drives (`BlueStore`) without host filesystem overhead, enforcing CRUSH failure-domain placement across racks/AZs alongside KMS encryption and multi-site mirroring.
+
+### Longhorn Architecture: CNCF Incubating Distributed Block Storage and OpenEBS Context
+
+> **Status: [Longhorn CNCF Incubating](https://www.cncf.io/projects/longhorn/) · [OpenEBS CNCF Sandbox](https://openebs.io/).** Microservice-per-volume block architecture designed for rapid deployment on existing `ext4`/`xfs` host filesystems with minimal RAM/CPU overhead and built-in cross-cluster S3 Disaster Recovery.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Longhorn (CNCF Incubating) · V1/V2 SPDK Engine · Host ext4/xfs · Built-In S3 DR · OpenEBS LocalPV / Mayastor</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
+
+  </div>
+</div>
+
+- **Isolated Microservice-Per-Volume Engines**: Each Longhorn PVC gets its own lightweight Engine controller Pod replicating synchronously across 2–3 node Replicas (`V1` Linux engine or `V2` SPDK user-space NVMe-oF engine), limiting failure blast radius and enabling non-disruptive live engine upgrades.
+- **Turnkey DR and Edge Simplicity**: Ships a Web dashboard, recurring CoW snapshots, incremental off-cluster S3/NFS backups, standby DR volumes, and NFSv4 `RWX` share-managers in one Helm chart—powering **SUSE Harvester HCI** and edge clusters without needing unformatted raw disks.
+- **When to Pair With [OpenEBS](https://github.com/openebs/openebs) (CNCF Sandbox)**: Choose `OpenEBS LocalPV` (`Hostpath`/`ZFS`/`LVM`) when database engines like **CloudNativePG** or **Apache Kafka** already perform application-level replication and should pay zero distributed-storage network tax, or `OpenEBS Mayastor` for high-IOPS NVMe-oF block pools.
+
+```yaml
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: enterprise-nvme-block
+provisioner: rook-ceph.rbd.csi.ceph.com # Swap to driver.longhorn.io for lean edge/SMB fleets
+parameters:
+  clusterID: rook-ceph
+  pool: replicapool
+reclaimPolicy: Delete
+allowVolumeExpansion: true
+volumeBindingMode: WaitForFirstConsumer
+```
+
+## Architectural Blueprint: Kubernetes Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers
+
+!!! info "Selection Rule: Rook-Ceph (CNCF Graduated) for Unified Petabyte/VM Enterprise Storage; Longhorn for Edge/SMB/Harvester; Cloud CSI on Managed Cloud"
+    Do not run heavy Ceph clusters on 3-node edge labs, and do not push multi-hundred-terabyte unified file/object/VM fleets onto single-purpose block tools. Match storage architecture to cluster hardware, team expertise, and required modalities (`RWO`, native `RWX`, S3).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Storage Comparison · Rook-Ceph (Graduated) vs. Longhorn (Incubating) · OpenEBS LocalPV &amp; Cloud CSI</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
+
+  </div>
+</div>
+
+### Head-to-Head Kubernetes Storage Comparison Matrix
+
+| Dimension | Rook-Ceph (`CNCF Graduated · Preferred Enterprise Standard`) | Longhorn (`CNCF Incubating`) and OpenEBS (`CNCF Sandbox`) |
+| :--- | :--- | :--- |
+| **CNCF Maturity Status** | **CNCF Graduated (Oct 2020)** (`v1.21+`), commercial backing via OpenShift Data Foundation. | **Longhorn: CNCF Incubating (Nov 2021)** (Harvester default); **OpenEBS: CNCF Sandbox**. |
+| **Supported Modalities** | **Block (`RBD`), Native POSIX File (`CephFS` `RWX`), and S3 Object (`RGW`/`COSI`)**. | **Block (`RWO`)** + NFSv4-backed `RWX` (`share-manager`); no built-in S3 Object store. |
+| **Hardware and Disk Reqs** | Dedicated unformatted raw NVMe/SSD drives (`BlueStore`) + `10GbE/25GbE+` network. | Runs directly on existing host **`ext4`/`xfs` filesystems** (no raw disk partitioning required). |
+| **Footprint and Ops Load** | Higher RAM/CPU overhead (`MON`, `MGR`, `OSD`, `MDS`, `RGW`) &amp; Ceph CRUSH expertise. | **Low footprint**, `10-minute` install, built-in Web UI, per-volume blast-radius isolation. |
+| **Snapshots and DR Backups** | `CSI` snapshots/clones, erasure coding (`1.33x–1.5x`), RBD/RGW multi-site mirroring. | Built-in recurring **deduplicated S3/NFS backups** and standby DR disaster-recovery volumes. |
+| **Performance Profile** | Linear aggregate throughput at multi-PB scale via multi-OSD BlueStore striping. | Longhorn `V2` (`SPDK` NVMe-oF) &amp; `OpenEBS LocalPV`/`Mayastor` for ultra-low DB latency. |
+| **KubeVirt and Stateful DBs** | First-class **KubeVirt `RWX` raw block live migration**, `CNPG`, and RAG data lakes. | Powers **Harvester HCI** VMs; pair with `OpenEBS LocalPV` for Raft/Paxos DBs (Kafka/PG). |
+| **Managed Cloud CSI Role** | On EKS/AKS/GKE, prefer native EBS/Azure Disk/GCP PD CSI unless avoiding single-AZ lock-in. | Bridges single-AZ cloud disks when workloads require synchronous multi-AZ PVC replication. |
+| **Recommended Role** | **Preferred Enterprise Standard** for on-prem, OpenShift, KubeVirt, and unified S3/RWX. | **Best for Edge / SMB / Harvester** (Longhorn) and local NVMe databases (`OpenEBS LocalPV`). |
+
+### Official Documentation and References
+
+- **[Kubernetes CSI Documentation](https://kubernetes-csi.github.io/docs/)** &amp; **[Kubernetes Volumes Concepts](https://kubernetes.io/docs/concepts/storage/volumes/)** — Upstream CSI specification, `StorageClass`, `PVC`, and `VolumeSnapshot` standards.
+- **[Rook Official Website](https://rook.io/)** · **[Rook Documentation](https://rook.io/docs/rook/latest-release/)** · **[CNCF Rook Project](https://www.cncf.io/projects/rook/)** · **[`rook/rook` Repository](https://github.com/rook/rook)** — CNCF Graduated Ceph storage operator for Kubernetes.
+- **[Longhorn Official Website](https://longhorn.io/)** · **[Longhorn Documentation](https://longhorn.io/docs/)** · **[CNCF Longhorn Project](https://www.cncf.io/projects/longhorn/)** · **[`longhorn/longhorn` Repository](https://github.com/longhorn/longhorn)** — CNCF Incubating distributed block storage engine.
+- **[OpenEBS Website](https://openebs.io/)** &amp; **[`openebs/openebs` Repository](https://github.com/openebs/openebs)** — CNCF Sandbox Container Attached Storage (`LocalPV`, `ZFS`, `Mayastor`).
+
+*Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh).*
+
+
 ## Cloud Infrastructure and Orchestration
 
 ### Storage and Databases
