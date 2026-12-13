@@ -133,6 +133,79 @@ Instead of exposing one monolithic "god agent" with unrestricted `kubectl` privi
 
 *Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Multi-Agent RKE2 Read-Only GitOps Blueprint](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops) · [AWS Landing Zones (Core vs. Platform)](aws.md) · [Observability and AIOps Hub](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot) · [Kubernetes Security in 9 Layers](kubernetes-security.md).*
 
+## Architectural Blueprint: Incident RCA — AKS and Istio Mesh Upgrade 503 Outage (PDB Drain Deadlocks and Revision Skew)
+
+!!! info "When a Routine Kubernetes Upgrade Stalls Node Drains, Breaks Istio Sidecar Sync, and Causes Cluster-Wide 503 Errors"
+    During an **[Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/upgrade-aks-cluster)** upgrade moving the managed **[Istio service mesh add-on](https://learn.microsoft.com/en-us/azure/aks/istio-about)** from `asm-1-27` to `asm-1-29`, two compounding issues turned planned maintenance across `30+` microservices into a cluster-wide `503 Service Unavailable` outage: a restrictive **`PodDisruptionBudget` (PDB)** blocked node drains (`disruptionsAllowed = 0`), while workloads and **Kong** gateway pods stayed pinned to the deprecated `asm-1-27` revision without restarting—leaving Envoy sidecars disconnected from `istiod` with stale xDS routing tables.
+
+<center markdown="1">
+
+[![Incident RCA: How an AKS and Istio Mesh Upgrade Led to a 503 Outage by Nubenetes](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)
+
+</center>
+
+### 4-Stage Outage Breakdown and Diagnostic Commands
+
+| Stage | Failure Mechanism | Immediate Triage Command | Healthy vs. Broken Signal |
+| :--- | :--- | :--- | :--- |
+| **1. Trigger (`asm-1-27 → asm-1-29`)** | AKS cluster + Istio add-on upgrade begins draining nodes and rolling control-plane revisions | `az aks show -g &lt;rg&gt; -n &lt;aks&gt; --query "{provisioningState:provisioningState,mesh:serviceMeshProfile}"` | Control plane moves to `asm-1-29`, while cluster upgrade reports blocked drain failures |
+| **2. PDB Block + Revision Skew** | Tight PDB leaves `0` allowed disruptions; node drain stalls and namespaces keep old `asm-1-27` labels | `kubectl get pdb -A` and `kubectl get ns --show-labels` | **Broken:** `ALLOWED DISRUPTIONS = 0` and pods still show `istio.io/rev=asm-1-27` |
+| **3. Sidecar Loses `istiod` xDS** | Kong's older Envoy sidecar loses control-plane sync (`LDS`/`CDS`/`EDS`), keeping dead upstream endpoints | `istioctl proxy-status` and `kubectl logs -n ingress-kong &lt;pod&gt; -c istio-proxy` | **Broken:** `STALE` or `NOT SENT` proxy entries instead of `SYNCED` |
+| **4. Global `503 Service Unavailable`** | Kong returns `503` across `30+` healthy backend services while cluster stays in failed drain state | `kubectl get events -A --field-selector reason=EvictionBlocked` | **Healthy:** drains proceed, all proxies report `SYNCED` on `asm-1-29` |
+
+### Pod Disruption Budget Math and Canary Mesh Guardrails
+
+| Configuration Pattern | Pod Replicas | `ALLOWED DISRUPTIONS` | Drain Behavior During AKS Upgrade | Verdict |
+| :--- | :--- | :--- | :--- | :--- |
+| `maxUnavailable: 0` or `minAvailable: 1` (single pod) | `1` | `0` | Kubernetes eviction API rejects every node drain request indefinitely | **Dangerous — Deadlocks Upgrades** |
+| `minAvailable: 1` with minimum `2` replicas | `>= 2` | `>= 1` | Safely keeps at least one pod serving while allowing node eviction | **Safe Baseline for HA** |
+| `maxUnavailable: 1` (or `25%`) + **`PodDisruptionBudget` alerts** | `>= 2` | `>= 1` | Bounded rolling disruption during **[AKS node drain](https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/)** | **Safe Recommended Default** |
+
+### Safe PDB Spec and Canary Istio Upgrade Verification
+
+```yaml
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: kong-gateway-pdb
+  namespace: ingress-kong
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: kong-gateway
+```
+
+```bash
+# 1. Start canary Istio revision alongside existing asm-1-27 without breaking active sidecars
+az aks mesh upgrade start --resource-group rg-example --name aks-prod --revision asm-1-29
+
+# 2. Relabel namespaces and restart workloads (including Kong gateway) onto the new sidecar
+kubectl label namespace app-prod ingress-kong istio.io/rev=asm-1-29 --overwrite
+kubectl rollout restart deployment -n ingress-kong
+kubectl rollout restart deployment -n app-prod
+
+# 3. Verify 100% proxy synchronization BEFORE completing control-plane teardown
+istioctl proxy-status
+az aks mesh upgrade complete --resource-group rg-example --name aks-prod
+```
+
+### What to Notice (1)
+
+1. **Validate PDB Math Against Single-Replica Deployments:** Switching `maxUnavailable` to `minAvailable` fixes drain deadlocks *only* when `minAvailable &lt; spec.replicas` (`disruptionsAllowed >= 1`). A `1`-replica Deployment paired with `minAvailable: 1` still blocks node drains indefinitely.
+2. **Namespace Relabels Alone Never Upgrade Running Sidecars:** Updating `istio.io/rev=asm-1-29` updates admission injection *only for newly scheduled pods* — already-running ingress proxies (such as Kong) and backend pods must undergo `kubectl rollout restart`.
+3. **Never Retire the Previous Istio Revision Early:** Keep both `asm-1-27` and `asm-1-29` active during **[canary mesh upgrades](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)** and wait until `istioctl proxy-status` shows `0` workloads attached to the old revision before running `az aks mesh upgrade complete`.
+4. **Correlate Infra Events With Sidecar xDS on Cluster-Wide `503`s:** When healthy application containers return cluster-wide `503`s after maintenance, inspect Kubernetes eviction/drain events alongside Envoy `istioctl proxy-status` rather than debugging application code in isolation.
+
+### Official Documentation and References (1)
+
+- **[Microsoft Learn: Upgrade the Istio-Based Service Mesh Add-On for AKS](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)** &amp; **[Istio Add-On Overview](https://learn.microsoft.com/en-us/azure/aks/istio-about)** — Official dual-revision canary upgrade workflow (`start` → relabel &amp; restart → `complete`) for `asm-1-*` revisions.
+- **[Upgrade an AKS Cluster](https://learn.microsoft.com/en-us/azure/aks/upgrade-aks-cluster)** &amp; **[Kubernetes Pod Disruption Budgets](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/)** — How `minAvailable`, `maxUnavailable`, and `disruptionsAllowed` govern eviction during node maintenance.
+- **[Safely Drain a Node](https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/)** &amp; **[Istio Canary Upgrades](https://istio.io/latest/docs/setup/upgrade/canary/)** — Control-plane isolation, sidecar restart sequencing, and eviction mechanics.
+- **[Istio Common Network Issues](https://istio.io/latest/docs/ops/common-problems/network-issues/)** &amp; **[Kong Ingress Controller Docs](https://docs.konghq.com/kubernetes-ingress-controller/latest/)** — Debugging `503` upstream resets and sidecar connectivity.
+
+*Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Regulated Amazon EKS AIOps Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore) · [Service Mesh and Gateway API](servicemesh.md) · [Shared Enterprise AKS Platform](azure.md).*
+
 
 ## Architecture
 
