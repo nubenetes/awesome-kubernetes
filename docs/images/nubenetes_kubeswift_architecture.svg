@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="ks-title ks-desc">
+  <title id="ks-title">KubeSwift Architecture — Cloud Hypervisor MicroVMs, AI Agent Sandboxes and Lean VMs</title>
+  <desc id="ks-desc">Vendor-neutral Nubenetes architectural diagram illustrating KubeSwift open-source Cloud Hypervisor VMM orchestration, running Kubernetes Pods in microVMs with runtimeClassName kubeswift-microvm, zero-NIC vsock AI agent sandboxes, long-lived VM operations, and Tenant CSI KaaS.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ks-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ks-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <marker id="ks-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="ks-arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A855F7" />
+    </marker>
+    <filter id="ks-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ks-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ks-accent)" />
+
+  <!-- Header Banner -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26.5" font-weight="800" fill="#F8FAFC">KubeSwift Architecture — Cloud Hypervisor VMs &amp; Zero-Trust AI Agent MicroVMs (Pre-1.0)</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Open-Source Pre-1.0 (v0.21 → v0.34) · Rust Cloud Hypervisor VMM · Pod-in-MicroVM &amp; Agent Sandbox Isolation</text>
+
+  <rect x="1308" y="38" width="252" height="36" rx="18" fill="#4C1D95" stroke="#A855F7" stroke-width="1.4" />
+  <text x="1434" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#F3E8FF">PRE-1.0 · v0.34 PREVIEW</text>
+
+  <!-- Header Feature Pills -->
+  <rect x="40" y="106" width="236" height="28" rx="14" fill="#4C1D95" stroke="#A855F7" stroke-width="1.2" />
+  <text x="158" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E9D5FF">Cloud Hypervisor (Rust VMM)</text>
+
+  <rect x="288" y="106" width="268" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="422" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">runtimeClassName: kubeswift-microvm</text>
+
+  <rect x="568" y="106" width="204" height="28" rx="14" fill="#1F122B" stroke="#EC4899" stroke-width="1.2" />
+  <text x="670" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FBCFE8">Zero-NIC vsock Egress</text>
+
+  <rect x="784" y="106" width="246" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="907" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">SIGs agent-sandbox + SPIFFE</text>
+
+  <rect x="1042" y="106" width="212" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="1148" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">Tenant CSI + Cluster API</text>
+
+  <!-- ZONE 1 (LEFT PILLAR): POD-IN-MICROVM & ZERO-TRUST AI AGENT SANDBOXES -->
+  <rect x="36" y="150" width="752" height="632" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#ks-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">1. RUNNING KUBERNETES PODS IN MICROVMS &amp; ZERO-TRUST AI AGENT SANDBOXES</text>
+
+  <!-- Standard K8s API Integration Card -->
+  <rect x="56" y="194" width="712" height="132" rx="10" fill="#1E293B" stroke="#0284C7" stroke-width="1.4" />
+  <text x="76" y="217" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">Standard Kubernetes APIs Inside Cloud Hypervisor MicroVMs (Opt-In Preview)</text>
+  <rect x="76" y="236" width="672" height="30" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1" />
+  <text x="92" y="251" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#38BDF8">spec.runtimeClassName: kubeswift-microvm</text>
+  <text x="444" y="251" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">+ kubernetes-sigs/agent-sandbox</text>
+  <text x="76" y="285" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Deployments, Jobs, Services, Secrets &amp; ConfigMaps work natively inside Cloud Hypervisor.</text>
+  <text x="76" y="307" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">• Familiar kubectl exec and kubectl logs reach directly inside the microVM guest.</text>
+
+  <!-- Zero-Trust AI Agent Isolation Architecture (5 Capability Cards) -->
+  <text x="56" y="352" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" letter-spacing="0.5" fill="#FBCFE8">ZERO-TRUST ISOLATION FOR AUTONOMOUS AI AGENTS &amp; UNTRUSTED CODE</text>
+
+  <!-- Card A: Zero-NIC Brokered Egress -->
+  <rect x="56" y="370" width="712" height="72" rx="10" fill="#1F122B" stroke="#EC4899" stroke-width="1.3" />
+  <text x="76" y="393" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FBCFE8">1. Zero-NIC MicroVM + Brokered Egress Over vsock</text>
+  <text x="76" y="420" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#E2E8F0">Untrusted agents run with NO guest network interface at all; approved calls traverse a local vsock broker.</text>
+
+  <!-- Card B: Credential Injection Proxy -->
+  <rect x="56" y="452" width="712" height="72" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.3" />
+  <text x="76" y="475" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E9D5FF">2. Proxied Egress With Out-of-Guest Credential Injection</text>
+  <text x="76" y="502" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">AI agents consume external APIs without ever holding API keys or tokens inside guest VM memory or env vars.</text>
+
+  <!-- Card C: SPIFFE + Audit -->
+  <rect x="56" y="534" width="712" height="72" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.3" />
+  <text x="76" y="557" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">3. Per-Sandbox SPIFFE Identities &amp; Full Egress Auditing</text>
+  <text x="76" y="584" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Every sandbox receives cryptographic SPIFFE workload identity alongside deterministic egress audit logs.</text>
+
+  <!-- Card D: Suspend & Resume -->
+  <rect x="56" y="616" width="712" height="72" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="76" y="639" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">4. Stateful Sandbox Suspension &amp; Instant Resumption</text>
+  <text x="76" y="666" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Suspends idle agent microVMs while preserving live memory, processes, and filesystem state between turns.</text>
+
+  <!-- Card E: Admission Policies -->
+  <rect x="56" y="698" width="712" height="66" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="76" y="720" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">5. Sandbox Admission Policies (Least-Authority Guardrails)</text>
+  <text x="76" y="744" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Enforces egress allowlists, runtime bounds, and privilege ceilings before a sandbox Pod can schedule.</text>
+
+  <!-- ZONE 2 (RIGHT PILLAR): OPERATING LONG-LIVED VIRTUAL MACHINES AT SCALE -->
+  <rect x="812" y="150" width="752" height="632" rx="14" fill="#111827" stroke="#A855F7" stroke-width="1.5" filter="url(#ks-shadow)" />
+  <text x="832" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#E9D5FF">2. OPERATING LONG-LIVED CLOUD HYPERVISOR VMS AT SCALE (v0.21 → v0.34)</text>
+
+  <!-- Cloud Hypervisor VMM Core Card -->
+  <rect x="832" y="194" width="712" height="114" rx="10" fill="#0B1528" stroke="#A855F7" stroke-width="1.4" />
+  <text x="852" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F3E8FF">Lean Rust Cloud Hypervisor VMM Engine</text>
+  <text x="852" y="246" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Built in Rust for minimal attack surface, low memory footprint, and modern virtio/VFIO paravirt.</text>
+  <text x="852" y="269" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Powers both short-lived AI agent microVMs and long-lived stateful enterprise Linux VMs.</text>
+  <text x="852" y="291" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">Zero legacy QEMU emulation surface · Direct KVM hardware acceleration on modern Linux hosts</text>
+
+  <!-- 5 Scale VM Operations Cards -->
+  <rect x="832" y="324" width="712" height="80" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.3" />
+  <text x="852" y="348" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">Dynamic Volume Hot-Plug / Unplug &amp; Live Migration</text>
+  <text x="852" y="374" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Attach and detach block volumes at runtime, plus zero-downtime live migration even with</text>
+  <text x="852" y="392" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">hot-plugged CSI volumes attached.</text>
+
+  <rect x="832" y="416" width="712" height="80" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="852" y="440" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Live Upgrades of VM Launchers During Node Drains</text>
+  <text x="852" y="466" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Coordinates launcher upgrades smoothly during Kubernetes node drain cycles so cluster</text>
+  <text x="852" y="484" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">maintenance avoids destructive VM restarts.</text>
+
+  <rect x="832" y="508" width="712" height="80" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="852" y="532" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">Copy-on-Write Memory Cloning &amp; In-Place Disk Rollback</text>
+  <text x="852" y="558" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Clone running VM snapshots via copy-on-write memory for rapid warm forks, and revert</text>
+  <text x="852" y="576" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">virtual disks in place without reprovisioning workloads.</text>
+
+  <rect x="832" y="600" width="712" height="80" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.3" />
+  <text x="852" y="624" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#C7D2FE">Declarative Publishing of Signed Golden VM Images to OCI</text>
+  <text x="852" y="650" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Build, sign, and distribute immutable golden VM images through standard OCI container</text>
+  <text x="852" y="668" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">registries using GitOps supply-chain workflows.</text>
+
+  <rect x="832" y="692" width="712" height="72" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.3" />
+  <text x="852" y="715" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FBCFE8">Isolated Console, SSH &amp; Port Forwarding (No Privileged Pod Access)</text>
+  <text x="852" y="741" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">Tenants access serial console, SSH, and ports without ever gaining Pod exec on privileged launchers.</text>
+
+  <!-- ZONE 3 (BOTTOM): KUBERNETES-ON-KUBERNETES (TENANT CSI + CAPI) + YAML -->
+  <rect x="36" y="798" width="900" height="252" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#ks-shadow)" />
+  <text x="56" y="822" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">3. KUBERNETES-ON-KUBERNETES (KaaS) — TENANT CSI DRIVER + CLUSTER API PROVIDER</text>
+
+  <rect x="56" y="844" width="268" height="186" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.3" />
+  <text x="74" y="868" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Tenant K8s Cluster (VM)</text>
+  <text x="74" y="896" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Separate tenant control plane</text>
+  <text x="74" y="916" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Requests PVC inside tenant K8s</text>
+  <text x="74" y="944" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#A7F3D0">KubeSwift Tenant CSI</text>
+  <text x="74" y="966" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">translates PVCs into host storage</text>
+  <text x="74" y="986" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">volumes transparently.</text>
+  <text x="74" y="1012" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#6EE7B7">Kubernetes-as-a-Service (KaaS)</text>
+
+  <line x1="330" y1="937" x2="366" y2="937" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#ks-arrow-cyan)" />
+
+  <rect x="374" y="844" width="260" height="186" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="392" y="868" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Cluster API Provider</text>
+  <text x="392" y="896" dominant-baseline="central" class="font-mono" font-size="11.3" fill="#BAE6FD">cluster-api-provider-kubeswift</text>
+  <text x="392" y="926" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Declaratively provisions</text>
+  <text x="404" y="946" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">and scales tenant VM worker</text>
+  <text x="404" y="966" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">nodes on host Kubernetes.</text>
+  <text x="392" y="996" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Pairs with GPU Cell Pools for</text>
+  <text x="392" y="1014" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">isolated fractional AI nodes.</text>
+
+  <line x1="640" y1="937" x2="676" y2="937" stroke="#A855F7" stroke-width="2.5" marker-end="url(#ks-arrow-purple)" />
+
+  <rect x="684" y="844" width="232" height="186" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.3" />
+  <text x="702" y="868" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E9D5FF">Host Cluster CSI</text>
+  <text x="702" y="898" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Underlying infra cluster</text>
+  <text x="714" y="918" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">provisions dynamic PVs</text>
+  <text x="714" y="938" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">and hot-plugs into tenant</text>
+  <text x="714" y="958" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">KubeSwift VMs securely.</text>
+  <text x="702" y="994" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#C4B5FD">Zero host credentials leaked</text>
+  <text x="702" y="1014" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">to tenant clusters.</text>
+
+  <!-- Right Bottom Panel: Pod-in-MicroVM YAML Manifest -->
+  <rect x="954" y="798" width="610" height="252" rx="14" fill="#0B1220" stroke="#334155" stroke-width="1.5" filter="url(#ks-shadow)" />
+  <path d="M 968,798 H 1550 A 14,14 0 0 1 1564,812 V 834 H 954 V 812 A 14,14 0 0 1 968,798 Z" fill="#1E293B" />
+  <line x1="954" y1="834" x2="1564" y2="834" stroke="#334155" stroke-width="1" />
+  <circle cx="976" cy="816" r="5.5" fill="#EF4444" />
+  <circle cx="995" cy="816" r="5.5" fill="#F59E0B" />
+  <circle cx="1014" cy="816" r="5.5" fill="#10B981" />
+  <text x="1265" y="816" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#E2E8F0">agent-microvm-pod.yaml · Kubernetes Pod API</text>
+
+  <rect x="962" y="895" width="594" height="17" rx="3" fill="#0C4A6E" fill-opacity="0.55" stroke="#38BDF8" stroke-width="0.6" />
+  <text x="974" y="852" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">apiVersion</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">v1</tspan></text>
+  <text x="974" y="870" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">kind</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">Pod</tspan><tspan fill="#94A3B8">  # Or Deployment / Job / agent-sandbox Sandbox</tspan></text>
+  <text x="974" y="887" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">spec</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="974" y="904" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">  runtimeClassName</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#38BDF8" font-weight="800">kubeswift-microvm</tspan><tspan fill="#A7F3D0">  # Runs in Cloud Hypervisor</tspan></text>
+  <text x="974" y="922" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">  containers</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="974" y="940" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#CBD5E1">  - </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">agent-runner</tspan></text>
+  <text x="974" y="958" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">    image</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">ghcr.io/example/ai-sandbox:v1</tspan></text>
+  <text x="974" y="976" dominant-baseline="central" class="font-mono" font-size="12" xml:space="preserve"><tspan fill="#7DD3FC">    envFrom</tspan><tspan fill="#CBD5E1">: [{ </tspan><tspan fill="#7DD3FC">configMapRef</tspan><tspan fill="#CBD5E1">: { </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">agent-cfg</tspan><tspan fill="#CBD5E1"> } }]</tspan></text>
+  <text x="974" y="1006" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">Note: Supports kubectl exec / logs, Services, Secrets &amp; ConfigMaps.</text>
+  <text x="974" y="1026" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Maturity Notice: Open-source, pre-1.0 (v0.34) — active evolution.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1082" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Emerging Cloud Hypervisor Architecture · KubeSwift (Open-Source Pre-1.0 · v0.34 Preview)</text>
+</svg>
