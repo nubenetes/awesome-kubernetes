@@ -17,6 +17,14 @@
   - [Red Hat Build of Kueue](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/ai_workloads/red-hat-build-of-kueue) 🌟 - This documentation introduces Red Hat Build of Kueue, a Kubernetes-native batch job orchestrator. It explains how Kueue manages and schedules batch workloads by providing features like fair-sharing, preemption, and resource aggregation, making it suitable for AI and high-performance computing (HPC) workloads.
   - [How Kubernetes Operators Fit into Platform Building and When Traditional IaC Isn't Enough](https://www.thestack.technology/how-kubernetes-operators-fit-into-to-platform-building-and-when-traditional-iac-isnt-enough) 🌟 - This article explores the role of Kubernetes Operators in modern platform engineering, highlighting their advantages over traditional Infrastructure as Code (IaC) for managing complex applications and infrastructure within the Kubernetes control plane. It discusses how operators encapsulate expertise for tasks like backups, upgrades, and scaling, integrating seamlessly with tools like Argo and Flux for enhanced drift detection and reconciliation.
 
+<center markdown="1">
+
+[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Operators & Multi-Tenancy Hub](/kubernetes-operators-controllers/#architectural-blueprint-kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift)):** Choosing the right multi-tenancy boundary across **[Capsule (`CNCF Sandbox`)](https://projectcapsule.dev/)** (shared namespace tenant groups), **[vCluster](https://www.vcluster.com/docs/)** (virtual control plane per host namespace), and **Hosted Control Planes** via **[Kamaji (`clastix/kamaji`)](https://kamaji.clastix.io/)** / **[HyperShift](https://hypershift-docs.netlify.app/)** (`Control-Plane-as-Pods` cutting control-plane VM overhead by `60–75%` for Cluster API `KaaS` fleets).
+
 - [kruschecompany.com: What is a Kubernetes Operator and Where it Can be Used?](https://kruschecompany.com/wp-content/uploads/2020/01/kubernetes-operator.jpg)
 - [hashicorp.com: Creating Workspaces with the HashiCorp Terraform Operator for Kubernetes](https://www.hashicorp.com/blog/creating-workspaces-with-the-hashicorp-terraform-operator-for-kubernetes)
 - [banzaicloud.com: Kafka rolling upgrade made easy with Supertubes](https://banzaicloud.com/blog/kafka-rolling-upgrade)
@@ -282,6 +290,7 @@
 
 </center>
 
+  - **(2026)** [Kamaji: Control-Plane-as-Pods (`clastix/kamaji`)](https://github.com/clastix/kamaji) 🌟 - Production-grade Hosted Control Planes operator for Kubernetes-as-a-Service (KaaS) that runs tenant `kube-apiserver`, `controller-manager`, and `scheduler` components as Pods backed by multi-tenant `etcd` or SQL datastores ([Kamaji Docs](https://kamaji.clastix.io/)).
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.14](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14) 🌟 - Declarative Kubernetes Cluster API infrastructure provider for Hetzner Cloud and bare-metal Robot servers, featuring v1.1.14 remediation and cloud-init stability fixes.
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.12](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12) 🌟 - Patch release for Cluster API Provider Hetzner (v1.1.12) supporting CAPI v1beta2 contract upgrades.
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.11](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.11) 🌟 - Maintenance patch release for CAPH improving bare-metal Robot server power cycling and hardware reset handling.

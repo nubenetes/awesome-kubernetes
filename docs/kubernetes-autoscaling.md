@@ -24,6 +24,14 @@
 
 > **Kubernetes Autoscaling Comparison (`HPA` vs. `VPA` vs. `Cluster Autoscaler`)**: **[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** adds more Pods (`ceil(2 × 90 ÷ 60) = 3`) for spiky stateless traffic; **[VPA](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler)** right-sizes Pod CPU/memory requests (`Recommender` → `Updater` → `Admission Controller`); **[Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler)** (or **[Karpenter](https://karpenter.sh/docs/)**) launches more nodes for `Pending` Pods and reclaims ~10m-idle nodes. **Pair HPA + CA** for traffic spikes, and **never run HPA and VPA on the same CPU or memory metric**.
 
+<center markdown="1">
+
+[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Event-Driven & Scale-to-Zero Autoscaling Hub](/kubernetes-autoscaling/#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)):** Pair native **[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** (`1 → N` warm APIs) with **[KEDA (`CNCF Graduated`)](https://keda.sh/docs/latest/)** (`65+` Kafka, SQS, Prometheus, Service Bus & batch `ScaledJob` event scalers supporting `0 → N`) or **[Knative Serving (`CNCF Incubating`)](https://knative.dev/docs/)** (`Activator` + `KPA` HTTP request concurrency `0 → N`), coordinated cleanly with `VPA` (`Off` mode) and **Karpenter** node consolidation.
+
 - [levelup.gitconnected.com: Effects of Docker Image Size on AutoScaling w.r.t Single and Multi-Node Kube Cluster](https://levelup.gitconnected.com/effects-of-docker-image-size-on-autoscaling-w-r-t-single-and-multi-node-kube-cluster-29c4f689cd99?gi=295bc518319a)
 - [infracloud.io: 3 Autoscaling Projects to Optimise Kubernetes Costs](https://www.infracloud.io/blogs/3-autoscaling-projects-optimising-kubernetes-costs) Three autoscaling use cases:
     - Autoscaling Event-driven workloads

@@ -39,6 +39,14 @@
 
 > **Architectural Blueprint ([V2 Kubernetes Networking Hub](/kubernetes-networking/) · [Reference PoC `nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)):** Comparing **Traefik Proxy v3 CRDs** (`IngressRoute`, `Middleware`, `TLSOption`) against the portable **Kubernetes Gateway API v1** (`GatewayClass`, `Gateway`, `HTTPRoute`, `BackendTLSPolicy`)—delivering zero-reload `restricted-v2` ingress on OpenShift, mesh-less East-West mTLS, and mutually exclusive feature-flag security postures (`none`, `backend-tls`, `service-mesh`).
 
+<center markdown="1">
+
+[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 CNI & eBPF Data Planes Hub](/kubernetes-networking/#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis)):** Comparing **[Cilium (`CNCF Graduated`)](https://docs.cilium.io/en/stable/)** (kernel eBPF + `kube-proxy` replacement, L7/DNS policies & **[Tetragon](https://tetragon.io/docs/)**), **[Project Calico](https://docs.tigera.io/calico/latest/about/)** (unencapsulated BGP + `iptables`/eBPF), **[OVN-Kubernetes](https://ovn-kubernetes.io/)** (OpenShift UDN/BGP/DPU offload), and managed **Cloud VPC CNIs** (IPAM Prefix Delegation & MTU alignment).
+
 - [kubernetes.io: The Kubernetes network model. How to implement the Kubernetes networking model](https://kubernetes.io/docs/concepts/cluster-administration/networking)
 - [==learnk8s.io: Load balancing and scaling long-lived connections in Kubernetes== 🌟🌟🌟](https://learnkube.com/kubernetes-long-lived-connections) **Kubernetes doesn't load balance long-lived connections, and some Pods might receive more requests than others. If you're using HTTP/2, gRPC, etc. or any other long-lived connection, you might want to consider client-side load balancing**
 - [stackrox.com: Kubernetes Networking Demystified: A Brief Guide](https://www.stackrox.io/blog/kubernetes-networking-demystified)

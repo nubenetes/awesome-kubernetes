@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Kubernetes CNI &amp; eBPF Data Planes Compared</title>
+  <desc id="desc">Cilium (eBPF + kube-proxy Replacement) vs. Calico (BGP / iptables / eBPF) vs. OVN-Kubernetes vs. Cloud VPC CNIs</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #64 · TRACK 1 · CNI &amp; eBPF NETWORKING</text>
+  <text x="58" y="95" class="t-h1">Kubernetes CNI &amp; eBPF Data Planes Compared</text>
+  <text x="58" y="119" class="t-sub">Cilium (eBPF + kube-proxy Replacement) vs. Calico (BGP / iptables / eBPF) vs. OVN-Kubernetes vs. Cloud VPC CNIs</text>
+  <rect x="36" y="152" width="370" height="690" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="54" y="172" width="260" height="24" rx="12" fill="#38BDF8"/>
+  <text x="184" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1. EBPF DATA PLANE (PREFERRED)</text>
+<text x="54" y="222" class="t-card-h">Cilium (CNCF Graduated)</text>
+<text x="54" y="245" class="t-muted">Kernel eBPF Programs Bypass iptables</text>
+  <rect x="54" y="266" width="334" height="132" rx="12" fill="#111B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="70" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Packet Path &amp; kube-proxy</text>
+  <text x="70" y="314" class="t-body">XDP / tc / sockops hooks in Linux kernel</text>
+  <text x="70" y="335" class="t-body">Native kube-proxy replacement O(1) BPF hash</text>
+  <text x="70" y="356" class="t-body">Eliminates conntrack &amp; iptables O(n) chains</text>
+  <rect x="54" y="416" width="334" height="132" rx="12" fill="#111B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="70" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Policy, Mesh &amp; Observability</text>
+  <text x="70" y="464" class="t-body">L3/L4 + L7 HTTP/gRPC/DNS CiliumNetworkPolicy</text>
+  <text x="70" y="485" class="t-body">Integrated Gateway API + Ingress + Mesh</text>
+  <text x="70" y="506" class="t-body">Hubble flow visibility + Tetragon security</text>
+  <rect x="54" y="566" width="334" height="168" rx="12" fill="#111B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="70" y="592" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Production Fit &amp; Caveat</text>
+  <text x="70" y="614" class="t-body">Best For: Large K8s fleets (5k+ svcs), multi-cloud</text>
+  <text x="70" y="635" class="t-body">AWS/Azure/GKE Dataplane V2 &amp; eBPF telemetry.</text>
+  <text x="70" y="656" class="t-body">Caveat: Requires modern kernel (5.10+) for full</text>
+  <text x="70" y="677" class="t-body">eBPF/BBR/host-routing &amp; careful IPAM planning.</text>
+  <rect x="422" y="152" width="370" height="690" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="440" y="172" width="260" height="24" rx="12" fill="#A78BFA"/>
+  <text x="570" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2. BGP &amp; HYBRID POLICY</text>
+<text x="440" y="222" class="t-card-h">Project Calico</text>
+<text x="440" y="245" class="t-muted">Routable BGP Peering + Flexible Engine</text>
+  <rect x="440" y="266" width="334" height="132" rx="12" fill="#111B30" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="456" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Packet Path &amp; kube-proxy</text>
+  <text x="456" y="314" class="t-body">Unencapsulated BGP PodCIDR ToR peering</text>
+  <text x="456" y="335" class="t-body">VXLAN / IPIP overlay fallback across L3 hops</text>
+  <text x="456" y="356" class="t-body">Supports iptables, nftables, or eBPF mode</text>
+  <rect x="440" y="416" width="334" height="132" rx="12" fill="#111B30" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="456" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Policy, Mesh &amp; Observability</text>
+  <text x="456" y="464" class="t-body">Rich GlobalNetworkPolicy &amp; HostEndpoint rules</text>
+  <text x="456" y="485" class="t-body">Consistent Linux + Windows + Host firewalling</text>
+  <text x="456" y="506" class="t-body">Dual-stack IPv4/IPv6 &amp; WireGuard node crypto</text>
+  <rect x="440" y="566" width="334" height="168" rx="12" fill="#111B30" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="456" y="592" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Production Fit &amp; Caveat</text>
+  <text x="456" y="614" class="t-body">Best For: On-prem BGP fabrics, mixed Windows/</text>
+  <text x="456" y="635" class="t-body">Linux clusters, and mature NetworkPolicy teams.</text>
+  <text x="456" y="656" class="t-body">Caveat: Default iptables mode degrades at huge</text>
+  <text x="456" y="677" class="t-body">Service churn unless Calico eBPF mode is enabled.</text>
+  <rect x="808" y="152" width="370" height="690" rx="16" fill="#0F172A" stroke="#FB7185" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="826" y="172" width="260" height="24" rx="12" fill="#FB7185"/>
+  <text x="956" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3. OPENSHIFT / SDN STANDARD</text>
+<text x="826" y="222" class="t-card-h">OVN-Kubernetes</text>
+<text x="826" y="245" class="t-muted">OVS + OVN Geneve Overlay &amp; UDN</text>
+  <rect x="826" y="266" width="334" height="132" rx="12" fill="#111B30" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="842" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Packet Path &amp; kube-proxy</text>
+  <text x="842" y="314" class="t-body">Central OVN Northbound/Southbound DBs</text>
+  <text x="842" y="335" class="t-body">Open vSwitch flows + Geneve tunnel headers</text>
+  <text x="842" y="356" class="t-body">Interconnect multi-zone scale + OVN LB</text>
+  <rect x="826" y="416" width="334" height="132" rx="12" fill="#111B30" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="842" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Policy, Mesh &amp; Observability</text>
+  <text x="842" y="464" class="t-body">EgressIP, EgressFirewall &amp; AdminNetworkPolicy</text>
+  <text x="842" y="485" class="t-body">UserDefinedNetworks (UDN) + BGP EVPN native</text>
+  <text x="842" y="506" class="t-body">Hardware OPI DPU offload + IPsec node encryption</text>
+  <rect x="826" y="566" width="334" height="168" rx="12" fill="#111B30" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="842" y="592" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Production Fit &amp; Caveat</text>
+  <text x="842" y="614" class="t-body">Best For: Red Hat OpenShift 4.x, KubeVirt VM</text>
+  <text x="842" y="635" class="t-body">secondary Layer-2/OVN networks &amp; Telco DPU.</text>
+  <text x="842" y="656" class="t-body">Caveat: Control-plane DB tuning &amp; Geneve MTU</text>
+  <text x="842" y="677" class="t-body">sizing matter on high-churn bare-metal clouds.</text>
+  <rect x="1194" y="152" width="370" height="690" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1212" y="172" width="260" height="24" rx="12" fill="#34D399"/>
+  <text x="1342" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">4. MANAGED HYPERSCALER NATIVE</text>
+<text x="1212" y="222" class="t-card-h">Cloud VPC CNIs</text>
+<text x="1212" y="245" class="t-muted">AWS VPC CNI · Azure Cilium · GKE V2</text>
+  <rect x="1212" y="266" width="334" height="132" rx="12" fill="#111B30" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1228" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Packet Path &amp; kube-proxy</text>
+  <text x="1228" y="314" class="t-body">Pods receive native VPC / VNet subnet IPs</text>
+  <text x="1228" y="335" class="t-body">Zero overlay encapsulation inside VPC fabric</text>
+  <text x="1228" y="356" class="t-body">Direct Cloud NLB/ALB -&gt; Pod target routing</text>
+  <rect x="1212" y="416" width="334" height="132" rx="12" fill="#111B30" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1228" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Policy, Mesh &amp; Observability</text>
+  <text x="1228" y="464" class="t-body">Security Groups for Pods / Azure NSG alignment</text>
+  <text x="1228" y="485" class="t-body">Azure CNI Powered by Cilium + GKE Dataplane V2</text>
+  <text x="1228" y="506" class="t-body">unify native VPC routing with eBPF Policy</text>
+  <rect x="1212" y="566" width="334" height="168" rx="12" fill="#111B30" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1228" y="592" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Production Fit &amp; Caveat</text>
+  <text x="1228" y="614" class="t-body">Best For: EKS, AKS, GKE needing lowest VPC</text>
+  <text x="1228" y="635" class="t-body">hop latency &amp; native cloud firewall rules.</text>
+  <text x="1228" y="656" class="t-body">Caveat: VPC IPv4 exhaustion! Always enable</text>
+  <text x="1228" y="677" class="t-body">Prefix Delegation / Overlay fallback at scale.</text>
+  <rect x="36" y="862" width="1528" height="184" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="894" class="t-card-h">Critical Production CNI Checks Before Provisioning Clusters</text>
+  <rect x="58" y="912" width="350" height="116" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="74" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">1. Plan IPAM Capacity Early</text>
+  <text x="74" y="960" class="t-body">Avoid 10.x CIDR overlap with Corp VPN</text>
+  <text x="74" y="981" class="t-body">Enable AWS Prefix Delegation or</text>
+  <text x="74" y="1002" class="t-body">PodCIDR Overlay before IP exhaustion</text>
+  <rect x="432" y="912" width="350" height="116" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="448" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">2. Align MTU Across Overlays</text>
+  <text x="448" y="960" class="t-body">Subtract VXLAN (50B) / Geneve (58B)</text>
+  <text x="448" y="981" class="t-body">and WireGuard overhead cleanly to</text>
+  <text x="448" y="1002" class="t-body">stop silent TLS stalls &amp; fragmentation</text>
+  <rect x="806" y="912" width="350" height="116" rx="12" fill="#26121A" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="822" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FECDD3;">3. Enforce Policy Without Blindness</text>
+  <text x="822" y="960" class="t-body">Verify CNI enforces NetworkPolicy!</text>
+  <text x="822" y="981" class="t-body">Flannel alone ignores policies unless</text>
+  <text x="822" y="1002" class="t-body">paired with Calico or Cilium policy</text>
+  <rect x="1180" y="912" width="362" height="116" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1196" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">4. Separate L3/L4 From L7 Mesh</text>
+  <text x="1196" y="960" class="t-body">Use CNI eBPF for fast L3/L4 + WireGuard</text>
+  <text x="1196" y="981" class="t-body">Add Istio Ambient or Gateway API only</text>
+  <text x="1196" y="1002" class="t-body">where L7 retries &amp; SPIFFE mTLS apply</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: docs.cilium.io · docs.tigera.io/calico · ovn-kubernetes.io · tetragon.io</text>
+</svg>

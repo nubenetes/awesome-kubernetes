@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Zero-Trust Workload Identity &amp; Kubernetes PKI</title>
+  <desc id="desc">cert-manager (X.509 Lifecycle + CSI) · trust-manager · SPIFFE/SPIRE (Cryptographic SVIDs) · Cloud OIDC Federation</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #65 · TRACK 1 · ZERO-TRUST IDENTITY &amp; PKI</text>
+  <text x="58" y="95" class="t-h1">Zero-Trust Workload Identity &amp; Kubernetes PKI</text>
+  <text x="58" y="119" class="t-sub">cert-manager (X.509 Lifecycle + CSI) · trust-manager · SPIFFE/SPIRE (Cryptographic SVIDs) · Cloud OIDC Federation</text>
+  <rect x="36" y="152" width="744" height="680" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="58" y="172" width="290" height="24" rx="12" fill="#38BDF8"/>
+  <text x="203" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">PLANE 1: CLUSTER &amp; INGRESS PKI</text>
+<text x="58" y="222" class="t-card-h">cert-manager (CNCF Graduated) &amp; trust-manager</text>
+<text x="58" y="245" class="t-muted">Automated X.509 Certificate Provisioning, Renewal &amp; CA Bundle Sync</text>
+  <rect x="58" y="268" width="336" height="146" rx="12" fill="#13223D" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="294" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Upstream CAs &amp;amp; Issuers</text>
+  <text x="74" y="316" class="t-body">ClusterIssuer / Issuer CRDs connect to:</text>
+  <text x="74" y="337" class="t-body">· ACME (Let's Encrypt HTTP-01 / DNS-01)</text>
+  <text x="74" y="358" class="t-body">· HashiCorp Vault PKI / Venafi / StepCA</text>
+  <text x="74" y="379" class="t-body">· Cloud Private CA (AWS/GCP/Azure)</text>
+  <rect x="422" y="268" width="336" height="146" rx="12" fill="#101E36" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="438" y="294" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">cert-manager Controllers</text>
+  <text x="438" y="316" class="t-body">Watches Gateway / Ingress annotations</text>
+  <text x="438" y="337" class="t-body">and Certificate CRDs for auto-renewal</text>
+  <text x="438" y="358" class="t-body">Zero-downtime rotation before expiry</text>
+  <text x="438" y="379" class="t-body">cainjector updates Webhook caBundle</text>
+<line x1="394" y1="341" x2="420" y2="341" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <rect x="58" y="438" width="336" height="140" rx="12" fill="#0B162B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="464" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Delivery Modes (Secret vs CSI)</text>
+  <text x="74" y="486" class="t-body">Standard: Kubernetes Secret (TLS certs)</text>
+  <text x="74" y="507" class="t-body">Zero-etcd: cert-manager-csi-driver mounts</text>
+  <text x="74" y="528" class="t-body">ephemeral X.509 keys directly into Pod</text>
+  <text x="74" y="549" class="t-body">memory (tmpfs) per Pod lifecycle</text>
+  <rect x="422" y="438" width="336" height="140" rx="12" fill="#0B162B" stroke="#0284C7" stroke-width="1.4"/>
+  <text x="438" y="464" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">trust-manager CA Bundles</text>
+  <text x="438" y="486" class="t-body">Publishes root &amp; intermediate CA Bundle</text>
+  <text x="438" y="507" class="t-body">reliably into target namespaces cleanly</text>
+  <text x="438" y="528" class="t-body">Eliminates manual ConfigMap CA drift</text>
+  <text x="438" y="549" class="t-body">Supports corporate/internal Trust Roots</text>
+  <rect x="58" y="602" width="700" height="206" rx="12" fill="#0D1729" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="74" y="628" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">Primary Responsibilities (Service &amp;amp; Edge TLS)</text>
+  <text x="74" y="650" class="t-body">1. Public &amp; Internal Gateway API / Ingress HTTPS certificates (ACME / Private CA).</text>
+  <text x="74" y="671" class="t-body">2. Webhook &amp; Aggregated API Server TLS (Mutating/Validating Webhooks via cainjector).</text>
+  <text x="74" y="692" class="t-body">3. Pod-level private CA distribution via trust-manager without stale static PEM files.</text>
+  <text x="74" y="713" class="t-body">4. Can serve as upstream CA for Istio / cert-manager-istio-csr when standardizing PKI.</text>
+  <text x="74" y="734" class="t-body">Pitfall: Default ACME HTTP-01 breaks private clusters -&gt; use DNS-01 or Internal Vault PKI.</text>
+  <rect x="820" y="152" width="744" height="680" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="842" y="172" width="310" height="24" rx="12" fill="#34D399"/>
+  <text x="997" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">PLANE 2: WORKLOAD ATTESTATION</text>
+<text x="842" y="222" class="t-card-h">SPIFFE &amp; SPIRE (CNCF Graduated)</text>
+<text x="842" y="245" class="t-muted">Cryptographic Workload Identity Beyond Static IP Addresses or API Keys</text>
+  <rect x="842" y="268" width="336" height="146" rx="12" fill="#0D2622" stroke="#10B981" stroke-width="1.4"/>
+  <text x="858" y="294" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">SPIRE Server (Control Plane)</text>
+  <text x="858" y="316" class="t-body">Root authority for Trust Domain:</text>
+  <text x="858" y="337" class="t-body">spiffe://prod.example.org/ns/pay/sa/api</text>
+  <text x="858" y="358" class="t-body">Verifies NodeAttestor (AWS/GCP/TPM/k8s_psat)</text>
+  <text x="858" y="379" class="t-body">Registers workload selector entries</text>
+  <rect x="1206" y="268" width="336" height="146" rx="12" fill="#0B1E1B" stroke="#059669" stroke-width="1.4"/>
+  <text x="1222" y="294" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#6EE7B7;">SPIRE Agent (Per Node)</text>
+  <text x="1222" y="316" class="t-body">Attests node -&gt; opens mTLS stream</text>
+  <text x="1222" y="337" class="t-body">WorkloadAttestor queries Linux kernel &amp;</text>
+  <text x="1222" y="358" class="t-body">kubelet for UID, Pod, Namespace &amp; SA</text>
+  <text x="1222" y="379" class="t-body">Zero bearer tokens sent over network</text>
+<line x1="1178" y1="341" x2="1204" y2="341" stroke="#34D399" stroke-width="2" marker-end="url(#arrEmerald)"/>
+  <rect x="842" y="438" width="336" height="140" rx="12" fill="#0B1E1B" stroke="#10B981" stroke-width="1.4"/>
+  <text x="858" y="464" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Workload API Unix Socket</text>
+  <text x="858" y="486" class="t-body">Exposes ephemeral SVIDs over UDS:</text>
+  <text x="858" y="507" class="t-body">· X.509-SVID (workload-to-workload mTLS)</text>
+  <text x="858" y="528" class="t-body">· JWT-SVID (OIDC API / DB federation)</text>
+  <text x="858" y="549" class="t-body">Auto-rotated memory certs (TTL ~1h)</text>
+  <rect x="1206" y="438" width="336" height="140" rx="12" fill="#0B1E1B" stroke="#047857" stroke-width="1.4"/>
+  <text x="1222" y="464" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#6EE7B7;">Cross-Cluster &amp; Mesh Native</text>
+  <text x="1222" y="486" class="t-body">Istio Ambient ztunnel natively issues</text>
+  <text x="1222" y="507" class="t-body">spiffe://&lt;domain&gt;/ns/&lt;ns&gt;/sa/&lt;sa&gt;</text>
+  <text x="1222" y="528" class="t-body">SPIFFE Federation exchanges Trust Bundles</text>
+  <text x="1222" y="549" class="t-body">between on-prem bare metal &amp; cloud K8s</text>
+  <rect x="842" y="602" width="700" height="206" rx="12" fill="#0D1729" stroke="#065F46" stroke-width="1.4"/>
+  <text x="858" y="628" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Why SPIFFE Beats Static Tokens &amp;amp; IP Allowlists</text>
+  <text x="858" y="650" class="t-body">1. Pods move across ephemeral IPs -&gt; IP allowlists fail; SPIFFE binds identity to attestation.</text>
+  <text x="858" y="671" class="t-body">2. Zero static client secrets in Env Vars or Git -&gt; short-lived SVIDs expire automatically.</text>
+  <text x="858" y="692" class="t-body">3. Bridges heterogeneous systems: Kubernetes Pods + Bare-Metal VMs + Cloud Managed DBs.</text>
+  <text x="858" y="713" class="t-body">4. SPIFFE JWT-SVID feeds Cloud STS / Vault JWT Auth cleanly across clusters.</text>
+  <text x="858" y="734" class="t-body">Pitfall: Align Trust Domains cleanly before federating staging vs. production environments.</text>
+  <rect x="36" y="852" width="1528" height="194" rx="16" fill="#0B1324" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="884" class="t-card-h">Cloud Native Identity Federation: Eliminating Static Cloud Credentials From Kubernetes</text>
+  <rect x="58" y="902" width="345" height="126" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="74" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Kubernetes Projected SA JWT</text>
+  <text x="74" y="950" class="t-body">Bound ServiceAccount Token</text>
+  <text x="74" y="971" class="t-body">(Audience + ExpirationSeconds)</text>
+  <text x="74" y="992" class="t-body">Signed by Cluster OIDC Issuer</text>
+<line x1="403" y1="965" x2="439" y2="965" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrViolet)"/>
+  <rect x="443" y="902" width="345" height="126" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="459" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Cloud STS Token Exchange</text>
+  <text x="459" y="950" class="t-body">AWS Pod Identity / IRSA</text>
+  <text x="459" y="971" class="t-body">Azure Entra Workload ID</text>
+  <text x="459" y="992" class="t-body">GCP GKE Workload Identity</text>
+<line x1="788" y1="965" x2="824" y2="965" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrEmerald)"/>
+  <rect x="828" y="902" width="345" height="126" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="844" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Vault &amp;amp; ESO Dynamic Secrets</text>
+  <text x="844" y="950" class="t-body">External Secrets Operator (ESO)</text>
+  <text x="844" y="971" class="t-body">exchanges OIDC/JWT for scoped</text>
+  <text x="844" y="992" class="t-body">short-lived DB &amp; KMS leases</text>
+<line x1="1173" y1="965" x2="1209" y2="965" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrAmber)"/>
+  <rect x="1213" y="902" width="329" height="126" rx="12" fill="#1E180A" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="1229" y="928" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#FDE68A;">Zero Static Key Result</text>
+  <text x="1229" y="950" class="t-body">Zero AWS_ACCESS_KEY_ID in Secrets</text>
+  <text x="1229" y="971" class="t-body">Zero unrotated cluster-wide PEMs</text>
+  <text x="1229" y="992" class="t-body">Full per-SA auditability in CloudTrail</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: cert-manager.io · spiffe.io/docs · Kubernetes Workload Identity Standards</text>
+</svg>

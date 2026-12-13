@@ -2271,6 +2271,88 @@ Building all nine layers simultaneously overwhelms small platform teams. Treat K
 
 </center>
 
+## Architectural Blueprint: Zero-Trust Workload Identity and PKI (cert-manager, trust-manager and SPIFFE SPIRE)
+
+!!! info "Eliminate Static Credentials and Stale PEMs Across Ingress, East-West Service Mesh and Cloud IAM"
+    **[cert-manager (`CNCF Graduated`)](https://cert-manager.io/docs/)** + **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** automate X.509 lifecycle, Gateway TLS, webhook `cainjector`, and namespace CA distribution, while **[SPIFFE / SPIRE (`CNCF Graduated`)](https://spiffe.io/docs/latest/spiffe-about/overview/)** (**[SPIRE Docs](https://spiffe.io/docs/latest/spire-about/)**) binds cryptographic `spiffe://` workload identity via kernel/kubelet attestation rather than IP allowlists or long-lived tokens. Combine both with Kubernetes **OIDC Workload Identity** (`IRSA / Pod Identity`, `Entra Workload ID`, `GKE Workload Identity`, and `Vault + ESO`) so no Pod ever stores static cloud keys.
+
+| Capability / Plane | `cert-manager` + `trust-manager` (`CNCF Graduated`) | `SPIFFE` / `SPIRE` (`CNCF Graduated`) | Cloud OIDC Workload Identity (`SA JWT`) |
+| :--- | :--- | :--- | :--- |
+| **Primary Identity Scope** | Edge Gateway/Ingress HTTPS, API Webhooks, internal DNS/SAN PKI | Cross-workload cryptographic attestation (`X.509-SVID`, `JWT-SVID`) | Cloud control-plane STS exchange (`AWS`, `Azure`, `GCP`, `Vault`) |
+| **Delivery Mechanism** | K8s TLS `Secret` or zero-`etcd` `cert-manager-csi-driver` (`tmpfs`) | Node `SPIRE Agent` Unix Domain Socket (`Workload API`) | Projected bound ServiceAccount JWT (`expirationSeconds`) |
+| **Rotation &amp; Revocation** | Automated renewal window (`2/3` lifetime) &amp; `Issuer` trust bundles | Ephemeral ~`1h` rotated in-memory SVIDs (`NodeAttestor` + selectors) | Short-lived cloud STS session tokens (`15m–1h`) |
+| **Production Sweet Spot** | Public/Private CA TLS + corporate trust distribution | Zero-trust multi-cluster mesh/VM/bare-metal identity federation | Cloud-managed DB/KMS/Object Storage permissions with zero IAM keys |
+
+```yaml
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: api-gateway-tls
+  namespace: platform-ingress
+spec:
+  secretName: api-gateway-tls-cert
+  duration: 2160h     # 90d lifecycle, auto-renewed by cert-manager
+  renewBefore: 360h   # 15d before expiration
+  dnsNames:
+    - api.example.org
+  issuerRef:
+    name: enterprise-vault-pki
+    kind: ClusterIssuer
+```
+
+*What to Notice:* Use **`DNS-01` challenges or internal Vault/Private CA `ClusterIssuer`s** for private/air-gapped clusters where public ACME `HTTP-01` fails, distribute private root bundles cleanly with **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** instead of manual ConfigMap copies, and align **SPIFFE trust domains** (`spiffe://prod.example.org/...`) before federating multi-cluster workloads.
+
+<center markdown="1">
+
+[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)
+
+</center>
+
+## Architectural Blueprint: Kubernetes Policy-as-Code and Admission Control (Native CEL vs. Kyverno vs. OPA Gatekeeper)
+
+!!! info "Choose Native In-Process CEL for Speed, Kyverno for YAML Supply-Chain Guards, and Gatekeeper for Cross-Stack Rego"
+    Pair **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** and native **[Kubernetes `ValidatingAdmissionPolicy` (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** (`&lt;1ms`, zero external webhook pods) with **[Kyverno (`CNCF Incubating`)](https://kyverno.io/docs/)** (Kubernetes YAML validate/mutate/generate + Cosign image verification) or **[OPA Gatekeeper (`CNCF Graduated`)](https://open-policy-agent.github.io/gatekeeper/website/docs/)** (Rego shared with Terraform CI via `conftest`).
+
+| Dimension | Native Kubernetes CEL (`ValidatingAdmissionPolicy`) | Kyverno (`CNCF Incubating`) | OPA Gatekeeper (`CNCF Graduated`) |
+| :--- | :--- | :--- | :--- |
+| **Execution Model** | In-process inside `kube-apiserver` (zero webhooks) | Admission webhook controllers (`validate`, `mutate`, `generate`) | Admission webhook (`ConstraintTemplate` + `Constraint`) |
+| **Policy Language** | Common Expression Language (`CEL`) expressions | Pure Kubernetes YAML (`ClusterPolicy` / `Policy`) | Declarative `Rego` (shared across K8s, Envoy, CI) |
+| **Mutation &amp; Resource Generation** | Core validation (`MutatingAdmissionPolicy` maturing) | First-class Pod defaults, `NetworkPolicy` bootstrap &amp; cleanup | Mutation CRDs (`Assign`, `ModifySet`); no object generation |
+| **Supply Chain Verification** | Schema &amp; metadata checks only | Native **Sigstore Cosign**, **SLSA**, and **SBOM** checks | Requires external data / Ratify integration |
+| **Recommended Role** | Mandatory baseline cluster invariants (`<1ms` overhead) | Preferred K8s-native guardrails + Cosign enforcement | Enterprises already standardized on OPA/Rego across CI + IaC |
+
+```yaml
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: require-nonroot-readonly-root.example.org
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        operations: ["CREATE", "UPDATE"]
+        resources: ["pods"]
+  validations:
+    - expression: "object.spec.containers.all(c, has(c.securityContext) && c.securityContext.runAsNonRoot == true && c.securityContext.readOnlyRootFilesystem == true)"
+      message: "All containers must run as non-root with readOnlyRootFilesystem=true."
+```
+
+*What to Notice:* Always exempt **`kube-system` and CNI/policy namespaces**, ship new policies in **`Audit` / `Warn` mode first**, enforce short webhook timeouts (`3–5s`) with `&gt;= 3` HA webhook replicas, and run `kyverno test` / `conftest` in Pull Request CI before **Argo CD** reconciliation hits a blocked cluster webhook.
+
+### Policy and Identity Official Documentation
+
+- **[cert-manager Docs](https://cert-manager.io/docs/)** &amp; **[trust-manager Docs](https://cert-manager.io/docs/trust/trust-manager/)** — Automated X.509 certificate lifecycle and CA trust distribution.
+- **[SPIFFE Overview](https://spiffe.io/docs/latest/spiffe-about/overview/)** &amp; **[SPIRE Documentation](https://spiffe.io/docs/latest/spire-about/)** — Cryptographic workload identity and attestation.
+- **[Kubernetes ValidatingAdmissionPolicy](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** · **[Kyverno Docs](https://kyverno.io/docs/)** · **[OPA Gatekeeper Docs](https://open-policy-agent.github.io/gatekeeper/website/docs/)** — Admission control and Policy-as-Code engines.
+
+<center markdown="1">
+
+[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)
+
+</center>
+
 *Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero Trust Security](zero-trust-security.md) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
 """,
     "openshift.md": """## Architectural Blueprint: Red Hat OpenShift 4.20 Data Plane Evolution (OVN-Kubernetes, Gateway API and Istio Ambient Mesh)
@@ -2378,6 +2460,57 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 <center markdown="1">
 
 [![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes comparing IngressRoutes, Gateway API, Mesh-Less mTLS and Feature-Flag Security](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)
+
+</center>
+
+## Architectural Blueprint: Kubernetes CNI and eBPF Data Planes Compared (Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs)
+
+!!! info "Select the Cluster CNI Early — Replacing `kube-proxy` With eBPF, Planning IPAM and Aligning Overlay MTU Prevent Silent Failures"
+    Choosing between **[Cilium (`CNCF Graduated`)](https://docs.cilium.io/en/stable/)**, **[Project Calico](https://docs.tigera.io/calico/latest/about/)**, **[OVN-Kubernetes](https://ovn-kubernetes.io/)**, and cloud VPC CNIs (`AWS VPC CNI`, `Azure CNI Powered by Cilium`, `GKE Dataplane V2`) defines your cluster's packet path (`O(1)` eBPF vs. `O(n)` `iptables`), **IPAM scalability**, WireGuard/IPsec encryption overhead, and deep L7/DNS runtime visibility (**[Cilium Tetragon](https://tetragon.io/docs/)** / Hubble).
+
+| Comparison Dimension | Cilium (`CNCF Graduated`, eBPF) | Project Calico (`BGP` / `iptables` / `eBPF`) | OVN-Kubernetes (`OpenShift Default`) | Cloud VPC CNIs (`EKS` / `AKS` / `GKE`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Data Plane &amp; Service Routing** | Kernel **eBPF** (`XDP` / `tc` / `sockops`); replaces `kube-proxy` | **BGP** unencapsulated PodCIDR, VXLAN, or Calico eBPF | **OVS + OVN** (`Geneve` overlay + hardware DPU offload) | Native cloud ENI / VPC IPs + eBPF on Azure Cilium &amp; GKE V2 |
+| **Policy &amp; L7 Granularity** | L3/L4 + L7 HTTP/gRPC &amp; `toFQDNs` DNS policies | `GlobalNetworkPolicy` + Linux/Windows HostEndpoints | `NetworkPolicy`, `EgressIP`, `AdminNetworkPolicy`, `UDN` | Native VPC security groups + eBPF NetworkPolicy |
+| **Telemetry &amp; Security Runtime** | **Hubble** real-time L3-L7 flows + **Tetragon** eBPF alerts | Felix metrics &amp; Calico flow logs | OVN/OVS flow exporter + Prometheus metrics | Cloud VPC Flow Logs + Hubble on eBPF tiers |
+| **Primary Tradeoff** | Needs modern Linux kernels (`5.10+`) for full eBPF features | Default `iptables` mode slows down at `5k+` cluster Services | Central NB/SB DB scaling &amp; `Geneve` MTU overhead | VPC subnet IPv4 exhaustion without Prefix Delegation / overlay |
+
+```yaml
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: payments-egress-fqdn-guard
+  namespace: payments-prod
+spec:
+  endpointSelector:
+    matchLabels:
+      app: checkout-api
+  egress:
+    - toEndpoints:
+        - matchLabels:
+            k8s:io.kubernetes.pod.namespace: kube-system
+            k8s-app: kube-dns
+      toPorts:
+        - ports: [{port: "53", protocol: "ANY"}]
+          rules:
+            dns: [{matchPattern: "*.example.org"}]
+    - toFQDNs:
+        - matchPattern: "api.example.org"
+      toPorts:
+        - ports: [{port: "443", protocol: "TCP"}]
+```
+
+*What to Notice:* **Flannel alone does not enforce Kubernetes `NetworkPolicy`**, VPC subnet **IP exhaustion** halts EKS autoscaling unless Prefix Delegation or eBPF overlay is planned early, and unadjusted overlay **MTU** (`-50B` VXLAN / `-58B` Geneve / WireGuard overhead) causes silent large-payload TLS hangs.
+
+### Official CNI Documentation
+
+- **[Cilium Documentation](https://docs.cilium.io/en/stable/)** &amp; **[Cilium Tetragon Documentation](https://tetragon.io/docs/)** — eBPF CNI, `kube-proxy` replacement, Hubble, and kernel runtime security.
+- **[Project Calico Documentation](https://docs.tigera.io/calico/latest/about/)** — BGP Pod networking, `GlobalNetworkPolicy`, and Calico eBPF data plane.
+- **[OVN-Kubernetes Documentation](https://ovn-kubernetes.io/)** — Open Virtual Network CNI, UserDefinedNetworks (UDN), and BGP/hardware offload.
+
+<center markdown="1">
+
+[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)
 
 </center>
 
@@ -2822,6 +2955,56 @@ stages:
 - **[AWS EKS Best Practices for Karpenter](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html)** — Production guidance for NodePools, Spot diversification, and interruption handling on EKS.
 - **[Azure AKS Node Autoprovisioning (NAP)](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** — Karpenter-powered managed node provisioning on Azure Kubernetes Service.
 - **[Kubernetes Resource Management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)** — Defining accurate CPU and memory `requests` and `limits` for predictable autoscaling.
+
+## Architectural Blueprint: Event-Driven and Scale-to-Zero Autoscaling (KEDA vs. HPA vs. VPA vs. Knative)
+
+!!! info "Scale to Zero on Idle Queues and Bursty HTTP — Without Losing HPA Stability or Downstream Database Health"
+    **[Kubernetes HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** excels at keeping stateless HTTP Pods warm (`1 → N` on CPU/memory), whereas **[KEDA (`CNCF Graduated`)](https://keda.sh/docs/latest/)** brings **`0 → N` event-driven scaling** across `65+` queue, streaming, Prometheus, and cron triggers (`ScaledObject` &amp; batch `ScaledJob`), and **[Knative Serving (`CNCF Incubating`)](https://knative.dev/docs/)** delivers **serverless HTTP request concurrency (`0 → N`)** with `Activator` buffering and immutable `Revision` canary routing.
+
+| Engine | Minimum Replicas | Primary Scaling Signal | Control Loop / Activation | Best Production Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **Native `HPA v2`** | `>= 1` (Always warm) | CPU, Memory, Custom/External Metrics | `15s` Metrics Server sync loop | Core stateless REST/gRPC APIs requiring zero cold start |
+| **`KEDA` (`ScaledObject` / `ScaledJob`)** | **`0` to `N`** | `65+` Scalers (Kafka lag, SQS, Service Bus, PromQL, Cron) | `KEDA Operator` (`0↔1`) + `Metrics Adapter → HPA` (`1↔N`) | Queue workers, event consumers, batch jobs, overnight FinOps shutdown |
+| **`Knative Serving` (`KPA`)** | **`0` to `N`** | In-flight HTTP/gRPC concurrency &amp; RPS per `Revision` | `Activator` holds HTTP requests during cold boot + `queue-proxy` | Burst webhooks, developer functions, internal serverless HTTP apps |
+| **`VPA` (`Off` Mode) + `Karpenter`** | Pod `requests` + Nodes | Historical CPU/Mem + `Pending` Pod bin-packing | Vertical right-sizing recs + just-in-time `NodeClaim` provisioning | Pairing accurate Pod sizing with fast scale-down consolidation |
+
+```yaml
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: orders-worker-scaler
+  namespace: orders-prod
+spec:
+  scaleTargetRef:
+    name: orders-consumer
+  pollingInterval: 15
+  cooldownPeriod: 300
+  minReplicaCount: 0
+  maxReplicaCount: 20
+  triggers:
+    - type: kafka
+      metadata:
+        bootstrapServers: kafka-bootstrap.kafka.svc:9092
+        consumerGroup: orders-fulfillment
+        topic: orders.created
+        lagThreshold: "50"
+      authenticationRef:
+        name: kafka-workload-auth
+```
+
+*What to Notice:* Always bind broker credentials via KEDA **`TriggerAuthentication` (Workload Identity)**, cap **`maxReplicaCount`** so consumer spikes never overload downstream PostgreSQL/RDS pools, set **`min-scale: "1"` on slow-booting JVM/AI images**, and keep VPA in **`Off` (recommendation) mode** whenever HPA or KEDA owns replicas.
+
+### Event-Driven &amp; Serverless Autoscaling Docs
+
+- **[KEDA Official Documentation](https://keda.sh/docs/latest/)** — Kubernetes Event-driven Autoscaling (`ScaledObject`, `ScaledJob`, and `TriggerAuthentication`).
+- **[Knative Serving Documentation](https://knative.dev/docs/)** — Serverless HTTP autoscaling (`KPA`), `Activator`, and revision traffic splitting.
+- **[Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** — Core HPA v2 algorithm, stabilization windows, and scaling policies.
+
+<center markdown="1">
+
+[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)
+
+</center>
 
 *Cross-Linked Hubs: [Cloud FinOps](finops.md) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [AWS Landing Zones &amp; EKS](aws.md) · [Azure Landing Zones &amp; AKS](azure.md).*
 """,
@@ -3541,6 +3724,61 @@ spec:
 - **[Kamaji Documentation](https://kamaji.clastix.io/)** &amp; **[`cluster-api-control-plane-provider-kamaji`](https://github.com/clastix/cluster-api-control-plane-provider-kamaji)** — Control-Plane-as-Pods provider for high-density Kubernetes-as-a-Service.
 - **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** &amp; **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** — Virtualized VM worker infrastructure providers for K8s-on-K8s.
 
+## Architectural Blueprint: Kubernetes Multi-Tenancy and Hosted Control Planes (Capsule vs. vCluster vs. Kamaji and HyperShift)
+
+!!! info "Choose the Strictest Tenant Boundary You Actually Need — Shared Namespaces (`Capsule`), Virtual APIs (`vCluster`), or Hosted Control Planes (`Kamaji` / `HyperShift`)"
+    Not every multi-tenant problem justifies managing full dedicated control-plane VMs per team. Compare **[Capsule (`CNCF Sandbox`)](https://projectcapsule.dev/)** (shared-cluster namespace tenant groups with zero extra control planes), **[vCluster](https://www.vcluster.com/docs/)** (lightweight virtual API servers synced onto host namespaces for independent CRDs and fast CI previews), and **Hosted Control Planes** via **[Kamaji (`clastix/kamaji`)](https://github.com/clastix/kamaji)** ([Docs](https://kamaji.clastix.io/)) or **[HyperShift](https://hypershift-docs.netlify.app/)** (`Control-Plane-as-Pods` backed by separate worker clusters and `60–75%` lower CP compute cost).
+
+| Architectural Dimension | Capsule (`CNCF Sandbox`) | vCluster (`Virtual K8s-on-K8s`) | Kamaji &amp; HyperShift (`Hosted Control Planes`) |
+| :--- | :--- | :--- | :--- |
+| **Control-Plane Isolation** | Single shared cluster API &amp; `etcd` | Dedicated virtual API + SQLite/etcd per tenant namespace | Dedicated `kube-apiserver`, CM &amp; scheduler **Pods** in Tier-0 Mgmt cluster |
+| **Worker &amp; Kernel Isolation** | Shared host nodes (separated by NetPol + Quotas) | Shared host nodes by default (optional node selector isolation) | **Full physical/VM worker isolation** via CAPI (`Metal3`, `CAPK`, `BYOH`) |
+| **Custom CRDs &amp; K8s Version Skew** | Restricted (shared cluster-scoped CRDs &amp; one K8s version) | **Independent CRDs &amp; API versions** per virtual cluster | **Full independent CRDs, CNIs, K8s minor versions &amp; kernel tuning** |
+| **Control-Plane Overhead** | ~`0` extra pods | `1–3` lightweight pods (`~150–400 MB` RAM) | Small Pod deployment backed by shared multi-tenant datastore (`60–75%` vs. 3x VMs) |
+| **Production Sweet Spot** | Internal enterprise app squads sharing managed EKS/AKS/GKE | Self-service dev sandboxes, ephemeral PR previews, CRD testing | Sovereign/bare-metal `KaaS`, multi-tenant Platform Engineering, OpenShift HCP |
+
+```yaml
+apiVersion: kamaji.clastix.io/v1alpha1
+kind: TenantControlPlane
+metadata:
+  name: tenant-eu-sovereign-01
+  namespace: kamaji-tenants
+spec:
+  controlPlane:
+    deployment:
+      replicas: 2
+    service:
+      serviceType: LoadBalancer
+  kubernetes:
+    version: "v1.34.0"
+    kubelet:
+      cgroupfs: systemd
+  networkProfile:
+    podCidr: 10.244.0.0/16
+    serviceCidr: 10.96.0.0/12
+  addons:
+    coreDNS: {}
+    kubeProxy: {}
+    konnectivity:
+      server:
+        port: 8132
+```
+
+*What to Notice:* **Never expose cluster-wide host `etcd` or shared nodes to untrusted workloads** under soft namespace tenancy; isolate tenant datastores and `APIServer` request rates carefully on **Kamaji / HyperShift** Tier-0 management clusters so one noisy tenant's list/watch storm never degrades sibling control planes.
+
+### Multi-Tenancy and Hosted Control Plane References
+
+- **[Kamaji GitHub (`clastix/kamaji`)](https://github.com/clastix/kamaji)** &amp; **[Kamaji Docs](https://kamaji.clastix.io/)** — Production-grade Control-Plane-as-Pods operator for Cluster API &amp; KaaS.
+- **[Project Capsule Documentation](https://projectcapsule.dev/)** — CNCF Sandbox multi-tenancy policy operator using `Tenant` CRDs.
+- **[vCluster Documentation](https://www.vcluster.com/docs/)** — Virtual Kubernetes clusters running inside host namespaces.
+- **[HyperShift Documentation](https://hypershift-docs.netlify.app/)** &amp; **[Gardener Docs](https://gardener.cloud/docs/)** — Enterprise Hosted Control Plane architectures for OpenShift and multi-cloud KaaS.
+
+<center markdown="1">
+
+[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)](/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg)
+
+</center>
+
 *Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Container Storage on Kubernetes (Rook-Ceph vs. Longhorn)](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [European Sovereign Cloud IaC Maturity](eu-cloud-iac-maturity.md).*
 """,
     "kubernetes-storage.md": """## Architectural Blueprint: Container Storage on Kubernetes — Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)
@@ -3784,5 +4022,121 @@ spec:
 - **[Kubernetes ExternalDNS Documentation](https://kubernetes-sigs.github.io/external-dns/latest/)** — Automated multi-region DNS and traffic endpoint synchronization.
 
 *Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [CloudNativePG vs. Managed DBaaS](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md).*
+""",
+    "devsecops.md": """## Architectural Blueprint: Cloud Native Software Supply Chain Security (SLSA L3, Syft, Trivy, Cosign and Kyverno)
+
+!!! info "Signing Without Admission Enforcement Leaves Clusters Vulnerable — Close the Loop From Commit to Immutable `@sha256` Execution"
+    Securing modern software delivery means uniting **[SLSA Level 3](https://slsa.dev/)** non-falsifiable hermetic CI provenance (using short-lived **OIDC** tokens instead of static registry keys), **[Syft (`anchore/syft`)](https://github.com/anchore/syft)** SPDX/CycloneDX SBOM generation, **[Trivy](https://trivy.dev/docs/latest/)** CVE/VEX gates, **[Sigstore Cosign](https://docs.sigstore.dev/)** keyless Fulcio + Rekor signing/attestation, and **[Kyverno](https://kyverno.io/docs/)** runtime verification rejecting mutable `:latest` tags.
+
+| Stage | Control / Tool | Artifact Generated / Verified | Keyless Security Guarantee |
+| :--- | :--- | :--- | :--- |
+| **1. Source Integrity** | Signed commits, `CODEOWNERS`, dependency lockfiles (`go.sum`, `package-lock.json`) | Verified base digests &amp; pinned lockfiles | Eliminates unreviewed PR/dependency drift |
+| **2. Hermetic CI Build** | Ephemeral GitHub Actions / Tekton Chains + `id-token: write` OIDC | **SLSA v1.0 Build Provenance** | Zero long-lived CI secrets; non-falsifiable builder metadata |
+| **3. SBOM and CVE Gate** | **[Syft](https://github.com/anchore/syft)** + **[Trivy](https://trivy.dev/docs/latest/)** (`--exit-code 1` + VEX) | **SPDX / CycloneDX SBOM** + SARIF | Blocks `CRITICAL`/`HIGH` fixable CVEs pre-push |
+| **4. Sign &amp; Attest** | **[Sigstore Cosign](https://docs.sigstore.dev/)** + Fulcio + Rekor (`@sha256:...`) | `.sig` + `.att` OCI Referrers | Ephemeral 10-min OIDC certs logged to transparency log |
+| **5. Runtime Admission** | **[Kyverno `verifyImages`](https://kyverno.io/docs/policy-types/cluster-policy/verify-images/)** | Signature + OIDC issuer + SLSA/SBOM attestation | Mutates tags to immutable **`@sha256`**, blocks unsigned Pods |
+
+```yaml
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: verify-slsa-signed-images
+spec:
+  validationFailureAction: Enforce
+  background: false
+  rules:
+    - name: verify-cosign-oidc-and-attestation
+      match:
+        any:
+          - resources:
+              kinds: ["Pod"]
+              namespaces: ["payments-prod"]
+      verifyImages:
+        - imageReferences: ["ghcr.io/example-org/*"]
+          mutateDigest: true
+          verifyDigest: true
+          attestors:
+            - entries:
+                - keyless:
+                    subject: "https://github.com/example-org/*"
+                    issuer: "https://token.actions.githubusercontent.com"
+                    rekor:
+                      url: "https://rekor.sigstore.dev"
+```
+
+*What to Notice:* **Signing an image in CI accomplishes nothing if the cluster admits unsigned `:latest` tags**, ensure admission policies cover `initContainers` and `ephemeralContainers` too, and evaluate **private Sigstore / Harbor trust** when internal microservice metadata cannot appear in public transparency logs.
+
+### Supply Chain Official Documentation
+
+- **[SLSA Framework (`slsa.dev`)](https://slsa.dev/)** — Build Levels 1–3, provenance format, and hermetic build requirements.
+- **[Sigstore Cosign Docs](https://docs.sigstore.dev/)** — Keyless Fulcio X.509 signing, Rekor transparency log, and OCI attestations.
+- **[Anchore Syft (`anchore/syft`)](https://github.com/anchore/syft)** &amp; **[Trivy Documentation](https://trivy.dev/docs/latest/)** ([GitHub](https://github.com/aquasecurity/trivy)) — SBOM generation and comprehensive vulnerability scanning.
+
+<center markdown="1">
+
+[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Policy-as-Code &amp; Admission Control](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper) · [GitOps Engines](gitops.md).*
+""",
+    "chaos-engineering.md": """## Architectural Blueprint: Cloud Native Chaos Engineering and Resilience Testing (LitmusChaos vs. Chaos Mesh vs. Cloud)
+
+!!! info "Prove Steady-State SLOs, PDB Drain Safety and EU DORA Failover Targets With Automated Stop Conditions"
+    Chaos experiments must never be uncontrolled outage drills. Pair **[LitmusChaos (`CNCF Incubating`)](https://litmuschaos.io/)** (GitOps/CI workflows + ChaosCenter scorecards) or **[Chaos Mesh (`CNCF Incubating`)](https://chaos-mesh.org/docs/)** (kernel/eBPF Pod, network jitter/partition, FUSE disk I/O, DNS, and clock-skew faults) with cloud-layer fault injectors (**[AWS Fault Injection Service](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** &amp; **[Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)**) behind mandatory **Prometheus / CloudWatch / Azure Monitor auto-abort stop conditions**.
+
+| Resilience Tool | Fault Scope &amp; Mechanism | Control Plane &amp; Automation | Primary Strengths |
+| :--- | :--- | :--- | :--- |
+| **[LitmusChaos](https://litmuschaos.io/)** (`CNCF Incubating`) | Pod delete, CPU/mem stress, HTTP/network faults via K8s CRDs | `ChaosEngine` + `ChaosExperiment` + ChaosCenter UI + Argo CI gates | Built-in steady-state probes (`HTTP`, `PromQL`, `K8s`) &amp; resilience scorecards |
+| **[Chaos Mesh](https://chaos-mesh.org/docs/)** (`CNCF Incubating`) | `PodChaos`, `NetworkChaos`, `IOChaos` (FUSE), `TimeChaos`, `DNSChaos` | `ChaosDaemon` DaemonSet + `Schedule` DAGs + Dashboard | Deep kernel/disk/clock fault fidelity for `CloudNativePG`, `Kafka`, and `etcd` |
+| **[AWS FIS](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** &amp; **[Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)** | Full **AZ blackhole**, managed RDS/SQL failover, EBS/Disk detach, API throttle | Native IAM/RBAC scopes + CloudWatch/Azure Monitor `StopConditions` | Proves infrastructure/control-plane &amp; cloud DB failover that Pod chaos misses |
+
+```yaml
+apiVersion: litmuschaos.io/v1alpha1
+kind: ChaosEngine
+metadata:
+  name: orders-api-pod-resilience
+  namespace: orders-staging
+spec:
+  engineState: "active"
+  chaosServiceAccount: litmus-admin-placeholder
+  appinfo:
+    appns: "orders-staging"
+    applabel: "app=orders-api"
+    appkind: "deployment"
+  experiments:
+    - name: pod-delete
+      spec:
+        probe:
+          - name: orders-health-slo
+            type: httpProbe
+            mode: Continuous
+            runProperties:
+              probeTimeout: 2s
+              interval: 5s
+              retry: 2
+            httpProbe/inputs:
+              url: "http://orders-api.orders-staging.svc:8080/healthz"
+              method:
+                get:
+                  criteria: "=="
+                  responseCode: "200"
+```
+
+*What to Notice:* **Never launch fault injection without an automated abort condition** (`&lt;30s` rollback on error-budget burn), restrict **`ChaosDaemon` RBAC** to isolated SRE/chaos namespaces, and run quarterly Game Days alongside **[Velero / VolSync restore tests](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience)** to satisfy **EU DORA** resilience audits with measured recovery numbers.
+
+### Chaos Engineering Official References
+
+- **[LitmusChaos Documentation](https://litmuschaos.io/)** — CNCF Incubating Kubernetes chaos workflows and resilience probes.
+- **[Chaos Mesh Documentation](https://chaos-mesh.org/docs/)** — Kernel/FUSE/eBPF fault injection CRDs (`NetworkChaos`, `IOChaos`, `TimeChaos`).
+- **[AWS Fault Injection Service Guide](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** &amp; **[Azure Chaos Studio Overview](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)** — Cloud-managed AZ, VM, and managed database fault simulation.
+
+<center markdown="1">
+
+[![Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. AWS FIS and Azure Chaos Studio by Nubenetes](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Kubernetes Backup &amp; DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AKS + Istio Upgrade 503 Outage RCA](kubernetes-troubleshooting.md) · [Observability &amp; AIOps](grafana.md).*
 """,
 }

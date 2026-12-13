@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">61 Blueprints</div>
+      <div class="hero-badge-title">68 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,863 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,666 curated references (80.8% density ratio).
-    - **Verified Online Links**: 13,497 / 17,666 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,755 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,566 / 17,666 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,166 / 2,256 (96.0%) repositories tracked (1,680 with verified open-source licenses)
+    - **V1 Base Archive**: 21,864 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,667 curated references (80.8% density ratio).
+    - **Verified Online Links**: 13,498 / 17,667 (76.4%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,756 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,567 / 17,667 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,167 / 2,257 (96.0%) repositories tracked (1,681 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -1291,13 +1291,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **61 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **57 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `61` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **68 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **64 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `68` vector diagrams by Cloud, Role, or Track.
 
-1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
-2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
+1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`15` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, and modern Gateway API + Istio Ambient networking.
+2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`9` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
-4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`13` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).
-5. **[Observability and AIOps](#observability-and-aiops)** (`6` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, and **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`).
+4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`15` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
+5. **[Observability and AIOps](#observability-and-aiops)** (`7` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), and **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.
 
@@ -1309,17 +1309,17 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `61` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `68` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (10 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (13 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
-| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` &amp; PDB drain/Istio sidecar 503 cascades, or cut EKS triage to `&lt;15s` with read-only AgentCore specialists. |
+| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[KEDA 0→N](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA/KEDA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` &amp; PDB drain/Istio sidecar 503 cascades, or cut EKS triage to `&lt;15s` with read-only AgentCore specialists. |
 | **Exiting VMware / running VMs on K8s** | **[KubeVirt vs. KubeSwift](#architecture-comparison-kubevirt-vs-kubeswift-for-enterprise-vms-kubernetes-on-kubernetes-and-ai-agent-sandboxes)** · **[OCP 5 / Harvester / Talos](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** | Standardize on **KubeVirt** (CNCF Graduated) via OCP 5, Harvester (RKE2), or Talos; track KubeSwift for zero-NIC AI microVMs. |
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
@@ -1327,7 +1327,9 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
 | **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** · **[Simulated Stacks &amp; CAF/WAF `v2.5.0`](#real-world-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization)** · **[State Recovery (`terrafound`)](#terraform-and-opentofu-state-recovery-and-hcp-exit-terrafound-vs-terraformer-vs-aztfexport)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters (or Day-0-to-Decommission CAF/WAF Azure Simulated Stacks without HCP lock-in), Crossplane/`Kro` for Day-2 IDP claims, and **`terrafound`** to rebuild lost AWS/HCP state read-only without running `apply`. |
 | **Canary / Blue-Green GitOps rollbacks** | **[Progressive Delivery: Argo vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** | Automate Gateway API weight shifting with Prometheus/OTel SLO gates via Argo Rollouts or non-invasive Flux Flagger. |
 | **Self-hosting LLMs on Kubernetes GPUs** | **[AI Inference &amp; GPU Scheduling](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Route by KV-cache prefix via Gateway API Inference Extension, queue with Kueue + `DRA`, and scale on `KV-Cache %` / `TTFT`. |
-| **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, and quarterly restore drills. |
+| **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Chaos Engineering &amp; Resilience](#cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, automated abort-gated Chaos drills, and quarterly restore proof. |
+| **Dense multi-tenancy or KaaS control planes** | **[Multi-Tenancy: Capsule vs. vCluster vs. Kamaji](#kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift)** · **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** | Pick **Capsule** for shared namespaces, **vCluster** for self-service CRD sandboxes, and **Kamaji / HyperShift** (`Control-Plane-as-Pods`) to cut CP VM overhead `60–75%` across dedicated workers. |
+| **Zero-Trust CNI, PKI, Policy &amp; SLSA L3** | **[CNI &amp; eBPF (`Cilium`)](#kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis)** · **[Zero-Trust PKI (`cert-manager`/`SPIFFE`)](#zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)** · **[Policy-as-Code (`CEL`/`Kyverno`/`OPA`)](#kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper)** · **[SLSA L3 Supply Chain](#cloud-native-software-supply-chain-security-slsa-l3-syft-sbom-trivy-sigstore-cosign-and-kyverno)** | Replace `iptables` with **Cilium eBPF**, attest workloads via **SPIFFE/cert-manager OIDC**, gate YAML via **Native CEL/Kyverno**, and enforce **Cosign `@sha256`** digests end-to-end. |
 | **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, keep GitOps repos read-only for AI (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |
 
 </details>
@@ -1614,6 +1616,43 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
   </div>
 </div>
 
+### Event-Driven and Scale-to-Zero Autoscaling: KEDA vs. HPA vs. VPA vs. Knative
+
+!!! info "Scale Queues and Bursty HTTP From Zero to Peak Safely — Pair HPA Stability With KEDA `ScaledObject` and Knative Concurrency"
+    Native **[HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** keeps stateless APIs warm (`>= 1` Pod), while **[KEDA (`CNCF Graduated`)](https://keda.sh/docs/latest/)** triggers `0 → N` scaling from `65+` queue/stream/PromQL/cron sources (`ScaledObject` &amp; batch `ScaledJob`), and **[Knative Serving (`CNCF Incubating`)](https://knative.dev/docs/)** scales synchronous HTTP/gRPC workloads `0 → N` via `Activator` buffering and per-request concurrency. Expand below or inspect the full YAML reference in [Autoscaling](kubernetes-autoscaling.md#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">KEDA (CNCF Graduated) · HPA v2 · VPA (Off Mode) · Knative Serving · Scale-to-Zero · ScaledJob</span>
+
+[📈 Open Full-Page Diagram ↗](images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">⚡ Expand Event-Driven &amp; Scale-to-Zero Autoscaling Blueprint (KEDA vs. HPA vs. VPA vs. Knative)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Event-Driven & Scale-to-Zero Autoscaling" }
+
+</div>
+
+1. **Queue &amp; Batch Event Scaling ([KEDA](https://keda.sh/docs/latest/) `ScaledObject` &amp; `ScaledJob`)**
+    - Activates `0 → 1` on Kafka lag, SQS, Azure Service Bus, RabbitMQ, or PromQL thresholds, delegates `1 → N` math cleanly to `HPA v2`, and suspends back to `0` after `cooldownPeriod`.
+2. **Serverless HTTP Concurrency ([Knative Serving](https://knative.dev/docs/) `Activator` + `KPA`)**
+    - Buffers cold HTTP calls in `Activator`, scales on exact `containerConcurrency` (`queue-proxy`), and keeps heavy JVM/LLM endpoints at `min-scale: 1` during business hours.
+3. **Production Pitfall to Avoid**: Always authenticate KEDA scalers with `TriggerAuthentication` (Workload Identity), cap `maxReplicaCount` to protect downstream RDS/DBs, and keep `VPA` strictly in `Off` mode when HPA/KEDA manages replicas.
+
+👉 [**Explore the full Event-Driven &amp; KEDA ScaledObject blueprint in Autoscaling →**](kubernetes-autoscaling.md#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)
+
+</details>
+
+  </div>
+</div>
+
 ### Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes
 
 !!! info "When to Switch from 1–2 VMs + Docker/Podman to Serverless Containers or AKS / EKS / GKE / OpenShift"
@@ -1745,6 +1784,43 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
   </div>
 </div>
 
+### Zero-Trust Workload Identity and PKI: cert-manager, trust-manager and SPIFFE SPIRE
+
+!!! info "Eliminate Static Credentials and Stale Root CAs — Combine Automated X.509 PKI With Cryptographic Workload Attestation"
+    Pair **[cert-manager (`CNCF Graduated`)](https://cert-manager.io/docs/)** + **[trust-manager](https://cert-manager.io/docs/trust/trust-manager/)** (automated Gateway TLS, webhook `cainjector`, and namespace CA distribution) with **[SPIFFE / SPIRE (`CNCF Graduated`)](https://spiffe.io/docs/latest/spiffe-about/overview/)** (**[SPIRE Docs](https://spiffe.io/docs/latest/spire-about/)**) attested `spiffe://` SVIDs and cloud OIDC Workload Identity so no workload ever reads static keys from Git or `Secret`s. Expand below or read the full architecture table in [Kubernetes Security](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">cert-manager · trust-manager · SPIFFE / SPIRE · X.509-SVID &amp; JWT-SVID · OIDC Workload Identity</span>
+
+[🔐 Open Full-Page Diagram ↗](images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand Zero-Trust Workload Identity &amp; PKI Blueprint (cert-manager &amp; SPIFFE/SPIRE)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Zero-Trust Workload Identity & PKI" }
+
+</div>
+
+1. **Automated TLS &amp; Trust Bundles ([cert-manager](https://cert-manager.io/docs/), [trust-manager](https://cert-manager.io/docs/trust/trust-manager/))**
+    - Provisions and renews ACME / Vault PKI / Private CA TLS certs via `Certificate` CRDs or zero-`etcd` CSI `tmpfs` mounts while keeping namespace trust bundles in sync.
+2. **Cryptographic Workload Identity ([SPIFFE / SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/), [SPIRE](https://spiffe.io/docs/latest/spire-about/))**
+    - Node &amp; workload attestation binds Pods/VMs directly to auto-rotated ~`1h` `X.509-SVID` &amp; `JWT-SVID` identities across hybrid multi-cluster meshes.
+3. **Production Pitfall to Avoid**: Use `DNS-01` or private Vault PKI in internal/air-gapped clusters where public `HTTP-01` fails, and align `spiffe://` Trust Domains cleanly before cross-cluster federation.
+
+👉 [**Explore the full Zero-Trust PKI &amp; SPIFFE/SPIRE blueprint in Kubernetes Security →**](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)
+
+</details>
+
+  </div>
+</div>
+
 ### Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP
 
 !!! info "Your Database Should Not Know the Internet Exists — Side-by-Side Hardening Across AWS, Azure and GCP"
@@ -1846,6 +1922,43 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
     - Bypasses HAProxy reloads via unprivileged **[`restricted-v2`](https://docs.okd.io/latest/authentication/managing-security-context-constraints.html)** Traefik v3 (`0 ms` atomic swaps, `TLSOption` East-West mTLS) while unifying multi-cloud ROSA/EKS/GKE routing and mutually exclusive security postures (`none` vs. `backend-tls` vs. `service-mesh`).
 
 👉 **Full Networking Blueprints:** [**OpenShift 4.20 Data Plane →**](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [**Unified FQDN &amp; 6-Engine Showdown →**](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [**Traefik v3 vs. Gateway API →**](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · **GitHub Repos:** [**`openshift-4-20-installation-day0-day2` ↗**](https://github.com/nubenetes/openshift-4-20-installation-day0-day2) · [**`cloudnative-ingress-mesh-lab` ↗**](https://github.com/nubenetes/cloudnative-ingress-mesh-lab) · [**`traefik-fqdn-management-poc-openshift-aws` ↗**](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [**`jenkins-2026` ↗**](https://github.com/nubenetes/jenkins-2026)
+
+</details>
+
+  </div>
+</div>
+
+### Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud CNIs
+
+!!! info "Your CNI Choice Governs `kube-proxy` Scale, IPAM Exhaustion, Overlay MTU and eBPF Runtime Visibility"
+    Compare **[Cilium (`CNCF Graduated`)](https://docs.cilium.io/en/stable/)** (kernel eBPF `O(1)` `kube-proxy` replacement, L7/DNS policies, Hubble &amp; **[Tetragon](https://tetragon.io/docs/)**), **[Project Calico](https://docs.tigera.io/calico/latest/about/)** (unencapsulated BGP + `iptables`/eBPF + Windows), **[OVN-Kubernetes](https://ovn-kubernetes.io/)** (OpenShift `UDN`, BGP EVPN &amp; hardware DPU offload), and native Cloud VPC CNIs (`AWS VPC CNI`, `Azure CNI Powered by Cilium`, `GKE Dataplane V2`). Expand below or read the full CNI trade-off matrix in [Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Cilium eBPF (CNCF Graduated) · Calico BGP/eBPF · OVN-Kubernetes · Cloud VPC CNIs · IPAM &amp; MTU</span>
+
+[🔌 Open Full-Page Diagram ↗](images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔌 Expand Kubernetes CNI &amp; eBPF Data Planes Blueprint (Cilium vs. Calico vs. OVN-Kubernetes)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes CNI and eBPF Data Planes Compared" }
+
+</div>
+
+1. **Kernel eBPF vs. Legacy `iptables` ([Cilium](https://docs.cilium.io/en/stable/), [Tetragon](https://tetragon.io/docs/))**
+    - Replaces `kube-proxy` `O(n)` netfilter chains with `O(1)` eBPF hash maps (`XDP`/`tc`), unlocks L7 DNS/`toFQDNs` rules, and streams flow telemetry via Hubble without Envoy sidecars.
+2. **BGP, Enterprise SDN &amp; Cloud VPCs ([Calico](https://docs.tigera.io/calico/latest/about/), [OVN-Kubernetes](https://ovn-kubernetes.io/))**
+    - Pick **Calico** for unencapsulated BGP racks and mixed Windows/Linux policy, **OVN-K8s** for OpenShift `UserDefinedNetworks` &amp; DPU offload, and native Cloud CNIs for lowest VPC latency.
+3. **Production Pitfall to Avoid**: Flannel alone ignores `NetworkPolicy`; plan VPC IPv4/Prefix Delegation headroom early and subtract VXLAN/Geneve/WireGuard encapsulation overhead from Pod MTU.
+
+👉 [**Explore the full CNI &amp; eBPF Data Planes matrix in Kubernetes Networking →**](kubernetes-networking.md#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis)
 
 </details>
 
@@ -2049,6 +2162,43 @@ Nubenetes curates **61 original, vendor-neutral visual architecture blueprints**
 3. **Production Pitfall to Avoid**: Never run Hosted Control Planes without strict `etcd` isolation and quota bounds per tenant—one noisy cluster's list/watch storm must not degrade sibling control planes.
 
 👉 [**Explore the full CAPI provider comparison matrix in Operators and Controllers →**](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas)
+
+</details>
+
+  </div>
+</div>
+
+### Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift
+
+!!! info "Match Tenant Isolation to Real Risk — Soft Namespace Groups (`Capsule`), Virtual APIs (`vCluster`), or Control-Plane-as-Pods (`Kamaji` / `HyperShift`)"
+    Compare **[Capsule (`CNCF Sandbox`)](https://projectcapsule.dev/)** (shared-cluster namespace tenant groups with zero extra control planes), **[vCluster](https://www.vcluster.com/docs/)** (isolated virtual API + SQLite/etcd inside host namespaces for custom CRDs &amp; fast CI), and **Hosted Control Planes** via **[Kamaji (`clastix/kamaji`)](https://github.com/clastix/kamaji)** ([Docs](https://kamaji.clastix.io/)) &amp; **[HyperShift](https://hypershift-docs.netlify.app/)** (`Control-Plane-as-Pods` over dedicated worker clusters, cutting CP VM overhead by `60–75%`). Expand below or inspect the full YAML and trade-off matrix in [Operators and Controllers](kubernetes-operators-controllers.md#architectural-blueprint-kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Capsule (CNCF Sandbox) · vCluster · Kamaji (Control-Plane-as-Pods) · HyperShift · KaaS Isolation</span>
+
+[🏗️ Open Full-Page Diagram ↗](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📦 Kamaji Repo ↗](https://github.com/clastix/kamaji){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏗️ Expand Kubernetes Multi-Tenancy &amp; Hosted Control Planes Blueprint (Capsule vs. vCluster vs. Kamaji)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Multi-Tenancy & Hosted Control Planes" }
+
+</div>
+
+1. **Shared Namespace vs. Virtual Control Plane ([Capsule](https://projectcapsule.dev/), [vCluster](https://www.vcluster.com/docs/))**
+    - Pick **Capsule** when squads only need isolated namespace groups on managed EKS/AKS/GKE; pick **vCluster** when dev/CI environments need independent CRDs and tenant `cluster-admin` safely.
+2. **Hosted Control-Plane-as-Pods ([Kamaji](https://kamaji.clastix.io/), [HyperShift](https://hypershift-docs.netlify.app/), [Gardener](https://gardener.cloud/docs/))**
+    - Runs `kube-apiserver`, scheduler &amp; controller-manager as Pods on a Tier-0 management cluster while tenant workloads run on dedicated bare-metal (`Metal3`) or `KubeVirt` (`CAPK`) nodes via Konnectivity.
+3. **Production Pitfall to Avoid**: Never share a single `etcd`/host kernel with untrusted workloads, and enforce strict APIServer/datastore rate limits on Kamaji management clusters so one noisy tenant cannot starve siblings.
+
+👉 [**Explore the full Multi-Tenancy &amp; Hosted Control Planes matrix in Operators and Controllers →**](kubernetes-operators-controllers.md#architectural-blueprint-kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift) · [📦 **Open `clastix/kamaji`** ↗](https://github.com/clastix/kamaji)
 
 </details>
 
@@ -3158,6 +3308,80 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper
+
+!!! info "Prevent Misconfigured Workloads Before `etcd` Persistence — Native In-Process CEL, YAML-First Kyverno, or Cross-Stack Rego Gatekeeper"
+    Pair **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** and built-in **[Kubernetes `ValidatingAdmissionPolicy` (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** (`&lt;1ms`, zero external webhooks) with **[Kyverno (`CNCF Incubating`)](https://kyverno.io/docs/)** (declarative YAML validate/mutate/generate + **Cosign** supply-chain checks) or **[OPA Gatekeeper (`CNCF Graduated`)](https://open-policy-agent.github.io/gatekeeper/website/docs/)** (Rego shared across K8s and Terraform Plan CI). Expand below or read the full admission matrix and CEL YAML in [Kubernetes Security](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Native K8s CEL · Kyverno (CNCF Incubating) · OPA Gatekeeper (CNCF Graduated) · Shift-Left CI</span>
+
+[📜 Open Full-Page Diagram ↗](images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📜 Expand Kubernetes Policy-as-Code &amp; Admission Control Blueprint (CEL vs. Kyverno vs. Gatekeeper)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Policy-as-Code & Admission Control" }
+
+</div>
+
+1. **Zero-Webhook Speed vs. Full Policy Automation ([Native CEL](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/), [Kyverno](https://kyverno.io/docs/))**
+    - Enforces fast baseline rules (`non-root`, `readOnlyRootFilesystem`) inside `kube-apiserver` via **CEL**, while **Kyverno** adds Pod default mutation, automatic namespace NetworkPolicy generation, and Cosign verification in plain YAML.
+2. **Unified Governance Across K8s &amp; IaC ([OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/docs/))**
+    - Shares `Rego` policies across Kubernetes Admission Webhooks, Envoy authz, and Pull Request `terraform plan` validation (`conftest`).
+3. **Production Pitfall to Avoid**: Exempt `kube-system`/CNI namespaces, roll out rules in `Audit`/`Warn` mode first, bound webhook timeouts (`3–5s`), and validate policies in PR CI before **Argo CD** hits admission denials.
+
+👉 [**Explore the full Policy-as-Code CEL YAML vs. Kyverno vs. Gatekeeper matrix in Kubernetes Security →**](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper)
+
+</details>
+
+  </div>
+</div>
+
+### Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno
+
+!!! info "Close the Gap Between CI Signing and Production Admission — Enforce OIDC Provenance, SBOMs and Immutable `@sha256` Digests"
+    Chain **[SLSA Level 3](https://slsa.dev/)** hermetic OIDC builds (`zero static registry keys`), **[Syft (`anchore/syft`)](https://github.com/anchore/syft)** SPDX/CycloneDX SBOMs, **[Trivy](https://trivy.dev/docs/latest/)** CVE/VEX gates, **[Sigstore Cosign](https://docs.sigstore.dev/)** keyless Fulcio + Rekor signing, and **[Kyverno](https://kyverno.io/docs/)** cluster admission rejecting mutable `:latest` tags. Expand below or inspect the full attestation matrix and Kyverno YAML in [DevSecOps](devsecops.md#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">SLSA Level 3 · OIDC Keyless · Syft SBOM · Trivy VEX · Sigstore Cosign + Rekor · Kyverno Digest Pin</span>
+
+[🔏 Open Full-Page Diagram ↗](images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔏 Expand Cloud Native Supply Chain Security Blueprint (SLSA L3, Syft, Trivy, Cosign &amp; Kyverno)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cloud Native Supply Chain Security (SLSA L3)" }
+
+</div>
+
+1. **Hermetic OIDC Provenance &amp; SBOMs ([SLSA](https://slsa.dev/), [Syft](https://github.com/anchore/syft), [Trivy](https://trivy.dev/docs/latest/))**
+    - Builds inside ephemeral OIDC-authenticated runners without long-lived keys, attaches CycloneDX/SPDX SBOMs as OCI referrers, and blocks critical fixable CVEs pre-push.
+2. **Keyless Signing &amp; Cluster Enforcement ([Sigstore Cosign](https://docs.sigstore.dev/), [Kyverno](https://kyverno.io/docs/))**
+    - Fulcio + Rekor issue auditable short-lived signatures for `@sha256` digests, and Kyverno verifies OIDC issuer/repo predicates while mutating Pod tags to immutable digests.
+3. **Production Pitfall to Avoid**: Signing in CI without cluster admission verification leaves unsigned `:latest` Pods unblocked—cover `initContainers` and use private trust anchors where internal org metadata stays sovereign.
+
+👉 [**Explore the full SLSA L3, Syft, Trivy &amp; Cosign Kyverno blueprint in DevSecOps →**](devsecops.md#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno)
+
+</details>
+
+  </div>
+</div>
+
 ## Observability and AIOps
 
 ### Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability
@@ -3382,6 +3606,43 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 3. **Production Pitfall to Avoid — Validate PDB Math Before Maintenance**: Rebalancing `maxUnavailable` to `minAvailable` unblocks node drains only when `minAvailable &lt; spec.replicas` (pair `minAvailable: 1` or `maxUnavailable: 1` with `replicas >= 2` and test drains in staging).
 
 👉 [**Explore the full 4-stage RCA, PDB math table &amp; canary upgrade CLI in Kubernetes Troubleshooting →**](kubernetes-troubleshooting.md#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew)
+
+</details>
+
+  </div>
+</div>
+
+### Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud
+
+!!! info "Test Steady-State SLOs, PodDisruptionBudgets and EU DORA Failover Targets With Automated Stop Conditions"
+    Pair **[LitmusChaos (`CNCF Incubating`)](https://litmuschaos.io/)** (GitOps/CI workflows + ChaosCenter scorecards) and **[Chaos Mesh (`CNCF Incubating`)](https://chaos-mesh.org/docs/)** (kernel/FUSE Pod, network jitter/partition, DNS, and clock faults) with cloud-layer injectors (**[AWS Fault Injection Service](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** &amp; **[Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)**) behind mandatory **Prometheus / CloudWatch / Azure Monitor auto-abort stop conditions**. Expand below or read the full resilience playbook in [Chaos Engineering](chaos-engineering.md#architectural-blueprint-cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">LitmusChaos (CNCF) · Chaos Mesh (CNCF) · AWS FIS · Azure Chaos Studio · Auto-Abort Probes · EU DORA</span>
+
+[🧪 Open Full-Page Diagram ↗](images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧪 Expand Cloud Native Chaos Engineering &amp; Resilience Testing Blueprint (LitmusChaos vs. Chaos Mesh vs. Cloud)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. AWS FIS and Azure Chaos Studio by Nubenetes](images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cloud Native Chaos Engineering & Resilience Testing" }
+
+</div>
+
+1. **Kubernetes Pod, Kernel &amp; GitOps Faults ([LitmusChaos](https://litmuschaos.io/), [Chaos Mesh](https://chaos-mesh.org/docs/))**
+    - Validates `PDB`, timeout, and retry behavior under Pod eviction, network partition, DNS blackholes, disk fsync stalls, and clock skew via GitOps-driven probes and resilience scorecards.
+2. **Cloud Availability Zone &amp; Managed DB Failover ([AWS FIS](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html), [Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview))**
+    - Exercises real multi-AZ isolation, RDS/Azure SQL failovers, and EBS/Managed Disk detaches that Pod-level chaos tools cannot simulate.
+3. **Production Pitfall to Avoid**: Never inject faults without an automated `&lt;30s` stop condition wired to PromQL/CloudWatch/Azure Monitor, and pair quarterly Game Days with Velero/VolSync restore proof for **EU DORA** compliance.
+
+👉 [**Explore the full LitmusChaos vs. Chaos Mesh vs. Cloud Resilience blueprint in Chaos Engineering →**](chaos-engineering.md#architectural-blueprint-cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud)
 
 </details>
 
@@ -4027,7 +4288,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1401 resources">De Facto Standard<span class="v2-heat-n">1401</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1402 resources">De Facto Standard<span class="v2-heat-n">1402</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -4040,7 +4301,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1672 resources">Emerging<span class="v2-heat-n">1672</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1599 resources">Enterprise-Stable<span class="v2-heat-n">1599</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1600 resources">Enterprise-Stable<span class="v2-heat-n">1600</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
@@ -4052,7 +4313,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#go-javascript-content" title="2 resources">Go / Javascript<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content" title="2 resources">Go / Yaml<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#go-content" title="1036 resources">Go<span class="v2-heat-n">1036</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#go-content" title="1037 resources">Go<span class="v2-heat-n">1037</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content-2" title="3 resources">Go/Yaml<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
@@ -4071,7 +4332,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="94 resources">HYPERVISOR<span class="v2-heat-n">94</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="95 resources">HYPERVISOR<span class="v2-heat-n">95</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
@@ -4187,4 +4448,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 61 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 68 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

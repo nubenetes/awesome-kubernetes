@@ -91,6 +91,56 @@ description: "Top Kubernetes Autoscaling resources for 2026, AI-ranked: Karpente
 - **[Azure AKS Node Autoprovisioning (NAP)](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** — Karpenter-powered managed node provisioning on Azure Kubernetes Service.
 - **[Kubernetes Resource Management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)** — Defining accurate CPU and memory `requests` and `limits` for predictable autoscaling.
 
+## Architectural Blueprint: Event-Driven and Scale-to-Zero Autoscaling (KEDA vs. HPA vs. VPA vs. Knative)
+
+!!! info "Scale to Zero on Idle Queues and Bursty HTTP — Without Losing HPA Stability or Downstream Database Health"
+    **[Kubernetes HPA](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** excels at keeping stateless HTTP Pods warm (`1 → N` on CPU/memory), whereas **[KEDA (`CNCF Graduated`)](https://keda.sh/docs/latest/)** brings **`0 → N` event-driven scaling** across `65+` queue, streaming, Prometheus, and cron triggers (`ScaledObject` &amp; batch `ScaledJob`), and **[Knative Serving (`CNCF Incubating`)](https://knative.dev/docs/)** delivers **serverless HTTP request concurrency (`0 → N`)** with `Activator` buffering and immutable `Revision` canary routing.
+
+| Engine | Minimum Replicas | Primary Scaling Signal | Control Loop / Activation | Best Production Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **Native `HPA v2`** | `>= 1` (Always warm) | CPU, Memory, Custom/External Metrics | `15s` Metrics Server sync loop | Core stateless REST/gRPC APIs requiring zero cold start |
+| **`KEDA` (`ScaledObject` / `ScaledJob`)** | **`0` to `N`** | `65+` Scalers (Kafka lag, SQS, Service Bus, PromQL, Cron) | `KEDA Operator` (`0↔1`) + `Metrics Adapter → HPA` (`1↔N`) | Queue workers, event consumers, batch jobs, overnight FinOps shutdown |
+| **`Knative Serving` (`KPA`)** | **`0` to `N`** | In-flight HTTP/gRPC concurrency &amp; RPS per `Revision` | `Activator` holds HTTP requests during cold boot + `queue-proxy` | Burst webhooks, developer functions, internal serverless HTTP apps |
+| **`VPA` (`Off` Mode) + `Karpenter`** | Pod `requests` + Nodes | Historical CPU/Mem + `Pending` Pod bin-packing | Vertical right-sizing recs + just-in-time `NodeClaim` provisioning | Pairing accurate Pod sizing with fast scale-down consolidation |
+
+```yaml
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: orders-worker-scaler
+  namespace: orders-prod
+spec:
+  scaleTargetRef:
+    name: orders-consumer
+  pollingInterval: 15
+  cooldownPeriod: 300
+  minReplicaCount: 0
+  maxReplicaCount: 20
+  triggers:
+    - type: kafka
+      metadata:
+        bootstrapServers: kafka-bootstrap.kafka.svc:9092
+        consumerGroup: orders-fulfillment
+        topic: orders.created
+        lagThreshold: "50"
+      authenticationRef:
+        name: kafka-workload-auth
+```
+
+*What to Notice:* Always bind broker credentials via KEDA **`TriggerAuthentication` (Workload Identity)**, cap **`maxReplicaCount`** so consumer spikes never overload downstream PostgreSQL/RDS pools, set **`min-scale: "1"` on slow-booting JVM/AI images**, and keep VPA in **`Off` (recommendation) mode** whenever HPA or KEDA owns replicas.
+
+### Event-Driven &amp; Serverless Autoscaling Docs
+
+- **[KEDA Official Documentation](https://keda.sh/docs/latest/)** — Kubernetes Event-driven Autoscaling (`ScaledObject`, `ScaledJob`, and `TriggerAuthentication`).
+- **[Knative Serving Documentation](https://knative.dev/docs/)** — Serverless HTTP autoscaling (`KPA`), `Activator`, and revision traffic splitting.
+- **[Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)** — Core HPA v2 algorithm, stabilization windows, and scaling policies.
+
+<center markdown="1">
+
+[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)
+
+</center>
+
 *Cross-Linked Hubs: [Cloud FinOps](finops.md) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [AWS Landing Zones &amp; EKS](aws.md) · [Azure Landing Zones &amp; AKS](azure.md).*
 
 

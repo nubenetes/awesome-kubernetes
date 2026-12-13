@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Kubernetes Multi-Tenancy &amp; Hosted Control Planes</title>
+  <desc id="desc">Capsule (Shared Namespace Groups) vs. vCluster (Virtual Synced K8s) vs. Kamaji &amp; HyperShift (Control-Plane-as-Pods)</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; fill: #7DD3FC; }
+      .t-pill { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="26" width="1528" height="106" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="42" width="380" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="59" class="t-badge">BLUEPRINT #62 · TRACK 2 · MULTI-TENANCY &amp; KaaS</text>
+  <text x="58" y="95" class="t-h1">Kubernetes Multi-Tenancy &amp; Hosted Control Planes</text>
+  <text x="58" y="119" class="t-sub">Capsule (Shared Namespace Groups) vs. vCluster (Virtual Synced K8s) vs. Kamaji &amp; HyperShift (Control-Plane-as-Pods)</text>
+  <rect x="36" y="152" width="488" height="690" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="58" y="172" width="230" height="24" rx="12" fill="#38BDF8"/>
+  <text x="173" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1. SOFT / NAMESPACE TENANCY</text>
+<text x="58" y="222" class="t-card-h">Capsule (CNCF Sandbox)</text>
+<text x="58" y="245" class="t-muted">Tenant CRD Grouping Across One Shared Cluster</text>
+  <rect x="58" y="266" width="444" height="118" rx="12" fill="#13223D" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="74" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Single Shared Control Plane</text>
+  <text x="74" y="314" class="t-body">kube-apiserver + etcd + Scheduler + Controller Manager</text>
+  <text x="74" y="335" class="t-body">One shared cluster upgrades once for all tenants</text>
+  <text x="74" y="356" class="t-body">Capsule Operator enforces Tenant ownership &amp; Admission</text>
+<line x1="280" y1="384" x2="280" y2="412" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <rect x="58" y="416" width="212" height="165" rx="12" fill="#0B162B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Tenant Alpha Group</text>
+  <text x="74" y="464" class="t-body">ns: alpha-dev / prod</text>
+  <text x="74" y="485" class="t-body">ResourceQuota + Limit</text>
+  <text x="74" y="506" class="t-body">Default Deny NetPol</text>
+  <text x="74" y="527" class="t-body">Pinned StorageClass</text>
+  <text x="74" y="548" class="t-body">Assigned IngressClass</text>
+  <rect x="290" y="416" width="212" height="165" rx="12" fill="#0B162B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="306" y="442" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#F8FAFC;">Tenant Beta Group</text>
+  <text x="306" y="464" class="t-body">ns: beta-dev / prod</text>
+  <text x="306" y="485" class="t-body">Isolated Namespace RBAC</text>
+  <text x="306" y="506" class="t-body">Dedicated NodeSelector</text>
+  <text x="306" y="527" class="t-body">Image Registry Policy</text>
+  <text x="306" y="548" class="t-body">Cross-Tenant Blocked</text>
+  <rect x="58" y="600" width="444" height="222" rx="12" fill="#0D1729" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="74" y="626" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#BAE6FD;">Operational Profile &amp; Sweet Spot</text>
+  <text x="74" y="648" class="t-body">Extra CP Overhead: ~0 extra control-plane pods</text>
+  <text x="74" y="669" class="t-body">CRD Freedom: Shared cluster-scoped CRDs only</text>
+  <text x="74" y="690" class="t-body">Blast Radius: Single shared kube-apiserver &amp; etcd</text>
+  <text x="74" y="711" class="t-body">Best For: Internal enterprise dev teams sharing</text>
+  <text x="74" y="732" class="t-body">managed EKS / AKS / GKE / OpenShift fleets without</text>
+  <text x="74" y="753" class="t-body">spinning up separate clusters per squad.</text>
+  <text x="74" y="774" class="t-body">Caution: No independent K8s minor version per tenant.</text>
+  <rect x="556" y="152" width="488" height="690" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="578" y="172" width="236" height="24" rx="12" fill="#A78BFA"/>
+  <text x="696" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2. VIRTUAL CONTROL PLANES</text>
+<text x="578" y="222" class="t-card-h">vCluster (Virtual K8s-on-K8s)</text>
+<text x="578" y="245" class="t-muted">Full Virtual API Server Running Inside Host Namespace</text>
+  <rect x="578" y="266" width="444" height="158" rx="12" fill="#1C1838" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="594" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Tenant Virtual Control Plane Pod</text>
+  <text x="594" y="314" class="t-body">Dedicated virtual kube-apiserver + controller-manager</text>
+  <text x="594" y="335" class="t-body">Embedded SQLite / Kine / etcd per virtual cluster</text>
+  <text x="594" y="356" class="t-body">Tenant admins hold full cluster-admin inside vCluster</text>
+  <text x="594" y="377" class="t-body">Independent K8s version skew &amp; custom CRDs safely</text>
+<line x1="800" y1="424" x2="800" y2="454" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrViolet)"/>
+  <rect x="578" y="458" width="444" height="124" rx="12" fill="#14142E" stroke="#8B5CF6" stroke-width="1.4"/>
+  <text x="594" y="484" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#C4B5FD;">vCluster Syncer -&gt; Host Worker Execution</text>
+  <text x="594" y="506" class="t-body">Intercepts Pods, Services, ConfigMaps, Secrets &amp; PVCs</text>
+  <text x="594" y="527" class="t-body">Schedules real Pods inside a single Host Namespace</text>
+  <text x="594" y="548" class="t-body">Optional Isolated Mode (Dedicated NetworkPolicy + Nodes)</text>
+  <rect x="578" y="600" width="444" height="222" rx="12" fill="#0D1729" stroke="#4C1D95" stroke-width="1.4"/>
+  <text x="594" y="626" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Operational Profile &amp; Sweet Spot</text>
+  <text x="594" y="648" class="t-body">Extra CP Overhead: 1-3 lightweight Pods per vCluster</text>
+  <text x="594" y="669" class="t-body">CRD Freedom: Full tenant CRDs without polluting Host</text>
+  <text x="594" y="690" class="t-body">Blast Radius: Isolated API state; shared Host kernel</text>
+  <text x="594" y="711" class="t-body">Best For: Ephemeral PR/CI environments, SaaS dev</text>
+  <text x="594" y="732" class="t-body">sandboxes, CRD experimentation, and fast multi-team</text>
+  <text x="594" y="753" class="t-body">isolation inside one underlying Kubernetes cluster.</text>
+  <text x="594" y="774" class="t-body">Caution: Heavy sync traffic requires careful host quotas.</text>
+  <rect x="1076" y="152" width="488" height="690" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="1098" y="172" width="264" height="24" rx="12" fill="#34D399"/>
+  <text x="1230" y="188" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3. HOSTED CONTROL-PLANE-AS-PODS</text>
+<text x="1098" y="222" class="t-card-h">Kamaji &amp; HyperShift (CAPI HCP)</text>
+<text x="1098" y="245" class="t-muted">Standard K8s API Pods Managing Separate Worker Nodes</text>
+  <rect x="1098" y="266" width="444" height="166" rx="12" fill="#0D2622" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1114" y="292" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Tier-0 Management Cluster (CP-as-Pods)</text>
+  <text x="1114" y="314" class="t-body">Kamaji TenantControlPlane Deployment (API + CM + Sched)</text>
+  <text x="1114" y="335" class="t-body">HyperShift HostedCluster Operator (OpenShift HCP)</text>
+  <text x="1114" y="356" class="t-body">Shared Multi-Tenant etcd / PostgreSQL Keyspace Datastore</text>
+  <text x="1114" y="377" class="t-body">60-75% lower CP footprint vs. 3x control-plane VMs</text>
+<line x1="1320" y1="432" x2="1320" y2="462" stroke="#34D399" stroke-width="2" marker-end="url(#arrEmerald)"/>
+  <rect x="1098" y="466" width="444" height="116" rx="12" fill="#0B1E1B" stroke="#059669" stroke-width="1.4"/>
+  <text x="1114" y="492" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#6EE7B7;">Separate Tenant Worker Fleet (Zero Shared Kernel)</text>
+  <text x="1114" y="514" class="t-body">Konnectivity / VPN tunnel bridges CP Pods &lt;-&gt; Workers</text>
+  <text x="1114" y="535" class="t-body">Workers run on KubeVirt (CAPK), Metal3 Bare-Metal, BYOH</text>
+  <rect x="1098" y="600" width="444" height="222" rx="12" fill="#0D1729" stroke="#065F46" stroke-width="1.4"/>
+  <text x="1114" y="626" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Operational Profile &amp; Sweet Spot</text>
+  <text x="1114" y="648" class="t-body">Control-Plane Readiness: Sub-minute Deployment rollout</text>
+  <text x="1114" y="669" class="t-body">CRD &amp; Kernel Freedom: 100% dedicated CNI &amp; Worker nodes</text>
+  <text x="1114" y="690" class="t-body">Blast Radius: Tenant workload crash never hits Host CP</text>
+  <text x="1114" y="711" class="t-body">Best For: Dense Kubernetes-as-a-Service (KaaS) IDPs,</text>
+  <text x="1114" y="732" class="t-body">sovereign/bare-metal multi-tenant fleets, &amp; edge sites.</text>
+  <text x="1114" y="753" class="t-body">Caution: Tier-0 management cluster HA &amp; etcd backups</text>
+  <text x="1114" y="774" class="t-body">are mission-critical to protect all hosted tenants.</text>
+  <rect x="36" y="862" width="1528" height="184" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="58" y="894" class="t-card-h">Architect Decision Matrix: Picking the Right Multi-Tenancy Boundary</text>
+  <rect x="58" y="912" width="472" height="116" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="74" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#7DD3FC;">Pick Capsule (Soft Multi-Tenancy)</text>
+  <text x="74" y="960" class="t-body">Teams only need isolated Namespaces + quotas</text>
+  <text x="74" y="981" class="t-body">No custom cluster-scoped CRDs per squad needed</text>
+  <text x="74" y="1002" class="t-body">Zero desire to operate extra control planes</text>
+  <rect x="564" y="912" width="472" height="116" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="580" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#DDD6FE;">Pick vCluster (Virtual Clusters)</text>
+  <text x="580" y="960" class="t-body">Dev/CI environments need custom CRDs &amp; cluster-admin</text>
+  <text x="580" y="981" class="t-body">Must scale hundreds of ephemeral preview clusters fast</text>
+  <text x="580" y="1002" class="t-body">Host CNI + worker nodes can stay safely shared</text>
+  <rect x="1070" y="912" width="472" height="116" rx="12" fill="#0E231F" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1086" y="938" style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;fill:#A7F3D0;">Pick Kamaji / HyperShift (Hosted CP)</text>
+  <text x="1086" y="960" class="t-body">Tenants need dedicated K8s nodes, CNI &amp; kernel tuning</text>
+  <text x="1086" y="981" class="t-body">Eliminate 3x idle CP VMs per cluster in KaaS / Metal3</text>
+  <text x="1086" y="1002" class="t-body">Aligns directly with Cluster API (CAPI) FleetOps</text>
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Vendor-Neutral Cloud Native Reference (nubenetes.com)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: clastix/kamaji · projectcapsule.dev · vcluster.com · hypershift-docs</text>
+</svg>
