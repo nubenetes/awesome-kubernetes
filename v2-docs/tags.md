@@ -60,7 +60,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1402 resources">De Facto Standard<span class="v2-heat-n">1402</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1403 resources">De Facto Standard<span class="v2-heat-n">1403</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -222,7 +222,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Maturity and Quality
 
-1. [De Facto Standard](#de-facto-standard) (1402 resources)
+1. [De Facto Standard](#de-facto-standard) (1403 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1600 resources)
 1. [Emerging](#emerging) (1672 resources)
 1. [Guide](#guide) (1253 resources)
@@ -246,7 +246,7 @@ Resources indexed by their primary source language or document format.
 ## De Facto Standard {#de-facto-standard}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1402 resources under De Facto Standard</summary>
+<summary>Click to view top 60 of 1403 resources under De Facto Standard</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==Markdown Cheat Sheet 4==](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[MARKDOWN CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
@@ -309,7 +309,7 @@ Resources indexed by their primary source language or document format.
   - **(2023)** [==github.com/openai/openai-cookbook: OpenAI Cookbook==](https://github.com/openai/openai-cookbook) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> — *Go to [Section](./ai-eng-core-stack.md)*
   - **(2023)** [==github.com/microsoft/ML-For-Beginners: Machine Learning for Beginners' - A Curriculum==](https://github.com/microsoft/ML-For-Beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> — *Go to [Section](./ai.md)*
 
-*... and 1342 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1343 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

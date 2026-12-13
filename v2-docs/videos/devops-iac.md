@@ -465,7 +465,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=zdATyq_E2wXN7AC6&amp;list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">GitOps Guide to the Galaxy</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -486,7 +486,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=GBJtqv36O8bslj9z&amp;list=PLvBBnHmZuNQJeznYL2F-MpZYBUeLIXYEe" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">Jenkins Tutorials</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
@@ -1697,7 +1697,7 @@ Welcome to the **DevOps, IaC, and SRE** section of the V2 Video Hub. Explore cur
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="embed-lazy" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?si=fJvBV63-mjQ6S-Ht&amp;list=PL7sEPiUbBLo_iTds-NV-9Tu05Gg2Aj8N7" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <span class="video-lazy-playlist-badge">Official Vendor · Official Vendor Video Playlist</span>
         <div class="video-lazy-playlist-title">NetBox Zero To Hero</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>

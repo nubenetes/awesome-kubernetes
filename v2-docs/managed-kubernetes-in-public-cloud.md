@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Managed Kubernetes in Public Cloud"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 252
-fresh_2025_2026_count: 26
+resource_count: 253
+fresh_2025_2026_count: 27
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/managed-kubernetes-in-public-cloud.md"
@@ -63,6 +63,8 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **28-Part VMs & Docker to Kubernetes FinOps Playlist (1 Podcast + 6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 
+**Official Vendor Hands-On Course (Microsoft Learn)**: [🎓 **AKS for IT Admins — 36-Episode Series by Vinicius Apolinario (Starts with Ep 1.1: Why Containers? A VM Admin's Perspective)**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [📚 **7-Module Syllabus in Video Hub**](/videos/#official-cloud-vendor-video-courses-and-learning-playlists)
+
 
 ## Alternative Cloud
 
@@ -110,6 +112,9 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Terraform Boilerplates
 
   - **(2024)** [==Terraform Kubernetes Boilerplates 🌟==](https://nubenetes.com/terraform) <span class='md-tag md-tag--warning'>[HCL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A library of enterprise-stable Terraform templates configured specifically for modern Kubernetes environments (EKS, GKE, AKS). Includes pre-tested infrastructure specifications for VPC topologies, private nodes, and dynamic ingress setups.
+## Azure Training And Certifications
+
+  - **(2026)** [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
 ## CICD
 
 ### Application Packaging

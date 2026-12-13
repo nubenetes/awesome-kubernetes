@@ -533,6 +533,38 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("feeds/videos.xml?playlist_id=", enrich_src)
         self.assertIn("yt_unavailable_at", enrich_src)
 
+    def test_microsoft_learn_aks_for_it_admins_playlist_integration(self):
+        with open("v2-docs/videos/index.md", "r", encoding="utf-8") as f:
+            hub_md = f.read()
+        with open("v2-docs/videos/cloud-native.md", "r", encoding="utf-8") as f:
+            cn_md = f.read()
+        with open("v2-docs/index.md", "r", encoding="utf-8") as f:
+            idx_md = f.read()
+
+        # Dedicated Official Cloud Vendor section precedes @nubenetes NotebookLM tracks
+        vendor_heading = "## Official Cloud Vendor Video Courses and Learning Playlists"
+        nube_heading = "## Official Nubenetes NotebookLM Video Playlists"
+        self.assertIn(vendor_heading, hub_md)
+        self.assertIn(nube_heading, hub_md)
+        self.assertLess(hub_md.index(vendor_heading), hub_md.index(nube_heading))
+        self.assertIn("https://www.youtube.com/playlist?list=PLfdgU1_-HAx8", hub_md)
+        self.assertIn("https://img.youtube.com/vi/U-0idLC4JKA/hqdefault.jpg", hub_md)
+        for ep_marker in ("Ep 1.1", "Ep 2.1", "Ep 3.1", "Ep 4.1", "Ep 5.1", "Ep 6.1", "Ep 7.7"):
+            self.assertIn(ep_marker, hub_md)
+        self.assertNotIn("<iframe", hub_md)
+        # Keep official vendor playlist isolated from @nubenetes-only NotebookLM section
+        nube_section = hub_md[hub_md.index(nube_heading):]
+        self.assertNotIn("PLfdgU1_-HAx8", nube_section)
+
+        # Homepage Spotlight renders PLfdgU1_-HAx8 cleanly inside the 3-card row with Ep 1.1 thumb
+        self.assertIn('href="/videos/#official-cloud-vendor-video-courses-and-learning-playlists"', idx_md)
+        self.assertIn("https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg", idx_md)
+        self.assertIn("https://www.youtube.com/playlist?list=PLfdgU1_-HAx8", idx_md)
+
+        # Track subpage labels Microsoft Learn playlist accurately (not misattributed to @nubenetes)
+        self.assertIn("Microsoft Learn · Official Vendor Video Playlist", cn_md)
+        self.assertIn("data-video-id=\"playlist-PLfdgU1_-HAx8\"", cn_md)
+
 
 if __name__ == "__main__":
     unittest.main()

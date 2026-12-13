@@ -240,6 +240,7 @@
       "repo_urls": [],
       "video_urls": [
         "https://www.youtube.com/playlist?list=PLfL-UbeVCZqs",
+        "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
         "https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA"
       ],
       "clouds": [
@@ -274,7 +275,9 @@
       "svg_count": 1,
       "deep_dive_url": "/azure/#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8"
+      ],
       "clouds": [
         "Azure",
         "Kubernetes & CNCF"

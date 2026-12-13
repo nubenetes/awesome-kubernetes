@@ -35,6 +35,21 @@ pinned_videos:
     language: "Spanish"
     stars: 5
     ai_summary: "Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns. [SPANISH CONTENT]"
+  - id: PLfdgU1_-HAx8
+    url: https://www.youtube.com/playlist?list=PLfdgU1_-HAx8
+    thumb_video_id: U-0idLC4JKA
+    hub_href: /videos/#official-cloud-vendor-video-courses-and-learning-playlists
+    order: 3
+    spotlight_label: "Microsoft Learn · AKS for IT Admins (36 Eps)"
+    badge: "OFFICIAL COURSE · MS LEARN"
+    company: "Microsoft Learn"
+    category: "Managed Kubernetes in Public Cloud"
+    technology: "Azure Kubernetes Service (AKS) for IT Admins"
+    title: "AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario translating VM, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security skills into production Azure Kubernetes Service (AKS) operations."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill

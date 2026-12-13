@@ -115,9 +115,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row">
 <div class="topic-heatmap__dim">Cloud Providers (Hyperscalers)</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/azure/" title="Azure — 414 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">414</span></a>
+<a class="topic-heatcell th-6" href="/azure/" title="Azure — 415 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">415</span></a>
 <a class="topic-heatcell th-6" href="/aws/" title="AWS — 395 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">395</span></a>
-<a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" title="Managed Kubernetes (Public Cloud) — 252 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">252</span></a>
+<a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" title="Managed Kubernetes (Public Cloud) — 253 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">253</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" title="AWS Security — 89 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">89</span></a>
 <a class="topic-heatcell th-4" href="/GoogleCloudPlatform/" title="Google Cloud Platform (GCP) — 77 resources"><span class="topic-heatcell__name">Google Cloud Platform (GCP)</span><span class="topic-heatcell__n">77</span></a>
@@ -393,11 +393,11 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AWS Serverless](./aws-serverless.md)** <span class="topic-count">48</span>
 - **[AWS Storage](./aws-storage.md)** <span class="topic-count">26</span>
 - **[AWS](./aws.md)** <span class="topic-count">395</span>
-- **[Azure](./azure.md)** <span class="topic-count">414</span>
+- **[Azure](./azure.md)** <span class="topic-count">415</span>
 - **[DigitalOcean](./digitalocean.md)** <span class="topic-count">12</span>
 - **[Edge Computing](./edge-computing.md)** <span class="topic-count">19</span>
 - **[IBM Cloud](./ibm_cloud.md)** <span class="topic-count">15</span>
-- **[Managed Kubernetes (Public Cloud)](./managed-kubernetes-in-public-cloud.md)** <span class="topic-count">252</span>
+- **[Managed Kubernetes (Public Cloud)](./managed-kubernetes-in-public-cloud.md)** <span class="topic-count">253</span>
 - **[Oracle Cloud (OCI)](./oraclecloud.md)** <span class="topic-count">6</span>
 - **[Public Cloud Solutions](./public-cloud-solutions.md)** <span class="topic-count">37</span>
 
