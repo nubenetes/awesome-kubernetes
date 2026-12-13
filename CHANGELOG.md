@@ -5,6 +5,41 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [[2.19.0]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.19.0) - 2026-12-13
+
+### Added
+
+- **Interactive `/blueprints/` Visual Gallery, 7-Track Architecture (`59` Original Vector SVGs) and Whole-Portal Sync ([PR #785](https://github.com/nubenetes/awesome-kubernetes/pull/785)–[PR #787](https://github.com/nubenetes/awesome-kubernetes/pull/787), [PR #792](https://github.com/nubenetes/awesome-kubernetes/pull/792), [PR #795](https://github.com/nubenetes/awesome-kubernetes/pull/795), [PR #796](https://github.com/nubenetes/awesome-kubernetes/pull/796))**:
+  - Shipped the filterable `/blueprints/` catalog (`v2-docs/blueprints.md`), `/api/blueprints.json` (`OKF v0.3`), normalized technical tags, `llms.txt` / `llms-full.txt` blueprint sections, homepage **Start Here and Track Guide** (4 Role-Based Learning Paths, 3-Step Study Loop, and 10-scenario folded Quick Decision Matrix), dynamic homepage counter computation (`{{BP_*}}` tokens), and `tests/test_blueprints_portal_sync.py` (`94` unit tests total).
+- **40+ New Production Architectural Blueprints and Dark-Slate Vector SVGs Across All 7 Domain Tracks ([PR #709](https://github.com/nubenetes/awesome-kubernetes/pull/709)–[PR #794](https://github.com/nubenetes/awesome-kubernetes/pull/794))**:
+  - *Track 1 (Foundations, Kubernetes and Multi-Cloud Security)*: Docker + Kubernetes (`#710`), Complete Pod Lifecycle (`#766`), Kubernetes `1.38` `KEP-4960` Stop Signals and `KEP-3541` StatefulSet Recreate (`#779`), HPA/VPA/CA (`#773`), Karpenter 6-Step Node Lifecycle (`#775`), VMs + Docker to Serverless/K8s (`#711`), Kubernetes Security in 9 Layers (`#752`), AWS/Azure/GCP 3-Tier Security Checklists (`#755`, `#756`), OpenShift 4.20 Data Plane / Unified FQDN / Traefik v3 vs. Gateway API (`#762`), and Shared Enterprise AKS (`#721`).
+  - *Track 2 (Virtualization, Multi-Cluster, Storage and Resilience)*: KubeVirt vs. KubeSwift + AI MicroVM Sandboxes (`#780`), Enterprise HCI and VMware-Exit Platforms (`OpenShift Virtualization 5`, `SUSE Harvester RKE2`, `Talos + KubeVirt`, `#784`), Cluster API Providers (`#781`), Rook-Ceph vs. Longhorn/OpenEBS (`#781`), and Backup/DR/EU DORA Resilience (`#785`).
+  - *Track 3 (AI Engineering, Agentic Architectures and RAG)*: Interactive 48-Concept AI Atlas widget on `/ai/` (`#716`, `#718`, `#719`), Zero-Trust Agentic Request Path (`#709`), Managed Hosted LangGraph and Customer-Managed AKS Foundry Agents (`#722`, `#753`), Google Cloud 8-Layer Enterprise Agent Stack (`Gemini 4` / `ADK 2.0`, `#758`, `#759`), LLM/AI Gateways Compared, and Self-Hosted GPU Inference Serving (`vLLM`/`KServe`/`DRA`/`Kueue`, `#785`).
+  - *Track 4 (IaC, GitOps and Platform Engineering)*: Promoted open flagship maps for **Nubenetes GKE Reference Platform (`jenkins-2026`)** (`#764`, `#765`, `#776`) and **Dual-Repo Azure Terraform & Simulated Stacks (`v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026)** (`#788`–`#791`); added Terraform/OpenTofu vs. Crossplane/Kro (`#785`), Imperative vs. Declarative IaC (`#761`), AI-Generated IaC DevSecOps (`#754`), Azure Managed DevOps Pools Private Terraform (`#757`), Ansible Playbook/Role/Collection (`#770`), Backstage + Jenkins Job DSL + JCasC (`#763`), Azure Pipelines YAML CI (`#777`), Argo CD Multi-Org GitHub App `repo-creds` (`#782`), GitOps Secrets Compared (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`, `#785`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`, `#785`), and **Multi-Agent Kubernetes and IaC Operations (`7` Agents, Zero Direct Prod Write Under GitOps)** (`#793`).
+  - *Track 5 (Observability and AIOps)*: Azure Observability Skills Plugin in VS Code and GitHub Copilot (`#760`), Two-Tier OpenTelemetry Collector FinOps Pipeline (`#785`), and **Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore** (`30 min → <15s p90`, `7` specialists / `44` read-only tools / Hub-and-Spoke STS IAM boundaries, `#794`).
+  - *Track 6 (APIs, Messaging, Streaming and Integration)*: 8 Software Architecture Patterns (`#772`), REST vs. Event-Driven (`#768`), REST vs. RESTful / Richardson HATEOAS (`#778`), Kafka vs. RabbitMQ Queue-vs-Log (`#732`, `#733`, `#767`), TIBCO BWCE on K8s/OpenShift vs. Kafka (`#734`), Notification System at Scale (`#771`), Azure Service Bus Claim-Check (`#783`), Change Data Capture (`#774`), and CloudNativePG vs. Managed DBaaS (`#785`).
+  - *Track 7 (AI-Era Delivery, Methodologies and Roles)*: Post-Scrum / Kanban WIP / AWS AI-DLC (`#724`, `#726`, `#728`), 2027 AI Product Manager 9 Capabilities (`#741`), and AI Software Factories 8-Step Blueprint (`#746`).
+- **Tabbed 16:9 Podcasts & Long-Form Deep Dives Strip, Zero-OAuth Podcast RSS and 1440p Series Sync ([PR #712](https://github.com/nubenetes/awesome-kubernetes/pull/712)–[PR #720](https://github.com/nubenetes/awesome-kubernetes/pull/720), [PR #731](https://github.com/nubenetes/awesome-kubernetes/pull/731), [PR #739](https://github.com/nubenetes/awesome-kubernetes/pull/739)–[PR #745](https://github.com/nubenetes/awesome-kubernetes/pull/745))**:
+  - Added tabbed `@nubenetes`-only Podcasts & Deep Dives homepage strip (expandable up to `20` per tab), zero-OAuth Podcast RSS discovery + Top-15 Podcasts drawer parity, `40` 1440p QHD YouTube podcast syncs, and clickable 16:9 covers for *VMs & Docker to K8s* (`PLfL-UbeVCZqs`), *48-Concept AI Atlas* (`PLaeTtfcGN1dw`), and *AI Software Factories* (`PLdo13p7J73n4`).
+- **Cross-Agent Governance, `07.3. Unit Tests` CI and `.github/copilot-instructions.md` ([PR #795](https://github.com/nubenetes/awesome-kubernetes/pull/795), [PR #796](https://github.com/nubenetes/awesome-kubernetes/pull/796))**:
+  - Codified **Mandate 62** (whole-portal blueprint sync + Option-A V1 zero-drift protocol), added `.github/copilot-instructions.md`, introduced `07.3.unit_tests.yml` (covering `v2-docs/` blueprint artifacts and `docs/images/**`), and published the dedicated `nubenetes-architecture-blueprints` skill.
+
+### Changed
+
+- **Streamlined Cross-Agent Docs and Compact `GEMINI.md` ([PR #796](https://github.com/nubenetes/awesome-kubernetes/pull/796))**:
+  - Refactored `CLAUDE.md` into a lightweight pointer referencing `AGENTS.md` and archived historical `GEMINI.md` phase logs into `ARCHITECTURE_HISTORY.md` (`63.7 KB → 39.5 KB`) so all 62 Core Mandates remain untruncated in agent contexts.
+- **CI/CD Hardening and CWV Optimization ([PR #792](https://github.com/nubenetes/awesome-kubernetes/pull/792))**:
+  - Pinned GitHub Actions to commit SHAs with explicit timeouts, enabled social-card caching, switched post-merge downstream triggers to active `gh workflow run` dispatch, and added lazy SVG loading inside folded homepage cards.
+- **Community & Catalog Contributions**:
+  - Merged community additions including *ZeroLog Proxy Converter* (Ingress NGINX to Gateway API) and `daimoniac/suppline` (Admission Control).
+
+### Fixed
+
+- **Strict `@nubenetes` Video Hub Scoping ([PR #744](https://github.com/nubenetes/awesome-kubernetes/pull/744), [PR #745](https://github.com/nubenetes/awesome-kubernetes/pull/745))**:
+  - Restricted Quick-Hit Shorts, Podcasts, and Long-Form Deep Dives homepage pools strictly to `@nubenetes` channel videos.
+- **PR Guardian and CI Resilience**:
+  - Hardened Gate 3 free-tier retry/multi-model fallback and retryable hold labeling, fixed `--repo` in checkout-less `gh workflow run`, restored Ubuntu APT fallback mirrors on AWS `ubuntu-26.04` deploy runners, fixed `07.3.unit_tests.yml` dependencies (`pymdown-extensions`, `twikit`), and corrected the Azure WAF URL in the dual-repo blueprint ([PR #791](https://github.com/nubenetes/awesome-kubernetes/pull/791)).
+
 ## [[2.18.0]](https://github.com/nubenetes/awesome-kubernetes/releases/tag/v2.18.0) - 2026-12-06
 
 ### Added
