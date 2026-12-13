@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" role="img" aria-labelledby="cc-title cc-desc">
+  <title id="cc-title">Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Broker</title>
+  <desc id="cc-desc">Vendor-neutral Nubenetes architectural diagram illustrating the Azure Service Bus Claim-Check Pattern with Private Endpoint Azure Blob Storage, lightweight 2 KB metadata pointers, Entra Managed Identity retrieval, Blob Lifecycle Management, and multi-cloud AWS SQS+S3, GCP Pub/Sub+GCS, and Kafka/RabbitMQ+Ceph RGW equivalents.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="cck-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="cck-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <marker id="cck-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="cck-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <marker id="cck-arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B" />
+    </marker>
+    <filter id="cck-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1100" fill="url(#cck-bg)" />
+  <rect x="16" y="16" width="1568" height="1068" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#cck-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26" font-weight="800" fill="#F8FAFC">Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads (&gt; 1 MB)</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Private Endpoint Blob Storage + Lightweight Pointer Metadata (&lt; 5 KB) + On-Demand Consumer Retrieval &amp; Lifecycle Cleanup</text>
+
+  <rect x="1288" y="36" width="272" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1424" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#E0F2FE">CLAIM-CHECK · SERVICE BUS</text>
+
+  <!-- Pills -->
+  <rect x="40" y="104" width="248" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="164" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Heavy Payload (25 MB) → Blob</text>
+
+  <rect x="300" y="104" width="238" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="419" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Pointer Msg (&lt; 5 KB) → Broker</text>
+
+  <rect x="550" y="104" width="242" height="28" rx="14" fill="#312E81" stroke="#6366F1" stroke-width="1.2" />
+  <text x="671" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#C7D2FE">Private Endpoint + Entra RBAC</text>
+
+  <rect x="804" y="104" width="234" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="921" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Blob Lifecycle Auto-Cleanup</text>
+
+  <!-- ZONE 1: READAPTED 4-STEP CLAIM-CHECK ARCHITECTURE FLOW -->
+  <rect x="36" y="148" width="1528" height="316" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#cck-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">1. END-TO-END CLAIM-CHECK EXECUTION FLOW (DATA PLANE VIA BLOB · CONTROL METADATA VIA SERVICE BUS)</text>
+
+  <!-- Producer Service (Left) -->
+  <rect x="56" y="256" width="256" height="148" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="184" y="286" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#F8FAFC">Producer Service</text>
+  <text x="184" y="312" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">API / ERP / Ingestion Pod</text>
+  <rect x="76" y="336" width="216" height="46" rx="7" fill="#0F172A" stroke="#F59E0B" />
+  <text x="184" y="359" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#FDE68A">25 MB JSON / XML Payload</text>
+
+  <!-- Private Endpoint Dashed Wrapper + Azure Blob Storage (Top-Center) -->
+  <rect x="524" y="192" width="484" height="114" rx="12" fill="#0B1528" stroke="#10B981" stroke-width="1.8" stroke-dasharray="7 5" />
+  <text x="766" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#6EE7B7">Azure Private Endpoint (publicNetworkAccess: Disabled)</text>
+  <rect x="550" y="230" width="432" height="62" rx="8" fill="#064E3B" stroke="#10B981" />
+  <text x="766" y="252" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#ECFDF5">Azure Blob Storage (Data Vault)</text>
+  <text x="766" y="275" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">Encrypted at rest · Checksum (SHA-256) · Lifecycle TTL</text>
+
+  <!-- Arrow 1: Producer -> Blob Storage -->
+  <line x1="296" y1="256" x2="516" y2="232" stroke="#10B981" stroke-width="2.4" marker-end="url(#cck-arrow-emerald)" />
+  <rect x="330" y="206" width="168" height="36" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="0.9" />
+  <text x="414" y="224" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#A7F3D0">1. Upload 25 MB (HTTPS)</text>
+
+  <!-- Return Arrow: Blob -> Producer (URI + Checksum) -->
+  <line x1="518" y1="266" x2="318" y2="290" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#cck-arrow-cyan)" />
+  <text x="424" y="294" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.3" font-weight="700" fill="#BAE6FD">Blob URI + SHA-256</text>
+
+  <!-- Azure Service Bus Queue / Topic (Center-Bottom) -->
+  <rect x="524" y="330" width="484" height="114" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="766" y="356" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#7DD3FC">Azure Service Bus Queue / Topic</text>
+  <rect x="550" y="376" width="432" height="50" rx="8" fill="#0F172A" stroke="#38BDF8" />
+  <text x="766" y="393" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#E0F2FE">Claim-Check Pointer (&lt; 5 KB): Blob URI + Correlation ID</text>
+  <text x="766" y="413" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Low broker RAM, predictable P99 latency &amp; fast DLQ handling</text>
+
+  <!-- Arrow 2: Producer -> Service Bus -->
+  <line x1="312" y1="362" x2="516" y2="384" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#cck-arrow-cyan)" />
+  <rect x="332" y="384" width="174" height="36" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="0.9" />
+  <text x="419" y="402" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#BAE6FD">2. Send 2 KB Pointer Msg</text>
+
+  <!-- Arrow 3a: Service Bus -> Consumer -->
+  <line x1="1008" y1="384" x2="1126" y2="354" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#cck-arrow-cyan)" />
+  <rect x="1014" y="384" width="110" height="34" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="0.9" />
+  <text x="1069" y="401" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#BAE6FD">3a. Read Pointer</text>
+
+  <!-- Arrow 3b: Consumer <-> Private Blob Storage -->
+  <line x1="1156" y1="274" x2="1016" y2="256" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#cck-arrow-amber)" />
+  <rect x="1014" y="210" width="144" height="36" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="0.9" />
+  <text x="1086" y="228" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#FDE68A">3b. Claim via URI</text>
+
+  <!-- Consumer Service (Right) -->
+  <rect x="1156" y="196" width="388" height="248" rx="12" fill="#1E293B" stroke="#A855F7" stroke-width="1.6" />
+  <text x="1350" y="224" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#F3E8FF">Consumer Service</text>
+  <text x="1350" y="248" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Azure Functions · Logic Apps · AKS KEDA</text>
+
+  <rect x="1176" y="272" width="348" height="68" rx="8" fill="#0F172A" stroke="#F59E0B" />
+  <text x="1194" y="294" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FDE68A">3. Claim &amp; Validate Payload</text>
+  <text x="1194" y="318" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Reads Blob via Entra Managed Identity + checksum.</text>
+
+  <rect x="1176" y="352" width="348" height="74" rx="8" fill="#064E3B" stroke="#10B981" />
+  <text x="1194" y="374" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#6EE7B7">4. Process, Complete &amp; Clean Up</text>
+  <text x="1194" y="396" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Completes Service Bus msg; archives/deletes</text>
+  <text x="1194" y="413" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">blob (backed by Lifecycle Management TTL).</text>
+
+  <!-- ZONE 2: MIDDLE SPLIT (LEFT: JSON ENVELOPE / RIGHT: THRESHOLDS & SECURITY) -->
+  <!-- Left Panel: Pointer JSON Envelope -->
+  <rect x="36" y="482" width="748" height="398" rx="14" fill="#0B1220" stroke="#334155" stroke-width="1.5" filter="url(#cck-shadow)" />
+  <path d="M 50,482 H 770 A 14,14 0 0 1 784,496 V 520 H 36 V 496 A 14,14 0 0 1 50,482 Z" fill="#1E293B" />
+  <line x1="36" y1="520" x2="784" y2="520" stroke="#334155" stroke-width="1" />
+  <circle cx="58" cy="501" r="6" fill="#EF4444" />
+  <circle cx="78" cy="501" r="6" fill="#F59E0B" />
+  <circle cx="98" cy="501" r="6" fill="#10B981" />
+  <text x="410" y="501" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#E2E8F0">claim-check-pointer.json · &lt; 2 KB Broker Message Envelope</text>
+
+  <rect x="44" y="618" width="732" height="22" rx="3" fill="#065F46" fill-opacity="0.55" stroke="#10B981" stroke-width="0.6" />
+  <rect x="44" y="646" width="732" height="22" rx="3" fill="#0C4A6E" fill-opacity="0.55" stroke="#38BDF8" stroke-width="0.6" />
+
+  <text x="64" y="546" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 1</text>
+  <text x="76" y="546" dominant-baseline="central" class="font-mono" font-size="13" fill="#CBD5E1">{</text>
+  <text x="64" y="574" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 2</text>
+  <text x="76" y="574" dominant-baseline="central" class="font-mono" font-size="13" xml:space="preserve"><tspan fill="#7DD3FC">  "messageId"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">"evt-9c4b2f80-order-batch"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+  <text x="64" y="602" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 3</text>
+  <text x="76" y="602" dominant-baseline="central" class="font-mono" font-size="13" xml:space="preserve"><tspan fill="#7DD3FC">  "correlationId"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">"corr-77a1-erp-sync"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+  <text x="64" y="629" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#6EE7B7" font-weight="700"> 4</text>
+  <text x="76" y="629" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  "blobUri"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#34D399" font-weight="700">"https://stclaimprod.blob.core.windows.net/drop/evt-9c4b.json"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+  <text x="64" y="657" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#7DD3FC" font-weight="700"> 5</text>
+  <text x="76" y="657" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  "sha256Checksum"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#BAE6FD" font-weight="700">"e3b0c44298fc1c149afbf4c8996fb924..."</tspan><tspan fill="#CBD5E1">,</tspan></text>
+  <text x="64" y="685" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 6</text>
+  <text x="76" y="685" dominant-baseline="central" class="font-mono" font-size="13" xml:space="preserve"><tspan fill="#7DD3FC">  "contentType"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">"application/json"</tspan><tspan fill="#CBD5E1">,</tspan></text>
+  <text x="64" y="713" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 7</text>
+  <text x="76" y="713" dominant-baseline="central" class="font-mono" font-size="13" xml:space="preserve"><tspan fill="#7DD3FC">  "payloadSizeBytes"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">26214400</tspan><tspan fill="#94A3B8">,  // 25 MB stored safely in Blob</tspan></text>
+  <text x="64" y="741" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 8</text>
+  <text x="76" y="741" dominant-baseline="central" class="font-mono" font-size="13" xml:space="preserve"><tspan fill="#7DD3FC">  "authMode"</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">"EntraManagedIdentity"</tspan><tspan fill="#94A3B8"> // Avoid embedding SAS in msgs</tspan></text>
+  <text x="64" y="769" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#64748B"> 9</text>
+  <text x="76" y="769" dominant-baseline="central" class="font-mono" font-size="13" fill="#CBD5E1">}</text>
+
+  <rect x="56" y="802" width="708" height="58" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1" />
+  <text x="76" y="822" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Best Practice: Prefer Entra Managed Identity RBAC over embedded SAS URLs</text>
+  <text x="76" y="843" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Never leak long-lived SAS tokens inside Service Bus DLQs; verify sha256Checksum on read.</text>
+
+  <!-- Right Panel: Payload Thresholds & Engineering Guardrails -->
+  <rect x="804" y="482" width="760" height="398" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#cck-shadow)" />
+  <text x="824" y="508" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#FDE68A">2. PAYLOAD SIZE THRESHOLDS, BROKER HEALTH &amp; SECURITY GUARDRAILS</text>
+
+  <rect x="824" y="532" width="720" height="102" rx="10" fill="#1F122B" stroke="#F43F5E" stroke-width="1.3" />
+  <text x="844" y="556" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FDA4AF">Why Not Push 25 MB Payloads Through Service Bus?</text>
+  <text x="844" y="582" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#E2E8F0">Even with Service Bus Premium supporting up to 100 MB messages, pushing multi-MB</text>
+  <text x="844" y="601" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#E2E8F0">JSON/XML documents spikes end-to-end latency, inflates broker memory pressure, lowers</text>
+  <text x="844" y="620" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#FDA4AF">Messaging Unit (MU) throughput, and bloats Dead-Letter Queue (DLQ) inspection &amp; replay.</text>
+
+  <rect x="824" y="648" width="720" height="104" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="844" y="672" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">Practical Cutover Thresholds (Standard vs. Premium)</text>
+  <text x="844" y="698" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Service Bus Standard hard limit: 256 KB per message; Premium max: 100 MB.</text>
+  <text x="844" y="718" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#6EE7B7">• Production Sweet Spot: Keep inline messages &lt; 64–256 KB and trigger Claim-Check at &gt;= 256 KB–1 MB.</text>
+  <text x="844" y="738" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Dual-mode producers can inline small events and auto-offload large payloads transparently.</text>
+
+  <rect x="824" y="766" width="720" height="96" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.3" />
+  <text x="844" y="790" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">Preventing Orphan Blobs &amp; Dead-Letter Storage Leaks</text>
+  <text x="844" y="816" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Consumers delete or archive processed blobs only AFTER committing business state.</text>
+  <text x="844" y="836" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#A7F3D0">• Configure Azure Blob Lifecycle Management rules (e.g., 7–30 day TTL) to reap abandoned blobs.</text>
+
+  <!-- ZONE 3: MULTI-CLOUD & KUBERNETES CLAIM-CHECK EQUIVALENTS -->
+  <rect x="36" y="896" width="1528" height="142" rx="14" fill="#111827" stroke="#A855F7" stroke-width="1.5" filter="url(#cck-shadow)" />
+  <text x="56" y="920" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#E9D5FF">3. MULTI-CLOUD &amp; KUBERNETES CLAIM-CHECK EQUIVALENTS</text>
+
+  <rect x="56" y="942" width="358" height="78" rx="9" fill="#0B1528" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="74" y="965" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#7DD3FC">Microsoft Azure (Canonical)</text>
+  <text x="74" y="992" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Azure Service Bus + Blob Private Endpoint</text>
+
+  <rect x="432" y="942" width="358" height="78" rx="9" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="450" y="965" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Amazon Web Services (AWS)</text>
+  <text x="450" y="992" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Amazon SQS / SNS + Amazon S3 Extended Client</text>
+
+  <rect x="808" y="942" width="358" height="78" rx="9" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="826" y="965" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#6EE7B7">Google Cloud (GCP)</text>
+  <text x="826" y="992" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Cloud Pub/Sub (10 MB cap) + Cloud Storage (GCS)</text>
+
+  <rect x="1184" y="942" width="360" height="78" rx="9" fill="#1E293B" stroke="#A855F7" stroke-width="1.2" />
+  <text x="1202" y="965" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#E9D5FF">Kubernetes &amp; Open Source</text>
+  <text x="1202" y="992" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Kafka / RabbitMQ + Rook-Ceph RGW (S3)</text>
+
+  <!-- Footer -->
+  <text x="800" y="1064" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Enterprise Messaging Reference · Service Bus Claim-Check Pattern for Large Payloads</text>
+</svg>
