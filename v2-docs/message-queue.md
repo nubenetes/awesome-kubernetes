@@ -186,6 +186,13 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 *Read the full breakdown, complexity guardrails, and hybrid checkout architecture in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
 
+| Decision Scenario | Recommended Approach | Rationale &amp; Guardrail |
+| :--- | :--- | :--- |
+| **Immediate Validation / Checkout Confirmation** | **Synchronous REST (`POST /orders`)** | Caller needs an instant `201 Created` or `4xx` error before continuing; keep hot paths synchronous and bounded. |
+| **Multi-System Downstream Fan-Out** | **Event-Driven (`OrderPlaced` → Kafka / RabbitMQ)** | Trigger email, analytics, and loyalty pipelines independently without blocking the user request. |
+| **Atomic DB Write + Guaranteed Event Emit** | **Transactional Outbox + CDC (`Debezium`)** | Avoid `2PC` and dual-write race conditions by committing the row and outbox event in one database transaction. |
+| **Async Resilience Requirements** | **Idempotent Consumers + Retries + `DLQ`** | Always pair async brokers with exponential backoff, dead-letter quarantine, and `OpenTelemetry` trace propagation. |
+
 ## Architectural Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)
 
 !!! info "Deliver the Right Notification, to the Right User, Through the Right Channel"

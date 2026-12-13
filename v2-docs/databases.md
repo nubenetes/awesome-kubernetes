@@ -104,6 +104,29 @@ description: "Top Databases resources for 2026, AI-ranked: Patroni, Zalando Post
 1. **Standardize Dev, RAG (`pgvector`), CI Previews and High-Density App DBs on `CloudNativePG`**: Clone entire databases from WAL snapshots in seconds cleanly inside your GitOps workflow without per-instance cloud tax.
 2. **Keep Tier-0 Core Ledgers and Lean-Team Critical DBs on Managed Cloud DBaaS**: Attach via **Private Endpoints (`PrivateLink` / `PSC`)**, enforce IAM/OIDC database auth, and sync connection descriptors through **External Secrets Operator**.
 
+### Minimal Production Manifest: CloudNativePG Cluster With LocalPV and WAL Archiving
+
+```yaml
+# Stateful HA PostgreSQL without 9x distributed block double-replication overhead
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: catalog-pg
+spec:
+  instances: 3
+  primaryUpdateStrategy: unsupervised
+  storage:
+    size: 100Gi
+    storageClass: openebs-hostpath # Fast node-local NVMe; WAL handles 3-node quorum
+  backup:
+    barmanObjectStore:
+      destinationPath: s3://db-backups-example/cnpg/catalog-pg/
+      wal:
+        compression: gzip
+```
+
+*What to Notice:* Pairing `openebs-hostpath` (or cloud ephemeral/regional NVMe) with native CloudNativePG WAL streaming eliminates the **3x storage × 3x Postgres = 9x write amplification** trap while preserving continuous S3/GCS/Blob Point-in-Time Recovery (`PITR`).
+
 ### Official Documentation and References (1)
 
 - **[CloudNativePG Official Documentation](https://cloudnative-pg.io/documentation/current/)** &amp; **[CNCF CloudNativePG Project](https://www.cncf.io/projects/cloudnativepg/)** — Declarative PostgreSQL operator architecture, WAL archiving, Barman Cloud, and Kubernetes-native HA.

@@ -102,6 +102,55 @@ spec:
 | **Canary and Blue/Green Depth** | Multi-step Canary, Blue/Green (`preview` + `active` Services), traffic mirroring &amp; `Experiment` | Canary, Blue/Green, A/B header testing &amp; automated k6/hey load-test webhooks |
 | **Chart Adoption Friction** | Moderate when wrapping third-party Helm charts unless `workloadRef` is used | Low — Flagger wraps existing Deployments non-invasively |
 
+### Minimal Production Manifests: Argo Rollout vs. Flagger Canary
+
+```yaml
+# Stack A: Argo Rollouts (replaces kind: Deployment + Gateway API HTTPRoute weights)
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: checkout-api
+spec:
+  replicas: 4
+  strategy:
+    canary:
+      canaryService: checkout-api-canary
+      stableService: checkout-api-stable
+      steps:
+        - setWeight: 5
+        - pause: { duration: 3m }
+        - analysis:
+            templates:
+              - templateName: slo-error-budget-gate
+        - setWeight: 50
+        - pause: { duration: 5m }
+```
+
+```yaml
+# Stack B: Flux + Flagger (wraps an existing kind: Deployment untouched)
+apiVersion: flagger.app/v1beta1
+kind: Canary
+metadata:
+  name: checkout-api
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: checkout-api
+  service:
+    port: 80
+  analysis:
+    interval: 1m
+    threshold: 3
+    maxWeight: 50
+    stepWeight: 10
+    metrics:
+      - name: request-success-rate
+        thresholdRange: { min: 99 }
+```
+
+*What to Notice:* **Argo Rollouts** owns the Pods directly (`Rollout` CRD or `workloadRef`) with rich Argo UI visualization, while **Flagger** leaves your original `Deployment` YAML intact and automatically orchestrates `-primary` / `-canary` Services underneath.
+
 ### Official Documentation and References
 
 - **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** · **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)** · **[Mozilla SOPS](https://getsops.io/)** · **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)** — Authoritative GitOps secrets management engines.

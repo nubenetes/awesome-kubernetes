@@ -1296,7 +1296,33 @@ Nubenetes curates **56 original, vendor-neutral visual architecture blueprints**
     3. **AI Engineering &amp; Agentic Systems Architect:** Start with the open **[AI Engineering Big Picture](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents)** → **[48-Concept AI Atlas](#ai-concept-atlas-48-ai-agnostic-concepts-across-8-regions-foundations-to-production)** → **[9-Layer Agentic Design](#production-agentic-ai-system-design-the-9-layer-blueprint)** → **[AI Inference &amp; GPU Serving on K8s](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** → **[AI Gateways Compared](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)**.
     4. **Enterprise On-Prem, Sovereign &amp; VMware-Exit Architect:** Start in **Track 2** with **[Enterprise K8s Virtualization (`OCP 5` / `Harvester` / `Talos`)](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** → **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** → **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** → **[Backup, DR &amp; EU DORA](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** → **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)**.
 
+    *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
+
     *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `56` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (10 Real Scenarios)</summary>
+
+| Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
+| :--- | :--- | :--- |
+| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, and decode `Pending`/`CrashLoopBackOff` stages cleanly. |
+| **Exiting VMware / running VMs on K8s** | **[KubeVirt vs. KubeSwift](#architecture-comparison-kubevirt-vs-kubeswift-for-enterprise-vms-kubernetes-on-kubernetes-and-ai-agent-sandboxes)** · **[OCP 5 / Harvester / Talos](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** | Standardize on **KubeVirt** (CNCF Graduated) via OCP 5, Harvester (RKE2), or Talos; track KubeSwift for zero-NIC AI microVMs. |
+| **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
+| **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
+| **PostgreSQL on K8s vs. Managed RDS/SQL** | **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)** | Pair CloudNativePG with `OpenEBS LocalPV` (avoid 9x Ceph/Longhorn amplification) for dense fleets; keep Tier-0 ledgers on Managed DBaaS. |
+| **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters and Crossplane/`Kro` for Day-2 IDP claims — never manage one resource in both. |
+| **Canary / Blue-Green GitOps rollbacks** | **[Progressive Delivery: Argo vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** | Automate Gateway API weight shifting with Prometheus/OTel SLO gates via Argo Rollouts or non-invasive Flux Flagger. |
+| **Self-hosting LLMs on Kubernetes GPUs** | **[AI Inference &amp; GPU Scheduling](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Route by KV-cache prefix via Gateway API Inference Extension, queue with Kueue + `DRA`, and scale on `KV-Cache %` / `TTFT`. |
+| **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, and quarterly restore drills. |
+| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, review `.tfplan` diffs, run Checkov/Defender, and gate production mutations behind human approval + specs. |
+
+</details>
+
+  </div>
+</div>
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2009,6 +2035,7 @@ Nubenetes curates **56 original, vendor-neutral visual architecture blueprints**
 
 1. **Default for Enterprise Fleets**: Use Dedicated SIG CAPI (`CAPA`/`CAPZ`/`CAPG`/`Metal3`) for zero shared control-plane blast radius and full bare-metal / cloud managed-K8s integration.
 2. **Best for Internal KaaS &amp; Ephemeral Fleets**: Pair Kamaji with `CAPK` (CNCF Graduated VMs) or `KubeSwift` (`Tenant CSI`) when spinning up dozens/hundreds of conformant clusters rapidly.
+3. **Production Pitfall to Avoid**: Never run Hosted Control Planes without strict `etcd` isolation and quota bounds per tenant—one noisy cluster's list/watch storm must not degrade sibling control planes.
 
 👉 [**Explore the full CAPI provider comparison matrix in Operators and Controllers →**](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas)
 
@@ -2088,6 +2115,7 @@ Nubenetes curates **56 original, vendor-neutral visual architecture blueprints**
 
 1. **Enterprise On-Prem &amp; KubeVirt Default**: Rook-Ceph (`CNCF Graduated`) handles `RWO`/`RWX` block, native `CephFS`, and `S3` object in one fault-tolerant cluster.
 2. **Edge, Harvester HCI &amp; DB-Specific Paths**: Longhorn simplifies small clusters (`host ext4/xfs` + S3 DR), OpenEBS `LocalPV` eliminates network tax for Kafka/CNPG, and Cloud CSI fits managed EKS/AKS/GKE.
+3. **Production Pitfall to Avoid**: Never deploy Rook-Ceph on 3-node labs lacking dedicated raw disks and `10GbE+` NICs, and never layer `3x` network-replicated volumes beneath self-replicated databases (`CloudNativePG`/`Kafka`).
 
 👉 [**Explore the full Kubernetes Storage comparison matrix →**](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers)
 
@@ -2998,6 +3026,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 1. **Argo CD + [Argo Rollouts](https://argoproj.github.io/argo-rollouts/)**: Rich Argo UI &amp; CLI dashboard, reusable `AnalysisTemplate` gates, Blue/Green preview services, and Canary traffic splitting (`Rollout` CRD or `workloadRef`).
 2. **[Flux CD](https://fluxcd.io/flux/) + [Flagger](https://docs.flagger.app/)**: Wraps standard `kind: Deployment` resources non-invasively via `Canary` CRDs, with tight Gateway API, Istio/Cilium/Linkerd, and webhook notification support.
+3. **Production Pitfall to Avoid**: Always align `HPA` targets with your progressive controller (especially Flagger's cloned `-primary` Deployment) and attach real Prometheus/OTel `5xx`/p99 gates—splitting traffic without automated analysis gives false safety.
 
 👉 [**Explore the full progressive delivery comparison in GitOps →**](gitops.md#architectural-blueprint-progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)
 
@@ -3153,6 +3182,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 1. **Tier 1 Node Agent (`DaemonSet`)**: Collects local `OTLP`, `eBPF` ([Beyla](https://grafana.com/docs/beyla/latest/)), logs, and host metrics, stamps K8s metadata locally, and hashes spans by `traceID` to stateful Gateways.
 2. **Tier 2 Gateway (`Deployment` + HPA)**: Computes `spanmetrics` first, applies **Tail Sampling** (saving `70–90%` trace storage), masks PII inside cluster boundaries, and drops high-cardinality metric labels.
+3. **Production Pitfall to Avoid**: Never configure `tail_sampling` directly on a `DaemonSet` node Agent without `traceID`-aware load balancing—spans from different hops of one trace will scatter across nodes and silently drop error traces.
 
 👉 [**Explore the full OTel Collector pipeline YAML and FinOps levers in Monitoring →**](monitoring.md#architectural-blueprint-opentelemetry-collector-architecture-and-telemetry-finops)
 
@@ -3554,6 +3584,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 1. **CloudNativePG on K8s**: Zero vendor lock-in, instant GitOps preview clones, continuous WAL/PITR to S3/GCS/Blob, and **30–60% FinOps savings** on dense microservice fleets (`OpenEBS LocalPV` avoids Ceph/Longhorn double replication).
 2. **Managed Cloud DBaaS &amp; Hybrid Rule**: Keep Tier-0 ledgers on RDS/Cloud SQL/Azure Flexible behind Private Endpoints when SLA offload beats portability, while consolidating dev, RAG (`pgvector`), and internal app DBs on **[CloudNativePG](https://cloudnative-pg.io/documentation/current/)**.
+3. **Production Pitfall to Avoid**: Never skip quarterly WAL/PITR restore drills or pair CloudNativePG with `PodDisruptionBudget`-unaware node drains—verify both failover timing and `LocalPV` backup object locks before production cutover.
 
 👉 [**Explore the full CloudNativePG vs. Managed DBaaS matrix in Databases →**](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas)
 
