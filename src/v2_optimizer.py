@@ -3847,7 +3847,7 @@ class V2VisionEngine:
             "[📦 JSON Catalog](/api/index.json)\n"
         )
 
-        # Extract structured 57-blueprint catalog for /blueprints/, /api/blueprints.json & llms.txt,
+        # Extract structured blueprint catalog for /blueprints/, /api/blueprints.json & llms.txt,
         # render v2-docs/blueprints.md, and add loading="lazy" decoding="async" to SVG images nested
         # inside folded <details class="devops-stack-details"> blocks (leaving open flagships eager).
         self._blueprints_catalog = extract_blueprints_catalog(index_md)
@@ -5038,6 +5038,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
 
     def _generate_llms_txt(self, v2_structure: Dict[str, Dict]):
         """Generate v2-docs/llms.txt, v2-docs/llms-full.txt, and v2-docs/api/index.json (OKF v0.3)."""
+        blueprints_catalog = getattr(self, "_blueprints_catalog", []) or []
+        bp_count = len(blueprints_catalog)
+        bp_all_label = f"all {bp_count} original" if bp_count else "all original"
+        bp_the_label = f"the {bp_count} architecture blueprints" if bp_count else "the architecture blueprints"
         lines = [
             "# Nubenetes V2 Elite Portal — Awesome Kubernetes & Cloud Native AI",
             "",
@@ -5046,9 +5050,9 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "## Core Portal Hubs & Machine-Readable Endpoints",
             "",
             "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
-            "- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of all 59 original Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
+            f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
             "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC.",
-            "- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the 59 architecture blueprints plus top 300 flagship resources.",
+            f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
             "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",
             "- [Technical Tags Index](https://nubenetes.com/tags/): Resources indexed by maturity ([DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING]) and technical stack ([MCP], [RAG], [OKF], [GPU], [LLM], [EBPF], [GITOPS]).",
