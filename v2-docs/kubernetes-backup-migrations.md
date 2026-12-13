@@ -44,6 +44,41 @@ description: "Top Kubernetes Backup & Migrations resources for 2026, AI-ranked: 
 3. **Never Restore Stateful `etcd` Across Heterogeneous Clusters**: Rebuild clusters cleanly with IaC + Cluster API and let GitOps + Velero rehydrate workloads and volumes.
 4. **Automate Quarterly Restore Game Days**: Untested backups fail silently under pressure — schedule automated restore drills into isolated namespaces verifying checksums, Ingress/TLS, and actual `RTO` end-to-end.
 
+### Minimal Production Manifests: Velero Schedule and VolSync ReplicationSource
+
+```yaml
+# 1. Velero: cross-region CSI Snapshot + Kopia data mover into immutable WORM storage
+apiVersion: velero.io/v1
+kind: Schedule
+metadata:
+  name: prod-daily-worm-backup
+  namespace: velero
+spec:
+  schedule: "0 2 * * *"
+  template:
+    includedNamespaces: ["payments", "orders"]
+    snapshotMoveData: true
+    storageLocation: dr-immutable-worm.example
+    ttl: 720h0m0s
+---
+# 2. VolSync: asynchronous every-15m PVC replication for Warm Standby clusters (RPO <= 15m)
+apiVersion: volsync.backube/v1alpha1
+kind: ReplicationSource
+metadata:
+  name: orders-cache-sync
+spec:
+  sourcePVC: orders-redis-data
+  trigger:
+    schedule: "*/15 * * * *"
+  rclone:
+    copyMethod: Snapshot
+    rcloneConfigSection: dr-bucket-example
+    rcloneDestPath: /volsync/orders-redis
+    rcloneConfig: volsync-rclone-placeholder
+```
+
+*What to Notice:* Setting **`snapshotMoveData: true`** in Velero pushes volume bytes off-cluster into separate WORM buckets so regional outages or compromised worker storage cannot destroy your backups, while **VolSync** minimizes standby lag (`5–15m` RPO) for stateful PVCs in Pilot Light clusters.
+
 ### Official Documentation and References
 
 - **[Velero Documentation](https://velero.io/docs/)** — Kubernetes backup, restore, CSI `VolumeSnapshot` orchestration, and Kopia file-level movers.

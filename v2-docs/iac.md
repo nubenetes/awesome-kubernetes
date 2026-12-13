@@ -70,6 +70,42 @@ description: "Top IaC resources for 2026, AI-ranked: Awesome Sysadmin, DevOps Ro
 2. **Use Crossplane or Kro + ACK / ASO for Day-2 App Resources**: Expose pre-governed application databases, queues, object buckets, and workload identities as GitOps-synced YAML alongside each microservice's `Deployment` and `HTTPRoute`.
 3. **Never Share Ownership of One Resource**: Do not let both Terraform and Crossplane reconcile the same bucket, VPC, or database — conflicting state controllers will fight continuously.
 
+### Minimal Production Manifest: Crossplane Claim vs. Kro ResourceGraphDefinition
+
+```yaml
+# Option A: Developer-facing Crossplane Claim (Day-2 self-service behind platform policy)
+apiVersion: database.platform.example/v1alpha1
+kind: AppPostgreSQL
+metadata:
+  name: orders-db
+  namespace: checkout
+spec:
+  parameters:
+    storageGB: 50
+    highAvailability: true
+---
+# Option B: Lightweight Kro ResourceGraphDefinition bundling K8s + ACK/ASO CRDs
+apiVersion: kro.run/v1alpha1
+kind: ResourceGraphDefinition
+metadata:
+  name: service-with-bucket
+spec:
+  schema:
+    apiVersion: v1alpha1
+    kind: ServiceStorage
+    spec:
+      name: string
+  resources:
+    - id: deployment
+      template:
+        apiVersion: apps/v1
+        kind: Deployment
+        metadata:
+          name: ${schema.spec.name}
+```
+
+*What to Notice:* Platform teams define guardrails (encryption, private endpoints, tagging) inside the **Crossplane `Composition`** or **`Kro` `ResourceGraphDefinition`**, while developers only consume clean, policy-compliant YAML claims synced by GitOps — leaving Day-0 VPCs and clusters untouched under Terraform.
+
 ### Official Documentation and References
 
 - **[Terraform Documentation](https://developer.hashicorp.com/terraform/docs)** &amp; **[OpenTofu Documentation](https://opentofu.org/docs/)** — Declarative state-driven infrastructure provisioning and `plan`/`apply` workflows.

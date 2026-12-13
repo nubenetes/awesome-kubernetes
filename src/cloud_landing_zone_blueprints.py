@@ -903,6 +903,42 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 2. **Use Crossplane or Kro + ACK / ASO for Day-2 App Resources**: Expose pre-governed application databases, queues, object buckets, and workload identities as GitOps-synced YAML alongside each microservice's `Deployment` and `HTTPRoute`.
 3. **Never Share Ownership of One Resource**: Do not let both Terraform and Crossplane reconcile the same bucket, VPC, or database — conflicting state controllers will fight continuously.
 
+### Minimal Production Manifest: Crossplane Claim vs. Kro ResourceGraphDefinition
+
+```yaml
+# Option A: Developer-facing Crossplane Claim (Day-2 self-service behind platform policy)
+apiVersion: database.platform.example/v1alpha1
+kind: AppPostgreSQL
+metadata:
+  name: orders-db
+  namespace: checkout
+spec:
+  parameters:
+    storageGB: 50
+    highAvailability: true
+---
+# Option B: Lightweight Kro ResourceGraphDefinition bundling K8s + ACK/ASO CRDs
+apiVersion: kro.run/v1alpha1
+kind: ResourceGraphDefinition
+metadata:
+  name: service-with-bucket
+spec:
+  schema:
+    apiVersion: v1alpha1
+    kind: ServiceStorage
+    spec:
+      name: string
+  resources:
+    - id: deployment
+      template:
+        apiVersion: apps/v1
+        kind: Deployment
+        metadata:
+          name: ${schema.spec.name}
+```
+
+*What to Notice:* Platform teams define guardrails (encryption, private endpoints, tagging) inside the **Crossplane `Composition`** or **`Kro` `ResourceGraphDefinition`**, while developers only consume clean, policy-compliant YAML claims synced by GitOps — leaving Day-0 VPCs and clusters untouched under Terraform.
+
 ### Official Documentation and References
 
 - **[Terraform Documentation](https://developer.hashicorp.com/terraform/docs)** &amp; **[OpenTofu Documentation](https://opentofu.org/docs/)** — Declarative state-driven infrastructure provisioning and `plan`/`apply` workflows.
@@ -1575,6 +1611,13 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 </center>
 
 *Read the full breakdown, complexity guardrails, and hybrid checkout architecture in [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
+
+| Decision Scenario | Recommended Approach | Rationale &amp; Guardrail |
+| :--- | :--- | :--- |
+| **Immediate Validation / Checkout Confirmation** | **Synchronous REST (`POST /orders`)** | Caller needs an instant `201 Created` or `4xx` error before continuing; keep hot paths synchronous and bounded. |
+| **Multi-System Downstream Fan-Out** | **Event-Driven (`OrderPlaced` → Kafka / RabbitMQ)** | Trigger email, analytics, and loyalty pipelines independently without blocking the user request. |
+| **Atomic DB Write + Guaranteed Event Emit** | **Transactional Outbox + CDC (`Debezium`)** | Avoid `2PC` and dual-write race conditions by committing the row and outbox event in one database transaction. |
+| **Async Resilience Requirements** | **Idempotent Consumers + Retries + `DLQ`** | Always pair async brokers with exponential backoff, dead-letter quarantine, and `OpenTelemetry` trace propagation. |
 
 ## Architectural Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)
 
@@ -2343,6 +2386,55 @@ spec:
 | **Canary and Blue/Green Depth** | Multi-step Canary, Blue/Green (`preview` + `active` Services), traffic mirroring &amp; `Experiment` | Canary, Blue/Green, A/B header testing &amp; automated k6/hey load-test webhooks |
 | **Chart Adoption Friction** | Moderate when wrapping third-party Helm charts unless `workloadRef` is used | Low — Flagger wraps existing Deployments non-invasively |
 
+### Minimal Production Manifests: Argo Rollout vs. Flagger Canary
+
+```yaml
+# Stack A: Argo Rollouts (replaces kind: Deployment + Gateway API HTTPRoute weights)
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: checkout-api
+spec:
+  replicas: 4
+  strategy:
+    canary:
+      canaryService: checkout-api-canary
+      stableService: checkout-api-stable
+      steps:
+        - setWeight: 5
+        - pause: { duration: 3m }
+        - analysis:
+            templates:
+              - templateName: slo-error-budget-gate
+        - setWeight: 50
+        - pause: { duration: 5m }
+```
+
+```yaml
+# Stack B: Flux + Flagger (wraps an existing kind: Deployment untouched)
+apiVersion: flagger.app/v1beta1
+kind: Canary
+metadata:
+  name: checkout-api
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: checkout-api
+  service:
+    port: 80
+  analysis:
+    interval: 1m
+    threshold: 3
+    maxWeight: 50
+    stepWeight: 10
+    metrics:
+      - name: request-success-rate
+        thresholdRange: { min: 99 }
+```
+
+*What to Notice:* **Argo Rollouts** owns the Pods directly (`Rollout` CRD or `workloadRef`) with rich Argo UI visualization, while **Flagger** leaves your original `Deployment` YAML intact and automatically orchestrates `-primary` / `-canary` Services underneath.
+
 ### Official Documentation and References
 
 - **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** · **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)** · **[Mozilla SOPS](https://getsops.io/)** · **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)** — Authoritative GitOps secrets management engines.
@@ -2669,6 +2761,29 @@ stages:
 
 1. **Standardize Dev, RAG (`pgvector`), CI Previews and High-Density App DBs on `CloudNativePG`**: Clone entire databases from WAL snapshots in seconds cleanly inside your GitOps workflow without per-instance cloud tax.
 2. **Keep Tier-0 Core Ledgers and Lean-Team Critical DBs on Managed Cloud DBaaS**: Attach via **Private Endpoints (`PrivateLink` / `PSC`)**, enforce IAM/OIDC database auth, and sync connection descriptors through **External Secrets Operator**.
+
+### Minimal Production Manifest: CloudNativePG Cluster With LocalPV and WAL Archiving
+
+```yaml
+# Stateful HA PostgreSQL without 9x distributed block double-replication overhead
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: catalog-pg
+spec:
+  instances: 3
+  primaryUpdateStrategy: unsupervised
+  storage:
+    size: 100Gi
+    storageClass: openebs-hostpath # Fast node-local NVMe; WAL handles 3-node quorum
+  backup:
+    barmanObjectStore:
+      destinationPath: s3://db-backups-example/cnpg/catalog-pg/
+      wal:
+        compression: gzip
+```
+
+*What to Notice:* Pairing `openebs-hostpath` (or cloud ephemeral/regional NVMe) with native CloudNativePG WAL streaming eliminates the **3x storage × 3x Postgres = 9x write amplification** trap while preserving continuous S3/GCS/Blob Point-in-Time Recovery (`PITR`).
 
 ### Official Documentation and References
 
@@ -3188,6 +3303,39 @@ volumeBindingMode: WaitForFirstConsumer
 - **Scale on `KV-Cache Usage` and `TTFT`/`TPOT`, Not CPU%**: Traditional CPU-based HPAs fail completely for LLMs. Autoscale prefill capacity when **Time To First Token (`TTFT`)** rises, and tune tensor parallelism / FP8 quantization when **Time Per Output Token (`TPOT`)** degrades.
 - **Hybrid Golden Rule**: Route frontier reasoning models and unpredictable bursts through managed API gateways (`LiteLLM` → Bedrock / Vertex AI / Azure AI Foundry), and self-host predictable open-weight traffic on Kubernetes (`vLLM` + `KServe` + `DRA`) once sustained GPU utilization lowers unit token cost.
 
+### Minimal Production Manifest: InferencePool and DRA ResourceClaimTemplate
+
+```yaml
+# 1. Gateway API Inference Extension: KV-cache & queue-depth aware model routing
+apiVersion: inference.networking.x-k8s.io/v1alpha2
+kind: InferencePool
+metadata:
+  name: llama-instruct-pool
+spec:
+  targetPortNumber: 8000
+  selector:
+    app: vllm-llama-instruct
+  extensionRef:
+    name: vllm-epp-picker
+---
+# 2. Kubernetes DRA: request structured GPU VRAM & MIG/NVLink topology instead of raw counts
+apiVersion: resource.k8s.io/v1beta1
+kind: ResourceClaimTemplate
+metadata:
+  name: llm-h100-claim
+spec:
+  spec:
+    devices:
+      requests:
+        - name: gpu
+          deviceClassName: gpu.nvidia.com
+          selectors:
+            - cel:
+                expression: 'device.attributes["gpu.nvidia.com"].memory >= 80Gi'
+```
+
+*What to Notice:* The `InferencePool` Endpoint Picker (`EPP`) prevents thundering-herd prefill stalls by steering matching prompt prefixes to warm KV-caches, while **`DRA` (`ResourceClaimTemplate`)** expresses exact VRAM/topology constraints cleanly without hardcoding node-specific resource names.
+
 ### Official Documentation and References
 
 - **[vLLM Documentation](https://docs.vllm.ai/en/latest/)** &amp; **[KServe Documentation](https://kserve.github.io/website/)** — PagedAttention continuous batching and Kubernetes-native model serving control plane.
@@ -3221,6 +3369,41 @@ volumeBindingMode: WaitForFirstConsumer
 2. **Database Consistency Over Raw Snapshots**: Crash-consistent `CSI VolumeSnapshots` do not replace transaction-log backups; pair **[CloudNativePG](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas)** WAL archiving (`PITR`) or managed DB cross-region replicas with `fsfreeze` hooks where legacy filesystems remain.
 3. **Never Restore Stateful `etcd` Across Heterogeneous Clusters**: Rebuild clusters cleanly with IaC + Cluster API and let GitOps + Velero rehydrate workloads and volumes.
 4. **Automate Quarterly Restore Game Days**: Untested backups fail silently under pressure — schedule automated restore drills into isolated namespaces verifying checksums, Ingress/TLS, and actual `RTO` end-to-end.
+
+### Minimal Production Manifests: Velero Schedule and VolSync ReplicationSource
+
+```yaml
+# 1. Velero: cross-region CSI Snapshot + Kopia data mover into immutable WORM storage
+apiVersion: velero.io/v1
+kind: Schedule
+metadata:
+  name: prod-daily-worm-backup
+  namespace: velero
+spec:
+  schedule: "0 2 * * *"
+  template:
+    includedNamespaces: ["payments", "orders"]
+    snapshotMoveData: true
+    storageLocation: dr-immutable-worm.example
+    ttl: 720h0m0s
+---
+# 2. VolSync: asynchronous every-15m PVC replication for Warm Standby clusters (RPO <= 15m)
+apiVersion: volsync.backube/v1alpha1
+kind: ReplicationSource
+metadata:
+  name: orders-cache-sync
+spec:
+  sourcePVC: orders-redis-data
+  trigger:
+    schedule: "*/15 * * * *"
+  rclone:
+    copyMethod: Snapshot
+    rcloneConfigSection: dr-bucket-example
+    rcloneDestPath: /volsync/orders-redis
+    rcloneConfig: volsync-rclone-placeholder
+```
+
+*What to Notice:* Setting **`snapshotMoveData: true`** in Velero pushes volume bytes off-cluster into separate WORM buckets so regional outages or compromised worker storage cannot destroy your backups, while **VolSync** minimizes standby lag (`5–15m` RPO) for stateful PVCs in Pilot Light clusters.
 
 ### Official Documentation and References
 

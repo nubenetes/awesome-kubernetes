@@ -46,6 +46,39 @@ description: "Top AI Engineering: Cloud & Kubernetes resources for 2026, AI-rank
 - **Scale on `KV-Cache Usage` and `TTFT`/`TPOT`, Not CPU%**: Traditional CPU-based HPAs fail completely for LLMs. Autoscale prefill capacity when **Time To First Token (`TTFT`)** rises, and tune tensor parallelism / FP8 quantization when **Time Per Output Token (`TPOT`)** degrades.
 - **Hybrid Golden Rule**: Route frontier reasoning models and unpredictable bursts through managed API gateways (`LiteLLM` → Bedrock / Vertex AI / Azure AI Foundry), and self-host predictable open-weight traffic on Kubernetes (`vLLM` + `KServe` + `DRA`) once sustained GPU utilization lowers unit token cost.
 
+### Minimal Production Manifest: InferencePool and DRA ResourceClaimTemplate
+
+```yaml
+# 1. Gateway API Inference Extension: KV-cache & queue-depth aware model routing
+apiVersion: inference.networking.x-k8s.io/v1alpha2
+kind: InferencePool
+metadata:
+  name: llama-instruct-pool
+spec:
+  targetPortNumber: 8000
+  selector:
+    app: vllm-llama-instruct
+  extensionRef:
+    name: vllm-epp-picker
+---
+# 2. Kubernetes DRA: request structured GPU VRAM & MIG/NVLink topology instead of raw counts
+apiVersion: resource.k8s.io/v1beta1
+kind: ResourceClaimTemplate
+metadata:
+  name: llm-h100-claim
+spec:
+  spec:
+    devices:
+      requests:
+        - name: gpu
+          deviceClassName: gpu.nvidia.com
+          selectors:
+            - cel:
+                expression: 'device.attributes["gpu.nvidia.com"].memory >= 80Gi'
+```
+
+*What to Notice:* The `InferencePool` Endpoint Picker (`EPP`) prevents thundering-herd prefill stalls by steering matching prompt prefixes to warm KV-caches, while **`DRA` (`ResourceClaimTemplate`)** expresses exact VRAM/topology constraints cleanly without hardcoding node-specific resource names.
+
 ### Official Documentation and References
 
 - **[vLLM Documentation](https://docs.vllm.ai/en/latest/)** &amp; **[KServe Documentation](https://kserve.github.io/website/)** — PagedAttention continuous batching and Kubernetes-native model serving control plane.
