@@ -158,6 +158,82 @@ spec:
 
 *Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-argo-cd-multi-org-github-app-authentication-repo-creds-and-emu-migrations) · [Zero-Click-Ops CI/CD GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Kubernetes Gateway API](kubernetes-networking.md).*
 
+## Architectural Blueprint: Multi-Agent Kubernetes and IaC Operations (Zero Direct Production Write Under GitOps)
+
+!!! info "AI Proposes, Humans Approve and Push, GitOps Executes — 7 Scoped Agents Operating Read-Only Across RKE2 and Cloud Clusters"
+    Managing multiple on-premises **[RKE2](https://github.com/rancher/rke2)** and cloud Kubernetes clusters with a lean Systems Engineering team does not mean giving AI chat sessions cluster-admin or root access. Organizing AI assistance into **7 specialized agents** (Apps/Helm, Kubernetes Platform, Linux OS, PostgreSQL, Storage, Security, and Projects) coordinated through a **hub-and-spoke single orchestrator thread** — with zero autonomous agent-to-agent loops, **`12` structured Agent Skills**, and **`200+` documented Git lessons** — accelerates Chart authoring, incident diagnosis, and repeatability while keeping **GitOps repos strictly read-only for AI**.
+
+<center markdown="1">
+
+[![Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps by Nubenetes](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)
+
+</center>
+
+### 1. Hub-and-Spoke Specialization Across 7 Operational Agents
+
+| Specialist Agent | Primary Operational Scope | Hard Security &amp; Permission Boundary |
+| :--- | :--- | :--- |
+| **1. Apps / Helm** | Drafts **[Helm](https://helm.sh/docs/)** charts from golden templates, per-environment `values.yaml`, and Vault references | Outputs local Git diffs only; cannot commit or push to protected GitOps branches |
+| **2. Kubernetes Platform (`RKE2`)** | Reads pod logs, events, ReplicaSets, and **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** sync status across on-prem RKE2 and cloud fleets | Cluster-wide read-only diagnostics (`get`/`list`/`watch` excluding `secrets`) |
+| **3. Linux OS** | Prepares host `sysctl`, `systemd` unit checks, and **Ansible / AWX** patching playbooks without direct SSH | Read-only host telemetry; humans validate playbooks before AWX execution |
+| **4. PostgreSQL** | Analyzes slow queries, connection pool saturation, streaming replication lag, and WAL/PITR health | Read-only catalog diagnostics; schema/parameter updates route through Git PRs |
+| **5. Storage** | Audits `CSI` PersistentVolumeClaims, disk growth forecasts, and **[Velero](https://velero.io/docs/)** backup schedules | Zero volume delete or unbind privileges; dry-run capacity plans reviewed by humans |
+| **6. Security** | Validates RBAC least privilege, NetworkPolicies, CVE reports, and **[Vault](https://developer.hashicorp.com/vault/docs)** / **[ESO](https://external-secrets.io/latest/)** reference hygiene | Explicitly barred from reading Secret values (`secrets` verb/resource omitted) |
+| **7. Projects &amp; Git Memory** | Maintains **[Agent Skills](https://agentskills.io/)** (`12` skills), ADRs, runbooks, and `200+` post-incident Git lessons | Ensures resolved root causes become versioned institutional memory |
+
+### 2. The 10-Step Secretless Container Delivery and Self-Learning Loop
+
+| Lifecycle Phase | Workflow Steps | Actors &amp; Control Plane Guardrails |
+| :--- | :--- | :--- |
+| **Code → Image (`Steps 1–3`)** | Application team pushes code + `Dockerfile`; **[GitHub Actions](https://docs.github.com/en/actions)** compiles, tests, and publishes a signed versioned image to **[GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)** | Immutable tag promotion; application developers never modify cluster manifests directly |
+| **AI Chart Preparation (`Step 4`)** | `infra-devops` agent generates the Helm chart from a common template with environment overrides and Vault secret references | Zero plaintext credentials ever written; references Vault paths for ESO only |
+| **Human Gate &amp; GitOps PR (`Steps 5–6`)** | Systems engineer inspects the diff and submits the PR to the GitOps repository; CI secret scanning (**[`gitleaks`](https://github.com/gitleaks/gitleaks)**) verifies zero secret leakage | GitOps repo stays **read-only** for AI agents; human engineer owns final merge |
+| **Sync &amp; Secretless Boot (`Steps 7–8`)** | **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** syncs **[RKE2](https://github.com/rancher/rke2)** and cloud clusters with Git; **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** injects secrets directly from **[Vault](https://developer.hashicorp.com/vault/docs)** into Pods | Credentials bypass both Git and AI context completely (`Vault → ESO → Pod`) |
+| **Monitor, Triage &amp; Memory (`Steps 9–10`)** | **[Zabbix](https://www.zabbix.com/documentation/current/en/manual)** monitors infrastructure and **[Velero](https://velero.io/docs/)** guards backups; AI agents diagnose read-only, engineer verifies with `--dry-run`, applies via GitOps, and records the lesson in Git | Compounds `200+` documented runbooks for faster future triage and planned AWX/Ansible day-2 automation |
+
+### Minimal Production Manifests: Zero-Secret Read-Only Diagnostic RBAC and ESO Pointer
+
+```yaml
+# 1. Read-only Kubernetes RBAC for AI diagnostic agents (explicitly omits `secrets`)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: ai-agent-readonly-diagnostics
+rules:
+  - apiGroups: [""]
+    resources: ["pods", "pods/log", "events", "services", "endpoints", "nodes", "namespaces", "persistentvolumeclaims"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: ["apps"]
+    resources: ["deployments", "statefulsets", "daemonsets", "replicasets"]
+    verbs: ["get", "list", "watch"]
+---
+# 2. Placeholder ExternalSecret reference generated by AI in Helm chart (no real secret in Git)
+apiVersion: external-secrets.io/v1beta1
+kind: ExternalSecret
+metadata:
+  name: payments-service-vault-ref
+spec:
+  refreshInterval: 1h
+  secretStoreRef:
+    name: vault-backend.example
+    kind: ClusterSecretStore
+  target:
+    name: payments-service-runtime
+  dataFrom:
+    - extract:
+        key: secret/data/payments/example-placeholder
+```
+
+*What to Notice:* Keeping `secrets` out of the diagnostic `ClusterRole`, disabling AI push permissions on GitOps repositories, and pairing `--dry-run` validation with **`200+` versioned Git lessons** captures AI speed without risking autonomous production outages or secret exfiltration.
+
+### Official Documentation and References (1)
+
+- **[OpenGitOps Principles (`open-gitops/documents`)](https://github.com/open-gitops/documents)** · **[Argo CD Documentation](https://argo-cd.readthedocs.io/en/stable/)** · **[Agent Skills Specification](https://agentskills.io/)** — Declarative pull-based reconciliation and structured `SKILL.md` operational patterns.
+- **[RKE2 Enterprise Kubernetes](https://github.com/rancher/rke2)** · **[Claude Code Overview](https://docs.anthropic.com/en/docs/claude-code/overview)** · **[Helm](https://helm.sh/docs/)** · **[GitHub Actions](https://docs.github.com/en/actions)** &amp; **[GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)** — On-premises Kubernetes, CI build pipelines, and multi-agent coding runtime.
+- **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs)** · **[External Secrets Operator](https://external-secrets.io/latest/)** · **[Gitleaks](https://github.com/gitleaks/gitleaks)** · **[Zabbix Manual](https://www.zabbix.com/documentation/current/en/manual)** · **[Velero](https://velero.io/docs/)** — Secretless runtime injection, Git leak scanning, monitoring, and backup protection.
+
+*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-argo-cd-multi-org-github-app-authentication-repo-creds-and-emu-migrations) · [GitOps Secrets Management (`ESO`/`SOPS`/`CSI`)](gitops.md#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AI Agents and MCP](ai-agents-mcp.md).*
+
 
 ## API Management
 

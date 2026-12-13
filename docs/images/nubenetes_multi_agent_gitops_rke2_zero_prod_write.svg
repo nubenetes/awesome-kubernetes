@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="mag-title mag-desc">
+  <title id="mag-title">Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps</title>
+  <desc id="mag-desc">Nubenetes architectural blueprint showing 7 hub-and-spoke specialized AI agents (apps/Helm, RKE2 K8s, Linux, PostgreSQL, storage, security, projects) operating read-only under a 10-step GitHub Actions, GHCR, Argo CD, External Secrets + Vault, Zabbix, and Velero GitOps workflow.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ma-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ma-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="35%" stop-color="#8B5CF6" />
+      <stop offset="70%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <marker id="arr-ma-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arr-ma-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10B981" />
+    </marker>
+    <filter id="ma-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ma-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ma-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26.5" font-weight="800" fill="#F8FAFC">Multi-Agent Kubernetes &amp; IaC Operations: 7 AI Agents, Zero Production Write</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">AI Proposes → Human Reviews &amp; Pushes → GitOps Executes · Multi-Cluster RKE2 On-Prem + Cloud · Argo CD + ESO + Vault</text>
+
+  <rect x="1256" y="36" width="304" height="36" rx="18" fill="#450A0A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1408" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#FECACA">READ-ONLY AI · HUMAN FINAL GATE</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="315" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="197" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">7 Scoped Agents · 12 Skills · 200+ Lessons</text>
+
+  <rect x="367" y="104" width="315" height="28" rx="14" fill="#450A0A" stroke="#EF4444" stroke-width="1.2" />
+  <text x="524" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FECACA">GitOps Repo Strictly Read-Only for AI</text>
+
+  <rect x="694" y="104" width="320" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="854" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Vault → ESO → Pod (Zero Secrets in Git/AI)</text>
+
+  <rect x="1026" y="104" width="300" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="1176" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">RKE2 Fleets · Zabbix · Velero + --dry-run</text>
+
+  <!-- ZONE 1: HUB-AND-SPOKE 7 SPECIALIST AGENTS -->
+  <rect x="36" y="148" width="1528" height="252" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.5" filter="url(#ma-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#C4B5FD">1. HUB-AND-SPOKE GOVERNANCE: 7 SPECIALIZED AI AGENTS COORDINATED FROM ONE ORCHESTRATOR (NEVER AGENT-TO-AGENT)</text>
+
+  <!-- Central Orchestrator Bar -->
+  <rect x="56" y="192" width="1488" height="58" rx="10" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5" />
+  <text x="800" y="212" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#EDE9FE">Main Human + Orchestrator Thread (Single Control Loop · Zero Peer Agent Chaining)</text>
+  <text x="800" y="233" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#C4B5FD">Specialists read-only diagnose &amp; draft manifests using 12 reusable Agent Skills &amp; 200+ documented Git lessons — Engineers review every diff.</text>
+
+  <!-- 7 Agent Cards -->
+  <rect x="56" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="156" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">1. Apps / Helm</text>
+  <text x="156" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Generates Helm charts,</text>
+  <text x="156" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">env values &amp; Vault refs</text>
+  <text x="156" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#7DD3FC">Propose-Only</text>
+
+  <rect x="270" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="370" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">2. K8s Platform</text>
+  <text x="370" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">RKE2 on-prem &amp; cloud</text>
+  <text x="370" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">cluster health &amp; Argo CD</text>
+  <text x="370" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#7DD3FC">Read-Only RBAC</text>
+
+  <rect x="484" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <text x="584" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">3. Linux OS</text>
+  <text x="584" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">Node sysctl, systemd,</text>
+  <text x="584" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">Ansible / AWX prep</text>
+  <text x="584" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#6EE7B7">Zero Direct SSH</text>
+
+  <rect x="698" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <text x="798" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">4. PostgreSQL</text>
+  <text x="798" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">Replication, tuning,</text>
+  <text x="798" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">WAL/PITR &amp; query triage</text>
+  <text x="798" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#6EE7B7">Read-Only Query</text>
+
+  <rect x="912" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1012" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCD34D">5. Storage</text>
+  <text x="1012" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">CSI PVCs, capacity,</text>
+  <text x="1012" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">Velero snapshot audits</text>
+  <text x="1012" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#FCD34D">Audit &amp; Plan</text>
+
+  <rect x="1126" y="266" width="200" height="114" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1226" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCA5A5">6. Security</text>
+  <text x="1226" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FECACA">RBAC, NetPol, Vault/ESO</text>
+  <text x="1226" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FECACA">paths &amp; CVE / secret scan</text>
+  <text x="1226" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#FCA5A5">Zero Secrets Read</text>
+
+  <rect x="1340" y="266" width="204" height="114" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1442" y="290" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">7. Projects</text>
+  <text x="1442" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">Docs, architecture ADR</text>
+  <text x="1442" y="332" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">&amp; 200+ Git lessons log</text>
+  <text x="1442" y="360" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.8" fill="#DDD6FE">Git Knowledge</text>
+
+  <!-- ZONE 2: 10-STEP CONTAINER & SELF-LEARNING LOOP -->
+  <rect x="36" y="420" width="1528" height="394" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ma-shadow)" />
+  <text x="56" y="446" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. THE 10-STEP SECRETLESS CONTAINER DELIVERY &amp; SELF-LEARNING OPERATIONS FLOW</text>
+
+  <!-- Stage 1-3 -->
+  <rect x="56" y="472" width="270" height="320" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="74" y="488" width="110" height="22" rx="11" fill="#0C4A6E" />
+  <text x="129" y="499" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" font-weight="800" fill="#BAE6FD">STEPS 1 – 3</text>
+  <text x="74" y="530" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Code → Image (GHCR)</text>
+  <text x="74" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">1. Dev pushes app code</text>
+  <text x="84" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">+ Dockerfile to GitHub.</text>
+  <text x="74" y="608" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">2. GitHub Actions builds</text>
+  <text x="84" y="626" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">&amp; runs automated tests.</text>
+  <text x="74" y="654" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">3. Publishes immutable</text>
+  <text x="84" y="672" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">tagged image to GHCR.</text>
+  <rect x="74" y="732" width="234" height="40" rx="8" fill="#0C4A6E" />
+  <text x="191" y="752" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.2" font-weight="800" fill="#E0F2FE">Actor: Devs + GitHub CI</text>
+
+  <line x1="326" y1="632" x2="358" y2="632" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-ma-sky)" />
+
+  <!-- Step 4 -->
+  <rect x="362" y="472" width="270" height="320" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.5" />
+  <rect x="380" y="488" width="90" height="22" rx="11" fill="#2E1065" />
+  <text x="425" y="499" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" font-weight="800" fill="#DDD6FE">STEP 4</text>
+  <text x="380" y="530" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#DDD6FE">AI Drafts Helm Chart</text>
+  <text x="380" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">4. infra-devops agent reads</text>
+  <text x="390" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">common golden template</text>
+  <text x="390" y="598" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">&amp; produces per-env</text>
+  <text x="390" y="616" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">values.yaml patches.</text>
+  <text x="380" y="646" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">• Inserts ExternalSecret</text>
+  <text x="390" y="664" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">Vault paths — ZERO keys!</text>
+  <rect x="380" y="732" width="234" height="40" rx="8" fill="#2E1065" />
+  <text x="497" y="752" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.2" font-weight="800" fill="#F3E8FF">Actor: AI Specialist (Draft)</text>
+
+  <line x1="632" y1="632" x2="664" y2="632" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-ma-sky)" />
+
+  <!-- Steps 5-6 -->
+  <rect x="668" y="472" width="276" height="320" rx="10" fill="#1F1215" stroke="#EF4444" stroke-width="1.6" />
+  <rect x="686" y="488" width="120" height="22" rx="11" fill="#450A0A" />
+  <text x="746" y="499" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" font-weight="800" fill="#FECACA">STEPS 5 – 6 (GATE)</text>
+  <text x="686" y="530" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCA5A5">Human PR &amp; Guardrails</text>
+  <text x="686" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">5. Systems Engineer inspects</text>
+  <text x="696" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">rendered Helm diff &amp;</text>
+  <text x="696" y="598" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">submits PR to GitOps.</text>
+  <text x="686" y="628" dominant-baseline="central" class="font-sans" font-size="12" fill="#FECACA">6. GitOps repo is READ-ONLY</text>
+  <text x="696" y="646" dominant-baseline="central" class="font-sans" font-size="12" fill="#FECACA">for AI + CI secret scan</text>
+  <text x="696" y="664" dominant-baseline="central" class="font-sans" font-size="12" fill="#FECACA">(gitleaks) blocks leaks.</text>
+  <rect x="686" y="732" width="240" height="40" rx="8" fill="#450A0A" />
+  <text x="806" y="752" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.2" font-weight="800" fill="#FECACA">Actor: Human Engineer + CI</text>
+
+  <line x1="944" y1="632" x2="976" y2="632" stroke="#10B981" stroke-width="2.4" marker-end="url(#arr-ma-em)" />
+
+  <!-- Steps 7-8 -->
+  <rect x="980" y="472" width="276" height="320" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <rect x="998" y="488" width="110" height="22" rx="11" fill="#064E3B" />
+  <text x="1053" y="499" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" font-weight="800" fill="#A7F3D0">STEPS 7 – 8</text>
+  <text x="998" y="530" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Argo CD + ESO + Vault</text>
+  <text x="998" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">7. Argo CD reconciles target</text>
+  <text x="1008" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">state on multi-cluster</text>
+  <text x="1008" y="598" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">RKE2 (on-prem) &amp; cloud.</text>
+  <text x="998" y="628" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">8. External Secrets fetches</text>
+  <text x="1008" y="646" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">keys directly from Vault</text>
+  <text x="1008" y="664" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">to Pod — AI never sees them.</text>
+  <rect x="998" y="732" width="240" height="40" rx="8" fill="#064E3B" />
+  <text x="1118" y="752" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.2" font-weight="800" fill="#ECFDF5">Actor: GitOps Control Plane</text>
+
+  <line x1="1256" y1="632" x2="1288" y2="632" stroke="#10B981" stroke-width="2.4" marker-end="url(#arr-ma-em)" />
+
+  <!-- Steps 9-10 -->
+  <rect x="1292" y="472" width="252" height="320" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.5" />
+  <rect x="1310" y="488" width="110" height="22" rx="11" fill="#78350F" />
+  <text x="1365" y="499" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" font-weight="800" fill="#FDE68A">STEPS 9 – 10</text>
+  <text x="1310" y="530" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCD34D">Monitor &amp; Git Memory</text>
+  <text x="1310" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">9. Zabbix alerts &amp; Velero</text>
+  <text x="1320" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">guards PVC/cluster DR.</text>
+  <text x="1310" y="608" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">10. AI diagnoses read-only;</text>
+  <text x="1320" y="626" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">human runs --dry-run,</text>
+  <text x="1320" y="644" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">merges fix &amp; logs lesson</text>
+  <text x="1320" y="662" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">in Git (200+ documented).</text>
+  <rect x="1310" y="732" width="216" height="40" rx="8" fill="#78350F" />
+  <text x="1418" y="752" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.2" font-weight="800" fill="#FEF3C7">Feedback Loop → Git Repo</text>
+
+  <!-- ZONE 3: THREE NON-NEGOTIABLE GUARDRAILS -->
+  <rect x="36" y="834" width="1528" height="210" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ma-shadow)" />
+  <text x="56" y="860" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">3. WHY THIS PATTERN WORKS FOR LEAN SYSTEMS TEAMS WITHOUT SURRENDERING PRODUCTION CONTROL</text>
+
+  <rect x="56" y="884" width="484" height="140" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="1.3" />
+  <text x="74" y="910" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FCA5A5">Rule 1: AI Proposes, Humans Approve</text>
+  <text x="74" y="938" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">No agent holds cluster-admin, kubectl apply, or Git</text>
+  <text x="74" y="958" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">push rights on production branches. Every rollout</text>
+  <text x="74" y="978" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">passes human diff review, --dry-run, and Argo CD.</text>
+
+  <rect x="558" y="884" width="484" height="140" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
+  <text x="576" y="910" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">Rule 2: Zero Secret Leakage Surface</text>
+  <text x="576" y="938" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Read-only K8s ClusterRoles exclude secrets get/list.</text>
+  <text x="576" y="958" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">AI writes ExternalSecret Vault path refs only; Vault</text>
+  <text x="576" y="978" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">injects runtime keys via ESO directly to RKE2 pods.</text>
+
+  <rect x="1060" y="884" width="484" height="140" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="1078" y="910" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">Rule 3: Compound Git Memory &amp; AWX Ops</text>
+  <text x="1078" y="938" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">200+ post-incident lessons + 12 Skills stay versioned</text>
+  <text x="1078" y="958" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">in Git so diagnostics compound over time; pair with</text>
+  <text x="1078" y="978" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Ansible / AWX for zero-SSH node onboarding &amp; patching.</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Multi-Agent Kubernetes &amp; IaC Operations Under GitOps</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">7 Agents · RKE2 · Argo CD · ESO + Vault · Zabbix · Velero</text>
+</svg>

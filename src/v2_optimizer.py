@@ -2260,7 +2260,7 @@ class V2VisionEngine:
             "  <a href=\"/blueprints/\" style=\"text-decoration: none; color: inherit; display: block;\">\n"
             "    <div class=\"hero-badge-card hero-badge-card--cyan\">\n"
             "      <div class=\"hero-badge-icon\">📐</div>\n"
-            "      <div class=\"hero-badge-title\">57 Blueprints</div>\n"
+            "      <div class=\"hero-badge-title\">58 Blueprints</div>\n"
             "      <div class=\"hero-badge-subtitle\">Vector SVG Gallery</div>\n"
             "    </div>\n"
             "  </a>\n"
@@ -2296,14 +2296,14 @@ class V2VisionEngine:
             f"{pulse_md}\n\n"
             f"{video_spotlight_section}"
             "## Visual Architecture Blueprints: Start Here and Track Guide\n\n"
-            "Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** "
-            "(**4 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). "
+            "Nubenetes curates **58 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** "
+            "(**4 flagship panoramas open by default**, **54 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). "
             "Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. "
-            "Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `57` vector diagrams by Cloud, Role, or Track.\n\n"
+            "Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `58` vector diagrams by Cloud, Role, or Track.\n\n"
             "1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.\n"
             "2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.\n"
             "3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.\n"
-            "4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`11` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), and Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`).\n"
+            "4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`12` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).\n"
             "5. **[Observability and AIOps](#observability-and-aiops)** (`4` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, and two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`).\n"
             "6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.\n"
             "7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.\n\n"
@@ -2313,7 +2313,7 @@ class V2VisionEngine:
             "    3. **AI Engineering &amp; Agentic Systems Architect:** Start with the open **[AI Engineering Big Picture](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents)** → **[48-Concept AI Atlas](#ai-concept-atlas-48-ai-agnostic-concepts-across-8-regions-foundations-to-production)** → **[9-Layer Agentic Design](#production-agentic-ai-system-design-the-9-layer-blueprint)** → **[AI Inference &amp; GPU Serving on K8s](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** → **[AI Gateways Compared](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)**.\n"
             "    4. **Enterprise On-Prem, Sovereign &amp; VMware-Exit Architect:** Start in **Track 2** with **[Enterprise K8s Virtualization (`OCP 5` / `Harvester` / `Talos`)](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** → **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** → **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** → **[Backup, DR &amp; EU DORA](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** → **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)**.\n\n"
             "    *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).\n\n"
-            "    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `57` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.\n\n"
+            "    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `58` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.\n\n"
             "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
             "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
             "<details class=\"devops-stack-details\" markdown=\"1\">\n"
@@ -2329,7 +2329,7 @@ class V2VisionEngine:
             "| **Canary / Blue-Green GitOps rollbacks** | **[Progressive Delivery: Argo vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** | Automate Gateway API weight shifting with Prometheus/OTel SLO gates via Argo Rollouts or non-invasive Flux Flagger. |\n"
             "| **Self-hosting LLMs on Kubernetes GPUs** | **[AI Inference &amp; GPU Scheduling](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Route by KV-cache prefix via Gateway API Inference Extension, queue with Kueue + `DRA`, and scale on `KV-Cache %` / `TTFT`. |\n"
             "| **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, and quarterly restore drills. |\n"
-            "| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, review `.tfplan` diffs, run Checkov/Defender, and gate production mutations behind human approval + specs. |\n\n"
+            "| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, keep GitOps repos read-only for AI (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
@@ -3342,6 +3342,28 @@ class V2VisionEngine:
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
+            "### Multi-Agent Kubernetes and IaC Operations: 7 Specialized AI Agents, Zero Direct Production Write\n\n"
+            "!!! info \"AI Proposes, Humans Approve and Push, GitOps Executes — Hub-and-Spoke Ops Across RKE2 and Cloud Clusters\"\n"
+            "    Run lean multi-cluster **[RKE2](https://github.com/rancher/rke2)** on-prem and cloud operations safely using **7 scoped AI specialist agents** (Apps/Helm, K8s Platform, Linux OS, PostgreSQL, Storage, Security, Projects), **`12` structured [Agent Skills](https://agentskills.io/)**, and **`200+` versioned Git lessons** orchestrated from a single human-supervised thread. With zero autonomous agent-to-agent calls and GitOps repos kept strictly **read-only for AI**, **[GitHub Actions](https://docs.github.com/en/actions)** → **[GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)** → **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** → **[Vault](https://developer.hashicorp.com/vault/docs)** + **[ESO](https://external-secrets.io/latest/)** → **[Zabbix](https://www.zabbix.com/documentation/current/en/manual)** &amp; **[Velero](https://velero.io/docs/)** compound speed without surrendering root control. "
+            "Expand below or read the full 10-step playbook and read-only RBAC YAML in [GitOps](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops).\n\n"
+            "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
+            "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
+            "<span class=\"devops-stack-badge\">7 AI Agents · 12 Skills · 200+ Git Lessons · RKE2 + Argo CD · ESO + Vault · Zero Prod Write · --dry-run</span>\n\n"
+            "[🔍 Open Full-Page Diagram ↗](images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
+            "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
+            "<details class=\"devops-stack-details\" markdown=\"1\">\n"
+            "<summary class=\"devops-stack-summary\">🤖 Expand Multi-Agent K8s &amp; GitOps Operations Blueprint (7 Agents, 10-Step Loop, Zero Direct Prod Write)</summary>\n\n"
+            "<div class=\"devops-stack-visual\" markdown=\"1\">\n\n"
+            "[![Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps by Nubenetes](images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg){: .devops-stack-link target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click to open full-page diagram: Multi-Agent Kubernetes & GitOps Operations\" }\n\n"
+            "</div>\n\n"
+            "1. **Hub-and-Spoke 7 Specialist Agents (`12` Skills, `200+` Git Lessons)**: Scopes expertise cleanly across Apps/Helm, RKE2 Kubernetes, Linux OS, PostgreSQL, Storage, Security, and Projects under one orchestrator conversation with zero peer agent chaining.\n"
+            "2. **10-Step Secretless Delivery &amp; Self-Learning Loop**: `GitHub Actions → GHCR → AI Helm Draft → Human PR + gitleaks Scan → Argo CD on RKE2 → Vault + ESO → Zabbix + Velero → Read-Only Diagnosis + --dry-run → Git Lesson`.\n"
+            "3. **Production Pitfall to Avoid**: Never grant AI coding agents root/write cluster tokens, Kubernetes `secrets` RBAC reads, or GitOps write push access—keep GitOps read-only for AI so **AI proposes, humans approve &amp; push, and GitOps executes**.\n\n"
+            "👉 [**Explore the full 7-agent matrix, 10-step flow &amp; read-only RBAC YAML in GitOps →**](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
             "## Observability and AIOps\n\n"
             "### Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability\n\n"
             "!!! info \"Metrics, Logs, Traces, Profiling, RUM, eBPF and Dual-Plane AI Observability\"\n"
@@ -3793,7 +3815,7 @@ class V2VisionEngine:
             # to the matching section on the Technical Tags page (cross-page).
             f"{index_heatmap}"
             "---\n\n"
-            "**Reference:** [📐 57 Architecture Blueprints](blueprints.md) · "
+            "**Reference:** [📐 58 Architecture Blueprints](blueprints.md) · "
             "[🗺️ Full Topic Map](topic-map.md) · "
             "[📐 Methodology &amp; Maturity Taxonomy](methodology.md) · "
             "[🎥 Agentic Video Hub](videos/index.md) · "
@@ -5000,9 +5022,9 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "## Core Portal Hubs & Machine-Readable Endpoints",
             "",
             "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
-            "- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of all 57 original Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
+            "- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of all 58 original Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
             "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC.",
-            "- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the 57 architecture blueprints plus top 300 flagship resources.",
+            "- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the 58 architecture blueprints plus top 300 flagship resources.",
             "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",
             "- [Technical Tags Index](https://nubenetes.com/tags/): Resources indexed by maturity ([DE FACTO STANDARD], [ENTERPRISE-STABLE], [EMERGING]) and technical stack ([MCP], [RAG], [OKF], [GPU], [LLM], [EBPF], [GITOPS]).",

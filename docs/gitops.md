@@ -61,6 +61,14 @@
 
 > **2026+ Nubenetes Architectural Blueprint — Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`)**: Automate closed-loop Canary and Blue/Green rollouts over **Kubernetes Gateway API `HTTPRoute`** with live Prometheus/OTel rollbacks via **[Argo Rollouts](https://argoproj.github.io/argo-rollouts/)** or **[Flux CD](https://fluxcd.io/flux/) + [Flagger](https://docs.flagger.app/)**. Explore the **[V2 Progressive Delivery Comparison](/gitops/#architectural-blueprint-progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)**.
 
+<center markdown="1">
+
+[![Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps by Nubenetes](images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)](images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — Multi-Agent Kubernetes &amp; IaC Operations (`7` Agents, Zero Prod Write):** Coordinate `7` specialized AI agents (`Apps/Helm`, `RKE2 K8s`, `Linux OS`, `PostgreSQL`, `Storage`, `Security`, `Projects`) under a single orchestrator thread (`12` Skills, `200+` Git lessons) while keeping GitOps repos strictly **read-only for AI**, routing secrets solely through `Vault → ESO → Pod`, and validating fixes with `--dry-run` before human merge. Explore the **[V2 Multi-Agent GitOps Playbook](/gitops/#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops)**.
+
 > **Architectural Blueprint ([V2 GitOps Hub](/gitops/) · [Reference Repo `nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)):** Following **OpenGitOps** end-to-end by combining **Backstage Scaffolder** YAML inventory PRs, declarative **Jenkins `JCasC` + Job DSL** pipelines (`removedJobAction('DELETE')`), and **Argo CD `ServerSideApply` & Sync Waves** across Day-1 bootstrap, immutable `dev → pre → pro` promotion, and Day-3 automated decommissioning.
 
 - [==gitops.tech== 🌟](https://www.gitops.tech)
