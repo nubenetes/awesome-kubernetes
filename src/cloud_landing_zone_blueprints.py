@@ -2446,4 +2446,128 @@ spec:
 
 *Cross-Linked Hubs: [KEP-4960 Container Stop Signals (`kubernetes-releases.md`)](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle).*
 """,
+    "kubernetes-on-premise.md": """## Architectural Blueprint: VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor)
+
+!!! info "CNCF Graduated Enterprise Standard (KubeVirt) Alongside Emerging Cloud Hypervisor MicroVMs (KubeSwift)"
+    **Virtualization inside Kubernetes has matured into two complementary architectural approaches.** **[KubeVirt](https://kubevirt.io/)** (**[CNCF Graduated on November 4, 2026](https://www.cncf.io/projects/kubevirt/)**) is the **preferred production enterprise standard** for running long-lived Linux and Windows virtual machines side-by-side with containers on a single Kubernetes control plane using `libvirt` + `QEMU/KVM`. Alongside it, **[KubeSwift](https://github.com/kubeswift-io/kubeswift)** (`v0.21.2` → `v0.34.0`, open-source pre-1.0) explores a leaner Rust-based **[Cloud Hypervisor](https://www.cloudhypervisor.org/)** path tailored to long-lived VMs, running ordinary Kubernetes Pods inside microVMs (`runtimeClassName: kubeswift-microvm`), and zero-trust isolation for autonomous AI agents.
+
+### KubeVirt Architecture: CNCF Graduated Enterprise Virtualization Standard
+
+> **Status: [CNCF Graduated (Nov 2026)](https://www.cncf.io/projects/kubevirt/) · Preferred Default for Production Enterprise Platforms.** KubeVirt passed third-party security audits, celebrates 10+ years of upstream maturity, and powers battle-tested enterprise distributions including **Red Hat OpenShift Virtualization 4 and 5**, **SUSE Harvester HCI**, and Azure ARO Direct Virtualization.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">KubeVirt · CNCF Graduated (Nov 2026) · Preferred Production Standard · QEMU/KVM + libvirt · CDI &amp; DRA GPUs · CAPK</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-image }](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeVirt CNCF Graduated Architecture" }
+
+  </div>
+</div>
+
+- **Declarative Cluster Control Plane (`virt-api` &amp; `virt-controller`)**: Exposes `VirtualMachine` (`VM`), `VirtualMachineInstance` (`VMI`), and snapshot CRDs in the Kubernetes API; `virt-controller` schedules `virt-launcher` Pods through `kube-scheduler` and coordinates live migrations and node-drain evacuations.
+- **Node Data Plane (`virt-handler` &amp; `virt-launcher`)**: Wraps **`libvirtd` + `QEMU/KVM`** (alongside upstream non-KVM hypervisor extensibility) inside a standard Kubernetes Pod sandbox with cgroups and network namespaces, running RHEL, Ubuntu, Windows Server, and legacy monoliths cleanly alongside container workloads.
+- **Enterprise Storage, Networking &amp; Accelerators**: **[Containerized Data Importer (`CDI`)](https://github.com/kubevirt/containerized-data-importer)** ingests `qcow2`/`raw`/`VMDK`/OCI disks into CSI PVCs (`IncrementalBackup`, external snapshots, `virtio-scsi` IOThreads); `Multus` + `OVN-Kubernetes` / `SR-IOV` preserve VM L2/VLAN identity across live migrations; **Dynamic Resource Allocation (`DRA`)** orchestrates GPUs and high-speed network devices.
+- **VMware Exit &amp; Kubernetes-on-Kubernetes**: Pairs with **Konveyor Forklift**, **Metal3**, and **KubeVirtBMC** for large-scale vSphere migrations (proven across `2,500+` VMs), and with **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** for multi-tenant clusters.
+
+### KubeSwift Architecture: Cloud Hypervisor MicroVMs, AI Agent Sandboxes and Tenant CSI
+
+> **Status: Open-Source Pre-1.0 (`v0.21.2` → `v0.34.0` preview) · Emerging Rust [Cloud Hypervisor](https://www.cloudhypervisor.org/) Stack.** KubeSwift focuses on where traditional virtualization, lean platform engineering, and the zero-trust isolation demands of autonomous AI agents intersect.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">KubeSwift (Pre-1.0 v0.34) · Cloud Hypervisor · runtimeClassName: kubeswift-microvm · Zero-NIC vsock · Tenant CSI + CAPI</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![KubeSwift Architecture — Cloud Hypervisor MicroVMs, Zero-Trust AI Agent Sandboxes and Lean VMs by Nubenetes](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-image }](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeSwift Cloud Hypervisor Architecture" }
+
+  </div>
+</div>
+
+1. **Running Standard Kubernetes Pods Inside MicroVMs (`runtimeClassName: kubeswift-microvm`, Opt-In Preview)**:
+   - Run ordinary `Deployments`, `Jobs`, `Services`, `Secrets`, and `ConfigMaps` inside isolated **[Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor)** microVMs—preserving familiar **`kubectl exec`** and **`kubectl logs`** workflows—with native integration for **[Kubernetes SIGs Agent Sandbox (`kubernetes-sigs/agent-sandbox`)](https://github.com/kubernetes-sigs/agent-sandbox)**.
+2. **Isolating Autonomous AI Agents and Untrusted Workloads (Zero-Trust Egress)**:
+   - **Brokered Egress Over `vsock` Without a Guest NIC**: MicroVMs run without a network interface inside the guest while routing approved service traffic over `vsock`.
+   - **Proxied Egress With External Credential Injection**: Agents consume external APIs without ever possessing API keys or tokens inside guest memory or environment variables.
+   - **Per-Sandbox [SPIFFE](https://spiffe.io/) Identities &amp; Egress Auditing**: Assigns verifiable cryptographic workload identities and logs egress flows per sandbox.
+   - **Stateful Sandbox Suspend &amp; Resume**: Suspends and resumes microVMs while preserving live memory, processes, and filesystem state, governed by admission policies for sandbox workloads.
+3. **Operating Long-Lived Virtual Machines at Scale**:
+   - **Dynamic Storage &amp; Live Maintenance**: Supports dynamic volume hot-plug/hot-unplug, live migration with attached hot-plugged volumes, and live upgrades of VM launchers during Kubernetes node drains.
+   - **Fast Snapshots &amp; Image Supply Chain**: Copy-on-write memory cloning from snapshots, in-place disk rollback, declarative publishing of signed golden VM images to OCI registries, and tenant console/SSH/port forwarding without granting direct access to privileged launcher pods.
+4. **Kubernetes-on-Kubernetes (`Tenant CSI Driver` &amp; `cluster-api-provider-kubeswift`)**:
+   - Tenant Kubernetes clusters running inside KubeSwift VMs dynamically provision persistent volumes from the underlying infrastructure cluster via a native **Tenant CSI Driver**, pairing with **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** to build lean Kubernetes-as-a-Service (`KaaS`) platforms.
+
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: autonomous-agent-sandbox
+spec:
+  runtimeClassName: kubeswift-microvm # Opt-in Cloud Hypervisor microVM isolation (pre-1.0)
+  containers:
+    - name: agent-runner
+      image: ghcr.io/example/ai-sandbox:v1
+      envFrom:
+        - configMapRef:
+            name: agent-sandbox-config
+```
+
+## Architectural Blueprint: KubeVirt vs. KubeSwift — Enterprise Virtualization and AI Agent MicroVM Comparison
+
+!!! info "Objective Selection Rule: Start With CNCF Graduated KubeVirt for Enterprise Production; Evaluate KubeSwift for AI Agent MicroVMs and Lean Labs"
+    **[KubeVirt](https://kubevirt.io/)** holds **[CNCF Graduated](https://www.cncf.io/projects/kubevirt/)** status and commercial ecosystem backing, making it the clear **preferred default** for regulated production VMs, Windows Server, and VMware exits. **[KubeSwift](https://github.com/kubeswift-io/kubeswift)** remains **open-source and pre-1.0** (`v0.34`), making it a strong experimental/pilot candidate specifically when teams prioritize **Rust Cloud Hypervisor density**, **`runtimeClassName` Pod-in-microVM**, **zero-NIC `vsock` AI agent credential brokering**, or a **Tenant CSI KaaS** control plane.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">KubeVirt (CNCF Graduated Preferred) vs. KubeSwift (Pre-1.0 Cloud Hypervisor) · AI Agent Sandboxes &amp; KaaS Matrix</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-image }](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: KubeVirt vs. KubeSwift" }
+
+  </div>
+</div>
+
+### Head-to-Head Architecture and Production Readiness Matrix
+
+| Dimension | KubeVirt (`CNCF Graduated · Preferred Standard`) | KubeSwift (`Open-Source Pre-1.0 · v0.34 Preview`) |
+| :--- | :--- | :--- |
+| **Governance and Maturity** | **CNCF Graduated (Nov 2026)**, third-party security audit, 10+ year ecosystem, `v1.10+` GA. | **Open-source pre-1.0 (`v0.21.2` → `v0.34.0`)**, active fast-moving development. |
+| **Hypervisor / VMM Engine** | **`libvirt` + `QEMU/KVM`** inside `virt-launcher` Pods (plus non-KVM hypervisor extensibility). | Rust-based **[Cloud Hypervisor](https://www.cloudhypervisor.org/)** VMM (minimal TCB and paravirt footprint). |
+| **Primary Workload Sweet Spot** | Enterprise Linux &amp; Windows VMs, VMware vSphere migrations, HCI, telco &amp; `DRA` GPU VMs. | Lean Linux VMs, ordinary K8s Pods inside microVMs, autonomous AI agent sandboxes. |
+| **Pod-in-MicroVM &amp; `agent-sandbox`** | VM-first CRD workflow (`VM` / `VMI`); container microVMs typically use Kata/gVisor separately. | Native **`runtimeClassName: kubeswift-microvm`** + **`kubernetes-sigs/agent-sandbox`** integration. |
+| **Zero-Trust AI Agent Egress** | Standard Kubernetes `NetworkPolicy`, Multus/OVN-Kubernetes, Service Mesh &amp; egress gateways. | **Zero-NIC `vsock` brokered egress**, external credential-injecting proxy, per-sandbox **SPIFFE** &amp; audit logs. |
+| **Snapshots, Cloning &amp; Live Ops** | Live migration, `IncrementalBackup`, external snapshots, Confidential VMs (`SEV`/`TDX`), volume hot-plug. | Hot-plug live migration, live launcher upgrades on node drain, **CoW memory cloning**, in-place disk rollback, stateful **suspend/resume**. |
+| **Images &amp; Tenant Console Access** | **`CDI`** (`qcow2`/`VMDK`/OCI `containerDisk`) + `virt-api` `/console` / `/vnc` (`virtctl`). | Declarative **signed golden VM images to OCI**, tenant console/SSH/port forwarding without privileged launcher pod access. |
+| **Kubernetes-on-Kubernetes (`KaaS`)** | Mature **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)**. | Native **Tenant CSI Driver** (host-cluster dynamic PVs) + **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)**. |
+| **Recommended Production Role** | **Preferred Default** for production SLAs, enterprise compliance &amp; supported HCI platforms. | **Evaluate / Pilot** for zero-trust AI agent microVMs, Cloud Hypervisor density &amp; K8s-on-K8s labs. |
+
+!!! tip "Decision Guidance: CNCF Graduated Default vs. Specialized Pre-1.0 Pilot"
+    - **Adopt KubeVirt First** whenever you need a **CNCF Graduated**, commercially backed (`OpenShift Virtualization`, `SUSE Harvester`) platform for Windows Server, mission-critical Linux VMs, VMware migrations (`Forklift`), or `DRA` GPU virtualization.
+    - **Evaluate KubeSwift** for specialized platform engineering and agentic AI pilots where **zero-NIC `vsock` egress**, **out-of-guest credential injection**, **stateful suspend/resume**, and **Cloud Hypervisor Pod sandboxing** directly address untrusted code or multi-tenant KaaS isolation—accepting pre-1.0 API evolution.
+
+### Official Documentation and References
+
+- **[KubeVirt Official Website](https://kubevirt.io/)** · **[KubeVirt User Guide](https://kubevirt.io/user-guide/)** · **[`kubevirt/kubevirt` Repository](https://github.com/kubevirt/kubevirt)** — Canonical CNCF Graduated Kubernetes virtualization engine and documentation.
+- **[CNCF KubeVirt Graduated Project Page](https://www.cncf.io/projects/kubevirt/)** · **[Containerized Data Importer (`CDI`)](https://github.com/kubevirt/containerized-data-importer)** · **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** — CNCF maturity status, VM disk ingestion, and K8s-on-K8s provisioning.
+- **[`kubeswift-io/kubeswift` Repository](https://github.com/kubeswift-io/kubeswift)** &amp; **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** — Open-source KubeSwift orchestrator, Tenant CSI, and CAPI infrastructure provider.
+- **[Cloud Hypervisor Website](https://www.cloudhypervisor.org/)** &amp; **[`cloud-hypervisor/cloud-hypervisor`](https://github.com/cloud-hypervisor/cloud-hypervisor)** — Rust-based open-source VMM powering KubeSwift VMs and microVMs.
+- **[Kubernetes SIGs Agent Sandbox (`kubernetes-sigs/agent-sandbox`)](https://github.com/kubernetes-sigs/agent-sandbox)** &amp; **[SPIFFE Standard](https://spiffe.io/)** — Standardized declarative AI agent sandbox APIs and cryptographic workload identity specifications.
+
+*Cross-Linked Hubs: [When to Switch From VMs &amp; Docker to Kubernetes](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Production Agentic AI System Design](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+""",
 }

@@ -269,5 +269,14 @@ $ sudo mv kops-linux-amd64 /usr/local/bin/kops
 - [kurl.sh](https://kurl.sh) kURL is a Kubernetes installer for air-gapped and online clusters. kURL relies on kubeadm but automates tasks such as installing the container runtime, configuring pod networking, etc., so any user can deploy a Kubernetes cluster with a single script.
 
 ## KubeVirt and Bare Metal
+
+> **2026+ Nubenetes Architectural Blueprints — VM Orchestration on Kubernetes (`KubeVirt` CNCF Graduated vs. `KubeSwift` Cloud Hypervisor):** **[KubeVirt](/kubernetes-on-premise/#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor)** (CNCF Graduated Nov 2026) remains the **preferred production standard** for enterprise VMs alongside containers (`QEMU/KVM`, `CDI`, `DRA` GPUs, `CAPK`), while pre-1.0 **[KubeSwift](/kubernetes-on-premise/#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison)** (`v0.34`) brings Rust Cloud Hypervisor microVMs (`runtimeClassName: kubeswift-microvm`), zero-NIC `vsock` AI agent isolation, and Tenant CSI Kubernetes-on-Kubernetes — compare both in our 3 architectural diagrams.
+
+<center markdown="1">
+
+[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg)](/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg)
+
+</center>
+
   - **(2026)** [Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC](https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt) 🌟 - Production case study detailing an in-place migration of 2,500 test VMs across 300 physical hosts from VMware vSphere to KubeVirt, Metal3, Forklift, and KubeVirtBMC.
   - **(2026)** [Harvester v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) 🌟 - Production release of Harvester HCI featuring GA Local Storage (LVM), VM Auto Balance, bare-metal container workloads, an MCP server for Rancher Liz integration, and critical BaseOS/CA security patches.

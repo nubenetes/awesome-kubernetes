@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="kv-title kv-desc">
+  <title id="kv-title">KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated)</title>
+  <desc id="kv-desc">Vendor-neutral Nubenetes architectural diagram illustrating KubeVirt control plane, worker node QEMU/KVM virt-launcher data plane, CDI storage, Multus/OVN/DRA networking, and CNCF Graduated enterprise operations.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="kv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="kv-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <marker id="kv-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <marker id="kv-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <filter id="kv-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#kv-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#kv-accent)" />
+
+  <!-- Header Banner -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated)</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">CNCF Graduated (Nov 2026) · Preferred Production Standard · Unified Control Plane for VMs, Containers &amp; AI Workloads</text>
+
+  <rect x="1296" y="38" width="264" height="36" rx="18" fill="#065F46" stroke="#10B981" stroke-width="1.5" />
+  <text x="1428" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#ECFDF5">CNCF GRADUATED · PREFERRED</text>
+
+  <!-- Header Feature Pills -->
+  <rect x="40" y="106" width="224" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="152" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">CNCF Graduated (Nov 2026)</text>
+
+  <rect x="276" y="106" width="240" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="396" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Preferred Production Default</text>
+
+  <rect x="528" y="106" width="204" height="28" rx="14" fill="#312E81" stroke="#6366F1" stroke-width="1.2" />
+  <text x="630" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#C7D2FE">QEMU / KVM + libvirt</text>
+
+  <rect x="744" y="106" width="234" height="28" rx="14" fill="#4C1D95" stroke="#A855F7" stroke-width="1.2" />
+  <text x="861" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E9D5FF">DRA GPUs &amp; Live Migration</text>
+
+  <rect x="990" y="106" width="248" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="1114" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">OpenShift Virt &amp; Harvester</text>
+
+  <!-- ZONE 1: KUBERNETES & KUBEVIRT CONTROL PLANE (CLUSTER SCOPE) -->
+  <rect x="36" y="150" width="1528" height="218" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#kv-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. CLUSTER CONTROL PLANE — DECLARATIVE KUBERNETES CRDS &amp; KUBEVIRT CONTROLLERS</text>
+
+  <!-- Control Plane Card 1: K8s API + CRDs -->
+  <rect x="56" y="194" width="468" height="154" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="76" y="217" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Kubernetes API Server &amp; Core CRDs</text>
+  <rect x="76" y="236" width="428" height="26" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="90" y="249" dominant-baseline="central" class="font-mono" font-size="12" fill="#E2E8F0">VirtualMachine (VM) · Persistent state &amp; runStrategy</text>
+  <rect x="76" y="268" width="428" height="26" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="90" y="281" dominant-baseline="central" class="font-mono" font-size="12" fill="#E2E8F0">VirtualMachineInstance (VMI) · Live running VM pod spec</text>
+  <rect x="76" y="300" width="428" height="26" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="90" y="313" dominant-baseline="central" class="font-mono" font-size="12" fill="#A7F3D0">DataVolume / VMIReplicaSet / VirtualMachineSnapshot</text>
+
+  <line x1="530" y1="271" x2="564" y2="271" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#kv-arrow-cyan)" />
+
+  <!-- Control Plane Card 2: virt-api -->
+  <rect x="572" y="194" width="456" height="154" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.5" />
+  <text x="592" y="217" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#C7D2FE">virt-api (API Extension &amp; Webhooks)</text>
+  <text x="592" y="248" dominant-baseline="central" class="font-sans" font-size="13" fill="#CBD5E1">• Validates &amp; mutates VM / VMI / Migration CRDs via</text>
+  <text x="604" y="268" dominant-baseline="central" class="font-sans" font-size="13" fill="#CBD5E1">server-side apply and admission webhooks.</text>
+  <text x="592" y="294" dominant-baseline="central" class="font-sans" font-size="13" fill="#CBD5E1">• Exposes subresources for virtctl &amp; UI portals:</text>
+  <text x="604" y="315" dominant-baseline="central" class="font-mono" font-size="12" fill="#A5B4FC">/console · /vnc · /portforward · /start · /migrate</text>
+
+  <line x1="1034" y1="271" x2="1068" y2="271" stroke="#10B981" stroke-width="2.5" marker-end="url(#kv-arrow-emerald)" />
+
+  <!-- Control Plane Card 3: virt-controller -->
+  <rect x="1076" y="194" width="468" height="154" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.6" />
+  <text x="1096" y="217" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#ECFDF5">virt-controller (Cluster Reconciliation Loop)</text>
+  <text x="1096" y="248" dominant-baseline="central" class="font-sans" font-size="13" fill="#D1FAE5">• Watches VM/VMI objects and creates corresponding</text>
+  <text x="1108" y="268" dominant-baseline="central" class="font-sans" font-size="13" fill="#D1FAE5">Kubernetes virt-launcher Pods scheduled by kube-scheduler.</text>
+  <text x="1096" y="294" dominant-baseline="central" class="font-sans" font-size="13" fill="#D1FAE5">• Orchestrates zero-downtime live migrations, VM</text>
+  <text x="1108" y="315" dominant-baseline="central" class="font-sans" font-size="13" fill="#A7F3D0">eviction on node drain, and rolling control-plane upgrades.</text>
+
+  <!-- Vertical arrow connecting Control Plane to Node Data Plane -->
+  <line x1="800" y1="368" x2="800" y2="394" stroke="#10B981" stroke-width="2.5" marker-end="url(#kv-arrow-emerald)" />
+
+  <!-- ZONE 2: WORKER NODE DATA PLANE -->
+  <rect x="36" y="398" width="1528" height="456" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#kv-shadow)" />
+  <text x="56" y="422" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. WORKER NODE DATA PLANE — SIDE-BY-SIDE CONTAINERS, QEMU/KVM VIRTUAL MACHINES, STORAGE &amp; NETWORKING</text>
+
+  <!-- Node Daemon Box (Left): kubelet + virt-handler -->
+  <rect x="56" y="442" width="376" height="270" rx="12" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+  <text x="76" y="467" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#F8FAFC">Node Agents (DaemonSet + Host)</text>
+
+  <rect x="74" y="490" width="340" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="90" y="512" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">kubelet + CRI Runtime</text>
+  <text x="90" y="536" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">Schedules both regular container Pods and</text>
+  <text x="90" y="555" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">virt-launcher Pods identically on the host.</text>
+
+  <rect x="74" y="586" width="340" height="110" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2" />
+  <text x="90" y="608" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">virt-handler (Privileged DaemonSet)</text>
+  <text x="90" y="632" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Reconciles VMI spec on the local host.</text>
+  <text x="90" y="652" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Configures KVM, TAP/macvtap, &amp; CNI</text>
+  <text x="90" y="672" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Handshakes live-migration sockets.</text>
+
+  <line x1="438" y1="577" x2="472" y2="577" stroke="#10B981" stroke-width="2.5" marker-end="url(#kv-arrow-emerald)" />
+
+  <!-- Center Box: virt-launcher Pod (libvirt + QEMU/KVM + Guest VM) -->
+  <rect x="478" y="442" width="668" height="270" rx="12" fill="#0B1528" stroke="#10B981" stroke-width="2" />
+  <text x="498" y="467" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">virt-launcher Pod (Standard Kubernetes Pod Sandbox)</text>
+  <rect x="980" y="454" width="146" height="24" rx="12" fill="#065F46" />
+  <text x="1053" y="466" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" font-weight="800" fill="#ECFDF5">Pod Cgroups &amp; NetNS</text>
+
+  <!-- Inner Stack inside virt-launcher -->
+  <rect x="500" y="490" width="290" height="202" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.4" />
+  <text x="520" y="514" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#C7D2FE">Hypervisor Layer (Inside Pod)</text>
+  <text x="520" y="542" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#F8FAFC">libvirtd + QEMU / KVM</text>
+  <text x="520" y="566" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Full x86_64 / ARM64 hardware virt.</text>
+  <text x="520" y="586" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• virtio-net, virtio-blk, virtio-scsi</text>
+  <text x="520" y="606" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">  with dedicated IOThreads.</text>
+  <text x="520" y="630" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#A5B4FC">• Confidential VMs (AMD SEV / TDX)</text>
+  <text x="520" y="650" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#A5B4FC">• Upstream non-KVM hypervisor</text>
+  <text x="520" y="669" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#A5B4FC">  extensibility (e.g. Cloud / ARO).</text>
+
+  <!-- Guest OS Box -->
+  <rect x="812" y="490" width="314" height="202" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="1.4" />
+  <text x="832" y="514" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Full Enterprise Guest OS</text>
+  <rect x="832" y="534" width="274" height="44" rx="7" fill="#022C22" stroke="#10B981" />
+  <text x="969" y="556" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#A7F3D0">RHEL / Ubuntu / Debian / Flatcar</text>
+  <rect x="832" y="588" width="274" height="44" rx="7" fill="#022C22" stroke="#10B981" />
+  <text x="969" y="610" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#A7F3D0">Windows Server · Legacy Monoliths</text>
+  <text x="832" y="655" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Direct BIOS/UEFI, TPM, PCIe GPU/vGPU</text>
+  <text x="832" y="674" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">passthrough &amp; cloud-init / sysprep.</text>
+
+  <!-- Right Box: Co-Located Container Pods -->
+  <rect x="1168" y="442" width="376" height="270" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="1188" y="467" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">Side-by-Side Container Pods</text>
+  <text x="1188" y="494" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Same cluster, scheduler, Services &amp; Ingress:</text>
+
+  <rect x="1188" y="514" width="336" height="54" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="1204" y="533" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">Microservices &amp; Gateway API Pods</text>
+  <text x="1204" y="553" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">HTTPRoute / TLSRoute directly to VM Services</text>
+
+  <rect x="1188" y="578" width="336" height="54" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="1204" y="597" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">Databases, AI Serving &amp; Monitoring</text>
+  <text x="1204" y="617" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Unified Prometheus metrics &amp; OTel observability</text>
+
+  <rect x="1188" y="642" width="336" height="50" rx="8" fill="#0F172A" stroke="#334155" />
+  <text x="1204" y="667" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">100% Unified Ops Across VMs &amp; Containers</text>
+
+  <!-- Data Plane Subsystems Row (Storage, Networking, DRA) -->
+  <rect x="56" y="728" width="484" height="108" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="76" y="751" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">Storage: CDI (Containerized Data Importer) + CSI</text>
+  <text x="76" y="777" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Imports qcow2 / raw / VMDK / OCI containerDisks into CSI PVCs.</text>
+  <text x="76" y="798" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• IncrementalBackup (Beta in v1.10), External snapshots &amp; live volume clone.</text>
+  <text x="76" y="818" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#FCD34D">Works with Ceph / Rook, Longhorn, Portworx, SAN &amp; Cloud Block CSI.</text>
+
+  <rect x="558" y="728" width="484" height="108" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="578" y="751" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Networking: Pod CNI + Multus Secondary L2/VLAN</text>
+  <text x="578" y="777" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Default pod network (masquerade / bridge) for K8s Services &amp; Ingress.</text>
+  <text x="578" y="798" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Multus + OVN-Kubernetes / Linux Bridge / SR-IOV for L2 VLANs &amp; static IPs.</text>
+  <text x="578" y="818" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">Preserves VM IP identity across live migrations across cluster nodes.</text>
+
+  <rect x="1060" y="728" width="484" height="108" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.3" />
+  <text x="1080" y="751" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E9D5FF">Hardware &amp; Accelerators: DRA (Dynamic Resource Alloc.)</text>
+  <text x="1080" y="777" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• KubeVirt v1.10 adds DRA-backed GPUs &amp; high-speed NetworkDevices.</text>
+  <text x="1080" y="798" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• PCIe VFIO device &amp; vGPU passthrough cleanly inside VM pods.</text>
+  <text x="1080" y="818" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D8B4FE">Enables enterprise AI/GPU VMs alongside containerized inference workloads.</text>
+
+  <!-- ZONE 3: ENTERPRISE OPERATIONS & ECOSYSTEM STRIP -->
+  <rect x="36" y="870" width="368" height="176" rx="12" fill="#111827" stroke="#10B981" stroke-width="1.4" />
+  <text x="56" y="896" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">1. Day-2 Enterprise Lifecycle</text>
+  <text x="56" y="926" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Zero-downtime live migration across nodes.</text>
+  <text x="56" y="950" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Seamless rolling upgrades of KubeVirt CRs.</text>
+  <text x="56" y="974" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Node drain automatically evacuates VMs.</text>
+  <text x="56" y="998" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Prometheus metrics + Grafana runbooks.</text>
+  <text x="56" y="1024" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#34D399">Third-party security audited (CNCF Graduated)</text>
+
+  <rect x="422" y="870" width="368" height="176" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="442" y="896" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">2. VMware vSphere Exit Path</text>
+  <text x="442" y="926" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Konveyor Forklift automates warm/cold</text>
+  <text x="454" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">vSphere, Hyper-V &amp; OpenStack migrations.</text>
+  <text x="442" y="974" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Metal3 + KubeVirtBMC keep IPMI/PXE</text>
+  <text x="454" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">bare-metal provisioning workflows intact.</text>
+  <text x="442" y="1024" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#7DD3FC">Proven on 2,500+ VM production migrations</text>
+
+  <rect x="808" y="870" width="368" height="176" rx="12" fill="#111827" stroke="#6366F1" stroke-width="1.4" />
+  <text x="828" y="896" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#C7D2FE">3. Kubernetes-on-Kubernetes (CAPK)</text>
+  <text x="828" y="926" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Cluster API Provider KubeVirt (CAPK)</text>
+  <text x="840" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">provisions isolated tenant K8s clusters</text>
+  <text x="840" y="966" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">running inside KubeVirt VM nodes.</text>
+  <text x="828" y="996" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Strong hardware VM boundary per tenant.</text>
+  <text x="828" y="1024" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#A5B4FC">kubernetes-sigs/cluster-api-provider-kubevirt</text>
+
+  <rect x="1194" y="870" width="370" height="176" rx="12" fill="#111827" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1214" y="896" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FDE68A">4. Enterprise Distributions</text>
+  <text x="1214" y="926" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Red Hat OpenShift Virtualization 4 &amp; 5</text>
+  <text x="1226" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">(incl. Microsoft Direct Virt on Azure ARO).</text>
+  <text x="1214" y="974" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• SUSE Harvester HCI (RKE2 + KubeVirt +</text>
+  <text x="1226" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Longhorn open-source HCI alternative).</text>
+  <text x="1214" y="1024" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#FCD34D">Full commercial 24/7 enterprise support</text>
+
+  <!-- Footer -->
+  <text x="800" y="1078" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · CNCF Graduated Reference Architecture · KubeVirt (v1.10+ · Preferred Production Enterprise Standard)</text>
+</svg>

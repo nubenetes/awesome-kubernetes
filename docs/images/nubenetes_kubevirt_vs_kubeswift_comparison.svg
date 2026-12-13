@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="cmp-title cmp-desc">
+  <title id="cmp-title">VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor)</title>
+  <desc id="cmp-desc">Vendor-neutral Nubenetes comparison diagram contrasting CNCF Graduated KubeVirt (preferred production standard) with KubeSwift (pre-1.0 Cloud Hypervisor VMs and AI agent microVM sandboxes) across governance, hypervisor, AI isolation, storage, KaaS, and adoption criteria.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="cmp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="cmp-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <filter id="cmp-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#cmp-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#cmp-accent)" />
+
+  <!-- Header Banner -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) vs. KubeSwift</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Objective Production Readiness, Hypervisor Design, Zero-Trust AI Agent Sandboxes &amp; Kubernetes-on-Kubernetes Comparison</text>
+
+  <!-- Top Recommendation Banner -->
+  <rect x="36" y="106" width="756" height="56" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.8" />
+  <text x="56" y="125" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#ECFDF5">KubeVirt — Preferred Enterprise Production Standard (CNCF Graduated)</text>
+  <text x="56" y="147" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">Graduated Nov 2026 · Third-party audited · Battle-tested QEMU/KVM + OpenShift Virt + Harvester HCI</text>
+
+  <rect x="808" y="106" width="756" height="56" rx="10" fill="#1F122B" stroke="#A855F7" stroke-width="1.6" />
+  <text x="828" y="125" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#F3E8FF">KubeSwift — Emerging Specialist (Open-Source Pre-1.0 · v0.34)</text>
+  <text x="828" y="147" dominant-baseline="central" class="font-sans" font-size="12" fill="#E9D5FF">Rust Cloud Hypervisor · Pod-in-MicroVM · Zero-NIC vsock AI agent sandboxes · Tenant CSI KaaS</text>
+
+  <!-- Comparison Matrix Container -->
+  <rect x="36" y="176" width="1528" height="698" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#cmp-shadow)" />
+
+  <!-- Column Headers -->
+  <rect x="52" y="192" width="276" height="42" rx="8" fill="#1E293B" stroke="#475569" />
+  <text x="190" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F8FAFC">Architecture Dimension</text>
+
+  <rect x="340" y="192" width="600" height="42" rx="8" fill="#065F46" stroke="#10B981" />
+  <text x="640" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">KubeVirt (CNCF Graduated · Preferred Default)</text>
+
+  <rect x="952" y="192" width="596" height="42" rx="8" fill="#4C1D95" stroke="#A855F7" />
+  <text x="1250" y="213" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F3E8FF">KubeSwift (Cloud Hypervisor · Pre-1.0 v0.34)</text>
+
+  <!-- Row 1: Governance & Maturity -->
+  <rect x="52" y="244" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="275" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">1. Governance &amp; Maturity</text>
+  <text x="356" y="264" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">CNCF Graduated (Nov 2026) · v1.10+ GA</text>
+  <text x="356" y="286" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">10-year ecosystem, third-party security audit, Red Hat &amp; SUSE commercial support.</text>
+  <text x="968" y="264" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#E9D5FF">Open-Source Pre-1.0 (v0.21 → v0.34)</text>
+  <text x="968" y="286" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Fast-moving community project; APIs &amp; operational tooling still evolving before 1.0.</text>
+
+  <!-- Row 2: Hypervisor / VMM Stack -->
+  <rect x="52" y="314" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="345" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">2. Hypervisor / VMM Engine</text>
+  <text x="356" y="334" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">QEMU / KVM + libvirt inside virt-launcher Pods</text>
+  <text x="356" y="356" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Broadest OS/device compatibility (BIOS/UEFI, TPM, PCIe) + emerging non-KVM hooks.</text>
+  <text x="968" y="334" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Rust-based Cloud Hypervisor VMM</text>
+  <text x="968" y="356" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Minimal TCB, modern virtio/VFIO paravirt, low memory footprint for microVMs &amp; Linux VMs.</text>
+
+  <!-- Row 3: Primary Workload Sweet Spot -->
+  <rect x="52" y="384" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="415" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">3. Primary Workload Fit</text>
+  <text x="356" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Enterprise Linux &amp; Windows VMs, HCI, VMware Exits</text>
+  <text x="356" y="426" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Long-lived monoliths, telco workloads, Windows Server, and DRA GPU/network VMs.</text>
+  <text x="968" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Pod-in-MicroVM, Untrusted AI Agents &amp; Lean Linux VMs</text>
+  <text x="968" y="426" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">High-density Cloud Hypervisor VMs and hardware-isolated AI agent execution sandboxes.</text>
+
+  <!-- Row 4: Pod-in-MicroVM & Agent Sandbox -->
+  <rect x="52" y="454" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="485" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">4. Pod-in-MicroVM Model</text>
+  <text x="356" y="474" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">VM-First CRD Model (VM / VMI / DataVolume)</text>
+  <text x="356" y="496" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Container microVM sandboxing typically delegated to separate runtimes (Kata / gVisor).</text>
+  <text x="968" y="474" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#38BDF8">runtimeClassName: kubeswift-microvm (Opt-In Preview)</text>
+  <text x="968" y="496" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Standard Deployments, Jobs, kubectl exec/logs &amp; kubernetes-sigs/agent-sandbox inside microVMs.</text>
+
+  <!-- Row 5: Zero-Trust AI Agent Egress -->
+  <rect x="52" y="524" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="555" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">5. Zero-Trust Agent Egress</text>
+  <text x="356" y="544" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Standard K8s NetworkPolicy, Multus &amp; Service Mesh</text>
+  <text x="356" y="566" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Zero-trust egress &amp; credential brokering rely on cluster mesh/gateway/K8s Secret controls.</text>
+  <text x="968" y="544" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FBCFE8">Zero-NIC vsock Egress + External Credential Proxy</text>
+  <text x="968" y="566" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Agent has no guest NIC; external proxy injects credentials + per-sandbox SPIFFE &amp; audit logs.</text>
+
+  <!-- Row 6: Stateful Live Ops & Cloning -->
+  <rect x="52" y="594" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="625" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">6. Live Ops &amp; Snapshots</text>
+  <text x="356" y="614" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Live Migration, IncrementalBackup, External Snapshots</text>
+  <text x="356" y="636" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Includes DRA GPU/NICs, Confidential VMs (SEV/TDX), volume hot-plug, and node drain evacuation.</text>
+  <text x="968" y="614" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Hot-Plug Live Migration, CoW Memory Clone, Suspend</text>
+  <text x="968" y="636" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Launcher live upgrades on drain, in-place disk rollback, and stateful microVM suspend/resume.</text>
+
+  <!-- Row 7: Image Supply Chain & Tenant Access -->
+  <rect x="52" y="664" width="1496" height="62" rx="8" fill="#162032" />
+  <text x="68" y="695" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">7. Images &amp; Access Security</text>
+  <text x="356" y="684" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">CDI DataVolumes, containerDisks &amp; virtctl</text>
+  <text x="356" y="706" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Mature qcow2/raw/VMDK ingestion via CDI plus virt-api subresource console/VNC/SSH.</text>
+  <text x="968" y="684" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Signed Golden OCI Images &amp; Brokered Console/SSH</text>
+  <text x="968" y="706" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Declarative golden VM OCI publishing + tenant console/SSH without privileged launcher access.</text>
+
+  <!-- Row 8: Kubernetes-on-Kubernetes (KaaS) -->
+  <rect x="52" y="734" width="1496" height="62" rx="8" fill="#0F172A" />
+  <text x="68" y="765" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">8. Kubernetes-on-K8s (KaaS)</text>
+  <text x="356" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Cluster API Provider KubeVirt (CAPK)</text>
+  <text x="356" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Proven multi-tenant Kubernetes control/worker VM provisioning paired with CSI storage.</text>
+  <text x="968" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">Native Tenant CSI Driver + CAPI Provider</text>
+  <text x="968" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Tenant K8s clusters dynamically provision PVs from the host cluster to run lean KaaS platforms.</text>
+
+  <!-- Row 9: Recommended Role -->
+  <rect x="52" y="804" width="1496" height="58" rx="8" fill="#162032" />
+  <text x="68" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FDE68A">9. Production Adoption Role</text>
+  <text x="356" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#34D399">PREFERRED PRODUCTION STANDARD (Default Enterprise Choice)</text>
+  <text x="968" y="833" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#C4B5FD">EVALUATE / PILOT (AI Agent MicroVMs &amp; Cloud Hypervisor Labs)</text>
+
+  <!-- Bottom Decision Cards -->
+  <rect x="36" y="890" width="756" height="162" rx="12" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="56" y="916" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Choose KubeVirt Today (Preferred Default)</text>
+  <text x="56" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Mission-critical Linux &amp; Windows VM fleets requiring CNCF Graduated SLAs &amp; security audits.</text>
+  <text x="56" y="970" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• VMware vSphere migrations (Konveyor Forklift, Metal3, KubeVirtBMC) and HCI (Harvester / OCP Virt).</text>
+  <text x="56" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Workloads needing mature DRA GPU passthrough, IncrementalBackup, and Confidential VMs.</text>
+  <text x="56" y="1024" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#34D399">Default architectural anchor for Nubenetes enterprise virtualization stacks.</text>
+
+  <rect x="808" y="890" width="756" height="162" rx="12" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.6" />
+  <text x="828" y="916" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#E9D5FF">Evaluate KubeSwift (Specialized / Pre-1.0 Pilot)</text>
+  <text x="828" y="946" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Autonomous AI agent sandboxes (agent-sandbox + runtimeClassName: kubeswift-microvm).</text>
+  <text x="828" y="970" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Zero-NIC vsock egress + out-of-guest credential injection + CoW suspend/resume workflows.</text>
+  <text x="828" y="994" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Lean Rust Cloud Hypervisor labs &amp; K8s-on-K8s platforms with native Tenant CSI provisioning.</text>
+  <text x="828" y="1024" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Account for pre-1.0 maturity before committing regulated SLA workloads.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1082" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Vendor-Neutral Kubernetes Virtualization Comparison · KubeVirt (CNCF Graduated) vs. KubeSwift (Pre-1.0)</text>
+</svg>
