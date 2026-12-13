@@ -122,6 +122,44 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 *Cross-Linked Multi-Cloud Checklists: [AWS 3-Tier Security Checklist](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist) · [GCP 3-Tier Security Checklist](GoogleCloudPlatform.md#architectural-blueprint-gcp-3-tier-architecture-security-checklist) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Multi-Region Azure Terraform &amp; Simulated Stacks (`terraform-azure-devops` + `-agentic`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
 
+## Architectural Blueprint: Azure Defense-in-Depth Security Checklist (App Service, Private AKS, SQL, Storage and Cosmos DB)
+
+!!! info "Day-1 Security Chain: Identity → Network → Workload → Data → Governance → Monitoring"
+    Complementing the multi-cloud IaaS comparison above, modern **[Microsoft Azure](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview)** applications spanning **PaaS and Kubernetes (`App Service VNet Integration` or `Private AKS`)** plus **multi-engine data services (`Azure SQL`, `Storage`, and `Cosmos DB`)** require Defense-in-Depth engineered from Day 1—never bolted on post-deployment. Every tier enforces explicit verification, private network paths, and centralized governance.
+
+| Tier / Security Layer | Mandatory Azure Defense-in-Depth Checklist | Primary Azure Services &amp; Official Documentation |
+| :--- | :--- | :--- |
+| **1. Presentation Tier** *(Protect the Entry Point)* | Deploy **[Azure Application Gateway](https://learn.microsoft.com/en-us/azure/application-gateway/overview)** with **[WAF (OWASP Top 10)](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/ag-overview)** · Enable **[Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)** · Enforce **HTTPS (`443`)**, **TLS `1.2+`**, and strong cipher suites · Restrict inbound/outbound traffic with **[NSGs](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)** · Consider **[Azure Front Door](https://learn.microsoft.com/en-us/azure/frontdoor/front-door-overview)** for global edge acceleration and WAF | [Application Gateway](https://learn.microsoft.com/en-us/azure/application-gateway/overview) · [Azure WAF](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/ag-overview) · [DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview) · [Azure Front Door](https://learn.microsoft.com/en-us/azure/frontdoor/front-door-overview) |
+| **2. Application Tier** *(Secure Workloads)* | Deploy **[App Service with VNet Integration](https://learn.microsoft.com/en-us/azure/app-service/overview-vnet-integration)** or **[AKS with Private Cluster configuration](https://learn.microsoft.com/en-us/azure/aks/private-clusters)** · Use **[Managed Identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** (system/user-assigned) instead of credentials · Store secrets/certs/keys in **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** · Apply **NSGs** with least-required ports (`80`/`443`) · Implement container image scanning &amp; vulnerability management (**`ACR` + Defender**) · Enable application and diagnostic logging | [App Service VNet Integration](https://learn.microsoft.com/en-us/azure/app-service/overview-vnet-integration) · [Private AKS Clusters](https://learn.microsoft.com/en-us/azure/aks/private-clusters) · [Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) · [Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction) |
+| **3. Data Tier** *(Protect Critical Data)* | Use **[Private Endpoints](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** for **Azure SQL**, **Storage**, and **Cosmos DB** · Disable public network access wherever possible · Enforce encryption at rest (`SSE`) and in transit (`TLS`) · Enable **[Transparent Data Encryption (`TDE`)](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview)** for Azure SQL / `CMK` in Key Vault · Apply **RBAC** &amp; least privilege · Enable backups, **[Soft Delete](https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview)**, and **point-in-time recovery (`PITR`)** | [Private Link Endpoints](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview) · [Azure SQL TDE](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview) · [Blob Soft Delete](https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview) · [Cosmos DB RBAC](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-setup-rbac) |
+| **4. Cross-Cutting Controls** *(All Tiers)* | **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** for identity &amp; access · **Azure RBAC** for least-privilege authorization · **[Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview)** for guardrails &amp; compliance · **[Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)** for threat posture · **[Azure Monitor &amp; Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)** for centralized telemetry · **[Tags &amp; Cost Management](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management)** · **[Zero Trust principles](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview)** (`verify explicitly, least privilege, assume breach`) | [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/overview) · [Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction) · [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview) · [Cost Management](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management) · [Microsoft Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) |
+
+```bash
+# Baseline Day-1 Storage & SQL Data-Tier Hardening (Placeholders Only)
+az storage account update \
+  --name stappprodexample01 \
+  --resource-group rg-platform-prod \
+  --public-network-access Disabled \
+  --allow-shared-key-access false \
+  --min-tls-version TLS1_2
+
+az storage account blob-service-properties update \
+  --account-name stappprodexample01 \
+  --resource-group rg-platform-prod \
+  --enable-delete-retention true \
+  --delete-retention-days 14
+```
+
+*What to Notice:* Evaluate **[Azure DDoS IP Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)** vs. full VNet **DDoS Network Protection** early (Network Protection carries a substantial fixed monthly fee covering up to 100 public IPs, whereas IP Protection prices per public IP), link **Private DNS Zones** cleanly for **Private AKS** API servers and Private Endpoints so private pods never resolve public FQDNs, and pair `allow-shared-key-access false` with Entra Data-Plane RBAC.
+
+<center markdown="1">
+
+[![Azure Defense-in-Depth Security Checklist: Presentation, Application and Data Tiers by Nubenetes](/images/nubenetes_azure_defense_in_depth_security_checklist.svg)](/images/nubenetes_azure_defense_in_depth_security_checklist.svg)
+
+</center>
+
+*Cross-Linked Hubs: [Azure 3-Tier Security Checklist (IaaS / VMSS)](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Zero Trust Security](zero-trust-security.md) · [Multi-Region Azure Terraform (`terraform-azure-devops`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
+
 
 ## Standard Reference
 

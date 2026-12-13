@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 68 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 69 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "68 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **68 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "69 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **69 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -24,7 +24,7 @@ description: "Interactive visual catalog of all 68 original Nubenetes Cloud Nati
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (15)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (10)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 68 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">68</strong> of <strong>68</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">69</strong> of <strong>69</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -235,6 +235,20 @@ description: "Interactive visual catalog of all 68 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/aws/#architectural-blueprint-aws-3-tier-architecture-security-checklist">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_aws_3tier_security_checklist.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (3) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Azure Defense-in-Depth Security Checklist: App Gateway WAF, App Service, Private AKS and Private Data Tier Azure Security Checklist · App GW WAF + DDoS + Front Door · VNet App Service / Private AKS · SQL/Storage/Cosmos Private Link · Zero Trust Secure Microsoft Azure applications across all tiers from Day 1—combining Application Gateway WAF v2, DDoS Protection, and optional Azure Front Door at the edge; App Service (VNet Integration) or Private AKS + Key Vault + ACR/Defender scanning in private... Foundations, Kubernetes and Multi-Cloud Security Azure Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_defense_in_depth_security_checklist.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Azure Defense-in-Depth Security Checklist: App Gateway WAF, App Service, Private AKS and Private Data Tier"><img class="nb-bp-card__img" src="/images/nubenetes_azure_defense_in_depth_security_checklist.svg" alt="Azure Defense-in-Depth Security Checklist: App Gateway WAF, App Service, Private AKS and Private Data Tier" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Azure Security Checklist · App GW WAF + DDoS + Front Door · VNet App Service / Private AKS · SQL/Storage/Cosmos Private Link · Zero Trust</span>
+</div>
+<h3 class="nb-bp-card__title">Azure Defense-in-Depth Security Checklist: App Gateway WAF, App Service, Private AKS and Private Data Tier</h3>
+<p class="nb-bp-card__summary">Secure Microsoft Azure applications across all tiers from Day 1—combining Application Gateway WAF v2, DDoS Protection, and optional Azure Front Door at the edge; App Service (VNet Integration) or Private AKS + Key Vault + ACR/Defender scanning in private...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/azure/#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_defense_in_depth_security_checklist.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
