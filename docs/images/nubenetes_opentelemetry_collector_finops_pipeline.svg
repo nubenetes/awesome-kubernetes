@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="otel-title otel-desc">
+  <title id="otel-title">OpenTelemetry Collector Architecture and Telemetry FinOps</title>
+  <desc id="otel-desc">Vendor-neutral Nubenetes architectural blueprint of OpenTelemetry Collector Agent DaemonSet vs Gateway Deployment pipelines, eBPF zero-code instrumentation, Tail Sampling, and Telemetry FinOps.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ot-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ot-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <marker id="arr-ot-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arr-ot-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10B981" />
+    </marker>
+    <filter id="ot-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ot-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ot-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">OpenTelemetry Collector Architecture &amp; Telemetry FinOps</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#FCD34D">OTLP Standards · Node Agent vs. Gateway Pool · eBPF Zero-Code (Beyla / Cilium) · Tail Sampling &amp; Cardinality Control</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#064E3B" stroke="#10B981" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#A7F3D0">VENDOR-NEUTRAL TELEMETRY · 40–70% SAVINGS</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="280" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="180" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Instrumentation: OTel SDK + eBPF Beyla</text>
+
+  <rect x="332" y="104" width="280" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="472" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Tier 1 Agent: DaemonSet Metadata Tagging</text>
+
+  <rect x="624" y="104" width="295" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="771" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Tier 2 Gateway: Tail Sampling &amp; PII Drop</text>
+
+  <rect x="931" y="104" width="305" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="1083" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Multi-Backend Fan-Out Without Re-Code</text>
+
+  <!-- ZONE 1: FOUR-STAGE TELEMETRY PIPELINE -->
+  <rect x="36" y="148" width="1528" height="456" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ot-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. TWO-TIER PRODUCTION COLLECTOR PIPELINE (AGENT DAEMONSET → GATEWAY STATEFUL/HPA POOL)</text>
+
+  <!-- Stage 1: Workloads & eBPF -->
+  <rect x="56" y="196" width="320" height="384" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.6" />
+  <text x="74" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCD34D">Workloads &amp; Zero-Code eBPF</text>
+  <text x="74" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FDE68A">OTLP gRPC :4317 · HTTP :4318</text>
+
+  <rect x="74" y="266" width="284" height="88" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.1" />
+  <text x="88" y="286" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FEF3C7">OTel SDKs &amp; Auto-Inject</text>
+  <text x="88" y="308" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">OpenTelemetry Operator mutating</text>
+  <text x="88" y="326" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">webhook injects SDKs &amp; trace context.</text>
+
+  <rect x="74" y="366" width="284" height="92" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.1" />
+  <text x="88" y="386" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#BAE6FD">Kernel eBPF (Beyla / Cilium)</text>
+  <text x="88" y="408" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">Captures RED metrics, HTTP/gRPC spans</text>
+  <text x="88" y="426" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">&amp; L7/TLS latency with zero code changes.</text>
+
+  <rect x="74" y="470" width="284" height="90" rx="8" fill="#0F172A" stroke="#64748B" stroke-width="1.1" />
+  <text x="88" y="490" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F1F5F9">Cluster Logs &amp; Infra</text>
+  <text x="88" y="512" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">Container stdout (/var/log/pods),</text>
+  <text x="88" y="530" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#E2E8F0">kubeletstats, hostmetrics &amp; K8s events.</text>
+
+  <line x1="376" y1="388" x2="414" y2="388" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-ot-sky)" />
+
+  <!-- Stage 2: Tier 1 Node Agent -->
+  <rect x="418" y="196" width="352" height="384" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="436" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Tier 1: Collector Agent (DaemonSet)</text>
+  <text x="436" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">1 Pod per Node · Low Latency Local Hop</text>
+
+  <text x="436" y="278" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="700" fill="#E0F2FE">Receivers (Local Host Socket)</text>
+  <text x="436" y="299" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">• otlp, filelog, hostmetrics, kubeletstats</text>
+
+  <text x="436" y="334" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="700" fill="#E0F2FE">Fast Node-Local Processors</text>
+  <text x="436" y="356" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">• memory_limiter: prevents OOMKills</text>
+  <text x="436" y="378" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">• k8sattributes: stamps namespace, pod,</text>
+  <text x="446" y="396" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">deployment, node &amp; owner labels locally</text>
+  <text x="436" y="418" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">• resourcedetection: cloud AZ &amp; instance ID</text>
+  <text x="436" y="440" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">• batch: compresses OTLP payload chunks</text>
+
+  <rect x="436" y="476" width="316" height="84" rx="8" fill="#0C4A6E" />
+  <text x="452" y="498" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#E0F2FE">Load-Balancing Exporter</text>
+  <text x="452" y="520" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#BAE6FD">Hashes TraceID consistently so all spans</text>
+  <text x="452" y="538" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#BAE6FD">of one trace hit the SAME Gateway pod.</text>
+
+  <line x1="770" y1="388" x2="808" y2="388" stroke="#10B981" stroke-width="2.4" marker-end="url(#arr-ot-em)" />
+
+  <!-- Stage 3: Tier 2 Gateway -->
+  <rect x="812" y="196" width="404" height="384" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="830" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Tier 2: Collector Gateway (FinOps Layer)</text>
+  <text x="830" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">StatefulSet / HPA Pool · Stateful Processors</text>
+
+  <text x="830" y="278" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="700" fill="#ECFDF5">1. Tail Sampling (Highest ROI Lever)</text>
+  <text x="830" y="300" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">• Keep 100% of errors (status ERROR / 5xx)</text>
+  <text x="830" y="320" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">• Keep 100% of slow traces (latency &gt; SLA)</text>
+  <text x="830" y="340" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">• Sample only 5–10% of healthy baseline OK traffic</text>
+
+  <text x="830" y="376" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="700" fill="#ECFDF5">2. Cardinality &amp; Noise Reduction</text>
+  <text x="830" y="398" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">• Drop high-cardinality labels (user_id, pod IP,</text>
+  <text x="840" y="416" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">request_uuid) before metric series explode</text>
+  <text x="830" y="438" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">• Filter noisy /healthz &amp; /metrics probe logs</text>
+
+  <rect x="830" y="476" width="368" height="84" rx="8" fill="#064E3B" />
+  <text x="846" y="498" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#ECFDF5">3. PII Redaction &amp; Span Metrics</text>
+  <text x="846" y="520" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#A7F3D0">redaction / transform strips JWTs, emails &amp; tokens;</text>
+  <text x="846" y="538" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#A7F3D0">spanmetrics derives RED metrics before trace drop.</text>
+
+  <line x1="1216" y1="388" x2="1254" y2="388" stroke="#10B981" stroke-width="2.4" marker-end="url(#arr-ot-em)" />
+
+  <!-- Stage 4: Vendor-Neutral Exporters -->
+  <rect x="1258" y="196" width="286" height="384" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.6" />
+  <text x="1276" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#DDD6FE">Multi-Backend Exporters</text>
+  <text x="1276" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#C4B5FD">Zero Vendor Lock-In Routing</text>
+
+  <rect x="1276" y="268" width="250" height="66" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.1" />
+  <text x="1290" y="290" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#EDE9FE">Metrics</text>
+  <text x="1290" y="312" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Prometheus · Grafana Mimir · Thanos</text>
+
+  <rect x="1276" y="348" width="250" height="66" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.1" />
+  <text x="1290" y="370" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#EDE9FE">Distributed Traces</text>
+  <text x="1290" y="392" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Grafana Tempo · Jaeger · OTLP</text>
+
+  <rect x="1276" y="428" width="250" height="66" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.1" />
+  <text x="1290" y="450" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#EDE9FE">Logs &amp; Audit</text>
+  <text x="1290" y="472" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Loki · ClickHouse · OpenSearch</text>
+
+  <rect x="1276" y="508" width="250" height="52" rx="8" fill="#2E1065" />
+  <text x="1401" y="534" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#F3E8FF">Dual-write or migrate backends in YAML</text>
+
+  <!-- ZONE 2: TELEMETRY FINOPS LEVERS -->
+  <rect x="36" y="622" width="1528" height="422" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ot-shadow)" />
+  <text x="56" y="646" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. TELEMETRY FINOPS: WHY GATEWAY-FIRST PIPELINES CUT OBSERVABILITY BILLS BY 40–70%</text>
+
+  <!-- 4 FinOps Cards -->
+  <rect x="56" y="670" width="364" height="236" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <text x="74" y="696" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">1. Smart Tail Sampling</text>
+  <text x="74" y="724" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Keep 100% error &amp; tail latency spans</text>
+  <text x="74" y="746" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">while dropping redundant 200 OK traces.</text>
+  <text x="74" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">Derive RED metrics in collector memory</text>
+  <text x="74" y="798" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">via spanmetrics BEFORE sampling out</text>
+  <text x="74" y="820" dominant-baseline="central" class="font-sans" font-size="12" fill="#A7F3D0">so SLA dashboards remain 100% exact.</text>
+  <rect x="74" y="856" width="328" height="32" rx="6" fill="#064E3B" />
+  <text x="238" y="872" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Trace Storage Cost Cut: 70–90%</text>
+
+  <rect x="436" y="670" width="364" height="236" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="454" y="696" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">2. Metric Cardinality Governance</text>
+  <text x="454" y="724" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Drop unbounded attributes (request_id,</text>
+  <text x="454" y="746" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">session_id, ephemeral container IDs).</text>
+  <text x="454" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">Prevent Prometheus TSDB OOMs and</text>
+  <text x="454" y="798" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">SaaS custom-metric overage invoices</text>
+  <text x="454" y="820" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">using metricstransform &amp; filter.</text>
+  <rect x="454" y="856" width="328" height="32" rx="6" fill="#0C4A6E" />
+  <text x="618" y="872" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#E0F2FE">Active Series Reduction: 35–60%</text>
+
+  <rect x="816" y="670" width="364" height="236" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="834" y="696" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FCD34D">3. Log Noise &amp; PII Sanitization</text>
+  <text x="834" y="724" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Filter DEBUG/healthcheck chatter at edge</text>
+  <text x="834" y="746" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">before cross-AZ network egress fees hit.</text>
+  <text x="834" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">Enforce GDPR/EU compliance by masking</text>
+  <text x="834" y="798" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">bearer tokens, cards &amp; emails inside</text>
+  <text x="834" y="820" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">your private cluster perimeter.</text>
+  <rect x="834" y="856" width="328" height="32" rx="6" fill="#78350F" />
+  <text x="998" y="872" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FEF3C7">Log Ingestion Volume Cut: 40–65%</text>
+
+  <rect x="1196" y="670" width="348" height="236" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1214" y="696" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#DDD6FE">4. Tiered Cold Storage Routing</text>
+  <text x="1214" y="724" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">Route real-time SLO metrics &amp; alerts to</text>
+  <text x="1214" y="746" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">hot dashboards; send compliance &amp; debug</text>
+  <text x="1214" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">logs cheaply to S3/GCS/ClickHouse</text>
+  <text x="1214" y="798" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">Parquet objects via collector routing</text>
+  <text x="1214" y="820" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">without touching application code.</text>
+  <rect x="1214" y="856" width="312" height="32" rx="6" fill="#2E1065" />
+  <text x="1370" y="872" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#F3E8FF">Dual-Tier Freedom &amp; Zero Lock-In</text>
+
+  <!-- Summary Banner -->
+  <rect x="56" y="924" width="1488" height="98" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="78" y="952" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Production Rule of Thumb</text>
+  <text x="78" y="982" dominant-baseline="central" class="font-sans" font-size="12.8" fill="#CBD5E1">Never point application pods directly at SaaS vendor endpoints or run Tail Sampling on DaemonSet Agents. Use Agent (k8sattributes + loadbalancingexporter by TraceID) -&gt; Gateway Pool (tail_sampling + redaction + routing) to own your telemetry economics.</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · OpenTelemetry Collector Architecture &amp; Telemetry FinOps</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">OTLP · Agent DaemonSet · Gateway Pool · eBPF · Tail Sampling</text>
+</svg>

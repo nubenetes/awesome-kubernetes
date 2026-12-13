@@ -1,6 +1,6 @@
 # CLAUDE.md — Nubenetes Project Instructions for Claude Code
 
-> **Universal Cross-Agent Handbook**: See [`AGENTS.md`](AGENTS.md) for the complete cross-agent operational standard (including the 2-Stage Safe PR Gatekeeper `07.2` -> `07.1`) and [`GEMINI.md`](GEMINI.md) for the 61 curation mandates ingested at runtime by `src/mandate_ingestor.py`.
+> **Universal Cross-Agent Handbook**: See [`AGENTS.md`](AGENTS.md) for the complete cross-agent operational standard (including the 2-Stage Safe PR Gatekeeper `07.2` -> `07.1`) and [`GEMINI.md`](GEMINI.md) for the 62 curation mandates ingested at runtime by `src/mandate_ingestor.py`.
 
 ## Git Workflow: Trunk-Based Development
 
@@ -62,6 +62,7 @@ This repository uses **Trunk-Based Development**. All agents MUST follow this br
 ## Build and Run
 
 ### Local testing (no API keys needed)
+
 ```bash
 pip install -r requirements.txt
 mkdocs serve -f v2-mkdocs.yml          # Preview V2 portal
@@ -69,6 +70,7 @@ mkdocs serve -f mkdocs.yml             # Preview V1 portal
 ```
 
 ### Pipeline commands
+
 ```bash
 python3 -m scripts.backfill_discovered_at   # Backfill discovered_at field
 python3 -m src.news_digest                   # Generate digest (needs Gemini API key)
@@ -86,6 +88,11 @@ python3 -m src.v2_optimizer --render-only    # Render V2 portal (no AI calls)
 
 ## URL Policy: Clean URLs, No .html Suffix
 Both V1 and V2 MUST use `use_directory_urls: true` in their mkdocs.yml. This produces clean URLs like `/kubernetes/` instead of `/kubernetes.html`. **NEVER** enable the `offline` plugin — it forces `.html` suffixes on all URLs, breaking SEO and existing deep-links. This is a hard rule.
+
+## Visual Blueprints and Option-A V1 Enrichment (Mandate 62)
+- Ship original, XML-validated dark-slate SVGs in `docs/images/` (zero third-party watermarks/handles, placeholder-only credentials, HTTP-200 official URLs).
+- Add deep-dive blueprints in `src/cloud_landing_zone_blueprints.py` and balanced folded cards across the 7 domain tracks in `src/v2_optimizer.py` (keeping `## Foundations, Kubernetes and Multi-Cloud Security` exact for tests).
+- Enrich V1 `docs/*.md` solely with `>` callouts and `<center markdown="1">` SVG embeds (no new `##` headings or external bullets) to prevent `data/inventory.sql` / `v2-docs/api/index.json` drift, then run `--render-only`, discard `data/inventory.yaml` + `v2-docs/tags.md` noise, and verify `markdownlint-cli2` + `unittest`.
 
 ## YouTube Video Hub & Playlist Synchronization (`src/v2_video_portal.py`)
 - **Two-Plane Split & Discovery**: YouTube write automation (publishing, `containsSyntheticMedia=True`, playlists) lives in the **private** companion repo `git@github.com:nubenetes/youtube-playlist-organizer.git` (`~/github/youtube-playlist-organizer`; bootstrap `./scripts/bootstrap_laptop.sh`, external OAuth store `~/.config/nubenetes/youtube/` or `youtube-production` GitHub Environment). This public repo stays 100% read-only against public `@nubenetes` metadata.

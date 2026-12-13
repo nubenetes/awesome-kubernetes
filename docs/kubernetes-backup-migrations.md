@@ -16,6 +16,14 @@
 
 ## Introduction
 
+> **2026+ Nubenetes Architectural Blueprint — Kubernetes Backup, DR &amp; Multi-Region Resilience**: Reconcile stateless workloads via GitOps (`RPO = 0`), protect PVCs against node loss and ransomware with **[Velero](https://velero.io/docs/)** (`CSI VolumeSnapshots` + cross-account **WORM Object Lock**) and **[VolSync](https://volsync.readthedocs.io/en/stable/)**, and pair database WAL/replication with **[ExternalDNS](https://kubernetes-sigs.github.io/external-dns/latest/)** GSLB failover across **EU DORA** `RPO`/`RTO` tiers. Explore the **[V2 Backup &amp; DR Blueprint](/kubernetes-backup-migrations/#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience)**.
+
+<center markdown="1">
+
+[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes](images/nubenetes_k8s_backup_dr_multi_region.svg)](images/nubenetes_k8s_backup_dr_multi_region.svg)
+
+</center>
+
 - [kube-backup: Kubernetes resource state sync to git](https://github.com/pieterlange/kube-backup)
 - [Stash](https://github.com/stashed/stash) If you are running production workloads in Kubernetes, you might want to take backup of your disks, databases etc. Stash is a cloud native data backup and recovery solution for Kubernetes workloads
 - [thenewstack.io: Cloud Native Backups, Disaster Recovery and Migrations on Kubernetes](https://thenewstack.io/cloud-native-backups-disaster-recovery-and-migrations-on-kubernetes)

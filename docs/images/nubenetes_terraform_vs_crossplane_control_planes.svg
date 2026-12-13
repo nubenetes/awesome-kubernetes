@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="iac-title iac-desc">
+  <title id="iac-title">IaC Provisioning Control Planes: Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO</title>
+  <desc id="iac-desc">Nubenetes comparison of CI/CD push-based Infrastructure as Code (Terraform and OpenTofu) versus Kubernetes pull-based continuous reconciliation (CNCF Crossplane) and direct cloud controllers (Kro, AWS ACK, Azure ASO, GCP Config Connector).</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ic-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ic-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="40%" stop-color="#38BDF8" />
+      <stop offset="75%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="ic-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ic-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ic-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">IaC Control Planes: Terraform / OpenTofu vs. Crossplane vs. Kro / ACK / ASO</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#C4B5FD">Push-Based CI/CD State Machines vs. Continuous Pull-Based Kubernetes Reconciliation &amp; Platform Composition</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#DDD6FE">DAY-0 INFRA + DAY-2 IDP PLATFORMS</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="300" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="190" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Terraform / OpenTofu: State + Plan/Apply</text>
+
+  <rect x="352" y="104" width="315" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="509" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Crossplane: CNCF Graduated IDP Control</text>
+
+  <rect x="679" y="104" width="305" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="831" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Kro / ACK / ASO: Cloud-Native K8s CRDs</text>
+
+  <rect x="996" y="104" width="275" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1133" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Golden Pattern: Day-0 TF + Day-2 K8s</text>
+
+  <!-- ZONE 1: 3 CONTROL PLANE MODELS -->
+  <rect x="36" y="148" width="1528" height="580" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#ic-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. EXECUTION MODEL, DRIFT RECONCILIATION &amp; PLATFORM SELF-SERVICE</text>
+
+  <!-- Card 1: Terraform / OpenTofu -->
+  <rect x="56" y="198" width="484" height="508" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.6" />
+  <text x="76" y="226" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#DDD6FE">Terraform / OpenTofu</text>
+  <text x="76" y="250" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#C4B5FD">Push-Based CI/CD State Engine · HCL</text>
+
+  <rect x="76" y="274" width="444" height="92" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.1" />
+  <text x="92" y="296" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#EDE9FE">Workflow</text>
+  <text x="92" y="318" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#CBD5E1">Git PR → plan diff → Human Review</text>
+  <text x="92" y="338" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#CBD5E1">→ apply → Remote State (S3/GCS/Blob)</text>
+
+  <text x="76" y="394" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#EDE9FE">Architectural Strengths</text>
+  <text x="76" y="418" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Predictable blast-radius preview (plan) BEFORE</text>
+  <text x="86" y="436" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">touching production VPCs, IAM, or KMS keys.</text>
+  <text x="76" y="460" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Zero runtime cluster needed: solves chicken-and-egg</text>
+  <text x="86" y="478" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">bootstrap of GKE, EKS, AKS, and Landing Zones.</text>
+  <text x="76" y="502" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Largest provider ecosystem + OpenTofu Apache/MPL.</text>
+
+  <text x="76" y="538" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FDE68A">Limitations</text>
+  <text x="76" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Point-in-time runs: drift goes unnoticed unless</text>
+  <text x="86" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">scheduled CI / Spacelift / Atlantis polls state.</text>
+  <text x="76" y="604" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Monolithic state files slow down self-service teams.</text>
+
+  <rect x="76" y="646" width="444" height="40" rx="8" fill="#2E1065" />
+  <text x="298" y="666" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#F3E8FF">Unmatched for Day-0 Foundations &amp; Networks</text>
+
+  <!-- Card 2: Crossplane -->
+  <rect x="558" y="198" width="484" height="508" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="578" y="226" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#7DD3FC">Crossplane (CNCF Graduated)</text>
+  <text x="578" y="250" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#BAE6FD">Pull-Based Kubernetes Control Plane · XRDs</text>
+
+  <rect x="578" y="274" width="444" height="92" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.1" />
+  <text x="594" y="296" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#E0F2FE">Workflow</text>
+  <text x="594" y="318" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#CBD5E1">Platform XRD/Composition → Dev Claim YAML</text>
+  <text x="594" y="338" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#CBD5E1">→ Continuous K8s Reconcile Loop (24/7)</text>
+
+  <text x="578" y="394" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#E0F2FE">Architectural Strengths</text>
+  <text x="578" y="418" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• True Platform API: Platform teams expose golden</text>
+  <text x="588" y="436" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">AppDB / Redis / Bucket CRDs enforcing policy by default.</text>
+  <text x="578" y="460" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Active drift self-healing: reverts manual console</text>
+  <text x="588" y="478" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">edits automatically via controller watch loops.</text>
+  <text x="578" y="502" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• One GitOps pipeline (Argo CD / Flux) for app + cloud.</text>
+
+  <text x="578" y="538" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FDE68A">Limitations</text>
+  <text x="578" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Requires a running management Kubernetes cluster.</text>
+  <text x="578" y="584" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Massive Upbound provider CRDs strain kube-apiserver</text>
+  <text x="588" y="602" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">memory &amp; etcd unless pruned via Upjet subsets.</text>
+
+  <rect x="578" y="646" width="444" height="40" rx="8" fill="#0C4A6E" />
+  <text x="800" y="666" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#E0F2FE">Best for Multi-Cloud IDPs &amp; Backstage Self-Service</text>
+
+  <!-- Card 3: Kro + ACK / ASO / KCC -->
+  <rect x="1060" y="198" width="484" height="508" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="1080" y="226" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#6EE7B7">Kro + ACK / ASO / Config Connector</text>
+  <text x="1080" y="250" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">Direct Vendor K8s Controllers &amp; Graph Composition</text>
+
+  <rect x="1080" y="274" width="444" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.1" />
+  <text x="1096" y="296" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#ECFDF5">Workflow</text>
+  <text x="1096" y="318" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#D1FAE5">Kro ResourceGraphDefinition (K8s-Native)</text>
+  <text x="1096" y="338" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#D1FAE5">→ Direct AWS ACK / Azure ASO / GCP KCC CRDs</text>
+
+  <text x="1080" y="394" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#ECFDF5">Architectural Strengths</text>
+  <text x="1080" y="418" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Lightweight &amp; vendor-maintained (AWS ACK, Azure ASO,</text>
+  <text x="1090" y="436" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">GCP Config Connector) — fast support for new APIs.</text>
+  <text x="1080" y="460" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Kro (Kube Resource Orchestrator) lets you bundle K8s</text>
+  <text x="1090" y="478" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">deployments + ACK/ASO CRDs using pure CEL DAGs.</text>
+  <text x="1080" y="502" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Avoids Crossplane CRD explosion on single clouds.</text>
+
+  <text x="1080" y="538" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#FDE68A">Limitations</text>
+  <text x="1080" y="562" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Cloud-specific APIs (no universal multi-cloud schema</text>
+  <text x="1090" y="580" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">abstraction without wrapping inside Kro / Helm).</text>
+  <text x="1080" y="604" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• Same management-cluster dependency as Crossplane.</text>
+
+  <rect x="1080" y="646" width="444" height="40" rx="8" fill="#064E3B" />
+  <text x="1302" y="666" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#ECFDF5">Best for Lean Single-Cloud App Infrastructure</text>
+
+  <!-- ZONE 2: GOLDEN HYBRID ARCHITECTURE -->
+  <rect x="36" y="750" width="1528" height="294" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#ic-shadow)" />
+  <text x="56" y="776" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#FCD34D">2. PRODUCTION HYBRID GOLDEN ARCHITECTURE (DO NOT PICK ONLY ONE)</text>
+
+  <rect x="56" y="802" width="470" height="220" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="76" y="830" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#DDD6FE">Phase 1 · Day-0 Foundations (Terraform / OpenTofu)</text>
+  <text x="76" y="862" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Org Hierarchy, Accounts / Subscriptions / Projects</text>
+  <text x="76" y="886" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Hub-Spoke VPC / VNet, Firewalls, Cloud DNS, KMS</text>
+  <text x="76" y="910" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Base Management &amp; Workload Clusters (EKS/GKE/AKS)</text>
+  <text x="76" y="934" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• GitHub Actions / Pipelines OIDC + Plan/Apply Gate</text>
+  <text x="76" y="982" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#C4B5FD">Low blast-radius frequency · Strict peer plan review</text>
+
+  <rect x="552" y="802" width="496" height="220" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="572" y="830" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">Phase 2 · Day-2 App Resources (Crossplane / Kro)</text>
+  <text x="572" y="862" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• S3 / GCS Buckets, Queues (SQS/Service Bus/PubSub)</text>
+  <text x="572" y="886" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Service PostgreSQL / Redis instances &amp; Secrets Stores</text>
+  <text x="572" y="910" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• App-scoped IAM Workload Identities &amp; Private Endpoints</text>
+  <text x="572" y="934" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Triggered directly from Backstage / GitOps Argo CD</text>
+  <text x="572" y="982" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#BAE6FD">High deployment velocity · Continuous drift healing</text>
+
+  <rect x="1074" y="802" width="470" height="220" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <text x="1094" y="830" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">FinOps &amp; Governance Safeguards</text>
+  <text x="1094" y="862" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Strict ownership boundary: NEVER let Crossplane</text>
+  <text x="1106" y="880" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">and Terraform manage the same cloud resource.</text>
+  <text x="1094" y="906" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Policy-as-Code on both sides (Checkov / OPA / Kyverno).</text>
+  <text x="1094" y="932" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">✓ Infracost on Terraform PRs + deletionProtection on DBs.</text>
+  <text x="1094" y="982" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#A7F3D0">Clear state ownership prevents destructive fights</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · IaC Control Planes: Terraform / OpenTofu vs. Crossplane vs. Kro / ACK / ASO</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">Terraform · OpenTofu · Crossplane · Kro · ACK · ASO</text>
+</svg>

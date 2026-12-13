@@ -21,6 +21,40 @@ description: "Top AI Engineering: Cloud & Kubernetes resources for 2026, AI-rank
 !!! abstract "Deep-Dive Topic Pages"
     [AI Engineering Roadmap](ai-engineering.md) · [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [MLOps & GPU Scheduling](mlops.md)
 
+## Architectural Blueprint: AI Inference Serving and GPU Scheduling on Kubernetes
+
+!!! info "Moving Beyond Round-Robin Inference: Model-Aware Routing, Kueue Quotas and Kubernetes DRA"
+    Deploying open-weight LLMs on Kubernetes fails in production when treated like standard stateless REST containers. High-efficiency inference fleets unify four layers: **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool` routing by KV-cache prefix &amp; live queue depth), **[vLLM](https://docs.vllm.ai/en/latest/)** / **[KServe](https://kserve.github.io/website/)** / `llm-d` engines with decoupled weights and `LeaderWorkerSet` multi-node orchestration, **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** fair-share GPU queueing, and **[Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** for structured VRAM, NVLink topology, and dynamic MIG slicing.
+
+<center markdown="1">
+
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes showing Gateway API Inference Extension, vLLM, KServe, llm-d, LeaderWorkerSet, Kueue and DRA](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)
+
+</center>
+
+### Four-Layer Kubernetes AI Inference and Scheduling Stack
+
+| Layer | Core Cloud Native Components | Operational Problem Solved |
+| :--- | :--- | :--- |
+| **1. Model-Aware Routing** | **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool`, `EndpointPicker`) | Replaces blind round-robin HTTP balancing with **KV-cache prefix affinity**, LoRA-adapter awareness, and priority load shedding |
+| **2. Inference Runtimes &amp; Multi-Node** | **[vLLM](https://docs.vllm.ai/en/latest/)** (`PagedAttention`) · **[KServe](https://kserve.github.io/website/)** · `llm-d` · `LeaderWorkerSet (LWS)` | Maximizes token throughput via continuous batching, disaggregated Prefill/Decode pools, and atomic multi-node tensor parallelism |
+| **3. GPU Queueing &amp; Device Selection** | **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** + **[Kubernetes `DRA`](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** (`DeviceClass`, `ResourceClaim`) | Stops multi-node Pending deadlocks via gang quotas &amp; upgrades rigid `nvidia.com/gpu` counts into topology/MIG-aware allocation |
+| **4. GPU Observability &amp; FinOps** | `DCGM` metrics + `TTFT`, `TPOT`, `KV-Cache %` &amp; `KEDA` / `Karpenter` | Scales replicas on live waiting-queue &amp; KV-cache saturation and spins down idle GPU nodes in seconds |
+
+### Production SLO Signals and Decision Matrix
+
+- **Scale on `KV-Cache Usage` and `TTFT`/`TPOT`, Not CPU%**: Traditional CPU-based HPAs fail completely for LLMs. Autoscale prefill capacity when **Time To First Token (`TTFT`)** rises, and tune tensor parallelism / FP8 quantization when **Time Per Output Token (`TPOT`)** degrades.
+- **Hybrid Golden Rule**: Route frontier reasoning models and unpredictable bursts through managed API gateways (`LiteLLM` → Bedrock / Vertex AI / Azure AI Foundry), and self-host predictable open-weight traffic on Kubernetes (`vLLM` + `KServe` + `DRA`) once sustained GPU utilization lowers unit token cost.
+
+### Official Documentation and References
+
+- **[vLLM Documentation](https://docs.vllm.ai/en/latest/)** &amp; **[KServe Documentation](https://kserve.github.io/website/)** — PagedAttention continuous batching and Kubernetes-native model serving control plane.
+- **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** — Model-aware Kubernetes Gateway routing (`InferencePool` &amp; `InferenceObjective`).
+- **[Kueue Overview](https://kueue.sigs.k8s.io/docs/overview/)** &amp; **[Kubernetes Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** — Job queueing, GPU borrowing, and next-generation structured hardware allocation.
+
+*Cross-Linked Hubs: [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Gateways Compared](ai-gateways.md) · [Neoclouds and GPU AI Clouds](neoclouds.md) · [Agentic MLOps](mlops.md).*
+
+
 ## Cloud AI, Containers and Kubernetes Deployment (Pillar 3)
 
 1. [AI Engineering Pillar Navigation](#ai-engineering-pillar-navigation)

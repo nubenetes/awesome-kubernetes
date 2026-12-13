@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="bdr-title bdr-desc">
+  <title id="bdr-title">Kubernetes Backup, Disaster Recovery and Multi-Region Resilience</title>
+  <desc id="bdr-desc">Nubenetes architectural blueprint for Kubernetes backup and disaster recovery across stateless GitOps recovery, Velero and VolSync PVC protection, application-level replication, ExternalDNS GSLB failover, and EU DORA RPO/RTO tiers.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="dr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="dr-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="35%" stop-color="#10B981" />
+      <stop offset="70%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <filter id="dr-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#dr-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#dr-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Kubernetes Backup, Disaster Recovery &amp; Multi-Region Resilience</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">GitOps Rehydration · Velero + CSI VolumeSnapshots · VolSync Replication · ExternalDNS GSLB · EU DORA RPO/RTO Tiers</text>
+
+  <rect x="1280" y="36" width="280" height="36" rx="18" fill="#450A0A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1420" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FECACA">EU DORA · IMMUTABLE BACKUP &amp; DR</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="280" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="180" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Stateless: GitOps = RPO 0 Recovery</text>
+
+  <rect x="332" y="104" width="315" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="489" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">PVCs: Velero + CSI Snapshots + VolSync</text>
+
+  <rect x="659" y="104" width="305" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="811" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Mission-Critical: Native DB WAL / Mirror</text>
+
+  <rect x="976" y="104" width="280" height="28" rx="14" fill="#450A0A" stroke="#EF4444" stroke-width="1.2" />
+  <text x="1116" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FECACA">Cutover: ExternalDNS + GSLB Health</text>
+
+  <!-- ZONE 1: 3-LAYER KUBERNETES RECOVERY STACK -->
+  <rect x="36" y="148" width="1528" height="414" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#dr-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. THE 3-LAYER KUBERNETES RESILIENCE STACK (WHY ETCD BACKUPS ALONE ARE NEVER ENOUGH)</text>
+
+  <!-- Layer 1: Control Plane & Stateless -->
+  <rect x="56" y="196" width="484" height="346" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="76" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Layer 1: Cluster, Config &amp; Stateless Apps</text>
+  <text x="76" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#BAE6FD">Terraform/CAPI + Argo CD / Flux + etcd Snapshot</text>
+  <text x="76" y="276" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Never rely solely on raw etcd restores across clouds;</text>
+  <text x="86" y="295" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">treat clusters as cattle rebuilt via IaC / Cluster API.</text>
+  <text x="76" y="322" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Argo CD / Flux rehydrates Deployments, RBAC, Network</text>
+  <text x="86" y="341" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">Policies &amp; Ingress identically in any clean region.</text>
+  <text x="76" y="368" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• External Secrets Operator (ESO) / KMS re-syncs</text>
+  <text x="86" y="387" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">credentials safely without static cluster key locks.</text>
+  <rect x="76" y="476" width="444" height="44" rx="8" fill="#0C4A6E" />
+  <text x="298" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#E0F2FE">Stateless Recovery Target: RPO = 0 via Git</text>
+
+  <!-- Layer 2: Persistent Volumes & Ransomware-Safe Backups -->
+  <rect x="558" y="196" width="484" height="346" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="578" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Layer 2: PVCs, Velero &amp; VolSync Protection</text>
+  <text x="578" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">Velero · CSI VolumeSnapshots · Kopia · VolSync</text>
+  <text x="578" y="276" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Velero backs up Namespaces, CRDs &amp; CSI Snapshots</text>
+  <text x="588" y="295" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">with Kopia / Restic file-level data mover across regions.</text>
+  <text x="578" y="322" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Ransomware Defense: export to secondary cloud</text>
+  <text x="588" y="341" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">account with S3 Object Lock / WORM immutability.</text>
+  <text x="578" y="368" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• VolSync provides asynchronous PVC replication</text>
+  <text x="588" y="387" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">for fast namespace migration &amp; warm standby clusters.</text>
+  <rect x="578" y="476" width="444" height="44" rx="8" fill="#064E3B" />
+  <text x="800" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#ECFDF5">Immutable Cross-Region Backups Defeat Ransomware</text>
+
+  <!-- Layer 3: App-Native Data & GSLB Failover -->
+  <rect x="1060" y="196" width="484" height="346" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.6" />
+  <text x="1080" y="222" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCD34D">Layer 3: Stateful Consistency &amp; DNS Failover</text>
+  <text x="1080" y="245" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#FDE68A">CloudNativePG WAL · MirrorMaker 2 · ExternalDNS</text>
+  <text x="1080" y="276" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Crash-consistent CSI snapshots cannot replace</text>
+  <text x="1090" y="295" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">transactional DB WAL / PITR or Raft consensus.</text>
+  <text x="1080" y="322" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Use fsfreeze hooks in Velero for legacy filesystems</text>
+  <text x="1090" y="341" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">and CloudNativePG / Managed DB replication for SQL.</text>
+  <text x="1080" y="368" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• ExternalDNS + GSLB / Gateway API shifts regional</text>
+  <text x="1090" y="387" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">ingress traffic automatically after health probe fail.</text>
+  <rect x="1080" y="476" width="444" height="44" rx="8" fill="#78350F" />
+  <text x="1302" y="498" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FEF3C7">Sub-Minute Traffic Cutover + Verified PITR</text>
+
+  <!-- ZONE 2: RPO / RTO TOPOLOGY MATRIX & EU DORA READINESS -->
+  <rect x="36" y="582" width="1528" height="462" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#dr-shadow)" />
+  <text x="56" y="608" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. DISASTER RECOVERY TOPOLOGY TIERS (FINOPS COST VS. RPO / RTO TARGETS) &amp; EU DORA GAME DAYS</text>
+
+  <!-- Tier 1: Backup & Restore -->
+  <rect x="56" y="632" width="484" height="270" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="76" y="658" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Tier A: Backup &amp; Cold Restore</text>
+  <text x="76" y="682" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#BAE6FD">RPO: 1–24 hours · RTO: 1–4 hours · Cost: 1x</text>
+  <text x="76" y="714" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Terraform / CAPI spins fresh DR cluster on demand.</text>
+  <text x="76" y="738" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Velero restores PVCs + app resources from</text>
+  <text x="86" y="756" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">cross-region Object Lock S3/GCS/Blob vault.</text>
+  <text x="76" y="782" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">• Ideal for internal tools, dev/QA &amp; batch workloads.</text>
+  <rect x="76" y="848" width="444" height="36" rx="8" fill="#0C4A6E" />
+  <text x="298" y="866" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#E0F2FE">Lowest Standby Cost · Highest Provision Latency</text>
+
+  <!-- Tier 2: Warm Standby -->
+  <rect x="558" y="632" width="484" height="270" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.5" />
+  <text x="578" y="658" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Tier B: Pilot Light / Warm Standby</text>
+  <text x="578" y="682" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#A7F3D0">RPO: 5–15 mins · RTO: 15–30 mins · Cost: ~1.3–1.5x</text>
+  <text x="578" y="714" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Minimal DR Kubernetes control plane + core ingress</text>
+  <text x="588" y="732" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">already live &amp; synced continuously via GitOps.</text>
+  <text x="578" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• VolSync + DB standby replicas lag by minutes;</text>
+  <text x="588" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Karpenter scales worker nodes up during failover.</text>
+  <rect x="578" y="848" width="444" height="36" rx="8" fill="#064E3B" />
+  <text x="800" y="866" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Optimal Enterprise Sweet Spot for Regulated SLAs</text>
+
+  <!-- Tier 3: Active-Active -->
+  <rect x="1060" y="632" width="484" height="270" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="1.5" />
+  <text x="1080" y="658" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FCA5A5">Tier C: Active-Active Multi-Region</text>
+  <text x="1080" y="682" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#FECACA">RPO: ~0 · RTO: &lt; 60 sec · Cost: 2.0–2.4x</text>
+  <text x="1080" y="714" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Multi-region GSLB + Geo DNS balances live traffic</text>
+  <text x="1090" y="732" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">across clusters simultaneously (zero cold-start risk).</text>
+  <text x="1080" y="758" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• Requires globally distributed DBs (Spanner/CockroachDB)</text>
+  <text x="1090" y="776" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">or shard-pinned regional write ownership + Kafka MM2.</text>
+  <rect x="1080" y="848" width="444" height="36" rx="8" fill="#450A0A" />
+  <text x="1302" y="866" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FECACA">Reserved for Tier-0 Payments &amp; Critical APIs</text>
+
+  <!-- DORA Compliance Bar -->
+  <rect x="56" y="922" width="1488" height="100" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.3" />
+  <text x="78" y="950" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FECACA">EU DORA &amp; NIS2 Operational Resilience Mandate: Untested Backups Are Wishful Thinking</text>
+  <text x="78" y="982" dominant-baseline="central" class="font-sans" font-size="12.8" fill="#E2E8F0">Automate quarterly Chaos / Restore Game Days into ephemeral namespaces or standby clusters, verify checksums &amp; RBAC parity, measure actual RTO end-to-end, and enforce WORM immutability on off-account backup buckets.</text>
+
+  <!-- Footer -->
+  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Kubernetes Backup, Disaster Recovery &amp; Multi-Region Resilience</text>
+  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">Velero · CSI Snapshots · VolSync · ExternalDNS · DORA</text>
+</svg>

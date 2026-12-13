@@ -5,7 +5,7 @@ This file is the canonical, vendor-neutral operational guide for **all AI coding
 ## How Instruction Files Coexist in This Repository
 
 - **`AGENTS.md` (this file)**: Concise operational rules, Trunk-Based Git workflow, Safe PR Gatekeeper governance, coding conventions, and verification commands for all agents.
-- **[`GEMINI.md`](GEMINI.md)**: Exhaustive 61-mandate curation constitution and architectural history. **Do not remove or reformat its `## 🧠 Core Mandates` numbered list** — [`src/mandate_ingestor.py`](src/mandate_ingestor.py) parses `GEMINI.md` programmatically at runtime (`Doc-as-Behavior Mandate Bridge`). Keep `AGENTS.md` and `GEMINI.md` aligned when governance rules change.
+- **[`GEMINI.md`](GEMINI.md)**: Exhaustive 62-mandate curation constitution and architectural history. **Do not remove or reformat its `## 🧠 Core Mandates` numbered list** — [`src/mandate_ingestor.py`](src/mandate_ingestor.py) parses `GEMINI.md` programmatically at runtime (`Doc-as-Behavior Mandate Bridge`). Keep `AGENTS.md` and `GEMINI.md` aligned when governance rules change.
 - **[`CLAUDE.md`](CLAUDE.md)**: Lightweight Claude Code quick-reference synced with `AGENTS.md`.
 
 ---
@@ -60,7 +60,17 @@ Every Pull Request targeting `master` is governed by a **2-Stage Fork-Safe Pipel
 
 ---
 
-## 5. YouTube Video Hub & Playlist Sync (`nubenetes.com/videos/`)
+## 5. Visual Architecture Blueprints and Option-A V1 Enrichment Protocol
+
+1. **Vector SVG Diagrams (`docs/images/`)**: Create original dark-slate vector SVGs (`xmlns="http://www.w3.org/2000/svg"`, valid XML verified via `xml.etree.ElementTree.parse`, zero third-party handles/watermarks, and placeholder-only credentials in any YAML/JSON snippets).
+2. **Official HTTP-200 Verification**: Every newly cited reference link inside blueprints must be verified to return `HTTP 200 OK` against official vendor/project documentation (never social-media URLs).
+3. **Dual V2 Registry and 7-Track Homepage Balance**: Register full category deep dives in [`src/cloud_landing_zone_blueprints.py`](src/cloud_landing_zone_blueprints.py) and folded `.devops-stack-showcase` cards in [`src/v2_optimizer.py`](src/v2_optimizer.py) across balanced domain tracks (`7` tracks currently; keep the 3 flagship maps open and preserve exact test-asserted track headings like `## Foundations, Kubernetes and Multi-Cloud Security`).
+4. **Option-A Non-Destructive V1 Enrichment**: Enrich V1 `docs/*.md` pages exclusively with non-destructive `>` callout blockquotes and `<center markdown="1">` SVG embeds (blank lines before and after inner image links, no new `##` headings, and no new external `- [Title](URL)` bullets) so `data/inventory.sql` and `v2-docs/api/index.json` remain drift-free (Mandate 30 + Mandate 62).
+5. **Deterministic Sync**: After regenerating via `PYTHONPATH=. python3 -m src.v2_optimizer --render-only`, discard unrelated `data/inventory.yaml` / `v2-docs/tags.md` noise and verify `markdownlint-cli2` + `unittest`.
+
+---
+
+## 6. YouTube Video Hub & Playlist Sync (`nubenetes.com/videos/`)
 
 - **Two-Plane Architecture & New-Laptop Discovery**:
   - **Channel Write Plane (Private Repo)**: `git@github.com:nubenetes/youtube-playlist-organizer.git` (local clone `~/github/youtube-playlist-organizer`). Holds `publish_series.py`, `config.yaml`, and tool-agnostic rules (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.cursor/rules/nubenetes-youtube.mdc`). Bootstrap on any new laptop via `./scripts/bootstrap_laptop.sh`; OAuth credentials live strictly outside Git at `~/.config/nubenetes/youtube/` (`0700`/`0600`) locally or in the `youtube-production` GitHub Environment (`YOUTUBE_TOKEN_JSON` / `YOUTUBE_CLIENT_SECRET_JSON`).
@@ -73,7 +83,7 @@ Every Pull Request targeting `master` is governed by a **2-Stage Fork-Safe Pipel
 
 ---
 
-## 6. Verification & Local Commands
+## 7. Verification & Local Commands
 
 ```bash
 # Run pipeline, model-selector, and PR Gatekeeper unit tests

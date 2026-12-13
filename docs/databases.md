@@ -55,6 +55,14 @@
 
 </center>
 
+> **2026+ Nubenetes Architectural Blueprint — Databases on Kubernetes (`CloudNativePG`) vs. Managed Cloud DBaaS:** Run **[CloudNativePG (`CNCF Incubating`)](https://www.cncf.io/projects/cloudnativepg/)** directly on fast `OpenEBS LocalPV` NVMe with continuous `Barman` WAL archiving &amp; `PITR` (`30–60%` savings on high-density microservice/dev fleets without Ceph/Longhorn double-replication), or offload Tier-0 transactional SLAs to **AWS RDS / GCP Cloud SQL / Azure Flexible Server** over Private Endpoints. Explore the **[V2 CloudNativePG vs. Managed DBaaS Matrix](/databases/#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas)**.
+
+<center markdown="1">
+
+[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)](images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)
+
+</center>
+
 - [thenewstack.io: How Database Load Balancing Completes the 3-Tiered Architecture 🌟](https://thenewstack.io/database-load-balancing-and-the-delusion-of-3-tiered-architecture)
 - [sqlshack.com: SQL Database on Kubernetes: Considerations and Best Practices 🌟](https://www.sqlshack.com/sql-database-on-kubernetes-considerations-and-best-practices)
 - [theregister.com: 75% of databases to be cloud-hosted by 2022, says Gartner while dishing on the weak points of each provider](https://www.theregister.com/software/2020/12/02/75-of-databases-to-be-cloud-hosted-by-2022-says-gartner-while-dishing-on-the-weak-points-of-each-provider/495782)
