@@ -1280,12 +1280,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **56 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**3 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.
+Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**3 flagship panoramas open by default**, **54 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
-4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`10` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), and Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`).
+4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`11` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` + `azurerm v4` PoC), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), and Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`).
 5. **[Observability and AIOps](#observability-and-aiops)** (`4` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, and two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`).
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.
@@ -1298,7 +1298,7 @@ Nubenetes curates **56 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `56` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `57` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1313,7 +1313,7 @@ Nubenetes curates **56 original, vendor-neutral visual architecture blueprints**
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
 | **PostgreSQL on K8s vs. Managed RDS/SQL** | **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)** | Pair CloudNativePG with `OpenEBS LocalPV` (avoid 9x Ceph/Longhorn amplification) for dense fleets; keep Tier-0 ledgers on Managed DBaaS. |
-| **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters and Crossplane/`Kro` for Day-2 IDP claims — never manage one resource in both. |
+| **Terraform/OpenTofu vs. Crossplane/Kro** | **[IaC Provisioning Control Planes](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** · **[Simulated Stacks &amp; `azurerm v4`](#real-world-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization)** | Use Terraform/OpenTofu for Day-0 VPCs/clusters (or Azure DevOps Simulated Stacks to avoid HCP lock-in) and Crossplane/`Kro` for Day-2 IDP claims. |
 | **Canary / Blue-Green GitOps rollbacks** | **[Progressive Delivery: Argo vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** | Automate Gateway API weight shifting with Prometheus/OTel SLO gates via Argo Rollouts or non-invasive Flux Flagger. |
 | **Self-hosting LLMs on Kubernetes GPUs** | **[AI Inference &amp; GPU Scheduling](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Route by KV-cache prefix via Gateway API Inference Extension, queue with Kueue + `DRA`, and scale on `KV-Cache %` / `TTFT`. |
 | **EU DORA resilience &amp; ransomware DR** | **[Kubernetes Backup &amp; DR](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** · **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** | Never trust raw `etcd` alone: combine GitOps rehydration, cross-account **WORM** Velero/VolSync backups, and quarterly restore drills. |
@@ -2732,6 +2732,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Keep **[Azure CLI](https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli)**, **[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)**, **[Google Cloud CLI](https://cloud.google.com/sdk/gcloud)**, and Bash scripts for one-off ops &amp; debugging, while adopting **[Terraform](https://developer.hashicorp.com/terraform/language/state)** / **[OpenTofu](https://opentofu.org/docs/)** / **[CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)** / **[Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)** (`terraform plan` → approval → [`terraform apply`](https://developer.hashicorp.com/terraform/cli/commands/apply)) for repeatable Git-reviewed environments (remembering multi-cloud workflow consistency ≠ identical resources across providers).
 
 👉 [**Explore the full AVM + Terraform, AI-Generated IaC &amp; Managed DevOps Pools blueprint →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [**Imperative vs. Declarative IaC Guide →**](iac.md#architectural-blueprint-imperative-vs-declarative-cloud-infrastructure-automation)
+
+</details>
+
+  </div>
+</div>
+
+### Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization
+
+!!! info "Paired Case Study: Live-Tested 2023 Enterprise Baseline vs. 2026 Agentic PoC (`azurerm v4`, OIDC and Simulated Stacks)"
+    Pair **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** (a **live-tested, human-crafted 2023 production baseline** across 8 Azure domains with branch-aware `d`-prefix lab isolation, DRY `locals.tf`, Day-2 `state-unlock`/`state-rm` pipelines, and hybrid App Service + AKS compute) with **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** (an **explicitly untested 2026 AI-modernized PoC** upgrading to `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x`](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), secretless `TF_VAR_` OIDC auth, [`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0), and **Azure DevOps Simulated Stacks vs. proprietary HCP Terraform Stacks**). Expand below or read the full dual-repo comparison and CAF/AVM upgrade delta table in [Terraform and IaC](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Live-Tested 2023 Base · 2026 azurerm v4 PoC · Simulated Stacks · OIDC TF_VAR · ManualValidation@0 · CAF/AVM Deltas</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🐙 Base Repo (`2023` Tested) ↗](https://github.com/nubenetes/terraform-azure-devops){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🧪 Agentic Repo (`2026` PoC) ↗](https://github.com/nubenetes/terraform-azure-devops-agentic){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧱 Expand Dual-Repo Azure + Terraform Case Study: Simulated Stacks &amp; azurerm v4 Modernization</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Multi-Region Azure Terraform and Azure DevOps — Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization by Nubenetes](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Multi-Region Azure Terraform & Simulated Stacks" }
+
+</div>
+
+1. **Live-Tested Human Baseline ([`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops))**: Organizes `8` real Azure root tiers with branch-aware `d`-prefix lab environments (`rg-dnedev` vs. `rg-nepro`), dual-region `North Europe`/`Central US` DRY `locals.tf` wiring, App Service + AKS compute, and Day-2 `state-show`/`state-rm`/`force-unlock` operational pipelines.
+2. **2026 Modernization &amp; Simulated Stacks ([`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic))**: Upgrades constraints to `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x` Graph](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), `mongodbatlas_advanced_cluster`, passwordless OIDC + masked `TF_VAR_*`, and `ManualValidation@0` 72h sign-offs — avoiding commercial HCP [Terraform Stacks](https://developer.hashicorp.com/terraform/language/stacks) (`.tfstack.hcl`) lock-in.
+3. **Provenance Transparency &amp; Remaining CAF/AVM Deltas (Production Pitfall)**: Because the `-agentic` fork is **untested against a live Azure subscription** after breaking provider upgrades, validate plans in a sandbox first and chart your roadmap toward **[`AVM`](https://azure.github.io/Azure-Verified-Modules/)**, **Azure Managed DevOps Pools**, **AKS `NAP`**, and **Gateway API**.
+
+👉 [**Explore the full Dual-Repo Matrix, Simulated Stacks comparison &amp; YAML in Terraform →**](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [🐙 **Base Repo** ↗](https://github.com/nubenetes/terraform-azure-devops) · [🧪 **Agentic PoC Repo** ↗](https://github.com/nubenetes/terraform-azure-devops-agentic)
 
 </details>
 

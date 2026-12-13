@@ -120,7 +120,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 </center>
 
-*Cross-Linked Multi-Cloud Checklists: [AWS 3-Tier Security Checklist](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist) · [GCP 3-Tier Security Checklist](GoogleCloudPlatform.md#architectural-blueprint-gcp-3-tier-architecture-security-checklist) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+*Cross-Linked Multi-Cloud Checklists: [AWS 3-Tier Security Checklist](aws.md#architectural-blueprint-aws-3-tier-architecture-security-checklist) · [GCP 3-Tier Security Checklist](GoogleCloudPlatform.md#architectural-blueprint-gcp-3-tier-architecture-security-checklist) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Multi-Region Azure Terraform &amp; Simulated Stacks (`terraform-azure-devops` + `-agentic`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
 
 
 ## Standard Reference
