@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Kafka Isn't Always the Right Answer: 6 Message Brokers and Stateful CSP Push</title>
+  <desc id="desc">Choose by delivery pattern and latency boundary across Apache Kafka, RabbitMQ, Amazon SQS, Apache Pulsar, NATS JetStream, Redis Streams, and Distributed Stateful Event-Pushing WebSocket/QUIC/MQTT services with in-process Hash Tables and CSP Coroutines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="cspBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D1F2D"/>
+      <stop offset="100%" stop-color="#141836"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #FBBF24; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 700; fill: #E2E8F0; }
+      .t-best { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 700; fill: #FBBF24; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="24" width="1528" height="104" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="38" width="445" height="24" rx="6" fill="#F59E0B" fill-opacity="0.16" stroke="#FBBF24" stroke-width="1"/>
+  <text x="70" y="55" class="t-badge">BLUEPRINT COMPLEMENT · TRACK 6 · DELIVERY PATTERNS &amp; CSP PUSH</text>
+  <text x="58" y="90" class="t-h1">Kafka Isn't Always the Right Answer: 6 Message Brokers &amp; Stateful CSP Push</text>
+  <text x="58" y="114" class="t-sub">Choose by delivery pattern and latency boundary, not popularity — External Brokers vs. Bidirectional Stateful Push</text>
+  <rect x="36" y="146" width="752" height="142" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="54" y="162" width="150" height="22" rx="11" fill="#FBBF24"/>
+  <text x="129" y="177" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">1 · REPLAY LOG</text>
+  <text x="54" y="212" class="t-card-h">Apache Kafka</text>
+  <text x="54" y="235" class="t-muted">A partitioned log you can replay</text>
+  <text x="54" y="260" class="t-best">Best for:</text>
+  <text x="118" y="260" class="t-body">High-throughput event streaming</text>
+  <rect x="368" y="164" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="402" cy="217" r="16" fill="#1E293B" stroke="#FBBF24" stroke-width="1.8"/>
+  <text x="402" y="222" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="734" cy="217" r="16" fill="#1E293B" stroke="#FBBF24" stroke-width="1.8"/>
+  <text x="734" y="222" text-anchor="middle" class="t-mono">C</text>
+  <path d="M 418 217 L 473 194 L 663 194 L 716 214" fill="none" stroke="#FBBF24" stroke-width="2"/>
+  <path d="M 418 217 L 473 240 L 663 240 L 716 220" fill="none" stroke="#FBBF24" stroke-width="2"/>
+  <rect x="486" y="182" width="164" height="24" rx="5" fill="#1E293B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="568" y="198" text-anchor="middle" class="t-mono">partition 0 [2|1|0]</text>
+  <rect x="486" y="228" width="164" height="24" rx="5" fill="#1E293B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="568" y="244" text-anchor="middle" class="t-mono">partition 1 [3|2|1]</text>
+  <rect x="812" y="146" width="752" height="142" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="830" y="162" width="150" height="22" rx="11" fill="#38BDF8"/>
+  <text x="905" y="177" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">2 · SMART ROUTING</text>
+  <text x="830" y="212" class="t-card-h">RabbitMQ</text>
+  <text x="830" y="235" class="t-muted">Exchanges route messages to queues</text>
+  <text x="830" y="260" class="t-best">Best for:</text>
+  <text x="894" y="260" class="t-body">Complex routing between services</text>
+  <rect x="1144" y="164" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="1178" cy="217" r="16" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="1178" y="222" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="1510" cy="194" r="14" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="1510" y="199" text-anchor="middle" class="t-mono">C</text>
+  <circle cx="1510" cy="240" r="14" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="1510" y="245" text-anchor="middle" class="t-mono">C</text>
+  <line x1="1194" y1="217" x2="1264" y2="217" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="1266,217 1296,197 1326,217 1296,237" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="1296" y="221" text-anchor="middle" class="t-mono">EX</text>
+  <line x1="1326" y1="208" x2="1364" y2="194" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="1326" y1="226" x2="1364" y2="240" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="1364" y="182" width="118" height="24" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1423" y="198" text-anchor="middle" class="t-mono">queue.orders</text>
+  <rect x="1364" y="228" width="118" height="24" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1423" y="244" text-anchor="middle" class="t-mono">queue.audit</text>
+  <line x1="1482" y1="194" x2="1494" y2="194" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="1482" y1="240" x2="1494" y2="240" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="36" y="306" width="752" height="142" rx="14" fill="#0F172A" stroke="#FB923C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="54" y="322" width="150" height="22" rx="11" fill="#FB923C"/>
+  <text x="129" y="337" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">3 · MANAGED QUEUE</text>
+  <text x="54" y="372" class="t-card-h">Amazon SQS</text>
+  <text x="54" y="395" class="t-muted">A fully managed serverless queue</text>
+  <text x="54" y="420" class="t-best">Best for:</text>
+  <text x="118" y="420" class="t-body">Simple, serverless decoupling</text>
+  <rect x="368" y="324" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="402" cy="377" r="16" fill="#1E293B" stroke="#FB923C" stroke-width="1.8"/>
+  <text x="402" y="382" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="734" cy="377" r="16" fill="#1E293B" stroke="#FB923C" stroke-width="1.8"/>
+  <text x="734" y="382" text-anchor="middle" class="t-mono">C</text>
+  <line x1="418" y1="377" x2="486" y2="377" stroke="#FB923C" stroke-width="2"/>
+  <rect x="486" y="350" width="164" height="54" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="568" y="373" text-anchor="middle" class="t-mono">[ msg | msg | msg ]</text>
+  <text x="568" y="392" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:700;fill:#FB923C;">waits until polled</text>
+  <line x1="650" y1="377" x2="716" y2="377" stroke="#FB923C" stroke-width="2"/>
+  <rect x="812" y="306" width="752" height="142" rx="14" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="830" y="322" width="150" height="22" rx="11" fill="#A78BFA"/>
+  <text x="905" y="337" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">4 · SPLIT STORAGE</text>
+  <text x="830" y="372" class="t-card-h">Apache Pulsar</text>
+  <text x="830" y="395" class="t-muted">Brokers split from BookKeeper storage</text>
+  <text x="830" y="420" class="t-best">Best for:</text>
+  <text x="894" y="420" class="t-body">Multi-tenant, geo-replicated streams</text>
+  <rect x="1144" y="324" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="1178" cy="377" r="16" fill="#1E293B" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="1178" y="382" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="1510" cy="377" r="16" fill="#1E293B" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="1510" y="382" text-anchor="middle" class="t-mono">C</text>
+  <line x1="1194" y1="364" x2="1276" y2="364" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="1276" y="344" width="136" height="34" rx="7" fill="#1E293B" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="1344" y="365" text-anchor="middle" class="t-mono">Stateless Broker</text>
+  <line x1="1412" y1="364" x2="1492" y2="372" stroke="#A78BFA" stroke-width="2"/>
+  <line x1="1344" y1="378" x2="1344" y2="392" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <rect x="1262" y="392" width="164" height="26" rx="6" fill="#131936" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="1344" y="409" text-anchor="middle" class="t-mono">BookKeeper Ledgers</text>
+  <rect x="36" y="466" width="752" height="142" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="54" y="482" width="150" height="22" rx="11" fill="#34D399"/>
+  <text x="129" y="497" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">5 · LOW LATENCY</text>
+  <text x="54" y="532" class="t-card-h">NATS JetStream</text>
+  <text x="54" y="555" class="t-muted">Lightweight Go binary, ultra-low latency</text>
+  <text x="54" y="580" class="t-best">Best for:</text>
+  <text x="118" y="580" class="t-body">Fast messaging between services</text>
+  <rect x="368" y="484" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="402" cy="537" r="16" fill="#1E293B" stroke="#34D399" stroke-width="1.8"/>
+  <text x="402" y="542" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="734" cy="537" r="16" fill="#1E293B" stroke="#34D399" stroke-width="1.8"/>
+  <text x="734" y="542" text-anchor="middle" class="t-mono">C</text>
+  <line x1="418" y1="537" x2="480" y2="537" stroke="#34D399" stroke-width="2"/>
+  <rect x="480" y="510" width="176" height="54" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+  <text x="568" y="533" text-anchor="middle" class="t-mono">Subject Wildcards &gt;</text>
+  <text x="568" y="552" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:700;fill:#34D399;">~20MB binary · sub-ms</text>
+  <line x1="656" y1="537" x2="716" y2="537" stroke="#34D399" stroke-width="2"/>
+  <rect x="812" y="466" width="752" height="142" rx="14" fill="#0F172A" stroke="#FB7185" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="830" y="482" width="150" height="22" rx="11" fill="#FB7185"/>
+  <text x="905" y="497" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:800;fill:#090E1A;">6 · IN-MEMORY LOG</text>
+  <text x="830" y="532" class="t-card-h">Redis Streams</text>
+  <text x="830" y="555" class="t-muted">In-memory log with consumer groups</text>
+  <text x="830" y="580" class="t-best">Best for:</text>
+  <text x="894" y="580" class="t-body">Light streams if you already run Redis</text>
+  <rect x="1144" y="484" width="400" height="106" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="1178" cy="537" r="16" fill="#1E293B" stroke="#FB7185" stroke-width="1.8"/>
+  <text x="1178" y="542" text-anchor="middle" class="t-mono">P</text>
+  <circle cx="1510" cy="514" r="14" fill="#1E293B" stroke="#FB7185" stroke-width="1.8"/>
+  <text x="1510" y="519" text-anchor="middle" class="t-mono">C</text>
+  <circle cx="1510" cy="560" r="14" fill="#1E293B" stroke="#FB7185" stroke-width="1.8"/>
+  <text x="1510" y="565" text-anchor="middle" class="t-mono">C</text>
+  <line x1="1194" y1="537" x2="1256" y2="537" stroke="#FB7185" stroke-width="2"/>
+  <rect x="1256" y="510" width="136" height="54" rx="8" fill="#1E293B" stroke="#FB7185" stroke-width="1.5"/>
+  <text x="1324" y="533" text-anchor="middle" class="t-mono">XADD Stream</text>
+  <text x="1324" y="552" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:11px;font-weight:700;fill:#FB7185;">RAM Consumer Group</text>
+  <line x1="1392" y1="528" x2="1494" y2="514" stroke="#FB7185" stroke-width="2"/>
+  <line x1="1392" y1="546" x2="1494" y2="560" stroke="#FB7185" stroke-width="2"/>
+  <rect x="36" y="628" width="1528" height="278" rx="16" fill="url(#cspBg)" stroke="#38BDF8" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="58" y="646" width="490" height="24" rx="12" fill="#38BDF8"/>
+  <text x="303" y="662" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">7 · BEYOND EXTERNAL BROKERS: BIDIRECTIONAL STATEFUL PUSH + CSP</text>
+  <text x="566" y="663" style="font-family:Inter,sans-serif;font-size:14px;font-weight:700;fill:#7DD3FC;">Sub-millisecond interactive services bypassing non-interactive HTTP queues &amp; Actor-heavy external clusters</text>
+  <text x="58" y="698" class="t-card-h">Distributed, Stateful, Event-Pushing Services (WebSocket / QUIC / MQTT) + In-Process Hash Tables + CSP Coroutines</text>
+
+  <rect x="58" y="718" width="338" height="168" rx="12" fill="#0B1324" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="76" y="744" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#7DD3FC;">1. Bidirectional Persistent Push</text>
+  <text x="76" y="768" class="t-body">WebSocket (RFC 6455) · QUIC (RFC 9000)</text>
+  <text x="76" y="790" class="t-body">MQTT · Direct full-duplex streams</text>
+  <text x="76" y="814" class="t-muted">Avoids polling &amp; uni-directional HTTP</text>
+  <text x="76" y="834" class="t-muted">request-response queue bottlenecks</text>
+  <text x="76" y="862" style="font-family:Inter,sans-serif;font-size:12px;font-weight:700;fill:#34D399;">Interactive P2P / Edge / Live State</text>
+
+  <line x1="396" y1="802" x2="430" y2="802" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arrCyan)"/>
+
+  <rect x="434" y="718" width="376" height="168" rx="12" fill="#0B1324" stroke="#34D399" stroke-width="1.5"/>
+  <text x="452" y="744" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#A7F3D0;">2. CSP Coroutines (Linear Model)</text>
+  <text x="452" y="768" class="t-body">Communicating Sequential Processes</text>
+  <text x="452" y="790" class="t-body">Linear async flows via typed channels</text>
+  <text x="452" y="814" class="t-muted">Go goroutines · Rust Tokio · Kotlin/C++20</text>
+  <text x="452" y="834" class="t-muted">Avoids Actor mailbox indirection &amp;</text>
+  <text x="452" y="862" style="font-family:Inter,sans-serif;font-size:12px;font-weight:700;fill:#34D399;">external broker hops on hot paths</text>
+
+  <line x1="810" y1="802" x2="844" y2="802" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrEmerald)"/>
+
+  <rect x="848" y="718" width="388" height="168" rx="12" fill="#0B1324" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="866" y="744" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#DDD6FE;">3. Ultra-Fast In-Process Hash State</text>
+  <text x="866" y="768" class="t-body">Global / Sharded Hash Tables across:</text>
+  <text x="866" y="790" class="t-body">· I/O-Event Process Workers (sockets)</text>
+  <text x="866" y="812" class="t-body">· CPU-Task Process Workers (compute)</text>
+  <text x="866" y="834" class="t-body">· Thread Workers (concurrent pools)</text>
+  <text x="866" y="862" style="font-family:Inter,sans-serif;font-size:12px;font-weight:700;fill:#C4B5FD;">Zero remote serialization overhead</text>
+
+  <line x1="1236" y1="802" x2="1270" y2="802" stroke="#FBBF24" stroke-width="2.4" marker-end="url(#arrAmber)"/>
+
+  <rect x="1274" y="718" width="268" height="168" rx="12" fill="#181420" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="1292" y="744" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#FDE68A;">4. Hybrid Guardrail</text>
+  <text x="1292" y="768" class="t-body">Pair with Kafka / Pulsar</text>
+  <text x="1292" y="790" class="t-body">async checkpoints if multi-</text>
+  <text x="1292" y="812" class="t-body">day audit replay or disk</text>
+  <text x="1292" y="834" class="t-body">crash durability is needed.</text>
+  <text x="1292" y="862" style="font-family:Inter,sans-serif;font-size:12px;font-weight:700;fill:#FBBF24;">Sub-ms hot + durable log</text>
+
+  <!-- Bottom 4 Narrowing Questions + Rule -->
+  <rect x="36" y="924" width="1528" height="128" rx="14" fill="#0B1324" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="58" y="952" style="font-family:Inter,sans-serif;font-size:16px;font-weight:800;fill:#F8FAFC;">4 Questions That Narrow It Down</text>
+  <text x="1542" y="952" text-anchor="end" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#FBBF24;">Golden Rule: Choose by delivery pattern &amp; latency boundary, not popularity.</text>
+
+  <rect x="58" y="968" width="352" height="68" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="74" y="993" class="t-muted">Need to replay old messages?</text>
+  <text x="74" y="1018" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#FDE68A;">→ Apache Kafka or Apache Pulsar</text>
+
+  <rect x="434" y="968" width="352" height="68" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="450" y="993" class="t-muted">Need smart exchange-to-queue routing?</text>
+  <text x="450" y="1018" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#7DD3FC;">→ RabbitMQ (AMQP / DLX)</text>
+
+  <rect x="810" y="968" width="352" height="68" rx="10" fill="#111C33" stroke="#FB923C" stroke-width="1.2"/>
+  <text x="826" y="993" class="t-muted">Want zero brokers to run yourself?</text>
+  <text x="826" y="1018" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#FDBA74;">→ Amazon SQS (or Pub/Sub / Bus)</text>
+
+  <rect x="1186" y="968" width="356" height="68" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1202" y="993" class="t-muted">Sub-ms interactive bidirectional push?</text>
+  <text x="1202" y="1018" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#6EE7B7;">→ Stateful WS/QUIC/MQTT + CSP</text>
+
+  <rect x="36" y="1068" width="1528" height="34" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1090" class="t-foot">Nubenetes Visual Architecture Blueprints · Track 6 Complement (nubenetes.com/message-queue/)</text>
+  <text x="1544" y="1090" text-anchor="end" class="t-foot">Sources: kafka.apache.org · rabbitmq.com · aws.amazon.com/sqs · pulsar.apache.org · docs.nats.io · redis.io · RFC 6455/9000 · go.dev</text>
+</svg>

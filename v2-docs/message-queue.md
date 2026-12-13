@@ -70,6 +70,8 @@ description: "Top Message Queue resources for 2026, AI-ranked: **Debezium**, Apa
 | **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** | NATS wire · Single Go binary | Embedded Raft file/memory + Leaf Nodes | Microservices, Edge/IoT, fast agent control bus | Not Kafka-API native or PB historical log store |
 | **[RabbitMQ 4.x](https://www.rabbitmq.com/docs)** | AMQP 1.0 / MQTT · Erlang + Khepri | [Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues) + append-only [Streams](https://www.rabbitmq.com/docs/streams) | Complex routing topologies, RPC &amp; task queues | Lower multi-TB log replay throughput than Kafka |
 | **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Pulsar/Kafka-on-Pulsar · JVM | Stateless Brokers + BookKeeper ledgers | Strict multi-tenant isolation &amp; geo-replication | Higher component count for self-managed K8s ops |
+| **[Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)** | AWS HTTPS / AWS SDK | Fully managed serverless storage (`Standard` &amp; `FIFO`) | Simple, serverless decoupling with zero brokers to operate | AWS-coupled pull model (`256 KB` cap without S3 Extended Client) |
+| **[Redis Streams](https://redis.io/docs/latest/develop/data-types/streams/)** | RESP protocol · In-memory | In-memory append log + RDB/AOF snapshots + Consumer Groups | Lightweight streams when teams already operate Redis | RAM-bound capacity vs. multi-TB NVMe/S3 retention |
 
 ### Mental Model Spotlight: Kafka (Event Stream / Log) vs. RabbitMQ (Message Broker / Queue)
 
@@ -100,7 +102,45 @@ Both **[Apache Kafka](https://kafka.apache.org/documentation/#intro_concepts_and
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[RabbitMQ Exchanges](https://www.rabbitmq.com/docs/exchanges)** · **[RabbitMQ Queues](https://www.rabbitmq.com/docs/queues)** · **[RabbitMQ Confirms &amp; ACKs](https://www.rabbitmq.com/docs/confirms)** · **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)** · **[RabbitMQ Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues)** · **[RabbitMQ Streams](https://www.rabbitmq.com/docs/streams)** · **[Kafka Concepts &amp; Log](https://kafka.apache.org/documentation/#log)** · **[Kafka KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)** · [AI Agents and MCP](ai-agents-mcp.md) · [Data Engineering](data-engineering.md).*
+### Kafka Is Not Always the Right Answer: 6 Message Brokers by Delivery Pattern
+
+Even teams building large CI/CD and telemetry platforms on **[Apache Kafka](https://kafka.apache.org/documentation/)** intentionally choose simpler or differently optimized brokers for specific workloads. **Choose by delivery pattern and operational ownership, not popularity:**
+
+| Broker | Core Mechanism | Best Delivery Pattern Fit | Quick Selection Signal |
+| :--- | :--- | :--- | :--- |
+| **[Apache Kafka](https://kafka.apache.org/documentation/)** | Partitioned log you can replay by offset | High-throughput event streaming, analytics, and multi-consumer backfills | Need durable multi-consumer replay? Pick **Kafka** or **Pulsar**. |
+| **[RabbitMQ](https://www.rabbitmq.com/docs)** | Exchanges (`direct`/`topic`/`fanout`/`headers`) route messages to queues | Complex routing rules, priority workers, and `DLX` job distribution | Need smart broker-side routing between services? Pick **RabbitMQ**. |
+| **[Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)** | Fully managed serverless cloud queue (`waits until polled`) | Simple serverless decoupling (`Standard` throughput or strict `FIFO`) | Want **zero brokers to run yourself** on AWS? Pick **SQS**. |
+| **[Apache Pulsar](https://pulsar.apache.org/docs/)** | Stateless serving brokers split cleanly from BookKeeper storage | Strict multi-tenant isolation and built-in multi-region geo-replication | Need replay + independent storage/compute scaling &amp; geo-replication? Pick **Pulsar**. |
+| **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** | Lightweight single Go binary with subject wildcards &amp; Raft JetStream | Very low-latency fast messaging, request/reply RPC, and edge leaf nodes | Need sub-millisecond subject messaging with minimal footprint? Pick **NATS**. |
+| **[Redis Streams](https://redis.io/docs/latest/develop/data-types/streams/)** | In-memory append-only log (`XADD`/`XREADGROUP`) with Consumer Groups | Lightweight streams and fan-out buffers when Redis is already in stack | Already operating **Redis** for low-volume streams without new infra? Pick **Redis Streams**. |
+
+*Three questions that narrow down 90% of broker choices cleanly:* **Need to replay old messages?** → **[Kafka](https://kafka.apache.org/documentation/)** or **[Pulsar](https://pulsar.apache.org/docs/)**. **Need smart routing?** → **[RabbitMQ](https://www.rabbitmq.com/docs)**. **Want no brokers to run yourself?** → **[Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)** (or **[GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview)** / **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)**).
+
+### Beyond External Brokers: Distributed Stateful Event-Pushing Services (WebSocket, QUIC, MQTT) and CSP Coroutines
+
+For interactive, ultra-low-latency systems (real-time trading, multiplayer coordination, collaborative state engines, IoT/edge telemetry buses, and bidirectional AI agent control loops), forcing every internal message through an **external remote broker** or a **uni-directional, non-interactive HTTP-based pull queue** adds unnecessary serialization, network round-trips, and operational tax. A modern alternative is **Distributed, Stateful, Event-Pushing Services** built natively around persistent full-duplex protocols and linear concurrency:
+
+- **Bidirectional Persistent Push Transport**: Terminate live connections directly over **[WebSocket (RFC 6455)](https://www.rfc-editor.org/rfc/rfc6455)**, **[QUIC (RFC 9000)](https://www.rfc-editor.org/rfc/rfc9000)** (multiplexed UDP streams with zero head-of-line blocking), or **[MQTT](https://mqtt.org/)** rather than polling non-interactive HTTP queues.
+- **Ultra-Fast In-Process Global State (Hash Tables Across Worker Pools)**: Maintain partitioned/concurrent **in-memory Hash Tables** shared cleanly across **I/O-Event Process Workers** (handling sockets/frames), **CPU-Task Process Workers** (deterministic business compute), and **Thread Workers** (blocking/parallel pools), eliminating cross-network marshaling on hot reads and writes.
+- **CSP Model of Concurrency With Coroutines**: Coordinate workers via **Coroutines** following the **Communicating Sequential Processes (`CSP`)** model (such as **[Go CSP channels/goroutines](https://go.dev/doc/effective_go#concurrency)** or Rust/Kotlin/C++20 typed async channels)—providing a **natural, linear execution model** where lightweight sequential routines communicate explicitly over channels, contrasted with the **Actor Model** or heavyweight broker-coordinated clusters used around Kafka pipelines.
+
+| Architectural Axis | Distributed Stateful Event-Pushing (`WebSocket` / `QUIC` / `MQTT` + `CSP`) | External Message Brokers / HTTP Queues (`Kafka` / `SQS` / `RabbitMQ`) |
+| :--- | :--- | :--- |
+| **Communication Model** | **Bidirectional server-initiated push** (`WebSocket`, `QUIC`, `MQTT`) | Often **uni-directional** publish/poll or separate client-to-broker hops |
+| **State Location &amp; Access** | **In-process / sharded Hash Tables** across I/O, CPU, and Thread workers | External cluster storage (partitions, exchanges, managed queues) |
+| **Concurrency Paradigm** | **CSP Coroutines** (linear flow over typed channels &amp; local memory) | Decoupled consumer groups, async callbacks, or Actor-style external coordination |
+| **Hot-Path Tail Latency** | **Microseconds to sub-millisecond** (zero extra broker hop) | **Milliseconds to tens of milliseconds** (broker consensus + serialization) |
+| **Durability &amp; Multi-Day Replay** | Volatile in-memory unless snapshotted (pair with async Raft/WAL checkpoint) | **Built-in multi-day/TB retention** and independent multi-team offset replay |
+| **Recommended Hybrid Pattern** | Run **Stateful CSP Event-Pushing services** on the interactive hot edge, and stream **async checkpoints** onto Kafka/Pulsar when downstream analytics, auditing, or long-term replay require a durable log. | Default backbone for asynchronous microservices, Lakehouse CDC, and decoupled batch pipelines. |
+
+<center markdown="1">
+
+[![Kafka Isn't Always the Right Answer — 6 Message Brokers by Delivery Pattern and Stateful Event-Pushing CSP Coroutines by Nubenetes](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[RabbitMQ Exchanges](https://www.rabbitmq.com/docs/exchanges)** · **[RabbitMQ Queues](https://www.rabbitmq.com/docs/queues)** · **[RabbitMQ Confirms &amp; ACKs](https://www.rabbitmq.com/docs/confirms)** · **[RabbitMQ DLX](https://www.rabbitmq.com/docs/dlx)** · **[RabbitMQ Quorum Queues](https://www.rabbitmq.com/docs/quorum-queues)** · **[RabbitMQ Streams](https://www.rabbitmq.com/docs/streams)** · **[Kafka Concepts &amp; Log](https://kafka.apache.org/documentation/#log)** · **[Kafka KIP-932](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka)** · **[Amazon SQS Guide](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)** · **[Redis Streams](https://redis.io/docs/latest/develop/data-types/streams/)** · **[Apache Pulsar](https://pulsar.apache.org/docs/)** · **[NATS JetStream](https://docs.nats.io/nats-concepts/jetstream)** · **[WebSocket RFC 6455](https://www.rfc-editor.org/rfc/rfc6455)** · **[QUIC RFC 9000](https://www.rfc-editor.org/rfc/rfc9000)** · **[MQTT Standard](https://mqtt.org/)** · **[Go CSP Concurrency](https://go.dev/doc/effective_go#concurrency)** · [AI Agents and MCP](ai-agents-mcp.md) · [Data Engineering](data-engineering.md).*
 
 ## Architectural Blueprint: Modern TIBCO BWCE on Kubernetes and OpenShift vs. Kafka and Cloud-Native Alternatives
 

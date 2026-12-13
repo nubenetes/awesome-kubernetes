@@ -927,17 +927,17 @@ description: "Interactive visual catalog of all 68 original Nubenetes Cloud Nati
 </div>
 </div>
 </article>
-<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE" data-search="Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives 6 Brokers by Delivery Pattern (Kafka · RabbitMQ · SQS · Pulsar · NATS · Redis Streams) · Stateful WS/QUIC/MQTT + CSP Coroutines Compare Apache Kafka 4.x (partitioned replay log) vs. RabbitMQ (exchange-to-queue routing), Amazon SQS (zero-ops serverless queue), Apache Pulsar (split brokers + BookKeeper geo-replication), NATS JetStream (sub-ms Go messaging), Redis Streams (in-memory... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Kubernetes &amp; SRE">
 <a class="nb-bp-card__visual" href="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives"><img class="nb-bp-card__img" src="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" alt="Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
 <div class="nb-bp-card__badges">
-<span class="nb-bp-card__badge">Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
+<span class="nb-bp-card__badge">6 Brokers by Delivery Pattern (Kafka · RabbitMQ · SQS · Pulsar · NATS · Redis Streams) · Stateful WS/QUIC/MQTT + CSP Coroutines</span>
 </div>
 <h3 class="nb-bp-card__title">Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives</h3>
-<p class="nb-bp-card__summary">Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for...</p>
+<p class="nb-bp-card__summary">Compare Apache Kafka 4.x (partitioned replay log) vs. RabbitMQ (exchange-to-queue routing), Amazon SQS (zero-ops serverless queue), Apache Pulsar (split brokers + BookKeeper geo-replication), NATS JetStream (sub-ms Go messaging), Redis Streams (in-memory...</p>
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives">📖 Deep Dive</a>
-<a class="nb-bp-card__action" href="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (3) ↗</a>
 </div>
 </div>
 </article>

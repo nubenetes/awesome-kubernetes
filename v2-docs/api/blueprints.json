@@ -1681,13 +1681,14 @@
       "track_number": 6,
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
-      "badge": "Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream & AutoMQ · NATS · Pulsar",
+      "badge": "6 Brokers by Delivery Pattern (Kafka · RabbitMQ · SQS · Pulsar · NATS · Redis Streams) · Stateful WS/QUIC/MQTT + CSP Coroutines",
       "primary_svg": "/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg",
       "svg_urls": [
         "/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg",
+        "/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg",
         "/images/nubenetes_kafka_vs_alternatives_matrix.svg"
       ],
-      "svg_count": 2,
+      "svg_count": 3,
       "deep_dive_url": "/message-queue/#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives",
       "repo_urls": [],
       "video_urls": [],
@@ -1695,10 +1696,9 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
-      "summary": "Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for..."
+      "summary": "Compare Apache Kafka 4.x (partitioned replay log) vs. RabbitMQ (exchange-to-queue routing), Amazon SQS (zero-ops serverless queue), Apache Pulsar (split brokers + BookKeeper geo-replication), NATS JetStream (sub-ms Go messaging), Redis Streams (in-memory..."
     },
     {
       "id": "bp-62",
