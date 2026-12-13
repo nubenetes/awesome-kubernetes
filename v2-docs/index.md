@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 43 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 44 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`7`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2656,6 +2656,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - End-to-end [Cosign](https://github.com/sigstore/cosign) signatures with [SLSA Level 3](https://slsa.dev/) provenance, configurable [Dex](https://dexidp.io/docs/) TLS ciphers ([user management docs](https://argo-cd.readthedocs.io/en/stable/operator-manual/user-management/)), `SIGNATURE-KEYS` -> `SOURCE-INTEGRITY` migration, and official **EOL for v3.3** ([upgrade guide](https://argo-cd.readthedocs.io/en/stable/operator-manual/upgrading/overview/)).
 
 👉 [**Explore the full Argo CD v3.6 blueprint and impact table in Argo GitOps →**](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36)
+
+</details>
+
+  </div>
+</div>
+
+### Argo CD Multi-Org GitHub App Auth: Repository Credential Templates (repo-creds) and EMU Migrations
+
+!!! info "One Argo CD Instance, Two GitHub Organizations, Longest URL Prefix Matching"
+    During **GitHub Enterprise Managed Users (`EMU`)** migrations, configure one Kubernetes `Secret` labeled `argocd.argoproj.io/secret-type: repo-creds` per organization (`Org A` → `GitHub App A`, `Org B EMU` → `GitHub App B`). Argo CD resolves **[repository credentials](https://argo-cd.readthedocs.io/en/stable/user-guide/private-repositories/)** by **longest matching URL prefix** (with explicit `repository` Secrets taking precedence), enabling gradual, zero-downtime migration with short-lived **[GitHub App](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps)** tokens. Expand below or read the full guide and YAML templates in [Argo GitOps](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Argo CD · Multi-Org GitHub Apps · repo-creds Secrets · Longest Prefix Matching · GitHub EMU</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand Argo CD Multi-Org GitHub App Auth (repo-creds) &amp; EMU Migration Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
+
+</div>
+
+1. **Repository Credential Templates ([Argo CD Declarative Setup](https://argo-cd.readthedocs.io/en/stable/operator-manual/declarative-setup/#repository-credentials))**
+    - Label each org's Secret with `argocd.argoproj.io/secret-type: repo-creds` (`type: git`, `url`, `githubAppID`, `githubAppInstallationID`, `githubAppPrivateKey`) instead of duplicating Secrets for every single repository.
+2. **Longest URL Prefix Matching &amp; Precedence ([Private Repositories Docs](https://argo-cd.readthedocs.io/en/stable/user-guide/private-repositories/))**
+    - Argo CD evaluates the `repoURL` against all `repo-creds` prefixes and selects the **longest matching prefix** (with explicit `secret-type: repository` Secrets taking top precedence).
+3. **Gradual Zero-Downtime GitHub EMU Migrations ([GitHub EMU Docs](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/understanding-iam-for-enterprises/about-enterprise-managed-users))**
+    - Keep both legacy `Org A` and new `Org B EMU` accessible simultaneously via scoped, short-lived App tokens, migrate Apps incrementally, and delete the legacy Secret once cutover is validated.
+
+👉 [**Explore the full repo-creds YAML Secrets &amp; precedence matrix in Argo GitOps →**](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations)
 
 </details>
 

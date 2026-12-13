@@ -14,6 +14,15 @@
 - [Why and when do you need Argo CD?](https://mkdev.me/posts/why-and-when-do-you-need-argo-cd) High-level explanation of in which cases Argo CD makes sense and what you should keep in mind if you want to use it.
 
 ## Argo CD
+
+> **2026+ Nubenetes Architectural Blueprint — Multi-Organization GitHub App Auth in Argo CD (`repo-creds` &amp; EMU Migrations):** One Argo CD instance can authenticate across two GitHub organizations simultaneously using Kubernetes Secrets labeled `argocd.argoproj.io/secret-type: repo-creds` and **longest URL prefix matching** — enabling gradual, zero-downtime GitHub Enterprise Managed Users (`EMU`) migrations without per-repo credential sprawl in the **[Argo CD Multi-Org `repo-creds` Blueprint](/argo/#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations)**.
+
+<center markdown="1">
+
+[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](/images/nubenetes_argocd_multi_org_github_app_repocreds.svg)](/images/nubenetes_argocd_multi_org_github_app_repocreds.svg)
+
+</center>
+
   - [feat(ui): Add AppSet to Application Resource Tree in Argo CD](https://github.com/argoproj/argo-cd/pull/26601) 🌟 - This pull request introduces the ability to display the ApplicationSet resource as a parent in the Application Resource Tree within the Argo CD UI. This enhancement, now merged and part of Argo CD v3.5, allows users to see which ApplicationSet created or manages an application, providing a clearer understanding of application relationships.
 
 - [argoproj.github.io: Argo CD - Declarative GitOps for Kubernetes](https://argoproj.github.io/argo-cd)

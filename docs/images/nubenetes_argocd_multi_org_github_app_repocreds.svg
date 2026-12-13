@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" role="img" aria-labelledby="argo-rc-title argo-rc-desc">
+  <title id="argo-rc-title">One Argo CD Instance, Two GitHub Organizations: Multi-Org GitHub App Auth (repo-creds)</title>
+  <desc id="argo-rc-desc">Vendor-neutral Nubenetes architectural diagram illustrating Argo CD repository credential templates (repo-creds Kubernetes Secrets), longest URL prefix matching, multi-org GitHub App authentication, YAML Secret structure with placeholders, and gradual GitHub EMU migration flow.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="arc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="arc-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <marker id="arc-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arc-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <filter id="arc-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1100" fill="url(#arc-bg)" />
+  <rect x="16" y="16" width="1568" height="1068" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#arc-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25.5" font-weight="800" fill="#F8FAFC">One Argo CD Instance, Two GitHub Organizations: Multi-Org GitHub App Auth (repo-creds)</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Repository Credential Templates · Longest URL Prefix Matching · Zero-Downtime GitHub EMU Migrations</text>
+
+  <rect x="1308" y="36" width="252" height="36" rx="18" fill="#7C2D12" stroke="#F97316" stroke-width="1.4" />
+  <text x="1434" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#FFEDD5">ARGOCD · REPO-CREDS · GITHUB APPS</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="252" height="28" rx="14" fill="#7C2D12" stroke="#F97316" stroke-width="1.2" />
+  <text x="166" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FED7AA">Label: secret-type: repo-creds</text>
+
+  <rect x="304" y="104" width="222" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="415" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Longest URL Prefix Match</text>
+
+  <rect x="538" y="104" width="234" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="655" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Short-Lived App Tokens</text>
+
+  <rect x="784" y="104" width="246" height="28" rx="14" fill="#4C1D95" stroke="#A855F7" stroke-width="1.2" />
+  <text x="907" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E9D5FF">Gradual GitHub EMU Cutover</text>
+
+  <!-- ZONE 1: 5-STAGE AUTHENTICATION FLOW -->
+  <rect x="36" y="148" width="1528" height="242" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#arc-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">1. END-TO-END ARGO CD REPOSITORY CREDENTIAL RESOLUTION PIPELINE (ONE INSTANCE → MULTIPLE GITHUB ORGS)</text>
+
+  <!-- Stage 1: Argo CD Instance -->
+  <rect x="56" y="196" width="228" height="174" rx="10" fill="#1E293B" stroke="#F97316" stroke-width="1.5" />
+  <text x="170" y="222" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FDBA74">1. Argo CD Instance</text>
+  <text x="170" y="246" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">(Single Repo-Server)</text>
+  <rect x="72" y="268" width="196" height="40" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="170" y="288" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#E2E8F0">Application / AppSet</text>
+  <text x="170" y="330" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">Reads spec.source.repoURL</text>
+  <text x="170" y="350" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#94A3B8">before cloning manifests.</text>
+
+  <line x1="290" y1="283" x2="318" y2="283" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arc-arrow-cyan)" />
+
+  <!-- Stage 2: Kubernetes Secrets (repo-creds) -->
+  <rect x="324" y="196" width="424" height="174" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="536" y="218" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">2. Kubernetes Secrets (label: repo-creds)</text>
+
+  <rect x="342" y="238" width="388" height="56" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="358" y="256" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FDE68A">Org A (Legacy) → GitHub App A</text>
+  <text x="358" y="278" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#CBD5E1">url prefix: https://github.com/org-a</text>
+
+  <rect x="342" y="302" width="388" height="56" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="358" y="320" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#A7F3D0">Org B (New EMU) → GitHub App B</text>
+  <text x="358" y="342" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#D1FAE5">url prefix: https://github.com/org-b-emu</text>
+
+  <line x1="754" y1="283" x2="782" y2="283" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arc-arrow-cyan)" />
+
+  <!-- Stage 3: Credential Selection -->
+  <rect x="788" y="196" width="256" height="174" rx="10" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.5" />
+  <text x="916" y="222" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#E9D5FF">3. Credential Selection</text>
+  <rect x="806" y="246" width="220" height="44" rx="6" fill="#0F172A" stroke="#A855F7" />
+  <text x="916" y="268" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#F3E8FF">Longest URL Prefix Match</text>
+  <text x="916" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Exact repository Secret wins</text>
+  <text x="916" y="334" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">first; otherwise longest</text>
+  <text x="916" y="354" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">matching repo-creds prefix.</text>
+
+  <line x1="1050" y1="283" x2="1078" y2="283" stroke="#10B981" stroke-width="2.5" marker-end="url(#arc-arrow-emerald)" />
+
+  <!-- Stage 4: GitHub App Authentication -->
+  <rect x="1084" y="196" width="228" height="174" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.5" />
+  <text x="1198" y="222" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">4. GitHub App Auth</text>
+  <rect x="1102" y="246" width="192" height="44" rx="6" fill="#064E3B" />
+  <text x="1198" y="268" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="700" fill="#ECFDF5">GitHub App A or App B</text>
+  <text x="1198" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Signs JWT with private key;</text>
+  <text x="1198" y="334" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">mints short-lived scoped</text>
+  <text x="1198" y="354" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">installation access token.</text>
+
+  <line x1="1318" y1="283" x2="1346" y2="283" stroke="#10B981" stroke-width="2.5" marker-end="url(#arc-arrow-emerald)" />
+
+  <!-- Stage 5: Target Repository Access -->
+  <rect x="1352" y="196" width="192" height="174" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <text x="1448" y="222" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#ECFDF5">5. Repo Sync</text>
+  <rect x="1368" y="248" width="160" height="42" rx="6" fill="#065F46" />
+  <text x="1448" y="269" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Target Git Repo ✓</text>
+  <text x="1448" y="314" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Clones Helm / Kustomize</text>
+  <text x="1448" y="334" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">&amp; YAML from both orgs</text>
+  <text x="1448" y="354" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">with zero interruption.</text>
+
+  <!-- ZONE 2: MIDDLE SPLIT (LEFT: YAML MANIFEST / RIGHT: MATCHING RULES) -->
+  <!-- Left Panel: Declarative Kubernetes Secret -->
+  <rect x="36" y="408" width="748" height="440" rx="14" fill="#0B1220" stroke="#334155" stroke-width="1.5" filter="url(#arc-shadow)" />
+  <path d="M 50,408 H 770 A 14,14 0 0 1 784,422 V 446 H 36 V 422 A 14,14 0 0 1 50,408 Z" fill="#1E293B" />
+  <line x1="36" y1="446" x2="784" y2="446" stroke="#334155" stroke-width="1" />
+  <circle cx="58" cy="427" r="6" fill="#EF4444" />
+  <circle cx="78" cy="427" r="6" fill="#F59E0B" />
+  <circle cx="98" cy="427" r="6" fill="#10B981" />
+  <text x="410" y="427" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12.5" font-weight="700" fill="#E2E8F0">argocd-repo-creds-org-b.yaml · Kubernetes Secret (Placeholders Only)</text>
+
+  <rect x="44" y="542" width="732" height="19" rx="3" fill="#7C2D12" fill-opacity="0.55" stroke="#F97316" stroke-width="0.6" />
+  <rect x="44" y="616" width="732" height="19" rx="3" fill="#065F46" fill-opacity="0.55" stroke="#10B981" stroke-width="0.6" />
+
+  <text x="64" y="472" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 1</text>
+  <text x="76" y="472" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">apiVersion</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">v1</tspan></text>
+  <text x="64" y="494" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 2</text>
+  <text x="76" y="494" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">kind</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">Secret</tspan></text>
+  <text x="64" y="516" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 3</text>
+  <text x="76" y="516" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">metadata</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="534" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 4</text>
+  <text x="76" y="534" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  name</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">repo-creds-org-b-emu</tspan><tspan fill="#94A3B8">  # Namespace: argocd</tspan></text>
+  <text x="64" y="552" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#FDBA74" font-weight="700"> 5</text>
+  <text x="76" y="552" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  labels</tspan><tspan fill="#CBD5E1">: { </tspan><tspan fill="#7DD3FC">argocd.argoproj.io/secret-type</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74" font-weight="800">repo-creds</tspan><tspan fill="#CBD5E1"> }</tspan></text>
+  <text x="64" y="574" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 6</text>
+  <text x="76" y="574" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">stringData</tspan><tspan fill="#CBD5E1">:</tspan></text>
+  <text x="64" y="596" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 7</text>
+  <text x="76" y="596" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  type</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#FDBA74">git</tspan></text>
+  <text x="64" y="625" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#6EE7B7" font-weight="700"> 8</text>
+  <text x="76" y="625" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  url</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#34D399" font-weight="800">https://github.com/org-b-emu</tspan><tspan fill="#A7F3D0">  # Prefix matched</tspan></text>
+  <text x="64" y="650" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B"> 9</text>
+  <text x="76" y="650" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  githubAppID</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">"&lt;APP_B_ID&gt;"</tspan></text>
+  <text x="64" y="672" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B">10</text>
+  <text x="76" y="672" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  githubAppInstallationID</tspan><tspan fill="#CBD5E1">: </tspan><tspan fill="#C4B5FD">"&lt;INSTALL_B_ID&gt;"</tspan></text>
+  <text x="64" y="694" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B">11</text>
+  <text x="76" y="694" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#7DD3FC">  githubAppPrivateKey</tspan><tspan fill="#CBD5E1">: |</tspan></text>
+  <text x="64" y="716" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B">12</text>
+  <text x="76" y="716" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#94A3B8">    -----BEGIN RSA PRIVATE KEY-----</tspan></text>
+  <text x="64" y="738" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B">13</text>
+  <text x="76" y="738" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#94A3B8">    &lt;MANAGED_BY_EXTERNAL_SECRETS_OR_SEALED_SECRETS&gt;</tspan></text>
+  <text x="64" y="760" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11" fill="#64748B">14</text>
+  <text x="76" y="760" dominant-baseline="central" class="font-mono" font-size="12.5" xml:space="preserve"><tspan fill="#94A3B8">    -----END RSA PRIVATE KEY-----</tspan></text>
+
+  <rect x="56" y="786" width="708" height="44" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+  <text x="410" y="808" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#BAE6FD">Configure one repo-creds Secret per GitHub Organization (no need to register hundreds of individual repos).</text>
+
+  <!-- Right Panel: URL Prefix Matching & Precedence -->
+  <rect x="804" y="408" width="760" height="440" rx="14" fill="#111827" stroke="#A855F7" stroke-width="1.5" filter="url(#arc-shadow)" />
+  <text x="824" y="434" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#E9D5FF">2. URL PREFIX MATCHING IN ACTION &amp; CREDENTIAL PRECEDENCE HIERARCHY</text>
+
+  <!-- URL Prefix Matching Examples -->
+  <rect x="824" y="458" width="720" height="174" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="844" y="482" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">URL Prefix Matching Examples</text>
+
+  <rect x="844" y="502" width="420" height="32" rx="6" fill="#0F172A" stroke="#F59E0B" />
+  <text x="858" y="518" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#FDE68A">https://github.com/org-a/*</text>
+  <text x="1282" y="518" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">→  GitHub App A (Legacy Org)</text>
+
+  <rect x="844" y="544" width="420" height="32" rx="6" fill="#0F172A" stroke="#10B981" />
+  <text x="858" y="560" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#A7F3D0">https://github.com/org-b-emu/*</text>
+  <text x="1282" y="560" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#6EE7B7">→  GitHub App B (New EMU Org)</text>
+
+  <rect x="844" y="586" width="420" height="32" rx="6" fill="#1F122B" stroke="#A855F7" />
+  <text x="858" y="602" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#E9D5FF">https://github.com/org-b-emu/core-sec</text>
+  <text x="1282" y="602" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#E9D5FF">→  Longest Prefix Override Wins</text>
+
+  <!-- 3-Level Precedence Order -->
+  <rect x="824" y="646" width="720" height="182" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.3" />
+  <text x="844" y="670" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#E9D5FF">If Multiple Secrets Match: Deterministic Precedence Order</text>
+  <text x="844" y="702" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#6EE7B7">1. Exact Repository Secret (label: secret-type: repository)</text>
+  <text x="860" y="722" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Takes top precedence when an individual repo requires isolated override credentials.</text>
+  <text x="844" y="752" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="700" fill="#7DD3FC">2. Longest Matching Credential Template Prefix (label: secret-type: repo-creds)</text>
+  <text x="860" y="772" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">When multiple repo-creds Secrets match a repoURL, Argo CD picks the longest url prefix.</text>
+  <text x="844" y="802" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">3. Keep URL schemes &amp; case consistent (https:// matching https://; no SSH/HTTPS mixup).</text>
+
+  <!-- ZONE 3: GRADUAL GITHUB EMU MIGRATION BENEFITS (4 CARDS) -->
+  <rect x="36" y="866" width="1528" height="170" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#arc-shadow)" />
+  <text x="56" y="890" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">3. ZERO-DOWNTIME GITHUB ENTERPRISE MANAGED USERS (EMU) MIGRATION WORKFLOW</text>
+
+  <rect x="56" y="912" width="356" height="104" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="74" y="936" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">1. Dual-Org Coexistence</text>
+  <text x="74" y="962" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Old org and new EMU org stay accessible</text>
+  <text x="74" y="982" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">simultaneously from one Argo CD cluster.</text>
+
+  <rect x="430" y="912" width="356" height="104" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="448" y="936" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">2. Gradual App Cutover</text>
+  <text x="448" y="962" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Migrate repos and Application/AppSet</text>
+  <text x="448" y="982" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">URLs team by team—no big-bang risk.</text>
+
+  <rect x="804" y="912" width="356" height="104" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.2" />
+  <text x="822" y="936" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#E9D5FF">3. Scoped Short-Lived Tokens</text>
+  <text x="822" y="962" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">GitHub Apps grant fine-grained repo</text>
+  <text x="822" y="982" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">permissions without static user PATs.</text>
+
+  <rect x="1178" y="912" width="366" height="104" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1196" y="936" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">4. Clean Legacy Retirement</text>
+  <text x="1196" y="962" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Once all Apps point to Org B EMU, simply</text>
+  <text x="1196" y="982" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">delete Org A repo-creds Secret cleanly.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1062" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Enterprise GitOps Reference · Argo CD Repository Credential Templates (repo-creds) &amp; GitHub EMU Migrations</text>
+</svg>
