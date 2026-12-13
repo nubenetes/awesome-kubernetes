@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 71 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 72 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "71 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **71 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "72 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **72 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -26,7 +26,7 @@ description: "Interactive visual catalog of all 71 original Nubenetes Cloud Nati
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
-<option value="3">3. AI Engineering, Agentic Architectures and RAG (11)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (12)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
 <option value="5">5. Observability and AIOps (7)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 71 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">71</strong> of <strong>71</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">72</strong> of <strong>72</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -528,6 +528,20 @@ description: "Interactive visual catalog of all 71 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-rag-okf/#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_permission_aware_rag_foundry_iq.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="AWS|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="Production Enterprise RAG on AWS: Retrieval Evals (62% to 88%), Inline Guardrails, Document ACLs and Audit Logs Production RAG · AWS Bedrock · Hybrid Search (62%→88%) · Inline Guardrails · Doc ACLs · S3 Audit · Human-Gated Terraform Most RAG posts nail Multi-AZ VPC, ECS Fargate, and CI/CD, yet fail security review because nobody measured retrieval accuracy. Turn demos into auditable enterprise systems using Amazon Bedrock Knowledge Bases hybrid search (62% vector → 88% hybrid), inline... AI Engineering, Agentic Architectures and RAG AWS Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Production Enterprise RAG on AWS: Retrieval Evals (62% to 88%), Inline Guardrails, Document ACLs and Audit Logs"><img class="nb-bp-card__img" src="/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg" alt="Production Enterprise RAG on AWS: Retrieval Evals (62% to 88%), Inline Guardrails, Document ACLs and Audit Logs" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Production RAG · AWS Bedrock · Hybrid Search (62%→88%) · Inline Guardrails · Doc ACLs · S3 Audit · Human-Gated Terraform</span>
+</div>
+<h3 class="nb-bp-card__title">Production Enterprise RAG on AWS: Retrieval Evals (62% to 88%), Inline Guardrails, Document ACLs and Audit Logs</h3>
+<p class="nb-bp-card__summary">Most RAG posts nail Multi-AZ VPC, ECS Fargate, and CI/CD, yet fail security review because nobody measured retrieval accuracy. Turn demos into auditable enterprise systems using Amazon Bedrock Knowledge Bases hybrid search (62% vector → 88% hybrid), inline...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-rag-okf/#architectural-blueprint-production-enterprise-rag-on-aws-evals-inline-guardrails-document-acls-and-auditability">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

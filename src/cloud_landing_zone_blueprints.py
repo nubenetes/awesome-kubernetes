@@ -1399,6 +1399,108 @@ terraform {
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** · **[OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)** · **[OpenFGA](https://openfga.dev/docs/fga)** · **[OPA](https://www.openpolicyagent.org/docs/latest/)** · **[Qdrant](https://qdrant.tech/documentation/)** · [AI Agents and MCP](ai-agents-mcp.md) · [Microsoft Azure](azure.md) · [Zero Trust Security](zero-trust-security.md).*
+
+## Architectural Blueprint: Production Enterprise RAG on AWS (Evals, Inline Guardrails, Document ACLs and Auditability)
+
+!!! info "The Missing 20% Between a RAG Infrastructure Demo and a Security-Reviewed Production System"
+    Shipping a VPC, Multi-AZ **[ECS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)** cluster, Terraform state, and CI/CD is only 80% of enterprise RAG engineering. The remaining **20% that decides whether an AI copilot passes a real security and architecture review** lives inside the retrieval and governance path: scoring a **golden evaluation dataset** before and after every change (moving retrieval accuracy from **62% vector-only to 88% hybrid search**), enforcing **inline guardrails** on every prompt and completion, stripping unauthorized chunks via **document-level ACL metadata filters**, writing **immutable query + citation audit logs**, and requiring **human approval on Terraform plans** before production apply.
+
+### The 5 Production RAG Gates Built Into the AWS Bedrock Reference Architecture
+
+1. **Golden Evaluation Dataset &amp; Hybrid Search (`62% → 88%` Retrieval Accuracy)**:
+    - Treat a version-controlled Q&amp;A evaluation dataset (`data/eval-dataset/`) scored on every change as the **real deliverable** rather than the diagram alone. Combining semantic `1024`-dim `k-NN` vectors with lexical `BM25` keyword matching via **[Amazon Bedrock Knowledge Bases Hybrid Search](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-retrieve.html)** and **[Amazon Bedrock Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** (or **[Ragas](https://docs.ragas.io/en/stable/)**) lifts exact-term recall on IDs, SKUs, and policy codes from `62%` to `88%`.
+2. **Inline Guardrails on Every Request (Never Optional Middleware)**:
+    - Bind **[Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** directly to `RetrieveAndGenerate` and model invocations so **PII redaction**, **content filtering**, **denied-topic policies**, and **prompt-injection defense** run consistently inline in the retrieval/generation path without relying on best-effort application wrappers.
+3. **Document-Level Access Control (Query-Time ACL Filtering)**:
+    - During **[ECS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)** document sync from **[Amazon S3](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-ds.html)** into **[Amazon OpenSearch Serverless](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)**, stamp each chunk with `.metadata.json` attributes (`allowed_groups`, `department`, `classification`). At query time, **[AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)** extracts caller claims from the verified IdP JWT (via **[Amazon API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)**) and injects a strict `vectorSearchConfiguration.filter` so unauthorized documents never reach the LLM context window.
+4. **Full Immutable Audit Logging (`Question + Caller + Source Citations`)**:
+    - Persist every prompt, normalized retrieval query, applied document ACL scope, returned S3 source URIs/chunk IDs, and guardrail intervention verdict from Lambda to a KMS-encrypted **[Amazon S3 bucket with Object Lock (WORM)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)** alongside **[AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)** key policies and **[Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)** metrics.
+5. **Human-Approved IaC Delivery (GitHub Actions + Terraform)**:
+    - Separate CI artifact builds and automated RAG eval gates from production infrastructure changes using **[GitHub Environments required reviewers](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)**: `terraform plan` outputs and diff summaries must be reviewed and approved by a human before `terraform apply` touches the VPC, IAM, KMS, or Bedrock resources.
+
+| Production Gate | AWS Bedrock Reference Implementation | Azure / GCP / OSS Kubernetes Equivalents | Security Review and Accuracy Impact |
+| :--- | :--- | :--- | :--- |
+| **Measured Retrieval Evals** | **[Bedrock Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** + Hybrid `k-NN`/`BM25` in **[OpenSearch Serverless](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)** | **[Ragas](https://docs.ragas.io/en/stable/)** / Azure AI Foundry Evals / GCP Gen AI Eval | Proves real retrieval lift (e.g., `62% → 88%`) per PR instead of shipping unmeasured guesses |
+| **Inline Runtime Guardrails** | **[Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** attached to `RetrieveAndGenerate` | Azure AI Content Safety Prompt Shields / GCP Model Armor / NeMo Guardrails | Blocks PII leaks, toxic output, and indirect prompt injection inside the inference call |
+| **Document-Level ACLs** | S3 sidecar `.metadata.json` + **[Bedrock KB Retrieval Filters](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-config.html)** via Lambda JWT claims | Foundry IQ + Azure AI Search ACLs / OpenFGA + Qdrant payload filtering | Prevents cross-tenant or HR/Finance document leakage before prompt assembly |
+| **Audit Trail &amp; Encryption** | **[AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)** → **[S3 Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)** + **[AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)** + **[CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)** | Azure Log Analytics + WORM Blob / GCP Cloud Audit Logs | Answers "who asked what, what chunks grounded it, and did guardrails fire?" |
+| **Human-Gated Terraform CI/CD** | **[GitHub Actions Deployment Protection Rules](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)** (`terraform plan` → human sign-off) | Azure DevOps Environment Approvals / GitLab Protected Environments | Stops unreviewed IAM, security-group, or KMS regressions from auto-applying |
+
+### Reference Implementation: Hybrid Search + Inline Guardrail + Document ACL Filter
+
+```python
+import boto3
+
+bedrock_agent = boto3.client("bedrock-agent-runtime", region_name="us-east-1")
+
+
+def query_enterprise_copilot(question: str, verified_user_groups: list[str]) -> dict:
+    \"\"\"Query Bedrock Knowledge Base with Hybrid search, inline Guardrails, and doc ACLs.\"\"\"
+    return bedrock_agent.retrieve_and_generate(
+        input={"text": question},
+        retrieveAndGenerateConfiguration={
+            "type": "KNOWLEDGE_BASE",
+            "knowledgeBaseConfiguration": {
+                "knowledgeBaseId": "KB1234567890",
+                "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-sonnet-4-5-v1:0",
+                "retrievalConfiguration": {
+                    "vectorSearchConfiguration": {
+                        "numberOfResults": 8,
+                        "overrideSearchType": "HYBRID",
+                        "filter": {
+                            "listContains": {
+                                "key": "allowed_groups",
+                                "value": verified_user_groups[0],
+                            }
+                        },
+                    }
+                },
+                "generationConfiguration": {
+                    "guardrailConfiguration": {
+                        "guardrailId": "gr-example1234",
+                        "guardrailVersion": "1",
+                    }
+                },
+            },
+        },
+    )
+```
+
+```yaml
+# .github/workflows/deploy-prod.yaml — Hybrid eval gate + mandatory human Terraform plan approval
+jobs:
+  rag-eval-and-plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Score Golden Retrieval Eval Dataset
+        run: python3 -m pytest tests/evals/test_retrieval_accuracy.py --min-recall=0.85
+      - name: Terraform Plan
+        run: terraform -chdir=infra/terraform plan -out=tfplan.binary -no-color
+
+  terraform-apply-prod:
+    needs: rag-eval-and-plan
+    environment: production  # Requires human reviewer approval in GitHub Environments
+    runs-on: ubuntu-latest
+    steps:
+      - name: Terraform Apply Reviewed Plan
+        run: terraform -chdir=infra/terraform apply -auto-approve tfplan.binary
+```
+
+### What to Notice (Production Pitfalls That Fail Security Reviews)
+
+- **Zero retrieval baseline before adding complexity**: Teams spend weeks tuning Multi-AZ ECS subnets without scoring `50–100` golden Q&amp;A pairs first; hybrid search (`BM25 + k-NN`) routinely jumps exact-entity retrieval from `~62%` to `~88%`.
+- **Optional guardrails left outside the retrieval call**: Implementing PII regexes in the frontend UI or gateway while leaving raw Knowledge Base endpoints unprotected allows bypasses via internal callers or worker jobs.
+- **Sharing one service-account index without metadata ACLs**: Prompt rules like *"do not reveal HR docs"* fail immediately under indirect injection; enforce `allowed_groups` deterministically inside `OpenSearch Serverless` / `Bedrock KB` filters.
+- **Unlogged citations and blind `push-to-deploy` IaC**: Without immutable S3 audit logs (`user`, `prompt`, `citations`, `guardrailAction`) and reviewed Terraform plans, incident response and compliance audits cannot reconstruct what data left the knowledge base.
+
+<center markdown="1">
+
+[![Production Enterprise RAG Reference Architecture on AWS by Nubenetes showing Hybrid Search Evals 62 to 88 percent, Inline Bedrock Guardrails, Document ACLs, Immutable S3 Audit Logs and Human-Gated Terraform CI/CD](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** · **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** · **[Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** · **[OpenSearch Serverless Vector Engine](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)** · **[GitHub Reviewing Deployments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)** · [Amazon Web Services](aws.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Terraform and IaC](terraform.md) · [Zero Trust Security](zero-trust-security.md).*
 """,
     "mlops.md": """## Architectural Blueprint: Agentic MLOps with Kubeflow MCP Server v0.2
 
