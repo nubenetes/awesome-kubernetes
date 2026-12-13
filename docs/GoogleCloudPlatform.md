@@ -26,6 +26,14 @@
 
 ## Introduction
 
+> **Flagship GKE Reference Platform ([`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026)) — GCP CAF, 34 Keyless GitHub Actions IaC Workflows &amp; GKE vs. EKS vs. AKS:** Live-validated with **Claude Code Opus 4.8** and real GCP compute (**28 guides**, **41 infographics**, **97 live screenshots**): full `Day0 → Day1 → Day2 → Decom` automation with **Dataplane V2**, **WireGuard**, **Gateway API + Google IAP**, **4 interchangeable CI engines**, **Argo CD**, **Backstage v1.52**, and **OpenTelemetry across 4 Grafana backends**. Explore the **[GCP CAF &amp; GKE vs. EKS vs. AKS Blueprint](/GoogleCloudPlatform/#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks)**.
+
+<center markdown="1">
+
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
+
+</center>
+
 - [cloud.google.com](https://cloud.google.com)
 - [==console.cloud.google.com/products==](https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fconsole.cloud.google.com%2Fproducts&dsh=S-837258255%3A1779033921742301&followup=https%3A%2F%2Fconsole.cloud.google.com%2Fproducts&osid=1&passive=1209600&service=cloudconsole&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PavdLijoZE8HgBUBXNoU1YfsOf-olUjJ8JfmhFG_0QoTjdDv1sVmFwi8Eo6EXbpyWStjzuTRaQ)
 - [==googlecloudcheatsheet.withgoogle.com: Google Cloud Developer cheat sheet==](https://cloud.google.com/products)

@@ -1278,8 +1278,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (2 Panoramic Maps Open, 35 Blueprints Folded)"
-    Start from the two open panoramic maps (**DevOps Big Picture** and **AI Engineering Big Picture**), then jump to any domain track and expand individual blueprints on demand:
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 34 Blueprints Folded)"
+    Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
     **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
@@ -2189,6 +2189,55 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 ## Infrastructure as Code, GitOps and Platform Engineering
 
+### Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps
+
+!!! info "Not Just a Jenkins Repo — A Live-Validated GKE Internal Developer Platform Spanning Day 0 to Decommission"
+    Built and battle-tested over a full month of live provisioning and load testing with **Claude Code Opus 4.8** (plus Gemini Google AI Ultra contributions), where **real Google Cloud infrastructure and compute was the primary engineering investment** (backed by **28 technical guides**, **41 infographics**, and **97 live execution screenshots**), **[`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** (+ **[`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)**) is Nubenetes' end-to-end **Google Kubernetes Engine (`GKE`) Reference Platform**. Instead of slideware, **34 keyless GitHub Actions IaC workflows** (**[WIF](https://cloud.google.com/iam/docs/workload-identity-federation)** + **[Terraform](https://developer.hashicorp.com/terraform/language/state/locking)** `Day0 → Day1 → Day2 → Decom`) stand up and tear down a complete IDP featuring **4 interchangeable CI engines** (**[Jenkins `JCasC`](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**), **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** + **[Argo Rollouts](https://argo-rollouts.readthedocs.io/en/stable/)**, **[Backstage v1.52](https://backstage.io/docs/overview/what-is-backstage/)** (engine-aware CI tabs, TechDocs &amp; Scaffolder PRs), **[OpenTelemetry](https://opentelemetry.io/docs/)** across **4 Grafana backends** (OSS, Grafana Cloud, Amazon Managed Grafana, Azure Managed Grafana), **[CloudNativePG](https://cloudnative-pg.io/documentation/current/)**, **[k6](https://grafana.com/docs/k6/latest/)** traffic testing, and **GKE Dataplane V2 / WireGuard / Gateway API + Google IAP** — showcasing why **GKE** leads **EKS** and **AKS** in low-glue, deterministic IaC automation.
+
+<div class="devops-stack-showcase devops-stack-showcase--open" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 &amp; FinOps</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[♻️ Full-Page Lifecycle Diagram ↗](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [☁️ GCP CAF &amp; GKE vs. EKS vs. AKS ↗](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🐙 `nubenetes/jenkins-2026` Repo ↗](https://github.com/nubenetes/jenkins-2026){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Nubenetes Reference Platform (jenkins-2026) — Full-Lifecycle GKE, GitHub Actions IaC, Rebuild-Safety, Extreme FinOps and Multi-Engine GitOps by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Nubenetes GKE Reference Platform Lifecycle (jenkins-2026)" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">☁️ Expand GCP CAF Architecture, 34-Workflow GitHub Actions IaC Lifecycle &amp; Objective GKE vs. EKS vs. AKS Comparison</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS" }
+
+</div>
+
+1. **Battle-Tested Provenance (`Claude Code Opus 4.8` + Real GCP Compute Validation)**
+    - Co-developed through a full month of live provisioning and load runs (**28 guides**, **41 infographics**, **97 live screenshots**, clean 42-resource `terraform destroy`), proving every rebuild-safety guard and FinOps control against real cloud APIs rather than theoretical YAML.
+2. **[Google Cloud Architecture Framework (`CAF`)](https://cloud.google.com/architecture/framework) + 34 Keyless GitHub Actions Workflows (`Day0 → Day1 → Day2 → Decom`)**
+    - Aligns Operational Excellence (one `config.yaml`, Backstage v1.52 Scaffolder PRs), Security ([WIF](https://cloud.google.com/iam/docs/workload-identity-federation), [Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2), [IAP](https://cloud.google.com/iap/docs/concepts-overview), [Binary Authorization](https://cloud.google.com/binary-authorization/docs/overview), ESO), Reliability (CNPG, Rollouts, k6), and FinOps ([NAP `ci-spot`](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning), `Day2.scale` park-at-zero, `pd-standard` static nodes).
+3. **Why GKE Leads End-to-End IaC Automation vs. EKS and AKS (Objective Architect's View)**
+    - **GKE** integrates **[Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2)**, WireGuard, **[Gateway API](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)** + **[IAP](https://cloud.google.com/iap/docs/concepts-overview)**, **[NAP](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)**, and Binary Authorization as declarative cluster flags for clean `Day0 → Decom` automation. Fair nuance: **[EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** / Karpenter excel for AWS-native teams and **[AKS NAP](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** + Entra ID lead for Microsoft estates — which is why `jenkins-2026` streams OTel live to Grafana Cloud, OSS, Amazon Managed Grafana, and Azure Managed Grafana.
+4. **4-Engine Switchboard + Two-Repo OpenGitOps Separation**
+    - Switch `ci.engine` across Jenkins, Tekton, GitHub Actions ARC, and Argo Workflows sharing one pipeline + DevSecOps (**[Semgrep](https://semgrep.dev/docs/)**, **[CodeQL](https://codeql.github.com/docs/)**, **[Trivy](https://trivy.dev/docs/latest/)**) + **k6** contract, backed by GitFlow-protected infra (`develop → main`) and direct image-tag commits in [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config).
+
+👉 [**Explore GKE CAF &amp; GKE vs. EKS vs. AKS in Google Cloud →**](GoogleCloudPlatform.md#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks) · [**Explore Rebuild-Safety &amp; Spot FinOps in CI/CD →**](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops) · [**`nubenetes/jenkins-2026` ↗**](https://github.com/nubenetes/jenkins-2026)
+
+</details>
+
+  </div>
+</div>
+
 ### Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions
 
 !!! info "Standardize, Govern and Automate Azure Infrastructure (Human, AI-Generated &amp; Private Execution)"
@@ -2366,46 +2415,6 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - **[Backstage](https://backstage.io/docs/features/software-templates/)** opens inventory PRs for Day-2 onboarding, production promotes immutable pre-verified digests under strict **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/)** gates, Argo CD reconciles via `ServerSideApply`, and YAML removal triggers automatic Day-3 cleanup.
 
 👉 [**Explore the full Pattern A/B &amp; JSL matrices in Jenkins →**](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [**View the 4-Stage GitOps Lifecycle →**](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · **Reference Repo:** [**`nubenetes/jenkins-backstage-gitops-patterns` ↗**](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
-
-</details>
-
-  </div>
-</div>
-
-### Next-Generation Cloud-Native Platform: Day 0 to Decommission, Extreme FinOps and Multi-Engine GitOps
-
-!!! info "End-to-End Platform Orchestration, Rebuild-Safety Guarantees, NAP Spot FinOps and 4-Engine Pluggable GitOps"
-    Deliver a fully reproducible cloud-native platform spanning **`Day0` Root-of-Trust → `Day1` Throwaway Cluster → `Day2` Operations → Guarded `Decom`** using keyless **[WIF](https://cloud.google.com/iam/docs/workload-identity-federation)**, rebuild-safe **[CNPG](https://cloudnative-pg.io/documentation/current/)** / **[Terraform state locking](https://developer.hashicorp.com/terraform/language/state/locking)**, **[FinOps](https://www.finops.org/framework/)** controls (**[NAP `ci-spot`](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** 60–80% savings, `Day2.scale` park-at-zero, orphan PD sweeps, telemetry volume caps), and a pluggable 4-engine CI switchboard (**[Jenkins](https://www.jenkins.io/projects/jcasc/)**, **[Tekton](https://tekton.dev/docs/)**, **[GitHub Actions ARC](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)**, **[Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**). Expand below or read the full rebuild-safety &amp; Spot placement matrices in **[CI/CD Pipelines](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops)** (**Reference Repos:** [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)).
-
-<div class="devops-stack-showcase" markdown="1">
-  <div class="devops-stack-toolbar" markdown="1">
-
-<span class="devops-stack-badge">Day0 → Decom · Rebuild-Safe · NAP Spot FinOps · 4 CI Engines · Two-Repo GitOps · k6 &amp; Backstage</span>
-
-[🔍 Open Full-Page Diagram ↗](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
-
-  </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">♻️ Expand Next-Gen Cloud-Native Platform Lifecycle, Extreme FinOps &amp; Multi-Engine GitOps Blueprint</summary>
-
-<div class="devops-stack-visual" markdown="1">
-
-[![Next-Generation Cloud-Native Platform Architecture by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page Next-Generation Platform Lifecycle diagram" }
-
-</div>
-
-1. **Self-Documenting Lifecycle Ordering &amp; Rebuild-Safety (`Decom + Day1`)**
-    - Alphabetical `DayN.tier.ZZ` workflows serialize Terraform state via **[Workflow Concurrency](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs)**, isolate cloud-admin OIDC gates in **[GitHub Environments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment)**, clear stale `.tflock` &amp; CNPG WAL archives safely on fresh provisions, and tear down L7 LB/NEG chains before VPC destroy.
-2. **Extreme FinOps &amp; Engine-Aware [Spot VM](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms) Placement**
-    - Runs ephemeral **[ARC runners](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller)** on scale-to-zero `ci-spot` NAP nodes while keeping RWO-pinned **[Tekton](https://tekton.dev/docs/) / [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/)**, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/)**, and **[CNPG HA Postgres](https://cloudnative-pg.io/documentation/current/)** on static `pd-standard` nodes (preserving `SSD_TOTAL_GB` quota), plus `Day2.scale` park-at-zero.
-3. **Pluggable 4-Engine Switchboard + Closed-Loop [k6](https://grafana.com/docs/k6/latest/) &amp; [Backstage](https://backstage.io/docs/overview/what-is-backstage/)**
-    - One `config.yaml` toggles **`ci.engine`** (Jenkins/Tekton/ARC/Argo Workflows), **`observability.mode`** ([Grafana](https://grafana.com/docs/grafana/latest/)/[OTel](https://opentelemetry.io/docs/) across Cloud, OSS, Azure, AWS), and **`secrets.backend`** (**[ESO](https://external-secrets.io/latest/)** vs. imperative) backed by **[Semgrep](https://semgrep.dev/docs/)**, **[CodeQL](https://codeql.github.com/docs/)**, and **[Trivy](https://trivy.dev/docs/latest/)**.
-4. **Deliberately Opposite Two-Repo Branch Protections**
-    - The human-authored **Infra Repo** enforces strict GitFlow (`develop → main`), whereas the machine-managed **GitOps Config Repo** allows direct CI image-tag commits on `main` (blocking only history rewrites) so Argo CD deploys seamlessly.
-
-👉 [**Explore the full Rebuild-Safety &amp; Spot FinOps matrices in CI/CD Pipelines →**](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops) · **Reference Repos:** [**`nubenetes/jenkins-2026` ↗**](https://github.com/nubenetes/jenkins-2026) + [**`jenkins-2026-gitops-config` ↗**](https://github.com/nubenetes/jenkins-2026-gitops-config)
 
 </details>
 

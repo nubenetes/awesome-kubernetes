@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrGKE" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="40%" stop-color="#1D4ED8"/>
+      <stop offset="74%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="banGKE" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F0FDF4"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <marker id="arrGKE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1180" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1148" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Band -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrGKE)"/>
+  <text x="42" y="44" fill="#BFDBFE" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES FLAGSHIP REFERENCE PLATFORM  /  GITHUB.COM/NUBENETES/JENKINS-2026</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="25.5" font-weight="800" letter-spacing="-0.4">Full-Lifecycle GKE Platform: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS</text>
+  <rect x="1080" y="38" width="478" height="44" rx="22" fill="#0F172A" fill-opacity="0.62" stroke="#A7F3D0" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1319" y="65" text-anchor="middle" fill="#ECFDF5" font-size="11" font-weight="800" letter-spacing="0.8">34 GHA WORKFLOWS · 4 CI ENGINES · BACKSTAGE · ARGO CD · 4 GRAFANAS</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="120" width="1528" height="44" rx="10" fill="url(#banGKE)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="136" height="26" rx="6" fill="#0F172A"/>
+  <text x="116" y="146" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">BATTLE-TESTED</text>
+  <text x="200" y="147" fill="#1E293B" font-size="13.2" font-weight="700">Not just a Jenkins repo — a live-validated GKE Internal Developer Platform built with Claude Code Opus 4.8 &amp; real GCP compute.</text>
+  <text x="1548" y="146" text-anchor="end" fill="#0F766E" font-size="11.5" font-weight="800">28 GUIDES · 41 INFOGRAPHICS · 97 SCREENSHOTS</text>
+
+  <!-- ==================== ZONE 1: GCP CAF PILLARS ==================== -->
+  <rect x="36" y="178" width="1528" height="260" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="192" width="38" height="24" rx="6" fill="#1D4ED8"/>
+  <text x="73" y="208" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">01</text>
+  <text x="104" y="209" fill="#0F172A" font-size="15.5" font-weight="800">Google Cloud Architecture Framework (CAF) Mapped to jenkins-2026</text>
+  <text x="1544" y="208" text-anchor="end" fill="#64748B" font-size="12" font-weight="600">Enterprise Blueprint Alignment (Zero Click-Ops)</text>
+
+  <!-- CAF Pillar 1 -->
+  <rect x="56" y="230" width="354" height="190" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.6"/>
+  <rect x="56" y="230" width="354" height="34" rx="10" fill="#DBEAFE"/>
+  <text x="72" y="252" fill="#1E3A8A" font-size="13.5" font-weight="800">1. Operational Excellence</text>
+  <text x="72" y="286" fill="#1E293B" font-size="11.8" font-weight="700">• 34 Idempotent GHA Workflows (Day0–Decom)</text>
+  <text x="72" y="308" fill="#475569" font-size="11.5" font-weight="600">• Single config.yaml + JENKINS2026_* flags</text>
+  <text x="72" y="330" fill="#475569" font-size="11.5" font-weight="600">• 4 CI engines sharing 1 ~11-stage contract</text>
+  <text x="72" y="352" fill="#475569" font-size="11.5" font-weight="600">• Backstage v1.52 engine-aware Scaffolder</text>
+  <text x="72" y="374" fill="#475569" font-size="11.5" font-weight="600">  opens 1 PR/repo (never creates repo sprawl)</text>
+  <text x="72" y="402" fill="#1D4ED8" font-size="11" font-weight="800">Zero manual console clicks end to end</text>
+
+  <!-- CAF Pillar 2 -->
+  <rect x="434" y="230" width="354" height="190" rx="10" fill="#FFFFFF" stroke="#A78BFA" stroke-width="1.6"/>
+  <rect x="434" y="230" width="354" height="34" rx="10" fill="#EDE9FE"/>
+  <text x="450" y="252" fill="#4C1D95" font-size="13.5" font-weight="800">2. Security &amp; Zero-Trust</text>
+  <text x="450" y="286" fill="#1E293B" font-size="11.8" font-weight="700">• Keyless Workload Identity Federation (WIF)</text>
+  <text x="450" y="308" fill="#475569" font-size="11.5" font-weight="600">• GKE Dataplane V2 (Cilium eBPF) + WireGuard</text>
+  <text x="450" y="330" fill="#475569" font-size="11.5" font-weight="600">• Gateway API + Google IAP SSO &amp; JWT verify</text>
+  <text x="450" y="352" fill="#475569" font-size="11.5" font-weight="600">• Binary Authorization + ESO / Secret Mgr</text>
+  <text x="450" y="374" fill="#475569" font-size="11.5" font-weight="600">• Semgrep + CodeQL + Trivy SARIF gating</text>
+  <text x="450" y="402" fill="#6D28D9" font-size="11" font-weight="800">Zero stored JSON SA keys + SHA-pinned GHA</text>
+
+  <!-- CAF Pillar 3 -->
+  <rect x="812" y="230" width="354" height="190" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.6"/>
+  <rect x="812" y="230" width="354" height="34" rx="10" fill="#D1FAE5"/>
+  <text x="828" y="252" fill="#065F46" font-size="13.5" font-weight="800">3. Reliability &amp; Resiliency</text>
+  <text x="828" y="286" fill="#1E293B" font-size="11.8" font-weight="700">• Rebuild-Safe Decom + Day1 (42-res clean)</text>
+  <text x="828" y="308" fill="#475569" font-size="11.5" font-weight="600">• Argo CD Two-Repo GitOps + Argo Rollouts</text>
+  <text x="828" y="330" fill="#475569" font-size="11.5" font-weight="600">• CloudNativePG HA Postgres + WAL cleanup</text>
+  <text x="828" y="352" fill="#475569" font-size="11.5" font-weight="600">• OTel signals across 4 Grafana backends</text>
+  <text x="828" y="374" fill="#475569" font-size="11.5" font-weight="600">• Closed-loop k6 (6 load profiles) + Faro RUM</text>
+  <text x="828" y="402" fill="#047857" font-size="11" font-weight="800">Verified live across repeated build/destroy loops</text>
+
+  <!-- CAF Pillar 4 -->
+  <rect x="1190" y="230" width="354" height="190" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.6"/>
+  <rect x="1190" y="230" width="354" height="34" rx="10" fill="#FEF3C7"/>
+  <text x="1206" y="252" fill="#92400E" font-size="13.5" font-weight="800">4. Cost Optimization (FinOps)</text>
+  <text x="1206" y="286" fill="#1E293B" font-size="11.8" font-weight="700">• GKE NAP ci-spot (60–91% Spot savings)</text>
+  <text x="1206" y="308" fill="#475569" font-size="11.5" font-weight="600">• Day2.scale pause/resume park-at-zero</text>
+  <text x="1206" y="330" fill="#475569" font-size="11.5" font-weight="600">• pd-standard static nodes save SSD_TOTAL_GB</text>
+  <text x="1206" y="352" fill="#475569" font-size="11.5" font-weight="600">• OTel leanMetrics + log_min_severity caps</text>
+  <text x="1206" y="374" fill="#475569" font-size="11.5" font-weight="600">• Orphan Persistent Disk &amp; GHCR digest sweeps</text>
+  <text x="1206" y="402" fill="#B45309" font-size="11" font-weight="800">Engineered explicitly to minimize live GCP spend</text>
+
+  <!-- ==================== ZONE 2: KEYLESS GHA IAC LIFECYCLE ==================== -->
+  <rect x="36" y="452" width="1528" height="200" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="466" width="38" height="24" rx="6" fill="#0F766E"/>
+  <text x="73" y="482" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">02</text>
+  <text x="104" y="483" fill="#0F172A" font-size="15.5" font-weight="800">Keyless Terraform + 34 GitHub Actions IaC Lifecycle (Day0 → Day1 → Day2 → Decom)</text>
+  <text x="1544" y="482" text-anchor="end" fill="#64748B" font-size="12" font-weight="600">WIF OIDC · GitHub Environments · Serialized Concurrency</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="504" width="354" height="130" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.6"/>
+  <rect x="72" y="516" width="136" height="22" rx="11" fill="#D1FAE5"/>
+  <text x="140" y="531" text-anchor="middle" fill="#065F46" font-size="10.2" font-weight="800">DAY0 · PERSISTENT</text>
+  <text x="72" y="560" fill="#0F172A" font-size="14" font-weight="800">Root of Trust &amp; Backends</text>
+  <text x="72" y="582" fill="#475569" font-size="11.5" font-weight="600">Day0.infra.01–04: WIF OIDC, DNS/Gateway,</text>
+  <text x="72" y="600" fill="#475569" font-size="11.5" font-weight="600">Grafana Cloud / Azure / AWS Grafana setup.</text>
+  <text x="72" y="620" fill="#047857" font-size="10.8" font-weight="700">Survives cluster teardown loops</text>
+
+  <line x1="412" y1="569" x2="430" y2="569" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrGKE)"/>
+
+  <!-- Stage 2 -->
+  <rect x="434" y="504" width="354" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  <rect x="450" y="516" width="152" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="526" y="531" text-anchor="middle" fill="#1E40AF" font-size="10.2" font-weight="800">DAY1 · CLUSTER UP</text>
+  <text x="450" y="560" fill="#0F172A" font-size="14" font-weight="800">GKE + GitOps + CI + IDP</text>
+  <text x="450" y="582" fill="#475569" font-size="11.5" font-weight="600">Day1.cluster.00–01: GKE Dataplane V2, NAP,</text>
+  <text x="450" y="600" fill="#475569" font-size="11.5" font-weight="600">Argo CD, CNPG, Backstage &amp; active CI engine.</text>
+  <text x="450" y="620" fill="#1D4ED8" font-size="10.8" font-weight="700">100% declarative Terraform + Helm + JCasC</text>
+
+  <line x1="790" y1="569" x2="808" y2="569" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrGKE)"/>
+
+  <!-- Stage 3 -->
+  <rect x="812" y="504" width="354" height="130" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+  <rect x="828" y="516" width="160" height="22" rx="11" fill="#EDE9FE"/>
+  <text x="908" y="531" text-anchor="middle" fill="#5B21B6" font-size="10.2" font-weight="800">DAY2 · OPERATIONS</text>
+  <text x="828" y="560" fill="#0F172A" font-size="14" font-weight="800">Switch, Scale &amp; Test</text>
+  <text x="828" y="582" fill="#475569" font-size="11.5" font-weight="600">Day2.redeploy.01–08, publish, pause/resume,</text>
+  <text x="828" y="600" fill="#475569" font-size="11.5" font-weight="600">image-retention, k6 load &amp; Faro RUM traffic.</text>
+  <text x="828" y="620" fill="#6D28D9" font-size="10.8" font-weight="700">Live switch between 4 CI &amp; 4 Grafana modes</text>
+
+  <line x1="1168" y1="569" x2="1186" y2="569" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrGKE)"/>
+
+  <!-- Stage 4 -->
+  <rect x="1190" y="504" width="354" height="130" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="1206" y="516" width="164" height="22" rx="11" fill="#FEE2E2"/>
+  <text x="1288" y="531" text-anchor="middle" fill="#991B1B" font-size="10.2" font-weight="800">DECOM · SAFE TEARDOWN</text>
+  <text x="1206" y="560" fill="#0F172A" font-size="14" font-weight="800">Guarded Clean Destroy</text>
+  <text x="1206" y="582" fill="#475569" font-size="11.5" font-weight="600">Decom.cluster / infra: confirm="destroy", zero</text>
+  <text x="1206" y="600" fill="#475569" font-size="11.5" font-weight="600">auto-chain, L7 LB/NEG release before VPC.</text>
+  <text x="1206" y="620" fill="#B91C1C" font-size="10.8" font-weight="700">Clean 42-resource destroy → ready for Day1</text>
+
+  <!-- ==================== ZONE 3: OBJECTIVE GKE vs EKS vs AKS ==================== -->
+  <rect x="36" y="666" width="1528" height="428" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="680" width="38" height="24" rx="6" fill="#6D28D9"/>
+  <text x="73" y="696" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">03</text>
+  <text x="104" y="697" fill="#0F172A" font-size="15.5" font-weight="800">Objective Cloud Comparison: Why GKE Leads End-to-End IaC Automation vs. EKS &amp; AKS</text>
+  <text x="1544" y="696" text-anchor="end" fill="#64748B" font-size="12" font-weight="600">Zero-Glue Managed K8s vs. Ecosystem Strengths</text>
+
+  <!-- Card GKE -->
+  <rect x="56" y="718" width="480" height="360" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <rect x="56" y="718" width="480" height="44" rx="12" fill="#1D4ED8"/>
+  <text x="76" y="746" fill="#FFFFFF" font-size="15.5" font-weight="800">GKE (Google Cloud)</text>
+  <rect x="348" y="728" width="174" height="24" rx="12" fill="#059669"/>
+  <text x="435" y="744" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">LOWEST GLUE-CODE IAC</text>
+
+  <text x="76" y="790" fill="#1E3A8A" font-size="12.5" font-weight="800">1. "Batteries-Included" Terraform Flags</text>
+  <text x="76" y="810" fill="#1E293B" font-size="11.8" font-weight="600">Dataplane V2 (Cilium), WireGuard, Gateway API,</text>
+  <text x="76" y="828" fill="#1E293B" font-size="11.8" font-weight="600">Google IAP SSO, Binary Authz &amp; Workload ID are</text>
+  <text x="76" y="846" fill="#1E293B" font-size="11.8" font-weight="600">first-class GKE APIs — minimal Helm add-on glue.</text>
+
+  <text x="76" y="878" fill="#1E3A8A" font-size="12.5" font-weight="800">2. Ephemeral Day0 → Decom Determinism</text>
+  <text x="76" y="898" fill="#1E293B" font-size="11.8" font-weight="600">Project-level isolation + declarative APIs give the</text>
+  <text x="76" y="916" fill="#1E293B" font-size="11.8" font-weight="600">cleanest full-stack apply/destroy cycles in CI.</text>
+
+  <text x="76" y="948" fill="#1E3A8A" font-size="12.5" font-weight="800">3. Mature Scaling &amp; Lab FinOps</text>
+  <text x="76" y="968" fill="#1E293B" font-size="11.8" font-weight="600">Native Node Auto-Provisioning (NAP), Spot VMs &amp;</text>
+  <text x="76" y="986" fill="#1E293B" font-size="11.8" font-weight="600">free 1st zonal control plane cut idle R&amp;D costs.</text>
+
+  <rect x="74" y="1008" width="444" height="54" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="90" y="1030" fill="#1D4ED8" font-size="11.2" font-weight="800">BEST FOR:</text>
+  <text x="162" y="1030" fill="#0F172A" font-size="11.2" font-weight="700">End-to-end automated IDPs, multi-engine CI/CD</text>
+  <text x="90" y="1048" fill="#475569" font-size="11.2" font-weight="600">platforms, ephemeral clusters &amp; fastest GitHub Actions IaC.</text>
+
+  <!-- Card EKS -->
+  <rect x="560" y="718" width="480" height="360" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="560" y="718" width="480" height="44" rx="12" fill="#B45309"/>
+  <text x="580" y="746" fill="#FFFFFF" font-size="15.5" font-weight="800">Amazon EKS (AWS)</text>
+  <rect x="866" y="728" width="160" height="24" rx="12" fill="#FEF3C7"/>
+  <text x="946" y="744" text-anchor="middle" fill="#92400E" font-size="10" font-weight="800">AWS ECOSYSTEM</text>
+
+  <text x="580" y="790" fill="#92400E" font-size="12.5" font-weight="800">1. Modular Assembly vs. EKS Auto Mode</text>
+  <text x="580" y="810" fill="#334155" font-size="11.8" font-weight="600">Standard EKS requires composing VPC CNI, ALB</text>
+  <text x="580" y="828" fill="#334155" font-size="11.8" font-weight="600">Controller, Karpenter, EBS CSI, Pod ID &amp; Cognito/LB</text>
+  <text x="580" y="846" fill="#334155" font-size="11.8" font-weight="600">separately (EKS Auto Mode narrows this gap now).</text>
+
+  <text x="580" y="878" fill="#92400E" font-size="12.5" font-weight="800">2. IaC Teardown Sequencing Nuances</text>
+  <text x="580" y="898" fill="#334155" font-size="11.8" font-weight="600">Full destroy demands careful cleanup of ENIs,</text>
+  <text x="580" y="916" fill="#334155" font-size="11.8" font-weight="600">Security Groups, IAM OIDC roles &amp; NLBs before VPC.</text>
+
+  <text x="580" y="948" fill="#92400E" font-size="12.5" font-weight="800">3. Control Plane &amp; Karpenter Strength</text>
+  <text x="580" y="968" fill="#334155" font-size="11.8" font-weight="600">$0.10/hr control plane; industry-leading Karpenter</text>
+  <text x="580" y="986" fill="#334155" font-size="11.8" font-weight="600">Spot/On-Demand consolidation at massive EC2 scale.</text>
+
+  <rect x="578" y="1008" width="444" height="54" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="594" y="1030" fill="#B45309" font-size="11.2" font-weight="800">BEST FOR:</text>
+  <text x="666" y="1030" fill="#0F172A" font-size="11.2" font-weight="700">AWS-first enterprises anchored on IAM, VPC,</text>
+  <text x="594" y="1048" fill="#475569" font-size="11.2" font-weight="600">Bedrock/SageMaker, RDS &amp; Amazon Managed Grafana.</text>
+
+  <!-- Card AKS -->
+  <rect x="1064" y="718" width="480" height="360" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6"/>
+  <rect x="1064" y="718" width="480" height="44" rx="12" fill="#0369A1"/>
+  <text x="1084" y="746" fill="#FFFFFF" font-size="15.5" font-weight="800">Azure AKS (Microsoft)</text>
+  <rect x="1364" y="728" width="166" height="24" rx="12" fill="#E0F2FE"/>
+  <text x="1447" y="744" text-anchor="middle" fill="#075985" font-size="10" font-weight="800">ENTRA ID &amp; HYBRID</text>
+
+  <text x="1084" y="790" fill="#075985" font-size="12.5" font-weight="800">1. Managed Add-ons &amp; AKS NAP Evolution</text>
+  <text x="1084" y="810" fill="#334155" font-size="11.8" font-weight="600">Cilium Overlay, Entra Workload ID, Flux GitOps &amp;</text>
+  <text x="1084" y="828" fill="#334155" font-size="11.8" font-weight="600">Karpenter-based AKS NAP simplify modern clusters,</text>
+  <text x="1084" y="846" fill="#334155" font-size="11.8" font-weight="600">while Ingress/WAF splits AppGw for Containers vs. AGIC.</text>
+
+  <text x="1084" y="878" fill="#075985" font-size="12.5" font-weight="800">2. Governance &amp; Teardown Ordering</text>
+  <text x="1084" y="898" fill="#334155" font-size="11.8" font-weight="600">Entra app registrations, Key Vault soft-delete states,</text>
+  <text x="1084" y="916" fill="#334155" font-size="11.8" font-weight="600">and Azure Policy require explicit IaC state ordering.</text>
+
+  <text x="1084" y="948" fill="#075985" font-size="12.5" font-weight="800">3. Control Plane &amp; Enterprise Identity</text>
+  <text x="1084" y="968" fill="#334155" font-size="11.8" font-weight="600">Free standard tier available; unmatched Entra ID,</text>
+  <text x="1084" y="986" fill="#334155" font-size="11.8" font-weight="600">Defender for Containers &amp; Azure Arc hybrid reach.</text>
+
+  <rect x="1082" y="1008" width="444" height="54" rx="8" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.2"/>
+  <text x="1098" y="1030" fill="#0369A1" font-size="11.2" font-weight="800">BEST FOR:</text>
+  <text x="1170" y="1030" fill="#0F172A" font-size="11.2" font-weight="700">Microsoft Entra ID enterprises, Azure EA/M365</text>
+  <text x="1098" y="1048" fill="#475569" font-size="11.2" font-weight="600">estates, Azure Arc hybrid &amp; Azure Managed Grafana.</text>
+
+  <!-- ==================== FOOTER: PROVENANCE & INTEROP ==================== -->
+  <rect x="36" y="1108" width="1528" height="44" rx="10" fill="#0F172A"/>
+  <rect x="48" y="1117" width="168" height="26" rx="6" fill="#1D4ED8"/>
+  <text x="132" y="1134" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">PROVENANCE &amp; INTEROP</text>
+  <text x="232" y="1135" fill="#F8FAFC" font-size="12.2" font-weight="700">Built with Claude Code Opus 4.8 (+ Gemini AI Ultra) on live GCP compute · Multi-Cloud OTel across Grafana Cloud, OSS, AWS &amp; Azure.</text>
+  <text x="1548" y="1135" text-anchor="end" fill="#93C5FD" font-size="11" font-weight="700">nubenetes/jenkins-2026</text>
+</svg>

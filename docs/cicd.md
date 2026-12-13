@@ -27,7 +27,7 @@
 
 </center>
 
-> **Architectural Blueprint ([V2 CI/CD Hub](/cicd/) · [Reference Repos `nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)):** End-to-end **Day 0 to Decommission** platform orchestration (`DayN.tier.ZZ`), **Rebuild-Safety** guarantees across repeated teardown/rebuild loops, **Extreme FinOps** (`ci-spot` NAP autoscaling, `Day2.scale` park-at-zero, orphan PD sweeps, OTel budgets), **4-engine pluggable CI/Observability**, and deliberately opposite **two-repo GitOps** branch protections.
+> **Architectural Blueprint ([V2 CI/CD Hub](/cicd/) · [Reference Repos `nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)):** End-to-end **Day 0 to Decommission** platform orchestration (`DayN.tier.ZZ`), **Rebuild-Safety** guarantees across repeated teardown/rebuild loops, **Extreme FinOps** (`ci-spot` NAP autoscaling, `Day2.scale` park-at-zero, orphan PD sweeps, OTel budgets), **4-engine pluggable CI/Observability**, and deliberately opposite **two-repo GitOps** branch protections. See also the **[GCP CAF, 34-Workflow GitHub Actions IaC Lifecycle &amp; GKE vs. EKS vs. AKS Blueprint](/GoogleCloudPlatform/#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks)** (`images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg`).
 
   - [The 12-Factor App: An Updated Guide](https://newsletter.francofernando.com/p/the-12-factor-app-an-updated-guide) - *(Related to introduction topic)*
 
