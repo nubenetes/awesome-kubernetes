@@ -2570,4 +2570,223 @@ spec:
 
 *Cross-Linked Hubs: [When to Switch From VMs &amp; Docker to Kubernetes](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Production Agentic AI System Design](ai-agents-mcp.md#architectural-blueprint-production-agentic-ai-system-design) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 """,
+    "kubernetes-operators-controllers.md": """## Architectural Blueprint: Cluster API Infrastructure Providers — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes
+
+!!! info "Official SIG Cluster Lifecycle Multi-Cluster Automation Across Public Cloud, Metal3 Bare Metal and Hosted KaaS"
+    **[Kubernetes Cluster API (`CAPI`)](https://cluster-api.sigs.k8s.io/)** turns cluster provisioning, Kubernetes upgrades, and node self-healing into declarative YAML reconciled by a management cluster (`Cluster`, `ClusterClass`, `MachineDeployment`, `MachineHealthCheck` across the `v1beta2` contract). Teams choose between **Dedicated Cloud and Bare-Metal Infrastructure Providers** (**preferred production default** for strict fault-domain isolation) and **Hosted Control Planes paired with Virtualized KaaS Providers** (`Kamaji` + `CAPK` or `KubeSwift CAPI`) for high-density internal Kubernetes-as-a-Service (`KaaS`).
+
+### Dedicated Cloud and Bare-Metal CAPI Providers (`CAPA`, `CAPZ`, `CAPG`, `Metal3`, `CAPV`)
+
+> **Status: Official Kubernetes SIG Cluster Lifecycle &amp; [Metal3 (CNCF Incubating)](https://www.cncf.io/projects/metal3-io/) · Preferred Enterprise Standard.** Provisions dedicated HA control-plane machines and worker pools per workload cluster with zero shared control-plane blast radius.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">CAPI v1beta2 · CAPA (AWS) · CAPZ (Azure) · CAPG (GCP) · Metal3 Bare Metal · CAPV / CAPO / CAPH</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Dedicated Cloud and Bare-Metal Providers Architecture by Nubenetes](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-image }](images/nubenetes_capi_dedicated_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cluster API Dedicated Providers" }
+
+  </div>
+</div>
+
+- **Hyperscaler Native Infrastructure &amp; Managed Control Planes**: **[`CAPA`](https://cluster-api-aws.sigs.k8s.io/)** (AWS EC2 / EKS), **[`CAPZ`](https://capz.sigs.k8s.io/)** (Azure VMs / AKS), and **[`CAPG`](https://github.com/kubernetes-sigs/cluster-api-provider-gcp)** (GCP GCE / GKE) automate VPCs, load balancers, IAM, and immutable node rollouts from one unified API.
+- **Physical Bare Metal (`Metal3` / `CAPM3`)**: **[Metal3](https://metal3.io/)** (CNCF Incubating) represents physical servers as `BareMetalHost` CRDs driven by Ironic IPMI/Redfish power control, BIOS/RAID configuration, and PXE/image provisioning with zero hypervisor overhead.
+- **Private &amp; Sovereign Clouds**: **[`CAPV`](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** (VMware vSphere), OpenStack (`CAPO`), Hetzner (`CAPH`), and Proxmox (`CAPMOX`) power EU sovereign data centers and cloud-exit portability.
+
+### Hosted Control Planes and Virtualized KaaS (`Kamaji`, `CAPK`, `KubeSwift CAPI`)
+
+> **Status: Control-Plane-as-Pods FinOps Architecture.** Combines **[Kamaji](https://kamaji.clastix.io/)** (`KamajiControlPlane`) with virtualized worker infrastructure drivers (**[`CAPK`](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** on CNCF Graduated KubeVirt or **[`cluster-api-provider-kubeswift`](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)**) to eliminate 3 control-plane VMs per tenant cluster.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Hosted KaaS · Kamaji Control-Plane-as-Pods · CAPK (KubeVirt VMs) · KubeSwift CAPI + Tenant CSI</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Hosted Control Planes and Virtualized KaaS Architecture (Kamaji, CAPK and KubeSwift) by Nubenetes](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-image }](images/nubenetes_capi_hosted_virtual_providers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Hosted Control Planes and Virtualized KaaS" }
+
+  </div>
+</div>
+
+- **`Kamaji` Control-Plane-as-Pods**: Runs each tenant `kube-apiserver`, `kube-controller-manager`, and `kube-scheduler` as lightweight Pods inside the management cluster backed by a shared HA datastore (`etcd`, PostgreSQL, or MySQL), cutting `60–75%` of control-plane compute overhead.
+- **VM-Isolated Tenant Workers (`CAPK` &amp; `KubeSwift CAPI`)**: Pair hosted control planes with **[`CAPK`](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** (preferred CNCF Graduated QEMU/KVM boundaries) or **[KubeSwift CAPI](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** + its **Tenant CSI Driver** so inner tenant clusters provision dynamic host volumes safely.
+
+```yaml
+apiVersion: cluster.x-k8s.io/v1beta2
+kind: Cluster
+metadata:
+  name: prod-eu-west-01
+spec:
+  topology:
+    class: enterprise-k8s-v138
+    version: v1.38.0
+    controlPlane:
+      replicas: 3 # Dedicated HA control plane (or swap to KamajiControlPlane for KaaS density)
+    workers:
+      machineDeployments:
+        - class: default-worker
+          name: md-0
+          replicas: 6
+```
+
+## Architectural Blueprint: Cluster API Provider Comparison — Dedicated Multi-Cloud and Bare-Metal vs. Hosted KaaS
+
+!!! info "Selection Rule: Dedicated SIG CAPI for Isolated Enterprise Production; Hosted CPs (Kamaji + CAPK/KubeSwift) for Dense Multi-Tenant KaaS"
+    Default to **Dedicated SIG Cluster API providers** (`CAPA`, `CAPZ`, `CAPG`, `Metal3`, `CAPV`) for Tier-1 production workloads needing strict shared-nothing etcd isolation, direct hardware NICs/NVMe, or cloud managed control planes. Adopt **Kamaji + Virtualized Workers** (`CAPK` / `KubeSwift CAPI`) when platform teams operate dozens or hundreds of conformant tenant Kubernetes clusters and must eliminate 3 dedicated control-plane VMs per cluster.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">CAPI Comparison · Dedicated Cloud / Bare-Metal vs. Hosted Control Planes (Kamaji + CAPK / KubeSwift)</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Cluster API Providers Comparison — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes by Nubenetes](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-image }](images/nubenetes_capi_providers_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Cluster API Providers" }
+
+  </div>
+</div>
+
+### Head-to-Head Cluster API Provider Comparison Matrix
+
+| Dimension | Dedicated SIG CAPI (`CAPA` / `CAPZ` / `CAPG` / `Metal3`) | Hosted CPs and Virtual KaaS (`Kamaji` + `CAPK` / `KubeSwift`) |
+| :--- | :--- | :--- |
+| **Governance and Maturity** | **Kubernetes SIG Cluster Lifecycle** (`v1beta2`) + **[Metal3 (CNCF Incubating)](https://www.cncf.io/projects/metal3-io/)**. | `Kamaji` OSS + **[CAPK (CNCF Graduated KubeVirt)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** or pre-1.0 KubeSwift CAPI. |
+| **Control-Plane Footprint** | `3x` dedicated control-plane VMs or bare-metal servers (or EKS/AKS/GKE control plane). | **Control-Plane-as-Pods** on shared HA datastore (`60–75%` lower CP compute cost). |
+| **Fault-Domain Blast Radius** | **Shared nothing** — each cluster keeps an independent etcd quorum and control plane. | **Shared management cluster** — requires multi-AZ Tier-0 management HA &amp; backups. |
+| **Provisioning Speed** | `4–15` minutes (cloud VPC/LB/VM or bare-metal PXE imaging + etcd init). | **Sub-minute control-plane API readiness** plus fast VM worker attachment. |
+| **Bare-Metal and Sovereign Fit** | Direct IPMI/Redfish bare metal via **`Metal3`**, OpenStack, vSphere &amp; Hetzner. | Slices bare-metal hosts into isolated multi-tenant Kubernetes clusters safely. |
+| **Multi-Tenant KaaS Density** | Low-to-medium (`5–50` core enterprise clusters). | **Very high** (hundreds of tenant clusters, ephemeral CI clusters, IDP portals). |
+| **Upgrades and Remediation** | Rolling `KubeadmControlPlane` VM replacement + `MachineHealthCheck`. | Fast Pod Deployment control-plane rollouts + VM worker replacement. |
+| **Storage and CNI Integration** | Direct cloud EBS/Disk CSI, Ceph bare-metal NVMe, and native SR-IOV/CNI. | KubeVirt CSI passthrough or KubeSwift **Tenant CSI Driver** isolating host credentials. |
+| **Recommended Production Role** | **Preferred Default** for production enterprise fleets, telco, and bare metal. | **Best for Dense KaaS** internal developer platforms and cost-optimized control planes. |
+
+### Official Documentation and References
+
+- **[Kubernetes Cluster API Book](https://cluster-api.sigs.k8s.io/)** &amp; **[`kubernetes-sigs/cluster-api`](https://github.com/kubernetes-sigs/cluster-api)** — Official Cluster API architecture, `ClusterClass`, and `v1beta2` contract documentation.
+- **[CAPA (AWS)](https://cluster-api-aws.sigs.k8s.io/)** · **[`CAPA` Repo](https://github.com/kubernetes-sigs/cluster-api-provider-aws)** · **[CAPZ (Azure)](https://capz.sigs.k8s.io/)** · **[`CAPZ` Repo](https://github.com/kubernetes-sigs/cluster-api-provider-azure)** · **[`CAPG` (GCP) Repo](https://github.com/kubernetes-sigs/cluster-api-provider-gcp)** · **[`CAPV` (vSphere) Repo](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** — Official hyperscaler and vSphere CAPI providers.
+- **[Metal³ Documentation](https://metal3.io/)** · **[CNCF Metal³ Project](https://www.cncf.io/projects/metal3-io/)** · **[`cluster-api-provider-metal3`](https://github.com/metal3-io/cluster-api-provider-metal3)** — CNCF Incubating bare-metal CAPI provisioning via Ironic.
+- **[Kamaji Documentation](https://kamaji.clastix.io/)** &amp; **[`cluster-api-control-plane-provider-kamaji`](https://github.com/clastix/cluster-api-control-plane-provider-kamaji)** — Control-Plane-as-Pods provider for high-density Kubernetes-as-a-Service.
+- **[Cluster API Provider KubeVirt (`CAPK`)](https://github.com/kubernetes-sigs/cluster-api-provider-kubevirt)** &amp; **[Cluster API Provider KubeSwift](https://github.com/kubeswift-io/cluster-api-provider-kubeswift)** — Virtualized VM worker infrastructure providers for K8s-on-K8s.
+
+*Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Container Storage on Kubernetes (Rook-Ceph vs. Longhorn)](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [European Sovereign Cloud IaC Maturity](eu-cloud-iac-maturity.md).*
+""",
+    "kubernetes-storage.md": """## Architectural Blueprint: Container Storage on Kubernetes — Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)
+
+!!! info "Choosing Your Kubernetes CSI Backbone: Unified Enterprise Rook-Ceph vs. Lightweight Longhorn and OpenEBS Local/NVMe"
+    Stateful workloads, databases, AI datasets, and KubeVirt virtual machines depend on **[Kubernetes CSI (`Container Storage Interface`)](https://kubernetes-csi.github.io/docs/)** drivers to decouple pod scheduling from storage lifecycles via **[`PersistentVolumes` and `StorageClasses`](https://kubernetes.io/docs/concepts/storage/volumes/)**. **[Rook-Ceph](https://rook.io/)** (**[CNCF Graduated](https://www.cncf.io/projects/rook/)**) is the **preferred enterprise unified standard** when clusters need distributed block (`RBD`), shared POSIX file (`CephFS`), and S3 object storage (`RGW`) at scale, while **[Longhorn](https://longhorn.io/)** (**[CNCF Incubating](https://www.cncf.io/projects/longhorn/)**) delivers turnkey, lightweight distributed block storage for edge, SMB, and SUSE Harvester HCI fleets alongside **[OpenEBS](https://openebs.io/)** (`LocalPV` and `Mayastor` NVMe-oF) for specialized database workloads.
+
+### Rook-Ceph Architecture: CNCF Graduated Enterprise Unified Storage Standard
+
+> **Status: [CNCF Graduated (Oct 2020)](https://www.cncf.io/projects/rook/) · Preferred Enterprise Standard.** Automated Kubernetes operator (`Rook v1.21+`) managing Ceph `MON`, `MGR`, raw NVMe/SSD `OSD` daemons, `MDS`, and `RGW` gateways across one unified data platform—also serving as the upstream core of Red Hat OpenShift Data Foundation.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Rook-Ceph · CNCF Graduated · Preferred Enterprise Standard · RBD Block + CephFS RWX + S3 RGW + COSI</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
+
+  </div>
+</div>
+
+- **Three Storage Modalities in One Cluster**: Provisions `RBD` block (`RWO` for databases and `RWX` raw block for **KubeVirt VM live migration**), native POSIX `CephFS` (`RWX` for AI checkpoints, model caches, and CI artifacts), and erasure-coded **`RGW` S3 Object Storage** (`ObjectBucketClaim` / `COSI`) with `1.33x–1.5x` raw storage efficiency.
+- **Enterprise Resilience**: Uses raw unformatted NVMe/SSD drives (`BlueStore`) without host filesystem overhead, enforcing CRUSH failure-domain placement across racks/AZs alongside KMS encryption and multi-site mirroring.
+
+### Longhorn Architecture: CNCF Incubating Distributed Block Storage and OpenEBS Context
+
+> **Status: [Longhorn CNCF Incubating](https://www.cncf.io/projects/longhorn/) · [OpenEBS CNCF Sandbox](https://openebs.io/).** Microservice-per-volume block architecture designed for rapid deployment on existing `ext4`/`xfs` host filesystems with minimal RAM/CPU overhead and built-in cross-cluster S3 Disaster Recovery.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Longhorn (CNCF Incubating) · V1/V2 SPDK Engine · Host ext4/xfs · Built-In S3 DR · OpenEBS LocalPV / Mayastor</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
+
+  </div>
+</div>
+
+- **Isolated Microservice-Per-Volume Engines**: Each Longhorn PVC gets its own lightweight Engine controller Pod replicating synchronously across 2–3 node Replicas (`V1` Linux engine or `V2` SPDK user-space NVMe-oF engine), limiting failure blast radius and enabling non-disruptive live engine upgrades.
+- **Turnkey DR and Edge Simplicity**: Ships a Web dashboard, recurring CoW snapshots, incremental off-cluster S3/NFS backups, standby DR volumes, and NFSv4 `RWX` share-managers in one Helm chart—powering **SUSE Harvester HCI** and edge clusters without needing unformatted raw disks.
+- **When to Pair With [OpenEBS](https://github.com/openebs/openebs) (CNCF Sandbox)**: Choose `OpenEBS LocalPV` (`Hostpath`/`ZFS`/`LVM`) when database engines like **CloudNativePG** or **Apache Kafka** already perform application-level replication and should pay zero distributed-storage network tax, or `OpenEBS Mayastor` for high-IOPS NVMe-oF block pools.
+
+```yaml
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: enterprise-nvme-block
+provisioner: rook-ceph.rbd.csi.ceph.com # Swap to driver.longhorn.io for lean edge/SMB fleets
+parameters:
+  clusterID: rook-ceph
+  pool: replicapool
+reclaimPolicy: Delete
+allowVolumeExpansion: true
+volumeBindingMode: WaitForFirstConsumer
+```
+
+## Architectural Blueprint: Kubernetes Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers
+
+!!! info "Selection Rule: Rook-Ceph (CNCF Graduated) for Unified Petabyte/VM Enterprise Storage; Longhorn for Edge/SMB/Harvester; Cloud CSI on Managed Cloud"
+    Do not run heavy Ceph clusters on 3-node edge labs, and do not push multi-hundred-terabyte unified file/object/VM fleets onto single-purpose block tools. Match storage architecture to cluster hardware, team expertise, and required modalities (`RWO`, native `RWX`, S3).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Storage Comparison · Rook-Ceph (Graduated) vs. Longhorn (Incubating) · OpenEBS LocalPV &amp; Cloud CSI</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
+
+  </div>
+</div>
+
+### Head-to-Head Kubernetes Storage Comparison Matrix
+
+| Dimension | Rook-Ceph (`CNCF Graduated · Preferred Enterprise Standard`) | Longhorn (`CNCF Incubating`) and OpenEBS (`CNCF Sandbox`) |
+| :--- | :--- | :--- |
+| **CNCF Maturity Status** | **CNCF Graduated (Oct 2020)** (`v1.21+`), commercial backing via OpenShift Data Foundation. | **Longhorn: CNCF Incubating (Nov 2021)** (Harvester default); **OpenEBS: CNCF Sandbox**. |
+| **Supported Modalities** | **Block (`RBD`), Native POSIX File (`CephFS` `RWX`), and S3 Object (`RGW`/`COSI`)**. | **Block (`RWO`)** + NFSv4-backed `RWX` (`share-manager`); no built-in S3 Object store. |
+| **Hardware and Disk Reqs** | Dedicated unformatted raw NVMe/SSD drives (`BlueStore`) + `10GbE/25GbE+` network. | Runs directly on existing host **`ext4`/`xfs` filesystems** (no raw disk partitioning required). |
+| **Footprint and Ops Load** | Higher RAM/CPU overhead (`MON`, `MGR`, `OSD`, `MDS`, `RGW`) &amp; Ceph CRUSH expertise. | **Low footprint**, `10-minute` install, built-in Web UI, per-volume blast-radius isolation. |
+| **Snapshots and DR Backups** | `CSI` snapshots/clones, erasure coding (`1.33x–1.5x`), RBD/RGW multi-site mirroring. | Built-in recurring **deduplicated S3/NFS backups** and standby DR disaster-recovery volumes. |
+| **Performance Profile** | Linear aggregate throughput at multi-PB scale via multi-OSD BlueStore striping. | Longhorn `V2` (`SPDK` NVMe-oF) &amp; `OpenEBS LocalPV`/`Mayastor` for ultra-low DB latency. |
+| **KubeVirt and Stateful DBs** | First-class **KubeVirt `RWX` raw block live migration**, `CNPG`, and RAG data lakes. | Powers **Harvester HCI** VMs; pair with `OpenEBS LocalPV` for Raft/Paxos DBs (Kafka/PG). |
+| **Managed Cloud CSI Role** | On EKS/AKS/GKE, prefer native EBS/Azure Disk/GCP PD CSI unless avoiding single-AZ lock-in. | Bridges single-AZ cloud disks when workloads require synchronous multi-AZ PVC replication. |
+| **Recommended Role** | **Preferred Enterprise Standard** for on-prem, OpenShift, KubeVirt, and unified S3/RWX. | **Best for Edge / SMB / Harvester** (Longhorn) and local NVMe databases (`OpenEBS LocalPV`). |
+
+### Official Documentation and References
+
+- **[Kubernetes CSI Documentation](https://kubernetes-csi.github.io/docs/)** &amp; **[Kubernetes Volumes Concepts](https://kubernetes.io/docs/concepts/storage/volumes/)** — Upstream CSI specification, `StorageClass`, `PVC`, and `VolumeSnapshot` standards.
+- **[Rook Official Website](https://rook.io/)** · **[Rook Documentation](https://rook.io/docs/rook/latest-release/)** · **[CNCF Rook Project](https://www.cncf.io/projects/rook/)** · **[`rook/rook` Repository](https://github.com/rook/rook)** — CNCF Graduated Ceph storage operator for Kubernetes.
+- **[Longhorn Official Website](https://longhorn.io/)** · **[Longhorn Documentation](https://longhorn.io/docs/)** · **[CNCF Longhorn Project](https://www.cncf.io/projects/longhorn/)** · **[`longhorn/longhorn` Repository](https://github.com/longhorn/longhorn)** — CNCF Incubating distributed block storage engine.
+- **[OpenEBS Website](https://openebs.io/)** &amp; **[`openebs/openebs` Repository](https://github.com/openebs/openebs)** — CNCF Sandbox Container Attached Storage (`LocalPV`, `ZFS`, `Mayastor`).
+
+*Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh).*
+""",
 }

@@ -273,6 +273,15 @@
   - **(2026)** [Kuadrant/kuadrant-operator v1.6.1-rc3](https://github.com/Kuadrant/kuadrant-operator/releases/tag/v1.6.1-rc3) 🌟 - Release candidate rc3 for Kuadrant Operator v1.6.1, automating lifecycle management of Authorino, Limitador, and Gateway policy CRDs.
 
 ## Cluster API Providers
+
+> **2026+ Nubenetes Architectural Blueprints — Cluster API (`CAPI`) Infrastructure Providers &amp; Hosted Control Planes:** **[Dedicated Cloud &amp; Metal3 Bare-Metal Providers](/kubernetes-operators-controllers/#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes)** (`CAPA`, `CAPZ`, `CAPG`, `Metal3`, `CAPV`) remain the **preferred production default** for shared-nothing isolation, while **[Kamaji + CAPK / KubeSwift CAPI](/kubernetes-operators-controllers/#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas)** unlocks dense `Control-Plane-as-Pods` Kubernetes-as-a-Service (`KaaS`) — explore all 3 diagrams below and in the V2 hub.
+
+<center markdown="1">
+
+[![Cluster API Providers Comparison — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes by Nubenetes](/images/nubenetes_capi_providers_comparison.svg)](/images/nubenetes_capi_providers_comparison.svg)
+
+</center>
+
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.14](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14) 🌟 - Declarative Kubernetes Cluster API infrastructure provider for Hetzner Cloud and bare-metal Robot servers, featuring v1.1.14 remediation and cloud-init stability fixes.
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.12](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.12) 🌟 - Patch release for Cluster API Provider Hetzner (v1.1.12) supporting CAPI v1beta2 contract upgrades.
   - **(2026)** [Cluster API Provider Hetzner (CAPH) v1.1.11](https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.11) 🌟 - Maintenance patch release for CAPH improving bare-metal Robot server power cycling and hardware reset handling.

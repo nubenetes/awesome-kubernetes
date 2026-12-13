@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="capi-ded-title capi-ded-desc">
+  <title id="capi-ded-title">Cluster API (CAPI) — Dedicated Cloud and Bare-Metal Infrastructure Providers</title>
+  <desc id="capi-ded-desc">Vendor-neutral Nubenetes architectural diagram illustrating Kubernetes SIG Cluster Lifecycle Cluster API management cluster control plane, dedicated infrastructure providers (CAPA, CAPZ, CAPG, Metal3 CAPM3, CAPV/CAPO/CAPH), and self-healing workload clusters.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="cd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="cd-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <marker id="cd-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <marker id="cd-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <filter id="cd-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#cd-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#cd-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="27" font-weight="800" fill="#F8FAFC">Cluster API (CAPI) — Dedicated Cloud &amp; Bare-Metal Providers</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Kubernetes SIG Cluster Lifecycle · Declarative Clusters-as-YAML · Multi-Cloud &amp; Metal3 Bare Metal</text>
+
+  <rect x="1280" y="38" width="280" height="36" rx="18" fill="#065F46" stroke="#10B981" stroke-width="1.5" />
+  <text x="1420" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#ECFDF5">OFFICIAL K8S SIG · PREFERRED DEFAULT</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="106" width="206" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="143" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">CAPI v1beta2 Contract</text>
+
+  <rect x="258" y="106" width="218" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="367" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">CAPA · CAPZ · CAPG</text>
+
+  <rect x="488" y="106" width="248" height="28" rx="14" fill="#312E81" stroke="#6366F1" stroke-width="1.2" />
+  <text x="612" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#C7D2FE">Metal3 (CAPM3 · CNCF Incubating)</text>
+
+  <rect x="748" y="106" width="218" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="857" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">CAPV · CAPO · CAPH</text>
+
+  <rect x="978" y="106" width="232" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1094" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">ClusterClass + MachineHealthCheck</text>
+
+  <!-- ZONE 1: MANAGEMENT CLUSTER CONTROL PLANE -->
+  <rect x="36" y="150" width="1528" height="214" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#cd-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">1. CAPI MANAGEMENT CLUSTER — DECLARATIVE API CONTRACT &amp; RECONCILIATION LOOP</text>
+
+  <rect x="56" y="194" width="356" height="150" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="76" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">GitOps &amp; ClusterClass Templates</text>
+  <text x="76" y="246" dominant-baseline="central" class="font-mono" font-size="12" fill="#E2E8F0">Cluster · ClusterClass</text>
+  <text x="76" y="268" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Standardizes cluster topology as</text>
+  <text x="88" y="288" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">reusable YAML blueprints reconciled</text>
+  <text x="88" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">via Argo CD or Flux across fleets.</text>
+
+  <line x1="418" y1="269" x2="452" y2="269" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#cd-arrow-cyan)" />
+
+  <rect x="460" y="194" width="356" height="150" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.3" />
+  <text x="480" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#C7D2FE">Core CAPI + Bootstrap Controllers</text>
+  <text x="480" y="246" dominant-baseline="central" class="font-mono" font-size="12" fill="#E2E8F0">KubeadmControlPlane · MachineDeployment</text>
+  <text x="480" y="268" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Orchestrates control-plane init/join,</text>
+  <text x="492" y="288" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">immutable Machine rollouts, and</text>
+  <text x="492" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">rolling Kubernetes version upgrades.</text>
+
+  <line x1="822" y1="269" x2="856" y2="269" stroke="#10B981" stroke-width="2.5" marker-end="url(#cd-arrow-emerald)" />
+
+  <rect x="864" y="194" width="336" height="150" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="884" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FDE68A">Self-Healing &amp; Remediation</text>
+  <text x="884" y="246" dominant-baseline="central" class="font-mono" font-size="12" fill="#E2E8F0">MachineHealthCheck (MHC)</text>
+  <text x="884" y="268" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Detects unhealthy/NotReady nodes</text>
+  <text x="896" y="288" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">and triggers automated machine</text>
+  <text x="896" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">replacement or external remediation.</text>
+
+  <line x1="1206" y1="269" x2="1240" y2="269" stroke="#10B981" stroke-width="2.5" marker-end="url(#cd-arrow-emerald)" />
+
+  <rect x="1248" y="194" width="296" height="150" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.5" />
+  <text x="1268" y="218" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#ECFDF5">Pluggable Infra Contract</text>
+  <text x="1268" y="246" dominant-baseline="central" class="font-mono" font-size="12" fill="#A7F3D0">AWSCluster · AzureCluster · Metal3</text>
+  <text x="1268" y="268" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Same lifecycle API across AWS,</text>
+  <text x="1280" y="288" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">Azure, GCP, bare metal, vSphere,</text>
+  <text x="1280" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">and European sovereign clouds.</text>
+
+  <line x1="800" y1="364" x2="800" y2="394" stroke="#10B981" stroke-width="2.5" marker-end="url(#cd-arrow-emerald)" />
+
+  <!-- ZONE 2: DEDICATED INFRASTRUCTURE PROVIDERS (5 CARDS) -->
+  <rect x="36" y="398" width="1528" height="330" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#cd-shadow)" />
+  <text x="56" y="422" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">2. DEDICATED CAPI INFRASTRUCTURE PROVIDERS (PUBLIC HYPERSCALERS, BARE METAL &amp; SOVEREIGN PRIVATE CLOUDS)</text>
+
+  <!-- Provider 1: CAPA -->
+  <rect x="56" y="442" width="286" height="266" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="74" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FDE68A">CAPA (AWS Provider)</text>
+  <text x="74" y="492" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#FCD34D">cluster-api-provider-aws</text>
+  <text x="74" y="524" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Provisions VPC, Subnets, NAT,</text>
+  <text x="84" y="544" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">NLB, IAM &amp; EC2 instances.</text>
+  <text x="74" y="572" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Supports both self-managed</text>
+  <text x="84" y="592" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">K8s and AWSManagedControlPlane</text>
+  <text x="84" y="612" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">(EKS) + Karpenter / Spot nodes.</text>
+  <rect x="74" y="652" width="250" height="36" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="0.8" />
+  <text x="199" y="670" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#FDE68A">AWS EC2 &amp; Managed EKS</text>
+
+  <!-- Provider 2: CAPZ -->
+  <rect x="356" y="442" width="286" height="266" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="374" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">CAPZ (Azure Provider)</text>
+  <text x="374" y="492" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#BAE6FD">cluster-api-provider-azure</text>
+  <text x="374" y="524" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Manages Resource Groups, VNet,</text>
+  <text x="384" y="544" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">Standard LB, VMSS &amp; Entra ID.</text>
+  <text x="374" y="572" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Supports self-managed VMs and</text>
+  <text x="384" y="592" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">AzureManagedControlPlane (AKS)</text>
+  <text x="384" y="612" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">with ASO v2 resource sync.</text>
+  <rect x="374" y="652" width="250" height="36" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="0.8" />
+  <text x="499" y="670" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#7DD3FC">Azure VMs &amp; Managed AKS</text>
+
+  <!-- Provider 3: CAPG -->
+  <rect x="656" y="442" width="286" height="266" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="674" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">CAPG (GCP Provider)</text>
+  <text x="674" y="492" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">cluster-api-provider-gcp</text>
+  <text x="674" y="524" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Automates Cloud VPC, Firewall,</text>
+  <text x="684" y="544" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">Cloud Load Balancing &amp; GCE VMs.</text>
+  <text x="674" y="572" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Supports custom GCE fleets and</text>
+  <text x="684" y="592" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">GCPManagedControlPlane (GKE)</text>
+  <text x="684" y="612" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">across multi-zone AI regions.</text>
+  <rect x="674" y="652" width="250" height="36" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="0.8" />
+  <text x="799" y="670" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#6EE7B7">GCP GCE &amp; Managed GKE</text>
+
+  <!-- Provider 4: Metal3 CAPM3 -->
+  <rect x="956" y="442" width="294" height="266" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.8" />
+  <text x="974" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#ECFDF5">Metal3 (CAPM3 Bare Metal)</text>
+  <text x="974" y="492" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">CNCF Incubating · v1beta2</text>
+  <text x="974" y="524" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Treats physical servers as CRDs</text>
+  <text x="984" y="544" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">(BareMetalHost) via Ironic.</text>
+  <text x="974" y="572" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Drives IPMI / Redfish power,</text>
+  <text x="984" y="592" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">BIOS/RAID &amp; PXE OS imaging</text>
+  <text x="984" y="612" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">with zero virtualization overhead.</text>
+  <rect x="974" y="652" width="258" height="36" rx="6" fill="#022C22" stroke="#10B981" stroke-width="0.8" />
+  <text x="1103" y="670" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#A7F3D0">Physical Servers · Edge &amp; DC</text>
+
+  <!-- Provider 5: Private & Sovereign -->
+  <rect x="1264" y="442" width="280" height="266" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.4" />
+  <text x="1282" y="468" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#C7D2FE">Private &amp; Sovereign Cloud</text>
+  <text x="1282" y="492" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A5B4FC">CAPV · CAPO · CAPH · CAPMOX</text>
+  <text x="1282" y="524" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• CAPV: VMware vSphere datacenters.</text>
+  <text x="1282" y="550" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• CAPO: OpenStack private clouds.</text>
+  <text x="1282" y="576" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• CAPH (Hetzner) &amp; CAPMOX</text>
+  <text x="1292" y="596" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">(Proxmox VE) for EU sovereign</text>
+  <text x="1292" y="616" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">and bare-metal Robot fleets.</text>
+  <rect x="1282" y="652" width="244" height="36" rx="6" fill="#0F172A" stroke="#6366F1" stroke-width="0.8" />
+  <text x="1404" y="670" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#C7D2FE">vSphere · OpenStack · EU Cloud</text>
+
+  <line x1="800" y1="728" x2="800" y2="758" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#cd-arrow-cyan)" />
+
+  <!-- ZONE 3: PROVISIONED WORKLOAD CLUSTERS -->
+  <rect x="36" y="762" width="1528" height="288" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#cd-shadow)" />
+  <text x="56" y="786" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">3. RESULTING WORKLOAD CLUSTERS — DEDICATED ISOLATION &amp; AUTOMATED DAY-2 LIFECYCLE</text>
+
+  <rect x="56" y="808" width="472" height="220" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.3" />
+  <text x="76" y="834" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">Dedicated HA Control Plane (Per Cluster)</text>
+  <text x="76" y="866" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• 3x dedicated control-plane VMs or physical</text>
+  <text x="88" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">hosts running stacked or external etcd + API Server.</text>
+  <text x="76" y="916" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Strict fault-domain isolation: one workload cluster's</text>
+  <text x="88" y="936" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">control-plane issue never impacts sibling clusters.</text>
+  <text x="76" y="968" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">• Trade-off: baseline 3 control-plane node footprint</text>
+  <text x="88" y="988" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">per cluster (unless using managed/hosted CPs).</text>
+
+  <rect x="552" y="808" width="496" height="220" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="572" y="834" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">Worker MachineDeployments &amp; Auto-Scaling</text>
+  <text x="572" y="866" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Immutable OS upgrades: surge new VMs/servers</text>
+  <text x="584" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">with new K8s versions, cordon/drain, and delete old.</text>
+  <text x="572" y="916" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Native Cluster Autoscaler &amp; Karpenter-CAPI</text>
+  <text x="584" y="936" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">integration across heterogeneous CPU &amp; GPU pools.</text>
+  <text x="572" y="968" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">• ClusterResourceSet &amp; Helm/Argo add-ons install</text>
+  <text x="584" y="988" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">CNI (Cilium/Calico) &amp; CSI drivers automatically.</text>
+
+  <rect x="1072" y="808" width="472" height="220" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="1092" y="834" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FDE68A">Multi-Cloud Governance &amp; Portability</text>
+  <text x="1092" y="866" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Single Kubernetes API surface replaces bespoke</text>
+  <text x="1104" y="886" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Terraform + Ansible + bash cluster bootstrap glue.</text>
+  <text x="1092" y="916" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Enables EU DORA / Cloud-Exit portability between</text>
+  <text x="1104" y="936" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">hyperscalers, Metal3 bare metal &amp; sovereign clouds.</text>
+  <text x="1092" y="968" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FCD34D">• Official SIG Cluster Lifecycle standard for</text>
+  <text x="1104" y="988" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FCD34D">enterprise production Kubernetes fleet operations.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1080" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Official SIG Cluster Lifecycle Reference · Cluster API Dedicated Cloud &amp; Metal3 Providers</text>
+</svg>

@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="capi-host-title capi-host-desc">
+  <title id="capi-host-title">Cluster API (CAPI) — Hosted Control Planes and Virtualized KaaS (Kamaji, CAPK and KubeSwift)</title>
+  <desc id="capi-host-desc">Vendor-neutral Nubenetes architectural diagram illustrating Hosted Control Planes (KamajiControlPlane running API servers as Pods) paired with virtualized Cluster API infrastructure providers CAPK (KubeVirt) and KubeSwift CAPI + Tenant CSI for high-density Kubernetes-as-a-Service.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ch-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ch-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <marker id="ch-arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A855F7" />
+    </marker>
+    <marker id="ch-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <filter id="ch-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ch-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ch-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26.5" font-weight="800" fill="#F8FAFC">Cluster API (CAPI) — Hosted Control Planes &amp; Virtualized KaaS</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">Kamaji Control-Plane-as-Pods + CAPK (KubeVirt VMs) &amp; KubeSwift CAPI + Tenant CSI for Dense Multi-Tenant KaaS</text>
+
+  <rect x="1296" y="38" width="264" height="36" rx="18" fill="#4C1D95" stroke="#A855F7" stroke-width="1.5" />
+  <text x="1428" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#F3E8FF">HIGH-DENSITY KaaS · FINOPS</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="106" width="234" height="28" rx="14" fill="#4C1D95" stroke="#A855F7" stroke-width="1.2" />
+  <text x="157" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E9D5FF">Kamaji Control-Plane-as-Pods</text>
+
+  <rect x="286" y="106" width="240" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="406" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">CAPK (KubeVirt CNCF Graduated)</text>
+
+  <rect x="538" y="106" width="266" height="28" rx="14" fill="#0C4A6E" stroke="#0284C7" stroke-width="1.2" />
+  <text x="671" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">KubeSwift CAPI + Tenant CSI</text>
+
+  <rect x="816" y="106" width="228" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="930" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">60–75% Lower CP Overhead</text>
+
+  <!-- ZONE 1: HOSTED CONTROL PLANE MANAGEMENT CLUSTER (KAMAJI) -->
+  <rect x="36" y="150" width="1528" height="316" rx="14" fill="#111827" stroke="#A855F7" stroke-width="1.5" filter="url(#ch-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#E9D5FF">1. MANAGEMENT CLUSTER — KAMAJI HOSTED CONTROL PLANES (CONTROL-PLANE-AS-PODS REPLACES 3X VMS)</text>
+
+  <!-- Kamaji Controller + CAPI Provider -->
+  <rect x="56" y="196" width="380" height="248" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.4" />
+  <text x="76" y="220" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#E9D5FF">Kamaji CAPI Control Plane Provider</text>
+  <text x="76" y="244" dominant-baseline="central" class="font-mono" font-size="11.3" fill="#C4B5FD">cluster-api-control-plane-provider-kamaji</text>
+  <text x="76" y="276" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">• Replaces KubeadmControlPlane VMs with</text>
+  <text x="88" y="296" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">lightweight Kubernetes Pods inside the host.</text>
+  <text x="76" y="326" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">• Spins up conformant API servers in &lt;60s</text>
+  <text x="88" y="346" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">with Konnectivity tunnels to worker nodes.</text>
+  <rect x="76" y="376" width="340" height="48" rx="7" fill="#0F172A" stroke="#A855F7" stroke-width="0.9" />
+  <text x="246" y="400" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#FDE68A">Zero dedicated CP VMs · FinOps First</text>
+
+  <line x1="442" y1="320" x2="478" y2="320" stroke="#A855F7" stroke-width="2.5" marker-end="url(#ch-arrow-purple)" />
+
+  <!-- Tenant Control Plane Pods -->
+  <rect x="486" y="196" width="626" height="248" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="506" y="220" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">TenantControlPlane Pods (Isolated Per Tenant)</text>
+
+  <!-- Tenant A Pod -->
+  <rect x="506" y="246" width="286" height="178" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="522" y="268" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F8FAFC">Tenant A Control Plane Pod</text>
+  <text x="522" y="294" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#7DD3FC">• kube-apiserver (K8s v1.38)</text>
+  <text x="522" y="316" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#7DD3FC">• kube-controller-manager</text>
+  <text x="522" y="338" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#7DD3FC">• kube-scheduler</text>
+  <text x="522" y="366" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#A7F3D0">Exposed via Gateway API / LoadBalancer</text>
+  <text x="522" y="388" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">HPA scales control plane Pods</text>
+
+  <!-- Tenant B Pod -->
+  <rect x="808" y="246" width="286" height="178" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="824" y="268" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F8FAFC">Tenant B Control Plane Pod</text>
+  <text x="824" y="294" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#6EE7B7">• kube-apiserver (K8s v1.37)</text>
+  <text x="824" y="316" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#6EE7B7">• kube-controller-manager</text>
+  <text x="824" y="338" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#6EE7B7">• kube-scheduler</text>
+  <text x="824" y="366" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">Independent K8s version per tenant</text>
+  <text x="824" y="388" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">Separate PKI &amp; namespace isolation</text>
+
+  <line x1="1118" y1="320" x2="1154" y2="320" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#ch-arrow-cyan)" />
+
+  <!-- Shared Multi-Tenant Datastore -->
+  <rect x="1162" y="196" width="382" height="248" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1182" y="220" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#FDE68A">Shared HA Multi-Tenant Datastore</text>
+  <text x="1182" y="248" dominant-baseline="central" class="font-mono" font-size="12" fill="#FCD34D">etcd · PostgreSQL · MySQL (Kine)</text>
+  <text x="1182" y="278" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">• Consolidates hundreds of tenant state</text>
+  <text x="1194" y="298" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">keyspaces inside one HA storage tier.</text>
+  <text x="1182" y="328" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">• Keyspace prefix &amp; mTLS cert boundaries</text>
+  <text x="1194" y="348" dominant-baseline="central" class="font-sans" font-size="12.4" fill="#CBD5E1">isolate each tenant cluster cleanly.</text>
+  <rect x="1182" y="376" width="342" height="48" rx="7" fill="#0F172A" stroke="#F59E0B" stroke-width="0.9" />
+  <text x="1353" y="400" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">10x–20x Higher Control-Plane Density</text>
+
+  <line x1="800" y1="466" x2="800" y2="496" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#ch-arrow-cyan)" />
+
+  <!-- ZONE 2: VIRTUALIZED KUBERNETES-ON-KUBERNETES WORKER INFRASTRUCTURE PROVIDERS -->
+  <rect x="36" y="500" width="1528" height="328" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#ch-shadow)" />
+  <text x="56" y="524" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#6EE7B7">2. VIRTUALIZED &amp; CLOUD WORKER INFRASTRUCTURE PROVIDERS (KUBERNETES-ON-KUBERNETES WORKER PLANES)</text>
+
+  <!-- Left Card: CAPK (KubeVirt) -->
+  <rect x="56" y="546" width="490" height="262" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.8" />
+  <text x="76" y="572" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#ECFDF5">CAPK — Cluster API Provider KubeVirt</text>
+  <text x="76" y="596" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">CNCF Graduated VM Foundation · Preferred KaaS</text>
+  <text x="76" y="628" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Provisions tenant worker nodes as KubeVirt</text>
+  <text x="88" y="648" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">QEMU/KVM VirtualMachines inside host K8s.</text>
+  <text x="76" y="678" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Hard KVM boundary prevents tenant container</text>
+  <text x="88" y="698" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">escapes from touching shared bare-metal hosts.</text>
+  <text x="76" y="728" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">• Inherits KubeVirt live migration, CDI, Multus,</text>
+  <text x="88" y="748" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#D1FAE5">DRA GPUs &amp; CSI storage passthrough.</text>
+  <rect x="76" y="768" width="450" height="26" rx="5" fill="#022C22" />
+  <text x="301" y="781" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.2" font-weight="700" fill="#6EE7B7">kubernetes-sigs/cluster-api-provider-kubevirt</text>
+
+  <!-- Middle Card: KubeSwift CAPI -->
+  <rect x="564" y="546" width="490" height="262" rx="10" fill="#1F122B" stroke="#A855F7" stroke-width="1.6" />
+  <text x="584" y="572" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#F3E8FF">KubeSwift CAPI + Native Tenant CSI Driver</text>
+  <text x="584" y="596" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#E9D5FF">Cloud Hypervisor VMs · Pre-1.0 KaaS Evolution</text>
+  <text x="584" y="628" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Spins tenant Kubernetes worker nodes on lean</text>
+  <text x="596" y="648" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">Rust Cloud Hypervisor VMs with fast boot times.</text>
+  <text x="584" y="678" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Dedicated Tenant CSI Driver lets inner K8s</text>
+  <text x="596" y="698" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">clusters dynamically provision host cluster PVs.</text>
+  <text x="584" y="728" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• Pairs with GPU Cell Pools for fractionally</text>
+  <text x="596" y="748" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">shared VM-isolated AI worker nodes.</text>
+  <rect x="584" y="768" width="450" height="26" rx="5" fill="#0F172A" />
+  <text x="809" y="781" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.2" font-weight="700" fill="#E9D5FF">kubeswift-io/cluster-api-provider-kubeswift</text>
+
+  <!-- Right Card: Cloud / Bare-Metal Workers + Kamaji Hybrid -->
+  <rect x="1072" y="546" width="472" height="262" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1092" y="572" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#7DD3FC">Hybrid Cloud &amp; Bare-Metal Workers</text>
+  <text x="1092" y="596" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#BAE6FD">Kamaji + CAPA / CAPZ / CAPG / Metal3</text>
+  <text x="1092" y="628" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Kamaji is infrastructure-agnostic: pair Pod</text>
+  <text x="1104" y="648" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">control planes with EC2, Azure, GCE or Metal3.</text>
+  <text x="1092" y="678" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Eliminates 3 control-plane servers/VMs even</text>
+  <text x="1104" y="698" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">for remote edge &amp; GPU Neocloud clusters.</text>
+  <text x="1092" y="728" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Full Kubernetes conformance (Sonobuoy) per</text>
+  <text x="1104" y="748" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">tenant without shared API server collisions.</text>
+  <rect x="1092" y="768" width="432" height="26" rx="5" fill="#0F172A" />
+  <text x="1308" y="781" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.2" font-weight="700" fill="#7DD3FC">kamaji.clastix.io · Multi-Infra Compatible</text>
+
+  <!-- ZONE 3: TRADE-OFFS & ARCHITECTURAL GUARDRAILS -->
+  <rect x="36" y="846" width="1528" height="204" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#ch-shadow)" />
+  <text x="56" y="870" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#FDE68A">3. HOSTED KaaS ARCHITECTURAL BENEFITS VS. OPERATIONAL TRADE-OFFS</text>
+
+  <rect x="56" y="892" width="484" height="138" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.3" />
+  <text x="76" y="916" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">Massive Control-Plane FinOps Gains</text>
+  <text x="76" y="946" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Consolidating 20 tenant clusters onto Kamaji</text>
+  <text x="88" y="966" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">saves 60 control-plane VMs/servers immediately.</text>
+  <text x="76" y="996" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#A7F3D0">• Sub-minute provisioning matches hyperscaler</text>
+  <text x="88" y="1014" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#A7F3D0">managed K8s developer experience in-house.</text>
+
+  <rect x="558" y="892" width="484" height="138" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="578" y="916" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">Stronger Multi-Tenancy Than Virtual Clusters</text>
+  <text x="578" y="946" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Unlike namespace vClusters, tenants receive</text>
+  <text x="590" y="966" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">isolated VM workers + full CSI/CNI autonomy.</text>
+  <text x="578" y="996" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#BAE6FD">• Tenants install arbitrary CRDs, meshes &amp;</text>
+  <text x="590" y="1014" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#BAE6FD">DaemonSets safely inside VM boundaries.</text>
+
+  <rect x="1060" y="892" width="484" height="138" rx="10" fill="#451A03" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1080" y="916" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FDE68A">Management-Cluster Blast Radius Trade-Off</text>
+  <text x="1080" y="946" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#FEF3C7">• Host management cluster &amp; shared datastore</text>
+  <text x="1092" y="966" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#FEF3C7">become Tier-0 critical infrastructure.</text>
+  <text x="1080" y="996" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#FCD34D">• Require multi-AZ management HA, strict</text>
+  <text x="1092" y="1014" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#FCD34D">etcd/DB backup SLOs &amp; network isolation.</text>
+
+  <!-- Footer -->
+  <text x="800" y="1080" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · Kubernetes-as-a-Service Architecture · Kamaji Hosted Control Planes + CAPK / KubeSwift CAPI</text>
+</svg>

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="lh-title lh-desc">
+  <title id="lh-title">Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) and OpenEBS Context</title>
+  <desc id="lh-desc">Vendor-neutral Nubenetes architectural diagram illustrating CNCF Incubating Longhorn microservice-per-volume block storage on Kubernetes, synchronous replica data paths across host filesystems, V1 and V2 SPDK engines, S3 DR backups, plus OpenEBS LocalPV/Mayastor context.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="lh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="lh-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <marker id="lh-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="lh-arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <filter id="lh-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#lh-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#lh-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="54" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26.5" font-weight="800" fill="#F8FAFC">Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating)</text>
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">CNCF Incubating · Microservice-Per-Volume Block Engine · Host ext4/xfs Support · S3 DR &amp; OpenEBS Local/NVMe Context</text>
+
+  <rect x="1292" y="38" width="268" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="1426" y="56" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" fill="#E0F2FE">CNCF INCUBATING · LEAN BLOCK</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="106" width="218" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="149" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">CNCF Incubating (Nov 2021)</text>
+
+  <rect x="270" y="106" width="232" height="28" rx="14" fill="#4C1D95" stroke="#A855F7" stroke-width="1.2" />
+  <text x="386" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E9D5FF">Microservice Engine Per Volume</text>
+
+  <rect x="514" y="106" width="216" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="622" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">V1 &amp; V2 (SPDK NVMe-oF)</text>
+
+  <rect x="742" y="106" width="222" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="853" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">No Raw Disk Requirement</text>
+
+  <rect x="976" y="106" width="236" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <text x="1094" y="120" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#E2E8F0">Harvester HCI Default Store</text>
+
+  <!-- ZONE 1: CONTROL PLANE & CSI -->
+  <rect x="36" y="150" width="1528" height="196" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#lh-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">1. CONTROL PLANE — LONGHORN MANAGER, BUILT-IN UI &amp; KUBERNETES CSI INTEGRATION</text>
+
+  <rect x="56" y="196" width="472" height="130" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="76" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Longhorn Manager (DaemonSet + CRDs)</text>
+  <text x="76" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#BAE6FD">Volume · Engine · Replica · RecurringJob</text>
+  <text x="76" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Communicates via Kubernetes API CRDs without</text>
+  <text x="88" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">external consensus clusters (no separate MON quorum).</text>
+
+  <line x1="534" y1="261" x2="570" y2="261" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#lh-arrow-cyan)" />
+
+  <rect x="578" y="196" width="466" height="130" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="598" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Longhorn CSI Driver + Share Manager</text>
+  <text x="598" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#A7F3D0">driver.longhorn.io · RWO Block + NFS RWX</text>
+  <text x="598" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• Attaches iSCSI / SPDK block devices for RWO, or</text>
+  <text x="610" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">exports NFSv4 via share-manager Pods for RWX PVCs.</text>
+
+  <line x1="1050" y1="261" x2="1086" y2="261" stroke="#10B981" stroke-width="2.5" marker-end="url(#lh-arrow-emerald)" />
+
+  <rect x="1094" y="196" width="450" height="130" rx="10" fill="#1E293B" stroke="#A855F7" stroke-width="1.4" />
+  <text x="1114" y="220" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#E9D5FF">Web Dashboard &amp; Live Engine Upgrades</text>
+  <text x="1114" y="248" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#D8B4FE">Snapshot Policies · Backup Target · Node Locality</text>
+  <text x="1114" y="274" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">• One-click Web UI for volume health, backups &amp;</text>
+  <text x="1126" y="294" dominant-baseline="central" class="font-sans" font-size="12.3" fill="#CBD5E1">non-disruptive live upgrades of volume engines.</text>
+
+  <line x1="800" y1="346" x2="800" y2="376" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#lh-arrow-cyan)" />
+
+  <!-- ZONE 2: MICROSERVICE-PER-VOLUME DATA PLANE -->
+  <rect x="36" y="380" width="1528" height="332" rx="14" fill="#111827" stroke="#A855F7" stroke-width="1.5" filter="url(#lh-shadow)" />
+  <text x="56" y="404" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#E9D5FF">2. MICROSERVICE-PER-VOLUME DATA PLANE — DEDICATED VOLUME ENGINE SYNCHRONOUSLY REPLICATED ACROSS NODES</text>
+
+  <!-- Node 1: App Pod + Longhorn Engine + Replica 1 -->
+  <rect x="56" y="426" width="540" height="264" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.6" />
+  <text x="76" y="452" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">Node 1 (Workload Pod Host)</text>
+
+  <rect x="76" y="476" width="236" height="100" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2" />
+  <text x="194" y="502" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#ECFDF5">Stateful App Pod / VM</text>
+  <text x="194" y="528" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">Mounts /dev/longhorn/pvc-x</text>
+  <text x="194" y="550" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Low-blast-radius isolation</text>
+
+  <rect x="336" y="476" width="240" height="100" rx="8" fill="#4C1D95" stroke="#A855F7" stroke-width="1.3" />
+  <text x="456" y="502" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F3E8FF">Volume Engine (pvc-x)</text>
+  <text x="456" y="528" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#E9D5FF">V1 (TGT/TCP) or V2 (SPDK)</text>
+  <text x="456" y="550" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D8B4FE">1 dedicated engine per PVC</text>
+
+  <rect x="76" y="592" width="500" height="78" rx="8" fill="#1E293B" stroke="#475569" />
+  <text x="96" y="618" dominant-baseline="central" class="font-sans" font-size="13" font-weight="700" fill="#FDE68A">Local Replica 1 on Host Filesystem (/var/lib/longhorn)</text>
+  <text x="96" y="644" dominant-baseline="central" class="font-sans" font-size="12" fill="#CBD5E1">Runs directly on ext4 / xfs (sparse files) — zero dedicated raw disk partition needed.</text>
+
+  <line x1="602" y1="526" x2="646" y2="526" stroke="#10B981" stroke-width="2.5" marker-end="url(#lh-arrow-emerald)" />
+
+  <!-- Node 2: Replica 2 -->
+  <rect x="652" y="426" width="434" height="264" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="672" y="452" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">Node 2 / Zone B (Replica Host)</text>
+  <rect x="672" y="484" width="394" height="92" rx="8" fill="#064E3B" stroke="#10B981" />
+  <text x="869" y="510" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Synchronous Replica 2</text>
+  <text x="869" y="536" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Writes committed to host NVMe/SSD before ACK</text>
+  <text x="869" y="556" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">Replica Instance Manager Pod</text>
+  <text x="672" y="608" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Zone-aware replica placement &amp; data locality.</text>
+  <text x="672" y="632" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Fast incremental block delta rebuild on node loss.</text>
+  <text x="672" y="656" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Independent per-volume fault blast radius.</text>
+
+  <line x1="1092" y1="526" x2="1136" y2="526" stroke="#10B981" stroke-width="2.5" marker-end="url(#lh-arrow-emerald)" />
+
+  <!-- Node 3: Replica 3 -->
+  <rect x="1142" y="426" width="402" height="264" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="1162" y="452" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#6EE7B7">Node 3 / Zone C (Replica Host)</text>
+  <rect x="1162" y="484" width="362" height="92" rx="8" fill="#064E3B" stroke="#10B981" />
+  <text x="1343" y="510" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Synchronous Replica 3</text>
+  <text x="1343" y="536" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Quorum survives node/AZ hardware failure</text>
+  <text x="1343" y="556" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#A7F3D0">Volume Snapshots (CoW Chain)</text>
+  <text x="1162" y="608" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">• Supports V2 Data Engine (SPDK user-space</text>
+  <text x="1174" y="628" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#CBD5E1">NVMe-oF) for higher IOPS &amp; lower latency.</text>
+  <text x="1162" y="656" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">• Powers SUSE Harvester HCI VM disks.</text>
+
+  <!-- ZONE 3: SNAPSHOTS, DR & OPEN-EBS CONTEXT -->
+  <rect x="36" y="730" width="1528" height="320" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#lh-shadow)" />
+  <text x="56" y="754" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#FDE68A">3. BACKUP / DISASTER RECOVERY, SWEET SPOTS &amp; OPEN-EBS (CNCF SANDBOX) COMPLEMENT</text>
+
+  <!-- Card 1: Snapshots & S3 DR -->
+  <rect x="56" y="778" width="484" height="250" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="76" y="804" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#7DD3FC">Incremental Backups &amp; Cross-Cluster DR</text>
+  <text x="76" y="836" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• RecurringJob automates in-cluster CoW</text>
+  <text x="88" y="856" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">snapshots plus off-cluster S3 / NFS backups.</text>
+  <text x="76" y="888" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Block-level deduplicated backup diffs save</text>
+  <text x="88" y="908" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">object storage cost across edge sites.</text>
+  <text x="76" y="940" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">• Asynchronous Disaster Recovery (DR)</text>
+  <text x="88" y="960" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#BAE6FD">standby volumes activate in seconds.</text>
+  <rect x="76" y="986" width="444" height="26" rx="5" fill="#0C4A6E" />
+  <text x="298" y="999" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#E0F2FE">Low RPO / RTO Disaster Recovery Built-In</text>
+
+  <!-- Card 2: Edge / SMB / Harvester Sweet Spot -->
+  <rect x="558" y="778" width="484" height="250" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.4" />
+  <text x="578" y="804" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#6EE7B7">Where Longhorn Excels (Edge, SMB &amp; HCI)</text>
+  <text x="578" y="836" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• 10-minute Helm/Argo install on existing</text>
+  <text x="590" y="856" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">K3s / RKE2 / EKS / AKS / GKE worker nodes.</text>
+  <text x="578" y="888" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">• Minimal RAM/CPU footprint vs. full Ceph</text>
+  <text x="590" y="908" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">daemons on small 3–20 node clusters.</text>
+  <text x="578" y="940" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">• Note: Does not provide native S3 Object APIs;</text>
+  <text x="590" y="960" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#A7F3D0">RWX relies on an NFSv4 share-manager Pod.</text>
+  <rect x="578" y="986" width="444" height="26" rx="5" fill="#064E3B" />
+  <text x="800" y="999" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#ECFDF5">Simple Ops · Low Memory · Visual Dashboard</text>
+
+  <!-- Card 3: OpenEBS Complement -->
+  <rect x="1060" y="778" width="484" height="250" rx="10" fill="#1F122B" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1080" y="804" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FDE68A">OpenEBS Complement (CNCF Sandbox)</text>
+  <text x="1080" y="836" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">• OpenEBS (re-accepted CNCF Sandbox Oct 2024)</text>
+  <text x="1092" y="856" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">offers modular Container Attached Storage:</text>
+  <text x="1080" y="888" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FDE68A">• LocalPV (Hostpath / LVM / ZFS): Zero network</text>
+  <text x="1092" y="908" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">replication tax for Raft/Paxos DBs (Kafka/CNPG).</text>
+  <text x="1080" y="940" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E9D5FF">• Mayastor (NVMe-oF SPDK): High-IOPS replicated</text>
+  <text x="1092" y="960" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#E2E8F0">NVMe block engine for ultra-low latency needs.</text>
+  <rect x="1080" y="986" width="444" height="26" rx="5" fill="#451A03" />
+  <text x="1302" y="999" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#FEF3C7">LocalPV for DB-Level HA · Mayastor for NVMe</text>
+
+  <!-- Footer -->
+  <text x="800" y="1080" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#94A3B8">Nubenetes.com · CNCF Storage Reference · Longhorn (CNCF Incubating) &amp; OpenEBS (CNCF Sandbox)</text>
+</svg>
