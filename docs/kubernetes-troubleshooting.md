@@ -37,6 +37,14 @@
 
 > **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/) · [Full Pod Lifecycle](/kubernetes/)):** Pinpoints where real-world Pod failures occur across the 7 lifecycle stages — `Pending` (Scheduler), `ContainerCreating` (CNI/Volumes), `ImagePullBackOff` (Registry/CRI), `CrashLoopBackOff` (Runtime/Probes), and `Terminating` (SIGTERM/Finalizers).
 
+<center markdown="1">
+
+[![Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore by Nubenetes](images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html)
+
+</center>
+
+> **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore) · [AWS Case Study](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/)):** Cuts regulated multi-account Amazon EKS triage from ~30 minutes to `<15s` (p90) using **Amazon Bedrock AgentCore**, 7 specialist agents over 44 custom read-only Python tools, **Bedrock Guardrails**, **AWS AppConfig**, and hub-and-spoke **AWS STS `AssumeRole`** IAM Permissions Boundaries—keeping all sensitive cluster data inside the AWS organization.
+
 - [==learnk8s.io: A visual guide on troubleshooting Kubernetes deployments== 🌟](https://learnkube.com/troubleshooting-deployments)
 - [medium: 5 tips for troubleshooting apps on Kubernetes](https://medium.com/@alexellisuk/5-tips-for-troubleshooting-apps-on-kubernetes-835b6b539c24)
 - [managedkube.com: Troubleshooting a Kubernetes ingress](https://managedkube.com/kubernetes/trace/ingress/service/port/not/matching/pod/k8sbot/2019/02/13/trace-ingress.html)

@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="ac-title ac-desc">
+  <title id="ac-title">Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore</title>
+  <desc id="ac-desc">Nubenetes architectural blueprint illustrating how regulated enterprises cut multi-cluster Amazon EKS troubleshooting from 30 minutes to under 15 seconds (p90) using Amazon Bedrock AgentCore Runtime, a Coordinator plus 7 specialist agents over 44 custom read-only Python tools, Bedrock Guardrails, AgentCore Memory and Evaluations, AWS AppConfig, and hub-and-spoke AWS STS AssumeRole with IAM Permissions Boundaries across spoke EKS accounts.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="ac-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="ac-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="35%" stop-color="#10B981" />
+      <stop offset="70%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <marker id="arr-ac-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arr-ac-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10B981" />
+    </marker>
+    <marker id="arr-ac-amb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#F59E0B" />
+    </marker>
+    <filter id="ac-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#ac-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#ac-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25.5" font-weight="800" fill="#F8FAFC">Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">30 Min → &lt;15s (p90) Triage · 7 Specialist Agents · 44 Read-Only Tools · Hub-and-Spoke AWS STS &amp; IAM Permission Boundaries</text>
+
+  <rect x="1236" y="36" width="324" height="36" rx="18" fill="#450A0A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1398" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#FECACA">ZERO DATA EXFILTRATION · READ-ONLY</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="330" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="205" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Swarm Pattern: Coordinator + 7 Specialists</text>
+
+  <rect x="384" y="104" width="340" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="554" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">44 Scoped Read-Only Tools (~20K Python LOC)</text>
+
+  <rect x="738" y="104" width="380" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="928" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Bedrock Guardrails · Memory · Evals · AppConfig</text>
+
+  <rect x="1132" y="104" width="380" height="28" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1322" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">AWS STS AssumeRole + Dedicated IAM Boundary</text>
+
+  <!-- ZONE 1: DEVELOPER ACCESS PLANE -->
+  <rect x="36" y="148" width="380" height="392" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5" filter="url(#ac-shadow)" />
+  <text x="54" y="172" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" letter-spacing="0.6" fill="#FCD34D">1. ACCESS PLANE (AMAZON EKS APP)</text>
+
+  <rect x="56" y="196" width="340" height="62" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.3" />
+  <text x="226" y="218" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">200+ Engineers &amp; SREs</text>
+  <text x="226" y="240" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Natural-language cluster diagnostics in AWS org</text>
+
+  <line x1="226" y1="258" x2="226" y2="286" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-ac-sky)" />
+
+  <rect x="56" y="290" width="340" height="72" rx="10" fill="#0C1B2A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="226" y="315" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#BAE6FD">ReactJS Portal on Amazon EKS</text>
+  <text x="226" y="339" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#94A3B8">Corporate SSO / OIDC session · zero direct CLI exposure</text>
+
+  <line x1="226" y1="362" x2="226" y2="390" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-ac-sky)" />
+
+  <rect x="56" y="394" width="340" height="78" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="226" y="420" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">FastAPI Gateway Layer</text>
+  <text x="226" y="443" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Per-user authorization, audit logging &amp; intent routing</text>
+
+  <rect x="56" y="486" width="340" height="36" rx="8" fill="#172554" stroke="#3B82F6" stroke-width="1" />
+  <text x="226" y="504" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#BFDBFE">Enterprise Identity &amp; Prompt Entry Point</text>
+
+  <!-- Connector Zone 1 -> Zone 2 -->
+  <line x1="416" y1="432" x2="444" y2="432" stroke="#10B981" stroke-width="2.4" marker-end="url(#arr-ac-em)" />
+
+  <!-- ZONE 2: AMAZON BEDROCK AGENTCORE RUNTIME -->
+  <rect x="446" y="148" width="1118" height="392" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.6" filter="url(#ac-shadow)" />
+  <text x="466" y="172" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" letter-spacing="0.6" fill="#6EE7B7">2. AMAZON BEDROCK AGENTCORE RUNTIME (HUB ACCOUNT · SWARM MULTI-AGENT SYSTEM)</text>
+
+  <!-- Coordinator + Governance Services Row -->
+  <rect x="466" y="192" width="292" height="76" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.6" />
+  <text x="612" y="217" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15" font-weight="800" fill="#ECFDF5">Coordinator Agent</text>
+  <text x="612" y="241" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#A7F3D0">Strands Swarm Router · Synthesizes &lt;15s Answer</text>
+
+  <rect x="774" y="192" width="184" height="76" rx="10" fill="#052E16" stroke="#22C55E" stroke-width="1.3" />
+  <text x="866" y="217" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.2" font-weight="800" fill="#BBF7D0">Bedrock Guardrails</text>
+  <text x="866" y="241" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" fill="#86EFAC">PII filter &amp; policy enforcement</text>
+
+  <rect x="970" y="192" width="184" height="76" rx="10" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.3" />
+  <text x="1062" y="217" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.2" font-weight="800" fill="#DDD6FE">AgentCore Memory</text>
+  <text x="1062" y="241" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" fill="#C4B5FD">Context recall across steps</text>
+
+  <rect x="1166" y="192" width="184" height="76" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="1258" y="217" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.2" font-weight="800" fill="#BAE6FD">AgentCore Evals</text>
+  <text x="1258" y="241" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" fill="#7DD3FC">Continuous quality scoring</text>
+
+  <rect x="1362" y="192" width="182" height="76" rx="10" fill="#4A044E" stroke="#EC4899" stroke-width="1.3" />
+  <text x="1453" y="217" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.2" font-weight="800" fill="#FBCFE8">AWS AppConfig</text>
+  <text x="1453" y="241" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11" fill="#F9A8D4">Dynamic prompts &amp; tool flags</text>
+
+  <!-- Swarm Connector Bus -->
+  <line x1="612" y1="268" x2="612" y2="286" stroke="#10B981" stroke-width="1.8" />
+  <line x1="538" y1="286" x2="1470" y2="286" stroke="#10B981" stroke-width="1.6" />
+  <line x1="538" y1="286" x2="538" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="693" y1="286" x2="693" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="848" y1="286" x2="848" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="1004" y1="286" x2="1004" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="1159" y1="286" x2="1159" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="1315" y1="286" x2="1315" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+  <line x1="1470" y1="286" x2="1470" y2="300" stroke="#10B981" stroke-width="1.5" marker-end="url(#arr-ac-em)" />
+
+  <!-- 7 Specialist Agent Cards -->
+  <rect x="466" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="538" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">1. Troubleshooter</text>
+  <text x="538" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">CrashLoop, Events,</text>
+  <text x="538" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Pod &amp; Probe triage</text>
+  <text x="538" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="621" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="693" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#7DD3FC">2. Network</text>
+  <text x="693" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Services, Ingress,</text>
+  <text x="693" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">DNS &amp; NetPolicies</text>
+  <text x="693" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="776" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.3" />
+  <text x="848" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#C4B5FD">3. Lookup</text>
+  <text x="848" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Fast resource &amp;</text>
+  <text x="848" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">inventory queries</text>
+  <text x="848" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="932" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.3" />
+  <text x="1004" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#C4B5FD">4. Describe</text>
+  <text x="1004" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Specs, conditions,</text>
+  <text x="1004" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">CRDs &amp; logs diffs</text>
+  <text x="1004" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="1087" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
+  <text x="1159" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#6EE7B7">5. Compliance</text>
+  <text x="1159" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">FinServ policies,</text>
+  <text x="1159" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">quotas &amp; posture</text>
+  <text x="1159" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="1243" y="302" width="144" height="94" rx="9" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="1315" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FCD34D">6. Cluster</text>
+  <text x="1315" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Nodes, capacity,</text>
+  <text x="1315" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">add-ons &amp; upgrades</text>
+  <text x="1315" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <rect x="1398" y="302" width="146" height="94" rx="9" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="1471" y="324" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13" font-weight="800" fill="#FCD34D">7. Helm</text>
+  <text x="1471" y="346" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">Chart revisions,</text>
+  <text x="1471" y="363" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">values &amp; status</text>
+  <text x="1471" y="382" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10" fill="#94A3B8">8–25 scoped tools</text>
+
+  <text x="1005" y="411" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="700" fill="#94A3B8">7 specialist agents — each granted only 8 to 25 scoped tools drawn from the shared 44-tool read-only pool</text>
+
+  <!-- Custom Read-Only Tool Layer -->
+  <rect x="466" y="426" width="1078" height="96" rx="10" fill="#0B1324" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="1005" y="451" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Custom Read-Only Tool Layer — 44 Scoped Tools (~20K Lines of Python)</text>
+  <text x="1005" y="476" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="600" fill="#6EE7B7">Deterministic Data Sovereignty: Strips internal DNS, node IPs &amp; secrets BEFORE telemetry enters LLM context</text>
+  <text x="1005" y="499" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#94A3B8">No shell/exec · No secret read verbs · No mutate/patch/delete endpoints exposed to any agent</text>
+
+  <!-- Vertical connector Zone 2 -> Zone 3 (Hub Account) -->
+  <line x1="1304" y1="540" x2="1304" y2="572" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#arr-ac-amb)" />
+
+  <!-- ZONE 3: HUB ACCOUNT IAM GUARDRAILS -->
+  <rect x="1044" y="576" width="520" height="372" rx="14" fill="#111827" stroke="#EC4899" stroke-width="1.6" filter="url(#ac-shadow)" />
+  <text x="1064" y="600" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" letter-spacing="0.6" fill="#F9A8D4">3. HUB ACCOUNT IDENTITY &amp; IAM GUARDRAILS</text>
+
+  <rect x="1064" y="622" width="232" height="88" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1180" y="650" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCA5A5">Agent Execution Role</text>
+  <text x="1180" y="673" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Hub runtime IAM identity</text>
+  <text x="1180" y="692" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.2" fill="#94A3B8">arn:aws:iam::111122223333:role/...</text>
+
+  <rect x="1312" y="622" width="232" height="88" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="1428" y="650" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FCD34D">AWS STS</text>
+  <text x="1428" y="673" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#CBD5E1">Short-lived AssumeRole</text>
+  <text x="1428" y="692" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.2" fill="#94A3B8">ephemeral cross-account tokens</text>
+
+  <rect x="1064" y="728" width="480" height="102" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1.6" />
+  <text x="1304" y="754" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#FECACA">Permissions Boundary: One Dedicated IAM Path</text>
+  <text x="1304" y="780" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" fill="#FCA5A5">arn:aws:iam::*:role/eks-aiops-readonly/*</text>
+  <text x="1304" y="805" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FEE2E2">Hard privilege ceiling: blocks mutations even if a role policy is misconfigured</text>
+
+  <rect x="1064" y="846" width="480" height="82" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.3" />
+  <text x="1304" y="874" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#A7F3D0">Zero Static Credentials &amp; Compliance Audit Trail</text>
+  <text x="1304" y="899" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#D1FAE5">Every STS AssumeRole + EKS read action logged in AWS CloudTrail per session</text>
+
+  <!-- Arrow Zone 3 -> Zone 4 -->
+  <line x1="1044" y1="778" x2="1014" y2="778" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#arr-ac-amb)" />
+
+  <!-- ZONE 4: CROSS-ACCOUNT SPOKE BOUNDARY -->
+  <rect x="36" y="576" width="976" height="372" rx="14" fill="#111827" stroke="#EF4444" stroke-width="1.6" stroke-dasharray="8 5" filter="url(#ac-shadow)" />
+  <text x="56" y="600" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" letter-spacing="0.6" fill="#FCA5A5">4. CROSS-ACCOUNT BOUNDARY — AWS STS ASSUMEROLE, STRICTLY READ-ONLY SPOKE ACCOUNTS</text>
+
+  <!-- 4 Spoke Accounts -->
+  <rect x="56" y="624" width="219" height="218" rx="10" fill="#0F172A" stroke="#EC4899" stroke-width="1.4" />
+  <text x="165" y="649" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F9A8D4">Target Account 1 (Spoke)</text>
+  <rect x="76" y="672" width="179" height="88" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="165" y="704" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Amazon EKS</text>
+  <text x="165" y="728" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FCD34D">Production Clusters</text>
+  <text x="165" y="784" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#94A3B8">EKS Access Entry (RO)</text>
+  <text x="165" y="806" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">get · list · watch only</text>
+
+  <rect x="295" y="624" width="219" height="218" rx="10" fill="#0F172A" stroke="#EC4899" stroke-width="1.4" />
+  <text x="404" y="649" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F9A8D4">Target Account 2 (Spoke)</text>
+  <rect x="315" y="672" width="179" height="88" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="404" y="704" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Amazon EKS</text>
+  <text x="404" y="728" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FCD34D">Staging &amp; Pre-Prod</text>
+  <text x="404" y="784" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#94A3B8">EKS Access Entry (RO)</text>
+  <text x="404" y="806" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">get · list · watch only</text>
+
+  <rect x="534" y="624" width="219" height="218" rx="10" fill="#0F172A" stroke="#EC4899" stroke-width="1.4" />
+  <text x="643" y="649" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F9A8D4">Target Account 3 (Spoke)</text>
+  <rect x="554" y="672" width="179" height="88" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="643" y="704" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Amazon EKS</text>
+  <text x="643" y="728" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FCD34D">Shared Services Fleet</text>
+  <text x="643" y="784" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#94A3B8">EKS Access Entry (RO)</text>
+  <text x="643" y="806" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">get · list · watch only</text>
+
+  <rect x="773" y="624" width="219" height="218" rx="10" fill="#0F172A" stroke="#EC4899" stroke-width="1.4" />
+  <text x="882" y="649" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#F9A8D4">Target Account N (Spoke)</text>
+  <rect x="793" y="672" width="179" height="88" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="882" y="704" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A">Amazon EKS</text>
+  <text x="882" y="728" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" fill="#FCD34D">Regulated Workloads</text>
+  <text x="882" y="784" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#94A3B8">EKS Access Entry (RO)</text>
+  <text x="882" y="806" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.8" fill="#CBD5E1">get · list · watch only</text>
+
+  <!-- Defense-in-Depth RBAC Banner -->
+  <rect x="56" y="858" width="936" height="70" rx="10" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.3" />
+  <text x="524" y="882" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="800" fill="#EDE9FE">Dual Read-Only Enforcement: AWS IAM Trust Policy + Kubernetes ClusterRole / EKS Access Entries</text>
+  <text x="524" y="906" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">Allowed: pods, pods/log, events, endpoints, networkpolicies, helm metadata · Explicitly Blocked: secrets, pods/exec, portforward, patch/delete</text>
+
+  <!-- FOOTER TAKEAWAYS -->
+  <rect x="36" y="968" width="496" height="114" rx="12" fill="#052E16" stroke="#10B981" stroke-width="1.4" />
+  <text x="58" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">LATENCY REDUCTION: 30 MIN → &lt;15s (p90)</text>
+  <text x="58" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">Parallel specialist queries collapse manual multi-cluster</text>
+  <text x="58" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">kubectl describe/logs/network hops into single-turn answers.</text>
+
+  <rect x="552" y="968" width="496" height="114" rx="12" fill="#0C1B2A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="574" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">DATA SOVEREIGNTY &amp; ZERO PRODUCTION WRITE</text>
+  <text x="574" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">Sensitive client/cluster metadata stays inside the AWS org;</text>
+  <text x="574" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#BAE6FD">Python tools sanitize output &amp; block mutating Kubernetes ops.</text>
+
+  <rect x="1068" y="968" width="496" height="114" rx="12" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1090" y="998" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#C4B5FD">REGULATED FINSERV PRODUCTION GOVERNANCE</text>
+  <text x="1090" y="1026" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">Bedrock Guardrails + AgentCore Memory &amp; Evals + AppConfig</text>
+  <text x="1090" y="1048" dominant-baseline="central" class="font-sans" font-size="12" fill="#DDD6FE">+ dedicated IAM Permissions Boundary ensure strict compliance.</text>
+</svg>
