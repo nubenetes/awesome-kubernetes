@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Internal Enterprise Copilot — Production RAG Reference Architecture on AWS</title>
+  <desc id="desc">Production Enterprise RAG on AWS showing GitHub Actions CI/CD with Golden Dataset Evals (62% vector to 88% hybrid retrieval accuracy) and Human Terraform Approval, API Gateway, Query Lambda, immutable S3 Object Lock Audit Logs, Amazon Bedrock Guardrails, Bedrock Knowledge Base with document-level ACLs, OpenSearch Serverless 1024-dim hybrid index, and Multi-AZ ECS Fargate hosting.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 27px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 14px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 15px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 12px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 11px; font-weight: 800; letter-spacing: 0.5px; }
+      .code { font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="72" height="52" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="80" y="70" text-anchor="middle" class="font" font-size="20" font-weight="900" fill="#FBBF24">AWS</text>
+  <text x="132" y="58" class="font h1">Internal Enterprise Copilot — Production RAG Reference Architecture</text>
+  <text x="132" y="84" class="font sub">The "Missing 20%" Beyond VPC &amp; ECS: Hybrid Evals (62% → 88%), Inline Guardrails, Document ACLs, Audit Logs &amp; Human-Gated IaC</text>
+  <rect x="1205" y="42" width="347" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1378" y="69" text-anchor="middle" class="font pill" fill="#7DD3FC">RAG · BEDROCK · ECS FARGATE · OPENSEARCH SERVERLESS</text>
+
+  <!-- LEFT COLUMN: Repo & Human-Gated CI/CD -->
+  <rect x="28" y="124" width="320" height="772" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="44" y="140" width="288" height="32" rx="6" fill="#1E293B"/>
+  <text x="188" y="161" text-anchor="middle" class="font sec-title">GitHub Enterprise &amp; Gated CI/CD</text>
+
+  <!-- GitHub Repo Tree -->
+  <rect x="44" y="186" width="288" height="316" rx="10" fill="#111C33" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="210" class="mono" font-size="13" font-weight="800" fill="#38BDF8">copilot-platform/</text>
+  <text x="64" y="236" class="mono code">├── infra/</text>
+  <text x="84" y="258" class="mono muted">├── terraform/  (VPC, Bedrock, ECS)</text>
+  <text x="84" y="278" class="mono muted">└── cfn/        (Org SCP baselines)</text>
+  <text x="64" y="304" class="mono code">├── services/</text>
+  <text x="84" y="326" class="mono muted">├── api/        (Lambda handler)</text>
+  <text x="84" y="346" class="mono muted">├── ingestion/  (ECS Fargate task)</text>
+  <text x="84" y="366" class="mono muted">├── rag/        (Hybrid + ACL query)</text>
+  <text x="84" y="386" class="mono muted">└── app/        (Copilot web UI)</text>
+  <text x="64" y="412" class="mono code">├── data/</text>
+  <text x="84" y="434" class="mono muted">├── docs/           (Source corpus)</text>
+  <text x="84" y="454" class="mono" font-size="11.5" font-weight="700" fill="#34D399">├── eval-dataset/   (Golden Q&amp;A)</text>
+  <text x="84" y="474" class="mono" font-size="11.5" font-weight="700" fill="#C4B5FD">└── acl-metadata/   (Group scopes)</text>
+  <text x="64" y="494" class="mono muted">└── deploy-prod.yaml (Gated workflow)</text>
+
+  <!-- Arrow Repo -> CI/CD -->
+  <line x1="188" y1="502" x2="188" y2="528" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- GitHub Actions Gated Pipeline -->
+  <rect x="44" y="532" width="288" height="348" rx="10" fill="#111C33" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="188" y="556" text-anchor="middle" class="font box-title" fill="#7DD3FC">GitHub Actions (Gated CI/CD)</text>
+
+  <rect x="62" y="570" width="252" height="52" rx="8" fill="#1E293B" stroke="#475569"/>
+  <text x="188" y="591" text-anchor="middle" class="font box-title">1. Build, Lint &amp; Unit Tests</text>
+  <text x="188" y="609" text-anchor="middle" class="font muted">Containers · Pytest · tfsec / Checkov</text>
+
+  <line x1="188" y1="622" x2="188" y2="638" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="62" y="642" width="252" height="66" rx="8" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="188" y="663" text-anchor="middle" class="font box-title" fill="#6EE7B7">2. Golden RAG Eval Gate</text>
+  <text x="188" y="681" text-anchor="middle" class="font body">Retrieval Accuracy: 62% → 88%</text>
+  <text x="188" y="698" text-anchor="middle" class="font muted">Blocks merge if recall / faithfulness drops</text>
+
+  <line x1="188" y1="708" x2="188" y2="724" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="62" y="728" width="252" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="188" y="749" text-anchor="middle" class="font box-title" fill="#FCD34D">3. Terraform Plan + Human Gate</text>
+  <text x="188" y="767" text-anchor="middle" class="font body">Required Reviewer Approval on Plan</text>
+  <text x="188" y="784" text-anchor="middle" class="font muted">Zero blind push-to-deploy to Prod</text>
+
+  <line x1="188" y1="796" x2="188" y2="812" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <rect x="62" y="816" width="252" height="48" rx="8" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="188" y="837" text-anchor="middle" class="font box-title" fill="#BAE6FD">4. Controlled Prod Apply</text>
+  <text x="188" y="854" text-anchor="middle" class="font muted">OIDC short-lived role · Immutable ECR tags</text>
+
+  <!-- Arrow from CI/CD into AWS Account -->
+  <line x1="332" y1="840" x2="366" y2="840" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- TOP REQUEST & AUDIT FLOW -->
+  <rect x="368" y="124" width="1204" height="122" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="386" y="146" class="font pill" fill="#94A3B8">ONLINE QUERY, GUARDRAIL &amp; IMMUTABLE AUDIT PATH</text>
+
+  <!-- Users -->
+  <rect x="386" y="160" width="210" height="72" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+  <text x="491" y="187" text-anchor="middle" class="font box-title">Users / Employees</text>
+  <text x="491" y="206" text-anchor="middle" class="font body">Verified IdP / Entra JWT</text>
+  <text x="491" y="222" text-anchor="middle" class="font muted">Derives user ACL groups</text>
+
+  <line x1="596" y1="196" x2="660" y2="196" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+  <text x="628" y="186" text-anchor="middle" class="mono muted">POST /query</text>
+
+  <!-- API Gateway -->
+  <rect x="664" y="160" width="248" height="72" rx="10" fill="#2A1228" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="788" y="187" text-anchor="middle" class="font box-title" fill="#F9A8D4">Amazon API Gateway</text>
+  <text x="788" y="206" text-anchor="middle" class="font body">JWT Authorizer + API Key</text>
+  <text x="788" y="222" text-anchor="middle" class="font muted">Usage Plan · Rate Limiting · WAF</text>
+
+  <line x1="912" y1="196" x2="956" y2="196" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Query Lambda -->
+  <rect x="960" y="160" width="258" height="72" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1089" y="187" text-anchor="middle" class="font box-title" fill="#FCD34D">AWS Lambda (Query Handler)</text>
+  <text x="1089" y="206" text-anchor="middle" class="font body">Extracts Claims → Builds ACL Filter</text>
+  <text x="1089" y="222" text-anchor="middle" class="font muted">Enforces Guardrail + Hybrid Search</text>
+
+  <line x1="1218" y1="196" x2="1286" y2="196" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="1252" y="184" text-anchor="middle" class="font muted" fill="#6EE7B7">Audit</text>
+
+  <!-- S3 Audit Logs -->
+  <rect x="1290" y="160" width="264" height="72" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1422" y="187" text-anchor="middle" class="font box-title" fill="#6EE7B7">Amazon S3 Audit Logs (WORM)</text>
+  <text x="1422" y="206" text-anchor="middle" class="font body">Every Query + User + Citations</text>
+  <text x="1422" y="222" text-anchor="middle" class="font muted">Object Lock + Guardrail Verdict Trail</text>
+
+  <!-- AWS ACCOUNT & VPC CONTAINER -->
+  <rect x="368" y="266" width="1204" height="630" rx="14" fill="#0C1426" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="388" y="294" class="font sec-title" fill="#FBBF24">AWS Account (Enterprise) · Workload Isolation Boundary</text>
+  <rect x="1310" y="275" width="244" height="26" rx="6" fill="#1E293B" stroke="#475569"/>
+  <text x="1432" y="293" text-anchor="middle" class="mono muted">Guardrail + RetrieveAndGenerate</text>
+
+  <!-- Arrow from Lambda down into VPC Bedrock -->
+  <line x1="1089" y1="232" x2="1089" y2="338" stroke="#A78BFA" stroke-width="2.4" marker-end="url(#arr-purple)"/>
+  <rect x="975" y="298" width="228" height="22" rx="6" fill="#2E1065" stroke="#A78BFA"/>
+  <text x="1089" y="313" text-anchor="middle" class="font pill" fill="#DDD6FE">HYBRID + ACL + GUARDRAIL</text>
+
+  <!-- VPC Box -->
+  <rect x="386" y="314" width="1168" height="564" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="7 4"/>
+  <text x="406" y="338" class="font box-title" fill="#C4B5FD">Amazon VPC (10.0.0.0/16) — Private Subnets, Endpoints &amp; Zero Public Vector Access</text>
+
+  <!-- PANEL 1 (LEFT IN VPC): INGESTION PIPELINE -->
+  <rect x="406" y="356" width="320" height="404" rx="12" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <text x="566" y="382" text-anchor="middle" class="font sec-title">Ingestion Pipeline (Doc Sync)</text>
+
+  <!-- S3 Source Docs -->
+  <rect x="428" y="400" width="276" height="92" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="566" y="427" text-anchor="middle" class="font box-title" fill="#6EE7B7">Amazon S3 Documents</text>
+  <text x="566" y="447" text-anchor="middle" class="font body">Enterprise Source Knowledge</text>
+  <text x="566" y="466" text-anchor="middle" class="font muted">+ Sidecar `.metadata.json` Doc ACLs</text>
+  <text x="566" y="482" text-anchor="middle" class="font muted">(Allowed Groups / Confidentiality Tier)</text>
+
+  <line x1="566" y1="492" x2="566" y2="526" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- ECS Fargate Ingestion -->
+  <rect x="428" y="530" width="276" height="106" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="566" y="557" text-anchor="middle" class="font box-title" fill="#FCD34D">Amazon ECS Fargate (Ingestion)</text>
+  <text x="566" y="577" text-anchor="middle" class="font body">Parse · Semantic Chunking</text>
+  <text x="566" y="596" text-anchor="middle" class="font body">Stamps Document-Level ACL Tags</text>
+  <text x="566" y="616" text-anchor="middle" class="font muted">Triggers Bedrock KB Ingestion Sync</text>
+
+  <!-- Eval & Accuracy Callout inside Ingestion/Sync column -->
+  <rect x="428" y="656" width="276" height="86" rx="10" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="566" y="680" text-anchor="middle" class="font box-title" fill="#7DD3FC">Measured Retrieval Deliverable</text>
+  <text x="566" y="702" text-anchor="middle" class="font" font-size="16" font-weight="800" fill="#34D399">62% → 88% Accuracy</text>
+  <text x="566" y="724" text-anchor="middle" class="font muted">Vector-Only vs. Hybrid (BM25 + k-NN) Eval</text>
+
+  <!-- Sync Arrow ECS Ingestion -> Bedrock KB -->
+  <line x1="704" y1="575" x2="746" y2="575" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- PANEL 2 (CENTER IN VPC): AMAZON BEDROCK + OPENSEARCH SERVERLESS -->
+  <rect x="748" y="356" width="444" height="404" rx="12" fill="#15132B" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="970" y="382" text-anchor="middle" class="font sec-title" fill="#DDD6FE">Amazon Bedrock &amp; Hybrid Vector Store</text>
+
+  <!-- Bedrock Guardrails -->
+  <rect x="770" y="400" width="400" height="96" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="970" y="426" text-anchor="middle" class="font box-title" fill="#EDE9FE">Amazon Bedrock Guardrails (Inline on Every Request)</text>
+  <text x="970" y="447" text-anchor="middle" class="font body">• PII Redaction &amp; Masking  • Toxic Content Filters</text>
+  <text x="970" y="466" text-anchor="middle" class="font body">• Prompt-Injection &amp; Jailbreak Defense (Pre &amp; Post-Gen)</text>
+  <text x="970" y="484" text-anchor="middle" class="font muted">Not optional middleware — enforced directly on retrieval &amp; generation</text>
+
+  <line x1="970" y1="496" x2="970" y2="520" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Bedrock Knowledge Base -->
+  <rect x="770" y="524" width="400" height="104" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.6"/>
+  <text x="970" y="550" text-anchor="middle" class="font box-title" fill="#C7D2FE">Amazon Bedrock Knowledge Base</text>
+  <text x="970" y="570" text-anchor="middle" class="font body">Hybrid Search: Semantic k-NN + Lexical BM25</text>
+  <text x="970" y="590" text-anchor="middle" class="font" font-size="12" font-weight="700" fill="#34D399">Query-Time Document ACL Metadata Filtering</text>
+  <text x="970" y="610" text-anchor="middle" class="font muted">Grounded synthesis with explicit source S3 URI citations</text>
+
+  <line x1="970" y1="628" x2="970" y2="652" stroke="#38BDF8" stroke-width="2" marker-start="url(#arr-cyan)" marker-end="url(#arr-cyan)"/>
+  <text x="1055" y="644" class="font muted" fill="#7DD3FC">Hybrid k-NN + BM25 + ACL Filter</text>
+
+  <!-- OpenSearch Serverless -->
+  <rect x="770" y="656" width="400" height="86" rx="10" fill="#0B2538" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="970" y="681" text-anchor="middle" class="font box-title" fill="#67E8F9">Amazon OpenSearch Serverless</text>
+  <text x="970" y="701" text-anchor="middle" class="font body">Vector Index (1024-dim Embeddings) + BM25 Inverted Index</text>
+  <text x="970" y="721" text-anchor="middle" class="font muted">VPC Endpoint Only · KMS Encrypted · IAM Data Access Policy</text>
+
+  <!-- PANEL 3 (RIGHT IN VPC): MULTI-AZ ECS FARGATE HOSTING -->
+  <rect x="1212" y="356" width="322" height="404" rx="12" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <text x="1373" y="380" text-anchor="middle" class="font sec-title">Backend on ECS Fargate</text>
+  <text x="1373" y="398" text-anchor="middle" class="font muted">High Availability — Multi-AZ Private Subnets</text>
+
+  <!-- AZ A -->
+  <rect x="1228" y="414" width="140" height="328" rx="10" fill="#172033" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="1298" y="438" text-anchor="middle" class="font box-title" fill="#FCD34D">AZ-A</text>
+  <text x="1298" y="455" text-anchor="middle" class="mono muted">10.0.1.0/24</text>
+
+  <rect x="1240" y="472" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1298" y="501" text-anchor="middle" class="font box-title">API Task</text>
+  <text x="1298" y="520" text-anchor="middle" class="font muted">(ECS Fargate)</text>
+
+  <rect x="1240" y="556" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1298" y="585" text-anchor="middle" class="font box-title">Worker Task</text>
+  <text x="1298" y="604" text-anchor="middle" class="font muted">(Sync &amp; Evals)</text>
+
+  <rect x="1240" y="640" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1298" y="669" text-anchor="middle" class="font box-title">Scheduler</text>
+  <text x="1298" y="688" text-anchor="middle" class="font muted">(Nightly Audit)</text>
+
+  <!-- AZ B -->
+  <rect x="1378" y="414" width="140" height="328" rx="10" fill="#172033" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="1448" y="438" text-anchor="middle" class="font box-title" fill="#FCD34D">AZ-B</text>
+  <text x="1448" y="455" text-anchor="middle" class="mono muted">10.0.2.0/24</text>
+
+  <rect x="1390" y="472" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1448" y="501" text-anchor="middle" class="font box-title">API Task</text>
+  <text x="1448" y="520" text-anchor="middle" class="font muted">(ECS Fargate)</text>
+
+  <rect x="1390" y="556" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1448" y="585" text-anchor="middle" class="font box-title">Worker Task</text>
+  <text x="1448" y="604" text-anchor="middle" class="font muted">(Sync &amp; Evals)</text>
+
+  <rect x="1390" y="640" width="116" height="68" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1448" y="669" text-anchor="middle" class="font box-title">Scheduler</text>
+  <text x="1448" y="688" text-anchor="middle" class="font muted">(Nightly Audit)</text>
+
+  <!-- VPC FOUNDATION STRIP -->
+  <rect x="406" y="778" width="1128" height="82" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <g transform="translate(422, 790)">
+    <rect width="174" height="58" rx="8" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+    <text x="87" y="25" text-anchor="middle" class="font box-title" fill="#F9A8D4">Internet Gateway</text>
+    <text x="87" y="43" text-anchor="middle" class="font muted">Public edge entry only</text>
+  </g>
+  <g transform="translate(606, 790)">
+    <rect width="174" height="58" rx="8" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+    <text x="87" y="25" text-anchor="middle" class="font box-title" fill="#F9A8D4">NAT Gateway (AZ-1)</text>
+    <text x="87" y="43" text-anchor="middle" class="font muted">Controlled private egress</text>
+  </g>
+  <g transform="translate(790, 790)">
+    <rect width="174" height="58" rx="8" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+    <text x="87" y="25" text-anchor="middle" class="font box-title" fill="#F9A8D4">NAT Gateway (AZ-2)</text>
+    <text x="87" y="43" text-anchor="middle" class="font muted">HA Multi-AZ redundancy</text>
+  </g>
+  <g transform="translate(974, 790)">
+    <rect width="180" height="58" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1.2"/>
+    <text x="90" y="25" text-anchor="middle" class="font box-title" fill="#FCA5A5">AWS IAM &amp; ACLs</text>
+    <text x="90" y="43" text-anchor="middle" class="font muted">Least-privilege roles &amp; doc scope</text>
+  </g>
+  <g transform="translate(1164, 790)">
+    <rect width="174" height="58" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1.2"/>
+    <text x="87" y="25" text-anchor="middle" class="font box-title" fill="#FCA5A5">AWS KMS (CMK)</text>
+    <text x="87" y="43" text-anchor="middle" class="font muted">S3, OpenSearch &amp; Logs KMS</text>
+  </g>
+  <g transform="translate(1348, 790)">
+    <rect width="170" height="58" rx="8" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+    <text x="85" y="25" text-anchor="middle" class="font box-title" fill="#67E8F9">CloudWatch</text>
+    <text x="85" y="43" text-anchor="middle" class="font muted">Logs · Eval &amp; Latency Alarms</text>
+  </g>
+
+  <!-- BOTTOM OUTCOMES BAR -->
+  <rect x="28" y="914" width="1544" height="114" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="940" class="font pill" fill="#94A3B8">WHAT A SECURITY &amp; ARCHITECTURE REVIEW ACTUALLY CHECKS</text>
+
+  <rect x="48" y="954" width="366" height="58" rx="8" fill="#0B2922" stroke="#10B981"/>
+  <text x="64" y="976" class="font box-title" fill="#6EE7B7">1. Golden Eval Dataset (62% → 88%)</text>
+  <text x="64" y="996" class="font muted">Scored pre-launch &amp; every PR after hybrid search</text>
+
+  <rect x="430" y="954" width="366" height="58" rx="8" fill="#23123D" stroke="#A78BFA"/>
+  <text x="446" y="976" class="font box-title" fill="#DDD6FE">2. Inline Guardrails &amp; Document ACLs</text>
+  <text x="446" y="996" class="font muted">PII redaction, injection block &amp; query-time trimming</text>
+
+  <rect x="812" y="954" width="366" height="58" rx="8" fill="#0B2538" stroke="#38BDF8"/>
+  <text x="828" y="976" class="font box-title" fill="#BAE6FD">3. Immutable S3 Audit Trail</text>
+  <text x="828" y="996" class="font muted">Every question, caller, source chunk &amp; policy logged</text>
+
+  <rect x="1194" y="954" width="360" height="58" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1210" y="976" class="font box-title" fill="#FCD34D">4. Human-Approved Terraform CI/CD</text>
+  <text x="1210" y="996" class="font muted">Plan → Peer Review → Approval Gate (never blind push)</text>
+
+  <!-- FOOTER CROSS-CLOUD BAR -->
+  <rect x="28" y="1044" width="1544" height="54" rx="10" fill="#111C33" stroke="#334155"/>
+  <text x="48" y="1076" class="font body"><tspan font-weight="800" fill="#38BDF8">Multi-Cloud Parity:</tspan>  AWS Bedrock Knowledge Base + Guardrails + OpenSearch Serverless  ↔  Azure Foundry IQ + AI Search ACLs  ↔  GCP Vertex AI RAG Engine + Model Armor</text>
+  <text x="1550" y="1076" text-anchor="end" class="font pill" fill="#94A3B8">NUBENETES · ARCHITECTURE BLUEPRINTS</text>
+</svg>
