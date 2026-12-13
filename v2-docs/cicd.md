@@ -64,6 +64,61 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 *Cross-Linked Hubs: **Reference Repos [`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026) + [`jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · [Full-Lifecycle GKE CAF &amp; GKE vs. EKS vs. AKS](GoogleCloudPlatform.md#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks) · [Harmonizing Backstage, Jenkins Job DSL and GitOps](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [Zero-Click-Ops GitOps Lifecycle](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Cloud FinOps](finops.md) · [Traefik v3 vs. Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud).*
 
+## Architectural Blueprint: Azure Pipelines — Anatomy of YAML-Based CI Pipelines
+
+> **Pipeline as Code:** In **Azure DevOps**, defining Continuous Integration workflows in YAML (`azure-pipelines.yml`) stored directly alongside source code ensures builds, automated tests, and DevSecOps security gates are **version-controlled, repeatable, and peer-reviewed via Pull Requests** just like application code.
+
+<center markdown="1">
+
+[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)
+
+</center>
+
+### 1. The 7 Fundamental Components of an Azure Pipelines YAML File
+
+| YAML Keyword | Core Responsibility | Official Microsoft Learn Guidance |
+| :--- | :--- | :--- |
+| **`trigger:`** | Defines when the pipeline executes automatically (commits to branches such as `main`, path filters, tags, or scheduled triggers) | **[Build Triggers](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/triggers)** |
+| **`pool:`** | Specifies the execution agent environment (`vmImage: 'ubuntu-latest'`, `windows-latest`, or private-VNet **[Azure Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)**) | **[Agent Pools and Queues](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pools-queues)** |
+| **`stages:`** | Organizes the delivery pipeline into logical boundaries (`Build`, `Test &amp; Scan`, `Publish`, `Deploy`) with dependencies and approval gates | **[Stages in Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/stages)** |
+| **`jobs:`** | Groups steps running sequentially on one agent; multiple jobs inside a stage can execute in parallel or target different pools | **[YAML Schema Reference](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/)** |
+| **`steps:`** | Defines the ordered sequence of inline scripts, reusable **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)**, or built-in tasks inside a job | **[YAML Pipeline Editor](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/yaml-pipeline-editor)** |
+| **`task:`** | Executes version-pinned, pre-built automation actions (e.g., `DotNetCoreCLI@2` for restore/build/test, vulnerability scanners, artifact publishing) | **[DotNetCoreCLI@2 Reference](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/dotnet-core-cli-v2)** |
+| **`variables:`** | Centralizes reusable configuration values across stages/jobs and links Azure Key Vault Variable Groups safely | **[Define Variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables)** |
+
+### 2. Minimal Annotated `azure-pipelines.yml` CI Workflow
+
+```yaml
+trigger:
+  - main
+
+variables:
+  buildConfiguration: 'Release'
+
+stages:
+  - stage: Build
+    displayName: 'Build Stage'
+    jobs:
+      - job: Build
+        pool:
+          vmImage: 'ubuntu-latest'
+        steps:
+          - task: DotNetCoreCLI@2
+            displayName: 'Build Solution'
+            inputs:
+              command: 'build'
+              projects: '**/*.sln'
+              arguments: '--configuration $(buildConfiguration)'
+```
+
+### 3. DevSecOps and Enterprise Governance Perspective
+
+- **PR Review Before Execution**: Storing CI definitions in Git ensures every workflow change passes branch policies and peer code review alongside application commits.
+- **Automated Security Gates and Secret Hygiene**: Follow **[Securing Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview)** by layering SAST, secret scanning, and container vulnerability checks inside CI stages, authenticating cleanly via Microsoft Entra **Workload Identity Federation** instead of stored secrets.
+- **Scale via Templates and Private Execution Pools**: Extract repeated build/scan steps into centralized **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)** and route `pool:` execution to **[Azure Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)** when Terraform or internal package feeds live behind private VNets.
+
+*Official Documentation &amp; Cross-Linked Hubs: **[Azure Pipelines YAML Schema](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/)** · **[YAML Pipeline Editor](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/yaml-pipeline-editor)** · **[CI Triggers](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/triggers)** · **[Agent Pools &amp; Queues](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pools-queues)** · **[Stages](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/stages)** · **[Variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables)** · **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)** · **[Pipeline Security](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview)** · **[DotNetCoreCLI@2](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/dotnet-core-cli-v2)** · [AVM, Terraform &amp; Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Azure Landing Zones](azure.md) · [GitOps Delivery](gitops.md).*
+
 
 ## AI and Platform Engineering
 

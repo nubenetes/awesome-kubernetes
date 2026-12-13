@@ -45,6 +45,14 @@
 
 ## CI/CD Continuous Integration and Continuous Delivery
 
+> **2026+ Nubenetes Architectural Blueprint — Azure Pipelines YAML-Based CI:** Understand **Pipeline as Code** in Azure DevOps across the 7 core YAML building blocks (**`trigger:`**, **`pool:`**, **`stages:`**, **`jobs:`**, **`steps:`**, **`task:`**, **`variables:`**), Pull Request governance, and DevSecOps security scanning in the **[Azure Pipelines YAML CI Blueprint](/cicd/#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines)**.
+
+<center markdown="1">
+
+[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)
+
+</center>
+
 - [DZone: Continuous Integration: Servers and Tools](https://dzone.com/refcardz/continuous-integration-servers) Learning to Utilize DevOps with Servers and Tools
 - [sdtimes.com: CI/CD pipelines are expanding 🌟](https://sdtimes.com/devops/ci-cd-pipelines-are-expanding) The “basic” CI/CD pipeline includes five processes, which are: merge, build, test, package and deploy. All of these are individually defined so readers have a common reference point. The basic pipeline includes sub-pipelines associated with each step, such as moving artifacts from a build into a repository.
 - [devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions](https://web.archive.org/web/20201021000000/https://www.devopsonline.co.uk/chatops-devops-scrumops-and-5-other-ops-religions/)

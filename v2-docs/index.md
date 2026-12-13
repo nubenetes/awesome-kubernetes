@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 34 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 35 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`5`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`7`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -2415,6 +2415,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - **[Backstage](https://backstage.io/docs/features/software-templates/)** opens inventory PRs for Day-2 onboarding, production promotes immutable pre-verified digests under strict **[SonarQube](https://docs.sonarsource.com/sonarqube-server/latest/)** gates, Argo CD reconciles via `ServerSideApply`, and YAML removal triggers automatic Day-3 cleanup.
 
 👉 [**Explore the full Pattern A/B &amp; JSL matrices in Jenkins →**](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops) · [**View the 4-Stage GitOps Lifecycle →**](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · **Reference Repo:** [**`nubenetes/jenkins-backstage-gitops-patterns` ↗**](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)
+
+</details>
+
+  </div>
+</div>
+
+### Azure DevOps CI Blueprint: Understanding YAML-Based Azure Pipelines
+
+!!! info "Pipeline as Code — Version-Controlled, Repeatable and DevSecOps-Ready CI in Azure DevOps"
+    Defining CI workflows in **`azure-pipelines.yml`** turns build, test, and security validation into peer-reviewed code stored alongside application sources: **[`trigger:`](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/triggers)** controls when runs start, **[`pool:`](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pools-queues)** selects hosted or private-VNet Managed DevOps Pools, **[`stages:`](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/stages)** / **`jobs:`** / **`steps:`** / **`task:`** ([`DotNetCoreCLI@2`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/dotnet-core-cli-v2)) structure modular execution, and **[`variables:`](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables)** + **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)** enforce **[DevSecOps security controls](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview)**. Expand below or inspect the full YAML sample and breakdown in [CI/CD Pipelines](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Azure DevOps · YAML CI · Trigger · Pool · Stages · Jobs · Steps · Variables &amp; DevSecOps</span>
+
+[🔷 Open Full-Page Diagram ↗](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔷 Expand Azure Pipelines YAML CI Anatomy &amp; DevSecOps Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Pipelines YAML CI Anatomy" }
+
+</div>
+
+1. **CI Pipeline Workflow (`Code Push → Build → Test &amp; Scan → Publish`)**
+    - Every push to `main` (or Pull Request validation) triggers automated restore, compile (`DotNetCoreCLI@2`), unit testing, vulnerability scanning, and artifact publishing.
+2. **Core Hierarchy (`trigger` → `variables` → `stages` → `jobs` → `pool` → `steps` → `task`)**
+    - Cleanly separates lifecycle phases (`stages`), agent allocation (`pool` + `jobs`), and versioned build/scan execution units (`steps` + `task`).
+3. **DevSecOps Governance &amp; Private VNet Agents**
+    - Pipeline definitions undergo PR review alongside code; enforce **[Securing Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview)**, reusable **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)**, and **[Azure Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)** for private-VNet IaC/artifact access.
+
+👉 [**Explore the full Azure Pipelines YAML CI blueprint in CI/CD Pipelines →**](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines) · [**View Managed DevOps Pools in Terraform →**](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure)
 
 </details>
 
