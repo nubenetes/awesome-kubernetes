@@ -45,6 +45,14 @@
 
 > **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore) · [AWS Case Study](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/)):** Cuts regulated multi-account Amazon EKS triage from ~30 minutes to `<15s` (p90) using **Amazon Bedrock AgentCore**, 7 specialist agents over 44 custom read-only Python tools, **Bedrock Guardrails**, **AWS AppConfig**, and hub-and-spoke **AWS STS `AssumeRole`** IAM Permissions Boundaries—keeping all sensitive cluster data inside the AWS organization.
 
+<center markdown="1">
+
+[![Incident RCA: How an AKS and Istio Mesh Upgrade Led to a 503 Outage by Nubenetes](images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)
+
+</center>
+
+> **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew) · [AKS Istio Upgrade Docs](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)):** Traces how a restrictive `PodDisruptionBudget` blocking AKS node drains combined with an Istio `asm-1-27` → `asm-1-29` revision skew disconnected Kong's Istio sidecar from `istiod`, causing cluster-wide `503 Service Unavailable` across 30+ microservices—and details the PDB math and canary mesh upgrade safeguards to prevent it.
+
 - [==learnk8s.io: A visual guide on troubleshooting Kubernetes deployments== 🌟](https://learnkube.com/troubleshooting-deployments)
 - [medium: 5 tips for troubleshooting apps on Kubernetes](https://medium.com/@alexellisuk/5-tips-for-troubleshooting-apps-on-kubernetes-835b6b539c24)
 - [managedkube.com: Troubleshooting a Kubernetes ingress](https://managedkube.com/kubernetes/trace/ingress/service/port/not/matching/pod/k8sbot/2019/02/13/trace-ingress.html)

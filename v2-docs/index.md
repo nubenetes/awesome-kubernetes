@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">60 Blueprints</div>
+      <div class="hero-badge-title">61 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1291,13 +1291,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **60 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **56 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `60` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **61 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **57 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `61` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`13` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).
-5. **[Observability and AIOps](#observability-and-aiops)** (`5` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), and regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**.
+5. **[Observability and AIOps](#observability-and-aiops)** (`6` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, and **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`).
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.
 
@@ -1309,7 +1309,7 @@ Nubenetes curates **60 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `60` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `61` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1319,7 +1319,7 @@ Nubenetes curates **60 original, vendor-neutral visual architecture blueprints**
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
-| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` stages cleanly, or cut multi-cluster EKS triage to `<15s` (p90) with read-only AgentCore specialists. |
+| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` &amp; PDB drain/Istio sidecar 503 cascades, or cut EKS triage to `&lt;15s` with read-only AgentCore specialists. |
 | **Exiting VMware / running VMs on K8s** | **[KubeVirt vs. KubeSwift](#architecture-comparison-kubevirt-vs-kubeswift-for-enterprise-vms-kubernetes-on-kubernetes-and-ai-agent-sandboxes)** · **[OCP 5 / Harvester / Talos](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** | Standardize on **KubeVirt** (CNCF Graduated) via OCP 5, Harvester (RKE2), or Talos; track KubeSwift for zero-NIC AI microVMs. |
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
@@ -3351,6 +3351,43 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### Incident RCA Blueprint: AKS and Istio Upgrade 503 Outage (PDB Drain Deadlocks and Stale Sidecar Routing)
+
+!!! info "How Restricted Pod Disruption Budgets + Istio Revision Skew (asm-1-27 → asm-1-29) Knocked Out 30+ Microservices"
+    During an **[AKS cluster upgrade](https://learn.microsoft.com/en-us/azure/aks/upgrade-aks-cluster)** updating the **[Istio service mesh add-on](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)** from `asm-1-27` to `asm-1-29`, restrictive **`PodDisruptionBudget` (PDB)** rules stalled node drains (`disruptionsAllowed = 0`) while namespaces and **Kong** gateway pods stayed on the old revision without restarting—leaving sidecars with stale `istiod` xDS routing and causing cluster-wide `503` errors. Expand below or read the full PDB math matrix and canary upgrade runbook in [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AKS Upgrade RCA · Istio asm-1-27 → asm-1-29 · PDB Drain Block · Kong Sidecar xDS · Canary Rollback Guard</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🚨 Expand AKS + Istio Upgrade 503 Outage RCA &amp; Canary Recovery Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Incident RCA: How an AKS and Istio Mesh Upgrade Led to a 503 Outage by Nubenetes](images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AKS + Istio Upgrade 503 Outage RCA" }
+
+</div>
+
+1. **Compound Root Cause (`PDB Block` + `Revision Skew` → `Stale Sidecar xDS`)**
+    - Blocking node evictions prevented graceful pod restarts while control-plane revisions moved forward; **Kong's** un-restarted `asm-1-27` sidecar lost sync with upgraded `istiod`, serving stale endpoint routes (`503`) across `30+` healthy backend services.
+2. **Fix &amp; Canary Upgrade Sequence ([AKS Istio Upgrade Guide](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade))**
+    - Adjust PDBs so `disruptionsAllowed >= 1`, run canary revision `asm-1-29` beside `asm-1-27`, relabel namespaces (`istio.io/rev=asm-1-29`), restart Kong &amp; workload deployments, and verify `istioctl proxy-status` = `SYNCED` before retiring the old revision.
+3. **Production Pitfall to Avoid — Validate PDB Math Before Maintenance**: Rebalancing `maxUnavailable` to `minAvailable` unblocks node drains only when `minAvailable &lt; spec.replicas` (pair `minAvailable: 1` or `maxUnavailable: 1` with `replicas >= 2` and test drains in staging).
+
+👉 [**Explore the full 4-stage RCA, PDB math table &amp; canary upgrade CLI in Kubernetes Troubleshooting →**](kubernetes-troubleshooting.md#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew)
+
+</details>
+
+  </div>
+</div>
+
 ## APIs, Messaging, Streaming and Enterprise Integration
 
 ### System Design Blueprint: 8 Architecture Patterns Traced Through One Order
@@ -4150,4 +4187,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 60 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 61 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

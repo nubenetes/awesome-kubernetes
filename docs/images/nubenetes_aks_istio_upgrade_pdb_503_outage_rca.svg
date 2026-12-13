@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="rca-title rca-desc">
+  <title id="rca-title">Incident RCA: How an AKS and Istio Upgrade Became a 503 Outage</title>
+  <desc id="rca-desc">Nubenetes architectural RCA blueprint illustrating a 4-stage AKS + Istio add-on upgrade outage (asm-1-27 to asm-1-29): restrictive Pod Disruption Budget blocking node drains, Istio revision skew leaving Kong sidecar xDS routing stale, cluster-wide 503 Service Unavailable across 30+ microservices, diagnostic commands, safe PDB fix, and zero-downtime canary mesh upgrade workflow.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="rca-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="rca-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="35%" stop-color="#F59E0B" />
+      <stop offset="70%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <marker id="arr-rca-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#EF4444" />
+    </marker>
+    <filter id="rca-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#rca-bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#rca-accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26" font-weight="800" fill="#F8FAFC">Incident RCA: How an AKS + Istio Upgrade Became a 503 Outage</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#38BDF8">30+ Microservices Impacted · PDB Drain Deadlock + Istio Revision Skew (asm-1-27 → asm-1-29) → Stale Kong Sidecar xDS Routing</text>
+
+  <rect x="1220" y="36" width="340" height="36" rx="18" fill="#450A0A" stroke="#EF4444" stroke-width="1.4" />
+  <text x="1390" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#FECACA">INCIDENT RCA · AKS + ISTIO + KONG</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="104" width="340" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="210" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Trigger: AKS Add-On asm-1-27 → asm-1-29</text>
+
+  <rect x="394" y="104" width="350" height="28" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="569" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Blocker: PDB disruptionsAllowed = 0</text>
+
+  <rect x="758" y="104" width="380" height="28" rx="14" fill="#450A0A" stroke="#EF4444" stroke-width="1.2" />
+  <text x="948" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FECACA">Impact: Kong Sidecar Stale xDS → Global 503</text>
+
+  <rect x="1152" y="104" width="360" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="1332" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Fix: Safe PDB Threshold + Canary Rollout</text>
+
+  <!-- ZONE 1: 4-STAGE OUTAGE CASCADE -->
+  <rect x="36" y="148" width="1528" height="260" rx="14" fill="#111827" stroke="#EF4444" stroke-width="1.5" filter="url(#rca-shadow)" />
+  <text x="56" y="172" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.7" fill="#FCA5A5">1. OUTAGE FAILURE CASCADE — HOW A ROUTINE UPGRADE CAUSED A CLUSTER-WIDE 503</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="198" width="342" height="190" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <rect x="74" y="214" width="34" height="26" rx="13" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+  <text x="91" y="227" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#BAE6FD">01</text>
+  <text x="120" y="227" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">AKS + Istio Upgrade</text>
+  <text x="74" y="258" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Azure AKS cluster upgrade initiates</text>
+  <text x="74" y="279" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">node drains &amp; Istio add-on moves from</text>
+  <text x="74" y="303" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#7DD3FC">asm-1-27 → asm-1-29</text>
+  <text x="74" y="340" dominant-baseline="central" class="font-mono" font-size="11" fill="#94A3B8">30+ microservices on cluster</text>
+
+  <line x1="398" y1="293" x2="436" y2="293" stroke="#EF4444" stroke-width="2.2" marker-end="url(#arr-rca-red)" />
+
+  <!-- Stage 2 -->
+  <rect x="440" y="198" width="342" height="190" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5" />
+  <rect x="458" y="214" width="34" height="26" rx="13" fill="#451A03" stroke="#F59E0B" stroke-width="1" />
+  <text x="475" y="227" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#FDE68A">02</text>
+  <text x="504" y="227" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">PDB Block + Revision Skew</text>
+  <text x="458" y="258" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Restrictive PDB stalls node draining</text>
+  <text x="458" y="279" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">&amp; blocks evictions; namespaces stay</text>
+  <text x="458" y="303" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#FCD34D">pinned on old rev asm-1-27</text>
+  <text x="458" y="340" dominant-baseline="central" class="font-mono" font-size="11" fill="#94A3B8">Pod restarts never finish</text>
+
+  <line x1="782" y1="293" x2="820" y2="293" stroke="#EF4444" stroke-width="2.2" marker-end="url(#arr-rca-red)" />
+
+  <!-- Stage 3 -->
+  <rect x="824" y="198" width="342" height="190" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5" />
+  <rect x="842" y="214" width="34" height="26" rx="13" fill="#2E1065" stroke="#8B5CF6" stroke-width="1" />
+  <text x="859" y="227" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#DDD6FE">03</text>
+  <text x="888" y="227" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Sidecar Loses Control Plane</text>
+  <text x="842" y="258" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">Kong's Istio sidecar loses xDS link to</text>
+  <text x="842" y="279" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#CBD5E1">the upgraded istiod control plane.</text>
+  <text x="842" y="303" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#C4B5FD">Envoy route &amp; EDS tables go STALE</text>
+  <text x="842" y="340" dominant-baseline="central" class="font-mono" font-size="11" fill="#94A3B8">Dead pod IPs stay in Envoy pools</text>
+
+  <line x1="1166" y1="293" x2="1204" y2="293" stroke="#EF4444" stroke-width="2.2" marker-end="url(#arr-rca-red)" />
+
+  <!-- Stage 4 -->
+  <rect x="1208" y="198" width="336" height="190" rx="12" fill="#450A0A" stroke="#EF4444" stroke-width="1.8" />
+  <rect x="1226" y="214" width="34" height="26" rx="13" fill="#7F1D1D" stroke="#EF4444" stroke-width="1" />
+  <text x="1243" y="227" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="12" font-weight="800" fill="#FECACA">04</text>
+  <text x="1272" y="227" dominant-baseline="central" class="font-sans" font-size="15.5" font-weight="800" fill="#FEF2F2">503 Service Unavailable</text>
+  <text x="1226" y="258" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FECACA">Ingress traffic fails across 30+ services</text>
+  <text x="1226" y="279" dominant-baseline="central" class="font-sans" font-size="12.5" fill="#FECACA">while AKS cluster upgrade stalls in a</text>
+  <text x="1226" y="303" dominant-baseline="central" class="font-mono" font-size="12" font-weight="700" fill="#FCA5A5">Failed Drain / Mixed-Rev State</text>
+  <text x="1226" y="340" dominant-baseline="central" class="font-mono" font-size="11" fill="#FCA5A5">Cluster-wide HTTP 503 outage</text>
+
+  <!-- ZONE 2: TRIAGE VS SAFE REMEDIATION -->
+  <!-- Left Panel: Debug Sequence -->
+  <rect x="36" y="428" width="750" height="514" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#rca-shadow)" />
+  <text x="58" y="454" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.6" fill="#7DD3FC">2. ROOT-CAUSE DEBUG SEQUENCE — INFRA + MESH CONTROL PLANE</text>
+
+  <rect x="58" y="480" width="706" height="96" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.3" />
+  <text x="78" y="504" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Step A — Check Blocked Node Drains &amp; PDB Eviction Budget</text>
+  <text x="78" y="529" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#38BDF8">kubectl get pdb -A  |  kubectl describe node &lt;node&gt;  |  az aks show</text>
+  <text x="78" y="553" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">Look for ALLOWED DISRUPTIONS = 0 and Cannot evict pod events stalling AKS drain</text>
+
+  <rect x="58" y="592" width="706" height="96" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.3" />
+  <text x="78" y="616" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Step B — Inspect Istio Revision Labels &amp; Pod Injection Tags</text>
+  <text x="78" y="641" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#FCD34D">kubectl get ns --show-labels  |  kubectl get pods -A -L istio.io/rev</text>
+  <text x="78" y="665" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">Verify whether workloads remain pinned to deprecated asm-1-27 while mesh moved to asm-1-29</text>
+
+  <rect x="58" y="704" width="706" height="96" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.3" />
+  <text x="78" y="728" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Step C — Verify Kong Sidecar &amp; istiod xDS Sync State</text>
+  <text x="78" y="753" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#C4B5FD">istioctl proxy-status  |  kubectl logs -n kong &lt;pod&gt; -c istio-proxy</text>
+  <text x="78" y="777" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">STALE / NOT SENT status on CDS/LDS/EDS explains 503s even when backend pods are healthy</text>
+
+  <rect x="58" y="816" width="706" height="104" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1.3" />
+  <text x="78" y="842" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#FECACA">PDB Math Trap to Verify Before Any Upgrade</text>
+  <text x="78" y="868" dominant-baseline="central" class="font-sans" font-size="12" fill="#FEE2E2">Changing maxUnavailable → minAvailable only works when minAvailable &lt; spec.replicas.</text>
+  <text x="78" y="892" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#FCA5A5">Bad: replicas=1, minAvailable=1 (disruptionsAllowed=0) · Safe: replicas&gt;=2, minAvailable=1</text>
+
+  <!-- Right Panel: Safe Fix & Canary Runbook -->
+  <rect x="814" y="428" width="750" height="514" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5" filter="url(#rca-shadow)" />
+  <text x="836" y="454" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.6" fill="#6EE7B7">3. INCIDENT FIX &amp; ZERO-DOWNTIME CANARY UPGRADE RUNBOOK</text>
+
+  <rect x="836" y="480" width="706" height="96" rx="10" fill="#052E16" stroke="#10B981" stroke-width="1.4" />
+  <text x="856" y="504" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#ECFDF5">Immediate Fix — Rebalance PDB So drains Succeed (disruptionsAllowed &gt;= 1)</text>
+  <text x="856" y="529" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#A7F3D0">minAvailable: 1 (with replicas &gt;= 2)  OR  maxUnavailable: 1 (or 25%)</text>
+  <text x="856" y="553" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#D1FAE5">Unblocks Kubernetes eviction API so AKS node drains &amp; cluster upgrade complete cleanly</text>
+
+  <rect x="836" y="592" width="706" height="96" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
+  <text x="856" y="616" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Safe Upgrade 1 — Dual Canary Control Planes in AKS Istio Add-On</text>
+  <text x="856" y="641" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#6EE7B7">az aks mesh upgrade start --revision asm-1-29  (keeps asm-1-27 alive)</text>
+  <text x="856" y="665" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">Run both revisions side by side during migration so existing sidecars stay connected to istiod</text>
+
+  <rect x="836" y="704" width="706" height="96" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
+  <text x="856" y="728" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC">Safe Upgrade 2 — Relabel Namespaces &amp; Restart Kong + Workloads</text>
+  <text x="856" y="753" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#6EE7B7">kubectl label ns &lt;ns&gt; istio.io/rev=asm-1-29 --overwrite &amp;&amp; kubectl rollout restart</text>
+  <text x="856" y="777" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#94A3B8">Inject new asm-1-29 Envoy sidecars into Kong ingress and all 30+ microservices</text>
+
+  <rect x="836" y="816" width="706" height="104" rx="10" fill="#0C1B2A" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="856" y="842" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#BAE6FD">Safe Upgrade 3 — Verify 100% Proxy Sync Before Removing Old Revision</text>
+  <text x="856" y="868" dominant-baseline="central" class="font-mono" font-size="11.8" fill="#7DD3FC">istioctl proxy-status == SYNCED (asm-1-29)  →  az aks mesh upgrade complete</text>
+  <text x="856" y="892" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Never run upgrade complete until zero workloads still reference asm-1-27 in istiod</text>
+
+  <!-- FOOTER TAKEAWAYS (4 cards) -->
+  <rect x="36" y="968" width="368" height="114" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="56" y="998" dominant-baseline="central" class="font-sans" font-size="13.8" font-weight="800" fill="#7DD3FC">1. TEST PDBs VS REAL DRAINS</text>
+  <text x="56" y="1026" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Simulate drain events in staging;</text>
+  <text x="56" y="1048" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">alert when disruptionsAllowed == 0.</text>
+
+  <rect x="422" y="968" width="368" height="114" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.4" />
+  <text x="442" y="998" dominant-baseline="central" class="font-sans" font-size="13.8" font-weight="800" fill="#6EE7B7">2. COORDINATE K8S &amp; MESH</text>
+  <text x="442" y="1026" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Treat Istio + Kong + AKS as one</text>
+  <text x="442" y="1048" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">coupled upgrade dependency chain.</text>
+
+  <rect x="808" y="968" width="368" height="114" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="828" y="998" dominant-baseline="central" class="font-sans" font-size="13.8" font-weight="800" fill="#FDE68A">3. VERIFY SIDECAR RESTARTS</text>
+  <text x="828" y="1026" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Namespace relabels alone do not</text>
+  <text x="828" y="1048" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">upgrade already-running sidecar pods.</text>
+
+  <rect x="1194" y="968" width="370" height="114" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4" />
+  <text x="1214" y="998" dominant-baseline="central" class="font-sans" font-size="13.8" font-weight="800" fill="#DDD6FE">4. TRACE INFRA + xDS ON 503s</text>
+  <text x="1214" y="1026" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Healthy app pods with stale Envoy</text>
+  <text x="1214" y="1048" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">control-plane sync still serve 503s.</text>
+</svg>
